@@ -286,7 +286,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
     },
     {
       id: 'mindmap',
-      label: 'Mindmap',
+      label: 'Syllabus Mindmap',
       icon: BrainCircuit
     }
   ];

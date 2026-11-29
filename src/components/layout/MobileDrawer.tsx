@@ -208,7 +208,7 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({
         },
         {
           id: 'mindmap' as AppView,
-          label: 'Mindmap',
+          label: 'Syllabus Mindmap',
           icon: BrainCircuit,
           badge: null,
           badgeStyle: '',

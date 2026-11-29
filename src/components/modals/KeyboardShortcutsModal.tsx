@@ -209,7 +209,7 @@ export const KeyboardShortcutsModal: React.FC<KeyboardShortcutsModalProps> = ({
     {
       id: 'nav_mindmap',
       keys: ['6'],
-      label: 'Knowledge Mindmap',
+      label: 'Syllabus Mindmap',
       description: 'Interactive visual concept graphs & knowledge node links',
       icon: BrainCircuit,
       category: 'navigation',
