@@ -16,7 +16,7 @@ import {
   Bookmark
 } from 'lucide-react';
 import { TopicPdfAttachment } from '../../types/syllabus';
-import { savePdfToStorage, getPdfBlobUrl, deletePdfFromStorage } from '../../utils/pdfStorage';
+import { savePdfToStorage, getPdfBlobUrl, deletePdfFromStorage, revokePdfBlobUrl } from '../../utils/pdfStorage';
 import { getPdfReadingProgress } from '../../utils/pdfProgressStorage';
 import { TelegramIcon, isTelegramUrl, cleanTelegramUrl, parseTelegramDetails } from '../../utils/telegramUtils';
 import { soundManager } from '../../utils/soundEffects';
@@ -194,6 +194,7 @@ export const TopicPdfAttachmentsSection: React.FC<TopicPdfAttachmentsSectionProp
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
+        setTimeout(() => revokePdfBlobUrl(blobUrl), 10000);
       } else {
         setErrorMessage('PDF file not found in local storage.');
         setTimeout(() => setErrorMessage(null), 3000);

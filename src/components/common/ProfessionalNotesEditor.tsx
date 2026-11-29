@@ -111,7 +111,8 @@ export const repairMalformedHighlights = (rawText: string): string => {
   let fixed = rawText;
 
   // 1. Fix nested/doubled highlight tags like ==b:==Text==== or ==g:==Text==
-  fixed = fixed.replace(/==+([gpbr]:)?(?:==+)?([^=\n]+)==+/g, (_match, prefix, inner) => {
+  // Allow single '=' inside highlighted content (e.g. formulas like ==x = 5==)
+  fixed = fixed.replace(/==+([gpbr]:)?(?:==+)?((?:(?!==)[^\n])+?)==+/g, (_match, prefix, inner) => {
     const cleanPrefix = prefix || '';
     const cleanInner = (inner || '').trim();
     if (!cleanInner) return '';
@@ -882,12 +883,15 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
   const debounceTimerRef = useRef<NodeJS.Timeout | null>(null);
 
   // Guard against re-initializing notes when user adds/edits notes within the same topic
-  const prevTopicRef = useRef<string>(topicName);
+  const topicSyncKey = `${topicId || ''}:::${topicName}`;
+  const prevTopicRef = useRef<string>(topicSyncKey);
+  const hasUserEditedRef = useRef<boolean>(false);
 
   useEffect(() => {
     // Only re-sync from scratch when the topic actually changes
-    if (prevTopicRef.current !== topicName) {
-      prevTopicRef.current = topicName;
+    if (prevTopicRef.current !== topicSyncKey) {
+      prevTopicRef.current = topicSyncKey;
+      hasUserEditedRef.current = false;
       if (initialNoteItems && initialNoteItems.length > 0) {
         const sanitized = initialNoteItems.map(item => ({
           ...item,
@@ -909,10 +913,11 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
         setActiveNoteId('note_1');
       }
     }
-  }, [topicName, initialNoteItems, initialContent]);
+  }, [topicSyncKey, initialNoteItems, initialContent]);
 
-  // Handle async delivery of noteItems or initialContent for current topic if editor is currently empty
+  // Handle async delivery of noteItems or initialContent for current topic if editor is empty before user edits
   useEffect(() => {
+    if (hasUserEditedRef.current) return;
     const isCurrentlyEmpty =
       noteItems.length === 0 ||
       (noteItems.length === 1 && noteItems[0].id === 'note_1' && !noteItems[0].content?.trim());
@@ -963,6 +968,7 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
 
   // Debounced Auto-Save
   const updateContentAndSave = (newText: string, customItems?: TopicNoteItem[]) => {
+    hasUserEditedRef.current = true;
     const repairedText = repairMalformedHighlights(newText);
     const updatedItems = (customItems || noteItems).map(item => {
       if (item.id === activeNoteId) {
@@ -1134,6 +1140,7 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
   // MULTI-NOTE ACTIONS (Add, Rename, Duplicate, Delete)
   // ----------------------------------------------------------------------------------
   const handleAddNewNote = (presetTitle?: string, presetContent?: string) => {
+    hasUserEditedRef.current = true;
     soundManager.playCompleteChime();
     const nextNum = noteItems.length + 1;
     const newId = 'note_' + Date.now() + '_' + Math.random().toString(36).substr(2, 4);
@@ -1221,6 +1228,7 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
   const handleDuplicateNote = (noteId: string) => {
     const target = noteItems.find(n => n.id === noteId);
     if (!target) return;
+    hasUserEditedRef.current = true;
     soundManager.playClick();
     const newId = 'note_' + Date.now() + '_' + Math.random().toString(36).substr(2, 4);
     const copyNote: TopicNoteItem = {
@@ -1233,7 +1241,8 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
     const updated = [...noteItems, copyNote];
     setNoteItems(updated);
     setActiveNoteId(newId);
-    onSave(copyNote.content, updated);
+    const primaryText = updated.find(n => n.id === 'note_1')?.content || updated[0]?.content || copyNote.content;
+    onSave(primaryText, updated);
   };
 
   const handleDeleteNote = (noteId: string) => {
@@ -1243,12 +1252,14 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
     }
     const target = noteItems.find(n => n.id === noteId);
     if (window.confirm(`Are you sure you want to delete note "${target?.title}"?`)) {
+      hasUserEditedRef.current = true;
       soundManager.playClick();
       const updated = noteItems.filter(n => n.id !== noteId);
       setNoteItems(updated);
-      const nextActive = updated[0];
+      const nextActive = updated.find(n => n.id === activeNoteId) || updated[0];
       setActiveNoteId(nextActive.id);
-      onSave(nextActive.content, updated);
+      const primaryText = updated.find(n => n.id === 'note_1')?.content || updated[0]?.content || '';
+      onSave(primaryText, updated);
     }
   };
 
@@ -1262,10 +1273,12 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
       setEditingTitleId(null);
       return;
     }
+    hasUserEditedRef.current = true;
     const updated = noteItems.map(n => (n.id === noteId ? { ...n, title: tempTitle.trim(), updatedAt: new Date().toISOString() } : n));
     setNoteItems(updated);
     setEditingTitleId(null);
-    onSave(content, updated);
+    const primaryText = updated.find(n => n.id === 'note_1')?.content || updated[0]?.content || content;
+    onSave(primaryText, updated);
     soundManager.playClick();
   };
 
@@ -1494,15 +1507,14 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
     });
   }, [strokes]);
 
-  // Sync canvas dimensions with notes text container
+  // Sync canvas dimensions with unscaled notes text container
   const updateCanvasSize = useCallback((canvas: HTMLCanvasElement | null, container: HTMLElement | null) => {
     if (!canvas || !container) return;
     if (highlighterMode !== 'freefall' && strokes.length === 0) return;
-    const rect = container.getBoundingClientRect();
-    const scrollW = Math.max(container.scrollWidth, rect.width);
-    const scrollH = Math.min(8192, Math.max(container.scrollHeight, rect.height));
+    const scrollW = Math.max(container.scrollWidth, container.offsetWidth);
+    const scrollH = Math.min(8192, Math.max(container.scrollHeight, container.offsetHeight));
 
-    if (canvas.width !== scrollW || canvas.height !== scrollH) {
+    if (scrollW > 0 && scrollH > 0 && (canvas.width !== scrollW || canvas.height !== scrollH)) {
       canvas.width = scrollW;
       canvas.height = scrollH;
       redrawCanvas(canvas);
@@ -1518,15 +1530,26 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
     }
   }, [strokes, isFullscreen, viewMode, activeNoteId, highlighterMode, updateCanvasSize, redrawCanvas]);
 
+  const getCanvasPoint = (
+    e: React.MouseEvent<HTMLCanvasElement> | React.TouchEvent<HTMLCanvasElement>,
+    canvas: HTMLCanvasElement
+  ) => {
+    const rect = canvas.getBoundingClientRect();
+    const clientX = 'touches' in e ? e.touches[0].clientX : e.clientX;
+    const clientY = 'touches' in e ? e.touches[0].clientY : e.clientY;
+    const scaleX = rect.width > 0 ? canvas.width / rect.width : 1;
+    const scaleY = rect.height > 0 ? canvas.height / rect.height : 1;
+    return {
+      x: (clientX - rect.left) * scaleX,
+      y: (clientY - rect.top) * scaleY
+    };
+  };
+
   const startDrawing = (e: React.MouseEvent<HTMLCanvasElement> | React.TouchEvent<HTMLCanvasElement>) => {
     if (highlighterMode !== 'freefall' || !isHighlighterActive) return;
     const canvas = isFullscreen ? fullscreenCanvasRef.current : canvasRef.current;
     if (!canvas) return;
-    const rect = canvas.getBoundingClientRect();
-    const clientX = 'touches' in e ? e.touches[0].clientX : e.clientX;
-    const clientY = 'touches' in e ? e.touches[0].clientY : e.clientY;
-    const x = clientX - rect.left;
-    const y = clientY - rect.top;
+    const { x, y } = getCanvasPoint(e, canvas);
 
     const newStroke: DrawingStroke = {
       id: 'str_' + Date.now(),
@@ -1542,11 +1565,7 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
     if (!currentStrokeRef.current || highlighterMode !== 'freefall' || !isHighlighterActive) return;
     const canvas = isFullscreen ? fullscreenCanvasRef.current : canvasRef.current;
     if (!canvas) return;
-    const rect = canvas.getBoundingClientRect();
-    const clientX = 'touches' in e ? e.touches[0].clientX : e.clientX;
-    const clientY = 'touches' in e ? e.touches[0].clientY : e.clientY;
-    const x = clientX - rect.left;
-    const y = clientY - rect.top;
+    const { x, y } = getCanvasPoint(e, canvas);
 
     const currentStroke = currentStrokeRef.current;
     currentStroke.points.push({ x, y });
@@ -1584,6 +1603,21 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
         localStorage.setItem(storageKey, JSON.stringify(updated));
       } catch (err) {}
     }
+  };
+
+  const undoLastStroke = () => {
+    if (strokes.length === 0) return;
+    soundManager.playClick();
+    const updated = strokes.slice(0, -1);
+    setStrokes(updated);
+    try {
+      const storageKey = `syllabus3d_draw_${topicName}_${activeNoteId}`;
+      if (updated.length === 0) {
+        localStorage.removeItem(storageKey);
+      } else {
+        localStorage.setItem(storageKey, JSON.stringify(updated));
+      }
+    } catch (err) {}
   };
 
   const clearAllDrawings = () => {
@@ -1877,6 +1911,7 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
   };
 
   const handleSave = () => {
+    hasUserEditedRef.current = true;
     // 🛡️ Read freshest text directly from textarea ref to avoid any debounce / closure race conditions
     const latestActiveText = textareaRef.current ? textareaRef.current.value : content;
 
@@ -1898,9 +1933,9 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
 
     setNoteItems(updatedItems);
 
-    const primaryText = (activeNoteId === 'note_1' || activeNoteId === noteItems[0]?.id)
+    const primaryText = (activeNoteId === 'note_1' || activeNoteId === updatedItems[0]?.id)
       ? latestActiveText
-      : (noteItems.find(n => n.id === 'note_1')?.content || noteItems[0]?.content || latestActiveText);
+      : (updatedItems.find(n => n.id === 'note_1')?.content || updatedItems[0]?.content || latestActiveText);
 
     // 🛡️ Direct synchronous backup to localStorage for zero-loss survival across browser close / reloads
     if (typeof window !== 'undefined') {
@@ -2180,7 +2215,7 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
       .replace(/\*\*([^*]+)\*\*/g, '$1')
       .replace(/\*([^*]+)\*/g, '$1')
       .replace(/`([^`]+)`/g, '$1')
-      .replace(/==([^=]+)==/g, '$1')
+      .replace(/==+([gpbr]:)?((?:(?!==)[^\n])+?)==+/g, '$2')
       .replace(/^[0-9.]+\s*/, '')
       .trim();
   };
@@ -5175,7 +5210,7 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
                     onTouchEnd={endDrawing}
                     className={`absolute inset-0 z-20 rounded-3xl ${
                       highlighterMode === 'freefall' && isHighlighterActive
-                        ? 'pointer-events-auto cursor-crosshair'
+                        ? 'pointer-events-auto cursor-crosshair touch-none'
                         : 'pointer-events-none'
                     }`}
                   />
@@ -5736,11 +5771,19 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
                         <button
                           key={item.prefix}
                           type="button"
+                          onMouseDown={e => e.preventDefault()}
                           onClick={() => {
-                            insertText(`==${item.prefix}`, '==', `${item.label} highlight`);
+                            const selectedText = (selectionTooltip.text || window.getSelection()?.toString() || '').trim();
+                            if (viewMode === 'edit') {
+                              insertText(`==${item.prefix}`, '==', `${item.label} highlight`);
+                            } else if (selectedText) {
+                              applyHighlight(item.prefix, selectedText);
+                            } else {
+                              soundManager.playClick();
+                            }
                             setSelectedHighlightColor(item.prefix);
                             setFreefallColor(item.freefall);
-                            soundManager.playClick();
+                            setIsFreefallEraser(false);
                           }}
                           style={{
                             backgroundColor: item.hex,
@@ -5793,6 +5836,48 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
                       >
                         Pen
                       </button>
+                      {highlighterMode === 'freefall' && (
+                        <>
+                          <button
+                            type="button"
+                            onMouseDown={e => e.preventDefault()}
+                            onClick={() => {
+                              setIsFreefallEraser(prev => !prev);
+                              soundManager.playClick();
+                            }}
+                            className={`p-1 rounded text-[11px] font-bold cursor-pointer transition-all ${
+                              isFreefallEraser
+                                ? 'bg-rose-500 text-white shadow-xs'
+                                : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
+                            }`}
+                            title="Eraser"
+                          >
+                            <Eraser className="w-3 h-3" />
+                          </button>
+                          {strokes.length > 0 && (
+                            <>
+                              <button
+                                type="button"
+                                onMouseDown={e => e.preventDefault()}
+                                onClick={undoLastStroke}
+                                className="p-1 rounded text-slate-500 hover:text-slate-900 dark:hover:text-white cursor-pointer"
+                                title="Undo last stroke"
+                              >
+                                <RotateCcw className="w-3 h-3" />
+                              </button>
+                              <button
+                                type="button"
+                                onMouseDown={e => e.preventDefault()}
+                                onClick={clearAllDrawings}
+                                className="p-1 rounded text-rose-500 hover:bg-rose-500/10 cursor-pointer"
+                                title="Clear all drawings"
+                              >
+                                <Trash2 className="w-3 h-3" />
+                              </button>
+                            </>
+                          )}
+                        </>
+                      )}
                     </div>
                   )}
                 </div>
@@ -6682,7 +6767,7 @@ export const ProfessionalNotesEditor: React.FC<ProfessionalNotesEditorProps> = (
                   onTouchEnd={endDrawing}
                   className={`absolute inset-0 z-20 print:hidden ${
                     highlighterMode === 'freefall' && isHighlighterActive
-                      ? 'pointer-events-auto cursor-crosshair'
+                      ? 'pointer-events-auto cursor-crosshair touch-none'
                       : 'pointer-events-none'
                   }`}
                 />

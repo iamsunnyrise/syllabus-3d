@@ -259,6 +259,18 @@ export const InAppPdfReaderModal: React.FC<InAppPdfReaderModalProps> = ({
   // Cache blob URLs to avoid regenerating object URLs and destroying viewer during scroll or re-renders
   const blobUrlCacheRef = useRef<Map<string, string>>(new Map());
 
+  useEffect(() => {
+    const cache = blobUrlCacheRef.current;
+    return () => {
+      cache.forEach(url => {
+        if (url && url.startsWith('blob:')) {
+          URL.revokeObjectURL(url);
+        }
+      });
+      cache.clear();
+    };
+  }, []);
+
   // Stable active attachment resolution
   const currentAttachment = useMemo(() => {
     return attachments.find(a => a.id === selectedAttachmentId) || attachments[0];
@@ -354,6 +366,7 @@ export const InAppPdfReaderModal: React.FC<InAppPdfReaderModalProps> = ({
     const total = totalPagesRef.current;
     if (pageNum < 1 || (total > 0 && pageNum > total)) return;
     soundManager.playClick();
+    const prevPage = currentPageRef.current;
     currentPageRef.current = pageNum;
     setCurrentPage(pageNum);
     setPageInputValue(String(pageNum));
@@ -372,7 +385,7 @@ export const InAppPdfReaderModal: React.FC<InAppPdfReaderModalProps> = ({
     const el = modalRef.current?.querySelector<HTMLDivElement>(`[data-page-number="${pageNum}"]`);
     if (el) {
       // For jumps > 2 pages, jump instantly ('auto') to prevent rendering storms across all intermediate pages
-      const behavior = Math.abs(pageNum - currentPageRef.current) > 2 ? 'auto' : 'smooth';
+      const behavior = Math.abs(pageNum - prevPage) > 2 ? 'auto' : 'smooth';
       el.scrollIntoView({ behavior, block: 'start' });
     }
   }, [selectedAttachmentId, topicId, updateTopicPdfProgress]);
@@ -431,6 +444,8 @@ export const InAppPdfReaderModal: React.FC<InAppPdfReaderModalProps> = ({
           } else {
             setLoadError('Unable to load PDF from storage. The file may need to be re-uploaded.');
           }
+        } else if (blobUrl) {
+          URL.revokeObjectURL(blobUrl);
         }
       } catch (err) {
         console.error('Error loading PDF in in-app reader:', err);
@@ -638,7 +653,15 @@ export const InAppPdfReaderModal: React.FC<InAppPdfReaderModalProps> = ({
           );
           if (found) {
             const currentNotes = found.notes || '';
-            updateTopicNotes(found.id, currentNotes + citation);
+            const nextNotes = currentNotes + citation;
+            const nextNoteItems = found.noteItems && found.noteItems.length > 0
+              ? found.noteItems.map((item, idx) =>
+                  (item.id === 'note_1' || idx === 0)
+                    ? { ...item, content: nextNotes, updatedAt: new Date().toISOString() }
+                    : item
+                )
+              : undefined;
+            updateTopicNotes(found.id, nextNotes, nextNoteItems);
             soundManager.playClick();
             updated = true;
             break;

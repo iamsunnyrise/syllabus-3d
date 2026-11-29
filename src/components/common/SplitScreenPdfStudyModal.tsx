@@ -33,7 +33,7 @@ import {
   StickyNote
 } from 'lucide-react';
 import { TopicPdfAttachment, TopicImageAttachment } from '../../types/syllabus';
-import { getPdfBlobUrl, openPdfInNewTab, downloadPdfFile } from '../../utils/pdfStorage';
+import { getPdfBlobUrl, openPdfInNewTab, downloadPdfFile, revokePdfBlobUrl } from '../../utils/pdfStorage';
 import { soundManager } from '../../utils/soundEffects';
 import type { HighlightToolType } from './PdfCanvasViewer';
 import {
@@ -321,6 +321,8 @@ export const SplitScreenPdfStudyModal: React.FC<SplitScreenPdfStudyModalProps> =
           } else {
             setPdfBlobUrl(currentAttachmentUrl || null);
           }
+        } else if (url) {
+          revokePdfBlobUrl(url);
         }
       } catch (err) {
         console.error('Failed to load PDF in Split Study:', err);
@@ -340,6 +342,15 @@ export const SplitScreenPdfStudyModal: React.FC<SplitScreenPdfStudyModalProps> =
       isMounted = false;
     };
   }, [isOpen, selectedAttachmentId, currentAttachmentId, currentAttachmentStorageKey, currentAttachmentUrl]);
+
+  // Revoke cached Blob URLs on unmount to avoid memory leaks
+  useEffect(() => {
+    const cache = blobUrlCacheRef.current;
+    return () => {
+      cache.forEach(url => revokePdfBlobUrl(url));
+      cache.clear();
+    };
+  }, []);
 
   // Global mousemove & mouseup listeners for smooth dragging resizer
   useEffect(() => {

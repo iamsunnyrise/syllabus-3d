@@ -31,22 +31,41 @@ function escapeHtml(text: string): string {
 
 function formatInlinePrintableMarkdown(text: string): string {
   if (!text) return '';
-  // Render Math with KaTeX
+
+  // Preserve math segments safely via placeholders while escaping HTML in plain text
+  const mathTokens: string[] = [];
   let out = text.replace(/(\$\$[^\$]+\$\$|\$[^\$]+\$|\\\([^\\]+\\\))/g, (match) => {
     let math = '';
     if (match.startsWith('$$')) math = match.slice(2, -2);
     else if (match.startsWith('\\(')) math = match.slice(2, -2);
     else math = match.slice(1, -1);
-    return renderMathToHtml(math, false);
+    const tokenIdx = mathTokens.length;
+    mathTokens.push(renderMathToHtml(math, false));
+    return `\u0000MATH_${tokenIdx}\u0000`;
   });
+
+  out = escapeHtml(out);
+
+  // Code first so backtick internals aren't formatted as bold/italic
+  out = out.replace(/`([^`]+)`/g, '<code class="printable-code">$1</code>');
   // Bold
   out = out.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
   // Italic
   out = out.replace(/\*(.*?)\*/g, '<em>$1</em>');
-  // Code
-  out = out.replace(/`([^`]+)`/g, '<code class="printable-code">$1</code>');
-  // Highlights
-  out = out.replace(/==([^=]+)==/g, '<mark class="printable-mark">$1</mark>');
+  // Highlights (supporting g:/p:/b:/r: color prefixes and single '=' inside formulas)
+  out = out.replace(/==+([gpbr]:)?((?:(?!==)[^\n])+?)==+/g, (_match, prefix, inner) => {
+    const colorMap: Record<string, string> = {
+      'g:': 'background:#dcfce7;color:#14532d;',
+      'p:': 'background:#f3e8ff;color:#581c87;',
+      'b:': 'background:#e0f2fe;color:#0c4a6e;',
+      'r:': 'background:#ffe4e6;color:#881337;'
+    };
+    const inlineStyle = prefix && colorMap[prefix] ? ` style="${colorMap[prefix]}"` : '';
+    return `<mark class="printable-mark"${inlineStyle}>${(inner || '').trim()}</mark>`;
+  });
+
+  // Restore rendered KaTeX math HTML
+  out = out.replace(/\u0000MATH_(\d+)\u0000/g, (_m, idxStr) => mathTokens[Number(idxStr)] || '');
   return out;
 }
 
@@ -846,4 +865,5 @@ export function generateAndOpenNotesPdf(options: GeneratePdfOptions): void {
     a.click();
     document.body.removeChild(a);
   }
+  setTimeout(() => URL.revokeObjectURL(blobUrl), 60000);
 }

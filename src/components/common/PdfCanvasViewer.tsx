@@ -659,21 +659,26 @@ export const PdfCanvasViewer: React.FC<PdfCanvasViewerProps> = ({
     }
   };
 
+  const prevExternalPageRef = useRef<number | undefined>(undefined);
+
   // Sync external page change (e.g. from parent header input, thumbnail click, or keyboard shortcut)
   useEffect(() => {
-    if (viewMode !== 'single' && isUserScrollingRef.current) return;
+    if (numPages <= 0) return;
     const target = propTargetPage || propCurrentPage;
-    if (target && target >= 1 && target <= numPages && target !== currentPage) {
+    if (!target || target === prevExternalPageRef.current) return;
+    prevExternalPageRef.current = target;
+    if (viewMode !== 'single' && isUserScrollingRef.current) return;
+    if (target >= 1 && target <= numPages && target !== currentPageRef.current) {
       if (viewMode === 'single') {
         setCurrentPage(target);
         currentPageRef.current = target;
         onPageChange?.(target, numPages);
       } else {
-        const behavior = Math.abs(target - currentPage) > 2 ? 'auto' : 'smooth';
+        const behavior = Math.abs(target - currentPageRef.current) > 2 ? 'auto' : 'smooth';
         scrollToPage(target, behavior);
       }
     }
-  }, [propTargetPage, propCurrentPage, numPages, viewMode, currentPage]);
+  }, [propTargetPage, propCurrentPage, numPages, viewMode]);
 
   // Direct Single-Page Keyboard Navigation Listener (for standalone viewer or direct canvas interaction)
   useEffect(() => {
@@ -790,12 +795,16 @@ export const PdfCanvasViewer: React.FC<PdfCanvasViewerProps> = ({
       }).catch(() => {});
     };
 
-    const idleTimer = (window.requestIdleCallback || ((cb: any) => setTimeout(cb, 100)))(runPreload);
+    const idleTimer = window.requestIdleCallback
+      ? { type: 'idle' as const, id: window.requestIdleCallback(runPreload) }
+      : { type: 'timeout' as const, id: window.setTimeout(runPreload, 100) };
 
     return () => {
       isCancelled = true;
-      if (window.cancelIdleCallback && typeof idleTimer === 'number') {
-        window.cancelIdleCallback(idleTimer);
+      if (idleTimer.type === 'idle' && window.cancelIdleCallback) {
+        window.cancelIdleCallback(idleTimer.id);
+      } else if (idleTimer.type === 'timeout') {
+        clearTimeout(idleTimer.id);
       }
     };
   }, [currentPage, pdfDoc, numPages, scale, rotation, fitMode, containerWidth, containerHeight, docId]);
@@ -1539,7 +1548,6 @@ const PdfPageItem: React.FC<PdfPageItemProps> = React.memo(({
                   : 'cursor-crosshair pointer-events-auto'
                 : 'pointer-events-auto'
             }`}
-            onClick={handlePageClick}
             onMouseDown={e => handlePointerDown(e.clientX, e.clientY)}
             onMouseMove={e => handlePointerMove(e.clientX, e.clientY)}
             onMouseUp={handlePointerUp}
@@ -1563,14 +1571,16 @@ const PdfPageItem: React.FC<PdfPageItemProps> = React.memo(({
                 <g
                   key={h.id}
                   onClick={(e) => {
-                    if (highlightTool === 'eraser' || isHighlightMode) {
+                    if (isHighlightMode && highlightTool === 'eraser') {
                       e.stopPropagation();
                       onDeleteHighlight?.(h.id);
                       soundManager.playClick();
                     }
                   }}
                   className={`group transition-opacity ${
-                    isHighlightMode ? 'cursor-pointer hover:opacity-70' : 'pointer-events-none'
+                    isHighlightMode && highlightTool === 'eraser'
+                      ? 'cursor-pointer hover:opacity-70'
+                      : 'pointer-events-none'
                   }`}
                 >
                   {h.type === 'rect' && h.rect && (

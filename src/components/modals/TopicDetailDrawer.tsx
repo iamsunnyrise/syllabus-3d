@@ -503,7 +503,7 @@ export const TopicDetailDrawer: React.FC<TopicDetailDrawerProps> = ({
 
     window.addEventListener('keydown', handleDrawerKeyDown);
     return () => window.removeEventListener('keydown', handleDrawerKeyDown);
-  }, [activeTab, DRAWER_TABS, liveTopic, notes, switchTab, updateTopicNotes]);
+  }, [activeTab, DRAWER_TABS, liveTopic, notes, resolvedNoteItems, switchTab, updateTopicNotes]);
 
   if (!liveTopic) return null;
 
@@ -547,8 +547,17 @@ export const TopicDetailDrawer: React.FC<TopicDetailDrawerProps> = ({
 
   const handleSaveNotes = (newNotes: string, noteItems?: TopicNoteItem[]) => {
     setNotes(newNotes);
+    let nextNoteItems: TopicNoteItem[] | undefined = noteItems;
     if (noteItems && noteItems.length > 0) {
       setResolvedNoteItems(noteItems);
+    } else if (resolvedNoteItems.length > 0) {
+      const nowIso = new Date().toISOString();
+      const primaryIdx = resolvedNoteItems.findIndex(n => n.id === 'note_1');
+      const targetIdx = primaryIdx >= 0 ? primaryIdx : 0;
+      nextNoteItems = resolvedNoteItems.map((item, idx) =>
+        idx === targetIdx ? { ...item, content: newNotes, updatedAt: nowIso } : item
+      );
+      setResolvedNoteItems(nextNoteItems);
     }
     if (liveTopic?.id && typeof window !== 'undefined') {
       try {
@@ -556,7 +565,7 @@ export const TopicDetailDrawer: React.FC<TopicDetailDrawerProps> = ({
           topicId: liveTopic.id,
           topicName: liveTopic.name,
           notes: newNotes,
-          noteItems: noteItems || [],
+          noteItems: nextNoteItems || [],
           savedAt: new Date().toISOString()
         };
         localStorage.setItem(`syllabus3d_topic_notes_${liveTopic.id}`, JSON.stringify(payload));
@@ -565,7 +574,7 @@ export const TopicDetailDrawer: React.FC<TopicDetailDrawerProps> = ({
         }
       } catch (e) {}
     }
-    updateTopicNotes(liveTopic.id, newNotes, noteItems);
+    updateTopicNotes(liveTopic.id, newNotes, nextNoteItems);
   };
 
   const handleSaveTopicDetails = (e: React.FormEvent) => {

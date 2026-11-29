@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, beforeAll } from 'vitest';
 import React from 'react';
-import { render, screen } from '@testing-library/react';
-import { ProfessionalNotesEditor } from './ProfessionalNotesEditor';
+import { render, screen, fireEvent } from '@testing-library/react';
+import { ProfessionalNotesEditor, repairMalformedHighlights } from './ProfessionalNotesEditor';
 
 beforeAll(() => {
   global.ResizeObserver = class ResizeObserver {
@@ -82,5 +82,32 @@ describe('ProfessionalNotesEditor', () => {
 
     expect(container).toBeTruthy();
     expect(screen.getByText(/Article 15 ka basic idea/i)).toBeTruthy();
+  });
+
+  it('preserves single = equations inside highlights during repairMalformedHighlights', () => {
+    expect(repairMalformedHighlights('Formula: ==b:==x = y + 5====')).toBe('Formula: ==b:x = y + 5==');
+    expect(repairMalformedHighlights('Check ==g:Risk = Reward / Capital== now')).toBe('Check ==g:Risk = Reward / Capital== now');
+    expect(repairMalformedHighlights('Orphan ==== tag')).toBe('Orphan  tag');
+  });
+
+  it('does not overwrite cleared Main Notes with stale initialContent', () => {
+    const handleSave = vi.fn();
+    render(
+      <ProfessionalNotesEditor
+        topicId="topic-clear-test"
+        initialContent="Initial trading note content"
+        topicName="Trading Risk"
+        onSave={handleSave}
+      />
+    );
+
+    const editButtons = screen.getAllByRole('button', { name: /Edit/i });
+    fireEvent.click(editButtons[0]);
+
+    const textarea = screen.getByRole('textbox') as HTMLTextAreaElement;
+    expect(textarea.value).toBe('Initial trading note content');
+
+    fireEvent.change(textarea, { target: { value: '' } });
+    expect(textarea.value).toBe('');
   });
 });
