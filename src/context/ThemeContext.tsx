@@ -1,6 +1,33 @@
-import React, { createContext, useContext, useEffect, useState } from 'react';
+import React, { createContext, useContext, useEffect, useState, useRef, useCallback } from 'react';
+import {
+  saveImageToStorage,
+  getImageBlobUrl,
+  deleteImageFromStorage
+} from '../utils/imageStorage';
 
 export type Theme = 'light' | 'dark' | 'warm-cream';
+
+export interface CustomBackgroundConfig {
+  enabled: boolean;
+  sourceType: 'none' | 'upload' | 'preset' | 'url';
+  presetPath?: string;
+  imageUrl?: string;
+  fileName?: string;
+  opacity: number;
+  blur: number;
+  overlayDim: number;
+}
+
+const CUSTOM_BG_META_KEY = 'syllabus3d_custom_bg';
+const CUSTOM_BG_STORAGE_ID = 'app_custom_wallpaper';
+
+const DEFAULT_CUSTOM_BACKGROUND: CustomBackgroundConfig = {
+  enabled: false,
+  sourceType: 'none',
+  opacity: 80,
+  blur: 2,
+  overlayDim: 30
+};
 
 interface ThemeContextType {
   theme: Theme;
@@ -12,6 +39,13 @@ interface ThemeContextType {
   setEnable3D: (enable: boolean) => void;
   reducedMotion: boolean;
   setReducedMotion: (reduced: boolean) => void;
+  customBackground: CustomBackgroundConfig;
+  customBackgroundImageSrc: string | null;
+  uploadCustomBackgroundFile: (file: File) => Promise<void>;
+  selectPresetBackground: (presetPath: string) => void;
+  setCustomBackgroundUrl: (url: string) => void;
+  updateCustomBackgroundSettings: (partial: Partial<CustomBackgroundConfig>) => void;
+  clearCustomBackground: () => Promise<void>;
 }
 
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
@@ -235,6 +269,142 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     } catch {}
   };
 
+  const [customBackground, setCustomBackground] = useState<CustomBackgroundConfig>(() => {
+    if (typeof window !== 'undefined') {
+      try {
+        const raw = localStorage.getItem(CUSTOM_BG_META_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return { ...DEFAULT_CUSTOM_BACKGROUND, ...parsed };
+        }
+      } catch {}
+    }
+    return DEFAULT_CUSTOM_BACKGROUND;
+  });
+
+  const [uploadedBlobUrl, setUploadedBlobUrl] = useState<string | null>(null);
+  const activeBlobUrlRef = useRef<string | null>(null);
+
+  const persistCustomBackground = useCallback((next: CustomBackgroundConfig) => {
+    setCustomBackground(next);
+    if (typeof window !== 'undefined') {
+      try {
+        localStorage.setItem(CUSTOM_BG_META_KEY, JSON.stringify(next));
+      } catch {}
+    }
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    if (customBackground.sourceType === 'upload') {
+      getImageBlobUrl(CUSTOM_BG_STORAGE_ID).then(url => {
+        if (cancelled) {
+          if (url) URL.revokeObjectURL(url);
+          return;
+        }
+        if (activeBlobUrlRef.current && activeBlobUrlRef.current !== url) {
+          URL.revokeObjectURL(activeBlobUrlRef.current);
+        }
+        activeBlobUrlRef.current = url;
+        setUploadedBlobUrl(url);
+      });
+    }
+    return () => {
+      cancelled = true;
+    };
+  }, [customBackground.sourceType]);
+
+  useEffect(() => {
+    return () => {
+      if (activeBlobUrlRef.current) {
+        URL.revokeObjectURL(activeBlobUrlRef.current);
+        activeBlobUrlRef.current = null;
+      }
+    };
+  }, []);
+
+  const uploadCustomBackgroundFile = useCallback(async (file: File) => {
+    await saveImageToStorage(CUSTOM_BG_STORAGE_ID, file, file.name);
+    const nextUrl = URL.createObjectURL(file);
+    if (activeBlobUrlRef.current) {
+      URL.revokeObjectURL(activeBlobUrlRef.current);
+    }
+    activeBlobUrlRef.current = nextUrl;
+    setUploadedBlobUrl(nextUrl);
+
+    persistCustomBackground({
+      ...customBackground,
+      enabled: true,
+      sourceType: 'upload',
+      presetPath: undefined,
+      imageUrl: undefined,
+      fileName: file.name
+    });
+  }, [customBackground, persistCustomBackground]);
+
+  const selectPresetBackground = useCallback((presetPath: string) => {
+    persistCustomBackground({
+      ...customBackground,
+      enabled: true,
+      sourceType: 'preset',
+      presetPath,
+      imageUrl: undefined,
+      fileName: undefined
+    });
+  }, [customBackground, persistCustomBackground]);
+
+  const setCustomBackgroundUrl = useCallback((url: string) => {
+    const clean = url.trim();
+    if (!clean) return;
+    persistCustomBackground({
+      ...customBackground,
+      enabled: true,
+      sourceType: 'url',
+      imageUrl: clean,
+      presetPath: undefined,
+      fileName: undefined
+    });
+  }, [customBackground, persistCustomBackground]);
+
+  const updateCustomBackgroundSettings = useCallback((partial: Partial<CustomBackgroundConfig>) => {
+    persistCustomBackground({
+      ...customBackground,
+      ...partial
+    });
+  }, [customBackground, persistCustomBackground]);
+
+  const clearCustomBackground = useCallback(async () => {
+    if (activeBlobUrlRef.current) {
+      URL.revokeObjectURL(activeBlobUrlRef.current);
+      activeBlobUrlRef.current = null;
+    }
+    setUploadedBlobUrl(null);
+    await deleteImageFromStorage(CUSTOM_BG_STORAGE_ID);
+    persistCustomBackground({
+      ...DEFAULT_CUSTOM_BACKGROUND
+    });
+  }, [persistCustomBackground]);
+
+  const customBackgroundImageSrc = customBackground.enabled
+    ? customBackground.sourceType === 'upload'
+      ? uploadedBlobUrl
+      : customBackground.sourceType === 'preset'
+      ? customBackground.presetPath || null
+      : customBackground.sourceType === 'url'
+      ? customBackground.imageUrl || null
+      : null
+    : null;
+
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    const root = document.documentElement;
+    if (customBackgroundImageSrc) {
+      root.setAttribute('data-custom-bg', 'true');
+    } else {
+      root.removeAttribute('data-custom-bg');
+    }
+  }, [customBackgroundImageSrc]);
+
   return (
     <ThemeContext.Provider value={{
       theme,
@@ -246,6 +416,13 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       setEnable3D,
       reducedMotion,
       setReducedMotion,
+      customBackground,
+      customBackgroundImageSrc,
+      uploadCustomBackgroundFile,
+      selectPresetBackground,
+      setCustomBackgroundUrl,
+      updateCustomBackgroundSettings,
+      clearCustomBackground
     }}>
       {children}
     </ThemeContext.Provider>

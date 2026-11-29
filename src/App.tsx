@@ -183,7 +183,7 @@ export const App: React.FC = () => {
   const toastTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [focusTopicId, setFocusTopicId] = useState<string | undefined>(undefined);
 
-  const { toggleTheme } = useTheme();
+  const { toggleTheme, theme, customBackground, customBackgroundImageSrc } = useTheme();
 
   const handleOpenAddTopic = useCallback((subjectId?: string, chapterId?: string) => {
     setAddTopicTarget(subjectId ? { subjectId, chapterId } : null);
@@ -840,23 +840,51 @@ export const App: React.FC = () => {
     <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#F8FAFC] dark:bg-[#090A12] warm-cream:bg-[#FAEED9] text-slate-900 dark:text-[#F8FAFC] warm-cream:text-[#38370D] ${
       currentView === 'overview' ? 'lg:h-screen lg:overflow-hidden' : ''
     }`}>
-      {/* 🌑 Clean Obsidian Ambient Canvas (Dark Mode, GPU-Accelerated) */}
-      <div className="hidden dark:block fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#090A12]">
-        <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-b from-purple-500/[0.07] via-blue-500/[0.04] to-transparent rounded-full blur-[140px]" />
-        <div className="absolute top-1/3 -left-48 w-[500px] h-[500px] bg-cyan-500/[0.03] rounded-full blur-[160px]" />
-      </div>
+      {/* 🖼️ User Custom Website Wallpaper Layer (Optional, GPU-Accelerated) */}
+      {customBackground.enabled && customBackgroundImageSrc ? (
+        <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden">
+          <div
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat transition-all duration-300"
+            style={{
+              backgroundImage: `url("${customBackgroundImageSrc}")`,
+              opacity: Math.max(0.1, Math.min(1, customBackground.opacity / 100)),
+              filter: customBackground.blur > 0 ? `blur(${customBackground.blur}px)` : undefined,
+              transform: customBackground.blur > 0 ? 'scale(1.04)' : undefined
+            }}
+          />
+          <div
+            className="absolute inset-0 transition-colors duration-300"
+            style={{
+              backgroundColor:
+                theme === 'dark'
+                  ? `rgba(9, 10, 18, ${customBackground.overlayDim / 100})`
+                  : theme === 'warm-cream'
+                  ? `rgba(250, 238, 217, ${customBackground.overlayDim / 100})`
+                  : `rgba(248, 250, 252, ${customBackground.overlayDim / 100})`
+            }}
+          />
+        </div>
+      ) : (
+        <>
+          {/* 🌑 Clean Obsidian Ambient Canvas (Dark Mode, GPU-Accelerated) */}
+          <div className="hidden dark:block fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#090A12]">
+            <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-b from-purple-500/[0.07] via-blue-500/[0.04] to-transparent rounded-full blur-[140px]" />
+            <div className="absolute top-1/3 -left-48 w-[500px] h-[500px] bg-cyan-500/[0.03] rounded-full blur-[160px]" />
+          </div>
 
-      {/* ☀️ Pristine Atmospheric Ambient Mesh (Light Mode Only, GPU-Accelerated) */}
-      <div className="block dark:hidden warm-cream:hidden fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#F8FAFC]">
-        <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[450px] bg-gradient-to-b from-indigo-500/[0.04] via-purple-500/[0.02] to-transparent rounded-full blur-[140px]" />
-      </div>
+          {/* ☀️ Pristine Atmospheric Ambient Mesh (Light Mode Only, GPU-Accelerated) */}
+          <div className="block dark:hidden warm-cream:hidden fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#F8FAFC]">
+            <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[450px] bg-gradient-to-b from-indigo-500/[0.04] via-purple-500/[0.02] to-transparent rounded-full blur-[140px]" />
+          </div>
 
-      {/* 📜 Royal Warm Parchment Ambient Canvas (Warm Cream Mode, GPU-Accelerated) */}
-      <div className="hidden warm-cream:block fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#FAEED9]">
-        <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[450px] bg-gradient-to-b from-amber-500/[0.14] via-[#8D7A02]/[0.08] to-transparent rounded-full blur-[140px]" />
-        <div className="absolute top-1/3 -left-48 w-[500px] h-[500px] bg-amber-500/[0.08] rounded-full blur-[160px]" />
-        <div className="absolute bottom-1/4 right-0 w-[400px] h-[400px] bg-[#E1A837]/[0.06] rounded-full blur-[140px]" />
-      </div>
+          {/* 📜 Royal Warm Parchment Ambient Canvas (Warm Cream Mode, GPU-Accelerated) */}
+          <div className="hidden warm-cream:block fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#FAEED9]">
+            <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[450px] bg-gradient-to-b from-amber-500/[0.14] via-[#8D7A02]/[0.08] to-transparent rounded-full blur-[140px]" />
+            <div className="absolute top-1/3 -left-48 w-[500px] h-[500px] bg-amber-500/[0.08] rounded-full blur-[160px]" />
+            <div className="absolute bottom-1/4 right-0 w-[400px] h-[400px] bg-[#E1A837]/[0.06] rounded-full blur-[140px]" />
+          </div>
+        </>
+      )}
 
       {/* ♿ Skip to Main Content Link for Keyboard & Screen Reader Users */}
       <a href="#main-content" className="skip-link">
@@ -925,7 +953,7 @@ export const App: React.FC = () => {
       </ViewErrorBoundary>
 
       {/* Main Workspace Frame (Gemini-Style Smooth Width Transition) */}
-      <div className={`flex-1 flex flex-col min-w-0 lg:min-h-0 lg:h-full transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${
+      <div className={`relative z-10 flex-1 flex flex-col min-w-0 lg:min-h-0 lg:h-full transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${
         isSidebarCollapsed ? 'md:pl-[70px]' : 'md:pl-[260px]'
       }`}>
         <Header

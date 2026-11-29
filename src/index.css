@@ -193,6 +193,14 @@
     color: #38370D !important;
   }
 
+  /* 🖼️ Keep layout wrappers transparent when a custom website wallpaper is active */
+  html[data-custom-bg="true"] #root,
+  html[data-custom-bg="true"] .min-h-screen,
+  html[data-custom-bg="true"] main:not(.pomodoro-focus-main):not(.focus-chamber-main) {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
   /* ═══════════════════════════════════════════════════════════════
      FOCUS CHAMBER TRANSPARENCY OVERRIDES (Preserve full background)
      ═══════════════════════════════════════════════════════════════ */

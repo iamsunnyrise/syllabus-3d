@@ -105,9 +105,25 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
 
   const { user, logout, updateUserSession } = useAuth();
   const { updateSettings, showFloatingOverlay, settings } = useTimer();
-  const { theme, setTheme } = useTheme();
+  const {
+    theme,
+    setTheme,
+    customBackground,
+    customBackgroundImageSrc,
+    uploadCustomBackgroundFile,
+    selectPresetBackground,
+    setCustomBackgroundUrl,
+    updateCustomBackgroundSettings,
+    clearCustomBackground
+  } = useTheme();
   const { isInstalled } = usePWA();
   const [showPwaModal, setShowPwaModal] = useState(false);
+
+  const [bgUrlInput, setBgUrlInput] = useState(customBackground.imageUrl || '');
+  const [bgUploading, setBgUploading] = useState(false);
+  const [bgNotice, setBgNotice] = useState<string | null>(null);
+  const [bgError, setBgError] = useState<string | null>(null);
+  const bgFileInputRef = useRef<HTMLInputElement | null>(null);
 
   const [activeTab, setActiveTab] = useState<SettingsTab>('account');
   const [searchQuery, setSearchQuery] = useState('');
@@ -1169,13 +1185,47 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
         </div>
       )}
 
-      {/* TAB 6: APPEARANCE & THEME (Matching media_1790328428745.png) */}
+      {/* TAB 6: APPEARANCE & THEME */}
       {activeTab === 'appearance' && (
         <div className="space-y-4 sm:space-y-5 animate-fade-in">
+          {/* Hidden Wallpaper File Input */}
+          <input
+            ref={bgFileInputRef}
+            type="file"
+            accept="image/*"
+            className="hidden"
+            onChange={async (e) => {
+              const file = e.target.files?.[0];
+              e.target.value = '';
+              if (!file) return;
+              if (!file.type.startsWith('image/')) {
+                setBgError('Please choose a valid image file (JPG, PNG, WebP, or GIF).');
+                return;
+              }
+              if (file.size > 15 * 1024 * 1024) {
+                setBgError('Image size must be under 15MB.');
+                return;
+              }
+              setBgError(null);
+              setBgUploading(true);
+              try {
+                await uploadCustomBackgroundFile(file);
+                soundManager.playCompleteChime();
+                haptics.success();
+                setBgNotice(`Applied "${file.name}" as website background!`);
+                setTimeout(() => setBgNotice(null), 3000);
+              } catch {
+                setBgError('Could not save background image. Please try another image.');
+              } finally {
+                setBgUploading(false);
+              }
+            }}
+          />
+
           {/* Top Summary Card */}
-          <div className="p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121424] border border-slate-200/90 dark:border-white/10 shadow-xs flex items-center justify-between gap-4">
+          <div className="p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#121424] border border-slate-200/80 dark:border-white/10 shadow-sm flex items-center justify-between gap-4">
             <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
-              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-br from-amber-500 to-indigo-600 text-white flex items-center justify-center text-xl font-bold shrink-0 shadow-xs">
+              <div className="w-13 h-13 sm:w-15 sm:h-15 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 flex items-center justify-center shrink-0 shadow-sm">
                 <Palette className="w-7 h-7" />
               </div>
               <div className="min-w-0 space-y-0.5">
@@ -1184,10 +1234,11 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 truncate">
                   {theme === 'dark'
-                    ? 'Tokyo Night Dark mode active • High contrast dark glass'
+                    ? 'Tokyo Night Dark active • High contrast dark glass'
                     : theme === 'warm-cream'
-                    ? 'Warm Parchment Gold active • Scholarly ivory, golden amber & antique olive'
-                    : 'Pure Pro Alabaster light mode active • Daytime focus clarity'}
+                    ? 'Warm Parchment Gold active • Soft ivory, amber & antique olive'
+                    : 'Pure Pro Alabaster active • Daytime clarity'}
+                  {customBackground.enabled && customBackgroundImageSrc ? ' • Custom Background On' : ''}
                 </p>
               </div>
             </div>
@@ -1195,37 +1246,37 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
             <div className="flex items-center gap-2 shrink-0">
               <button
                 type="button"
-                onClick={() => {
+                onClick={(e) => {
                   soundManager.playClick();
-                  setTheme(theme === 'dark' ? 'light' : theme === 'light' ? 'warm-cream' : 'dark');
+                  setTheme(theme === 'dark' ? 'light' : theme === 'light' ? 'warm-cream' : 'dark', e);
                 }}
-                className="px-4 sm:px-5 py-2 rounded-xl bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/15 text-slate-800 dark:text-white text-xs sm:text-[13px] font-bold shadow-xs cursor-pointer active:scale-95 transition-all flex items-center gap-1.5"
+                className="px-4 sm:px-5 py-2 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 dark:bg-amber-500/15 dark:hover:bg-amber-500/25 border border-amber-500/35 text-amber-900 dark:text-amber-300 text-xs sm:text-[13px] font-bold shadow-xs cursor-pointer active:scale-95 transition-all flex items-center gap-1.5"
               >
                 {theme === 'dark' ? (
                   <Sun className="w-4 h-4 text-amber-500" />
                 ) : theme === 'warm-cream' ? (
-                  <Sparkles className="w-4 h-4 text-[#E1A837]" />
+                  <Sparkles className="w-4 h-4 text-amber-600" />
                 ) : (
-                  <Moon className="w-4 h-4 text-blue-600" />
+                  <Moon className="w-4 h-4 text-amber-600" />
                 )}
                 <span>Switch Mode</span>
               </button>
             </div>
           </div>
 
-          {/* Main Form Card */}
-          <div className="p-5 sm:p-7 md:p-8 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121424] border border-slate-200/90 dark:border-white/10 shadow-xs space-y-5 sm:space-y-6">
+          {/* Color Theme Card */}
+          <div className="p-5 sm:p-7 md:p-8 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#121424] border border-slate-200/80 dark:border-white/10 shadow-sm space-y-5 sm:space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 dark:border-white/5 pb-4">
               <div>
                 <h2 className="text-base sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight">
                   Color Theme &amp; Display Settings
                 </h2>
                 <p className="text-xs text-slate-500 dark:text-slate-400 font-normal mt-0.5">
-                  Choose your visual study environment and install the offline desktop/mobile web app.
+                  Choose your visual study environment or personalize with your own background image.
                 </p>
               </div>
 
-              <span className="px-3 py-1 rounded-xl text-xs font-bold font-sans bg-slate-100 dark:bg-white/10 border border-slate-200/80 dark:border-white/10 text-slate-800 dark:text-white capitalize shrink-0 self-start sm:self-auto">
+              <span className="px-3 py-1 rounded-xl text-xs font-bold font-sans bg-amber-500/12 border border-amber-500/30 text-amber-800 dark:text-amber-300 shrink-0 self-start sm:self-auto">
                 {theme === 'dark' ? 'Tokyo Night Dark' : theme === 'warm-cream' ? 'Warm Parchment Gold' : 'Pure Pro Alabaster'}
               </span>
             </div>
@@ -1234,21 +1285,21 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
               {/* Tokyo Night Dark */}
               <button
                 type="button"
-                onClick={() => {
+                onClick={(e) => {
                   soundManager.playClick();
-                  setTheme('dark');
+                  setTheme('dark', e);
                 }}
                 className={`p-4 sm:p-5 rounded-2xl border text-left transition-all cursor-pointer flex flex-col justify-between gap-3 ${
                   theme === 'dark'
-                    ? 'bg-[#181A28] border-blue-500 ring-2 ring-blue-500/20 shadow-md'
-                    : 'bg-slate-50 dark:bg-[#151622] border-slate-200 dark:border-white/10 opacity-70 hover:opacity-100'
+                    ? 'bg-[#181A28] border-amber-500 ring-2 ring-amber-500/25 shadow-md'
+                    : 'bg-slate-50 dark:bg-[#151622] border-slate-200 dark:border-white/10 opacity-75 hover:opacity-100'
                 }`}
               >
                 <div className="flex items-center justify-between w-full">
-                  <div className="w-10 h-10 rounded-xl bg-[#121424] border border-[#292E42] flex items-center justify-center text-[#7AA2F7] shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#121424] border border-[#292E42] flex items-center justify-center text-amber-400 shrink-0">
                     <Moon className="w-5 h-5" />
                   </div>
-                  {theme === 'dark' && <Check className="w-4 h-4 text-blue-500 stroke-[3]" />}
+                  {theme === 'dark' && <Check className="w-4 h-4 text-amber-400 stroke-[3]" />}
                 </div>
                 <div>
                   <span className="text-xs sm:text-[14px] font-extrabold text-slate-900 dark:text-white block">
@@ -1257,16 +1308,11 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
                   <span className="text-xs text-slate-500 dark:text-slate-400 block mt-0.5">
                     Deep dark glassmorphism for focused night study and reduced eye fatigue
                   </span>
-                  {/* Color Palette Swatch Preview */}
                   <div className="flex items-center gap-1.5 mt-2.5 pt-2 border-t border-slate-200/60 dark:border-white/5">
-                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shadow-2xs shrink-0" style={{ backgroundColor: '#992BFF' }} title="#992BFF - Purple" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shadow-2xs shrink-0" style={{ backgroundColor: '#4A53FA' }} title="#4A53FA - Indigo" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shadow-2xs shrink-0" style={{ backgroundColor: '#FF3B4B' }} title="#FF3B4B - Red" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shadow-2xs shrink-0" style={{ backgroundColor: '#FF6105' }} title="#FF6105 - Orange" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shadow-2xs shrink-0" style={{ backgroundColor: '#138EFF' }} title="#138EFF - Azure" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shadow-2xs shrink-0" style={{ backgroundColor: '#E950F7' }} title="#E950F7 - Magenta" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shadow-2xs shrink-0" style={{ backgroundColor: '#0BA84A' }} title="#0BA84A - Green" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shadow-2xs shrink-0" style={{ backgroundColor: '#13A3B5' }} title="#13A3B5 - Teal" />
+                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shrink-0" style={{ backgroundColor: '#121104' }} />
+                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shrink-0" style={{ backgroundColor: '#F59E0B' }} />
+                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shrink-0" style={{ backgroundColor: '#3B82F6' }} />
+                    <span className="w-3.5 h-3.5 rounded-full border border-white/20 shrink-0" style={{ backgroundColor: '#10B981' }} />
                   </div>
                 </div>
               </button>
@@ -1274,21 +1320,21 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
               {/* Pure Pro Alabaster (Light) */}
               <button
                 type="button"
-                onClick={() => {
+                onClick={(e) => {
                   soundManager.playClick();
-                  setTheme('light');
+                  setTheme('light', e);
                 }}
                 className={`p-4 sm:p-5 rounded-2xl border text-left transition-all cursor-pointer flex flex-col justify-between gap-3 ${
                   theme === 'light'
-                    ? 'bg-white border-[#4A53FA] ring-2 ring-[#4A53FA]/20 shadow-md'
-                    : 'bg-white dark:bg-[#151622] border-slate-200 dark:border-white/10 opacity-70 hover:opacity-100'
+                    ? 'bg-white border-amber-500 ring-2 ring-amber-500/25 shadow-md'
+                    : 'bg-white dark:bg-[#151622] border-slate-200 dark:border-white/10 opacity-75 hover:opacity-100'
                 }`}
               >
                 <div className="flex items-center justify-between w-full">
-                  <div className="w-10 h-10 rounded-xl bg-[#EEF0FF] border border-[#BAC2FD] flex items-center justify-center text-[#4A53FA] shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 shrink-0">
                     <Sun className="w-5 h-5" />
                   </div>
-                  {theme === 'light' && <Check className="w-4 h-4 text-[#4A53FA] stroke-[3]" />}
+                  {theme === 'light' && <Check className="w-4 h-4 text-amber-600 stroke-[3]" />}
                 </div>
                 <div>
                   <span className="text-xs sm:text-[14px] font-extrabold text-slate-900 dark:text-white block">
@@ -1297,16 +1343,11 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
                   <span className="text-xs text-slate-500 dark:text-slate-400 block mt-0.5">
                     Ultra-crisp, high-contrast alabaster workspace with daylight clarity
                   </span>
-                  {/* Color Palette Swatch Preview */}
                   <div className="flex items-center gap-1.5 mt-2.5 pt-2 border-t border-slate-200/60 dark:border-white/5">
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#992BFF' }} title="#992BFF - Purple" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#4A53FA' }} title="#4A53FA - Indigo" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#FF3B4B' }} title="#FF3B4B - Red" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#FF6105' }} title="#FF6105 - Orange" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#138EFF' }} title="#138EFF - Azure" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#E950F7' }} title="#E950F7 - Magenta" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#0BA84A' }} title="#0BA84A - Green" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#13A3B5' }} title="#13A3B5 - Teal" />
+                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shrink-0" style={{ backgroundColor: '#F8FAFC' }} />
+                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shrink-0" style={{ backgroundColor: '#F59E0B' }} />
+                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shrink-0" style={{ backgroundColor: '#0F172A' }} />
+                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shrink-0" style={{ backgroundColor: '#10B981' }} />
                   </div>
                 </div>
               </button>
@@ -1314,14 +1355,14 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
               {/* Warm Parchment Gold (Royal Amber) */}
               <button
                 type="button"
-                onClick={() => {
+                onClick={(e) => {
                   soundManager.playClick();
-                  setTheme('warm-cream');
+                  setTheme('warm-cream', e);
                 }}
                 className={`p-4 sm:p-5 rounded-2xl border text-left transition-all cursor-pointer flex flex-col justify-between gap-3 ${
                   theme === 'warm-cream'
                     ? 'bg-[#FFFDF8] border-[#E1A837] ring-2 ring-[#E1A837]/35 shadow-md'
-                    : 'bg-[#FAF4E8] dark:bg-[#1C1812] border-[#E2D1B3] dark:border-[#584820]/40 opacity-70 hover:opacity-100'
+                    : 'bg-[#FAF4E8] dark:bg-[#1C1812] border-[#E2D1B3] dark:border-[#584820]/40 opacity-75 hover:opacity-100'
                 }`}
               >
                 <div className="flex items-center justify-between w-full">
@@ -1336,30 +1377,294 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
                       Warm Parchment Gold
                     </span>
                     <span className="px-1.5 py-0.5 rounded text-[9.5px] font-mono font-bold bg-[#E1A837]/15 text-[#8D7A02] border border-[#E1A837]/30">
-                      NEW
+                      DEFAULT
                     </span>
                   </div>
                   <span className="text-xs text-slate-500 dark:text-slate-400 block mt-0.5">
-                    Ivory cream, golden amber &amp; antique olive for scholarly elegance &amp; zero eye fatigue
+                    Ivory cream, golden amber &amp; antique olive for zero eye fatigue
                   </span>
-                  {/* Color Palette Swatch Preview */}
                   <div className="flex items-center gap-1.5 mt-2.5 pt-2 border-t border-slate-200/60 dark:border-white/5">
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#FAEED9' }} title="#FAEED9 - Parchment Cream" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#E1A837' }} title="#E1A837 - Amber Gold" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#8D7A02' }} title="#8D7A02 - Antique Olive" />
-                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-2xs shrink-0" style={{ backgroundColor: '#38370D' }} title="#38370D - Deep Espresso" />
-                    <span className="text-[10px] font-mono font-bold text-[#8D7A02] dark:text-[#E1A837] ml-auto">
-                      #FAEED9
-                    </span>
+                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shrink-0" style={{ backgroundColor: '#FAEED9' }} />
+                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shrink-0" style={{ backgroundColor: '#E1A837' }} />
+                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shrink-0" style={{ backgroundColor: '#8D7A02' }} />
+                    <span className="w-3.5 h-3.5 rounded-full border border-black/15 shrink-0" style={{ backgroundColor: '#38370D' }} />
                   </div>
                 </div>
               </button>
             </div>
 
+            {/* ── CUSTOM WEBSITE BACKGROUND STUDIO ── */}
+            <div className="p-4 sm:p-5 rounded-2xl border border-amber-500/30 bg-amber-500/[0.04] dark:bg-amber-500/[0.05] space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-amber-500/20">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 flex items-center justify-center shrink-0 shadow-xs">
+                    <ImageIcon className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h3 className="text-sm sm:text-base font-black text-slate-900 dark:text-white">
+                      Custom Website Background
+                    </h3>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                      Upload any photo, pick a built-in wallpaper, or paste an image URL for your background.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2.5 self-end sm:self-auto shrink-0">
+                  {customBackground.sourceType !== 'none' && (
+                    <ToggleSwitch
+                      checked={customBackground.enabled}
+                      onChange={(val) => {
+                        soundManager.playClick();
+                        updateCustomBackgroundSettings({ enabled: val });
+                      }}
+                    />
+                  )}
+                  {customBackground.sourceType !== 'none' && (
+                    <button
+                      type="button"
+                      onClick={async () => {
+                        soundManager.playClick();
+                        await clearCustomBackground();
+                        setBgUrlInput('');
+                        setBgNotice('Reset to default theme background.');
+                        setTimeout(() => setBgNotice(null), 2200);
+                      }}
+                      className="px-3 py-1.5 rounded-xl text-xs font-bold text-rose-600 dark:text-rose-400 bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/25 flex items-center gap-1 cursor-pointer transition-colors"
+                    >
+                      <Trash2 className="w-3.5 h-3.5" />
+                      <span>Reset</span>
+                    </button>
+                  )}
+                </div>
+              </div>
+
+              {/* Live Preview + Upload & URL Bar */}
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-stretch">
+                {/* Live Wallpaper Preview */}
+                <div className="md:col-span-5 relative rounded-2xl overflow-hidden border border-slate-200/90 dark:border-white/15 min-h-[140px] bg-slate-100 dark:bg-[#171928] flex items-center justify-center">
+                  {customBackgroundImageSrc ? (
+                    <>
+                      <div
+                        className="absolute inset-0 bg-cover bg-center transition-all duration-200"
+                        style={{
+                          backgroundImage: `url("${customBackgroundImageSrc}")`,
+                          opacity: Math.max(0.1, Math.min(1, customBackground.opacity / 100)),
+                          filter: customBackground.blur > 0 ? `blur(${customBackground.blur}px)` : undefined,
+                          transform: customBackground.blur > 0 ? 'scale(1.06)' : undefined
+                        }}
+                      />
+                      <div
+                        className="absolute inset-0"
+                        style={{
+                          backgroundColor:
+                            theme === 'dark'
+                              ? `rgba(9, 10, 18, ${customBackground.overlayDim / 100})`
+                              : theme === 'warm-cream'
+                              ? `rgba(250, 238, 217, ${customBackground.overlayDim / 100})`
+                              : `rgba(248, 250, 252, ${customBackground.overlayDim / 100})`
+                        }}
+                      />
+                      <div className="relative z-10 px-3.5 py-2.5 rounded-xl bg-white/90 dark:bg-[#121424]/90 border border-slate-200/80 dark:border-white/15 shadow-md text-center">
+                        <span className="text-[11px] font-black text-slate-900 dark:text-white block">
+                          Live Preview
+                        </span>
+                        <span className="text-[10px] text-slate-500 dark:text-slate-400">
+                          {customBackground.fileName || (customBackground.sourceType === 'preset' ? 'Built-in Preset' : 'Custom Image URL')}
+                        </span>
+                      </div>
+                    </>
+                  ) : (
+                    <div className="text-center px-4 py-5 space-y-1.5">
+                      <ImageIcon className="w-7 h-7 text-amber-500 mx-auto" />
+                      <span className="text-xs font-bold text-slate-700 dark:text-slate-200 block">
+                        No Custom Background Active
+                      </span>
+                      <span className="text-[11px] text-slate-500 dark:text-slate-400 block">
+                        Upload any image or pick a preset on the right
+                      </span>
+                    </div>
+                  )}
+                </div>
+
+                {/* Upload & Image URL Controls */}
+                <div className="md:col-span-7 flex flex-col justify-between gap-3">
+                  {/* Upload Box */}
+                  <button
+                    type="button"
+                    disabled={bgUploading}
+                    onClick={() => {
+                      soundManager.playClick();
+                      bgFileInputRef.current?.click();
+                    }}
+                    className="w-full p-3.5 rounded-2xl border-2 border-dashed border-amber-500/45 hover:border-amber-500 bg-white/80 dark:bg-[#161828] hover:bg-amber-500/10 transition-all cursor-pointer flex items-center justify-center gap-3 text-left"
+                  >
+                    <div className="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
+                      <Upload className="w-4 h-4" />
+                    </div>
+                    <div className="min-w-0 flex-1">
+                      <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white block">
+                        {bgUploading ? 'Saving wallpaper...' : 'Upload Image from Device'}
+                      </span>
+                      <span className="text-[11px] text-slate-500 dark:text-slate-400 block truncate">
+                        Supports JPG, PNG, WebP, GIF (stored offline up to 15MB)
+                      </span>
+                    </div>
+                  </button>
+
+                  {/* Paste External Image URL */}
+                  <div className="flex items-center gap-2">
+                    <input
+                      type="url"
+                      value={bgUrlInput}
+                      onChange={(e) => setBgUrlInput(e.target.value)}
+                      placeholder="Or paste direct image URL (https://...)"
+                      className="flex-1 h-10 px-3.5 rounded-xl bg-white dark:bg-[#161828] border border-slate-200 dark:border-white/10 text-xs font-medium text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const clean = bgUrlInput.trim();
+                        if (!clean) {
+                          setBgError('Please enter an image URL first.');
+                          return;
+                        }
+                        setBgError(null);
+                        soundManager.playCompleteChime();
+                        setCustomBackgroundUrl(clean);
+                        setBgNotice('Custom image URL applied!');
+                        setTimeout(() => setBgNotice(null), 2500);
+                      }}
+                      className="h-10 px-4 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 text-xs font-black cursor-pointer shrink-0 active:scale-95 transition-all"
+                    >
+                      Apply URL
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              {/* Preset Wallpapers Gallery */}
+              <div className="space-y-2">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 block">
+                  Quick Wallpaper Presets
+                </span>
+                <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+                  {[
+                    { path: '/focus-desk-day.jpg', label: 'Warm Desk' },
+                    { path: '/focus-desk-night.png', label: 'Night Desk' },
+                    { path: '/fluid-glass-bg.jpg', label: 'Fluid Glass' },
+                    { path: '/app-wallpaper.jpg', label: 'Obsidian' },
+                    { path: '/dashboard-hero.jpg', label: 'Scholar Hall' }
+                  ].map(preset => {
+                    const isActive =
+                      customBackground.enabled &&
+                      customBackground.sourceType === 'preset' &&
+                      customBackground.presetPath === preset.path;
+                    return (
+                      <button
+                        key={preset.path}
+                        type="button"
+                        onClick={() => {
+                          soundManager.playClick();
+                          setBgError(null);
+                          selectPresetBackground(preset.path);
+                        }}
+                        className={`group relative rounded-xl overflow-hidden border transition-all cursor-pointer aspect-[16/10] ${
+                          isActive
+                            ? 'border-amber-500 ring-2 ring-amber-500/35 shadow-md'
+                            : 'border-slate-200/80 dark:border-white/10 hover:border-amber-400/60'
+                        }`}
+                      >
+                        <img
+                          src={preset.path}
+                          alt={preset.label}
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                        />
+                        <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent px-2 py-1 text-left">
+                          <span className="text-[10px] font-bold text-white block truncate">
+                            {preset.label}
+                          </span>
+                        </div>
+                        {isActive && (
+                          <span className="absolute top-1.5 right-1.5 w-5 h-5 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center shadow-sm">
+                            <Check className="w-3 h-3 stroke-[3]" />
+                          </span>
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* Background Appearance Sliders */}
+              {customBackground.sourceType !== 'none' && (
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-amber-500/15">
+                  <div className="p-3 rounded-xl bg-white/80 dark:bg-[#161828] border border-slate-200/80 dark:border-white/10 space-y-1.5">
+                    <div className="flex items-center justify-between text-xs font-bold">
+                      <span className="text-slate-700 dark:text-slate-300">Visibility</span>
+                      <span className="font-mono text-amber-700 dark:text-amber-300">{customBackground.opacity}%</span>
+                    </div>
+                    <input
+                      type="range"
+                      min={10}
+                      max={100}
+                      value={customBackground.opacity}
+                      onChange={(e) => updateCustomBackgroundSettings({ opacity: Number(e.target.value) })}
+                      className="w-full accent-amber-500 cursor-pointer"
+                    />
+                  </div>
+
+                  <div className="p-3 rounded-xl bg-white/80 dark:bg-[#161828] border border-slate-200/80 dark:border-white/10 space-y-1.5">
+                    <div className="flex items-center justify-between text-xs font-bold">
+                      <span className="text-slate-700 dark:text-slate-300">Soft Blur</span>
+                      <span className="font-mono text-amber-700 dark:text-amber-300">{customBackground.blur}px</span>
+                    </div>
+                    <input
+                      type="range"
+                      min={0}
+                      max={20}
+                      value={customBackground.blur}
+                      onChange={(e) => updateCustomBackgroundSettings({ blur: Number(e.target.value) })}
+                      className="w-full accent-amber-500 cursor-pointer"
+                    />
+                  </div>
+
+                  <div className="p-3 rounded-xl bg-white/80 dark:bg-[#161828] border border-slate-200/80 dark:border-white/10 space-y-1.5">
+                    <div className="flex items-center justify-between text-xs font-bold">
+                      <span className="text-slate-700 dark:text-slate-300">Readability Tint</span>
+                      <span className="font-mono text-amber-700 dark:text-amber-300">{customBackground.overlayDim}%</span>
+                    </div>
+                    <input
+                      type="range"
+                      min={0}
+                      max={80}
+                      value={customBackground.overlayDim}
+                      onChange={(e) => updateCustomBackgroundSettings({ overlayDim: Number(e.target.value) })}
+                      className="w-full accent-amber-500 cursor-pointer"
+                    />
+                  </div>
+                </div>
+              )}
+
+              {bgError && (
+                <div className="p-2.5 rounded-xl bg-rose-500/10 border border-rose-500/25 text-rose-600 dark:text-rose-400 text-xs font-bold flex items-center gap-2">
+                  <AlertCircle className="w-4 h-4 shrink-0" />
+                  <span>{bgError}</span>
+                </div>
+              )}
+
+              {bgNotice && (
+                <div className="p-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-emerald-700 dark:text-emerald-300 text-xs font-bold flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4 shrink-0" />
+                  <span>{bgNotice}</span>
+                </div>
+              )}
+            </div>
+
             {/* PWA App Install Banner */}
-            <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-blue-500/5 via-indigo-500/5 to-purple-500/5 border border-blue-500/20 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="p-4 sm:p-5 rounded-2xl bg-slate-50/80 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 border border-amber-500/25 flex items-center justify-center shrink-0">
                   <Smartphone className="w-5 h-5" />
                 </div>
                 <div>
@@ -1376,7 +1681,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
                 <button
                   type="button"
                   onClick={() => setShowPwaModal(true)}
-                  className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition-all shadow-xs cursor-pointer active:scale-95 shrink-0"
+                  className="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 text-xs font-black transition-all shadow-xs cursor-pointer active:scale-95 shrink-0"
                 >
                   Install App
                 </button>
@@ -1393,7 +1698,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
                   setThemeSaved(true);
                   setTimeout(() => setThemeSaved(false), 2500);
                 }}
-                className="w-full h-12 rounded-xl bg-[#3B82F6] hover:bg-[#2563EB] text-white text-sm font-bold shadow-md shadow-blue-500/25 transition-all cursor-pointer active:scale-[0.99] flex items-center justify-center gap-2"
+                className="w-full h-12 rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 text-sm font-black shadow-md shadow-amber-500/25 transition-all cursor-pointer active:scale-[0.99] flex items-center justify-center gap-2"
               >
                 <Save className="w-4 h-4" />
                 <span>Apply Theme Settings</span>
@@ -1401,7 +1706,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ onOpenPricing: _onOp
               {themeSaved && (
                 <div className="flex items-center gap-2 p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-500/30 text-emerald-800 dark:text-emerald-300 text-xs font-semibold animate-fade-in">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                  <span>Theme preferences successfully applied and saved!</span>
+                  <span>Theme &amp; background preferences successfully applied and saved!</span>
                 </div>
               )}
             </div>
