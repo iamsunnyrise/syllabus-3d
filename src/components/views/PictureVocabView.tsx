@@ -451,7 +451,7 @@ export const PictureVocabView: React.FC = () => {
             </button>
           </div>
         ) : (
-          <div className="space-y-4">
+          <div className="space-y-6">
             {filteredWords.map(item => {
               const accent = ACCENT_STYLES[item.accentColor];
               const isMastered = masteredIds.has(item.id);
@@ -461,127 +461,131 @@ export const PictureVocabView: React.FC = () => {
               return (
                 <div
                   key={item.id}
-                  className={`rounded-2xl overflow-hidden bg-white dark:bg-[#0E101B] warm-cream:bg-[#FFFDF8] border ${accent.border} shadow-sm hover:shadow-md transition-all`}
+                  className={`rounded-3xl overflow-hidden bg-white dark:bg-[#0E101B] warm-cream:bg-[#FFFDF8] border-2 ${accent.border} shadow-md hover:shadow-xl transition-all`}
                 >
                   {/* Word Banner Header (Matching PDF Visual Style) */}
-                  <div className={`px-4 py-3 bg-gradient-to-r ${accent.headerBg} text-white flex flex-wrap items-center justify-between gap-2`}>
-                    <div className="flex items-center gap-2.5 flex-wrap">
-                      <span className="w-7 h-7 rounded-lg bg-white text-slate-900 font-black text-xs flex items-center justify-center shadow-xs shrink-0">
+                  <div className={`px-5 sm:px-7 py-4 bg-gradient-to-r ${accent.headerBg} text-white flex flex-wrap items-center justify-between gap-3`}>
+                    <div className="flex items-center gap-3 sm:gap-3.5 flex-wrap min-w-0">
+                      <span className="min-w-10 min-h-9 px-2.5 py-1 rounded-xl bg-white text-slate-900 font-black text-sm flex items-center justify-center shadow-sm shrink-0">
                         {item.sno}
                       </span>
-                      <h4 className="text-lg sm:text-xl font-black tracking-tight">{item.word}</h4>
-                      <span className="text-xs sm:text-sm text-white/85 font-mono">{item.phonetic}</span>
+                      <h4 className="text-[clamp(1.5rem,1.2rem+1.1vw,2.25rem)] font-black tracking-tight leading-tight">
+                        {item.word}
+                      </h4>
+                      <span className="text-sm sm:text-base lg:text-lg text-white/90 font-mono">
+                        {item.phonetic}
+                      </span>
                       <button
                         type="button"
                         onClick={() => speakWord(item.word, item.id)}
-                        className={`p-1.5 rounded-lg bg-white/15 hover:bg-white/25 transition-colors cursor-pointer ${isSpeaking ? 'animate-pulse ring-2 ring-white/50' : ''}`}
+                        className={`p-2 rounded-xl bg-white/15 hover:bg-white/25 transition-colors cursor-pointer ${isSpeaking ? 'animate-pulse ring-2 ring-white/50' : ''}`}
                         title="Listen Pronunciation"
                       >
-                        <Volume2 className="w-3.5 h-3.5" />
+                        <Volume2 className="w-4 h-4 sm:w-5 sm:h-5" />
                       </button>
                     </div>
 
-                    <div className="flex items-center gap-1.5">
-                      <span className="px-2.5 py-0.5 rounded-full bg-white/15 border border-white/25 text-[11px] font-bold">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <span className="px-3 py-1 rounded-full bg-white/15 border border-white/25 text-xs sm:text-sm font-bold">
                         {item.partOfSpeech}
                       </span>
                       <button
                         type="button"
                         onClick={() => toggleStarred(item.id)}
-                        className="p-1.5 rounded-lg bg-white/15 hover:bg-white/25 transition-colors cursor-pointer"
+                        className="p-2 rounded-xl bg-white/15 hover:bg-white/25 transition-colors cursor-pointer"
                         title={isStarred ? 'Remove Star' : 'Star Word'}
                       >
-                        <Star className={`w-3.5 h-3.5 ${isStarred ? 'fill-amber-300 text-amber-300' : 'text-white/80'}`} />
+                        <Star className={`w-4 h-4 ${isStarred ? 'fill-amber-300 text-amber-300' : 'text-white/85'}`} />
                       </button>
                       <button
                         type="button"
                         onClick={() => handleCopyWord(item)}
-                        className="p-1.5 rounded-lg bg-white/15 hover:bg-white/25 transition-colors cursor-pointer"
+                        className="p-2 rounded-xl bg-white/15 hover:bg-white/25 transition-colors cursor-pointer"
                         title="Copy Word Notes"
                       >
-                        {copiedId === item.id ? <Check className="w-3.5 h-3.5 text-emerald-300" /> : <Copy className="w-3.5 h-3.5 text-white/85" />}
+                        {copiedId === item.id ? <Check className="w-4 h-4 text-emerald-300" /> : <Copy className="w-4 h-4 text-white/85" />}
                       </button>
                       <button
                         type="button"
                         onClick={() => toggleMastered(item.id)}
-                        className={`flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all cursor-pointer ${
+                        className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
                           isMastered
                             ? 'bg-emerald-400 text-slate-950 shadow-xs'
                             : 'bg-white/15 hover:bg-white/25 text-white'
                         }`}
                       >
-                        <CheckCircle2 className="w-3.5 h-3.5" />
+                        <CheckCircle2 className="w-4 h-4" />
                         <span>{isMastered ? 'Mastered' : 'Mark Done'}</span>
                       </button>
                     </div>
                   </div>
 
                   {/* Card Body: Left Picture Frame + Right Details */}
-                  <div className="p-4 sm:p-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                  <div className="p-5 sm:p-7 lg:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center">
                     {/* Picture Showcase */}
-                    <div className="md:col-span-5 relative group">
+                    <div className="md:col-span-5 relative group min-w-0">
                       <div
                         onClick={() => { soundManager.playClick(); setZoomedWord(item); }}
-                        className="rounded-xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-black/30 p-2 cursor-zoom-in relative"
+                        className="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-black/30 p-3 sm:p-4 cursor-zoom-in relative flex items-center justify-center"
                       >
                         <img
                           src={item.imageUrl}
                           alt={`${item.word} visual mnemonic`}
                           loading="lazy"
-                          className="w-full h-44 sm:h-52 object-contain rounded-lg transition-transform duration-300 group-hover:scale-[1.03]"
+                          className="block w-full h-64 sm:h-80 lg:h-[23rem] object-contain rounded-xl transition-transform duration-300 group-hover:scale-[1.03]"
                         />
-                        <span className="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-slate-900/75 text-white text-[10px] font-bold flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
-                          <Maximize2 className="w-3 h-3" />
+                        <span className="absolute bottom-3.5 right-3.5 px-2.5 py-1.5 rounded-xl bg-slate-900/80 text-white text-xs font-bold flex items-center gap-1.5 opacity-85 group-hover:opacity-100 transition-opacity">
+                          <Maximize2 className="w-3.5 h-3.5" />
                           <span>Zoom</span>
                         </span>
                       </div>
                     </div>
 
                     {/* Meaning, Trick, Synonyms, Antonyms, Example */}
-                    <div className="md:col-span-7 space-y-3">
+                    <div className="md:col-span-7 space-y-4 sm:space-y-5 min-w-0">
                       <div>
-                        <div className={`text-lg sm:text-xl font-black ${accent.hindiText}`}>
+                        <div className={`text-[clamp(1.375rem,1.1rem+0.9vw,2rem)] font-black leading-snug ${accent.hindiText}`}>
                           {item.hindiMeaning}
                         </div>
-                        <p className="text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 mt-0.5">
+                        <p className="text-sm sm:text-base lg:text-lg font-semibold text-slate-700 dark:text-slate-200 mt-1.5 leading-relaxed">
                           {item.englishMeaning}
                         </p>
                       </div>
 
                       {/* Memory Trick Callout */}
-                      <div className="p-2.5 sm:p-3 rounded-xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200/80 dark:border-amber-500/25 flex items-start gap-2">
-                        <span className="px-1.5 py-0.5 rounded bg-slate-900 dark:bg-amber-400 text-amber-300 dark:text-slate-950 text-[10px] font-black tracking-wider shrink-0 mt-0.5 flex items-center gap-1">
-                          <Lightbulb className="w-3 h-3" />
+                      <div className="p-3.5 sm:p-4 rounded-2xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200/80 dark:border-amber-500/25 flex items-start gap-3">
+                        <span className="px-2.5 py-1 rounded-lg bg-slate-900 dark:bg-amber-400 text-amber-300 dark:text-slate-950 text-xs font-black tracking-wider shrink-0 mt-0.5 flex items-center gap-1.5">
+                          <Lightbulb className="w-3.5 h-3.5" />
                           TRICK
                         </span>
-                        <p className="text-xs sm:text-sm font-semibold text-slate-800 dark:text-amber-100 leading-relaxed">
+                        <p className="text-sm sm:text-base font-semibold text-slate-800 dark:text-amber-100 leading-relaxed min-w-0">
                           {item.trick}
                         </p>
                       </div>
 
                       {/* Synonyms & Antonyms */}
-                      <div className="space-y-1.5">
-                        <div className="flex items-center gap-1.5 flex-wrap">
-                          <span className="px-2 py-0.5 rounded bg-emerald-700 text-white text-[10px] font-black uppercase tracking-wider shrink-0">
+                      <div className="space-y-2.5">
+                        <div className="flex items-center gap-2 flex-wrap">
+                          <span className="px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black uppercase tracking-wider shrink-0">
                             Synonyms
                           </span>
                           {item.synonyms.map(syn => (
                             <span
                               key={syn}
-                              className="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 text-xs font-bold"
+                              className="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 text-xs sm:text-sm font-bold"
                             >
                               {syn}
                             </span>
                           ))}
                         </div>
-                        <div className="flex items-center gap-1.5 flex-wrap">
-                          <span className="px-2 py-0.5 rounded bg-rose-700 text-white text-[10px] font-black uppercase tracking-wider shrink-0">
+                        <div className="flex items-center gap-2 flex-wrap">
+                          <span className="px-2.5 py-1 rounded-lg bg-rose-700 text-white text-xs font-black uppercase tracking-wider shrink-0">
                             Antonyms
                           </span>
                           {item.antonyms.map(ant => (
                             <span
                               key={ant}
-                              className="px-2.5 py-0.5 rounded-full bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-500/25 text-xs font-bold"
+                              className="px-3 py-1 rounded-full bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-500/25 text-xs sm:text-sm font-bold"
                             >
                               {ant}
                             </span>
@@ -590,10 +594,10 @@ export const PictureVocabView: React.FC = () => {
                       </div>
 
                       {/* Example Box */}
-                      <div className="p-2.5 sm:p-3 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-dashed border-slate-300 dark:border-white/15 flex items-start gap-2">
-                        <Quote className="w-3.5 h-3.5 text-violet-500 shrink-0 mt-0.5" />
-                        <p className="text-xs sm:text-sm italic text-slate-700 dark:text-slate-300 leading-relaxed">
-                          <span className="not-italic font-black text-[10px] uppercase tracking-wider px-1.5 py-0.5 rounded bg-violet-600 text-white mr-1.5">
+                      <div className="p-3.5 sm:p-4 rounded-2xl bg-slate-50 dark:bg-white/[0.03] border border-dashed border-slate-300 dark:border-white/15 flex items-start gap-2.5">
+                        <Quote className="w-4 h-4 text-violet-500 shrink-0 mt-1" />
+                        <p className="text-sm sm:text-base italic text-slate-700 dark:text-slate-300 leading-relaxed [text-wrap:pretty] min-w-0">
+                          <span className="not-italic font-black text-xs uppercase tracking-wider px-2 py-0.5 rounded-md bg-violet-600 text-white mr-2">
                             Example
                           </span>
                           {item.example}
@@ -610,15 +614,15 @@ export const PictureVocabView: React.FC = () => {
 
       {/* MODE 2: VISUAL FLASHCARDS */}
       {viewMode === 'flashcards' && currentFlashcard && (
-        <div className="max-w-2xl mx-auto space-y-4">
-          <div className="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
+        <div className="max-w-3xl mx-auto space-y-5">
+          <div className="flex items-center justify-between text-xs sm:text-sm font-bold text-slate-500 dark:text-slate-400">
             <span>Card {safeFlashcardIndex + 1} of {activeFlashcardList.length}</span>
             <button
               type="button"
               onClick={() => setIsFlashcardFlipped(prev => !prev)}
-              className="flex items-center gap-1 text-violet-600 dark:text-violet-400 cursor-pointer"
+              className="flex items-center gap-1.5 text-violet-600 dark:text-violet-400 cursor-pointer"
             >
-              {isFlashcardFlipped ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
+              {isFlashcardFlipped ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
               <span>{isFlashcardFlipped ? 'Hide Answer' : 'Reveal Meaning & Trick'}</span>
             </button>
           </div>
@@ -628,10 +632,10 @@ export const PictureVocabView: React.FC = () => {
               soundManager.playClick();
               setIsFlashcardFlipped(prev => !prev);
             }}
-            className="rounded-3xl bg-white dark:bg-[#0E101B] border border-violet-300/70 dark:border-violet-500/30 shadow-lg p-5 sm:p-6 cursor-pointer space-y-4 transition-all hover:border-violet-500"
+            className="rounded-3xl bg-white dark:bg-[#0E101B] border-2 border-violet-300/70 dark:border-violet-500/30 shadow-lg p-6 sm:p-8 cursor-pointer space-y-5 transition-all hover:border-violet-500"
           >
-            <div className="flex items-center justify-between">
-              <span className="px-2.5 py-1 rounded-lg bg-violet-500/15 text-violet-700 dark:text-violet-300 text-xs font-black">
+            <div className="flex items-center justify-between gap-2 flex-wrap">
+              <span className="px-3 py-1 rounded-xl bg-violet-500/15 text-violet-700 dark:text-violet-300 text-xs sm:text-sm font-black">
                 #{currentFlashcard.sno} • {currentFlashcard.partOfSpeech}
               </span>
               <button
@@ -640,42 +644,42 @@ export const PictureVocabView: React.FC = () => {
                   e.stopPropagation();
                   speakWord(currentFlashcard.word, currentFlashcard.id);
                 }}
-                className="p-2 rounded-xl bg-slate-100 dark:bg-white/10 text-slate-700 dark:text-slate-200 hover:bg-violet-500 hover:text-white transition-colors cursor-pointer"
+                className="p-2.5 rounded-xl bg-slate-100 dark:bg-white/10 text-slate-700 dark:text-slate-200 hover:bg-violet-500 hover:text-white transition-colors cursor-pointer"
               >
-                <Volume2 className="w-4 h-4" />
+                <Volume2 className="w-5 h-5" />
               </button>
             </div>
 
-            <div className="rounded-2xl overflow-hidden bg-slate-50 dark:bg-black/30 border border-slate-200 dark:border-white/10 p-3">
+            <div className="rounded-2xl overflow-hidden bg-slate-50 dark:bg-black/30 border border-slate-200 dark:border-white/10 p-4 flex items-center justify-center">
               <img
                 src={currentFlashcard.imageUrl}
                 alt={currentFlashcard.word}
-                className="w-full h-52 object-contain mx-auto"
+                className="block w-full h-64 sm:h-80 object-contain mx-auto"
               />
             </div>
 
-            <div className="text-center space-y-1">
-              <h3 className="text-2xl font-black text-slate-900 dark:text-white">{currentFlashcard.word}</h3>
-              <p className="text-xs font-mono text-slate-500 dark:text-slate-400">{currentFlashcard.phonetic}</p>
+            <div className="text-center space-y-1.5">
+              <h3 className="text-[clamp(1.75rem,1.4rem+1.2vw,2.5rem)] font-black text-slate-900 dark:text-white leading-tight">{currentFlashcard.word}</h3>
+              <p className="text-sm sm:text-base font-mono text-slate-500 dark:text-slate-400">{currentFlashcard.phonetic}</p>
             </div>
 
             {isFlashcardFlipped ? (
-              <div className="pt-3 border-t border-slate-200 dark:border-white/10 space-y-2.5 animate-fade-in text-left">
-                <div className="text-lg font-black text-violet-700 dark:text-violet-300 text-center">
+              <div className="pt-4 border-t border-slate-200 dark:border-white/10 space-y-3 animate-fade-in text-left">
+                <div className="text-xl sm:text-2xl font-black text-violet-700 dark:text-violet-300 text-center">
                   {currentFlashcard.hindiMeaning}
                 </div>
-                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 text-center">
+                <p className="text-sm sm:text-base font-medium text-slate-700 dark:text-slate-200 text-center">
                   {currentFlashcard.englishMeaning}
                 </p>
-                <div className="p-2.5 rounded-xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/25 text-xs font-semibold text-slate-800 dark:text-amber-100">
+                <div className="p-3.5 rounded-2xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/25 text-sm sm:text-base font-semibold text-slate-800 dark:text-amber-100 leading-relaxed">
                   <strong>TRICK:</strong> {currentFlashcard.trick}
                 </div>
-                <p className="text-xs italic text-slate-600 dark:text-slate-300 text-center">
+                <p className="text-sm italic text-slate-600 dark:text-slate-300 text-center [text-wrap:pretty]">
                   &ldquo;{currentFlashcard.example}&rdquo;
                 </p>
               </div>
             ) : (
-              <p className="text-center text-xs font-bold text-slate-400 pt-1">
+              <p className="text-center text-xs sm:text-sm font-bold text-slate-400 pt-1">
                 Tap card to reveal Hindi meaning, trick & synonyms
               </p>
             )}
@@ -728,7 +732,7 @@ export const PictureVocabView: React.FC = () => {
 
       {/* MODE 3: VISUAL PICTURE QUIZ */}
       {viewMode === 'quiz' && (
-        <div className="max-w-2xl mx-auto">
+        <div className="max-w-3xl mx-auto">
           {quizFinished ? (
             <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#0E101B] border border-violet-300/70 dark:border-violet-500/30 text-center space-y-4 shadow-lg">
               <div className="w-14 h-14 rounded-2xl bg-amber-500/15 text-amber-500 flex items-center justify-center mx-auto">
@@ -750,25 +754,25 @@ export const PictureVocabView: React.FC = () => {
               </button>
             </div>
           ) : currentQuiz && (
-            <div className="p-5 sm:p-6 rounded-3xl bg-white dark:bg-[#0E101B] border border-slate-200 dark:border-white/10 space-y-4 shadow-md">
-              <div className="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
+            <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#0E101B] border-2 border-slate-200 dark:border-white/10 space-y-5 shadow-md">
+              <div className="flex items-center justify-between text-xs sm:text-sm font-bold text-slate-500 dark:text-slate-400">
                 <span>Question {quizIndex + 1} of {quizQuestions.length}</span>
                 <span className="text-emerald-600 dark:text-emerald-400">Score: {quizScore}</span>
               </div>
 
-              <div className="rounded-2xl overflow-hidden bg-slate-50 dark:bg-black/30 border border-slate-200 dark:border-white/10 p-3">
+              <div className="rounded-2xl overflow-hidden bg-slate-50 dark:bg-black/30 border border-slate-200 dark:border-white/10 p-4 flex items-center justify-center">
                 <img
                   src={currentQuiz.target.imageUrl}
                   alt="Guess the vocabulary word"
-                  className="w-full h-52 object-contain mx-auto"
+                  className="block w-full h-64 sm:h-80 object-contain mx-auto"
                 />
               </div>
 
-              <div className="text-center space-y-1">
-                <p className="text-sm sm:text-base font-black text-slate-900 dark:text-white">
+              <div className="text-center space-y-1.5">
+                <p className="text-base sm:text-xl font-black text-slate-900 dark:text-white">
                   {currentQuiz.target.hindiMeaning}
                 </p>
-                <p className="text-xs text-slate-600 dark:text-slate-300">
+                <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
                   {currentQuiz.target.englishMeaning}
                 </p>
               </div>
