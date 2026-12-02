@@ -9,7 +9,11 @@ import {
   Sparkles,
   Image as ImageIcon,
   Layers,
-  HelpCircle,
+  ClipboardCheck,
+  Clock,
+  Flag,
+  Send,
+  XCircle,
   BookOpen,
   Lightbulb,
   Quote,
@@ -24,6 +28,7 @@ import {
   Check
 } from 'lucide-react';
 import { PICTURE_VOCAB_WORDS, PictureVocabWord } from '../../data/pictureVocabData';
+import { generateSetExamQuestions, ExamQuestionType } from '../../utils/pictureVocabExam';
 import { soundManager } from '../../utils/soundEffects';
 import { haptics } from '../../utils/haptics';
 import { fireCelebration } from '../../utils/confettiHelper';
@@ -99,11 +104,15 @@ export const PictureVocabView: React.FC = () => {
   const [flashcardIndex, setFlashcardIndex] = useState(0);
   const [isFlashcardFlipped, setIsFlashcardFlipped] = useState(false);
 
-  // Quiz state
+  // Real Exam Quiz state
+  const [quizSeed, setQuizSeed] = useState(0);
   const [quizIndex, setQuizIndex] = useState(0);
-  const [selectedQuizAnswer, setSelectedQuizAnswer] = useState<string | null>(null);
-  const [quizScore, setQuizScore] = useState(0);
+  const [quizAnswers, setQuizAnswers] = useState<Record<string, number>>({});
+  const [quizMarkedIds, setQuizMarkedIds] = useState<Set<string>>(() => new Set());
+  const [quizVisitedIds, setQuizVisitedIds] = useState<Set<string>>(() => new Set());
   const [quizFinished, setQuizFinished] = useState(false);
+  const [quizRemainingSec, setQuizRemainingSec] = useState(1800);
+  const [examReviewFilter, setExamReviewFilter] = useState<'all' | 'wrong' | 'skipped' | 'correct'>('all');
 
   useEffect(() => {
     try {
@@ -192,53 +201,151 @@ export const PictureVocabView: React.FC = () => {
   const safeFlashcardIndex = Math.min(flashcardIndex, Math.max(0, activeFlashcardList.length - 1));
   const currentFlashcard = activeFlashcardList[safeFlashcardIndex];
 
+  const examSourceWords = useMemo(() => {
+    if (batchRange === 'all') return PICTURE_VOCAB_WORDS;
+    const [minS, maxS] = batchRange.split('-').map(Number);
+    return PICTURE_VOCAB_WORDS.filter(w => w.sno >= minS && w.sno <= maxS);
+  }, [batchRange]);
+
   const quizQuestions = useMemo(() => {
-    const pool = batchWords.length >= 4 ? batchWords : PICTURE_VOCAB_WORDS;
-    return pool.map((target, idx) => {
-      const distractors = PICTURE_VOCAB_WORDS.filter(w => w.id !== target.id)
-        .slice((idx * 3) % Math.max(1, PICTURE_VOCAB_WORDS.length - 4), (idx * 3) % Math.max(1, PICTURE_VOCAB_WORDS.length - 4) + 3);
-      const fallbackDistractors = distractors.length === 3 ? distractors : PICTURE_VOCAB_WORDS.filter(w => w.id !== target.id).slice(0, 3);
-      const options = [target.word, ...fallbackDistractors.map(d => d.word)].sort((a, b) =>
-        ((a.charCodeAt(0) + a.length + target.sno) % 11) - ((b.charCodeAt(0) + b.length + target.sno) % 11)
-      );
-      return { target, options };
+    return generateSetExamQuestions(examSourceWords, PICTURE_VOCAB_WORDS, {
+      setId: batchRange,
+      seed: quizSeed,
+      isAllSet: batchRange === 'all'
     });
-  }, [batchWords]);
+  }, [examSourceWords, batchRange, quizSeed]);
 
-  const currentQuiz = quizQuestions[quizIndex];
+  const totalExamSeconds = Math.max(60, quizQuestions.length * 30);
+  const safeQuizIndex = Math.min(quizIndex, Math.max(0, quizQuestions.length - 1));
+  const currentQuiz = quizQuestions[safeQuizIndex];
 
-  const handleSelectQuizOption = (optionWord: string) => {
-    if (selectedQuizAnswer || !currentQuiz) return;
-    setSelectedQuizAnswer(optionWord);
-    const isCorrect = optionWord === currentQuiz.target.word;
-    if (isCorrect) {
-      soundManager.playCompleteChime();
-      haptics.success();
-      setQuizScore(prev => prev + 1);
-    } else {
-      soundManager.playClick();
-    }
-  };
-
-  const handleNextQuiz = () => {
+  const handleResetQuiz = useCallback((reshuffle = false) => {
     soundManager.playClick();
-    if (quizIndex + 1 >= quizQuestions.length) {
-      setQuizFinished(true);
-      if (quizScore >= Math.ceil(quizQuestions.length * 0.6)) {
-        fireCelebration();
-      }
-    } else {
-      setQuizIndex(prev => prev + 1);
-      setSelectedQuizAnswer(null);
+    if (reshuffle) {
+      setQuizSeed(s => s + 1);
     }
-  };
-
-  const handleResetQuiz = () => {
-    soundManager.playClick();
     setQuizIndex(0);
-    setSelectedQuizAnswer(null);
-    setQuizScore(0);
+    setQuizAnswers({});
+    setQuizMarkedIds(new Set());
+    setQuizVisitedIds(new Set());
     setQuizFinished(false);
+    setExamReviewFilter('all');
+    setQuizRemainingSec(totalExamSeconds);
+  }, [totalExamSeconds]);
+
+  // Keep timer synced when question count changes due to Set change
+  useEffect(() => {
+    setQuizRemainingSec(totalExamSeconds);
+  }, [totalExamSeconds]);
+
+  // Track visited questions in Exam Quiz for accurate CBT palette status
+  useEffect(() => {
+    if (viewMode === 'quiz' && !quizFinished && currentQuiz) {
+      setQuizVisitedIds(prev => {
+        if (prev.has(currentQuiz.id)) return prev;
+        const next = new Set(prev);
+        next.add(currentQuiz.id);
+        return next;
+      });
+    }
+  }, [viewMode, quizFinished, currentQuiz]);
+
+  const examStats = useMemo(() => {
+    let correct = 0;
+    let wrong = 0;
+    let skipped = 0;
+    const byType: Record<ExamQuestionType, { total: number; correct: number; wrong: number }> = {
+      definition: { total: 0, correct: 0, wrong: 0 },
+      synonym: { total: 0, correct: 0, wrong: 0 },
+      antonym: { total: 0, correct: 0, wrong: 0 }
+    };
+
+    for (const q of quizQuestions) {
+      byType[q.type].total += 1;
+      const chosen = quizAnswers[q.id];
+      if (chosen === undefined) {
+        skipped += 1;
+      } else if (chosen === q.correctOptionIndex) {
+        correct += 1;
+        byType[q.type].correct += 1;
+      } else {
+        wrong += 1;
+        byType[q.type].wrong += 1;
+      }
+    }
+
+    const attempted = correct + wrong;
+    const marksObtained = Number((correct * 2 - wrong * 0.5).toFixed(2));
+    const maxMarks = quizQuestions.length * 2;
+    const accuracyPct = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+
+    return { correct, wrong, skipped, attempted, marksObtained, maxMarks, accuracyPct, byType };
+  }, [quizQuestions, quizAnswers]);
+
+  const handleSubmitExam = useCallback(() => {
+    soundManager.playCompleteChime();
+    haptics.success();
+    setQuizFinished(true);
+    if (examStats.correct >= Math.ceil(quizQuestions.length * 0.6)) {
+      fireCelebration();
+    }
+  }, [examStats.correct, quizQuestions.length]);
+
+  // Live CBT countdown timer while actively taking the Exam Quiz
+  useEffect(() => {
+    if (viewMode !== 'quiz' || quizFinished || quizQuestions.length === 0) return;
+    const timer = window.setInterval(() => {
+      setQuizRemainingSec(prev => {
+        if (prev <= 1) {
+          window.clearInterval(timer);
+          setQuizFinished(true);
+          return 0;
+        }
+        return prev - 1;
+      });
+    }, 1000);
+    return () => window.clearInterval(timer);
+  }, [viewMode, quizFinished, quizQuestions.length]);
+
+  const handleSelectExamOption = (optionIdx: number) => {
+    if (quizFinished || !currentQuiz) return;
+    soundManager.playClick();
+    haptics.selection();
+    setQuizAnswers(prev => ({
+      ...prev,
+      [currentQuiz.id]: optionIdx
+    }));
+  };
+
+  const handleClearExamResponse = () => {
+    if (!currentQuiz) return;
+    soundManager.playClick();
+    setQuizAnswers(prev => {
+      const next = { ...prev };
+      delete next[currentQuiz.id];
+      return next;
+    });
+  };
+
+  const handleToggleMarkForReview = (advance: boolean) => {
+    if (!currentQuiz) return;
+    soundManager.playClick();
+    setQuizMarkedIds(prev => {
+      const next = new Set(prev);
+      if (advance) next.add(currentQuiz.id);
+      else if (next.has(currentQuiz.id)) next.delete(currentQuiz.id);
+      else next.add(currentQuiz.id);
+      return next;
+    });
+    if (advance && safeQuizIndex + 1 < quizQuestions.length) {
+      setQuizIndex(safeQuizIndex + 1);
+    }
+  };
+
+  const formatExamClock = (secs: number) => {
+    const mins = Math.floor(secs / 60);
+    const rem = secs % 60;
+    return `${String(mins).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
   };
 
   const masteredCount = masteredIds.size;
@@ -315,7 +422,7 @@ export const PictureVocabView: React.FC = () => {
               onClick={() => {
                 soundManager.playClick();
                 setViewMode('quiz');
-                handleResetQuiz();
+                handleResetQuiz(false);
               }}
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition-all ${
                 viewMode === 'quiz'
@@ -323,8 +430,8 @@ export const PictureVocabView: React.FC = () => {
                   : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5'
               }`}
             >
-              <HelpCircle className="w-3.5 h-3.5" />
-              <span>Picture Quiz</span>
+              <ClipboardCheck className="w-3.5 h-3.5" />
+              <span>Exam Quiz</span>
             </button>
           </div>
         </div>
@@ -366,12 +473,14 @@ export const PictureVocabView: React.FC = () => {
               setFlashcardIndex(0);
               setIsFlashcardFlipped(false);
               setQuizIndex(0);
-              setSelectedQuizAnswer(null);
-              setQuizScore(0);
+              setQuizAnswers({});
+              setQuizMarkedIds(new Set());
+              setQuizVisitedIds(new Set());
               setQuizFinished(false);
+              setExamReviewFilter('all');
             }}
             className={`px-2.5 py-1 rounded-lg text-xs font-bold cursor-pointer transition-all ${
-              batchRange === b.id && !searchQuery.trim()
+              batchRange === b.id && (!searchQuery.trim() || viewMode === 'quiz')
                 ? 'bg-indigo-600 text-white shadow-xs'
                 : 'bg-white dark:bg-[#0E101B] text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10 hover:border-indigo-400'
             }`}
@@ -730,94 +839,507 @@ export const PictureVocabView: React.FC = () => {
         </div>
       )}
 
-      {/* MODE 3: VISUAL PICTURE QUIZ */}
+      {/* MODE 3: REAL EXAM QUIZ (SET-WISE CBT: DEFINITIONS + SYNONYMS + ANTONYMS) */}
       {viewMode === 'quiz' && (
-        <div className="max-w-3xl mx-auto">
-          {quizFinished ? (
-            <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#0E101B] border border-violet-300/70 dark:border-violet-500/30 text-center space-y-4 shadow-lg">
-              <div className="w-14 h-14 rounded-2xl bg-amber-500/15 text-amber-500 flex items-center justify-center mx-auto">
-                <Trophy className="w-7 h-7" />
+        <div className="space-y-5">
+          {/* Exam Meta Strip */}
+          <div className="p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200 dark:border-white/10 shadow-xs flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+            <div className="space-y-1 min-w-0">
+              <div className="flex items-center gap-2 flex-wrap">
+                <span className="px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-xs font-black uppercase tracking-wider">
+                  {batchRange === 'all' ? 'Grand Mock Exam' : `Set #${batchRange} CBT Exam`}
+                </span>
+                <span className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/10 text-slate-800 dark:text-slate-200 text-xs font-bold">
+                  {quizQuestions.length} Questions ({examSourceWords.length} Words × 3 Types)
+                </span>
+                <span className="px-2.5 py-1 rounded-lg bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/25 text-xs font-bold">
+                  +2.0 / −0.5 Marking
+                </span>
               </div>
-              <h3 className="text-xl font-black text-slate-900 dark:text-white">
-                Picture Quiz Completed!
-              </h3>
-              <p className="text-sm text-slate-600 dark:text-slate-300">
-                You scored <strong className="text-violet-600 dark:text-violet-400">{quizScore} / {quizQuestions.length}</strong> ({Math.round((quizScore / quizQuestions.length) * 100)}%)
+              <p className="text-xs text-slate-600 dark:text-slate-400">
+                Real exam format covering Definitions / One-Word Substitutes ({examStats.byType.definition.total}), Synonyms ({examStats.byType.synonym.total}) & Antonyms ({examStats.byType.antonym.total}) — without picture hints.
               </p>
+            </div>
+
+            <div className="flex items-center gap-2 flex-wrap shrink-0">
+              <div
+                className={`flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs sm:text-sm font-mono font-black ${
+                  quizRemainingSec <= 120 && !quizFinished
+                    ? 'bg-rose-500/15 border-rose-500/40 text-rose-600 dark:text-rose-400 animate-pulse'
+                    : 'bg-slate-100 dark:bg-white/5 border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-100'
+                }`}
+              >
+                <Clock className="w-4 h-4" />
+                <span>{formatExamClock(quizRemainingSec)}</span>
+              </div>
+
               <button
                 type="button"
-                onClick={handleResetQuiz}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-violet-600 hover:bg-violet-500 text-white text-xs font-black cursor-pointer shadow-sm"
+                onClick={() => handleResetQuiz(true)}
+                className="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/15 text-slate-700 dark:text-slate-200 text-xs font-bold cursor-pointer transition-colors"
+                title="Generate a freshly shuffled paper for this set"
               >
-                <RotateCcw className="w-4 h-4" />
-                <span>Play Again</span>
+                <RotateCcw className="w-3.5 h-3.5" />
+                <span>New Paper</span>
               </button>
+
+              {!quizFinished && (
+                <button
+                  type="button"
+                  onClick={handleSubmitExam}
+                  className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-black cursor-pointer shadow-sm transition-colors"
+                >
+                  <Send className="w-3.5 h-3.5" />
+                  <span>Submit Exam</span>
+                </button>
+              )}
             </div>
-          ) : currentQuiz && (
-            <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#0E101B] border-2 border-slate-200 dark:border-white/10 space-y-5 shadow-md">
-              <div className="flex items-center justify-between text-xs sm:text-sm font-bold text-slate-500 dark:text-slate-400">
-                <span>Question {quizIndex + 1} of {quizQuestions.length}</span>
-                <span className="text-emerald-600 dark:text-emerald-400">Score: {quizScore}</span>
-              </div>
+          </div>
 
-              <div className="rounded-2xl overflow-hidden bg-slate-50 dark:bg-black/30 border border-slate-200 dark:border-white/10 p-4 flex items-center justify-center">
-                <img
-                  src={currentQuiz.target.imageUrl}
-                  alt="Guess the vocabulary word"
-                  className="block w-full h-64 sm:h-80 object-contain mx-auto"
-                />
-              </div>
+          {quizFinished ? (
+            <div className="space-y-6">
+              {/* Scorecard Summary */}
+              <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#0E101B] border-2 border-indigo-400/50 dark:border-indigo-500/30 shadow-lg space-y-6">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                  <div className="flex items-center gap-4">
+                    <div className="w-14 h-14 rounded-2xl bg-amber-500/15 text-amber-500 flex items-center justify-center shrink-0">
+                      <Trophy className="w-7 h-7" />
+                    </div>
+                    <div>
+                      <h3 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">
+                        Exam Result — {batchRange === 'all' ? 'Grand Mock' : `Set #${batchRange}`}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+                        Time taken: <strong>{formatExamClock(Math.max(0, totalExamSeconds - quizRemainingSec))}</strong> • SSC Marking (+2 Correct / −0.5 Wrong)
+                      </p>
+                    </div>
+                  </div>
 
-              <div className="text-center space-y-1.5">
-                <p className="text-base sm:text-xl font-black text-slate-900 dark:text-white">
-                  {currentQuiz.target.hindiMeaning}
-                </p>
-                <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
-                  {currentQuiz.target.englishMeaning}
-                </p>
-              </div>
+                  <div className="px-5 py-3 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-center shrink-0 shadow-md">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-white/80">Total Score</div>
+                    <div className="text-2xl sm:text-3xl font-black">
+                      {examStats.marksObtained} <span className="text-sm font-bold text-white/75">/ {examStats.maxMarks}</span>
+                    </div>
+                  </div>
+                </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                {currentQuiz.options.map(optionWord => {
-                  const isSelected = selectedQuizAnswer === optionWord;
-                  const isCorrect = optionWord === currentQuiz.target.word;
-                  let btnClass = 'bg-slate-50 dark:bg-white/[0.04] border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-100 hover:border-violet-500';
-                  if (selectedQuizAnswer) {
-                    if (isCorrect) {
-                      btnClass = 'bg-emerald-500/15 border-emerald-500 text-emerald-700 dark:text-emerald-300';
-                    } else if (isSelected) {
-                      btnClass = 'bg-rose-500/15 border-rose-500 text-rose-700 dark:text-rose-300';
-                    }
-                  }
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                  <div className="p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/25">
+                    <div className="text-xs font-bold text-emerald-700 dark:text-emerald-300">Correct (+2)</div>
+                    <div className="text-2xl font-black text-emerald-600 dark:text-emerald-400">{examStats.correct}</div>
+                  </div>
+                  <div className="p-3.5 rounded-2xl bg-rose-500/10 border border-rose-500/25">
+                    <div className="text-xs font-bold text-rose-700 dark:text-rose-300">Wrong (−0.5)</div>
+                    <div className="text-2xl font-black text-rose-600 dark:text-rose-400">{examStats.wrong}</div>
+                  </div>
+                  <div className="p-3.5 rounded-2xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10">
+                    <div className="text-xs font-bold text-slate-600 dark:text-slate-300">Unattempted</div>
+                    <div className="text-2xl font-black text-slate-800 dark:text-white">{examStats.skipped}</div>
+                  </div>
+                  <div className="p-3.5 rounded-2xl bg-indigo-500/10 border border-indigo-500/25">
+                    <div className="text-xs font-bold text-indigo-700 dark:text-indigo-300">Accuracy</div>
+                    <div className="text-2xl font-black text-indigo-600 dark:text-indigo-400">{examStats.accuracyPct}%</div>
+                  </div>
+                </div>
 
-                  return (
-                    <button
-                      key={optionWord}
-                      type="button"
-                      disabled={Boolean(selectedQuizAnswer)}
-                      onClick={() => handleSelectQuizOption(optionWord)}
-                      className={`p-3 rounded-xl border text-sm font-black transition-all cursor-pointer ${btnClass}`}
-                    >
-                      {optionWord}
-                    </button>
-                  );
-                })}
-              </div>
+                {/* Section-wise Breakdown */}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  {([
+                    { key: 'definition', label: 'Definitions & One-Word', color: 'text-indigo-600 dark:text-indigo-400' },
+                    { key: 'synonym', label: 'Synonyms', color: 'text-emerald-600 dark:text-emerald-400' },
+                    { key: 'antonym', label: 'Antonyms', color: 'text-rose-600 dark:text-rose-400' }
+                  ] as const).map(sec => {
+                    const stat = examStats.byType[sec.key];
+                    const pct = stat.total > 0 ? Math.round((stat.correct / stat.total) * 100) : 0;
+                    return (
+                      <div key={sec.key} className="p-3.5 rounded-2xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 flex items-center justify-between gap-2">
+                        <div>
+                          <div className="text-xs font-bold text-slate-500 dark:text-slate-400">{sec.label}</div>
+                          <div className={`text-lg font-black ${sec.color}`}>{stat.correct} / {stat.total}</div>
+                        </div>
+                        <span className="px-2.5 py-1 rounded-lg bg-white dark:bg-white/10 text-xs font-black text-slate-700 dark:text-slate-200">
+                          {pct}%
+                        </span>
+                      </div>
+                    );
+                  })}
+                </div>
 
-              {selectedQuizAnswer && (
-                <div className="p-3 rounded-xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/25 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                  <p className="text-xs font-semibold text-slate-800 dark:text-amber-100">
-                    <strong>Trick:</strong> {currentQuiz.target.trick}
-                  </p>
+                <div className="flex items-center gap-3 flex-wrap pt-1">
                   <button
                     type="button"
-                    onClick={handleNextQuiz}
-                    className="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-500 text-white text-xs font-black cursor-pointer shrink-0"
+                    onClick={() => handleResetQuiz(false)}
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-black cursor-pointer shadow-sm"
                   >
-                    {quizIndex + 1 >= quizQuestions.length ? 'Finish Quiz' : 'Next Word →'}
+                    <RotateCcw className="w-4 h-4" />
+                    <span>Retake Same Paper</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleResetQuiz(true)}
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-violet-600 hover:bg-violet-500 text-white text-xs sm:text-sm font-black cursor-pointer shadow-sm"
+                  >
+                    <Sparkles className="w-4 h-4" />
+                    <span>Reshuffle Fresh Paper</span>
                   </button>
                 </div>
-              )}
+              </div>
+
+              {/* Solution Review Filter */}
+              <div className="flex items-center justify-between flex-wrap gap-2">
+                <h4 className="text-base sm:text-lg font-black text-slate-900 dark:text-white">
+                  Detailed Solution Review
+                </h4>
+                <div className="flex items-center gap-1.5 flex-wrap">
+                  {[
+                    { id: 'all', label: `All (${quizQuestions.length})` },
+                    { id: 'wrong', label: `Wrong (${examStats.wrong})` },
+                    { id: 'skipped', label: `Skipped (${examStats.skipped})` },
+                    { id: 'correct', label: `Correct (${examStats.correct})` }
+                  ].map(tab => (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      onClick={() => {
+                        soundManager.playClick();
+                        setExamReviewFilter(tab.id as any);
+                      }}
+                      className={`px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition-all ${
+                        examReviewFilter === tab.id
+                          ? 'bg-indigo-600 text-white shadow-xs'
+                          : 'bg-white dark:bg-[#0E101B] text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10'
+                      }`}
+                    >
+                      {tab.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* Solution Review Cards */}
+              <div className="space-y-4">
+                {quizQuestions
+                  .filter(q => {
+                    const chosen = quizAnswers[q.id];
+                    if (examReviewFilter === 'wrong') return chosen !== undefined && chosen !== q.correctOptionIndex;
+                    if (examReviewFilter === 'skipped') return chosen === undefined;
+                    if (examReviewFilter === 'correct') return chosen === q.correctOptionIndex;
+                    return true;
+                  })
+                  .map(q => {
+                    const chosen = quizAnswers[q.id];
+                    const isCorrect = chosen === q.correctOptionIndex;
+                    const isSkipped = chosen === undefined;
+                    const typeLabel = q.type === 'definition' ? 'Definition / One-Word' : q.type === 'synonym' ? 'Synonym' : 'Antonym';
+
+                    return (
+                      <div
+                        key={q.id}
+                        className={`p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#0E101B] border space-y-3 ${
+                          isSkipped
+                            ? 'border-slate-200 dark:border-white/10'
+                            : isCorrect
+                            ? 'border-emerald-400/60 dark:border-emerald-500/35'
+                            : 'border-rose-400/60 dark:border-rose-500/35'
+                        }`}
+                      >
+                        <div className="flex items-center justify-between gap-2 flex-wrap">
+                          <div className="flex items-center gap-2 flex-wrap">
+                            <span className="px-2.5 py-1 rounded-lg bg-slate-900 dark:bg-white/10 text-white text-xs font-black">
+                              Q.{q.qNo}
+                            </span>
+                            <span className="px-2.5 py-1 rounded-lg bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 text-xs font-bold">
+                              {typeLabel}
+                            </span>
+                            <span className="text-xs font-mono text-slate-500 dark:text-slate-400">
+                              Word #{q.sourceWord.sno}
+                            </span>
+                          </div>
+                          <div className="flex items-center gap-2">
+                            {isSkipped ? (
+                              <span className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/10 text-slate-600 dark:text-slate-300 text-xs font-bold">
+                                Skipped (0)
+                              </span>
+                            ) : isCorrect ? (
+                              <span className="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 text-xs font-black">
+                                <CheckCircle2 className="w-3.5 h-3.5" />
+                                Correct (+2)
+                              </span>
+                            ) : (
+                              <span className="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-rose-500/15 text-rose-700 dark:text-rose-300 text-xs font-black">
+                                <XCircle className="w-3.5 h-3.5" />
+                                Incorrect (−0.5)
+                              </span>
+                            )}
+                            <button
+                              type="button"
+                              onClick={() => setZoomedWord(q.sourceWord)}
+                              className="px-2.5 py-1 rounded-lg bg-violet-500/10 hover:bg-violet-500/20 text-violet-700 dark:text-violet-300 text-xs font-bold cursor-pointer flex items-center gap-1"
+                            >
+                              <ImageIcon className="w-3.5 h-3.5" />
+                              <span>View Card</span>
+                            </button>
+                          </div>
+                        </div>
+
+                        <div>
+                          <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">{q.directive}</p>
+                          <p className="text-base sm:text-lg font-black text-slate-900 dark:text-white mt-0.5">{q.promptMain}</p>
+                        </div>
+
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                          {q.options.map((opt, idx) => {
+                            const letter = String.fromCharCode(65 + idx);
+                            const optIsCorrect = idx === q.correctOptionIndex;
+                            const optIsChosen = idx === chosen;
+                            let optStyle = 'bg-slate-50 dark:bg-white/[0.03] border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300';
+                            if (optIsCorrect) {
+                              optStyle = 'bg-emerald-500/15 border-emerald-500 text-emerald-800 dark:text-emerald-200 font-bold';
+                            } else if (optIsChosen) {
+                              optStyle = 'bg-rose-500/15 border-rose-500 text-rose-800 dark:text-rose-200 font-bold';
+                            }
+                            return (
+                              <div key={opt} className={`px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm flex items-start gap-2 ${optStyle}`}>
+                                <span className="font-black shrink-0">{letter}.</span>
+                                <span className="min-w-0">{opt}</span>
+                              </div>
+                            );
+                          })}
+                        </div>
+
+                        <div className="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200/80 dark:border-amber-500/25 space-y-1 text-xs sm:text-sm text-slate-800 dark:text-amber-100">
+                          <p><strong>Meaning:</strong> {q.explanation}</p>
+                          <p><strong>Trick:</strong> {q.sourceWord.trick}</p>
+                          <p className="italic text-slate-600 dark:text-amber-200/80"><strong>Example:</strong> &ldquo;{q.sourceWord.example}&rdquo;</p>
+                        </div>
+                      </div>
+                    );
+                  })}
+              </div>
+            </div>
+          ) : currentQuiz && (
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+              {/* Left Column: Active Real-Exam Question */}
+              <div className="lg:col-span-8 p-5 sm:p-7 rounded-3xl bg-white dark:bg-[#0E101B] border-2 border-slate-200 dark:border-white/10 shadow-md space-y-5 min-w-0">
+                <div className="flex items-center justify-between gap-2 flex-wrap pb-3 border-b border-slate-200 dark:border-white/10">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="px-3 py-1 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-xs sm:text-sm font-black">
+                      Question {currentQuiz.qNo} / {quizQuestions.length}
+                    </span>
+                    <span
+                      className={`px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider border ${
+                        currentQuiz.type === 'definition'
+                          ? 'bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border-indigo-500/25'
+                          : currentQuiz.type === 'synonym'
+                          ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/25'
+                          : 'bg-rose-500/10 text-rose-700 dark:text-rose-300 border-rose-500/25'
+                      }`}
+                    >
+                      {currentQuiz.type === 'definition' ? 'Definition / One-Word' : currentQuiz.type}
+                    </span>
+                    <span className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/10 text-slate-600 dark:text-slate-300 text-xs font-bold">
+                      {currentQuiz.promptSub}
+                    </span>
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() => handleToggleMarkForReview(false)}
+                    className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer transition-all ${
+                      quizMarkedIds.has(currentQuiz.id)
+                        ? 'bg-purple-600 text-white border-purple-600'
+                        : 'bg-slate-50 dark:bg-white/5 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-purple-400'
+                    }`}
+                  >
+                    <Flag className="w-3.5 h-3.5" />
+                    <span>{quizMarkedIds.has(currentQuiz.id) ? 'Marked' : 'Mark Review'}</span>
+                  </button>
+                </div>
+
+                <div className="space-y-2.5">
+                  <p className="text-xs sm:text-sm font-semibold text-slate-500 dark:text-slate-400">
+                    {currentQuiz.directive}
+                  </p>
+                  <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
+                    <h4 className="text-[clamp(1.25rem,1rem+0.9vw,1.875rem)] font-black text-slate-900 dark:text-white leading-snug">
+                      {currentQuiz.promptMain}
+                    </h4>
+                  </div>
+                </div>
+
+                {/* 4 Exam Options */}
+                <div className="space-y-2.5" role="radiogroup" aria-label={`Options for question ${currentQuiz.qNo}`}>
+                  {currentQuiz.options.map((optText, idx) => {
+                    const letter = String.fromCharCode(65 + idx);
+                    const isSelected = quizAnswers[currentQuiz.id] === idx;
+                    return (
+                      <button
+                        key={optText}
+                        type="button"
+                        role="radio"
+                        aria-checked={isSelected}
+                        onClick={() => handleSelectExamOption(idx)}
+                        className={`w-full min-h-[3.25rem] px-4 py-3 rounded-2xl border-2 text-left flex items-center gap-3.5 transition-all cursor-pointer ${
+                          isSelected
+                            ? 'bg-indigo-600/10 border-indigo-600 text-indigo-950 dark:text-white shadow-xs'
+                            : 'bg-white dark:bg-white/[0.02] border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-100 hover:border-indigo-400 hover:bg-slate-50 dark:hover:bg-white/[0.05]'
+                        }`}
+                      >
+                        <span
+                          className={`min-w-8 min-h-8 px-2 py-1 rounded-lg font-black text-xs sm:text-sm flex items-center justify-center shrink-0 ${
+                            isSelected
+                              ? 'bg-indigo-600 text-white'
+                              : 'bg-slate-100 dark:bg-white/10 text-slate-700 dark:text-slate-300'
+                          }`}
+                        >
+                          {letter}
+                        </span>
+                        <span className="text-sm sm:text-base font-bold leading-snug min-w-0">
+                          {optText}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+
+                {/* CBT Navigation Footer */}
+                <div className="pt-3 border-t border-slate-200 dark:border-white/10 flex flex-wrap items-center justify-between gap-2.5">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <button
+                      type="button"
+                      disabled={safeQuizIndex <= 0}
+                      onClick={() => {
+                        soundManager.playClick();
+                        setQuizIndex(i => Math.max(0, i - 1));
+                      }}
+                      className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-white/10 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-bold disabled:opacity-40 cursor-pointer"
+                    >
+                      <ArrowLeft className="w-4 h-4" />
+                      <span>Previous</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      disabled={quizAnswers[currentQuiz.id] === undefined}
+                      onClick={handleClearExamResponse}
+                      className="px-3.5 py-2 rounded-xl border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300 text-xs sm:text-sm font-bold disabled:opacity-40 cursor-pointer hover:bg-slate-50 dark:hover:bg-white/5"
+                    >
+                      Clear Response
+                    </button>
+                  </div>
+
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <button
+                      type="button"
+                      onClick={() => handleToggleMarkForReview(true)}
+                      className="px-3.5 py-2 rounded-xl bg-purple-600/15 hover:bg-purple-600/25 text-purple-700 dark:text-purple-300 border border-purple-500/30 text-xs sm:text-sm font-bold cursor-pointer"
+                    >
+                      Mark & Next
+                    </button>
+
+                    {safeQuizIndex + 1 >= quizQuestions.length ? (
+                      <button
+                        type="button"
+                        onClick={handleSubmitExam}
+                        className="flex items-center gap-1.5 px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-black cursor-pointer shadow-sm"
+                      >
+                        <Send className="w-4 h-4" />
+                        <span>Finish & Submit</span>
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          soundManager.playClick();
+                          setQuizIndex(i => Math.min(quizQuestions.length - 1, i + 1));
+                        }}
+                        className="flex items-center gap-1.5 px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-black cursor-pointer shadow-sm"
+                      >
+                        <span>Save & Next</span>
+                        <ArrowRight className="w-4 h-4" />
+                      </button>
+                    )}
+                  </div>
+                </div>
+              </div>
+
+              {/* Right Column: Real CBT Question Palette */}
+              <div className="lg:col-span-4 p-4 sm:p-5 rounded-3xl bg-white dark:bg-[#0E101B] border border-slate-200 dark:border-white/10 shadow-sm space-y-4">
+                <div className="flex items-center justify-between">
+                  <h4 className="text-sm font-black text-slate-900 dark:text-white">Question Palette</h4>
+                  <span className="text-xs font-bold text-emerald-600 dark:text-emerald-400">
+                    {examStats.attempted}/{quizQuestions.length} Answered
+                  </span>
+                </div>
+
+                {/* Legend Counts */}
+                <div className="grid grid-cols-2 gap-2 text-[11px] font-bold text-slate-600 dark:text-slate-300">
+                  <div className="flex items-center gap-1.5">
+                    <span className="w-3 h-3 rounded bg-emerald-500 shrink-0" />
+                    <span>Answered ({examStats.attempted})</span>
+                  </div>
+                  <div className="flex items-center gap-1.5">
+                    <span className="w-3 h-3 rounded bg-purple-600 shrink-0" />
+                    <span>Marked ({quizMarkedIds.size})</span>
+                  </div>
+                  <div className="flex items-center gap-1.5">
+                    <span className="w-3 h-3 rounded bg-rose-500/80 shrink-0" />
+                    <span>Skipped ({Math.max(0, quizVisitedIds.size - quizQuestions.filter(q => quizVisitedIds.has(q.id) && quizAnswers[q.id] !== undefined).length)})</span>
+                  </div>
+                  <div className="flex items-center gap-1.5">
+                    <span className="w-3 h-3 rounded bg-slate-200 dark:bg-white/15 shrink-0" />
+                    <span>Not Visited ({Math.max(0, quizQuestions.length - quizVisitedIds.size)})</span>
+                  </div>
+                </div>
+
+                {/* Number Grid */}
+                <div className="grid grid-cols-5 sm:grid-cols-6 gap-2 max-h-80 overflow-y-auto p-0.5">
+                  {quizQuestions.map((q, idx) => {
+                    const isCurrent = idx === safeQuizIndex;
+                    const isAnswered = quizAnswers[q.id] !== undefined;
+                    const isMarked = quizMarkedIds.has(q.id);
+                    const isVisited = quizVisitedIds.has(q.id);
+
+                    let cellClass = 'bg-slate-100 dark:bg-white/10 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10';
+                    if (isMarked) {
+                      cellClass = 'bg-purple-600 text-white border-purple-600';
+                    } else if (isAnswered) {
+                      cellClass = 'bg-emerald-500 text-slate-950 border-emerald-500 font-black';
+                    } else if (isVisited) {
+                      cellClass = 'bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/35';
+                    }
+
+                    return (
+                      <button
+                        key={q.id}
+                        type="button"
+                        aria-current={isCurrent ? 'step' : undefined}
+                        onClick={() => {
+                          soundManager.playClick();
+                          setQuizIndex(idx);
+                        }}
+                        className={`relative min-h-9 px-1.5 py-1 rounded-lg border text-xs font-bold cursor-pointer transition-all ${cellClass} ${
+                          isCurrent ? 'ring-2 ring-indigo-500 ring-offset-1 dark:ring-offset-[#0E101B]' : ''
+                        }`}
+                      >
+                        {q.qNo}
+                        {isMarked && isAnswered && (
+                          <span className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-emerald-400 border border-white dark:border-slate-950" />
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={handleSubmitExam}
+                  className="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-black cursor-pointer shadow-sm transition-colors flex items-center justify-center gap-2"
+                >
+                  <Send className="w-4 h-4" />
+                  <span>Submit Exam ({examStats.attempted}/{quizQuestions.length})</span>
+                </button>
+              </div>
             </div>
           )}
         </div>
