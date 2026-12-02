@@ -71,6 +71,7 @@ export const PictureVocabView: React.FC = () => {
   const [viewMode, setViewMode] = useState<'cards' | 'flashcards' | 'quiz'>('cards');
   const [searchQuery, setSearchQuery] = useState('');
   const [filterMode, setFilterMode] = useState<'all' | 'unmastered' | 'mastered' | 'starred'>('all');
+  const [batchRange, setBatchRange] = useState<'all' | '1-20' | '21-40' | '41-60' | '61-80' | '81-100'>('1-20');
 
   const [masteredIds, setMasteredIds] = useState<Set<string>>(() => {
     try {
@@ -163,9 +164,15 @@ export const PictureVocabView: React.FC = () => {
     setTimeout(() => setCopiedId(null), 1800);
   };
 
+  const batchWords = useMemo(() => {
+    if (batchRange === 'all' || searchQuery.trim()) return PICTURE_VOCAB_WORDS;
+    const [minS, maxS] = batchRange.split('-').map(Number);
+    return PICTURE_VOCAB_WORDS.filter(w => w.sno >= minS && w.sno <= maxS);
+  }, [batchRange, searchQuery]);
+
   const filteredWords = useMemo(() => {
     const q = searchQuery.toLowerCase().trim();
-    return PICTURE_VOCAB_WORDS.filter(item => {
+    return batchWords.filter(item => {
       if (filterMode === 'mastered' && !masteredIds.has(item.id)) return false;
       if (filterMode === 'unmastered' && masteredIds.has(item.id)) return false;
       if (filterMode === 'starred' && !starredIds.has(item.id)) return false;
@@ -179,21 +186,24 @@ export const PictureVocabView: React.FC = () => {
         item.antonyms.some(a => a.toLowerCase().includes(q))
       );
     });
-  }, [searchQuery, filterMode, masteredIds, starredIds]);
+  }, [batchWords, searchQuery, filterMode, masteredIds, starredIds]);
 
-  const activeFlashcardList = filteredWords.length > 0 ? filteredWords : PICTURE_VOCAB_WORDS;
+  const activeFlashcardList = filteredWords.length > 0 ? filteredWords : batchWords;
   const safeFlashcardIndex = Math.min(flashcardIndex, Math.max(0, activeFlashcardList.length - 1));
   const currentFlashcard = activeFlashcardList[safeFlashcardIndex];
 
   const quizQuestions = useMemo(() => {
-    return PICTURE_VOCAB_WORDS.map(target => {
-      const distractors = PICTURE_VOCAB_WORDS.filter(w => w.id !== target.id).slice(0, 3);
-      const options = [target.word, ...distractors.map(d => d.word)].sort((a, b) =>
-        ((a.charCodeAt(0) + target.sno) % 7) - ((b.charCodeAt(0) + target.sno) % 7)
+    const pool = batchWords.length >= 4 ? batchWords : PICTURE_VOCAB_WORDS;
+    return pool.map((target, idx) => {
+      const distractors = PICTURE_VOCAB_WORDS.filter(w => w.id !== target.id)
+        .slice((idx * 3) % Math.max(1, PICTURE_VOCAB_WORDS.length - 4), (idx * 3) % Math.max(1, PICTURE_VOCAB_WORDS.length - 4) + 3);
+      const fallbackDistractors = distractors.length === 3 ? distractors : PICTURE_VOCAB_WORDS.filter(w => w.id !== target.id).slice(0, 3);
+      const options = [target.word, ...fallbackDistractors.map(d => d.word)].sort((a, b) =>
+        ((a.charCodeAt(0) + a.length + target.sno) % 11) - ((b.charCodeAt(0) + b.length + target.sno) % 11)
       );
       return { target, options };
     });
-  }, []);
+  }, [batchWords]);
 
   const currentQuiz = quizQuestions[quizIndex];
 
@@ -329,6 +339,43 @@ export const PictureVocabView: React.FC = () => {
             />
           </div>
         </div>
+      </div>
+
+      {/* Batch Range Pills (Applies to Cards, Flashcards & Quiz) */}
+      <div className="flex items-center gap-1.5 flex-wrap">
+        <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mr-1">
+          Set:
+        </span>
+        {[
+          { id: '1-20', label: '#1–20' },
+          { id: '21-40', label: '#21–40' },
+          { id: '41-60', label: '#41–60' },
+          { id: '61-80', label: '#61–80' },
+          { id: '81-100', label: '#81–100' },
+          { id: 'all', label: `All (${totalCount})` }
+        ].map(b => (
+          <button
+            key={b.id}
+            type="button"
+            onClick={() => {
+              soundManager.playClick();
+              setBatchRange(b.id as any);
+              setFlashcardIndex(0);
+              setIsFlashcardFlipped(false);
+              setQuizIndex(0);
+              setSelectedQuizAnswer(null);
+              setQuizScore(0);
+              setQuizFinished(false);
+            }}
+            className={`px-2.5 py-1 rounded-lg text-xs font-bold cursor-pointer transition-all ${
+              batchRange === b.id && !searchQuery.trim()
+                ? 'bg-indigo-600 text-white shadow-xs'
+                : 'bg-white dark:bg-[#0E101B] text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10 hover:border-indigo-400'
+            }`}
+          >
+            {b.label}
+          </button>
+        ))}
       </div>
 
       {/* Search & Filter Row (Visible in Cards & Flashcards modes) */}
