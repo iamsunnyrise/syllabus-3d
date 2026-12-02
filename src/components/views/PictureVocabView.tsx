@@ -113,6 +113,7 @@ export const PictureVocabView: React.FC = () => {
   const [quizFinished, setQuizFinished] = useState(false);
   const [quizRemainingSec, setQuizRemainingSec] = useState(1800);
   const [examReviewFilter, setExamReviewFilter] = useState<'all' | 'wrong' | 'skipped' | 'correct'>('all');
+  const [showExamPalette, setShowExamPalette] = useState(true);
 
   useEffect(() => {
     try {
@@ -1118,9 +1119,15 @@ export const PictureVocabView: React.FC = () => {
               </div>
             </div>
           ) : currentQuiz && (
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+            <div
+              className={
+                showExamPalette
+                  ? 'grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_17.5rem] xl:grid-cols-[minmax(0,1fr)_18.5rem] gap-5 items-start'
+                  : 'grid grid-cols-1 gap-5 items-start'
+              }
+            >
               {/* Left Column: Active Real-Exam Question */}
-              <div className="lg:col-span-8 p-5 sm:p-7 rounded-3xl bg-white dark:bg-[#0E101B] border-2 border-slate-200 dark:border-white/10 shadow-md space-y-5 min-w-0">
+              <div className="w-full p-6 sm:p-8 lg:p-9 rounded-3xl bg-white dark:bg-[#0E101B] border-2 border-slate-200 dark:border-white/10 shadow-md space-y-6 min-w-0">
                 <div className="flex items-center justify-between gap-2 flex-wrap pb-3 border-b border-slate-200 dark:border-white/10">
                   <div className="flex items-center gap-2 flex-wrap">
                     <span className="px-3 py-1 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-xs sm:text-sm font-black">
@@ -1142,18 +1149,33 @@ export const PictureVocabView: React.FC = () => {
                     </span>
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => handleToggleMarkForReview(false)}
-                    className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer transition-all ${
-                      quizMarkedIds.has(currentQuiz.id)
-                        ? 'bg-purple-600 text-white border-purple-600'
-                        : 'bg-slate-50 dark:bg-white/5 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-purple-400'
-                    }`}
-                  >
-                    <Flag className="w-3.5 h-3.5" />
-                    <span>{quizMarkedIds.has(currentQuiz.id) ? 'Marked' : 'Mark Review'}</span>
-                  </button>
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        soundManager.playClick();
+                        setShowExamPalette(p => !p);
+                      }}
+                      className="hidden lg:flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border bg-slate-50 dark:bg-white/5 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-indigo-400 cursor-pointer transition-all"
+                      title={showExamPalette ? 'Hide Question Palette for full width' : 'Show Question Palette'}
+                    >
+                      {showExamPalette ? <Maximize2 className="w-3.5 h-3.5" /> : <ClipboardCheck className="w-3.5 h-3.5" />}
+                      <span>{showExamPalette ? 'Full Width' : 'Show Palette'}</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => handleToggleMarkForReview(false)}
+                      className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer transition-all ${
+                        quizMarkedIds.has(currentQuiz.id)
+                          ? 'bg-purple-600 text-white border-purple-600'
+                          : 'bg-slate-50 dark:bg-white/5 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-purple-400'
+                      }`}
+                    >
+                      <Flag className="w-3.5 h-3.5" />
+                      <span>{quizMarkedIds.has(currentQuiz.id) ? 'Marked' : 'Mark Review'}</span>
+                    </button>
+                  </div>
                 </div>
 
                 <div className="space-y-2.5">
@@ -1263,8 +1285,9 @@ export const PictureVocabView: React.FC = () => {
                 </div>
               </div>
 
-              {/* Right Column: Real CBT Question Palette */}
-              <div className="lg:col-span-4 p-4 sm:p-5 rounded-3xl bg-white dark:bg-[#0E101B] border border-slate-200 dark:border-white/10 shadow-sm space-y-4">
+              {/* Right Column: Compact Real CBT Question Palette */}
+              {showExamPalette && (
+                <div className="w-full p-4 rounded-3xl bg-white dark:bg-[#0E101B] border border-slate-200 dark:border-white/10 shadow-sm space-y-3.5">
                 <div className="flex items-center justify-between">
                   <h4 className="text-sm font-black text-slate-900 dark:text-white">Question Palette</h4>
                   <span className="text-xs font-bold text-emerald-600 dark:text-emerald-400">
@@ -1340,6 +1363,7 @@ export const PictureVocabView: React.FC = () => {
                   <span>Submit Exam ({examStats.attempted}/{quizQuestions.length})</span>
                 </button>
               </div>
+              )}
             </div>
           )}
         </div>
