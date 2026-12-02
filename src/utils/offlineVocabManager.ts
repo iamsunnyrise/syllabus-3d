@@ -27,7 +27,7 @@ export interface VocabOfflineStatus {
 
 export const VOCAB_MODULE_STATS = {
   coreWords: 1700,
-  pictureVocab: 600,
+  pictureVocab: 700,
   rootWords: 30,
   owsTerms: 1400,
   idioms: 800,

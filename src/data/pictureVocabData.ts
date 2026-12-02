@@ -1,6 +1,6 @@
 // ============================================================================
 // PICTURE VOCABULARY DATA (VISUAL MNEMONIC DICTIONARY)
-// Extracted from E:\picture vocabulary\picture vocab.pdf (Words 1–600)
+// Extracted from E:\picture vocabulary\picture vocab.pdf (Words 1–700)
 // ============================================================================
 
 export interface PictureVocabWord {
@@ -13746,6 +13746,2298 @@ export const PICTURE_VOCAB_WORDS: PictureVocabWord[] = [
     ],
     "example": "Young trainees are malleable and quickly adapt to bank culture.",
     "imageUrl": "/picture-vocab/600-malleable.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-601-maudlin",
+    "sno": 601,
+    "word": "Maudlin",
+    "phonetic": "/ MAWD-lin /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अति भावुक / रोना-धोना",
+    "englishMeaning": "Excessively sentimental, often tearfully",
+    "trick": "'Maa'+'Dlin' — Maa के जाने पर रोते-रोते ज़रूरत से ज़्यादा भावुक हो जाना।",
+    "synonyms": [
+      "Sentimental",
+      "Teary",
+      "Mawkish"
+    ],
+    "antonyms": [
+      "Stoic",
+      "Detached",
+      "Unemotional"
+    ],
+    "example": "His maudlin speech at the farewell made everyone uncomfortable.",
+    "imageUrl": "/picture-vocab/601-maudlin.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-602-maverick",
+    "sno": 602,
+    "word": "Maverick",
+    "phonetic": "/ MAV-er-ik /",
+    "partOfSpeech": "Noun/Adjective",
+    "hindiMeaning": "अपरंपरागत / अलग सोच वाला",
+    "englishMeaning": "An independent-minded person",
+    "trick": "'मैं वो एक' — \"मैं वो एक हूँ जो भीड़ से अलग, अपनी सोच से चलता है।\"",
+    "synonyms": [
+      "Nonconformist",
+      "Rebel",
+      "Independent"
+    ],
+    "antonyms": [
+      "Conformist",
+      "Traditionalist",
+      "Follower"
+    ],
+    "example": "Her maverick ideas often surprised the conservative banking board.",
+    "imageUrl": "/picture-vocab/602-maverick.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-603-mawkish",
+    "sno": 603,
+    "word": "Mawkish",
+    "phonetic": "/ MAW-kish /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अति-भावुक (दिखावटी या उबाऊ हद तक)",
+    "englishMeaning": "Excessively sentimental in a weak or sickly way",
+    "trick": "'Maa'+'Kiss' — माँ सबके सामने बार-बार Kiss करे, ऐसा ओवर-ड्रामा वाला नकली लाड़-प्यार।",
+    "synonyms": [
+      "Sentimental",
+      "Saccharine",
+      "Overemotional"
+    ],
+    "antonyms": [
+      "Restrained",
+      "Emotionless",
+      "Controlled"
+    ],
+    "example": "The advertisement tried to be emotional but ended up looking overly mawkish.",
+    "imageUrl": "/picture-vocab/603-mawkish.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-604-mellifluous",
+    "sno": 604,
+    "word": "Mellifluous",
+    "phonetic": "/ muh-LIF-loo-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "मधुर / सुरीला (कानों को मीठा लगने वाला)",
+    "englishMeaning": "Sweet-sounding; pleasing to the ear",
+    "trick": "'Melody'+'Flute' — बांसुरी की धुन की तरह जो आवाज़ कानों को बहुत मीठी और मधुर लगे।",
+    "synonyms": [
+      "Melodious",
+      "Sweet",
+      "Musical"
+    ],
+    "antonyms": [
+      "Harsh",
+      "Discordant",
+      "Grating"
+    ],
+    "example": "Her mellifluous voice made the banking podcast very popular.",
+    "imageUrl": "/picture-vocab/604-mellifluous.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-605-menagerie",
+    "sno": 605,
+    "word": "Menagerie",
+    "phonetic": "/ muh-NAJ-uh-ree /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "जानवरों का संग्रह",
+    "englishMeaning": "A collection of wild animals kept in captivity",
+    "trick": "'Manage'+'rie' — Manage की गई जानवरों की Zoo।",
+    "synonyms": [
+      "Collection",
+      "Zoo",
+      "Aviary"
+    ],
+    "antonyms": [
+      "Wilderness",
+      "Natural habitat"
+    ],
+    "example": "The merchant's menagerie contained rare birds and animals from many countries.",
+    "imageUrl": "/picture-vocab/605-menagerie.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-606-mendacious",
+    "sno": 606,
+    "word": "Mendacious",
+    "phonetic": "/ men-DAY-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "झूठा / मिथ्या",
+    "englishMeaning": "Not telling the truth; lying",
+    "trick": "'Mind'+'Fake' — जिसका Mind हमेशा Fake (झूठा) रहता है।",
+    "synonyms": [
+      "Dishonest",
+      "Untruthful",
+      "Deceitful"
+    ],
+    "antonyms": [
+      "Honest",
+      "Truthful",
+      "Sincere"
+    ],
+    "example": "The company was fined for making mendacious claims in its ads.",
+    "imageUrl": "/picture-vocab/606-mendacious.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-607-mendacity",
+    "sno": 607,
+    "word": "Mendacity",
+    "phonetic": "/ men-DAS-i-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "झूठ / मिथ्याभाषण / असत्यता",
+    "englishMeaning": "The tendency to lie; dishonesty",
+    "trick": "'मनगढ़ंत'+'City' — ऐसी City जहाँ हर कोई मनगढ़ंत (झूठी) बातें करे, यानी झूठ बोलने की आदत।",
+    "synonyms": [
+      "Dishonesty",
+      "Deceit",
+      "Falsehood"
+    ],
+    "antonyms": [
+      "Honesty",
+      "Truthfulness",
+      "Integrity"
+    ],
+    "example": "Politicians are often accused of mendacity during election campaigns.",
+    "imageUrl": "/picture-vocab/607-mendacity.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-608-mendicant",
+    "sno": 608,
+    "word": "Mendicant",
+    "phonetic": "/ MEN-di-kuhnt /",
+    "partOfSpeech": "Noun/Adjective",
+    "hindiMeaning": "भिखारी / भिक्षुक",
+    "englishMeaning": "A beggar or a member of a religious order who lives on alms",
+    "trick": "'मांग'+'Can' — हाथ में Can (डिब्बा) लेकर भीख मांगने वाला भिखारी।",
+    "synonyms": [
+      "Beggar",
+      "Pauper",
+      "Fakir"
+    ],
+    "antonyms": [
+      "Wealthy",
+      "Rich"
+    ],
+    "example": "The mendicant sat outside the temple, accepting whatever was offered.",
+    "imageUrl": "/picture-vocab/608-mendicant.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-609-mercenary",
+    "sno": 609,
+    "word": "Mercenary",
+    "phonetic": "/ MUR-suh-ner-ee /",
+    "partOfSpeech": "Adjective/Noun",
+    "hindiMeaning": "धन-लोलुप / पैसे के लिए काम करने वाला",
+    "englishMeaning": "Motivated solely by money",
+    "trick": "'Money'+'sary' — सिर्फ Money के लिए काम करने वाला।",
+    "synonyms": [
+      "Greedy",
+      "Venal",
+      "Money-minded"
+    ],
+    "antonyms": [
+      "Altruistic",
+      "Selfless",
+      "Idealistic"
+    ],
+    "example": "The mercenary consultant cared only about his fee, not the client's welfare.",
+    "imageUrl": "/picture-vocab/609-mercenary.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-610-mercurial",
+    "sno": 610,
+    "word": "Mercurial",
+    "phonetic": "/ mer-KYOOR-ee-uhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "चंचल / अस्थिर स्वभाव वाला / पल-पल बदलने वाला",
+    "englishMeaning": "Subject to sudden changes of mood or behavior",
+    "trick": "'Mercury' (पारा) — थर्मामीटर के पारे की तरह जिसका मूड पल-पल ऊपर-नीचे होता रहे।",
+    "synonyms": [
+      "Volatile",
+      "Erratic",
+      "Temperamental"
+    ],
+    "antonyms": [
+      "Stable",
+      "Steady",
+      "Consistent"
+    ],
+    "example": "Due to his mercurial temperament, employees never knew when the boss would get angry.",
+    "imageUrl": "/picture-vocab/610-mercurial.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-611-meretricious",
+    "sno": 611,
+    "word": "Meretricious",
+    "phonetic": "/ mer-i-TRISH-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "दिखावटी / नकली आकर्षण वाला",
+    "englishMeaning": "Apparently attractive but having no real value",
+    "trick": "'Mere'+'Tricks' — इसमें सिर्फ़ Tricks हैं, असली गुण नहीं, बस दिखावटी चमक। (Meritorious में असली Merit है)",
+    "synonyms": [
+      "Flashy",
+      "Gaudy",
+      "Tawdry"
+    ],
+    "antonyms": [
+      "Genuine",
+      "Authentic",
+      "Real"
+    ],
+    "example": "The report's meretricious claims were exposed after a detailed audit.",
+    "imageUrl": "/picture-vocab/611-meretricious.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-612-meritorious",
+    "sno": 612,
+    "word": "Meritorious",
+    "phonetic": "/ mer-i-TAWR-ee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "योग्यता वाला / सराहनीय",
+    "englishMeaning": "Deserving reward or praise",
+    "trick": "'Merit' — जो छात्र मेरिट लिस्ट में आता है वो सराहनीय होता है।",
+    "synonyms": [
+      "Worthy",
+      "Praiseworthy",
+      "Excellent"
+    ],
+    "antonyms": [
+      "Inferior",
+      "Undeserving",
+      "Poor"
+    ],
+    "example": "The bank provides scholarships to meritorious students from poor families.",
+    "imageUrl": "/picture-vocab/612-meritorious.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-613-mesmerize",
+    "sno": 613,
+    "word": "Mesmerize",
+    "phonetic": "/ MEZ-muh-rahyz /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "सम्मोहित करना / मंत्रमुग्ध करना",
+    "englishMeaning": "To hold the attention of someone to the exclusion of all else",
+    "trick": "'मस्त'+'Meri'+'Eyes' — ऐसा जादू कि मेरी Eyes बस उसी पर टिक जाएं, यानी मंत्रमुग्ध हो जाना।",
+    "synonyms": [
+      "Hypnotize",
+      "Captivate",
+      "Spellbind"
+    ],
+    "antonyms": [
+      "Bore",
+      "Repel",
+      "Disgust"
+    ],
+    "example": "The dancer's performance mesmerized the entire audience.",
+    "imageUrl": "/picture-vocab/613-mesmerize.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-614-meticulous",
+    "sno": 614,
+    "word": "Meticulous",
+    "phonetic": "/ muh-TIK-yuh-luhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बारीक / अति सावधान",
+    "englishMeaning": "Showing great attention to detail",
+    "trick": "'Mitti'+'Kalash' — मिट्टी का कलश बनाते समय कुम्हार बहुत बारीकी से काम करता है।",
+    "synonyms": [
+      "Careful",
+      "Thorough",
+      "Precise"
+    ],
+    "antonyms": [
+      "Careless",
+      "Sloppy",
+      "Negligent"
+    ],
+    "example": "Accounting requires meticulous attention to every single digit.",
+    "imageUrl": "/picture-vocab/614-meticulous.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-615-mettle",
+    "sno": 615,
+    "word": "Mettle",
+    "phonetic": "/ MET-l /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "साहस / दृढ़ता",
+    "englishMeaning": "Courage and resilience in difficult situations",
+    "trick": "'Metal' — Metal (धातु) की तरह मजबूत साहस।",
+    "synonyms": [
+      "Courage",
+      "Fortitude",
+      "Spirit"
+    ],
+    "antonyms": [
+      "Cowardice",
+      "Weakness",
+      "Timidity"
+    ],
+    "example": "The team showed its mettle during the toughest quarter of the year.",
+    "imageUrl": "/picture-vocab/615-mettle.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-616-minuscule",
+    "sno": 616,
+    "word": "Minuscule",
+    "phonetic": "/ MIN-uh-skyool /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अत्यंत छोटा / सूक्ष्म",
+    "englishMeaning": "Extremely small",
+    "trick": "'Mini'+'scale' — Mini scale में बहुत छोटा।",
+    "synonyms": [
+      "Tiny",
+      "Minute",
+      "Microscopic"
+    ],
+    "antonyms": [
+      "Huge",
+      "Enormous",
+      "Massive"
+    ],
+    "example": "The impact of the new policy was minuscule on daily transactions.",
+    "imageUrl": "/picture-vocab/616-minuscule.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-617-mirth",
+    "sno": 617,
+    "word": "Mirth",
+    "phonetic": "/ MURTH /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "हँसी / खुशी",
+    "englishMeaning": "Amusement or laughter",
+    "trick": "'Birth' से Rhyme — घर में बच्चे की Birth होते ही चारों ओर हँसी-खुशी (Mirth) छा जाती है।",
+    "synonyms": [
+      "Joy",
+      "Laughter",
+      "Cheer"
+    ],
+    "antonyms": [
+      "Sadness",
+      "Gloom",
+      "Grief"
+    ],
+    "example": "The wedding was filled with mirth and celebration all night long.",
+    "imageUrl": "/picture-vocab/617-mirth.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-618-misanthrope",
+    "sno": 618,
+    "word": "Misanthrope",
+    "phonetic": "/ MIS-uhn-throhp /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "मानव-द्वेषी",
+    "englishMeaning": "A person who dislikes humankind",
+    "trick": "'Miss'+'इंसान'+'Throw' — जो इंसानों को खुद से दूर Throw कर दे, यानी इंसानों से नफरत करने वाला।",
+    "synonyms": [
+      "Cynic",
+      "Recluse",
+      "Hater"
+    ],
+    "antonyms": [
+      "Philanthropist",
+      "Altruist",
+      "Lover"
+    ],
+    "example": "The wealthy misanthrope lived alone in his mansion and met no one.",
+    "imageUrl": "/picture-vocab/618-misanthrope.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-619-miscreant",
+    "sno": 619,
+    "word": "Miscreant",
+    "phonetic": "/ MIS-kree-uhnt /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "बदमाश / दुष्ट व्यक्ति",
+    "englishMeaning": "A person who has done something wrong",
+    "trick": "'Miss'+'create' — जो गलत Create (काम) करे वो बदमाश।",
+    "synonyms": [
+      "Wrongdoer",
+      "Culprit",
+      "Villain"
+    ],
+    "antonyms": [
+      "Saint",
+      "Innocent",
+      "Hero"
+    ],
+    "example": "The police arrested the miscreants who hacked into the bank's server.",
+    "imageUrl": "/picture-vocab/619-miscreant.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-620-misogamy",
+    "sno": 620,
+    "word": "Misogamy",
+    "phonetic": "/ mih-SOG-uh-mee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "विवाह-विरोध / शादी से नफरत",
+    "englishMeaning": "Hatred of marriage",
+    "trick": "'Miss'+'Game' — \"शादी वाला Game मुझे खेलना ही नहीं!\" यानी शादी से नफरत।",
+    "synonyms": [
+      "Anti-marriage",
+      "Celibacy"
+    ],
+    "antonyms": [
+      "Philogamy",
+      "Love of marriage"
+    ],
+    "example": "His misogamy stemmed from a traumatic childhood experience.",
+    "imageUrl": "/picture-vocab/620-misogamy.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-621-mitigate",
+    "sno": 621,
+    "word": "Mitigate",
+    "phonetic": "/ MIT-i-gayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "कम करना / घटाना (प्रभाव या दर्द को)",
+    "englishMeaning": "To make less severe or serious",
+    "trick": "'Mitti'+'Gate' — बाढ़ का पानी रोकने के लिए गेट पर मिट्टी की बोरियां रखकर ख़तरा कम करना।",
+    "synonyms": [
+      "Reduce",
+      "Alleviate",
+      "Lessen"
+    ],
+    "antonyms": [
+      "Aggravate",
+      "Intensify",
+      "Worsen"
+    ],
+    "example": "Crop insurance helps mitigate the financial loss caused by droughts.",
+    "imageUrl": "/picture-vocab/621-mitigate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-622-modest",
+    "sno": 622,
+    "word": "Modest",
+    "phonetic": "/ MOD-ist /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "विनम्र / साधारण / मामूली",
+    "englishMeaning": "Humble and not boastful; not excessive",
+    "trick": "'Mode' — सिंपल Mode में रहने वाला आदमी हमेशा विनम्र और साधारण होता है।",
+    "synonyms": [
+      "Humble",
+      "Unassuming",
+      "Meek"
+    ],
+    "antonyms": [
+      "Arrogant",
+      "Boastful",
+      "Showy"
+    ],
+    "example": "Despite clearing the top exam, he remained modest about his achievement.",
+    "imageUrl": "/picture-vocab/622-modest.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-623-modicum",
+    "sno": 623,
+    "word": "Modicum",
+    "phonetic": "/ MOD-i-kuhm /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "थोड़ा सा / अल्प मात्रा",
+    "englishMeaning": "A small amount",
+    "trick": "'Modi'+'Kam' — बहुत कम (थोड़ी सी) मात्रा।",
+    "synonyms": [
+      "Bit",
+      "Little",
+      "Small amount"
+    ],
+    "antonyms": [
+      "Lot",
+      "Abundance",
+      "Plenty"
+    ],
+    "example": "Anyone with a modicum of common sense would avoid that scam.",
+    "imageUrl": "/picture-vocab/623-modicum.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-624-mollify",
+    "sno": 624,
+    "word": "Mollify",
+    "phonetic": "/ MOL-uh-fahy /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "शांत करना / मनाना",
+    "englishMeaning": "To soothe or calm someone's anger",
+    "trick": "'Mom'+'Lollipop' — मॉम को लॉलीपॉप (या मॉल में शॉपिंग) करा दो तो उनका गुस्सा तुरंत शांत हो जाता है।",
+    "synonyms": [
+      "Pacify",
+      "Appease",
+      "Soothe"
+    ],
+    "antonyms": [
+      "Provoke",
+      "Anger",
+      "Inflame"
+    ],
+    "example": "The bank waived the penalty charges to mollify the angry customer.",
+    "imageUrl": "/picture-vocab/624-mollify.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-625-monolithic",
+    "sno": 625,
+    "word": "Monolithic",
+    "phonetic": "/ mon-uh-LITH-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "विशाल एकाश्म / अखंड और विशाल",
+    "englishMeaning": "Massive and unyielding; consisting of a single unified whole",
+    "trick": "'Mono'+'Lith' (एक पत्थर) — एक ही विशाल पत्थर से बना हुआ जिसे बदलना या हिलाना बहुत मुश्किल हो।",
+    "synonyms": [
+      "Massive",
+      "Rigid",
+      "Unified"
+    ],
+    "antonyms": [
+      "Flexible",
+      "Divided",
+      "Modular"
+    ],
+    "example": "Modern startups move faster than monolithic old corporations.",
+    "imageUrl": "/picture-vocab/625-monolithic.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-626-moratorium",
+    "sno": 626,
+    "word": "Moratorium",
+    "phonetic": "/ mor-uh-TOR-ee-uhm /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "स्थगन / आधिकारिक रोक (भुगतान पर अस्थायी छूट)",
+    "englishMeaning": "A temporary suspension of an activity",
+    "trick": "'More'+'Time' — EMI भरने के लिए बैंक ने More Time दिया, यानी कुछ समय के लिए आधिकारिक रोक।",
+    "synonyms": [
+      "Suspension",
+      "Delay",
+      "Freeze"
+    ],
+    "antonyms": [
+      "Continuation",
+      "Resumption",
+      "Activity"
+    ],
+    "example": "The RBI placed the troubled cooperative bank under a six-month moratorium.",
+    "imageUrl": "/picture-vocab/626-moratorium.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-627-moribund",
+    "sno": 627,
+    "word": "Moribund",
+    "phonetic": "/ MOR-uh-buhnd /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "मरणासन्न / खत्म होने के कगार पर",
+    "englishMeaning": "In a state of near death or decline",
+    "trick": "'मरी'+'Bound' — हालत 'मरी जैसी' और बंद होने को Bound, यानी मरने या डूबने की कगार पर।",
+    "synonyms": [
+      "Dying",
+      "Declining",
+      "Fading"
+    ],
+    "antonyms": [
+      "Thriving",
+      "Flourishing",
+      "Booming"
+    ],
+    "example": "The moribund industry was revived with new government policies.",
+    "imageUrl": "/picture-vocab/627-moribund.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-628-morose",
+    "sno": 628,
+    "word": "Morose",
+    "phonetic": "/ muh-ROHS /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "उदास / चिड़चिड़ा",
+    "englishMeaning": "Gloomy and bad-tempered",
+    "trick": "'No'+'Rose' — वेलेंटाइन डे पर कोई Rose नहीं मिला इसलिए उदास है।",
+    "synonyms": [
+      "Gloomy",
+      "Sullen",
+      "Glum"
+    ],
+    "antonyms": [
+      "Cheerful",
+      "Happy",
+      "Joyful"
+    ],
+    "example": "He became morose after failing to clear the cut-off by one mark.",
+    "imageUrl": "/picture-vocab/628-morose.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-629-mountebank",
+    "sno": 629,
+    "word": "Mountebank",
+    "phonetic": "/ MOUN-ti-bangk /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "नीम-हकीम / ठग वैद्य",
+    "englishMeaning": "A fake doctor or charlatan",
+    "trick": "'Mount'+'Bank' — ढोंगी बाबा जो Mount (मंच) पर चढ़कर भोले लोगों का Bank खाली करा दे, यानी ठग।",
+    "synonyms": [
+      "Charlatan",
+      "Quack",
+      "Fraud"
+    ],
+    "antonyms": [
+      "Doctor",
+      "Expert",
+      "Professional"
+    ],
+    "example": "The mountebank convinced villagers to buy useless tonics.",
+    "imageUrl": "/picture-vocab/629-mountebank.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-630-mumpsimus",
+    "sno": 630,
+    "word": "Mumpsimus",
+    "phonetic": "/ MUMP-suh-muhs /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "पुरानी गलत आदत / ज़िद",
+    "englishMeaning": "A traditional custom that is unreasonable but followed anyway",
+    "trick": "'Mummy's'+'Must' — \"Mummy ने कहा था, Must है!\" गलत साबित होने पर भी पुरानी आदत न छोड़ना।",
+    "synonyms": [
+      "Stubbornness",
+      "Dogma",
+      "Routine"
+    ],
+    "antonyms": [
+      "Flexibility",
+      "Innovation",
+      "Change"
+    ],
+    "example": "The mumpsimus of using paper files slowed down the bank's efficiency.",
+    "imageUrl": "/picture-vocab/630-mumpsimus.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-631-mundane",
+    "sno": 631,
+    "word": "Mundane",
+    "phonetic": "/ mun-DAYN /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "साधारण / नीरस",
+    "englishMeaning": "Lacking interest or excitement; ordinary",
+    "trick": "'Monday' — छुट्टी के बाद Monday का दिन रोज़ के काम जैसा साधारण और नीरस लगता है।",
+    "synonyms": [
+      "Ordinary",
+      "Boring",
+      "Routine"
+    ],
+    "antonyms": [
+      "Exciting",
+      "Extraordinary",
+      "Thrilling"
+    ],
+    "example": "AI tools are freeing bankers from mundane paperwork.",
+    "imageUrl": "/picture-vocab/631-mundane.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-632-munificent",
+    "sno": 632,
+    "word": "Munificent",
+    "phonetic": "/ myoo-NIF-uh-suhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अति उदार / दानवीर",
+    "englishMeaning": "Extremely generous in giving",
+    "trick": "'Money'+'ficient' — Money देने में Efficient यानी बहुत उदार।",
+    "synonyms": [
+      "Generous",
+      "Lavish",
+      "Bountiful"
+    ],
+    "antonyms": [
+      "Stingy",
+      "Miserly",
+      "Selfish"
+    ],
+    "example": "The munificent donation built a state-of-the-art hospital for the poor.",
+    "imageUrl": "/picture-vocab/632-munificent.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-633-myriad",
+    "sno": 633,
+    "word": "Myriad",
+    "phonetic": "/ MEER-ee-uhd /",
+    "partOfSpeech": "Adjective/Noun",
+    "hindiMeaning": "अनेक / बहुत सारे",
+    "englishMeaning": "Countless or extremely great in number",
+    "trick": "'Meri'+'Yaad' — मुझे तुम्हारी अनेक यादें आती हैं।",
+    "synonyms": [
+      "Countless",
+      "Innumerable",
+      "Numerous"
+    ],
+    "antonyms": [
+      "Few",
+      "Limited",
+      "Scarce"
+    ],
+    "example": "The new banking scheme offers a myriad of benefits.",
+    "imageUrl": "/picture-vocab/633-myriad.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-634-myrmidon",
+    "sno": 634,
+    "word": "Myrmidon",
+    "phonetic": "/ MUR-mi-don /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "वफादार अनुयायी",
+    "englishMeaning": "A faithful follower",
+    "trick": "'Mera'+'Don' — \"मेरा Don जो बोले, वही करूँगा!\" यानी आँख मूँदकर हुक्म मानने वाला चेला।",
+    "synonyms": [
+      "Follower",
+      "Servant",
+      "Henchman"
+    ],
+    "antonyms": [
+      "Leader",
+      "Rebel",
+      "Independent"
+    ],
+    "example": "The CEO was surrounded by his myrmidons who agreed with everything he said.",
+    "imageUrl": "/picture-vocab/634-myrmidon.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-635-nacelle",
+    "sno": 635,
+    "word": "Nacelle",
+    "phonetic": "/ nuh-SEL /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "इंजन आवरण / खोल",
+    "englishMeaning": "The streamlined enclosure for an aircraft engine",
+    "trick": "'Nutshell' — Nutshell जैसा इंजन का Shell (खोल)।",
+    "synonyms": [
+      "Enclosure",
+      "Housing",
+      "Pod"
+    ],
+    "antonyms": [
+      "Engine",
+      "Wing",
+      "Fuselage"
+    ],
+    "example": "The nacelle of the aircraft was damaged during the emergency landing.",
+    "imageUrl": "/picture-vocab/635-nacelle.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-636-nadir",
+    "sno": 636,
+    "word": "Nadir",
+    "phonetic": "/ NAY-der /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "सबसे निचला बिंदु / पतन",
+    "englishMeaning": "The lowest point of something",
+    "trick": "'नदी' — नदी की तली, यानी किसी चीज़ का सबसे निचला बिंदु। (उल्टा: Zenith = शिखर)",
+    "synonyms": [
+      "Bottom",
+      "Trough",
+      "Low point"
+    ],
+    "antonyms": [
+      "Zenith",
+      "Peak",
+      "Summit"
+    ],
+    "example": "The bank's reputation reached its nadir after the fraud was exposed.",
+    "imageUrl": "/picture-vocab/636-nadir.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-637-namby-pamby",
+    "sno": 637,
+    "word": "Namby-pamby",
+    "phonetic": "/ NAM-bee-PAM-bee /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "कमज़ोर / भावुक और कमज़ोर इरादे वाला",
+    "englishMeaning": "Weakly sentimental or indecisive",
+    "trick": "'नरम'+'पोला' — इतना नरम-पोला कि कोई पक्का फैसला ही न ले सके, यानी कमज़ोर और ढुलमुल।",
+    "synonyms": [
+      "Weak",
+      "Sentimental",
+      "Wishy-washy"
+    ],
+    "antonyms": [
+      "Strong",
+      "Decisive",
+      "Firm"
+    ],
+    "example": "The namby-pamby leadership allowed the fraud to grow unchecked.",
+    "imageUrl": "/picture-vocab/637-namby-pamby.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-638-narthex",
+    "sno": 638,
+    "word": "Narthex",
+    "phonetic": "/ NAHR-theks /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "चर्च का बाहरी बरामदा",
+    "englishMeaning": "An entrance porch of an early church",
+    "trick": "'Near the Exit' — चर्च में Exit के Near वाला बरामदा।",
+    "synonyms": [
+      "Porch",
+      "Vestibule",
+      "Entryway"
+    ],
+    "antonyms": [
+      "Altar",
+      "Inner sanctum"
+    ],
+    "example": "The narthex of the ancient church was filled with marble carvings.",
+    "imageUrl": "/picture-vocab/638-narthex.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-639-nascent",
+    "sno": 639,
+    "word": "Nascent",
+    "phonetic": "/ NAY-suhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "नवजात / नया / उभरता हुआ",
+    "englishMeaning": "Just beginning to develop; newly formed",
+    "trick": "'Naya'+'Saint' — जो इंडस्ट्री या कंपनी अभी नई-नई जन्मी हो और शुरुआती चरण में हो।",
+    "synonyms": [
+      "Emerging",
+      "Budding",
+      "Incipient"
+    ],
+    "antonyms": [
+      "Mature",
+      "Established",
+      "Developed"
+    ],
+    "example": "Green hydrogen is still a nascent industry in India.",
+    "imageUrl": "/picture-vocab/639-nascent.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-640-nebulous",
+    "sno": 640,
+    "word": "Nebulous",
+    "phonetic": "/ NEB-yuh-luhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "धुंधला / अस्पष्ट",
+    "englishMeaning": "Vague and ill-defined",
+    "trick": "'Nebula' (धूल का बादल) — कोहरे और बादल जैसा धुंधला और अस्पष्ट।",
+    "synonyms": [
+      "Vague",
+      "Hazy",
+      "Unclear"
+    ],
+    "antonyms": [
+      "Clear",
+      "Definite",
+      "Distinct"
+    ],
+    "example": "The startup failed because the founders had only a nebulous idea of the market.",
+    "imageUrl": "/picture-vocab/640-nebulous.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-641-nefarious",
+    "sno": 641,
+    "word": "Nefarious",
+    "phonetic": "/ ni-FAIR-ee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "दुष्ट / बेईमान / अधर्मी",
+    "englishMeaning": "Wicked and criminal",
+    "trick": "'Na'+'Fair' — जो काम Fair (सही) न हो वो दुष्ट और गैर-कानूनी होता है।",
+    "synonyms": [
+      "Wicked",
+      "Villainous",
+      "Sinister"
+    ],
+    "antonyms": [
+      "Noble",
+      "Virtuous",
+      "Good"
+    ],
+    "example": "Cyber criminals use nefarious methods to steal credit card details.",
+    "imageUrl": "/picture-vocab/641-nefarious.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-642-negligent",
+    "sno": 642,
+    "word": "Negligent",
+    "phonetic": "/ NEG-li-juhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "लापरवाह / असावधान",
+    "englishMeaning": "Failing to take proper care",
+    "trick": "'Neglect' — जो अपने काम को Neglect करे वो लापरवाह है।",
+    "synonyms": [
+      "Careless",
+      "Neglectful",
+      "Sloppy"
+    ],
+    "antonyms": [
+      "Careful",
+      "Attentive",
+      "Diligent"
+    ],
+    "example": "The bank was found negligent in verifying the borrower's documents.",
+    "imageUrl": "/picture-vocab/642-negligent.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-643-negligible",
+    "sno": 643,
+    "word": "Negligible",
+    "phonetic": "/ NEG-li-juh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "नगण्य / बहुत कम",
+    "englishMeaning": "So small that it can be ignored",
+    "trick": "'Neglect'+'Able' — जिसे Neglect (नज़रअंदाज़) किया जा सके, इतना कम।",
+    "synonyms": [
+      "Insignificant",
+      "Trivial",
+      "Minor"
+    ],
+    "antonyms": [
+      "Significant",
+      "Substantial",
+      "Considerable"
+    ],
+    "example": "The processing fee was negligible compared to the loan amount.",
+    "imageUrl": "/picture-vocab/643-negligible.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-644-neophyte",
+    "sno": 644,
+    "word": "Neophyte",
+    "phonetic": "/ NEE-uh-fahyt /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "नया सीखने वाला / नौसिखिया",
+    "englishMeaning": "A beginner or novice",
+    "trick": "'Neo'+'Fight' — जो मैदान में नया-नया Fight करने उतरा हो वो नौसिखिया।",
+    "synonyms": [
+      "Novice",
+      "Beginner",
+      "Rookie"
+    ],
+    "antonyms": [
+      "Expert",
+      "Veteran",
+      "Master"
+    ],
+    "example": "As a neophyte in stock trading, he invested only small amounts.",
+    "imageUrl": "/picture-vocab/644-neophyte.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-645-nettle",
+    "sno": 645,
+    "word": "Nettle",
+    "phonetic": "/ NET-l /",
+    "partOfSpeech": "Verb/Noun",
+    "hindiMeaning": "चिढ़ाना / परेशान करना",
+    "englishMeaning": "To irritate or annoy",
+    "trick": "'Net' — बार-बार Net कटे तो चिढ़ आती है, यानी चिढ़ाना।",
+    "synonyms": [
+      "Irritate",
+      "Annoy",
+      "Vex"
+    ],
+    "antonyms": [
+      "Soothe",
+      "Comfort",
+      "Calm"
+    ],
+    "example": "The reporter's persistent questions nettled the nervous minister.",
+    "imageUrl": "/picture-vocab/645-nettle.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-646-niggardly",
+    "sno": 646,
+    "word": "Niggardly",
+    "phonetic": "/ NIG-erd-lee /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "कंजूस / बहुत थोड़ा",
+    "englishMeaning": "Very stingy; given in small amounts",
+    "trick": "'Nigar'+'Guard' — जो अपनी तिजोरी पर Guard बिठाकर रखे और एक रुपया भी खर्च न करे।",
+    "synonyms": [
+      "Stingy",
+      "Miserly",
+      "Parsimonious"
+    ],
+    "antonyms": [
+      "Generous",
+      "Liberal",
+      "Lavish"
+    ],
+    "example": "The workers went on strike after receiving a niggardly bonus on Diwali.",
+    "imageUrl": "/picture-vocab/646-niggardly.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-647-nominal",
+    "sno": 647,
+    "word": "Nominal",
+    "phonetic": "/ NOM-uh-nl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "नाममात्र का / बहुत कम",
+    "englishMeaning": "Existing in name only; very small",
+    "trick": "'No' + 'Money' — जब पैसा No (नहीं) हो, तो सिर्फ नाम का (Nominal) शुल्क लिया जाए।",
+    "synonyms": [
+      "Token",
+      "Minimal",
+      "Trifling"
+    ],
+    "antonyms": [
+      "Substantial",
+      "Huge",
+      "Real"
+    ],
+    "example": "The bank charged a nominal fee for opening the account.",
+    "imageUrl": "/picture-vocab/647-nominal.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-648-nonplus",
+    "sno": 648,
+    "word": "Nonplus",
+    "phonetic": "/ non-PLUHS /",
+    "partOfSpeech": "Verb/Noun",
+    "hindiMeaning": "हैरान कर देना / असमंजस",
+    "englishMeaning": "To surprise and confuse someone completely",
+    "trick": "'No'+'Plus Point' — ऐसा सवाल कि कोई Plus Point न सूझे और दिमाग सुन्न हो जाए, यानी हक्का-बक्का।",
+    "synonyms": [
+      "Baffle",
+      "Perplex",
+      "Bewilder"
+    ],
+    "antonyms": [
+      "Clarify",
+      "Enlighten",
+      "Explain"
+    ],
+    "example": "The sudden resignation of the CEO nonplussed the entire board.",
+    "imageUrl": "/picture-vocab/648-nonplus.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-649-nostalgia",
+    "sno": 649,
+    "word": "Nostalgia",
+    "phonetic": "/ nuh-STAL-juh /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "पुरानी यादों की तड़प",
+    "englishMeaning": "A sentimental longing for the past",
+    "trick": "'नौ साल'+'जिया' — गाँव में बचपन के नौ साल जिया, उन्हें याद करके मन भर आना।",
+    "synonyms": [
+      "Longing",
+      "Reminiscence",
+      "Homesickness"
+    ],
+    "antonyms": [
+      "Amnesia",
+      "Forgetfulness",
+      "Indifference"
+    ],
+    "example": "The retired banker was filled with nostalgia when he saw his old branch.",
+    "imageUrl": "/picture-vocab/649-nostalgia.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-650-novice",
+    "sno": 650,
+    "word": "Novice",
+    "phonetic": "/ NOV-is /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "नौसिखिया",
+    "englishMeaning": "A person new to an activity",
+    "trick": "'नव' (नया)+'Ice' — पहली बार Ice पर फिसलता नया खिलाड़ी, यानी नौसिखिया।",
+    "synonyms": [
+      "Beginner",
+      "Rookie",
+      "Learner"
+    ],
+    "antonyms": [
+      "Expert",
+      "Veteran",
+      "Master"
+    ],
+    "example": "As a novice trader, he started with very small investments.",
+    "imageUrl": "/picture-vocab/650-novice.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-651-noxious",
+    "sno": 651,
+    "word": "Noxious",
+    "phonetic": "/ NOK-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "हानिकारक / विषैला",
+    "englishMeaning": "Harmful or poisonous",
+    "trick": "'Knock' — फैक्ट्री से निकलने वाली हानिकारक गैस जो सेहत को Knock-out कर दे।",
+    "synonyms": [
+      "Toxic",
+      "Poisonous",
+      "Harmful"
+    ],
+    "antonyms": [
+      "Safe",
+      "Harmless",
+      "Wholesome"
+    ],
+    "example": "The factory was shut down for releasing noxious fumes into the air.",
+    "imageUrl": "/picture-vocab/651-noxious.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-652-nugatory",
+    "sno": 652,
+    "word": "Nugatory",
+    "phonetic": "/ N(Y)OO-guh-tor-ee /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बेकार / अप्रभावी",
+    "englishMeaning": "Of no value or importance",
+    "trick": "'No'+'Get' — जिससे कुछ भी Get (हासिल) न हो, यानी बेकार और मूल्यहीन।",
+    "synonyms": [
+      "Worthless",
+      "Futile",
+      "Ineffective"
+    ],
+    "antonyms": [
+      "Valuable",
+      "Useful",
+      "Effective"
+    ],
+    "example": "Without proper enforcement, the new law is nugatory.",
+    "imageUrl": "/picture-vocab/652-nugatory.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-653-nullify",
+    "sno": 653,
+    "word": "Nullify",
+    "phonetic": "/ NUHL-uh-fahy /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "रद्द करना / शून्य करना",
+    "englishMeaning": "To make legally void",
+    "trick": "'Null' (शून्य) + 'ify' — किसी चीज़ को शून्य बना देना यानी रद्द करना।",
+    "synonyms": [
+      "Void",
+      "Invalidate",
+      "Cancel"
+    ],
+    "antonyms": [
+      "Confirm",
+      "Validate",
+      "Enforce"
+    ],
+    "example": "The court nullified the fraudulent loan agreement signed under pressure.",
+    "imageUrl": "/picture-vocab/653-nullify.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-654-obdurate",
+    "sno": 654,
+    "word": "Obdurate",
+    "phonetic": "/ OB-duh-rit /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "ज़िद्दी / हठी",
+    "englishMeaning": "Stubbornly refusing to change one's opinion",
+    "trick": "'Ob'+'Durable' — Durable पत्थर जैसा जो कभी न पिघले, यानी ज़िद्दी और हठी।",
+    "synonyms": [
+      "Stubborn",
+      "Obstinate",
+      "Inflexible"
+    ],
+    "antonyms": [
+      "Flexible",
+      "Yielding",
+      "Compliant"
+    ],
+    "example": "The defaulter remained obdurate and refused to sell his property to pay the loan.",
+    "imageUrl": "/picture-vocab/654-obdurate.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-655-obeisance",
+    "sno": 655,
+    "word": "Obeisance",
+    "phonetic": "/ oh-BAY-suhns /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "नमन / आदरपूर्वक झुकना",
+    "englishMeaning": "Respectful obedience or deference",
+    "trick": "'Obey'+'Sense' — बड़ों को Obey करने की Sense, यानी झुककर प्रणाम और आदर करना।",
+    "synonyms": [
+      "Bow",
+      "Reverence"
+    ],
+    "antonyms": [
+      "Disrespect",
+      "Defiance",
+      "Insolence"
+    ],
+    "example": "The courtiers made obeisance before the king upon his entry.",
+    "imageUrl": "/picture-vocab/655-obeisance.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-656-obfuscate",
+    "sno": 656,
+    "word": "Obfuscate",
+    "phonetic": "/ OB-fuh-skayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "उलझाना / अस्पष्ट करना / भटकाना",
+    "englishMeaning": "To make something unclear or confusing",
+    "trick": "'Ob'+'Fuss'+'Gate' — सीधी बात को बड़े-बड़े शब्दों में घुमाया कि सब उलझ गए।",
+    "synonyms": [
+      "Confuse",
+      "Obscure",
+      "Cloud"
+    ],
+    "antonyms": [
+      "Clarify",
+      "Illuminate",
+      "Simplify"
+    ],
+    "example": "Corrupt companies often use complex accounting tricks to obfuscate their real losses.",
+    "imageUrl": "/picture-vocab/656-obfuscate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-657-obituary",
+    "sno": 657,
+    "word": "Obituary",
+    "phonetic": "/ oh-BICH-oo-er-ee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "मृत्यु-सूचना / शोक संदेश",
+    "englishMeaning": "A notice of someone's death, often with a brief biography",
+    "trick": "'अब'+'इति' — जीवन की 'इति' (अंत) के बाद अख़बार में छपी श्रद्धांजलि वाली ख़बर।",
+    "synonyms": [
+      "Death notice",
+      "Eulogy",
+      "Memorial"
+    ],
+    "antonyms": [
+      "Birth announcement",
+      "Celebration"
+    ],
+    "example": "The newspaper published a moving obituary of the bank's founder.",
+    "imageUrl": "/picture-vocab/657-obituary.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-658-objective",
+    "sno": 658,
+    "word": "Objective",
+    "phonetic": "/ uhb-JEK-tiv /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "निष्पक्ष / वस्तुनिष्ठ",
+    "englishMeaning": "Not influenced by personal feelings; fair",
+    "trick": "'Object'+'ive' — Object (लक्ष्य) पर नज़र, भावना से दूर।",
+    "synonyms": [
+      "Impartial",
+      "Unbiased",
+      "Neutral"
+    ],
+    "antonyms": [
+      "Subjective",
+      "Biased",
+      "Partial"
+    ],
+    "example": "The audit report gave an objective view of the bank's performance.",
+    "imageUrl": "/picture-vocab/658-objective.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-659-oblique",
+    "sno": 659,
+    "word": "Oblique",
+    "phonetic": "/ uh-BLEEK /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "तिरछा / अप्रत्यक्ष",
+    "englishMeaning": "Indirect; slanting",
+    "trick": "'O'+'लीक' — लीक से हटकर, यानी सीधा नहीं बल्कि तिरछा या घुमा-फिराकर।",
+    "synonyms": [
+      "Indirect",
+      "Slanting",
+      "Implied"
+    ],
+    "antonyms": [
+      "Direct",
+      "Straight",
+      "Explicit"
+    ],
+    "example": "The manager made oblique references to the upcoming layoffs.",
+    "imageUrl": "/picture-vocab/659-oblique.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-660-obliterate",
+    "sno": 660,
+    "word": "Obliterate",
+    "phonetic": "/ uh-BLIT-uh-rayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "मिटा देना / पूरी तरह खत्म करना",
+    "englishMeaning": "To destroy completely",
+    "trick": "'Ob'+'Literal' — किसी चीज़ को Literally खत्म कर देना यानी मिटा देना।",
+    "synonyms": [
+      "Erase",
+      "Annihilate",
+      "Wipe out"
+    ],
+    "antonyms": [
+      "Create",
+      "Build",
+      "Preserve"
+    ],
+    "example": "The fraud completely obliterated the family's life savings.",
+    "imageUrl": "/picture-vocab/660-obliterate.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-661-oblivion",
+    "sno": 661,
+    "word": "Oblivion",
+    "phonetic": "/ uh-BLIV-ee-uhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "विस्मृति / भुला दिया जाना",
+    "englishMeaning": "The state of being forgotten",
+    "trick": "'ओ भूल' — \"ओ, भूल गए!\" यानी पूरी तरह भुला दिया जाना (विस्मृति)।",
+    "synonyms": [
+      "Forgetfulness",
+      "Obscurity",
+      "Amnesia"
+    ],
+    "antonyms": [
+      "Awareness",
+      "Remembrance",
+      "Memory"
+    ],
+    "example": "Great achievements of the old era have faded into oblivion.",
+    "imageUrl": "/picture-vocab/661-oblivion.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-662-obscurum",
+    "sno": 662,
+    "word": "Obscurum",
+    "phonetic": "/ ob-SKYOOR-uhm /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "गहरा अंधेरा / तिमिर",
+    "englishMeaning": "Darkness or obscurity",
+    "trick": "'O! Scary Room' — घुप्प अंधेरा कमरा = गहरा अंधकार।",
+    "synonyms": [
+      "Darkness",
+      "Gloom",
+      "Obscurity"
+    ],
+    "antonyms": [
+      "Light",
+      "Brightness",
+      "Clarity"
+    ],
+    "example": "The obscurum of the cave made exploration dangerous.",
+    "imageUrl": "/picture-vocab/662-obscurum.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-663-obsecrate",
+    "sno": 663,
+    "word": "Obsecrate",
+    "phonetic": "/ OB-si-krayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "गिड़गिड़ाकर विनती करना",
+    "englishMeaning": "To beg or entreat earnestly",
+    "trick": "'Ob'+'Sake' — \"For God's Sake!\" कहकर बार-बार गिड़गिड़ाना, यानी विनती करना।",
+    "synonyms": [
+      "Beg",
+      "Implore",
+      "Beseech"
+    ],
+    "antonyms": [
+      "Demand",
+      "Command",
+      "Refuse"
+    ],
+    "example": "The farmers obsecrated the bank manager for more time to repay the loan.",
+    "imageUrl": "/picture-vocab/663-obsecrate.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-664-obsequious",
+    "sno": 664,
+    "word": "Obsequious",
+    "phonetic": "/ uhb-SEE-kwee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "चापलूस / जी-हुज़ूरी करने वाला",
+    "englishMeaning": "Excessively eager to please; servile",
+    "trick": "'Ob'+'See'+'Yes' — बॉस की हर बात पर 'Yes बॉस Yes बॉस' करने वाला चापलूस।",
+    "synonyms": [
+      "Servile",
+      "Fawning",
+      "Sycophantic"
+    ],
+    "antonyms": [
+      "Assertive",
+      "Independent",
+      "Defiant"
+    ],
+    "example": "He surrounded himself with obsequious assistants who never questioned him.",
+    "imageUrl": "/picture-vocab/664-obsequious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-665-obsequy",
+    "sno": 665,
+    "word": "Obsequy",
+    "phonetic": "/ OB-si-kwee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अंतिम संस्कार / शोक समारोह",
+    "englishMeaning": "A funeral ceremony",
+    "trick": "'Last'+'Sequence' — जीवन का आखिरी Sequence, यानी अंतिम संस्कार। (Obsequious = चापलूस)",
+    "synonyms": [
+      "Funeral",
+      "Burial",
+      "Rites"
+    ],
+    "antonyms": [
+      "Birth",
+      "Celebration",
+      "Festivity"
+    ],
+    "example": "The obsequies of the founder were attended by top bankers from across India.",
+    "imageUrl": "/picture-vocab/665-obsequy.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-666-obsolete",
+    "sno": 666,
+    "word": "Obsolete",
+    "phonetic": "/ ob-suh-LEET /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "पुराना / अप्रचलित",
+    "englishMeaning": "No longer in use; outdated",
+    "trick": "'Ab'+'Sholay' — शोले फिल्म के ज़माने की मशीनें अब पुरानी (अप्रचलित) हो चुकी हैं।",
+    "synonyms": [
+      "Outdated",
+      "Antiquated",
+      "Defunct"
+    ],
+    "antonyms": [
+      "Modern",
+      "Current",
+      "Modernized"
+    ],
+    "example": "Passbooks are slowly becoming obsolete due to mobile banking apps.",
+    "imageUrl": "/picture-vocab/666-obsolete.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-667-obstreperous",
+    "sno": 667,
+    "word": "Obstreperous",
+    "phonetic": "/ uhb-STREP-er-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "उपद्रवी / शोर मचाने वाला",
+    "englishMeaning": "Noisy and difficult to control",
+    "trick": "'Obstruction'+'Noise' — जो रास्ते में Obstruction करके भारी Noise (शोर) मचाए।",
+    "synonyms": [
+      "Rowdy",
+      "Unruly",
+      "Boisterous"
+    ],
+    "antonyms": [
+      "Calm",
+      "Obedient",
+      "Quiet"
+    ],
+    "example": "Security was called to remove the obstreperous customer from the branch.",
+    "imageUrl": "/picture-vocab/667-obstreperous.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-668-obviate",
+    "sno": 668,
+    "word": "Obviate",
+    "phonetic": "/ OB-vee-ayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "पहले से रोकना / टाल देना",
+    "englishMeaning": "To prevent or avoid",
+    "trick": "'Avoid it' — मुसीबत को पहले ही Avoid कर देना, ताकि वो आए ही नहीं।",
+    "synonyms": [
+      "Prevent",
+      "Avert",
+      "Preclude"
+    ],
+    "antonyms": [
+      "Cause",
+      "Provoke",
+      "Create"
+    ],
+    "example": "Proper documentation can obviate the need for lengthy verification.",
+    "imageUrl": "/picture-vocab/668-obviate.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-669-officious",
+    "sno": 669,
+    "word": "Officious",
+    "phonetic": "/ uh-FISH-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "दखलअंदाज़ / हुक्म चलाने वाला",
+    "englishMeaning": "Asserting authority in an annoying, meddlesome way",
+    "trick": "'Office' — ऑफिस में जो बिना मांगे हर किसी के काम में टांग अड़ाए।",
+    "synonyms": [
+      "Meddlesome",
+      "Intrusive",
+      "Interfering"
+    ],
+    "antonyms": [
+      "Helpful",
+      "Accommodating",
+      "Modest"
+    ],
+    "example": "Nobody likes an officious colleague who gives unwanted advice.",
+    "imageUrl": "/picture-vocab/669-officious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-670-ogle",
+    "sno": 670,
+    "word": "Ogle",
+    "phonetic": "/ OH-guhl /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "घूरना / अशिष्ट रूप से देखना",
+    "englishMeaning": "To stare at someone in a lecherous or offensive way",
+    "trick": "'O'+गोल — आँखें 'O' जैसी गोल-गोल करके किसी को घूरना।",
+    "synonyms": [
+      "Stare",
+      "Gawk",
+      "Leer"
+    ],
+    "antonyms": [
+      "Ignore",
+      "Glance",
+      "Respect"
+    ],
+    "example": "It is considered rude to ogle at people in public places.",
+    "imageUrl": "/picture-vocab/670-ogle.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-671-onerous",
+    "sno": 671,
+    "word": "Onerous",
+    "phonetic": "/ ON-er-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बोझिल / कठिन",
+    "englishMeaning": "Involving a great deal of effort and difficulty",
+    "trick": "'Owner' — घर के मालिक के कंधों पर पूरे परिवार के खर्च का भारी बोझ होता है।",
+    "synonyms": [
+      "Burdensome",
+      "Arduous",
+      "Demanding"
+    ],
+    "antonyms": [
+      "Easy",
+      "Effortless",
+      "Light"
+    ],
+    "example": "Small businesses complained about the onerous compliance rules.",
+    "imageUrl": "/picture-vocab/671-onerous.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-672-opaque",
+    "sno": 672,
+    "word": "Opaque",
+    "phonetic": "/ oh-PAYK /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अपारदर्शी / धुंधला",
+    "englishMeaning": "Not able to be seen through; not transparent",
+    "trick": "'O'+'Pack' — जिसके अंदर कुछ भी दिखे नहीं, बस एक Pack (पैक) जैसा हो।",
+    "synonyms": [
+      "Cloudy",
+      "Murky",
+      "Obscure"
+    ],
+    "antonyms": [
+      "Transparent",
+      "Clear",
+      "Lucid"
+    ],
+    "example": "The bank's pricing structure was so opaque that customers felt cheated.",
+    "imageUrl": "/picture-vocab/672-opaque.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-673-opportune",
+    "sno": 673,
+    "word": "Opportune",
+    "phonetic": "/ op-er-TOON /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "उपयुक्त समय / सही अवसर का",
+    "englishMeaning": "Well-timed; favorable",
+    "trick": "'Opportunity'+'Tune' — बिल्कुल सही अवसर और उपयुक्त समय पर उठाया गया कदम।",
+    "synonyms": [
+      "Timely",
+      "Favorable",
+      "Auspicious"
+    ],
+    "antonyms": [
+      "Inopportune",
+      "Untimely",
+      "Unfavorable"
+    ],
+    "example": "The dip in stock prices provided an opportune moment for long-term investors to buy.",
+    "imageUrl": "/picture-vocab/673-opportune.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-674-opprobrious",
+    "sno": 674,
+    "word": "Opprobrious",
+    "phonetic": "/ uh-PROH-bree-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अपमानजनक / कलंकित",
+    "englishMeaning": "Expressing scorn or criticism",
+    "trick": "'Oppose'+'Bribe' — Bribe लेने वाले का Oppose करते हुए कड़ी निंदा।",
+    "synonyms": [
+      "Disgraceful",
+      "Scornful",
+      "Infamous"
+    ],
+    "antonyms": [
+      "Honorable",
+      "Praiseworthy",
+      "Respectable"
+    ],
+    "example": "The opprobrious comments against the board hurt investor confidence.",
+    "imageUrl": "/picture-vocab/674-opprobrious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-675-opprobrium",
+    "sno": 675,
+    "word": "Opprobrium",
+    "phonetic": "/ uh-PROH-bree-uhm /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "कड़ी निंदा / कलंक / अपमान",
+    "englishMeaning": "Harsh criticism and public disgrace",
+    "trick": "'Oppose'+'Bribe'+'um' — घोटाला पकड़े जाने पर उस प्रोफेशनल को पूरे समाज में भारी निंदा झेलनी पड़ी।",
+    "synonyms": [
+      "Disgrace",
+      "Infamy",
+      "Shame"
+    ],
+    "antonyms": [
+      "Honor",
+      "Praise",
+      "Respect"
+    ],
+    "example": "The bank faced public opprobrium for charging hidden fees from poor farmers.",
+    "imageUrl": "/picture-vocab/675-opprobrium.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-676-opulent",
+    "sno": 676,
+    "word": "Opulent",
+    "phonetic": "/ OP-yuh-luhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शाही / धनी / भव्य",
+    "englishMeaning": "Luxurious and wealthy",
+    "trick": "'Oh!'+'Pool' — घर में Swimming Pool देखकर सब बोलें 'Oh!', यानी अमीरी और ठाठ-बाट।",
+    "synonyms": [
+      "Luxurious",
+      "Lavish",
+      "Rich"
+    ],
+    "antonyms": [
+      "Poor",
+      "Modest",
+      "Plain"
+    ],
+    "example": "The company hosted an opulent dinner for its foreign investors.",
+    "imageUrl": "/picture-vocab/676-opulent.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-677-oscillate",
+    "sno": 677,
+    "word": "Oscillate",
+    "phonetic": "/ OS-uh-layt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "डोलना / झूलना / दो विचारों के बीच भटकना",
+    "englishMeaning": "To swing back and forth; waver between opinions",
+    "trick": "'इस'+'उस'+'Late' — कभी इस तरफ, कभी उस तरफ झूलते रहे और फैसला Late हो गया।",
+    "synonyms": [
+      "Swing",
+      "Fluctuate",
+      "Waver"
+    ],
+    "antonyms": [
+      "Stabilize",
+      "Steady",
+      "Fix"
+    ],
+    "example": "The rupee continued to oscillate between 83 and 84 against the dollar.",
+    "imageUrl": "/picture-vocab/677-oscillate.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-678-osculate",
+    "sno": 678,
+    "word": "Osculate",
+    "phonetic": "/ OS-kyuh-layt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "चूमना / चुंबन करना",
+    "englishMeaning": "To kiss",
+    "trick": "'Oscar' + 'Late' — ऑस्कर जीतने के बाद एक्ट्रेस ने खुशी से एक-दूसरे को किस किया।",
+    "synonyms": [
+      "Kiss",
+      "Smooch",
+      "Peck"
+    ],
+    "antonyms": [
+      "Reject",
+      "Ignore"
+    ],
+    "example": "The couple osculated in the park, unaware of the people around.",
+    "imageUrl": "/picture-vocab/678-osculate.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-679-ostentatious",
+    "sno": 679,
+    "word": "Ostentatious",
+    "phonetic": "/ os-ten-TAY-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "दिखावटी / आडंबरपूर्ण",
+    "englishMeaning": "Showy; designed to impress",
+    "trick": "'Us'+'Tent' — शादी में इतना महंगा Tent सिर्फ दिखावे के लिए लगाया गया।",
+    "synonyms": [
+      "Showy",
+      "Pretentious",
+      "Flashy"
+    ],
+    "antonyms": [
+      "Modest",
+      "Understated",
+      "Simple"
+    ],
+    "example": "Despite being a billionaire, he avoids an ostentatious lifestyle.",
+    "imageUrl": "/picture-vocab/679-ostentatious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-680-overt",
+    "sno": 680,
+    "word": "Overt",
+    "phonetic": "/ oh-VURT /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "प्रत्यक्ष / खुला हुआ",
+    "englishMeaning": "Done or shown openly; not hidden",
+    "trick": "'Over'+'Vert' — जो बात छुपी न हो बल्कि Over (ऊपर) से सबको साफ़ दिख रही हो।",
+    "synonyms": [
+      "Open",
+      "Obvious",
+      "Visible"
+    ],
+    "antonyms": [
+      "Covert",
+      "Hidden",
+      "Secret"
+    ],
+    "example": "There was no overt sign of financial trouble before the company collapsed.",
+    "imageUrl": "/picture-vocab/680-overt.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-681-palladian",
+    "sno": 681,
+    "word": "Palladian",
+    "phonetic": "/ puh-LAY-dee-uhn /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शास्त्रीय वास्तुकला का",
+    "englishMeaning": "Relating to a classical architectural style",
+    "trick": "'Palace' — Palace जैसी खंभों वाली शानदार इमारत।",
+    "synonyms": [
+      "Classical",
+      "Elegant",
+      "Architectural"
+    ],
+    "antonyms": [
+      "Modern",
+      "Simple",
+      "Plain"
+    ],
+    "example": "The bank's Palladian facade attracted heritage lovers from across the city.",
+    "imageUrl": "/picture-vocab/681-palladian.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-682-palliate",
+    "sno": 682,
+    "word": "Palliate",
+    "phonetic": "/ PAL-ee-ayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "कम करना / दर्द या लक्षण घटाना",
+    "englishMeaning": "To reduce the severity of pain or a problem without curing",
+    "trick": "'पल' — दवा जो पल भर दर्द कम करे, जड़ से इलाज नहीं।",
+    "synonyms": [
+      "Alleviate",
+      "Mitigate",
+      "Ease"
+    ],
+    "antonyms": [
+      "Aggravate",
+      "Worsen",
+      "Intensify"
+    ],
+    "example": "The scheme palliates poverty but does not solve its root cause.",
+    "imageUrl": "/picture-vocab/682-palliate.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-683-paltry",
+    "sno": 683,
+    "word": "Paltry",
+    "phonetic": "/ PAWL-tree /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "तुच्छ / बहुत कम",
+    "englishMeaning": "Small or meager to the point of being insignificant",
+    "trick": "'पल्ले'+'Try' — कितनी भी Try करो, पल्ले कुछ न पड़े, यानी बहुत मामूली रकम।",
+    "synonyms": [
+      "Meager",
+      "Insignificant",
+      "Trivial"
+    ],
+    "antonyms": [
+      "Substantial",
+      "Significant",
+      "Considerable"
+    ],
+    "example": "A paltry fine of ₹500 is no deterrent for large corporate frauds.",
+    "imageUrl": "/picture-vocab/683-paltry.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-684-panacea",
+    "sno": 684,
+    "word": "Panacea",
+    "phonetic": "/ pan-uh-SEE-uh /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "रामबाण इलाज / सर्वरोगहारी उपाय",
+    "englishMeaning": "A remedy for all problems or diseases",
+    "trick": "'Pan'+'Cure' — Pan (सब) बीमारियों का Cure (इलाज) करने वाली रामबाण दवा।",
+    "synonyms": [
+      "Cure-all",
+      "Elixir",
+      "Remedy"
+    ],
+    "antonyms": [
+      "Poison",
+      "Disease",
+      "Curse"
+    ],
+    "example": "Digital payments are not a panacea for all financial inclusion challenges.",
+    "imageUrl": "/picture-vocab/684-panacea.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-685-panegyric",
+    "sno": 685,
+    "word": "Panegyric",
+    "phonetic": "/ pan-i-JIR-ik /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "विस्तृत प्रशंसा भाषण",
+    "englishMeaning": "A speech or text of elaborate praise",
+    "trick": "'Pan'+'e'+'Geet' — सबके (Pan) सामने तारीफ़ के गीत गाना, यानी भव्य प्रशंसा।",
+    "synonyms": [
+      "Eulogy",
+      "Tribute",
+      "Encomium"
+    ],
+    "antonyms": [
+      "Criticism",
+      "Tirade",
+      "Denunciation"
+    ],
+    "example": "The retiring chairman received a heartfelt panegyric from his successor.",
+    "imageUrl": "/picture-vocab/685-panegyric.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-686-paradigm",
+    "sno": 686,
+    "word": "Paradigm",
+    "phonetic": "/ PAR-uh-dahym /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "नमूना / प्रतिमान / आदर्श ढांचा",
+    "englishMeaning": "A typical example, pattern, or model",
+    "trick": "'Para'+'Design' — सोचने या काम करने का Design (ढांचा)। Paradigm Shift = सोच में बड़ा बदलाव।",
+    "synonyms": [
+      "Model",
+      "Pattern",
+      "Framework"
+    ],
+    "antonyms": [
+      "Anomaly",
+      "Deviation",
+      "Exception"
+    ],
+    "example": "Mobile banking has brought a paradigm shift in how people manage money.",
+    "imageUrl": "/picture-vocab/686-paradigm.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-687-paragon",
+    "sno": 687,
+    "word": "Paragon",
+    "phonetic": "/ PAR-uh-gon /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "आदर्श उदाहरण / सर्वोत्तम नमूना",
+    "englishMeaning": "A perfect model of excellence",
+    "trick": "'Para'+'Gone' — मज़बूती के मामले में पैरागॉन चप्पल सालों से एक आदर्श उदाहरण रही है।",
+    "synonyms": [
+      "Epitome",
+      "Exemplar",
+      "Model"
+    ],
+    "antonyms": [
+      "Failure",
+      "Flawed example",
+      "Worst"
+    ],
+    "example": "The former governor was considered a paragon of integrity and wisdom.",
+    "imageUrl": "/picture-vocab/687-paragon.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-688-paramount",
+    "sno": 688,
+    "word": "Paramount",
+    "phonetic": "/ PAR-uh-mount /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "सर्वोपरि / सबसे महत्वपूर्ण",
+    "englishMeaning": "More important than anything else",
+    "trick": "'Para'+'Mount' — जो Para (सबसे ऊपर) Mount (पहाड़) की तरह सर्वोच्च हो।",
+    "synonyms": [
+      "Supreme",
+      "Foremost",
+      "Chief"
+    ],
+    "antonyms": [
+      "Minor",
+      "Inferior",
+      "Secondary"
+    ],
+    "example": "Customer trust is paramount for any banking institution.",
+    "imageUrl": "/picture-vocab/688-paramount.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-689-pariah",
+    "sno": 689,
+    "word": "Pariah",
+    "phonetic": "/ puh-RAHY-uh /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "बहिष्कृत व्यक्ति / अछूत",
+    "englishMeaning": "A social outcast",
+    "trick": "'Paraya' — जिसे समाज या ग्रुप ने पराया मानकर बाहर निकाल दिया हो यानी बहिष्कृत।",
+    "synonyms": [
+      "Outcast",
+      "Exile",
+      "Reject"
+    ],
+    "antonyms": [
+      "Insider",
+      "Accepted",
+      "Beloved"
+    ],
+    "example": "After the massive accounting fraud, the founder became a corporate pariah.",
+    "imageUrl": "/picture-vocab/689-pariah.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-690-parsimonious",
+    "sno": 690,
+    "word": "Parsimonious",
+    "phonetic": "/ pahr-suh-MOH-nee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "कंजूस / कृपण",
+    "englishMeaning": "Extremely unwilling to spend money",
+    "trick": "'Purse'+'Money' — जो Purse से Money निकालने में जान दे दे वो महा कंजूस है।",
+    "synonyms": [
+      "Stingy",
+      "Miserly",
+      "Tight-fisted"
+    ],
+    "antonyms": [
+      "Generous",
+      "Liberal",
+      "Extravagant"
+    ],
+    "example": "The parsimonious businessman refused to upgrade the old office computers.",
+    "imageUrl": "/picture-vocab/690-parsimonious.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-691-partisan",
+    "sno": 691,
+    "word": "Partisan",
+    "phonetic": "/ PAR-ti-zuhn /",
+    "partOfSpeech": "Adjective/Noun",
+    "hindiMeaning": "पक्षपाती / पूर्वाग्रही",
+    "englishMeaning": "Prejudiced in favor of a particular cause",
+    "trick": "'Party'+'San' — जो हर बात में अपनी Party (पार्टी) का ही पक्ष ले।",
+    "synonyms": [
+      "Biased",
+      "Prejudiced",
+      "One-sided"
+    ],
+    "antonyms": [
+      "Impartial",
+      "Neutral",
+      "Objective"
+    ],
+    "example": "A central bank must remain non-partisan and free from political pressure.",
+    "imageUrl": "/picture-vocab/691-partisan.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-692-paucity",
+    "sno": 692,
+    "word": "Paucity",
+    "phonetic": "/ PAW-si-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "कमी / अभाव",
+    "englishMeaning": "Scarcity; a small quantity",
+    "trick": "'Pav'+'City' — पूरी सिटी में सिर्फ पाव भर अनाज बचा है यानी भारी कमी।",
+    "synonyms": [
+      "Scarcity",
+      "Shortage",
+      "Dearth"
+    ],
+    "antonyms": [
+      "Abundance",
+      "Plenty",
+      "Surplus"
+    ],
+    "example": "Due to a paucity of time, the committee could not discuss all the proposals.",
+    "imageUrl": "/picture-vocab/692-paucity.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-693-peculiar",
+    "sno": 693,
+    "word": "Peculiar",
+    "phonetic": "/ pih-KYOOL-yer /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अजीब / विशेष",
+    "englishMeaning": "Strange or odd; belonging exclusively to someone",
+    "trick": "'Pick'+'Uliar' — हर जगह से Pick करके अलग और अजीब।",
+    "synonyms": [
+      "Odd",
+      "Strange",
+      "Unusual"
+    ],
+    "antonyms": [
+      "Normal",
+      "Ordinary",
+      "Common"
+    ],
+    "example": "The customer had a peculiar habit of counting coins three times.",
+    "imageUrl": "/picture-vocab/693-peculiar.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-694-pejorative",
+    "sno": 694,
+    "word": "Pejorative",
+    "phonetic": "/ pi-JOR-uh-tiv /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अपमानजनक / निंदात्मक",
+    "englishMeaning": "Expressing disapproval or insult",
+    "trick": "'Page'+'Zero'+'Rate' — किसी के काम को ज़ीरो रेटिंग देकर उसके लिए अपमानजनक शब्द बोलना।",
+    "synonyms": [
+      "Derogatory",
+      "Disparaging",
+      "Insulting"
+    ],
+    "antonyms": [
+      "Complimentary",
+      "Praise",
+      "Respectful"
+    ],
+    "example": "Avoid using pejorative terms when writing a professional review.",
+    "imageUrl": "/picture-vocab/694-pejorative.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-695-pellucid",
+    "sno": 695,
+    "word": "Pellucid",
+    "phonetic": "/ puh-LOO-sid /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बिल्कुल स्पष्ट / पारदर्शी",
+    "englishMeaning": "Transparently clear",
+    "trick": "'Pearl'+'Lucid' — Pearl (मोती) की तरह Lucid (बिल्कुल साफ़) और स्पष्ट।",
+    "synonyms": [
+      "Transparent",
+      "Lucid",
+      "Clear"
+    ],
+    "antonyms": [
+      "Opaque",
+      "Murky",
+      "Vague"
+    ],
+    "example": "The RBI governor gave a pellucid explanation of the new policy.",
+    "imageUrl": "/picture-vocab/695-pellucid.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-696-penchant",
+    "sno": 696,
+    "word": "Penchant",
+    "phonetic": "/ PEN-chuhnt /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "लगाव / विशेष रुचि / झुकाव",
+    "englishMeaning": "A strong liking or preference",
+    "trick": "'Pen'+'Chant' — Pen से Chant (गीत) लिखने का बड़ा लगाव।",
+    "synonyms": [
+      "Liking",
+      "Fondness",
+      "Inclination"
+    ],
+    "antonyms": [
+      "Dislike",
+      "Aversion",
+      "Disinterest"
+    ],
+    "example": "She has a penchant for solving complex mathematical puzzles.",
+    "imageUrl": "/picture-vocab/696-penchant.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-697-penitent",
+    "sno": 697,
+    "word": "Penitent",
+    "phonetic": "/ PEN-i-tuhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "पछताने वाला / पश्चातापी",
+    "englishMeaning": "Feeling sincere regret for wrongdoing",
+    "trick": "'Pain'+'it' — गलती का Pain दिल में हो, यानी सच्चे मन से पछताने वाला।",
+    "synonyms": [
+      "Remorseful",
+      "Repentant",
+      "Apologetic"
+    ],
+    "antonyms": [
+      "Unrepentant",
+      "Defiant",
+      "Shameless"
+    ],
+    "example": "The penitent defaulter wrote an apology letter to the bank manager.",
+    "imageUrl": "/picture-vocab/697-penitent.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-698-penurious",
+    "sno": 698,
+    "word": "Penurious",
+    "phonetic": "/ puh-NOOR-ee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अति कंजूस / दरिद्र",
+    "englishMeaning": "Extremely poor or stingy",
+    "trick": "'Penny'+'urious' — Penny-Penny जोड़कर जीने वाला।",
+    "synonyms": [
+      "Destitute",
+      "Miserly",
+      "Indigent"
+    ],
+    "antonyms": [
+      "Wealthy",
+      "Generous",
+      "Affluent"
+    ],
+    "example": "The penurious landlord refused to fix the leaking roof for years.",
+    "imageUrl": "/picture-vocab/698-penurious.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-699-penury",
+    "sno": 699,
+    "word": "Penury",
+    "phonetic": "/ PEN-yuh-ree /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "गरीबी / दरिद्रता",
+    "englishMeaning": "Extreme poverty",
+    "trick": "'Pen'+'Nahi' — जिसके पास एक Pen खरीदने तक का पैसा न हो वो घोर गरीबी में है।",
+    "synonyms": [
+      "Poverty",
+      "Destitution",
+      "Indigence"
+    ],
+    "antonyms": [
+      "Wealth",
+      "Prosperity",
+      "Affluence"
+    ],
+    "example": "Bad investments drove the once-wealthy family into penury.",
+    "imageUrl": "/picture-vocab/699-penury.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-700-peremptory",
+    "sno": 700,
+    "word": "Peremptory",
+    "phonetic": "/ puh-REMP-tuh-ree /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "निर्णायक / बिना बहस के हुक्म देने वाला",
+    "englishMeaning": "Insisting on immediate attention or obedience",
+    "trick": "'Pre'+'Emperor' — Emperor (सम्राट) की तरह तुरंत हुक्म देना, कोई बहस नहीं।",
+    "synonyms": [
+      "Authoritative",
+      "Dictatorial",
+      "Imperious"
+    ],
+    "antonyms": [
+      "Humble",
+      "Submissive",
+      "Yielding"
+    ],
+    "example": "The peremptory tone of the email offended even senior employees.",
+    "imageUrl": "/picture-vocab/700-peremptory.webp",
     "accentColor": "teal"
   }
 ];
