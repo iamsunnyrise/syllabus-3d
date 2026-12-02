@@ -109,6 +109,7 @@ const FixedPrepositionsView = lazyWithOfflineRetry(() => import('./FixedPreposit
 const ThemeBasedIdiomsView = lazyWithOfflineRetry(() => import('./ThemeBasedIdiomsView').then(m => ({ default: m.ThemeBasedIdiomsView })));
 const PictureVocabView = lazyWithOfflineRetry(() => import('./PictureVocabView').then(m => ({ default: m.PictureVocabView })));
 const IdiomsExamView = lazyWithOfflineRetry(() => import('./IdiomsExamView').then(m => ({ default: m.IdiomsExamView })));
+const OwsExamView = lazyWithOfflineRetry(() => import('./OwsExamView').then(m => ({ default: m.OwsExamView })));
 import { 
   LEVEL_1_SET_01_WORDS, 
   LEVEL_1_SET_02_WORDS, 
@@ -817,6 +818,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const [vocabTypeFilter, setVocabTypeFilter] = useState<'all' | 'word' | 'ows' | 'idiom' | 'root'>('word');
   const [idiomSubMode, setIdiomSubMode] = useState<'themes' | 'sets'>('themes');
   const [idiomSetsViewMode, setIdiomSetsViewMode] = useState<'cards' | 'exam'>('cards');
+  const [owsViewMode, setOwsViewMode] = useState<'cards' | 'exam'>('cards');
   const [activeLevel, setActiveLevel] = useState<VocabLevel>('level-1');
   const [activeSet, setActiveSet] = useState<string>('set-01');
   const [activeCardIndex, setActiveCardIndex] = useState(0);
@@ -993,6 +995,14 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
     return allIdiomItems.filter(item => item.level === activeLevel && item.set === activeSet);
   }, [allIdiomItems, activeLevel, activeSet]);
 
+  const allOwsItems = useMemo(() => {
+    return DEFAULT_VOCAB_DATA.filter(item => item.type === 'ows');
+  }, []);
+
+  const activeOwsSetItems = useMemo(() => {
+    return allOwsItems.filter(item => item.level === 'level-1' && item.set === activeSet);
+  }, [allOwsItems, activeSet]);
+
   const currentFlashcard = filteredVocab[activeCardIndex] || filteredVocab[0];
 
   const handleNextCard = () => {
@@ -1026,6 +1036,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
     if (
       activeTab !== 'vocab' ||
       vocabSubTab === 'picture-vocab' ||
+      (vocabSubTab === 'ows' && owsViewMode === 'exam') ||
       (vocabSubTab === 'idioms' && (idiomSubMode === 'themes' || idiomSetsViewMode === 'exam'))
     ) {
       return;
@@ -1774,8 +1785,11 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
               )}
 
-              {/* Top Control Bar: Search + Category Pills (Hidden inside Idioms Exam Test) */}
-              {!(vocabSubTab === 'idioms' && idiomSubMode === 'sets' && idiomSetsViewMode === 'exam') && (
+              {/* Top Control Bar: Search + Category Pills (Hidden inside Exam Modes) */}
+              {!(
+                (vocabSubTab === 'idioms' && idiomSubMode === 'sets' && idiomSetsViewMode === 'exam') ||
+                (vocabSubTab === 'ows' && owsViewMode === 'exam')
+              ) && (
                 <div className="flex flex-col gap-3 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
                   {/* Search Input */}
                   <div className="relative w-full">
@@ -1831,8 +1845,41 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         </p>
                       </div>
                     </div>
-                    <div className="flex items-center gap-2 text-xs font-mono font-bold text-slate-600 dark:text-slate-300 self-start sm:self-auto">
-                      <span className="px-2.5 py-1 rounded-xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 text-emerald-600 dark:text-emerald-400 shadow-2xs">
+                    <div className="flex items-center gap-2 flex-wrap self-start sm:self-auto">
+                      <div className="flex items-center gap-1 p-1 rounded-xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            soundManager.playClick();
+                            setOwsViewMode('cards');
+                          }}
+                          className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                            owsViewMode === 'cards'
+                              ? 'bg-blue-600 text-white shadow-xs font-black'
+                              : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5'
+                          }`}
+                        >
+                          <BookOpen className="w-3.5 h-3.5" />
+                          <span>Study Cards</span>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            soundManager.playClick();
+                            setOwsViewMode('exam');
+                          }}
+                          className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                            owsViewMode === 'exam'
+                              ? 'bg-indigo-600 text-white shadow-xs font-black'
+                              : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5'
+                          }`}
+                        >
+                          <ClipboardCheck className="w-3.5 h-3.5" />
+                          <span>SSC Exam Test</span>
+                        </button>
+                      </div>
+
+                      <span className="px-2.5 py-1.5 rounded-xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 text-emerald-600 dark:text-emerald-400 text-xs font-mono font-bold shadow-2xs">
                         ✓ {DEFAULT_VOCAB_DATA.filter(w => w.type === 'ows' && masteredVocabIds.has(w.id)).length} Mastered
                       </span>
                     </div>
@@ -2231,6 +2278,25 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   setActiveCardIndex(0);
                 }}
                 onBackToCards={() => setIdiomSetsViewMode('cards')}
+              />
+            </Suspense>
+          ) : vocabSubTab === 'ows' && owsViewMode === 'exam' ? (
+            <Suspense fallback={
+              <div className="w-full h-72 flex flex-col items-center justify-center rounded-2xl bg-slate-100/60 dark:bg-white/[0.02] border border-slate-200/60 dark:border-white/5 animate-pulse">
+                <ClipboardCheck className="w-8 h-8 text-blue-500 animate-spin mb-3" />
+                <span className="text-sm font-bold text-slate-700 dark:text-slate-300">Loading SSC CGL OWS Exam...</span>
+              </div>
+            }>
+              <OwsExamView
+                setId={activeSet}
+                setLabel={HIGH_YIELD_LEVELS[0].sets.find(s => s.id === activeSet)?.label || activeSet}
+                setOws={activeOwsSetItems}
+                allOws={allOwsItems}
+                onSelectSet={(targetSetId) => {
+                  setActiveSet(targetSetId);
+                  setActiveCardIndex(0);
+                }}
+                onBackToCards={() => setOwsViewMode('cards')}
               />
             </Suspense>
           ) : (
