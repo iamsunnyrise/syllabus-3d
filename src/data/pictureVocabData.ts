@@ -1,6 +1,6 @@
 // ============================================================================
 // PICTURE VOCABULARY DATA (VISUAL MNEMONIC DICTIONARY)
-// Extracted from E:\picture vocabulary\picture vocab.pdf (Words 1–200)
+// Extracted from E:\picture vocabulary\picture vocab.pdf (Words 1–300)
 // ============================================================================
 
 export interface PictureVocabWord {
@@ -4598,6 +4598,2294 @@ export const PICTURE_VOCAB_WORDS: PictureVocabWord[] = [
     ],
     "example": "Even a cursory glance at the balance sheet shows the company is in loss.",
     "imageUrl": "/picture-vocab/200-cursory.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-201-curtail",
+    "sno": 201,
+    "word": "Curtail",
+    "phonetic": "/ ker-TAYL /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "कम करना / कटौती करना / घटाना",
+    "englishMeaning": "To reduce or cut short",
+    "trick": "'Cut'+'Tail' — कुत्ते की पूँछ (Tail) Cut करके छोटा कर देना यानी कटौती करना।",
+    "synonyms": [
+      "Reduce",
+      "Trim",
+      "Cut back"
+    ],
+    "antonyms": [
+      "Extend",
+      "Expand",
+      "Increase"
+    ],
+    "example": "The company decided to curtail its travel expenses to save money.",
+    "imageUrl": "/picture-vocab/201-curtail.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-202-cynosure",
+    "sno": 202,
+    "word": "Cynosure",
+    "phonetic": "/ SAHY-nuh-shoor /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "आकर्षण का केंद्र",
+    "englishMeaning": "A person or thing that is the center of attention",
+    "trick": "'Cine'+'Sure' — Cine (सिनेमा) स्टार जहाँ जाए, Sure है सबकी नज़रें उसी पर होंगी।",
+    "synonyms": [
+      "Center of attention",
+      "Focal point",
+      "Star"
+    ],
+    "antonyms": [
+      "Outcast",
+      "Ignored",
+      "Forgotten"
+    ],
+    "example": "The new CEO was the cynosure of all eyes at the bank's annual gala.",
+    "imageUrl": "/picture-vocab/202-cynosure.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-203-dapper",
+    "sno": 203,
+    "word": "Dapper",
+    "phonetic": "/ DAP-er /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "छरहरा / स्मार्ट / बना-ठना",
+    "englishMeaning": "Neat and trim in dress and appearance",
+    "trick": "'Daftar' — Dapper ≈ दफ़्तर; दफ़्तर जाने के लिए बना-ठना, स्मार्ट तैयार होकर निकलना।",
+    "synonyms": [
+      "Smart",
+      "Spruce",
+      "Stylish"
+    ],
+    "antonyms": [
+      "Untidy",
+      "Scruffy",
+      "Slovenly"
+    ],
+    "example": "The dapper banker charmed every client at the conference.",
+    "imageUrl": "/picture-vocab/203-dapper.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-204-dappled",
+    "sno": 204,
+    "word": "Dappled",
+    "phonetic": "/ DAP-uhld /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "धब्बों वाला / चितकबरा",
+    "englishMeaning": "Marked with spots or patches of color",
+    "trick": "'Dhabba'+'led' — धब्बों वाला, जैसे चितकबरी गाय।",
+    "synonyms": [
+      "Spotted",
+      "Speckled",
+      "Mottled"
+    ],
+    "antonyms": [
+      "Plain",
+      "Uniform",
+      "Solid"
+    ],
+    "example": "The dappled sunlight through the trees created a peaceful mood.",
+    "imageUrl": "/picture-vocab/204-dappled.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-205-daunt",
+    "sno": 205,
+    "word": "Daunt",
+    "phonetic": "/ DAWNT /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "डराना / हतोत्साहित करना",
+    "englishMeaning": "To make someone feel intimidated",
+    "trick": "'Daant' — पापा की ज़ोरदार डांट बच्चों को डरा देती है।",
+    "synonyms": [
+      "Intimidate",
+      "Frighten",
+      "Discourage"
+    ],
+    "antonyms": [
+      "Encourage",
+      "Inspire",
+      "Reassure"
+    ],
+    "example": "Do not let the difficulty of the RBI exam daunt you.",
+    "imageUrl": "/picture-vocab/205-daunt.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-206-dearth",
+    "sno": 206,
+    "word": "Dearth",
+    "phonetic": "/ DURTH /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "भारी कमी / अभाव",
+    "englishMeaning": "A severe scarcity or lack",
+    "trick": "'Death' — Death जैसी भारी कमी।",
+    "synonyms": [
+      "Scarcity",
+      "Shortage",
+      "Lack"
+    ],
+    "antonyms": [
+      "Abundance",
+      "Plenty",
+      "Excess"
+    ],
+    "example": "There is a dearth of skilled banking professionals in rural branches.",
+    "imageUrl": "/picture-vocab/206-dearth.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-207-debacle",
+    "sno": 207,
+    "word": "Debacle",
+    "phonetic": "/ dey-BAH-kuhl /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "भारी विफलता / पराजय / पतन",
+    "englishMeaning": "A sudden and ignominious failure",
+    "trick": "'Dabba'+'Gol' — प्रोजेक्ट फेल हो गया और कंपनी का डब्बा गुल हो गया।",
+    "synonyms": [
+      "Failure",
+      "Fiasco",
+      "Catastrophe"
+    ],
+    "antonyms": [
+      "Success",
+      "Triumph",
+      "Victory"
+    ],
+    "example": "After the product launch debacle, the marketing head resigned.",
+    "imageUrl": "/picture-vocab/207-debacle.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-208-debag",
+    "sno": 208,
+    "word": "Debag",
+    "phonetic": "/ dih-BAG /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "पैंट उतारना (जबरदस्ती)",
+    "englishMeaning": "To remove someone's trousers by force",
+    "trick": "'De'+'Baggy' — किसी की ढीली Baggy पैंट जबरदस्ती De (उतार) देना।",
+    "synonyms": [
+      "Unpants",
+      "Disrobe"
+    ],
+    "antonyms": [
+      "Dress",
+      "Clothe"
+    ],
+    "example": "The school bullies were suspended for trying to debag a junior student.",
+    "imageUrl": "/picture-vocab/208-debag.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-209-debase",
+    "sno": 209,
+    "word": "Debase",
+    "phonetic": "/ dih-BAYS /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "अवमूल्यन करना / गिराना",
+    "englishMeaning": "To lower in quality or value",
+    "trick": "'De'+'Base' — Base (नींव) को De (नीचे) करना यानी गिराना।",
+    "synonyms": [
+      "Degrade",
+      "Devalue",
+      "Lower"
+    ],
+    "antonyms": [
+      "Elevate",
+      "Enhance",
+      "Uplift"
+    ],
+    "example": "Counterfeit currency can debase the value of real money.",
+    "imageUrl": "/picture-vocab/209-debase.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-210-debilitate",
+    "sno": 210,
+    "word": "Debilitate",
+    "phonetic": "/ dih-BIL-i-tayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "कमज़ोर करना",
+    "englishMeaning": "To make someone or something physically weak",
+    "trick": "'De'+'Ability' — बीमारी शरीर की Ability कम कर देती है।",
+    "synonyms": [
+      "Weaken",
+      "Enfeeble",
+      "Exhaust"
+    ],
+    "antonyms": [
+      "Strengthen",
+      "Energize",
+      "Invigorate"
+    ],
+    "example": "The prolonged strike could debilitate the national economy.",
+    "imageUrl": "/picture-vocab/210-debilitate.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-211-debonair",
+    "sno": 211,
+    "word": "Debonair",
+    "phonetic": "/ deb-uh-NAIR /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "स्मार्ट और सुशील / बांका",
+    "englishMeaning": "Confident, stylish, and charming",
+    "trick": "'Dev'+'Air' — Dev Anand जैसा Air (अंदाज़) — स्टाइलिश, आत्मविश्वासी और चार्मिंग।",
+    "synonyms": [
+      "Suave",
+      "Charming",
+      "Elegant"
+    ],
+    "antonyms": [
+      "Awkward",
+      "Clumsy",
+      "Uncouth"
+    ],
+    "example": "The debonair host welcomed every guest at the bank's gala dinner.",
+    "imageUrl": "/picture-vocab/211-debonair.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-212-debunk",
+    "sno": 212,
+    "word": "Debunk",
+    "phonetic": "/ dee-BUHNGK /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "पोल खोलना / झूठा साबित करना",
+    "englishMeaning": "To expose a belief or claim as false",
+    "trick": "'De'+'Bunk' — Bunk (बकवास) को De (हटाना) यानी झूठ पकड़ना।",
+    "synonyms": [
+      "Expose",
+      "Disprove",
+      "Refute"
+    ],
+    "antonyms": [
+      "Prove",
+      "Support",
+      "Validate"
+    ],
+    "example": "The RBI debunked rumors about the closure of a private bank.",
+    "imageUrl": "/picture-vocab/212-debunk.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-213-decamp",
+    "sno": 213,
+    "word": "Decamp",
+    "phonetic": "/ dih-KAMP /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "तुरंत भाग जाना",
+    "englishMeaning": "To leave suddenly, often secretly",
+    "trick": "'De'+'Camp' — Camp से De (दूर) भाग जाना।",
+    "synonyms": [
+      "Flee",
+      "Abscond",
+      "Depart"
+    ],
+    "antonyms": [
+      "Stay",
+      "Remain",
+      "Arrive"
+    ],
+    "example": "The fraudster decamped with the investors' money overnight.",
+    "imageUrl": "/picture-vocab/213-decamp.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-214-decant",
+    "sno": 214,
+    "word": "Decant",
+    "phonetic": "/ dih-KANT /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "दूसरे बर्तन में उड़ेलना",
+    "englishMeaning": "To pour liquid from one container to another",
+    "trick": "'De'+'Can' — Can से De (दूसरे बर्तन) में धीरे से डालना।",
+    "synonyms": [
+      "Pour",
+      "Transfer",
+      "Decanter"
+    ],
+    "antonyms": [
+      "Keep",
+      "Retain",
+      "Hold"
+    ],
+    "example": "The waiter decanted the aged red wine before serving.",
+    "imageUrl": "/picture-vocab/214-decant.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-215-decimate",
+    "sno": 215,
+    "word": "Decimate",
+    "phonetic": "/ DES-uh-mayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बड़े पैमाने पर नष्ट करना",
+    "englishMeaning": "To destroy a large portion of something",
+    "trick": "'Desh'+'Mita' — Desi-mate ≈ देश मिटा दे; ऐसा तूफान जो देश का बड़ा हिस्सा मिटा दे।",
+    "synonyms": [
+      "Devastate",
+      "Wipe out",
+      "Ravage"
+    ],
+    "antonyms": [
+      "Preserve",
+      "Protect",
+      "Save"
+    ],
+    "example": "The recession decimated the small business sector across the country.",
+    "imageUrl": "/picture-vocab/215-decimate.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-216-decipher",
+    "sno": 216,
+    "word": "Decipher",
+    "phonetic": "/ dih-SAHY-fer /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "अर्थ निकालना / समझना",
+    "englishMeaning": "To decode or understand something difficult",
+    "trick": "'De'+'Cipher' — कोड (Cipher) को De (हटाना) करना यानी अर्थ निकालना।",
+    "synonyms": [
+      "Decode",
+      "Interpret",
+      "Solve"
+    ],
+    "antonyms": [
+      "Encode",
+      "Obscure",
+      "Confuse"
+    ],
+    "example": "It is difficult to decipher the doctor's handwriting.",
+    "imageUrl": "/picture-vocab/216-decipher.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-217-decorous",
+    "sno": 217,
+    "word": "Decorous",
+    "phonetic": "/ DEK-er-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शालीन / मर्यादित / सभ्य",
+    "englishMeaning": "Polite, proper, and respectful behavior",
+    "trick": "'Decor' — जैसे घर का Decor सलीकेदार होता है, वैसे ही सलीकेदार और शालीन व्यवहार।",
+    "synonyms": [
+      "Proper",
+      "Polite",
+      "Seemly"
+    ],
+    "antonyms": [
+      "Improper",
+      "Rude",
+      "Indecorous"
+    ],
+    "example": "Bank officers are expected to maintain decorous behavior with customers.",
+    "imageUrl": "/picture-vocab/217-decorous.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-218-decoy",
+    "sno": 218,
+    "word": "Decoy",
+    "phonetic": "/ DEE-koi /",
+    "partOfSpeech": "Noun/Verb",
+    "hindiMeaning": "चारा / धोखे का जाल",
+    "englishMeaning": "A fake object used to lure someone into a trap",
+    "trick": "'Dekho'+'Koi' — 'देखो कोई!' कहकर जाल में फँसाना।",
+    "synonyms": [
+      "Lure",
+      "Bait",
+      "Trap"
+    ],
+    "antonyms": [
+      "Genuine",
+      "Authentic",
+      "Real"
+    ],
+    "example": "The police used a decoy car to catch the ATM thieves.",
+    "imageUrl": "/picture-vocab/218-decoy.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-219-decrepit",
+    "sno": 219,
+    "word": "Decrepit",
+    "phonetic": "/ dih-KREP-it /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "जर्जर / टूटा-फूटा",
+    "englishMeaning": "Worn out and ruined by age",
+    "trick": "'Crack'+'Pit' — दीवार में Crack, फर्श में Pit (गड्ढा) — पुराना जर्जर मकान।",
+    "synonyms": [
+      "Dilapidated",
+      "Rickety",
+      "Feeble"
+    ],
+    "antonyms": [
+      "Sturdy",
+      "Robust",
+      "New"
+    ],
+    "example": "The decrepit bank building was finally demolished for renovation.",
+    "imageUrl": "/picture-vocab/219-decrepit.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-220-deface",
+    "sno": 220,
+    "word": "Deface",
+    "phonetic": "/ dih-FAYS /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बिगाड़ना / क्षति पहुँचाना",
+    "englishMeaning": "To spoil the surface or appearance of something",
+    "trick": "'De'+'Face' — Face (चेहरा) बिगाड़ देना।",
+    "synonyms": [
+      "Damage",
+      "Mar"
+    ],
+    "antonyms": [
+      "Beautify",
+      "Preserve",
+      "Restore"
+    ],
+    "example": "Vandals defaced the historic bank building with spray paint.",
+    "imageUrl": "/picture-vocab/220-deface.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-221-defame",
+    "sno": 221,
+    "word": "Defame",
+    "phonetic": "/ dih-FAYM /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बदनाम करना",
+    "englishMeaning": "To damage someone's reputation",
+    "trick": "'De'+'Fame' — Fame (प्रसिद्धि) को De (खत्म) कर देना।",
+    "synonyms": [
+      "Slander",
+      "Libel",
+      "Malign"
+    ],
+    "antonyms": [
+      "Praise",
+      "Honor",
+      "Glorify"
+    ],
+    "example": "The journalist was sued for trying to defame the bank's chairman.",
+    "imageUrl": "/picture-vocab/221-defame.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-222-defenestrate",
+    "sno": 222,
+    "word": "Defenestrate",
+    "phonetic": "/ dee-FEN-uh-strayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "खिड़की से बाहर फेंकना",
+    "englishMeaning": "To throw someone or something out of a window",
+    "trick": "'De Fenk'+'Straight' — 'दे फेंक! Straight खिड़की से बाहर!'",
+    "synonyms": [
+      "Eject",
+      "Expel",
+      "Throw out"
+    ],
+    "antonyms": [
+      "Welcome",
+      "Admit",
+      "Include"
+    ],
+    "example": "The angry shareholders threatened to defenestrate the entire board.",
+    "imageUrl": "/picture-vocab/222-defenestrate.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-223-defer",
+    "sno": 223,
+    "word": "Defer",
+    "phonetic": "/ dih-FUR /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "टालना / स्थगित करना",
+    "englishMeaning": "To postpone or delay",
+    "trick": "'Der'+'Phir' — आज देर हो गई ये मीटिंग फिर कभी करेंगे कहकर काम आगे के लिए टाल देना।",
+    "synonyms": [
+      "Postpone",
+      "Delay",
+      "Suspend"
+    ],
+    "antonyms": [
+      "Advance",
+      "Expedite",
+      "Hasten"
+    ],
+    "example": "The bank agreed to defer his EMI payments for three months.",
+    "imageUrl": "/picture-vocab/223-defer.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-224-deference",
+    "sno": 224,
+    "word": "Deference",
+    "phonetic": "/ DEF-er-uhns /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "सम्मान / आदर",
+    "englishMeaning": "Respectful submission or yielding to another",
+    "trick": "'Reference' — बड़े व्यक्ति का Reference देना यानी सम्मान देना।",
+    "synonyms": [
+      "Respect",
+      "Regard",
+      "Reverence"
+    ],
+    "antonyms": [
+      "Disrespect",
+      "Insolence",
+      "Contempt"
+    ],
+    "example": "He stood up out of deference when the chairman entered the room.",
+    "imageUrl": "/picture-vocab/224-deference.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-225-defile",
+    "sno": 225,
+    "word": "Defile",
+    "phonetic": "/ dih-FAHYL /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "अपवित्र करना",
+    "englishMeaning": "To desecrate or make dirty",
+    "trick": "'Dee Phaila' — गंदगी दी फैला = अपवित्र करना।",
+    "synonyms": [
+      "Pollute",
+      "Contaminate",
+      "Violate"
+    ],
+    "antonyms": [
+      "Purify",
+      "Cleanse",
+      "Sanctify"
+    ],
+    "example": "Vandals tried to defile the temple donation box during the festival.",
+    "imageUrl": "/picture-vocab/225-defile.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-226-deflation",
+    "sno": 226,
+    "word": "Deflation",
+    "phonetic": "/ de-FLAY-shun /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अवस्फीति / मंदी (कीमतों में गिरावट)",
+    "englishMeaning": "A general fall in prices; increase in money's value",
+    "trick": "'De'+'Inflate' — फूला हुआ गुब्बारा पिचकना यानी बाज़ार में पैसों और कीमतों का घट जाना।",
+    "synonyms": [
+      "Price drop",
+      "Contraction",
+      "Decline"
+    ],
+    "antonyms": [
+      "Inflation",
+      "Expansion",
+      "Growth"
+    ],
+    "example": "Prolonged deflation can damage the economy just as much as hyperinflation.",
+    "imageUrl": "/picture-vocab/226-deflation.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-227-deflect",
+    "sno": 227,
+    "word": "Deflect",
+    "phonetic": "/ dih-FLEKT /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "मोड़ना / भटकाना",
+    "englishMeaning": "To turn aside or cause to change direction",
+    "trick": "'De'+'Reflect' — Reflect करने वाली चीज़ को De (दूसरी तरफ) मोड़ना।",
+    "synonyms": [
+      "Divert",
+      "Avert",
+      "Sidetrack"
+    ],
+    "antonyms": [
+      "Focus",
+      "Direct",
+      "Concentrate"
+    ],
+    "example": "The spokesperson tried to deflect questions about the audit failures.",
+    "imageUrl": "/picture-vocab/227-deflect.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-228-defraud",
+    "sno": 228,
+    "word": "Defraud",
+    "phonetic": "/ dih-FRAWD /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "ठगना / धोखा देना",
+    "englishMeaning": "To cheat someone out of money or rights",
+    "trick": "'De'+'Fraud' — पूरी Fraud (धोखाधड़ी) से De (लूट) लेना।",
+    "synonyms": [
+      "Swindle",
+      "Cheat",
+      "Bilk"
+    ],
+    "antonyms": [
+      "Reimburse",
+      "Restore",
+      "Compensate"
+    ],
+    "example": "The fake investment scheme defrauded thousands of poor families.",
+    "imageUrl": "/picture-vocab/228-defraud.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-229-defray",
+    "sno": 229,
+    "word": "Defray",
+    "phonetic": "/ dih-FRAY /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "खर्च वहन करना",
+    "englishMeaning": "To pay a portion of the cost",
+    "trick": "'De'+'Free' — खर्च De (दे) दिया, Trip Free!",
+    "synonyms": [
+      "Cover",
+      "Bear",
+      "Fund"
+    ],
+    "antonyms": [
+      "Charge",
+      "Bill",
+      "Demand"
+    ],
+    "example": "The company agreed to defray the travel expenses of the recruits.",
+    "imageUrl": "/picture-vocab/229-defray.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-230-deft",
+    "sno": 230,
+    "word": "Deft",
+    "phonetic": "/ DEFT /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "कुशल / निपुण",
+    "englishMeaning": "Neatly skillful and quick in movement",
+    "trick": "'Deaf' — भले Deaf है लेकिन मशीन सुधारने में बहुत कुशल है।",
+    "synonyms": [
+      "Skillful",
+      "Nimble",
+      "Adept"
+    ],
+    "antonyms": [
+      "Clumsy",
+      "Awkward",
+      "Inept"
+    ],
+    "example": "The politician handled the controversial questions with deft answers.",
+    "imageUrl": "/picture-vocab/230-deft.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-231-defunct",
+    "sno": 231,
+    "word": "Defunct",
+    "phonetic": "/ dih-FUHNGKT /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बंद हो चुका / अप्रचलित / मृतप्राय",
+    "englishMeaning": "No longer existing or functioning",
+    "trick": "'De'+'Function' — जिस मशीन या कंपनी ने Function (काम) करना बंद कर दिया हो।",
+    "synonyms": [
+      "Extinct",
+      "Obsolete",
+      "Dead"
+    ],
+    "antonyms": [
+      "Active",
+      "Functional",
+      "Operating"
+    ],
+    "example": "Thousand-rupee notes became defunct after the 2016 demonetization.",
+    "imageUrl": "/picture-vocab/231-defunct.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-232-delectable",
+    "sno": 232,
+    "word": "Delectable",
+    "phonetic": "/ dih-LEK-tuh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "स्वादिष्ट / सुहावना",
+    "englishMeaning": "Extremely delicious or delightful",
+    "trick": "'Dil'+'Chahta' — जिसे देखते ही दिल खाने को ललचाए वो बहुत स्वादिष्ट है।",
+    "synonyms": [
+      "Delicious",
+      "Scrumptious",
+      "Delightful"
+    ],
+    "antonyms": [
+      "Disgusting",
+      "Repulsive",
+      "Unappetizing"
+    ],
+    "example": "The bakery next to our branch sells delectable pastries.",
+    "imageUrl": "/picture-vocab/232-delectable.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-233-delectation",
+    "sno": 233,
+    "word": "Delectation",
+    "phonetic": "/ dee-lek-TAY-shuhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "आनंद / खुशी",
+    "englishMeaning": "Great pleasure and enjoyment",
+    "trick": "'Delight'+'ation' — Delight (खुशी) देने वाला आनंद।",
+    "synonyms": [
+      "Delight",
+      "Enjoyment",
+      "Pleasure"
+    ],
+    "antonyms": [
+      "Sorrow",
+      "Pain",
+      "Displeasure"
+    ],
+    "example": "The chef prepared the dish with great care for the guests' delectation.",
+    "imageUrl": "/picture-vocab/233-delectation.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-234-delineate",
+    "sno": 234,
+    "word": "Delineate",
+    "phonetic": "/ dih-LIN-ee-ayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "वर्णन करना / रूपरेखा",
+    "englishMeaning": "To describe or outline precisely",
+    "trick": "'Line' — चारों तरफ Line खींच कर विस्तार से वर्णन करना।",
+    "synonyms": [
+      "Outline",
+      "Describe",
+      "Depict"
+    ],
+    "antonyms": [
+      "Confuse",
+      "Obscure",
+      "Blur"
+    ],
+    "example": "The manager asked him to delineate the new marketing strategy.",
+    "imageUrl": "/picture-vocab/234-delineate.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-235-deliquesce",
+    "sno": 235,
+    "word": "Deliquesce",
+    "phonetic": "/ del-i-KWES /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "नमी सोखकर पिघल जाना",
+    "englishMeaning": "To dissolve by absorbing moisture",
+    "trick": "'De' + 'Liquesce' (Liquid) — नमी सोखकर पिघल जाना।",
+    "synonyms": [
+      "Melt",
+      "Dissolve"
+    ],
+    "antonyms": [
+      "Solidify",
+      "Freeze"
+    ],
+    "example": "The old manuscript began to deliquesce in the damp basement.",
+    "imageUrl": "/picture-vocab/235-deliquesce.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-236-demagogue",
+    "sno": 236,
+    "word": "Demagogue",
+    "phonetic": "/ DEM-uh-gog /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "भड़काऊ नेता / जनोत्तेजक नेता",
+    "englishMeaning": "A political leader who gains support by appealing to emotions and prejudices",
+    "trick": "'Dimag'+'Aag' — ऐसा नेता जो लोगों के दिमाग में भावनाओं की आग भड़का कर वोट बटोरे।",
+    "synonyms": [
+      "Agitator",
+      "Firebrand",
+      "Rabble-rouser"
+    ],
+    "antonyms": [
+      "Statesman",
+      "Leader",
+      "Unifier"
+    ],
+    "example": "A true statesman thinks of the economy, while a demagogue only plays with emotions.",
+    "imageUrl": "/picture-vocab/236-demagogue.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-237-demure",
+    "sno": 237,
+    "word": "Demure",
+    "phonetic": "/ dih-MYOOR /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शर्मीला / संकोची",
+    "englishMeaning": "Shy, modest, and reserved",
+    "trick": "'De' (नीचे) + 'Mure' (मोड़) — नज़रें नीचे मोड़ना।",
+    "synonyms": [
+      "Modest",
+      "Shy",
+      "Reserved"
+    ],
+    "antonyms": [
+      "Bold",
+      "Brazen",
+      "Forward"
+    ],
+    "example": "Despite being a famous actress, she has a very demure personality.",
+    "imageUrl": "/picture-vocab/237-demure.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-238-denigrate",
+    "sno": 238,
+    "word": "Denigrate",
+    "phonetic": "/ DEN-i-grayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बदनाम करना / नीचा दिखाना",
+    "englishMeaning": "To criticize unfairly; to disparage",
+    "trick": "'Down'+'Grade' — किसी की इमेज या काम का Grade जानबूझकर Down करना यानी बदनाम करना।",
+    "synonyms": [
+      "Belittle",
+      "Disparage",
+      "Defame"
+    ],
+    "antonyms": [
+      "Praise",
+      "Honor",
+      "Exalt"
+    ],
+    "example": "You should not denigrate your competitors to sell your own product.",
+    "imageUrl": "/picture-vocab/238-denigrate.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-239-denouement",
+    "sno": 239,
+    "word": "Denouement",
+    "phonetic": "/ dey-noo-MAHN /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अंत / अंतिम परिणाम / समाप्ति",
+    "englishMeaning": "The final resolution of a story or sequence",
+    "trick": "'The'+'End'+'Moment' — किसी फिल्म या नाटक का सबसे आखिरी (अंतिम परिणाम वाला) मोमेंट।",
+    "synonyms": [
+      "Conclusion",
+      "Resolution",
+      "Finale"
+    ],
+    "antonyms": [
+      "Beginning",
+      "Opening",
+      "Start"
+    ],
+    "example": "The merger negotiations reached a happy denouement late last night.",
+    "imageUrl": "/picture-vocab/239-denouement.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-240-deprecate",
+    "sno": 240,
+    "word": "Deprecate",
+    "phonetic": "/ DEP-ri-kayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "निंदा करना / विरोध करना",
+    "englishMeaning": "To express strong disapproval",
+    "trick": "'Appreciate' का उल्टा — निंदा करना।",
+    "synonyms": [
+      "Condemn",
+      "Disapprove",
+      "Deplore"
+    ],
+    "antonyms": [
+      "Approve",
+      "Praise",
+      "Endorse"
+    ],
+    "example": "The new policy was heavily deprecated by the labor unions.",
+    "imageUrl": "/picture-vocab/240-deprecate.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-241-deride",
+    "sno": 241,
+    "word": "Deride",
+    "phonetic": "/ dih-RAHYD /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "मज़ाक उड़ाना",
+    "englishMeaning": "To mock or laugh at contemptuously",
+    "trick": "'Ride' — खराब Ride करोगे तो पीछे बैठे दोस्त मज़ाक उड़ाएंगे।",
+    "synonyms": [
+      "Mock",
+      "Ridicule",
+      "Scoff"
+    ],
+    "antonyms": [
+      "Praise",
+      "Respect",
+      "Admire"
+    ],
+    "example": "It is unprofessional to deride the ideas of your junior colleagues.",
+    "imageUrl": "/picture-vocab/241-deride.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-242-derivative",
+    "sno": 242,
+    "word": "Derivative",
+    "phonetic": "/ di-RIV-uh-tiv /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "व्युत्पन्न / मूल नहीं",
+    "englishMeaning": "Imitative of other work; not original",
+    "trick": "'Derive' — किसी चीज़ से Derive (निकला हुआ) लेकिन नया नहीं।",
+    "synonyms": [
+      "Imitative",
+      "Unoriginal",
+      "Copied"
+    ],
+    "antonyms": [
+      "Innovative",
+      "Novel"
+    ],
+    "example": "Critics dismissed the film as a derivative work with no fresh ideas.",
+    "imageUrl": "/picture-vocab/242-derivative.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-243-derogatory",
+    "sno": 243,
+    "word": "Derogatory",
+    "phonetic": "/ dih-ROG-uh-tawr-ee /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अपमानजनक",
+    "englishMeaning": "Showing a critical or disrespectful attitude",
+    "trick": "'Dhero Gaali' — ढेरों गालियाँ देना = अपमानजनक बातें करना।",
+    "synonyms": [
+      "Disparaging",
+      "Insulting",
+      "Offensive"
+    ],
+    "antonyms": [
+      "Complimentary",
+      "Respectful",
+      "Flattering"
+    ],
+    "example": "Making derogatory comments about competitors is against company policy.",
+    "imageUrl": "/picture-vocab/243-derogatory.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-244-desiccate",
+    "sno": 244,
+    "word": "Desiccate",
+    "phonetic": "/ DES-i-kayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "सुखाना / नमी निकाल देना",
+    "englishMeaning": "To remove moisture from; to dry out completely",
+    "trick": "'Desi'+'Cake' — देसी धूप में रख-रख कर नारियल को पूरा सुखा दिया।",
+    "synonyms": [
+      "Dry",
+      "Dehydrate",
+      "Parch"
+    ],
+    "antonyms": [
+      "Moisten",
+      "Hydrate",
+      "Wet"
+    ],
+    "example": "Severe drought can desiccate thousands of acres of fertile farmland.",
+    "imageUrl": "/picture-vocab/244-desiccate.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-245-desideratum",
+    "sno": 245,
+    "word": "Desideratum",
+    "phonetic": "/ di-sid-uh-RAY-tuhm /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "आवश्यक वस्तु / इच्छित वस्तु",
+    "englishMeaning": "Something desired or needed",
+    "trick": "'Desire'+'Item' — सबसे ज़रूरी चाहत वाली चीज़।",
+    "synonyms": [
+      "Necessity",
+      "Requirement"
+    ],
+    "antonyms": [
+      "Surplus",
+      "Luxury"
+    ],
+    "example": "Clean drinking water is the primary desideratum for the village.",
+    "imageUrl": "/picture-vocab/245-desideratum.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-246-despondent",
+    "sno": 246,
+    "word": "Despondent",
+    "phonetic": "/ dih-SPON-duhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "निराश / हताश / मायूस",
+    "englishMeaning": "In low spirits from loss of hope",
+    "trick": "'Desh'+'Pond' — गाँव का तालाब सूख गया तो सारे किसान निराश और हताश होकर बैठ गए।",
+    "synonyms": [
+      "Hopeless",
+      "Dejected",
+      "Disheartened"
+    ],
+    "antonyms": [
+      "Hopeful",
+      "Optimistic",
+      "Cheerful"
+    ],
+    "example": "Do not feel despondent if you fail in your first attempt; keep trying.",
+    "imageUrl": "/picture-vocab/246-despondent.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-247-despot",
+    "sno": 247,
+    "word": "Despot",
+    "phonetic": "/ DES-puht /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "तानाशाह / निरंकुश",
+    "englishMeaning": "A ruler with absolute power who uses it oppressively",
+    "trick": "'Desh'+'Pati' — जो खुद को पूरे देश का पति (मालिक) समझे और मनमानी करे।",
+    "synonyms": [
+      "Tyrant",
+      "Dictator",
+      "Autocrat"
+    ],
+    "antonyms": [
+      "Democrat",
+      "Republican",
+      "Liberator"
+    ],
+    "example": "The branch manager ruled like a despot, ignoring all feedback.",
+    "imageUrl": "/picture-vocab/247-despot.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-248-desultory",
+    "sno": 248,
+    "word": "Desultory",
+    "phonetic": "/ DES-uhl-tawr-ee /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "असंगत / बिना योजना",
+    "englishMeaning": "Lacking a plan, purpose, or enthusiasm",
+    "trick": "'De'+'Result' — बिना टारगेट के असंगत काम करोगे तो Result नहीं मिलेगा।",
+    "synonyms": [
+      "Random",
+      "Aimless",
+      "Haphazard"
+    ],
+    "antonyms": [
+      "Systematic",
+      "Methodical",
+      "Purposeful"
+    ],
+    "example": "The police made a desultory attempt to find the missing files.",
+    "imageUrl": "/picture-vocab/248-desultory.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-249-deteriorate",
+    "sno": 249,
+    "word": "Deteriorate",
+    "phonetic": "/ dih-TEER-ee-uh-rayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "खराब होना",
+    "englishMeaning": "To become progressively worse",
+    "trick": "'Terror'+'Rate' — टेरर का रेट बढ़ने से हालात खराब होते हैं।",
+    "synonyms": [
+      "Worsen",
+      "Decline",
+      "Degenerate"
+    ],
+    "antonyms": [
+      "Improve",
+      "Enhance",
+      "Recover"
+    ],
+    "example": "The asset quality of the bank began to deteriorate quickly.",
+    "imageUrl": "/picture-vocab/249-deteriorate.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-250-deterrent",
+    "sno": 250,
+    "word": "Deterrent",
+    "phonetic": "/ dih-TUR-uhnt /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "रोकने वाला / निवारक",
+    "englishMeaning": "Something that discourages an action",
+    "trick": "'Darr'+'Rent' — इतना ऊँचा Rent देखकर लोग डर कर रुक जाते हैं = रोकने वाली चीज़।",
+    "synonyms": [
+      "Discouragement",
+      "Check",
+      "Hindrance"
+    ],
+    "antonyms": [
+      "Incentive",
+      "Encouragement",
+      "Motivation"
+    ],
+    "example": "High penalty fees act as a strong deterrent against late credit card payments.",
+    "imageUrl": "/picture-vocab/250-deterrent.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-251-deviate",
+    "sno": 251,
+    "word": "Deviate",
+    "phonetic": "/ DEE-vee-ayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "भटकना / हट जाना / अलग होना",
+    "englishMeaning": "To move away from an established course or standard",
+    "trick": "'De'+'Via' — तय Via (रास्ते) से हटकर De (दूर) चला गया।",
+    "synonyms": [
+      "Diverge",
+      "Stray",
+      "Depart"
+    ],
+    "antonyms": [
+      "Conform",
+      "Follow",
+      "Adhere"
+    ],
+    "example": "The committee did not deviate from the RBI's monetary policy framework.",
+    "imageUrl": "/picture-vocab/251-deviate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-252-devious",
+    "sno": 252,
+    "word": "Devious",
+    "phonetic": "/ DEE-vee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "चालाक / कपटी",
+    "englishMeaning": "Showing a skillful, dishonest way of achieving something",
+    "trick": "'De'+'Via' — सीधे Via (रास्ते) से हटकर चालाकी से जाना।",
+    "synonyms": [
+      "Cunning",
+      "Sneaky",
+      "Crafty"
+    ],
+    "antonyms": [
+      "Honest",
+      "Direct",
+      "Straightforward"
+    ],
+    "example": "The fraudster used a devious scheme to lure investors into a trap.",
+    "imageUrl": "/picture-vocab/252-devious.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-253-diaphanous",
+    "sno": 253,
+    "word": "Diaphanous",
+    "phonetic": "/ dahy-AF-uh-nuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "पारदर्शी / हल्का",
+    "englishMeaning": "Light, delicate and translucent",
+    "trick": "'Diya'+'Fanoos' — दिये के फ़ानूस का पतला काँच, जिसमें से रोशनी आर-पार दिखे।",
+    "synonyms": [
+      "Sheer",
+      "Transparent"
+    ],
+    "antonyms": [
+      "Opaque",
+      "Thick"
+    ],
+    "example": "She wore a diaphanous scarf that caught the sunlight.",
+    "imageUrl": "/picture-vocab/253-diaphanous.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-254-diatribe",
+    "sno": 254,
+    "word": "Diatribe",
+    "phonetic": "/ DAHY-uh-trahyb /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "कड़ी निंदा / तीखा भाषण या हमला",
+    "englishMeaning": "A bitter, abusive criticism",
+    "trick": "'Daya'+'Tribe' — बिना किसी Daya (दया) के किसी पर शब्दों से तीखा प्रहार और कड़ी निंदा करना।",
+    "synonyms": [
+      "Tirade",
+      "Harangue",
+      "Philippic"
+    ],
+    "antonyms": [
+      "Praise",
+      "Tribute",
+      "Eulogy"
+    ],
+    "example": "The union leader launched a long diatribe against the new pension rules.",
+    "imageUrl": "/picture-vocab/254-diatribe.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-255-dichotomy",
+    "sno": 255,
+    "word": "Dichotomy",
+    "phonetic": "/ dahy-KOT-uh-mee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "दो भागों में विभाजन / विरोधाभास",
+    "englishMeaning": "A division into two sharply contrasting parts",
+    "trick": "'Do'+'Cut' — किसी चीज़ को Cut करके दो बिल्कुल अलग और विपरीत भागों में बाँट देना।",
+    "synonyms": [
+      "Division",
+      "Split",
+      "Contrast"
+    ],
+    "antonyms": [
+      "Unity",
+      "Harmony",
+      "Agreement"
+    ],
+    "example": "There is a sharp dichotomy between the booming stock market and slow job growth.",
+    "imageUrl": "/picture-vocab/255-dichotomy.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-256-dictum",
+    "sno": 256,
+    "word": "Dictum",
+    "phonetic": "/ DIK-tuhm /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "आधिकारिक कथन / निर्णय",
+    "englishMeaning": "An authoritative statement or pronouncement",
+    "trick": "'Dictate'+'Tum' — बॉस Dictate करता है: 'Tum यही करोगे!' = आधिकारिक कथन।",
+    "synonyms": [
+      "Pronouncement",
+      "Declaration",
+      "Edict"
+    ],
+    "antonyms": [
+      "Question",
+      "Doubt",
+      "Suggestion"
+    ],
+    "example": "The dictum 'customer is king' is followed by every successful bank.",
+    "imageUrl": "/picture-vocab/256-dictum.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-257-diffident",
+    "sno": 257,
+    "word": "Diffident",
+    "phonetic": "/ DIF-i-duhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "संकोची / झिझकने वाला",
+    "englishMeaning": "Lacking self-confidence; shy",
+    "trick": "'Diff'+'Confident' — Confident से Different (उल्टा) = आत्मविश्वास की कमी, संकोची।",
+    "synonyms": [
+      "Shy",
+      "Timid",
+      "Hesitant"
+    ],
+    "antonyms": [
+      "Confident",
+      "Bold",
+      "Assertive"
+    ],
+    "example": "He was too diffident to express his opinion in the meeting.",
+    "imageUrl": "/picture-vocab/257-diffident.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-258-diffuse",
+    "sno": 258,
+    "word": "Diffuse",
+    "phonetic": "/ dih-FYOOZ /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "फैलाना / बिखेरना / तनाव कम करना",
+    "englishMeaning": "To spread over a wide area or to reduce tension",
+    "trick": "'Fuse' — बल्ब से रोशनी चारों तरफ फैलती है या बम का फ्यूज़ निकाल कर तनाव कम किया जाता है।",
+    "synonyms": [
+      "Spread",
+      "Disperse",
+      "Disseminate"
+    ],
+    "antonyms": [
+      "Concentrate",
+      "Gather",
+      "Focus"
+    ],
+    "example": "New branches were opened to diffuse banking services across remote villages.",
+    "imageUrl": "/picture-vocab/258-diffuse.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-259-digression",
+    "sno": 259,
+    "word": "Digression",
+    "phonetic": "/ di-GRESH-uhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "विषयांतर / भटकाव",
+    "englishMeaning": "A temporary departure from the main subject",
+    "trick": "'Di'+'Progress' — Progress से हटकर किसी और तरफ भटकना।",
+    "synonyms": [
+      "Deviation",
+      "Departure",
+      "Excursion"
+    ],
+    "antonyms": [
+      "Focus",
+      "Continuity",
+      "Convergence"
+    ],
+    "example": "The speaker's constant digressions made the lecture hard to follow.",
+    "imageUrl": "/picture-vocab/259-digression.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-260-dilapidated",
+    "sno": 260,
+    "word": "Dilapidated",
+    "phonetic": "/ dih-LAP-i-day-tid /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "टूटा-फूटा / जर्जर",
+    "englishMeaning": "In a state of disrepair or ruin",
+    "trick": "'Dil pe Peeda' — टूटा-फूटा पुश्तैनी घर देखकर दिल पे पीड़ा होती है।",
+    "synonyms": [
+      "Ruined",
+      "Decayed",
+      "Ramshackle"
+    ],
+    "antonyms": [
+      "Pristine",
+      "Well-maintained",
+      "Sturdy"
+    ],
+    "example": "The bank branch was shifted because the old building was dilapidated.",
+    "imageUrl": "/picture-vocab/260-dilapidated.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-261-dilettante",
+    "sno": 261,
+    "word": "Dilettante",
+    "phonetic": "/ DIL-i-tahnt /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "शौकिया / अधकचरा जानकार",
+    "englishMeaning": "A person who takes up an activity as a hobby but without serious commitment",
+    "trick": "'Dil' + 'Tante' — दिल से सिर्फ शौकिया तौर पर कुछ करने वाला।",
+    "synonyms": [
+      "Amateur",
+      "Dabbler",
+      "Non-professional"
+    ],
+    "antonyms": [
+      "Professional",
+      "Expert",
+      "Specialist"
+    ],
+    "example": "He was dismissed as a dilettante who had no deep knowledge of finance.",
+    "imageUrl": "/picture-vocab/261-dilettante.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-262-diligent",
+    "sno": 262,
+    "word": "Diligent",
+    "phonetic": "/ DIL-i-juhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "मेहनती / परिश्रमी",
+    "englishMeaning": "Showing care and effort in work",
+    "trick": "'Dilli'+'Gent' — दिल्ली के लोग काम में बहुत मेहनती होते हैं।",
+    "synonyms": [
+      "Hardworking",
+      "Industrious",
+      "Assiduous"
+    ],
+    "antonyms": [
+      "Lazy",
+      "Negligent",
+      "Indolent"
+    ],
+    "example": "You need to be highly diligent to clear the SBI PO mains.",
+    "imageUrl": "/picture-vocab/262-diligent.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-263-dirge",
+    "sno": 263,
+    "word": "Dirge",
+    "phonetic": "/ DURJ /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "शोक गीत / मातम का गीत",
+    "englishMeaning": "A mournful song for the dead",
+    "trick": "'Dard'+'Geet' — दर्द से भरा हुआ शोक गीत जो किसी की मृत्यु पर गाया जाता है।",
+    "synonyms": [
+      "Lament",
+      "Elegy",
+      "Requiem"
+    ],
+    "antonyms": [
+      "Anthem",
+      "Jubilee",
+      "Celebration"
+    ],
+    "example": "Critics wrote that the high tax rate would sing a dirge for small startups.",
+    "imageUrl": "/picture-vocab/263-dirge.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-264-disabuse",
+    "sno": 264,
+    "word": "Disabuse",
+    "phonetic": "/ dis-uh-BYOOZ /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "भ्रम दूर करना",
+    "englishMeaning": "To free someone from a mistaken belief",
+    "trick": "'This'+'Ab Use' — 'This (गलत बात) अब Use मत करो' — किसी का भ्रम दूर करना।",
+    "synonyms": [
+      "Enlighten",
+      "Correct",
+      "Undeceive"
+    ],
+    "antonyms": [
+      "Deceive",
+      "Mislead",
+      "Confuse"
+    ],
+    "example": "The RBI clarification disabused investors of the fear of a bank run.",
+    "imageUrl": "/picture-vocab/264-disabuse.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-265-discerning",
+    "sno": 265,
+    "word": "Discerning",
+    "phonetic": "/ dih-SUR-ning /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "विवेकी / समझदार / पारखी",
+    "englishMeaning": "Having or showing good judgment",
+    "trick": "'Dis'+'Scanning' — जो बात को Scanning की तरह ध्यान से देखे वो विवेकी है।",
+    "synonyms": [
+      "Perceptive",
+      "Insightful",
+      "Astute"
+    ],
+    "antonyms": [
+      "Obtuse",
+      "Unperceptive",
+      "Ignorant"
+    ],
+    "example": "A discerning investor always reads the offer document carefully.",
+    "imageUrl": "/picture-vocab/265-discerning.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-266-discombobulate",
+    "sno": 266,
+    "word": "Discombobulate",
+    "phonetic": "/ dis-kuhm-BOB-yuh-layt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "घबरा देना / उलझा देना",
+    "englishMeaning": "To confuse or disconcert",
+    "trick": "'Disco' (डिस्को) + 'Bob' + 'Late' — डिस्को में लेट होकर इतना डांस किया कि दिमाग ही उलझ गया (घबरा गया)।",
+    "synonyms": [
+      "Confuse",
+      "Bewilder",
+      "Upset"
+    ],
+    "antonyms": [
+      "Clarify",
+      "Enlighten",
+      "Calm"
+    ],
+    "example": "The unexpected audit discombobulated the branch manager.",
+    "imageUrl": "/picture-vocab/266-discombobulate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-267-discordant",
+    "sno": 267,
+    "word": "Discordant",
+    "phonetic": "/ dis-KAWR-duhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बेमेल / असंगत / बेसुरा",
+    "englishMeaning": "Disagreeing or not in harmony",
+    "trick": "'Disco'+'Dance' — डिस्को में बिना ताल-मेल के डांस करना बेमेल है।",
+    "synonyms": [
+      "Inharmonious",
+      "Conflicting",
+      "Jarring"
+    ],
+    "antonyms": [
+      "Harmonious",
+      "Melodious",
+      "Consistent"
+    ],
+    "example": "There were a few discordant voices in the board meeting regarding the merger.",
+    "imageUrl": "/picture-vocab/267-discordant.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-268-discrepancy",
+    "sno": 268,
+    "word": "Discrepancy",
+    "phonetic": "/ dih-SKREP-uhn-see /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अंतर / विसंगति",
+    "englishMeaning": "A difference between things that should be the same",
+    "trick": "'Disk'+'Pan' — डिस्क और पैन के आकार में अंतर है।",
+    "synonyms": [
+      "Difference",
+      "Inconsistency",
+      "Mismatch"
+    ],
+    "antonyms": [
+      "Agreement",
+      "Consistency",
+      "Match"
+    ],
+    "example": "The auditor found a huge discrepancy in the accounts.",
+    "imageUrl": "/picture-vocab/268-discrepancy.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-269-disenfranchise",
+    "sno": 269,
+    "word": "Disenfranchise",
+    "phonetic": "/ dis-en-FRAN-chahyz /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "अधिकार छीनना (विशेषकर वोट का)",
+    "englishMeaning": "To deprive someone of a right or privilege",
+    "trick": "'Dis'+'Franchise' — किसी से Franchise (वोट देने का अधिकार) छीन लेना।",
+    "synonyms": [
+      "Deprive",
+      "Disqualify",
+      "Disempower"
+    ],
+    "antonyms": [
+      "Enfranchise",
+      "Empower",
+      "Enable"
+    ],
+    "example": "Lack of digital access can disenfranchise poor citizens from government schemes.",
+    "imageUrl": "/picture-vocab/269-disenfranchise.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-270-disingenuous",
+    "sno": 270,
+    "word": "Disingenuous",
+    "phonetic": "/ dis-in-JEN-yoo-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "कपटी / बेईमान / दिखावटी भोलापन",
+    "englishMeaning": "Not candid or sincere; pretending to be innocent",
+    "trick": "'Dis'+'Genuine' — जो इंसान अंदर से Genuine (सच्चा) न हो बल्कि कपटी और नाटक करने वाला हो।",
+    "synonyms": [
+      "Insincere",
+      "Deceitful",
+      "Hypocritical"
+    ],
+    "antonyms": [
+      "Sincere",
+      "Honest",
+      "Candid"
+    ],
+    "example": "It was disingenuous of the broker to claim he knew nothing about the hidden fees.",
+    "imageUrl": "/picture-vocab/270-disingenuous.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-271-dismal",
+    "sno": 271,
+    "word": "Dismal",
+    "phonetic": "/ DIZ-muhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "खराब / निराशाजनक",
+    "englishMeaning": "Depressing, gloomy, or causing sadness",
+    "trick": "'Dis' (नहीं) + 'Smile' — जिस दिन चेहरे पर Smile न हो, ऐसा उदास और निराशाजनक दिन।",
+    "synonyms": [
+      "Gloomy",
+      "Bleak",
+      "Depressing"
+    ],
+    "antonyms": [
+      "Cheerful",
+      "Bright",
+      "Hopeful"
+    ],
+    "example": "The quarterly earnings report was extremely dismal.",
+    "imageUrl": "/picture-vocab/271-dismal.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-272-disparage",
+    "sno": 272,
+    "word": "Disparage",
+    "phonetic": "/ dih-SPAR-ij /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "निंदा करना / तुच्छ समझना / नीचा दिखाना",
+    "englishMeaning": "To belittle or speak of in a derogatory way",
+    "trick": "'This'+'Par'+'Age' — 'इस उम्र में तुमसे कुछ नहीं होगा' कहकर किसी को छोटा दिखाना और निंदा करना।",
+    "synonyms": [
+      "Belittle",
+      "Undermine",
+      "Criticize"
+    ],
+    "antonyms": [
+      "Praise",
+      "Admire",
+      "Respect"
+    ],
+    "example": "A good leader never tries to disparage the efforts of his team members.",
+    "imageUrl": "/picture-vocab/272-disparage.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-273-disparity",
+    "sno": 273,
+    "word": "Disparity",
+    "phonetic": "/ dih-SPAR-i-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "असमानता",
+    "englishMeaning": "A great difference or inequality",
+    "trick": "'This'+'Party' — दो पार्टियों के उसूलों में असमानता।",
+    "synonyms": [
+      "Inequality",
+      "Gap",
+      "Imbalance"
+    ],
+    "antonyms": [
+      "Equality",
+      "Parity",
+      "Similarity"
+    ],
+    "example": "There is a massive income disparity between urban and rural areas.",
+    "imageUrl": "/picture-vocab/273-disparity.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-274-dispassionate",
+    "sno": 274,
+    "word": "Dispassionate",
+    "phonetic": "/ dis-PASH-uh-nit /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "निष्पक्ष / भावनाओं से रहित / तटस्थ",
+    "englishMeaning": "Not influenced by strong emotion; impartial",
+    "trick": "'Dis'+'Passion' — जो अपनी भावनाओं को साइड में रखकर बिल्कुल ठंडे दिमाग और निष्पक्ष भाव से फैसला ले।",
+    "synonyms": [
+      "Impartial",
+      "Objective",
+      "Detached"
+    ],
+    "antonyms": [
+      "Biased",
+      "Emotional",
+      "Subjective"
+    ],
+    "example": "Auditors must make a dispassionate analysis of the company's accounts.",
+    "imageUrl": "/picture-vocab/274-dispassionate.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-275-dissemble",
+    "sno": 275,
+    "word": "Dissemble",
+    "phonetic": "/ dih-SEM-buhl /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "छुपाना / पाखंड करना",
+    "englishMeaning": "To conceal one's true motives or feelings",
+    "trick": "'Dis'+'Resemble' — जैसा अंदर है वैसा न दिखना यानी अपनी असली भावना या इरादे छुपाना।",
+    "synonyms": [
+      "Disguise",
+      "Conceal",
+      "Feign"
+    ],
+    "antonyms": [
+      "Reveal",
+      "Confess",
+      "Disclose"
+    ],
+    "example": "The CEO tried to dissemble his anxiety when reporters asked about the debt.",
+    "imageUrl": "/picture-vocab/275-dissemble.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-276-disseminate",
+    "sno": 276,
+    "word": "Disseminate",
+    "phonetic": "/ dih-SEM-uh-nayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "फैलाना / प्रचारित करना",
+    "englishMeaning": "To spread widely (information, knowledge)",
+    "trick": "'This'+'Seminar' — इस सेमिनार के ज़रिए नई नीतियों का ज्ञान फैलाया जाएगा।",
+    "synonyms": [
+      "Spread",
+      "Circulate",
+      "Broadcast"
+    ],
+    "antonyms": [
+      "Conceal",
+      "Suppress",
+      "Withhold"
+    ],
+    "example": "The RBI uses its website to disseminate financial information.",
+    "imageUrl": "/picture-vocab/276-disseminate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-277-dissent",
+    "sno": 277,
+    "word": "Dissent",
+    "phonetic": "/ dih-SENT /",
+    "partOfSpeech": "Noun/Verb",
+    "hindiMeaning": "असहमति / मतभेद",
+    "englishMeaning": "Disagreement with a widely held view",
+    "trick": "'Dis'+'Consent' — जब आपकी किसी फैसले से Consent (सहमति) न हो यानी असहमति जताना।",
+    "synonyms": [
+      "Disagreement",
+      "Objection",
+      "Opposition"
+    ],
+    "antonyms": [
+      "Agreement",
+      "Consensus",
+      "Accord"
+    ],
+    "example": "Two members of the panel expressed dissent over the rate hike decision.",
+    "imageUrl": "/picture-vocab/277-dissent.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-278-dissipate",
+    "sno": 278,
+    "word": "Dissipate",
+    "phonetic": "/ DIS-uh-payt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बिखर जाना / खत्म होना",
+    "englishMeaning": "To scatter or gradually disappear",
+    "trick": "'Dis'+'Sip'+'Ate' — छोटी-छोटी Sip (घूंट) और Ate (खाना) से पैसा धीरे-धीरे खत्म हो जाता है।",
+    "synonyms": [
+      "Scatter",
+      "Disperse",
+      "Vanish"
+    ],
+    "antonyms": [
+      "Accumulate",
+      "Gather",
+      "Collect"
+    ],
+    "example": "Inflation can dissipate household savings over time.",
+    "imageUrl": "/picture-vocab/278-dissipate.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-279-dissonance",
+    "sno": 279,
+    "word": "Dissonance",
+    "phonetic": "/ DIS-uh-nuhns /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "असहमति / टकराव / बेसुरापन",
+    "englishMeaning": "Lack of harmony or agreement",
+    "trick": "'Dis'+'Sonance' (Sound) — जब Sound (आवाज़) Dis (अलग) हो जाए तो बेसुरापन पैदा होता है।",
+    "synonyms": [
+      "Discord",
+      "Conflict",
+      "Disagreement"
+    ],
+    "antonyms": [
+      "Harmony",
+      "Agreement",
+      "Accord"
+    ],
+    "example": "There is a cognitive dissonance between the company's words and actions.",
+    "imageUrl": "/picture-vocab/279-dissonance.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-280-dissuade",
+    "sno": 280,
+    "word": "Dissuade",
+    "phonetic": "/ dih-SWAYD /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "रोकना / मना करना / हतोत्साहित करना",
+    "englishMeaning": "To persuade someone not to do something",
+    "trick": "'Is'+'Swaad' — 'इस स्वाद के चक्कर में जंक फूड मत खाओ' — किसी को काम करने से मना करना।",
+    "synonyms": [
+      "Deter",
+      "Discourage"
+    ],
+    "antonyms": [
+      "Persuade",
+      "Encourage",
+      "Urge"
+    ],
+    "example": "The RBI tried to dissuade retail investors from putting money in risky crypto assets.",
+    "imageUrl": "/picture-vocab/280-dissuade.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-281-dithyramb",
+    "sno": 281,
+    "word": "Dithyramb",
+    "phonetic": "/ DITH-uh-ram /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अत्यंत उत्साहपूर्ण भाषण",
+    "englishMeaning": "A wildly enthusiastic speech or piece of writing",
+    "trick": "'Dil'+'Ram' — दिल से 'राम-राम' गाते हुए पूरे जोश वाला भजन या भाषण।",
+    "synonyms": [
+      "Rant",
+      "Tirade",
+      "Oration"
+    ],
+    "antonyms": [
+      "Whisper",
+      "Mumble"
+    ],
+    "example": "His speech turned into a dithyramb about the glory of the company.",
+    "imageUrl": "/picture-vocab/281-dithyramb.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-282-divergent",
+    "sno": 282,
+    "word": "Divergent",
+    "phonetic": "/ dahy-VUR-juhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अलग-अलग / भिन्न दिशाओं में जाने वाला",
+    "englishMeaning": "Tending to move apart from a common point",
+    "trick": "'Diversion' — जब सड़क पर डायवर्जन आता है तो गाड़ियां अलग-अलग दिशाओं में मुड़ जाती हैं।",
+    "synonyms": [
+      "Different",
+      "Diverging",
+      "Contrasting"
+    ],
+    "antonyms": [
+      "Similar",
+      "Convergent",
+      "Aligned"
+    ],
+    "example": "The two economists hold divergent views on how to control inflation.",
+    "imageUrl": "/picture-vocab/282-divergent.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-283-divulge",
+    "sno": 283,
+    "word": "Divulge",
+    "phonetic": "/ dih-VUHLJ /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "भेद खोलना / गुप्त जानकारी प्रकट करना",
+    "englishMeaning": "To make known private information",
+    "trick": "'Dil'+'Ugal' — दिल में छुपा हुआ सारा राज़ बाहर उगल देना यानी भेद खोलना।",
+    "synonyms": [
+      "Reveal",
+      "Disclose",
+      "Leak"
+    ],
+    "antonyms": [
+      "Conceal",
+      "Hide",
+      "Withhold"
+    ],
+    "example": "Bank employees are strictly forbidden to divulge customer account details.",
+    "imageUrl": "/picture-vocab/283-divulge.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-284-docile",
+    "sno": 284,
+    "word": "Docile",
+    "phonetic": "/ DOS-uhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "आज्ञाकारी / सीधा",
+    "englishMeaning": "Easily managed or trained; submissive",
+    "trick": "'Doc'+'Smile' — Doctor की बात Smile से मानने वाला सीधा मरीज़।",
+    "synonyms": [
+      "Obedient",
+      "Compliant",
+      "Submissive"
+    ],
+    "antonyms": [
+      "Stubborn",
+      "Defiant",
+      "Unruly"
+    ],
+    "example": "The trainees were docile and followed every instruction without question.",
+    "imageUrl": "/picture-vocab/284-docile.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-285-dogged",
+    "sno": 285,
+    "word": "Dogged",
+    "phonetic": "/ DAW-gid /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "दृढ़ / हठी / हार न मानने वाला",
+    "englishMeaning": "Persistent and determined; refusing to give up",
+    "trick": "'Dog'+'Zid' — बुलडॉग अगर किसी चीज़ को पकड़ ले तो छोड़ता नहीं, वैसे ही अपनी धुन का पक्का रहना।",
+    "synonyms": [
+      "Persistent",
+      "Determined",
+      "Tenacious"
+    ],
+    "antonyms": [
+      "Fickle",
+      "Weak",
+      "Irresolute"
+    ],
+    "example": "His dogged determination helped him crack the RBI Grade B exam on his third try.",
+    "imageUrl": "/picture-vocab/285-dogged.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-286-dogmatic",
+    "sno": 286,
+    "word": "Dogmatic",
+    "phonetic": "/ dog-MAT-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "हठधर्मी / कट्टर",
+    "englishMeaning": "Asserting opinions as if they were unquestionably true",
+    "trick": "'Dog'+'Mat' — डॉग मैट पर बैठ जाए तो हटने से मना कर देता है।",
+    "synonyms": [
+      "Opinionated",
+      "Dictatorial",
+      "Rigid"
+    ],
+    "antonyms": [
+      "Open-minded",
+      "Flexible",
+      "Tolerant"
+    ],
+    "example": "He is too dogmatic to accept any modern changes in the banking sector.",
+    "imageUrl": "/picture-vocab/286-dogmatic.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-287-dolorous",
+    "sno": 287,
+    "word": "Dolorous",
+    "phonetic": "/ DOH-ler-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "दुखी / शोकपूर्ण",
+    "englishMeaning": "Exhibiting sorrow or distress",
+    "trick": "'Dollar'+'Loss' — Dollar में Loss, निवेशक दुखी।",
+    "synonyms": [
+      "Sorrowful",
+      "Mournful",
+      "Grievous"
+    ],
+    "antonyms": [
+      "Joyful",
+      "Cheerful",
+      "Happy"
+    ],
+    "example": "The dolorous news of the founder's death spread quickly.",
+    "imageUrl": "/picture-vocab/287-dolorous.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-288-dormant",
+    "sno": 288,
+    "word": "Dormant",
+    "phonetic": "/ DAWR-muhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "सुप्त / निष्क्रिय (जो अभी चालू न हो)",
+    "englishMeaning": "Inactive but capable of being activated",
+    "trick": "'Door'+'Mat' — डोरमैट पर पड़े-पड़े सो जाना; जिस खाते में 2 साल से लेन-देन न हो वो Dormant (सुप्त) है।",
+    "synonyms": [
+      "Inactive",
+      "Latent",
+      "Sleeping"
+    ],
+    "antonyms": [
+      "Active",
+      "Awake",
+      "Functioning"
+    ],
+    "example": "You need to submit fresh KYC documents to reactivate your dormant bank account.",
+    "imageUrl": "/picture-vocab/288-dormant.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-289-doughty",
+    "sno": 289,
+    "word": "Doughty",
+    "phonetic": "/ DOW-tee /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "वीर / साहसी / मजबूत",
+    "englishMeaning": "Brave, persistent, and resolute",
+    "trick": "'Dau' — Doughty (डाउ-टी) ≈ दाऊ (बलराम) जैसे वीर और ताकतवर, जो किसी से नहीं डरते।",
+    "synonyms": [
+      "Brave",
+      "Fearless",
+      "Valiant"
+    ],
+    "antonyms": [
+      "Cowardly",
+      "Weak",
+      "Timid"
+    ],
+    "example": "The doughty soldiers defended the border for three long weeks.",
+    "imageUrl": "/picture-vocab/289-doughty.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-290-dovish",
+    "sno": 290,
+    "word": "Dovish",
+    "phonetic": "/ DUHV-ish /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "नरम रवैया",
+    "englishMeaning": "Favoring gentle or accommodative policies",
+    "trick": "'Dove' (कबूतर) = नरम; RBI Dovish = रेट घटाना।",
+    "synonyms": [
+      "Soft",
+      "Accommodative",
+      "Gentle"
+    ],
+    "antonyms": [
+      "Hawkish",
+      "Aggressive",
+      "Strict"
+    ],
+    "example": "Investors expected a dovish approach from the Federal Reserve.",
+    "imageUrl": "/picture-vocab/290-dovish.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-291-dubious",
+    "sno": 291,
+    "word": "Dubious",
+    "phonetic": "/ DOO-bee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "संदिग्ध / शंकालु",
+    "englishMeaning": "Hesitating or doubting; suspicious",
+    "trick": "'Dooba' — जिस स्कीम में पैसा डूबा हुआ लगे वो संदिग्ध होती है।",
+    "synonyms": [
+      "Doubtful",
+      "Suspicious",
+      "Questionable"
+    ],
+    "antonyms": [
+      "Certain",
+      "Trustworthy",
+      "Reliable"
+    ],
+    "example": "The bank rejected his loan due to dubious financial records.",
+    "imageUrl": "/picture-vocab/291-dubious.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-292-duplicity",
+    "sno": 292,
+    "word": "Duplicity",
+    "phonetic": "/ doo-PLIS-i-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "धोखा / दोगलापन / छल-कपट",
+    "englishMeaning": "Deceitful double-dealing",
+    "trick": "'Duplicate' — मुँह पर कुछ और पीठ पीछे कुछ और बोलने वाला दोगलापन और धोखा।",
+    "synonyms": [
+      "Deceit",
+      "Deception",
+      "Hypocrisy"
+    ],
+    "antonyms": [
+      "Honesty",
+      "Sincerity",
+      "Truthfulness"
+    ],
+    "example": "The company was blacklisted after its duplicity in tax filing was caught.",
+    "imageUrl": "/picture-vocab/292-duplicity.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-293-dwindle",
+    "sno": 293,
+    "word": "Dwindle",
+    "phonetic": "/ DWIN-duhl /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "धीरे-धीरे कम होना / घटना",
+    "englishMeaning": "To gradually decrease in size or amount",
+    "trick": "'Din Dhale' — जैसे-जैसे दिन ढलता है, रोशनी धीरे-धीरे कम होती जाती है।",
+    "synonyms": [
+      "Diminish",
+      "Decrease",
+      "Shrink"
+    ],
+    "antonyms": [
+      "Increase",
+      "Grow",
+      "Expand"
+    ],
+    "example": "The bank's customer base began to dwindle after the service charges were hiked.",
+    "imageUrl": "/picture-vocab/293-dwindle.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-294-dyspeptic",
+    "sno": 294,
+    "word": "Dyspeptic",
+    "phonetic": "/ dis-PEP-tik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "चिड़चिड़ा / पाचन-बिगड़ा",
+    "englishMeaning": "Irritable and bad-tempered, often from indigestion",
+    "trick": "'Dis'+'Pepsi' — ज़्यादा Pepsi पीकर पेट Disturb और मूड चिड़चिड़ा।",
+    "synonyms": [
+      "Irritable",
+      "Grumpy",
+      "Sour"
+    ],
+    "antonyms": [
+      "Cheerful",
+      "Easygoing",
+      "Content"
+    ],
+    "example": "His dyspeptic remarks at breakfast annoyed the entire family.",
+    "imageUrl": "/picture-vocab/294-dyspeptic.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-295-ebullient",
+    "sno": 295,
+    "word": "Ebullient",
+    "phonetic": "/ ih-BUHL-yuhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "जोशीला / उत्साह से भरा",
+    "englishMeaning": "Overflowing with enthusiasm and excitement",
+    "trick": "'E'+'Bullet' — नई बुलेट बाइक गिफ्ट में पाकर लड़का जोशीला हो गया।",
+    "synonyms": [
+      "Exuberant",
+      "Enthusiastic",
+      "Buoyant"
+    ],
+    "antonyms": [
+      "Depressed",
+      "Gloomy",
+      "Apathetic"
+    ],
+    "example": "The stock market was ebullient after the favorable budget announcement.",
+    "imageUrl": "/picture-vocab/295-ebullient.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-296-ebullition",
+    "sno": 296,
+    "word": "Ebullition",
+    "phonetic": "/ eb-uh-LISH-uhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "उबाल / भावनाओं का फूटना",
+    "englishMeaning": "An outburst of sudden strong emotion",
+    "trick": "'Ebullient' (उबलता) — उबलते हुए गुस्से का फूटना।",
+    "synonyms": [
+      "Outburst",
+      "Eruption",
+      "Boiling"
+    ],
+    "antonyms": [
+      "Calm",
+      "Restraint",
+      "Peace"
+    ],
+    "example": "An ebullition of anger followed the surprise announcement.",
+    "imageUrl": "/picture-vocab/296-ebullition.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-297-eccentric",
+    "sno": 297,
+    "word": "Eccentric",
+    "phonetic": "/ ik-SEN-trik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अजीब / सनकी",
+    "englishMeaning": "Unconventional and slightly strange",
+    "trick": "'Ex'+'Center' — Center (केंद्र) से Ex (बाहर) रहने वाला अजीब।",
+    "synonyms": [
+      "Odd",
+      "Quirky",
+      "Unconventional"
+    ],
+    "antonyms": [
+      "Normal",
+      "Conventional",
+      "Ordinary"
+    ],
+    "example": "The eccentric scientist had 27 cats and wore a lab coat to dinner.",
+    "imageUrl": "/picture-vocab/297-eccentric.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-298-ecdysis",
+    "sno": 298,
+    "word": "Ecdysis",
+    "phonetic": "/ EK-di-sis /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "केंचुल / पुरानी खाल उतारना",
+    "englishMeaning": "The process of shedding old skin or shell in animals",
+    "trick": "'Exit'+'Dress' — सांप अपनी पुरानी Dress (खाल) से Exit करता है।",
+    "synonyms": [
+      "Molting",
+      "Shedding",
+      "Skin-casting"
+    ],
+    "antonyms": [
+      "Retention",
+      "Keeping",
+      "Preservation"
+    ],
+    "example": "Ecdysis helps insects grow larger by shedding their outer shell.",
+    "imageUrl": "/picture-vocab/298-ecdysis.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-299-echelon",
+    "sno": 299,
+    "word": "Echelon",
+    "phonetic": "/ ESH-uh-lon /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "स्तर / पदक्रम / ओहदा",
+    "englishMeaning": "A level or rank in an organization",
+    "trick": "'Aish'+'Lawn' — ऊँचे Echelon (पद) वाले अफ़सर Lawn वाले बंगलों में ऐश करते हैं।",
+    "synonyms": [
+      "Level",
+      "Rank",
+      "Tier"
+    ],
+    "antonyms": [
+      "Bottom",
+      "Base",
+      "Ground"
+    ],
+    "example": "These policy decisions are made only by the upper echelons of the ministry.",
+    "imageUrl": "/picture-vocab/299-echelon.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-300-eclectic",
+    "sno": 300,
+    "word": "Eclectic",
+    "phonetic": "/ ih-KLEK-tik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "विविध / विभिन्न स्रोतों से लिया हुआ",
+    "englishMeaning": "Selecting from a variety of sources",
+    "trick": "'Ek'+'Collect' — एक-एक करके अलग-अलग जगहों से आइडिया कलेक्ट करना।",
+    "synonyms": [
+      "Diverse",
+      "Varied",
+      "Wide-ranging"
+    ],
+    "antonyms": [
+      "Uniform",
+      "Homogeneous",
+      "Singular"
+    ],
+    "example": "The mutual fund portfolio has an eclectic mix of large and small cap stocks.",
+    "imageUrl": "/picture-vocab/300-eclectic.webp",
     "accentColor": "teal"
   }
 ];

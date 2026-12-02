@@ -71,7 +71,7 @@ export const PictureVocabView: React.FC = () => {
   const [viewMode, setViewMode] = useState<'cards' | 'flashcards' | 'quiz'>('cards');
   const [searchQuery, setSearchQuery] = useState('');
   const [filterMode, setFilterMode] = useState<'all' | 'unmastered' | 'mastered' | 'starred'>('all');
-  const [batchRange, setBatchRange] = useState<'all' | '1-20' | '21-40' | '41-60' | '61-80' | '81-100' | '101-120' | '121-140' | '141-160' | '161-180' | '181-200'>('1-20');
+  const [batchRange, setBatchRange] = useState<'all' | '1-20' | '21-40' | '41-60' | '61-80' | '81-100' | '101-120' | '121-140' | '141-160' | '161-180' | '181-200' | '201-220' | '221-240' | '241-260' | '261-280' | '281-300'>('1-20');
 
   const [masteredIds, setMasteredIds] = useState<Set<string>>(() => {
     try {
@@ -357,6 +357,11 @@ export const PictureVocabView: React.FC = () => {
           { id: '141-160', label: '#141–160' },
           { id: '161-180', label: '#161–180' },
           { id: '181-200', label: '#181–200' },
+          { id: '201-220', label: '#201–220' },
+          { id: '221-240', label: '#221–240' },
+          { id: '241-260', label: '#241–260' },
+          { id: '261-280', label: '#261–280' },
+          { id: '281-300', label: '#281–300' },
           { id: 'all', label: `All (${totalCount})` }
         ].map(b => (
           <button
