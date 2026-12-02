@@ -71,7 +71,7 @@ export const PictureVocabView: React.FC = () => {
   const [viewMode, setViewMode] = useState<'cards' | 'flashcards' | 'quiz'>('cards');
   const [searchQuery, setSearchQuery] = useState('');
   const [filterMode, setFilterMode] = useState<'all' | 'unmastered' | 'mastered' | 'starred'>('all');
-  const [batchRange, setBatchRange] = useState<'all' | '1-20' | '21-40' | '41-60' | '61-80' | '81-100'>('1-20');
+  const [batchRange, setBatchRange] = useState<'all' | '1-20' | '21-40' | '41-60' | '61-80' | '81-100' | '101-120' | '121-140' | '141-160' | '161-180' | '181-200'>('1-20');
 
   const [masteredIds, setMasteredIds] = useState<Set<string>>(() => {
     try {
@@ -352,6 +352,11 @@ export const PictureVocabView: React.FC = () => {
           { id: '41-60', label: '#41–60' },
           { id: '61-80', label: '#61–80' },
           { id: '81-100', label: '#81–100' },
+          { id: '101-120', label: '#101–120' },
+          { id: '121-140', label: '#121–140' },
+          { id: '141-160', label: '#141–160' },
+          { id: '161-180', label: '#161–180' },
+          { id: '181-200', label: '#181–200' },
           { id: 'all', label: `All (${totalCount})` }
         ].map(b => (
           <button
