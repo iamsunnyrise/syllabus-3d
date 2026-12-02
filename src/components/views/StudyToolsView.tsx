@@ -110,6 +110,7 @@ const ThemeBasedIdiomsView = lazyWithOfflineRetry(() => import('./ThemeBasedIdio
 const PictureVocabView = lazyWithOfflineRetry(() => import('./PictureVocabView').then(m => ({ default: m.PictureVocabView })));
 const IdiomsExamView = lazyWithOfflineRetry(() => import('./IdiomsExamView').then(m => ({ default: m.IdiomsExamView })));
 const OwsExamView = lazyWithOfflineRetry(() => import('./OwsExamView').then(m => ({ default: m.OwsExamView })));
+const CoreVocabExamView = lazyWithOfflineRetry(() => import('./CoreVocabExamView').then(m => ({ default: m.CoreVocabExamView })));
 import { 
   LEVEL_1_SET_01_WORDS, 
   LEVEL_1_SET_02_WORDS, 
@@ -819,6 +820,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const [idiomSubMode, setIdiomSubMode] = useState<'themes' | 'sets'>('themes');
   const [idiomSetsViewMode, setIdiomSetsViewMode] = useState<'cards' | 'exam'>('cards');
   const [owsViewMode, setOwsViewMode] = useState<'cards' | 'exam'>('cards');
+  const [coreViewMode, setCoreViewMode] = useState<'cards' | 'exam'>('cards');
   const [activeLevel, setActiveLevel] = useState<VocabLevel>('level-1');
   const [activeSet, setActiveSet] = useState<string>('set-01');
   const [activeCardIndex, setActiveCardIndex] = useState(0);
@@ -1003,6 +1005,14 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
     return allOwsItems.filter(item => item.level === 'level-1' && item.set === activeSet);
   }, [allOwsItems, activeSet]);
 
+  const allCoreWords = useMemo(() => {
+    return DEFAULT_VOCAB_DATA.filter(item => item.type === 'word');
+  }, []);
+
+  const activeCoreSetWords = useMemo(() => {
+    return allCoreWords.filter(item => item.level === activeLevel && item.set === activeSet);
+  }, [allCoreWords, activeLevel, activeSet]);
+
   const currentFlashcard = filteredVocab[activeCardIndex] || filteredVocab[0];
 
   const handleNextCard = () => {
@@ -1036,6 +1046,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
     if (
       activeTab !== 'vocab' ||
       vocabSubTab === 'picture-vocab' ||
+      (vocabSubTab === 'core' && coreViewMode === 'exam') ||
       (vocabSubTab === 'ows' && owsViewMode === 'exam') ||
       (vocabSubTab === 'idioms' && (idiomSubMode === 'themes' || idiomSetsViewMode === 'exam'))
     ) {
@@ -1788,7 +1799,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               {/* Top Control Bar: Search + Category Pills (Hidden inside Exam Modes) */}
               {!(
                 (vocabSubTab === 'idioms' && idiomSubMode === 'sets' && idiomSetsViewMode === 'exam') ||
-                (vocabSubTab === 'ows' && owsViewMode === 'exam')
+                (vocabSubTab === 'ows' && owsViewMode === 'exam') ||
+                (vocabSubTab === 'core' && coreViewMode === 'exam')
               ) && (
                 <div className="flex flex-col gap-3 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
                   {/* Search Input */}
@@ -2014,6 +2026,61 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               {/* Core Vocabulary Level & Sets Navigation */}
               {vocabSubTab === 'core' && (
                 <div className="space-y-3 animate-fade-in">
+                  {/* Core Vocabulary Banner + Mode Switcher */}
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 sm:p-4 rounded-2xl bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-transparent border border-amber-500/20 shadow-xs">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center font-black text-lg shrink-0">
+                        📖
+                      </div>
+                      <div>
+                        <h3 className="text-sm sm:text-base font-black text-slate-900 dark:text-white flex items-center gap-2">
+                          <span>Core Vocabulary</span>
+                          <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">
+                            1,700 Words • 3 Levels
+                          </span>
+                        </h3>
+                        <p className="text-xs text-slate-500 dark:text-slate-400">
+                          Study Flashcards or take Set-Wise CBT Exam Tests (Definitions, Synonyms &amp; Antonyms) across all 3 levels
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-center gap-2 flex-wrap self-start sm:self-auto">
+                      <div className="flex items-center gap-1 p-1 rounded-xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            soundManager.playClick();
+                            setCoreViewMode('cards');
+                          }}
+                          className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                            coreViewMode === 'cards'
+                              ? 'bg-amber-500 text-slate-950 shadow-xs font-black'
+                              : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5'
+                          }`}
+                        >
+                          <BookOpen className="w-3.5 h-3.5" />
+                          <span>Study Cards</span>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            soundManager.playClick();
+                            setCoreViewMode('exam');
+                          }}
+                          className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                            coreViewMode === 'exam'
+                              ? 'bg-indigo-600 text-white shadow-xs font-black'
+                              : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5'
+                          }`}
+                        >
+                          <ClipboardCheck className="w-3.5 h-3.5" />
+                          <span>Set Exam Test</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
                   {/* Desktop Levels Grid (Adaptable 2 or 3 Cards) */}
                   <div className="hidden sm:grid gap-2.5 sm:gap-3 grid-cols-2 md:grid-cols-3">
                     {HIGH_YIELD_LEVELS.filter(lvl =>
@@ -2297,6 +2364,28 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   setActiveCardIndex(0);
                 }}
                 onBackToCards={() => setOwsViewMode('cards')}
+              />
+            </Suspense>
+          ) : vocabSubTab === 'core' && coreViewMode === 'exam' ? (
+            <Suspense fallback={
+              <div className="w-full h-72 flex flex-col items-center justify-center rounded-2xl bg-slate-100/60 dark:bg-white/[0.02] border border-slate-200/60 dark:border-white/5 animate-pulse">
+                <ClipboardCheck className="w-8 h-8 text-amber-500 animate-spin mb-3" />
+                <span className="text-sm font-bold text-slate-700 dark:text-slate-300">Loading Core Vocabulary CBT Exam...</span>
+              </div>
+            }>
+              <CoreVocabExamView
+                levelId={activeLevel}
+                levelLabel={currentLevelConfig.label}
+                setId={activeSet}
+                setLabel={currentLevelConfig.sets.find(s => s.id === activeSet)?.label || activeSet}
+                setWords={activeCoreSetWords}
+                allCoreWords={allCoreWords}
+                onSelectLevelAndSet={(targetLevelId, targetSetId) => {
+                  setActiveLevel(targetLevelId);
+                  setActiveSet(targetSetId);
+                  setActiveCardIndex(0);
+                }}
+                onBackToCards={() => setCoreViewMode('cards')}
               />
             </Suspense>
           ) : (
