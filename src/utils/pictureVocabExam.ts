@@ -260,3 +260,77 @@ export function generateSetExamQuestions(
     qNo: index + 1
   }));
 }
+
+export const EXAM_HISTORY_STORAGE_KEY = 'syllabus_picture_vocab_exam_history_v1';
+
+export interface ExamTypeBreakdown {
+  total: number;
+  correct: number;
+  wrong: number;
+}
+
+export interface ExamResultHistoryEntry {
+  id: string;
+  setId: string;
+  setLabel: string;
+  submittedAt: string;
+  totalQuestions: number;
+  correct: number;
+  wrong: number;
+  skipped: number;
+  marksObtained: number;
+  maxMarks: number;
+  accuracyPct: number;
+  timeTakenSec: number;
+  byType: Record<ExamQuestionType, ExamTypeBreakdown>;
+  autoSubmitted?: boolean;
+}
+
+export function loadExamResultHistory(storage?: Pick<Storage, 'getItem'>): ExamResultHistoryEntry[] {
+  try {
+    const store = storage ?? (typeof localStorage !== 'undefined' ? localStorage : undefined);
+    if (!store) return [];
+    const raw = store.getItem(EXAM_HISTORY_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+export function persistExamResultHistory(
+  entries: ExamResultHistoryEntry[],
+  storage?: Pick<Storage, 'setItem'>
+): void {
+  try {
+    const store = storage ?? (typeof localStorage !== 'undefined' ? localStorage : undefined);
+    if (!store) return;
+    store.setItem(EXAM_HISTORY_STORAGE_KEY, JSON.stringify(entries.slice(0, 200)));
+  } catch {
+    // Ignore storage quota / restricted storage failures
+  }
+}
+
+export function appendExamResultHistory(
+  entry: ExamResultHistoryEntry,
+  storage?: Pick<Storage, 'getItem' | 'setItem'>
+): ExamResultHistoryEntry[] {
+  const existing = loadExamResultHistory(storage);
+  const next = [entry, ...existing.filter(item => item.id !== entry.id)].slice(0, 200);
+  persistExamResultHistory(next, storage);
+  return next;
+}
+
+export function formatExamSubmittedDateTime(isoTimestamp: string): string {
+  const date = new Date(isoTimestamp);
+  if (Number.isNaN(date.getTime())) return isoTimestamp;
+  return new Intl.DateTimeFormat('en-IN', {
+    day: '2-digit',
+    month: 'short',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: true
+  }).format(date);
+}

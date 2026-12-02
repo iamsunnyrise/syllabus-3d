@@ -1,6 +1,14 @@
 import { describe, it, expect } from 'vitest';
 import { PICTURE_VOCAB_WORDS } from '../data/pictureVocabData';
-import { generateSetExamQuestions, GRAND_MOCK_WORD_LIMIT } from './pictureVocabExam';
+import {
+  generateSetExamQuestions,
+  GRAND_MOCK_WORD_LIMIT,
+  EXAM_HISTORY_STORAGE_KEY,
+  loadExamResultHistory,
+  appendExamResultHistory,
+  formatExamSubmittedDateTime,
+  ExamResultHistoryEntry
+} from './pictureVocabExam';
 
 describe('pictureVocabExam', () => {
   it('generates 60 exam questions (20 definition, 20 synonym, 20 antonym) for a 20-word set', () => {
@@ -61,5 +69,51 @@ describe('pictureVocabExam', () => {
     });
 
     expect(questions.length).toBe(GRAND_MOCK_WORD_LIMIT * 3);
+  });
+
+  it('saves and loads exam result history entries newest-first with formatted date and time', () => {
+    const mem = new Map<string, string>();
+    const mockStorage = {
+      getItem: (k: string) => mem.get(k) ?? null,
+      setItem: (k: string, v: string) => { mem.set(k, v); }
+    };
+
+    const entry1: ExamResultHistoryEntry = {
+      id: 'att-1',
+      setId: '1-20',
+      setLabel: 'Set #1-20',
+      submittedAt: '2026-12-02T10:25:00.000Z',
+      totalQuestions: 60,
+      correct: 46,
+      wrong: 14,
+      skipped: 0,
+      marksObtained: 85,
+      maxMarks: 120,
+      accuracyPct: 77,
+      timeTakenSec: 594,
+      byType: {
+        definition: { total: 20, correct: 17, wrong: 3 },
+        synonym: { total: 20, correct: 18, wrong: 2 },
+        antonym: { total: 20, correct: 11, wrong: 9 }
+      }
+    };
+    const entry2: ExamResultHistoryEntry = {
+      ...entry1,
+      id: 'att-2',
+      setId: '21-40',
+      setLabel: 'Set #21-40',
+      submittedAt: '2026-12-02T11:00:00.000Z',
+      marksObtained: 102
+    };
+
+    appendExamResultHistory(entry1, mockStorage);
+    const updated = appendExamResultHistory(entry2, mockStorage);
+
+    expect(updated.length).toBe(2);
+    expect(updated[0].id).toBe('att-2');
+    expect(updated[1].id).toBe('att-1');
+    expect(mem.has(EXAM_HISTORY_STORAGE_KEY)).toBe(true);
+    expect(loadExamResultHistory(mockStorage).map(e => e.marksObtained)).toEqual([102, 85]);
+    expect(formatExamSubmittedDateTime(entry1.submittedAt)).toMatch(/2026/);
   });
 });
