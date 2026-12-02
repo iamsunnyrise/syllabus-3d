@@ -1,6 +1,6 @@
 // ============================================================================
 // PICTURE VOCABULARY DATA (VISUAL MNEMONIC DICTIONARY)
-// Extracted from E:\picture vocabulary\picture vocab.pdf (Words 1–500)
+// Extracted from E:\picture vocabulary\picture vocab.pdf (Words 1–600)
 // ============================================================================
 
 export interface PictureVocabWord {
@@ -11458,6 +11458,2294 @@ export const PICTURE_VOCAB_WORDS: PictureVocabWord[] = [
     ],
     "example": "Inflated property prices make housing unaffordable for many.",
     "imageUrl": "/picture-vocab/500-inflated.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-501-inflation",
+    "sno": 501,
+    "word": "Inflation",
+    "phonetic": "/ in-FLAY-shun /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "महंगाई / मुद्रास्फीति",
+    "englishMeaning": "A general rise in prices; decrease in money's value",
+    "trick": "'Inflate' (फूलना) — गुब्बारे की तरह पैसों की कीमत कम होना और चीज़ों के दाम फूलना।",
+    "synonyms": [
+      "Price rise",
+      "Escalation",
+      "Expansion"
+    ],
+    "antonyms": [
+      "Deflation",
+      "Reduction",
+      "Contraction"
+    ],
+    "example": "High food prices are the primary driver of retail inflation this month.",
+    "imageUrl": "/picture-vocab/501-inflation.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-502-ingratiate",
+    "sno": 502,
+    "word": "Ingratiate",
+    "phonetic": "/ in-GRAY-shee-ayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "मन में जगह बनाना / खुश करना",
+    "englishMeaning": "To bring oneself into favor by deliberate effort",
+    "trick": "'In'+'Great'+'Ji' — बॉस को बार-बार 'Great जी!' बोलकर उसके मन में जगह बनाना।",
+    "synonyms": [
+      "Flatter",
+      "Curry favor",
+      "Win over"
+    ],
+    "antonyms": [
+      "Offend",
+      "Alienate",
+      "Displease"
+    ],
+    "example": "He tried to ingratiate himself with the new branch manager by doing small favors.",
+    "imageUrl": "/picture-vocab/502-ingratiate.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-503-inherent",
+    "sno": 503,
+    "word": "Inherent",
+    "phonetic": "/ in-HEER-uhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "स्वाभाविक / अंतर्निहित / जन्मजात",
+    "englishMeaning": "Existing as a natural, permanent part of something",
+    "trick": "'In' (अंदर) + 'Here' (यहाँ) — जो गुण जन्म से आपके अंदर ही मौजूद हो।",
+    "synonyms": [
+      "Intrinsic",
+      "Innate",
+      "Built-in"
+    ],
+    "antonyms": [
+      "Extrinsic",
+      "Acquired",
+      "External"
+    ],
+    "example": "Volatility is an inherent feature of the equity market.",
+    "imageUrl": "/picture-vocab/503-inherent.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-504-inimical",
+    "sno": 504,
+    "word": "Inimical",
+    "phonetic": "/ ih-NIM-i-kuhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "हानिकारक / विरोधी",
+    "englishMeaning": "Tending to harm or obstruct",
+    "trick": "'Enemy'+'Kal' — Enemy हमेशा आपके लिए हानिकारक होता है।",
+    "synonyms": [
+      "Harmful",
+      "Hostile",
+      "Detrimental"
+    ],
+    "antonyms": [
+      "Beneficial",
+      "Helpful",
+      "Friendly"
+    ],
+    "example": "High inflation is inimical to steady economic growth.",
+    "imageUrl": "/picture-vocab/504-inimical.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-505-innocuous",
+    "sno": 505,
+    "word": "Innocuous",
+    "phonetic": "/ ih-NOK-yoo-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "हानिरहित / सीधा-सादा",
+    "englishMeaning": "Not harmful or offensive",
+    "trick": "'Innocent' — जो चीज़ बिल्कुल मासूम और सीधी-सादी हो जिससे किसी को नुकसान न पहुँचे।",
+    "synonyms": [
+      "Harmless",
+      "Benign",
+      "Safe"
+    ],
+    "antonyms": [
+      "Harmful",
+      "Dangerous",
+      "Toxic"
+    ],
+    "example": "He made an innocuous joke to break the ice during the meeting.",
+    "imageUrl": "/picture-vocab/505-innocuous.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-506-insatiable",
+    "sno": 506,
+    "word": "Insatiable",
+    "phonetic": "/ in-SAY-shuh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अतृप्त / जिसे कभी संतुष्ट न किया जा सके",
+    "englishMeaning": "Impossible to satisfy",
+    "trick": "'In'+'Satisfy' — जिसे कभी Satisfy (संतुष्ट) न किया जा सके वो अतृप्त है।",
+    "synonyms": [
+      "Unquenchable",
+      "Voracious",
+      "Greedy"
+    ],
+    "antonyms": [
+      "Satisfiable",
+      "Content",
+      "Satiated"
+    ],
+    "example": "The CEO had an insatiable appetite for acquiring smaller fintech startups.",
+    "imageUrl": "/picture-vocab/506-insatiable.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-507-insidious",
+    "sno": 507,
+    "word": "Insidious",
+    "phonetic": "/ in-SID-ee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "कपटी / चुपचाप नुकसान पहुँचाने वाला / घातक",
+    "englishMeaning": "Proceeding in a gradual, subtle way but with harmful effects",
+    "trick": "'Inside' (अंदर ही अंदर) — दीमक या धीमे ज़हर की तरह जो अंदर ही अंदर चुपचाप भारी नुकसान पहुँचाए।",
+    "synonyms": [
+      "Subtle",
+      "Stealthy",
+      "Treacherous"
+    ],
+    "antonyms": [
+      "Obvious",
+      "Harmless",
+      "Beneficial"
+    ],
+    "example": "Inflation is an insidious tax that slowly eats away your savings.",
+    "imageUrl": "/picture-vocab/507-insidious.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-508-insipid",
+    "sno": 508,
+    "word": "Insipid",
+    "phonetic": "/ in-SIP-id /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "फीका / बेस्वाद / नीरस",
+    "englishMeaning": "Lacking flavor, interest, or excitement",
+    "trick": "'In'+'Sip' — चाय की एक Sip (घूंट) लेते ही पता चल गया चाय फीकी है।",
+    "synonyms": [
+      "Bland",
+      "Dull",
+      "Tasteless"
+    ],
+    "antonyms": [
+      "Flavorful",
+      "Exciting",
+      "Lively"
+    ],
+    "example": "The company's new advertisement campaign was dull and insipid.",
+    "imageUrl": "/picture-vocab/508-insipid.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-509-insolent",
+    "sno": 509,
+    "word": "Insolent",
+    "phonetic": "/ IN-suh-luhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "ढीठ / बदतमीज़ / असभ्य",
+    "englishMeaning": "Rude and disrespectful",
+    "trick": "'Insult' — जो बात-बात पर बड़ों की Insult करे वो ढीठ है।",
+    "synonyms": [
+      "Impertinent",
+      "Rude",
+      "Impudent"
+    ],
+    "antonyms": [
+      "Polite",
+      "Respectful",
+      "Courteous"
+    ],
+    "example": "The clerk was suspended for his insolent behavior toward the manager.",
+    "imageUrl": "/picture-vocab/509-insolent.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-510-insolvent",
+    "sno": 510,
+    "word": "Insolvent",
+    "phonetic": "/ in-SOL-vuhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "दिवालिया / कर्ज़ चुकाने में असमर्थ",
+    "englishMeaning": "Unable to pay debts",
+    "trick": "'In'+'Solve'+'Rent' — जो अपना Rent और Loan Solve न कर सके वो दिवालिया है।",
+    "synonyms": [
+      "Bankrupt",
+      "Broke",
+      "Penniless"
+    ],
+    "antonyms": [
+      "Solvent",
+      "Wealthy",
+      "Creditworthy"
+    ],
+    "example": "The bank seized the assets of the insolvent borrower.",
+    "imageUrl": "/picture-vocab/510-insolvent.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-511-insouciant",
+    "sno": 511,
+    "word": "Insouciant",
+    "phonetic": "/ in-SOO-see-uhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बेपरवाह / निश्चिंत",
+    "englishMeaning": "Showing a casual lack of concern",
+    "trick": "'In'+'Sochi' — जिसने कुछ Sochi ही नहीं, वो बेफिक्र।",
+    "synonyms": [
+      "Carefree",
+      "Nonchalant",
+      "Indifferent"
+    ],
+    "antonyms": [
+      "Concerned",
+      "Anxious",
+      "Worried"
+    ],
+    "example": "His insouciant attitude toward the deadline annoyed his team.",
+    "imageUrl": "/picture-vocab/511-insouciant.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-512-insular",
+    "sno": 512,
+    "word": "Insular",
+    "phonetic": "/ IN-suh-ler /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "संकुचित विचार वाला / अलग-थलग",
+    "englishMeaning": "Narrow-minded; isolated from outside influence",
+    "trick": "'Insulation' — जो अपने दिमाग के चारों तरफ़ परत चढ़ा ले और बाहरी दुनिया के नए विचारों को न अपनाए।",
+    "synonyms": [
+      "Narrow-minded",
+      "Isolated",
+      "Parochial"
+    ],
+    "antonyms": [
+      "Open-minded",
+      "Cosmopolitan",
+      "Global"
+    ],
+    "example": "Companies with an insular mindset often fail in global markets.",
+    "imageUrl": "/picture-vocab/512-insular.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-513-interlocutor",
+    "sno": 513,
+    "word": "Interlocutor",
+    "phonetic": "/ in-ter-LOK-yuh-ter /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "वार्ताकार / बातचीत में शामिल व्यक्ति",
+    "englishMeaning": "A person who takes part in a dialogue or conversation",
+    "trick": "'Inter'+'Lok'+'Talk' — बातचीत के बीच (Inter) बैठे लोग (Lok) जो Talk करें, वो वार्ताकार।",
+    "synonyms": [
+      "Speaker",
+      "Conversationalist",
+      "Participant"
+    ],
+    "antonyms": [
+      "Listener",
+      "Audience",
+      "Bystander"
+    ],
+    "example": "The interviewer was a tough interlocutor, asking very tricky questions.",
+    "imageUrl": "/picture-vocab/513-interlocutor.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-514-intermittent",
+    "sno": 514,
+    "word": "Intermittent",
+    "phonetic": "/ in-ter-MIT-nt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "रुक-रुक कर होने वाला / अनियमित",
+    "englishMeaning": "Occurring at irregular intervals; not continuous",
+    "trick": "'Interval'+'Minute' — फिल्म के Interval की तरह जो काम लगातार न होकर रुक-रुक कर हो।",
+    "synonyms": [
+      "Sporadic",
+      "Periodic",
+      "Irregular"
+    ],
+    "antonyms": [
+      "Continuous",
+      "Constant",
+      "Steady"
+    ],
+    "example": "Intermittent server downtime caused trouble for UPI users today.",
+    "imageUrl": "/picture-vocab/514-intermittent.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-515-intractable",
+    "sno": 515,
+    "word": "Intractable",
+    "phonetic": "/ in-TRAK-tuh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बेहद कठिन / ज़िद्दी / अनियंत्रित",
+    "englishMeaning": "Hard to control or solve",
+    "trick": "'In'+'Track' — जिस समस्या या ज़िद्दी इंसान को वापस सही Track (रास्ते) पर लाना बहुत मुश्किल हो।",
+    "synonyms": [
+      "Stubborn",
+      "Unmanageable",
+      "Difficult"
+    ],
+    "antonyms": [
+      "Tractable",
+      "Manageable",
+      "Compliant"
+    ],
+    "example": "Unemployment remains an intractable problem for many developing economies.",
+    "imageUrl": "/picture-vocab/515-intractable.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-516-intransigent",
+    "sno": 516,
+    "word": "Intransigent",
+    "phonetic": "/ in-TRAN-si-juhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "ज़िद्दी / अड़ियल / समझौता न करने वाला",
+    "englishMeaning": "Refusing to compromise or change one's views",
+    "trick": "'In'+'Tass-se-Mass'+'Gent' — ऐसा Gent जो अपनी बात से टस-से-मस न हो और कोई समझौता न करे।",
+    "synonyms": [
+      "Uncompromising",
+      "Adamant",
+      "Obstinate"
+    ],
+    "antonyms": [
+      "Flexible",
+      "Yielding",
+      "Compromising"
+    ],
+    "example": "Talks failed because the union leaders remained intransigent on their demands.",
+    "imageUrl": "/picture-vocab/516-intransigent.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-517-intrepid",
+    "sno": 517,
+    "word": "Intrepid",
+    "phonetic": "/ in-TREP-id /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "निडर / साहसी",
+    "englishMeaning": "Fearless; adventurous",
+    "trick": "'In'+'Trap' — जो मुसीबत के Trap (जाल) में फँसकर भी न डरे वो निडर है।",
+    "synonyms": [
+      "Fearless",
+      "Bold",
+      "Courageous"
+    ],
+    "antonyms": [
+      "Fearful",
+      "Timid",
+      "Cowardly"
+    ],
+    "example": "Intrepid entrepreneurs often invest in unexplored markets.",
+    "imageUrl": "/picture-vocab/517-intrepid.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-518-inundate",
+    "sno": 518,
+    "word": "Inundate",
+    "phonetic": "/ IN-uhn-dayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बाढ़ ला देना / ढेर लगा देना / भर देना",
+    "englishMeaning": "To overwhelm with too much of something",
+    "trick": "'In'+'Under'+'Water' — In (अंदर) सब Under (नीचे) पानी के, यानी बाढ़ या भरमार।",
+    "synonyms": [
+      "Flood",
+      "Overwhelm",
+      "Swamp"
+    ],
+    "antonyms": [
+      "Drain",
+      "Empty",
+      "Deplete"
+    ],
+    "example": "The bank helpline was inundated with calls after the server crashed.",
+    "imageUrl": "/picture-vocab/518-inundate.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-519-invective",
+    "sno": 519,
+    "word": "Invective",
+    "phonetic": "/ in-VEK-tiv /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "गाली-गलौज / अपमानजनक भाषा / कटु निंदा",
+    "englishMeaning": "Insulting, abusive language",
+    "trick": "'In'+'Bakte' — गुस्से में किसी को उल्टा-सीधा बकना और गाली-गलौज या अपमानजनक भाषा बोलना।",
+    "synonyms": [
+      "Abuse",
+      "Vituperation",
+      "Denunciation"
+    ],
+    "antonyms": [
+      "Praise",
+      "Compliment",
+      "Acclaim"
+    ],
+    "example": "A professional debate should rely on facts, not personal invective.",
+    "imageUrl": "/picture-vocab/519-invective.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-520-inveigle",
+    "sno": 520,
+    "word": "Inveigle",
+    "phonetic": "/ in-VAY-guhl /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "फुसलाना / बहकाना",
+    "englishMeaning": "To persuade someone through deception",
+    "trick": "'In'+'Vehicle' — Vehicle में बिठाकर बहला-फुसलाकर ले जाना।",
+    "synonyms": [
+      "Entice",
+      "Coax",
+      "Lure"
+    ],
+    "antonyms": [
+      "Deter",
+      "Discourage",
+      "Repel"
+    ],
+    "example": "The conman inveigled the senior citizen into signing over his property.",
+    "imageUrl": "/picture-vocab/520-inveigle.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-521-inveterate",
+    "sno": 521,
+    "word": "Inveterate",
+    "phonetic": "/ in-VET-er-it /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "पक्का / कट्टर (आदत से मजबूर)",
+    "englishMeaning": "Long-established and unlikely to change",
+    "trick": "'In'+'Veteran' — जो किसी आदत में पुराना Veteran (अनुभवी) हो चुका हो।",
+    "synonyms": [
+      "Habitual",
+      "Chronic",
+      "Confirmed"
+    ],
+    "antonyms": [
+      "Occasional",
+      "Temporary",
+      "Casual"
+    ],
+    "example": "Never lend money to an inveterate gambler.",
+    "imageUrl": "/picture-vocab/521-inveterate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-522-irascible",
+    "sno": 522,
+    "word": "Irascible",
+    "phonetic": "/ ih-RAS-uh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "गुस्सैल / चिड़चिड़ा",
+    "englishMeaning": "Easily angered",
+    "trick": "'I'+'Rash' — Rash driver की तरह छोटी-सी बात पर भड़क जाने वाला गुस्सैल इंसान।",
+    "synonyms": [
+      "Irritable",
+      "Testy",
+      "Short-tempered"
+    ],
+    "antonyms": [
+      "Calm",
+      "Patient",
+      "Easygoing"
+    ],
+    "example": "It is hard to work under an irascible boss.",
+    "imageUrl": "/picture-vocab/522-irascible.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-523-irenic",
+    "sno": 523,
+    "word": "Irenic",
+    "phonetic": "/ ahy-REN-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शांतिप्रिय / शांति चाहने वाला",
+    "englishMeaning": "Aiming or promoting peace",
+    "trick": "'I'+'Rain' — Rain के बाद सब शांत, यानी शांतिप्रिय।",
+    "synonyms": [
+      "Peaceful",
+      "Pacifist",
+      "Conciliatory"
+    ],
+    "antonyms": [
+      "Warlike",
+      "Aggressive",
+      "Hostile"
+    ],
+    "example": "The bank took an irenic approach to resolving the dispute with the union.",
+    "imageUrl": "/picture-vocab/523-irenic.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-524-irrevocable",
+    "sno": 524,
+    "word": "Irrevocable",
+    "phonetic": "/ ih-REV-uh-kuh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अटल / अपरिवर्तनीय (जिसे रद्द न किया जा सके)",
+    "englishMeaning": "Not able to be changed or reversed",
+    "trick": "'Ir'+'Revoke' — ऐसा फैसला जिसे एक बार जारी करने के बाद वापस न लिया जा सके।",
+    "synonyms": [
+      "Permanent",
+      "Unalterable",
+      "Final"
+    ],
+    "antonyms": [
+      "Revocable",
+      "Reversible",
+      "Temporary"
+    ],
+    "example": "The exporter demanded an irrevocable letter of credit from the buyer's bank.",
+    "imageUrl": "/picture-vocab/524-irrevocable.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-525-jackanapes",
+    "sno": 525,
+    "word": "Jackanapes",
+    "phonetic": "/ JAK-uh-nayps /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "शरारती / घमंडी / छोटा-मोटा",
+    "englishMeaning": "An impudent or conceited person",
+    "trick": "'Jack'+'Ape' — Jack नाम का लड़का जो Ape (बंदर) की तरह उछल-कूद और अकड़ दिखाए।",
+    "synonyms": [
+      "Rascal",
+      "Upstart",
+      "Brat"
+    ],
+    "antonyms": [
+      "Gentleman",
+      "Humble person",
+      "Sage"
+    ],
+    "example": "The young jackanapes in the office thought he could run the bank better than the CEO.",
+    "imageUrl": "/picture-vocab/525-jackanapes.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-526-jactation",
+    "sno": 526,
+    "word": "Jactation",
+    "phonetic": "/ jak-TAY-shuhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "डींग हांकना / शेखी",
+    "englishMeaning": "Boasting or bragging",
+    "trick": "'Jack'+'Station' — Station पर खड़े Jack की डींगें।",
+    "synonyms": [
+      "Boasting",
+      "Braggadocio",
+      "Swagger"
+    ],
+    "antonyms": [
+      "Humility",
+      "Modesty",
+      "Silence"
+    ],
+    "example": "The politician's jactation about his achievements bored the audience.",
+    "imageUrl": "/picture-vocab/526-jactation.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-527-jactitate",
+    "sno": 527,
+    "word": "Jactitate",
+    "phonetic": "/ jak-ti-TAYT /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बार-बार फेंकना / उछालना",
+    "englishMeaning": "To fling or toss about",
+    "trick": "'Jack'+'Titli' — Jack तितली (Titli) पकड़ने के लिए हाथ इधर-उधर उछालता है।",
+    "synonyms": [
+      "Toss",
+      "Fling",
+      "Shake"
+    ],
+    "antonyms": [
+      "Hold",
+      "Steady",
+      "Calm"
+    ],
+    "example": "The boxer jactitated his gloves before the match began.",
+    "imageUrl": "/picture-vocab/527-jactitate.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-528-jactitation",
+    "sno": 528,
+    "word": "Jactitation",
+    "phonetic": "/ jak-ti-TAY-shuhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "डींग हांकना / शेखी",
+    "englishMeaning": "The act of boasting or bragging",
+    "trick": "'Jack'+'Station' — Jack रेलवे Station पर खड़ा होकर सबको अपनी शेखी सुनाता है।",
+    "synonyms": [
+      "Boasting",
+      "Brag",
+      "Swagger"
+    ],
+    "antonyms": [
+      "Humility",
+      "Modesty",
+      "Silence"
+    ],
+    "example": "His constant jactitation about his wealth made him very unpopular.",
+    "imageUrl": "/picture-vocab/528-jactitation.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-529-jaded",
+    "sno": 529,
+    "word": "Jaded",
+    "phonetic": "/ JAY-did /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "थका हुआ / ऊबा",
+    "englishMeaning": "Tired, bored, or lacking enthusiasm",
+    "trick": "'Ja'+'Dead' — \"जा, मैं तो Dead हूँ!\" — इतना थका हुआ।",
+    "synonyms": [
+      "Wearied",
+      "Bored",
+      "Exhausted"
+    ],
+    "antonyms": [
+      "Fresh",
+      "Enthusiastic",
+      "Energetic"
+    ],
+    "example": "After years of routine work, the clerk felt jaded with his job.",
+    "imageUrl": "/picture-vocab/529-jaded.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-530-jaundiced",
+    "sno": 530,
+    "word": "Jaundiced",
+    "phonetic": "/ JAWN-dist /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "ईर्ष्यालु / कड़वी दृष्टि वाला",
+    "englishMeaning": "Having a cynical or bitter outlook",
+    "trick": "'Jaundice' — पीलिया (Jaundice) जैसी पीली और कड़वी नज़र।",
+    "synonyms": [
+      "Cynical",
+      "Bitter",
+      "Prejudiced"
+    ],
+    "antonyms": [
+      "Optimistic",
+      "Fair",
+      "Unbiased"
+    ],
+    "example": "A jaundiced view of competitors often blinds a company to its own flaws.",
+    "imageUrl": "/picture-vocab/530-jaundiced.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-531-jejune",
+    "sno": 531,
+    "word": "Jejune",
+    "phonetic": "/ ji-JOON /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "नीरस / बचकाना / साधारण",
+    "englishMeaning": "Dull and lacking substance",
+    "trick": "'Je'+'Junior' — Junior बच्चे जैसी बचकानी और फीकी (नीरस) बात।",
+    "synonyms": [
+      "Dull",
+      "Insipid",
+      "Banal"
+    ],
+    "antonyms": [
+      "Interesting",
+      "Rich",
+      "Substantive"
+    ],
+    "example": "The jejune arguments of the speaker failed to impress the board.",
+    "imageUrl": "/picture-vocab/531-jejune.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-532-jeopardize",
+    "sno": 532,
+    "word": "Jeopardize",
+    "phonetic": "/ JEP-er-dahyz /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "खतरे में डालना",
+    "englishMeaning": "To put something in danger of harm or failure",
+    "trick": "'Jaan'+'Par'+'Die' — ऐसा काम जिससे जान पर बन आए और Die होने का ख़तरा हो।",
+    "synonyms": [
+      "Endanger",
+      "Imperil",
+      "Risk"
+    ],
+    "antonyms": [
+      "Protect",
+      "Safeguard",
+      "Secure"
+    ],
+    "example": "Ignoring KYC norms can jeopardize the bank's licence.",
+    "imageUrl": "/picture-vocab/532-jeopardize.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-533-jettison",
+    "sno": 533,
+    "word": "Jettison",
+    "phonetic": "/ JET-uh-suhn /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "फेंक देना / त्याग देना (बोझ कम करने के लिए)",
+    "englishMeaning": "To throw off or discard something unnecessary",
+    "trick": "'Jet' — जब Jet प्लेन खतरे में हो तो उसे हल्का करने के लिए फालतू सामान नीचे फेंक दिया जाता है।",
+    "synonyms": [
+      "Discard",
+      "Abandon",
+      "Dump"
+    ],
+    "antonyms": [
+      "Retain",
+      "Keep",
+      "Preserve"
+    ],
+    "example": "The company decided to jettison its loss-making branches to save costs.",
+    "imageUrl": "/picture-vocab/533-jettison.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-534-jingoism",
+    "sno": 534,
+    "word": "Jingoism",
+    "phonetic": "/ JING-goh-iz-uhm /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अंधराष्ट्रवाद / ज़ोरदार देशभक्ति का दिखावा",
+    "englishMeaning": "Extreme, aggressive patriotism",
+    "trick": "'Jingle'+'ism' — Jingle की तरह चिल्लाकर देशभक्ति का झूठा दिखावा।",
+    "synonyms": [
+      "Chauvinism",
+      "Nationalism",
+      "Warmongering"
+    ],
+    "antonyms": [
+      "Pacifism",
+      "Moderation",
+      "Globalism"
+    ],
+    "example": "Economic jingoism can harm trade relations between countries.",
+    "imageUrl": "/picture-vocab/534-jingoism.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-535-jocular",
+    "sno": 535,
+    "word": "Jocular",
+    "phonetic": "/ JOK-yuh-ler /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "मज़ाकिया / हँसमुख / विनोदप्रिय",
+    "englishMeaning": "Cheerful and good-humored",
+    "trick": "'Joke' — जो इंसान हर वक्त Joke मारता रहे और माहौल को मज़ाकिया बनाए रखे।",
+    "synonyms": [
+      "Humorous",
+      "Merry",
+      "Cheerful"
+    ],
+    "antonyms": [
+      "Serious",
+      "Solemn",
+      "Gloomy"
+    ],
+    "example": "The manager's jocular nature kept the branch staff stress-free.",
+    "imageUrl": "/picture-vocab/535-jocular.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-536-jostle",
+    "sno": 536,
+    "word": "Jostle",
+    "phonetic": "/ JOS-uhl /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "धक्का-मुक्की करना / टकराना",
+    "englishMeaning": "To push or bump roughly",
+    "trick": "'Josh'+'Hustle' — मेट्रो में चढ़ने के Josh में Hustle करना, यानी धक्का-मुक्की।",
+    "synonyms": [
+      "Push",
+      "Shove",
+      "Bump"
+    ],
+    "antonyms": [
+      "Yield",
+      "Retreat",
+      "Give way"
+    ],
+    "example": "The eager fans jostled each other to get a glimpse of the celebrity.",
+    "imageUrl": "/picture-vocab/536-jostle.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-537-jovial",
+    "sno": 537,
+    "word": "Jovial",
+    "phonetic": "/ JOH-vee-uhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "हँसमुख / प्रसन्नचित्त",
+    "englishMeaning": "Cheerful and friendly",
+    "trick": "'Jovial' = 'Jolly' — दोनों J से शुरू, दोनों का मतलब हँसमुख और खुशमिज़ाज।",
+    "synonyms": [
+      "Cheerful",
+      "Merry",
+      "Jolly"
+    ],
+    "antonyms": [
+      "Sad",
+      "Gloomy",
+      "Grumpy"
+    ],
+    "example": "The jovial branch manager kept the atmosphere light even under pressure.",
+    "imageUrl": "/picture-vocab/537-jovial.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-538-jubilant",
+    "sno": 538,
+    "word": "Jubilant",
+    "phonetic": "/ JOO-buh-luhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बेहद खुश / उल्लसित / आनंदित",
+    "englishMeaning": "Extremely happy and joyful, especially after a success",
+    "trick": "'Jubilee' — जब कंपनी अपनी गोल्डन जुबली मनाती है तो सारे कर्मचारी बेहद खुश होते हैं।",
+    "synonyms": [
+      "Elated",
+      "Thrilled",
+      "Overjoyed"
+    ],
+    "antonyms": [
+      "Despondent",
+      "Gloomy",
+      "Sad"
+    ],
+    "example": "Jubilant investors celebrated as the Sensex crossed an all-time high.",
+    "imageUrl": "/picture-vocab/538-jubilant.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-539-judicious",
+    "sno": 539,
+    "word": "Judicious",
+    "phonetic": "/ joo-DISH-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "विवेकपूर्ण / समझदार",
+    "englishMeaning": "Showing good judgment",
+    "trick": "'Judge'+'cious' — Judge की तरह सोच-समझकर फैसला लेने वाला।",
+    "synonyms": [
+      "Wise",
+      "Sensible",
+      "Prudent"
+    ],
+    "antonyms": [
+      "Foolish",
+      "Reckless",
+      "Unwise"
+    ],
+    "example": "A judicious use of resources helps a bank survive a crisis.",
+    "imageUrl": "/picture-vocab/539-judicious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-540-juggernaut",
+    "sno": 540,
+    "word": "Juggernaut",
+    "phonetic": "/ JUHG-er-nawt /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अजेय शक्ति / विशाल वाहन",
+    "englishMeaning": "A huge, powerful, and overwhelming force",
+    "trick": "'Jagannath' — पुरी की जगन्नाथ रथ यात्रा का विशाल रथ, जिसे कोई रोक न सके।",
+    "synonyms": [
+      "Force",
+      "Titan",
+      "Colossus"
+    ],
+    "antonyms": [
+      "Weakness",
+      "Impotence",
+      "Frailty"
+    ],
+    "example": "The juggernaut of digital payments has transformed India's banking sector.",
+    "imageUrl": "/picture-vocab/540-juggernaut.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-541-juvenescent",
+    "sno": 541,
+    "word": "Juvenescent",
+    "phonetic": "/ joo-vuh-NES-uhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "फिर से जवान होता हुआ",
+    "englishMeaning": "Becoming young or youthful again",
+    "trick": "'Juvenile'+'escent' — फिर से Juvenile (जवान) होने वाला।",
+    "synonyms": [
+      "Youthful",
+      "Rejuvenating",
+      "Young"
+    ],
+    "antonyms": [
+      "Aging",
+      "Weary",
+      "Elderly"
+    ],
+    "example": "The new design has a juvenescent appeal that attracts young customers.",
+    "imageUrl": "/picture-vocab/541-juvenescent.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-542-juxtapose",
+    "sno": 542,
+    "word": "Juxtapose",
+    "phonetic": "/ JUHK-stuh-pohz /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "पास-पास रखना (तुलना या अंतर दिखाने के लिए)",
+    "englishMeaning": "To place side by side for comparison",
+    "trick": "'Just'+'Pose' — तुलना करने के लिए दो अलग चीज़ों को बिल्कुल पास-पास रखकर Pose कराना।",
+    "synonyms": [
+      "Compare",
+      "Contrast",
+      "Place side by side"
+    ],
+    "antonyms": [
+      "Separate",
+      "Isolate",
+      "Segregate"
+    ],
+    "example": "The report juxtaposes the bank's current profits with last year's losses.",
+    "imageUrl": "/picture-vocab/542-juxtapose.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-543-kerfuffle",
+    "sno": 543,
+    "word": "Kerfuffle",
+    "phonetic": "/ ker-FUHF-uhl /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "छोटा हंगामा / उपद्रव",
+    "englishMeaning": "A commotion or fuss, often over trivial matters",
+    "trick": "'Kar'+'Faltu' — छोटी-सी फालतू बात पर हंगामा कर देना।",
+    "synonyms": [
+      "Commotion",
+      "Fuss",
+      "Disturbance"
+    ],
+    "antonyms": [
+      "Peace",
+      "Calm",
+      "Order"
+    ],
+    "example": "There was a kerfuffle outside the bank when a customer refused to wear a mask.",
+    "imageUrl": "/picture-vocab/543-kerfuffle.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-544-kindle",
+    "sno": 544,
+    "word": "Kindle",
+    "phonetic": "/ KIN-dl /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "जलाना / भड़काना / जगाना",
+    "englishMeaning": "To light a fire or to arouse a feeling",
+    "trick": "'Kindle' = 'Candle' — Candle जलाना यानी आग जलाना; मन में उम्मीद की Candle जलाना यानी भावना जगाना।",
+    "synonyms": [
+      "Ignite",
+      "Spark",
+      "Arouse"
+    ],
+    "antonyms": [
+      "Extinguish",
+      "Dampen",
+      "Suppress"
+    ],
+    "example": "The teacher's speech kindled a passion for banking in the students.",
+    "imageUrl": "/picture-vocab/544-kindle.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-545-kindred",
+    "sno": 545,
+    "word": "Kindred",
+    "phonetic": "/ KIN-drid /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "सजातीय / समान भावना वाला",
+    "englishMeaning": "Similar in kind; related",
+    "trick": "'Kin' (परिवार) + 'dred' — परिवार जैसा जुड़ाव।",
+    "synonyms": [
+      "Similar",
+      "Related",
+      "Akin"
+    ],
+    "antonyms": [
+      "Different",
+      "Unrelated",
+      "Unlike"
+    ],
+    "example": "As a kindred spirit, she immediately understood her new colleague's vision.",
+    "imageUrl": "/picture-vocab/545-kindred.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-546-kinetic",
+    "sno": 546,
+    "word": "Kinetic",
+    "phonetic": "/ ki-NET-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "गतिज / गतिशील",
+    "englishMeaning": "Relating to or resulting from motion",
+    "trick": "'Kinetic Energy' — Physics वाली गतिज ऊर्जा।",
+    "synonyms": [
+      "Dynamic",
+      "Active",
+      "Moving"
+    ],
+    "antonyms": [
+      "Static",
+      "Still",
+      "Inactive"
+    ],
+    "example": "The kinetic energy of the market shifted after the RBI announcement.",
+    "imageUrl": "/picture-vocab/546-kinetic.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-547-kismet",
+    "sno": 547,
+    "word": "Kismet",
+    "phonetic": "/ KIZ-met /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "किस्मत / भाग्य / नसीब",
+    "englishMeaning": "Destiny or fate",
+    "trick": "'Kiss'+'met' — 'Kiss met' वाली किस्मत की मुलाकात।",
+    "synonyms": [
+      "Fate",
+      "Destiny",
+      "Fortune"
+    ],
+    "antonyms": [
+      "Free will",
+      "Choice",
+      "Determination"
+    ],
+    "example": "It was pure kismet that he met his future business partner on a delayed flight.",
+    "imageUrl": "/picture-vocab/547-kismet.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-548-kleptocracy",
+    "sno": 548,
+    "word": "Kleptocracy",
+    "phonetic": "/ klep-TOK-ruh-see /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "चोरों का राज",
+    "englishMeaning": "Government by thieves",
+    "trick": "'Klepto' (Steal) + 'Cracy' (Rule) — चोरों का शासन।",
+    "synonyms": [
+      "Corrupt rule",
+      "Thievocracy"
+    ],
+    "antonyms": [
+      "Democracy",
+      "Honest rule"
+    ],
+    "example": "The country suffered under a kleptocracy for decades.",
+    "imageUrl": "/picture-vocab/548-kleptocracy.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-549-kleptomania",
+    "sno": 549,
+    "word": "Kleptomania",
+    "phonetic": "/ klep-tuh-MAY-nee-uh /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "चोरी का उन्माद",
+    "englishMeaning": "An uncontrollable urge to steal",
+    "trick": "'Klepto' (Steal) + 'Mania' (Madness) — चोरी करने का पागलपन।",
+    "synonyms": [
+      "Stealing urge",
+      "Compulsive theft"
+    ],
+    "antonyms": [
+      "Honesty",
+      "Self-control",
+      "Discipline"
+    ],
+    "example": "The wealthy businessman sought therapy for kleptomania.",
+    "imageUrl": "/picture-vocab/549-kleptomania.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-550-knave",
+    "sno": 550,
+    "word": "Knave",
+    "phonetic": "/ NAYV /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "धूर्त / बदमाश / बेईमान",
+    "englishMeaning": "A dishonest or unscrupulous man",
+    "trick": "'K' silent, 'Nave' = 'Naav' — बीच नदी में नाव रोककर दुगना किराया माँगने वाला बेईमान नाविक।",
+    "synonyms": [
+      "Rogue",
+      "Scoundrel",
+      "Villain"
+    ],
+    "antonyms": [
+      "Saint",
+      "Gentleman",
+      "Hero"
+    ],
+    "example": "The finance department was wary of the knave who always found loopholes.",
+    "imageUrl": "/picture-vocab/550-knave.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-551-knell",
+    "sno": 551,
+    "word": "Knell",
+    "phonetic": "/ NEL /",
+    "partOfSpeech": "Noun/Verb",
+    "hindiMeaning": "मातमी घंटी की आवाज़ / शोक संकेत",
+    "englishMeaning": "The sound of a bell, especially for a death or funeral",
+    "trick": "'Bell' — Bell (घंटी) की धीमी और मातमी आवाज़।",
+    "synonyms": [
+      "Toll",
+      "Peal",
+      "Chime"
+    ],
+    "antonyms": [
+      "Silence",
+      "Quiet",
+      "Stillness"
+    ],
+    "example": "The news of the founder's death sounded the knell for an era.",
+    "imageUrl": "/picture-vocab/551-knell.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-552-kudos",
+    "sno": 552,
+    "word": "Kudos",
+    "phonetic": "/ KOO-dohs /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "प्रशंसा / बधाई",
+    "englishMeaning": "Praise or credit for an achievement",
+    "trick": "'Kudos' = 'Kuddo' — इतनी तारीफ मिली कि खुशी से कूदो।",
+    "synonyms": [
+      "Praise",
+      "Credit",
+      "Accolades"
+    ],
+    "antonyms": [
+      "Criticism",
+      "Blame",
+      "Censure"
+    ],
+    "example": "She received kudos from the CEO for her excellent customer service.",
+    "imageUrl": "/picture-vocab/552-kudos.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-553-labyrinth",
+    "sno": 553,
+    "word": "Labyrinth",
+    "phonetic": "/ LAB-uh-rinth /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "भूलभुलैया / जटिल रास्ता",
+    "englishMeaning": "A complicated network of paths; maze",
+    "trick": "'Lab'+'Ring' — Lab के अंदर गोल-गोल Rings जैसे रास्ते, जहाँ से बाहर निकलना मुश्किल।",
+    "synonyms": [
+      "Maze",
+      "Network",
+      "Tangle"
+    ],
+    "antonyms": [
+      "Straight path",
+      "Simplicity",
+      "Clarity"
+    ],
+    "example": "The bank's loan approval process is a labyrinth of paperwork.",
+    "imageUrl": "/picture-vocab/553-labyrinth.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-554-laceration",
+    "sno": 554,
+    "word": "Laceration",
+    "phonetic": "/ las-uh-RAY-shuhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "गहरा घाव / फटन",
+    "englishMeaning": "A deep cut or tear in the skin",
+    "trick": "'Laser'+'ation' — Laser की तरह फाड़ देने वाला गहरा घाव।",
+    "synonyms": [
+      "Cut",
+      "Tear",
+      "Gash"
+    ],
+    "antonyms": [
+      "Healing",
+      "Mending",
+      "Cure"
+    ],
+    "example": "The accident left a deep laceration on the driver's arm.",
+    "imageUrl": "/picture-vocab/554-laceration.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-555-lachrymose",
+    "sno": 555,
+    "word": "Lachrymose",
+    "phonetic": "/ LAK-ruh-mohs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "रोने वाला / शोक भरा",
+    "englishMeaning": "Tearful or inclined to weep",
+    "trick": "'Lakh'+'Roz' — जो लाख बार, रोज़ रोता रहे।",
+    "synonyms": [
+      "Tearful",
+      "Weepy",
+      "Mournful"
+    ],
+    "antonyms": [
+      "Cheerful",
+      "Joyful",
+      "Sunny"
+    ],
+    "example": "The lachrymose farewell speech left many in the audience emotional.",
+    "imageUrl": "/picture-vocab/555-lachrymose.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-556-lackluster",
+    "sno": 556,
+    "word": "Lackluster",
+    "phonetic": "/ LAK-luhs-ter /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "फीका / बिना चमक वाला",
+    "englishMeaning": "Lacking energy, enthusiasm, or shine",
+    "trick": "'Lack'+'Luster' — Luster (चमक) की Lack (कमी) यानी फीका।",
+    "synonyms": [
+      "Dull",
+      "Boring",
+      "Lifeless"
+    ],
+    "antonyms": [
+      "Vibrant",
+      "Bright",
+      "Dynamic"
+    ],
+    "example": "The bank's lackluster quarterly results disappointed investors.",
+    "imageUrl": "/picture-vocab/556-lackluster.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-557-laconic",
+    "sno": 557,
+    "word": "Laconic",
+    "phonetic": "/ luh-KON-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "संक्षिप्त / नपा-तुला (कम शब्दों वाला)",
+    "englishMeaning": "Using very few words in speech",
+    "trick": "'Lack'+'Vani' — जिसकी वाणी में फालतू शब्द न हों बस दो टूक और संक्षिप्त बात कहे।",
+    "synonyms": [
+      "Brief",
+      "Terse",
+      "Concise"
+    ],
+    "antonyms": [
+      "Verbose",
+      "Wordy",
+      "Loquacious"
+    ],
+    "example": "His laconic \"No\" ended all hopes of getting a deadline extension.",
+    "imageUrl": "/picture-vocab/557-laconic.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-558-lambast",
+    "sno": 558,
+    "word": "Lambast",
+    "phonetic": "/ lam-BAST /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "कड़ी आलोचना करना / फटकारना",
+    "englishMeaning": "To criticize harshly",
+    "trick": "'Lambi'+'Baat' — लंबी-लंबी बातें सुनाकर किसी को बुरी तरह फटकारना।",
+    "synonyms": [
+      "Criticize",
+      "Rebuke",
+      "Censure"
+    ],
+    "antonyms": [
+      "Praise",
+      "Commend",
+      "Laud"
+    ],
+    "example": "The RBI lambasted commercial banks for poor customer service.",
+    "imageUrl": "/picture-vocab/558-lambast.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-559-lament",
+    "sno": 559,
+    "word": "Lament",
+    "phonetic": "/ luh-MENT /",
+    "partOfSpeech": "Verb/Noun",
+    "hindiMeaning": "विलाप करना / शोक जताना",
+    "englishMeaning": "To express deep regret or grief",
+    "trick": "'Lost'+'Moment' — खोए पल को याद करके रोना।",
+    "synonyms": [
+      "Mourn",
+      "Grieve",
+      "Bewail"
+    ],
+    "antonyms": [
+      "Celebrate",
+      "Rejoice",
+      "Cheer"
+    ],
+    "example": "The shareholders lamented the sudden fall in the company's stock price.",
+    "imageUrl": "/picture-vocab/559-lament.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-560-languid",
+    "sno": 560,
+    "word": "Languid",
+    "phonetic": "/ LANG-gwid /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "सुस्त / शिथिल",
+    "englishMeaning": "Slow and relaxed, showing little energy",
+    "trick": "'Lang'+'Lid' — पलक (Lid) भारी हो जैसे नींद आ रही हो।",
+    "synonyms": [
+      "Sluggish",
+      "Lethargic",
+      "Listless"
+    ],
+    "antonyms": [
+      "Energetic",
+      "Active",
+      "Lively"
+    ],
+    "example": "The languid pace of the summer afternoon made everyone sleepy.",
+    "imageUrl": "/picture-vocab/560-languid.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-561-languish",
+    "sno": 561,
+    "word": "Languish",
+    "phonetic": "/ LANG-gwish /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "कमज़ोर होना / बुरी हालत में पड़े रहना / मुरझाना",
+    "englishMeaning": "To lose vitality; to be kept in an unpleasant situation",
+    "trick": "'Long'+'Wish' — Long (लंबे) समय तक Wish पूरी न हो तो इंसान अंदर से मुरझाने लगता है।",
+    "synonyms": [
+      "Wither",
+      "Weaken",
+      "Decline"
+    ],
+    "antonyms": [
+      "Flourish",
+      "Thrive",
+      "Prosper"
+    ],
+    "example": "Without fresh funding, the infrastructure project continues to languish.",
+    "imageUrl": "/picture-vocab/561-languish.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-562-laodicean",
+    "sno": 562,
+    "word": "Laodicean",
+    "phonetic": "/ lay-od-uh-SEE-uhn /",
+    "partOfSpeech": "Adjective/Noun",
+    "hindiMeaning": "उदासीन / धार्मिक रूप से ठंडा",
+    "englishMeaning": "Lukewarm or indifferent, especially in religion",
+    "trick": "'Lao'+'Dheemi'+'Sun' — न गरम, न ठंडा; उदासीन।",
+    "synonyms": [
+      "Lukewarm",
+      "Indifferent",
+      "Apathetic"
+    ],
+    "antonyms": [
+      "Fervent",
+      "Devout",
+      "Zealous"
+    ],
+    "example": "His laodicean attitude toward the temple rituals upset his pious parents.",
+    "imageUrl": "/picture-vocab/562-laodicean.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-563-largesse",
+    "sno": 563,
+    "word": "Largesse",
+    "phonetic": "/ lahr-JES /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "उदारता / दानशीलता",
+    "englishMeaning": "Generosity in giving money or gifts",
+    "trick": "'Large'+'Yes' — हर माँगने वाले को Large दिल से \"Yes\" कहना, यानी दानशीलता।",
+    "synonyms": [
+      "Generosity",
+      "Munificence",
+      "Bounty"
+    ],
+    "antonyms": [
+      "Miserliness",
+      "Stinginess",
+      "Selfishness"
+    ],
+    "example": "The largesse of the philanthropist helped build three rural schools.",
+    "imageUrl": "/picture-vocab/563-largesse.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-564-lascivious",
+    "sno": 564,
+    "word": "Lascivious",
+    "phonetic": "/ luh-SIV-ee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "कामुक / अश्लील",
+    "englishMeaning": "Feeling or showing strong sexual desire",
+    "trick": "'Lose'+'Civil' — Civil (सभ्य) व्यवहार Lose कर देना, यानी अश्लील नज़र या टिप्पणी।",
+    "synonyms": [
+      "Lustful",
+      "Lecherous",
+      "Lewd"
+    ],
+    "antonyms": [
+      "Chaste",
+      "Modest",
+      "Pure"
+    ],
+    "example": "The manager was fired for making lascivious comments to female employees.",
+    "imageUrl": "/picture-vocab/564-lascivious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-565-latent",
+    "sno": 565,
+    "word": "Latent",
+    "phonetic": "/ LAYT-nt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "छिपा हुआ / सुप्त",
+    "englishMeaning": "Existing but not yet visible or active",
+    "trick": "'Late'+'nt' — जो Late (बाद में) अचानक बाहर आए।",
+    "synonyms": [
+      "Dormant",
+      "Hidden",
+      "Potential"
+    ],
+    "antonyms": [
+      "Active",
+      "Visible",
+      "Manifest"
+    ],
+    "example": "The audit revealed latent fraud that had been building for years.",
+    "imageUrl": "/picture-vocab/565-latent.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-566-laud",
+    "sno": 566,
+    "word": "Laud",
+    "phonetic": "/ LAWD /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "प्रशंसा करना / सराहना करना",
+    "englishMeaning": "To praise highly",
+    "trick": "'Loud'+'Clap' — किसी के शानदार काम पर ज़ोरदार (Loud) ताली बजाकर उसकी प्रशंसा करना।",
+    "synonyms": [
+      "Praise",
+      "Applaud",
+      "Extol"
+    ],
+    "antonyms": [
+      "Criticize",
+      "Condemn",
+      "Denounce"
+    ],
+    "example": "Global agencies continue to laud India's digital public infrastructure.",
+    "imageUrl": "/picture-vocab/566-laud.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-567-laudable",
+    "sno": 567,
+    "word": "Laudable",
+    "phonetic": "/ LAW-duh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "प्रशंसनीय / सराहनीय",
+    "englishMeaning": "Deserving praise and commendation",
+    "trick": "'Loud'+'Able' — जिसका काम इतना अच्छा कि सब Loud ताली बजाकर प्रशंसा करें।",
+    "synonyms": [
+      "Praiseworthy",
+      "Commendable",
+      "Admirable"
+    ],
+    "antonyms": [
+      "Blameworthy",
+      "Shameful",
+      "Despicable"
+    ],
+    "example": "The bank's effort to provide loans to poor farmers is laudable.",
+    "imageUrl": "/picture-vocab/567-laudable.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-568-lax",
+    "sno": 568,
+    "word": "Lax",
+    "phonetic": "/ LAKS /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "ढीला / लापरवाह",
+    "englishMeaning": "Not sufficiently strict or severe; loose",
+    "trick": "'Lacks' — जिसमें अनुशासन की Lacks (कमी) हो, वो बहुत ढीला और लापरवाह होता है।",
+    "synonyms": [
+      "Careless",
+      "Negligent",
+      "Slack"
+    ],
+    "antonyms": [
+      "Strict",
+      "Rigorous",
+      "Careful"
+    ],
+    "example": "The lax security measures led to a major data breach in the bank.",
+    "imageUrl": "/picture-vocab/568-lax.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-569-lethargic",
+    "sno": 569,
+    "word": "Lethargic",
+    "phonetic": "/ luh-THAHR-jik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "सुस्त / आलसी",
+    "englishMeaning": "Lacking energy; sluggish",
+    "trick": "'Leta'+'Ji' — जो पूरे दिन बिस्तर पर लेटा रहे वो सुस्त है।",
+    "synonyms": [
+      "Sluggish",
+      "Torpid",
+      "Listless"
+    ],
+    "antonyms": [
+      "Energetic",
+      "Active",
+      "Alert"
+    ],
+    "example": "The economy showed a lethargic growth rate in the first quarter.",
+    "imageUrl": "/picture-vocab/569-lethargic.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-570-lethargy",
+    "sno": 570,
+    "word": "Lethargy",
+    "phonetic": "/ LETH-er-jee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "सुस्ती / आलस्य / निरुत्साह",
+    "englishMeaning": "Lack of energy and enthusiasm",
+    "trick": "'Leta'+'Ji' — दिन भर बिस्तर पर लेटे रहने की सुस्ती और आलस्य।",
+    "synonyms": [
+      "Sluggishness",
+      "Torpor"
+    ],
+    "antonyms": [
+      "Energy",
+      "Vigor",
+      "Alertness"
+    ],
+    "example": "The new CEO shook the department out of its bureaucratic lethargy.",
+    "imageUrl": "/picture-vocab/570-lethargy.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-571-levee",
+    "sno": 571,
+    "word": "Levee",
+    "phonetic": "/ LEV-ee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "तटबंध / बांध (बाढ़ रोकने की दीवार)",
+    "englishMeaning": "An embankment built to prevent river flooding",
+    "trick": "'Level' — नदी के पानी का Level बाहर न आए इसलिए किनारे पर बनाया गया मिट्टी का बाँध।",
+    "synonyms": [
+      "Embankment",
+      "Barrier",
+      "Dyke"
+    ],
+    "antonyms": [
+      "Channel",
+      "Trench",
+      "Ditch"
+    ],
+    "example": "Heavy rains broke the levee and flooded the nearby agricultural fields.",
+    "imageUrl": "/picture-vocab/571-levee.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-572-levity",
+    "sno": 572,
+    "word": "Levity",
+    "phonetic": "/ LEV-i-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "हल्कापन / हल्का मज़ाक",
+    "englishMeaning": "Lack of seriousness, especially in a serious setting",
+    "trick": "'Lift'+'ity' — मन को Lift (हल्का) कर देने वाला हल्का मज़ाक।",
+    "synonyms": [
+      "Frivolity",
+      "Humor",
+      "Flippancy"
+    ],
+    "antonyms": [
+      "Seriousness",
+      "Gravity",
+      "Solemnity"
+    ],
+    "example": "The audience giggled at the levity of the speaker during a serious debate.",
+    "imageUrl": "/picture-vocab/572-levity.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-573-limerick",
+    "sno": 573,
+    "word": "Limerick",
+    "phonetic": "/ LIM-er-ik /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "हास्य कविता",
+    "englishMeaning": "A humorous five-line poem with a specific rhyme scheme",
+    "trick": "'Lime'+'Rick' — Lime (नींबू) और Rick की Funny कविता।",
+    "synonyms": [
+      "Rhyme",
+      "Verse",
+      "Poem"
+    ],
+    "antonyms": [
+      "Prose",
+      "Novel",
+      "Essay"
+    ],
+    "example": "He entertained the team with a funny limerick about bank audits.",
+    "imageUrl": "/picture-vocab/573-limerick.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-574-limnology",
+    "sno": 574,
+    "word": "Limnology",
+    "phonetic": "/ lim-NOL-uh-jee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "झीलों का अध्ययन",
+    "englishMeaning": "The study of lakes and other bodies of fresh water",
+    "trick": "'L' for 'Lake' — Limnology ≈ Lake-nology, यानी Lake (झील) का अध्ययन।",
+    "synonyms": [
+      "Study of lakes",
+      "Freshwater science"
+    ],
+    "antonyms": [
+      "Oceanography",
+      "Marine biology"
+    ],
+    "example": "Limnology helps us understand the ecology of freshwater lakes.",
+    "imageUrl": "/picture-vocab/574-limnology.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-575-limpid",
+    "sno": 575,
+    "word": "Limpid",
+    "phonetic": "/ LIM-pid /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बिल्कुल साफ़ / पारदर्शी",
+    "englishMeaning": "Perfectly clear and transparent",
+    "trick": "'Lamp'+'id' — Lamp की रोशनी में साफ़ दिखने वाला पानी।",
+    "synonyms": [
+      "Clear",
+      "Transparent",
+      "Lucid"
+    ],
+    "antonyms": [
+      "Murky",
+      "Cloudy",
+      "Opaque"
+    ],
+    "example": "The limpid water of the mountain spring looked drinkable at a glance.",
+    "imageUrl": "/picture-vocab/575-limpid.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-576-liquidate",
+    "sno": 576,
+    "word": "Liquidate",
+    "phonetic": "/ LIK-wi-dayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "पैसे में बदलना / बंद करना",
+    "englishMeaning": "To convert assets into cash or to close a business",
+    "trick": "'Liquid'+'Date' — संपत्ति को Liquid (नकद) में बदलने की Date तय करना।",
+    "synonyms": [
+      "Convert",
+      "Sell off",
+      "Dissolve"
+    ],
+    "antonyms": [
+      "Acquire",
+      "Invest",
+      "Retain"
+    ],
+    "example": "The bank decided to liquidate its non-performing assets.",
+    "imageUrl": "/picture-vocab/576-liquidate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-577-lithe",
+    "sno": 577,
+    "word": "Lithe",
+    "phonetic": "/ LAHYTH /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "लचीला / फुर्तीला",
+    "englishMeaning": "Thin, supple and graceful in movement",
+    "trick": "'Light' — Light (हल्का) और फुर्तीला।",
+    "synonyms": [
+      "Supple",
+      "Flexible",
+      "Limber"
+    ],
+    "antonyms": [
+      "Stiff",
+      "Clumsy"
+    ],
+    "example": "The lithe gymnast won the gold medal with a flawless routine.",
+    "imageUrl": "/picture-vocab/577-lithe.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-578-loathe",
+    "sno": 578,
+    "word": "Loathe",
+    "phonetic": "/ LOHTH /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "घृणा करना",
+    "englishMeaning": "To feel intense dislike or disgust",
+    "trick": "'Low'+'Thoo' — किसी को इतना Low समझना कि \"थू\" कर दो, यानी घृणा।",
+    "synonyms": [
+      "Abhor",
+      "Detest",
+      "Hate"
+    ],
+    "antonyms": [
+      "Love",
+      "Adore",
+      "Cherish"
+    ],
+    "example": "She loathes people who take credit for others' work.",
+    "imageUrl": "/picture-vocab/578-loathe.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-579-logorrhea",
+    "sno": 579,
+    "word": "Logorrhea",
+    "phonetic": "/ law-guh-REE-uh /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अत्यधिक बातूनीपन / वाचालता",
+    "englishMeaning": "Excessive and uncontrollable talkativeness",
+    "trick": "'Log'+'orrhea' — Log (शब्दों) की Diarrhea जैसी बहुत ज़्यादा बहना।",
+    "synonyms": [
+      "Garrulousness",
+      "Loquacity"
+    ],
+    "antonyms": [
+      "Silence",
+      "Taciturnity",
+      "Reticence"
+    ],
+    "example": "His logorrhea at meetings made colleagues avoid sitting next to him.",
+    "imageUrl": "/picture-vocab/579-logorrhea.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-580-logy",
+    "sno": 580,
+    "word": "Logy",
+    "phonetic": "/ LOH-gee /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "सुस्त / थका / भारी",
+    "englishMeaning": "Lacking energy; sluggish",
+    "trick": "'Log' (लट्ठा) — लट्ठे की तरह भारी और सुस्त।",
+    "synonyms": [
+      "Sluggish",
+      "Lethargic",
+      "Listless"
+    ],
+    "antonyms": [
+      "Energetic",
+      "Alert",
+      "Active"
+    ],
+    "example": "The team felt logy after the long and boring presentation.",
+    "imageUrl": "/picture-vocab/580-logy.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-581-looming",
+    "sno": 581,
+    "word": "Looming",
+    "phonetic": "/ LOOM-ing /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "मंडराता हुआ ख़तरा",
+    "englishMeaning": "Appearing as a threatening or ominous event",
+    "trick": "'Look'+'Zoom' — Look! ख़तरा Zoom (तेज़ी से पास) होते हुए मंडरा रहा है।",
+    "synonyms": [
+      "Threatening",
+      "Impending",
+      "Menacing"
+    ],
+    "antonyms": [
+      "Distant",
+      "Fading",
+      "Receding"
+    ],
+    "example": "There is a looming threat of a global economic recession.",
+    "imageUrl": "/picture-vocab/581-looming.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-582-loquacious",
+    "sno": 582,
+    "word": "Loquacious",
+    "phonetic": "/ loh-KWAY-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बातूनी / बहुत बोलने वाला",
+    "englishMeaning": "Extremely talkative",
+    "trick": "'Log'+'Khwahish' — कुछ लोगों की ख्वाहिश बस दिन-रात बातें करने की होती है।",
+    "synonyms": [
+      "Talkative",
+      "Garrulous",
+      "Chatty"
+    ],
+    "antonyms": [
+      "Taciturn",
+      "Silent",
+      "Reserved"
+    ],
+    "example": "The loquacious salesman convinced the customer to buy the policy.",
+    "imageUrl": "/picture-vocab/582-loquacious.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-583-lucid",
+    "sno": 583,
+    "word": "Lucid",
+    "phonetic": "/ LOO-sid /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "स्पष्ट / सरल और सुबोध",
+    "englishMeaning": "Clear and easy to understand",
+    "trick": "'Lucent' — लूसेंट किताब में सब कुछ सरल और स्पष्ट लिखा होता है।",
+    "synonyms": [
+      "Clear",
+      "Transparent",
+      "Coherent"
+    ],
+    "antonyms": [
+      "Confusing",
+      "Vague",
+      "Obscure"
+    ],
+    "example": "The advisor explained the mutual fund terms in a lucid manner.",
+    "imageUrl": "/picture-vocab/583-lucid.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-584-lucrative",
+    "sno": 584,
+    "word": "Lucrative",
+    "phonetic": "/ LOO-kruh-tiv /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "लाभदायक / आकर्षक मुनाफे वाला",
+    "englishMeaning": "Producing a great deal of profit",
+    "trick": "'Lakh'+'Rate' — जिस व्यापार में लाखों का रिटर्न मिले वह बड़ा लाभदायक होता है।",
+    "synonyms": [
+      "Profitable",
+      "Rewarding",
+      "Gainful"
+    ],
+    "antonyms": [
+      "Unprofitable",
+      "Loss-making",
+      "Unrewarding"
+    ],
+    "example": "Wealth management has become a lucrative business for private banks.",
+    "imageUrl": "/picture-vocab/584-lucrative.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-585-ludicrous",
+    "sno": 585,
+    "word": "Ludicrous",
+    "phonetic": "/ LOO-di-kruhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "हास्यास्पद / बेतुका / मूर्खतापूर्ण",
+    "englishMeaning": "So foolish or unreasonable as to be laughable",
+    "trick": "'Ludo'+'Crush' — अगर कोई कहे कि उसने लूडो खेलकर करोड़पति बनने का प्लान बनाया है तो यह बात हास्यास्पद है।",
+    "synonyms": [
+      "Ridiculous",
+      "Absurd",
+      "Laughable"
+    ],
+    "antonyms": [
+      "Sensible",
+      "Reasonable"
+    ],
+    "example": "He made a ludicrous demand for a 200% salary hike in his first month.",
+    "imageUrl": "/picture-vocab/585-ludicrous.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-586-lugubrious",
+    "sno": 586,
+    "word": "Lugubrious",
+    "phonetic": "/ loo-GOO-bree-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "उदास / शोकाकुल / गमगीन",
+    "englishMeaning": "Looking or sounding sad and dismal",
+    "trick": "'Log'+'Bura' — जब कुछ बुरा हो जाता है तो लोग रोनी सूरत बनाकर उदास बैठ जाते हैं।",
+    "synonyms": [
+      "Mournful",
+      "Gloomy",
+      "Sorrowful"
+    ],
+    "antonyms": [
+      "Cheerful",
+      "Joyful",
+      "Happy"
+    ],
+    "example": "The manager spoke in a lugubrious tone while announcing the branch closure.",
+    "imageUrl": "/picture-vocab/586-lugubrious.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-587-lull",
+    "sno": 587,
+    "word": "Lull",
+    "phonetic": "/ LUHL /",
+    "partOfSpeech": "Noun/Verb",
+    "hindiMeaning": "शांत करना / ठहराव",
+    "englishMeaning": "A temporary calm; to soothe",
+    "trick": "'Lull' (लोरी) — लोरी गाकर शांत करना।",
+    "synonyms": [
+      "Calm",
+      "Pause",
+      "Soothe"
+    ],
+    "antonyms": [
+      "Storm",
+      "Agitation",
+      "Disturbance"
+    ],
+    "example": "A brief lull in trading activity preceded the market's sharp rise.",
+    "imageUrl": "/picture-vocab/587-lull.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-588-lurid",
+    "sno": 588,
+    "word": "Lurid",
+    "phonetic": "/ LUR-id /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "भड़कीला / डरावना",
+    "englishMeaning": "Vivid in a shocking or unpleasant way",
+    "trick": "'Lal'+'Red' — लाल-लाल (Red) भड़कीले रंग में छपी डरावनी खबरें।",
+    "synonyms": [
+      "Sensational",
+      "Gruesome",
+      "Shocking"
+    ],
+    "antonyms": [
+      "Subdued",
+      "Pleasant",
+      "Tasteful"
+    ],
+    "example": "The tabloid printed lurid details of the celebrity scandal.",
+    "imageUrl": "/picture-vocab/588-lurid.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-589-lycanthropy",
+    "sno": 589,
+    "word": "Lycanthropy",
+    "phonetic": "/ lahy-KAN-thruh-pee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "भेड़िया बनने का भ्रम",
+    "englishMeaning": "The delusion of being a werewolf",
+    "trick": "'Lai'+'Kaan' — रात को लगे कि भेड़िये जैसे लंबे कान (Kaan) निकल आए, यानी भेड़िया बनने का भ्रम।",
+    "synonyms": [
+      "Werewolf delusion"
+    ],
+    "antonyms": [
+      "Sanity",
+      "Humanity"
+    ],
+    "example": "The patient was treated for lycanthropy in a psychiatric hospital.",
+    "imageUrl": "/picture-vocab/589-lycanthropy.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-590-macabre",
+    "sno": 590,
+    "word": "Macabre",
+    "phonetic": "/ muh-KAHB /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "भयानक / भयावह / मौत जैसा",
+    "englishMeaning": "Disturbing because of involving death or injury",
+    "trick": "'Ma'+'Kabr' — कब्र (Kabr) और कब्रिस्तान जैसा डरावना, मौत से जुड़ा माहौल।",
+    "synonyms": [
+      "Gruesome",
+      "Ghastly",
+      "Grisly"
+    ],
+    "antonyms": [
+      "Pleasant",
+      "Beautiful",
+      "Delightful"
+    ],
+    "example": "The macabre details of the crime scene shocked the investigators.",
+    "imageUrl": "/picture-vocab/590-macabre.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-591-macerate",
+    "sno": 591,
+    "word": "Macerate",
+    "phonetic": "/ MAS-uh-rayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "भिगोकर नरम करना",
+    "englishMeaning": "To soften by soaking in liquid",
+    "trick": "'Masal'+'Raat' — रात भर भिगोओ, फिर मसल दो।",
+    "synonyms": [
+      "Soak",
+      "Soften",
+      "Steep"
+    ],
+    "antonyms": [
+      "Harden",
+      "Dry",
+      "Solidify"
+    ],
+    "example": "The herbalist macerated the leaves in oil to extract their healing properties.",
+    "imageUrl": "/picture-vocab/591-macerate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-592-machination",
+    "sno": 592,
+    "word": "Machination",
+    "phonetic": "/ mak-uh-NAY-shuhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "साजिश / गुप्त षड्यंत्र",
+    "englishMeaning": "A plot or scheme, especially a harmful one",
+    "trick": "'Machine'+'ation' — Machine जैसी चालाकी से साजिश रचना।",
+    "synonyms": [
+      "Conspiracy",
+      "Plot",
+      "Intrigue"
+    ],
+    "antonyms": [
+      "Honesty",
+      "Transparency",
+      "Openness"
+    ],
+    "example": "The fraud was the result of a long-running machination by insiders.",
+    "imageUrl": "/picture-vocab/592-machination.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-593-maelstrom",
+    "sno": 593,
+    "word": "Maelstrom",
+    "phonetic": "/ MAYL-struhm /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "भंवर / भयंकर उथल-पुथल",
+    "englishMeaning": "A powerful whirlpool; a confused or violent situation",
+    "trick": "'Mill'+'Storm' — चक्की (Mill) की तरह गोल-गोल घूमता तूफ़ान (Storm), यानी भंवर।",
+    "synonyms": [
+      "Whirlpool",
+      "Vortex",
+      "Turmoil"
+    ],
+    "antonyms": [
+      "Calm",
+      "Order",
+      "Stillness"
+    ],
+    "example": "The company was caught in a maelstrom of lawsuits and financial losses.",
+    "imageUrl": "/picture-vocab/593-maelstrom.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-594-magnanimous",
+    "sno": 594,
+    "word": "Magnanimous",
+    "phonetic": "/ mag-NAN-uh-muhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "उदार / बड़े दिल वाला",
+    "englishMeaning": "Generous and forgiving, especially to a rival",
+    "trick": "'Mega'+'Mann' — Mega (बहुत बड़ा) मन, यानी बड़े दिल वाला जो दुश्मन को भी माफ़ कर दे।",
+    "synonyms": [
+      "Generous",
+      "Noble",
+      "Big-hearted"
+    ],
+    "antonyms": [
+      "Petty",
+      "Selfish",
+      "Vindictive"
+    ],
+    "example": "The industrialist made a magnanimous donation to the relief fund.",
+    "imageUrl": "/picture-vocab/594-magnanimous.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-595-magnate",
+    "sno": 595,
+    "word": "Magnate",
+    "phonetic": "/ MAG-nayt /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "उद्योगपति / बड़ा व्यापारी",
+    "englishMeaning": "A wealthy and influential industrialist",
+    "trick": "'Magnet' — जो Magnet की तरह पूरे उद्योग को अपनी तरफ खींच ले वो उद्योगपति है।",
+    "synonyms": [
+      "Tycoon",
+      "Mogul",
+      "Industrialist"
+    ],
+    "antonyms": [
+      "Employee",
+      "Worker",
+      "Pauper"
+    ],
+    "example": "A steel magnate bought a majority stake in the private bank.",
+    "imageUrl": "/picture-vocab/595-magnate.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-596-magniloquent",
+    "sno": 596,
+    "word": "Magniloquent",
+    "phonetic": "/ mag-NIL-uh-kwuhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बड़बोला / आडंबरपूर्ण",
+    "englishMeaning": "Using high-flown, pompous language",
+    "trick": "'Mega'+'Lecture' — Mega (बड़े-बड़े) भारी शब्दों वाला Lecture देना, यानी बड़बोलापन।",
+    "synonyms": [
+      "Pompous",
+      "Grandiloquent",
+      "Bombastic"
+    ],
+    "antonyms": [
+      "Simple",
+      "Humble",
+      "Plain"
+    ],
+    "example": "His magniloquent speech failed to address the actual issues.",
+    "imageUrl": "/picture-vocab/596-magniloquent.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-597-malfeasance",
+    "sno": 597,
+    "word": "Malfeasance",
+    "phonetic": "/ mal-FEE-zuhns /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "दुराचार / पद का दुरुपयोग",
+    "englishMeaning": "Wrongdoing, especially by a public official",
+    "trick": "'Mal'+'Fees' — किसी अधिकारी द्वारा गैर-कानूनी तरीके से गलत फीस (रिश्वत) लेना यानी पद का दुरुपयोग।",
+    "synonyms": [
+      "Wrongdoing",
+      "Misconduct",
+      "Corruption"
+    ],
+    "antonyms": [
+      "Integrity",
+      "Honesty",
+      "Propriety"
+    ],
+    "example": "The director was removed from the board due to financial malfeasance.",
+    "imageUrl": "/picture-vocab/597-malfeasance.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-598-malinger",
+    "sno": 598,
+    "word": "Malinger",
+    "phonetic": "/ muh-LING-ger /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बीमारी का बहाना बनाना",
+    "englishMeaning": "To pretend to be ill to avoid work",
+    "trick": "'Malaria'+'Ginger' — Malaria का झूठा बहाना बनाकर घर पर Ginger (अदरक) वाली चाय पीना।",
+    "synonyms": [
+      "Shirk",
+      "Fake",
+      "Feign illness"
+    ],
+    "antonyms": [
+      "Work",
+      "Toil",
+      "Labor"
+    ],
+    "example": "He often tries to malinger on Monday mornings to avoid office work.",
+    "imageUrl": "/picture-vocab/598-malinger.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-599-malingerer",
+    "sno": 599,
+    "word": "Malingerer",
+    "phonetic": "/ muh-LING-ger-er /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "कामचोर (बीमारी का बहाना बनाने वाला)",
+    "englishMeaning": "A person who pretends to be ill to avoid work",
+    "trick": "'Mal'+'Bahana' — जो काम से बचने के लिए रोज़ बीमारी का झूठा बहाना बनाए यानी कामचोर।",
+    "synonyms": [
+      "Shirker",
+      "Slacker",
+      "Pretender"
+    ],
+    "antonyms": [
+      "Worker",
+      "Diligent person",
+      "Toiler"
+    ],
+    "example": "Strict medical certificate rules were introduced to catch malingerers in the office.",
+    "imageUrl": "/picture-vocab/599-malingerer.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-600-malleable",
+    "sno": 600,
+    "word": "Malleable",
+    "phonetic": "/ MAL-ee-uh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "लचीला / जिसे आसानी से ढाला जा सके",
+    "englishMeaning": "Easily shaped or influenced",
+    "trick": "'Malai'+'Able' — मलाई की तरह नरम जिसे किसी भी आकार में ढाला जा सके।",
+    "synonyms": [
+      "Flexible",
+      "Pliable",
+      "Adaptable"
+    ],
+    "antonyms": [
+      "Rigid",
+      "Stiff",
+      "Inflexible"
+    ],
+    "example": "Young trainees are malleable and quickly adapt to bank culture.",
+    "imageUrl": "/picture-vocab/600-malleable.webp",
     "accentColor": "teal"
   }
 ];
