@@ -1381,7 +1381,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     ? 'bg-white/20 text-white font-black'
                     : 'bg-violet-500/10 text-violet-600 dark:text-violet-400 border border-violet-500/20'
                 }`}>
-                  900 Words
+                  1,018 Words
                 </span>
               </button>
 
@@ -3566,7 +3566,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             <div className="grid grid-cols-1 gap-2">
               {[
                 { id: 'core', label: 'Core Vocabulary', badge: 'L1, L2 & L3 (1700 Words)', icon: '📖', desc: 'High-frequency exam words with Hindi & definitions' },
-                { id: 'picture-vocab', label: 'Picture Vocabulary', badge: '900 Words', icon: '🖼️', desc: 'Visual mnemonic pictures with Hindi meanings & tricks' },
+                { id: 'picture-vocab', label: 'Picture Vocabulary', badge: '1,018 Words', icon: '🖼️', desc: 'Visual mnemonic pictures with Hindi meanings & tricks' },
                 { id: 'roots', label: 'Root Words & Etymology', badge: '30 Roots', icon: '🌳', desc: 'Latin & Greek roots to decode unfamiliar words' },
                 { id: 'ows', label: 'One Word Substitution', badge: '1400+ Terms', icon: '🎯', desc: 'Frequently asked single-word substitutes for SSC/Bank' },
                 { id: 'idioms', label: 'Idioms & Phrases', badge: '89 Themes / 800+', icon: '🔥', desc: 'Color, Body, Animal, Action themed idioms' },
@@ -3941,7 +3941,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
                 {[
                   { icon: '📖', label: 'Core Vocabulary', count: '1,700 Words (L1, L2, L3)' },
-                  { icon: '🖼️', label: 'Picture Vocabulary', count: '900 Visual Cards' },
+                  { icon: '🖼️', label: 'Picture Vocabulary', count: '1,018 Visual Cards' },
                   { icon: '🌳', label: 'Root Words & Etymology', count: '30 Master Roots' },
                   { icon: '🎯', label: 'One Word Substitution', count: '1,400+ Terms' },
                   { icon: '🔥', label: 'Idioms & Phrases', count: '800+ (89 Themes)' },
