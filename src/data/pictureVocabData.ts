@@ -1,6 +1,6 @@
 // ============================================================================
 // PICTURE VOCABULARY DATA (VISUAL MNEMONIC DICTIONARY)
-// Extracted from E:\picture vocabulary\picture vocab.pdf (Words 1–300)
+// Extracted from E:\picture vocabulary\picture vocab.pdf (Words 1–400)
 // ============================================================================
 
 export interface PictureVocabWord {
@@ -6886,6 +6886,2287 @@ export const PICTURE_VOCAB_WORDS: PictureVocabWord[] = [
     ],
     "example": "The mutual fund portfolio has an eclectic mix of large and small cap stocks.",
     "imageUrl": "/picture-vocab/300-eclectic.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-301-eclipse",
+    "sno": 301,
+    "word": "Eclipse",
+    "phonetic": "/ ih-KLIPS /",
+    "partOfSpeech": "Verb/Noun",
+    "hindiMeaning": "ग्रहण / ओझल होना",
+    "englishMeaning": "To obscure or overshadow something",
+    "trick": "'A'+'Clips' — जब सूरज को कुछ Clips (क्लिप) करके ढक दिया जाए।",
+    "synonyms": [
+      "Obscure",
+      "Shadow",
+      "Overshadow"
+    ],
+    "antonyms": [
+      "Reveal",
+      "Illuminate",
+      "Brighten"
+    ],
+    "example": "The success of the new product will eclipse the company's previous failures.",
+    "imageUrl": "/picture-vocab/301-eclipse.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-302-effervesce",
+    "sno": 302,
+    "word": "Effervesce",
+    "phonetic": "/ ef-er-VES /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बुलबुले उठना / जोश से भरना",
+    "englishMeaning": "To bubble up; to show high spirits",
+    "trick": "'Fizz' + 'escence' — Cold Drink की तरह बुलबुले उठना।",
+    "synonyms": [
+      "Bubble",
+      "Fizz",
+      "Sparkle"
+    ],
+    "antonyms": [
+      "Flat",
+      "Dull",
+      "Stagnate"
+    ],
+    "example": "The team effervesced with excitement after winning the deal.",
+    "imageUrl": "/picture-vocab/302-effervesce.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-303-effervescent",
+    "sno": 303,
+    "word": "Effervescent",
+    "phonetic": "/ ef-er-VES-uhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बुलबुलेदार / जोश भरा",
+    "englishMeaning": "Bubbly and enthusiastic",
+    "trick": "'Fizz' — Fizz (बुलबुले) वाली Cold Drink की तरह जोश भरा।",
+    "synonyms": [
+      "Bubbly",
+      "Lively",
+      "Vivacious"
+    ],
+    "antonyms": [
+      "Flat",
+      "Dull",
+      "Lifeless"
+    ],
+    "example": "Her effervescent personality made her the star of the team.",
+    "imageUrl": "/picture-vocab/303-effervescent.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-304-effigy",
+    "sno": 304,
+    "word": "Effigy",
+    "phonetic": "/ EF-i-jee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "पुतला / प्रतिमा",
+    "englishMeaning": "A sculpture or model of a person, often for protest",
+    "trick": "'Figure'+'जी' — दशहरे पर रावण-जी का Figure (पुतला) जलाते हैं, वही Effigy है।",
+    "synonyms": [
+      "Dummy",
+      "Figure",
+      "Statue"
+    ],
+    "antonyms": [
+      "Real person",
+      "Original"
+    ],
+    "example": "Protestors burned an effigy of the corrupt official outside the parliament.",
+    "imageUrl": "/picture-vocab/304-effigy.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-305-efflorescence",
+    "sno": 305,
+    "word": "Efflorescence",
+    "phonetic": "/ ef-luh-RES-uhns /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "फूल खिलना / सतह पर पाउडर जमना",
+    "englishMeaning": "A powdery surface bloom; the state of flowering",
+    "trick": "'Flower' — पौधे पर फूल खिलना, या गीली दीवार पर सफ़ेद पाउडर का फूल जैसा खिल जाना।",
+    "synonyms": [
+      "Bloom",
+      "Flowering"
+    ],
+    "antonyms": [
+      "Withering",
+      "Decay"
+    ],
+    "example": "The efflorescence on the old wall indicated rising damp.",
+    "imageUrl": "/picture-vocab/305-efflorescence.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-306-effrontery",
+    "sno": 306,
+    "word": "Effrontery",
+    "phonetic": "/ ih-FRUHN-tuh-ree /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "ढीठता / गुस्ताखी / बेशर्मी",
+    "englishMeaning": "Insolent or impertinent boldness",
+    "trick": "'Front'+'तेरी' — गलती करके भी Front (सामने) आकर बहस? तेरी हिम्मत! यानी ढीठता।",
+    "synonyms": [
+      "Audacity",
+      "Impudence",
+      "Nerve"
+    ],
+    "antonyms": [
+      "Humility",
+      "Shyness",
+      "Timidity"
+    ],
+    "example": "The fraudster had the effrontery to ask for another loan after defaulting on the first.",
+    "imageUrl": "/picture-vocab/306-effrontery.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-307-egalitarian",
+    "sno": 307,
+    "word": "Egalitarian",
+    "phonetic": "/ ih-gal-i-TAIR-ee-uhn /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "समानतावादी / समतावादी",
+    "englishMeaning": "Believing in the equality of all people",
+    "trick": "'Equal' — जो समाज में हर इंसान को Equal (समान) अधिकार देने में विश्वास रखे।",
+    "synonyms": [
+      "Equal",
+      "Fair",
+      "Impartial"
+    ],
+    "antonyms": [
+      "Discriminatory",
+      "Elitist",
+      "Hierarchical"
+    ],
+    "example": "Financial inclusion aims to build a more egalitarian society.",
+    "imageUrl": "/picture-vocab/307-egalitarian.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-308-egregious",
+    "sno": 308,
+    "word": "Egregious",
+    "phonetic": "/ ih-GREE-juhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "भयानक / बहुत बुरा",
+    "englishMeaning": "Outstandingly bad; shocking",
+    "trick": "'E'+'Great'+'Lie' — जो Lie (झूठ) Great (बहुत बड़ा) हो वो भयानक गलती है।",
+    "synonyms": [
+      "Flagrant",
+      "Glaring",
+      "Appalling"
+    ],
+    "antonyms": [
+      "Slight",
+      "Minor",
+      "Trivial"
+    ],
+    "example": "The auditor discovered an egregious error in the balance sheet.",
+    "imageUrl": "/picture-vocab/308-egregious.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-309-eidolon",
+    "sno": 309,
+    "word": "Eidolon",
+    "phonetic": "/ ahy-DOH-luhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "भूत, प्रेत, आदर्श छवि",
+    "englishMeaning": "A phantom; an idealized image",
+    "trick": "'Eye'+'Doll' — आँख में गुड़िया की भूतिया परछाई।",
+    "synonyms": [
+      "Phantom",
+      "Ghost",
+      "Specter"
+    ],
+    "antonyms": [
+      "Reality",
+      "Substance"
+    ],
+    "example": "The eidolon of his lost love haunted his dreams.",
+    "imageUrl": "/picture-vocab/309-eidolon.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-310-elated",
+    "sno": 310,
+    "word": "Elated",
+    "phonetic": "/ ih-LAY-tid /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बहुत खुश / प्रफुल्लित",
+    "englishMeaning": "Extremely happy and excited",
+    "trick": "'Election' — इलेक्शन जीतने के बाद उम्मीदवार बहुत खुश होते हैं।",
+    "synonyms": [
+      "Jubilant",
+      "Overjoyed",
+      "Thrilled"
+    ],
+    "antonyms": [
+      "Depressed",
+      "Sad",
+      "Disappointed"
+    ],
+    "example": "She was elated when she received her joining letter from SBI.",
+    "imageUrl": "/picture-vocab/310-elated.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-311-elegiac",
+    "sno": 311,
+    "word": "Elegiac",
+    "phonetic": "/ el-i-JAHY-uhk /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शोकपूर्ण / दुख भरा",
+    "englishMeaning": "Expressing sorrow, especially for the dead",
+    "trick": "'Alley'+'जय' — गली में जय का जनाज़ा, सब शोक में।",
+    "synonyms": [
+      "Mournful",
+      "Sorrowful",
+      "Plaintive"
+    ],
+    "antonyms": [
+      "Joyful",
+      "Cheerful",
+      "Celebratory"
+    ],
+    "example": "An elegiac tone pervaded the farewell message from the retiring director.",
+    "imageUrl": "/picture-vocab/311-elegiac.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-312-elicit",
+    "sno": 312,
+    "word": "Elicit",
+    "phonetic": "/ ih-LIS-it /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "निकालना / उगलवाना (जानकारी)",
+    "englishMeaning": "To draw out a response or information",
+    "trick": "'List' — पुलिस ने पूछताछ करके चोर के मुंह से सारे साथियों की List (जानकारी) बाहर निकलवा ली।",
+    "synonyms": [
+      "Extract",
+      "Evoke",
+      "Obtain"
+    ],
+    "antonyms": [
+      "Suppress",
+      "Conceal",
+      "Withhold"
+    ],
+    "example": "The survey was designed to elicit honest feedback from bank customers.",
+    "imageUrl": "/picture-vocab/312-elicit.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-313-eloquent",
+    "sno": 313,
+    "word": "Eloquent",
+    "phonetic": "/ EL-uh-kwuhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "वाग्मी / स्पष्ट और प्रभावशाली बोलने वाला",
+    "englishMeaning": "Fluent, persuasive, and moving in speech",
+    "trick": "'Hello'+'Fluent' — जो \"Hello\" से ही Fluent और असरदार बोले वो वाग्मी है।",
+    "synonyms": [
+      "Articulate",
+      "Persuasive",
+      "Expressive"
+    ],
+    "antonyms": [
+      "Inarticulate",
+      "Tongue-tied",
+      "Dull"
+    ],
+    "example": "The CEO gave an eloquent speech that inspired all employees.",
+    "imageUrl": "/picture-vocab/313-eloquent.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-314-elucidate",
+    "sno": 314,
+    "word": "Elucidate",
+    "phonetic": "/ ih-LOO-si-dayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "स्पष्ट करना / समझाना",
+    "englishMeaning": "To make something clear; to explain",
+    "trick": "'Loose' — उलझी गाँठ Loose करके साफ़ समझाना।",
+    "synonyms": [
+      "Explain",
+      "Clarify",
+      "Illuminate"
+    ],
+    "antonyms": [
+      "Confuse",
+      "Obscure",
+      "Cloud"
+    ],
+    "example": "The RBI governor elucidated the objectives of the new policy.",
+    "imageUrl": "/picture-vocab/314-elucidate.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-315-elusive",
+    "sno": 315,
+    "word": "Elusive",
+    "phonetic": "/ ih-LOO-siv /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "पकड़ में न आने वाला / दुर्लभ / चकमा देने वाला",
+    "englishMeaning": "Difficult to find, catch, or achieve",
+    "trick": "'Illusion' — जो माया या परछाई की तरह हाथ बढ़ाते ही फिसल जाए और पकड़ में न आए।",
+    "synonyms": [
+      "Evasive",
+      "Slippery",
+      "Fleeting"
+    ],
+    "antonyms": [
+      "Obvious",
+      "Accessible",
+      "Obtainable"
+    ],
+    "example": "Profitability remains elusive for many new e-commerce startups.",
+    "imageUrl": "/picture-vocab/315-elusive.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-316-emaciated",
+    "sno": 316,
+    "word": "Emaciated",
+    "phonetic": "/ ih-MAY-shee-ay-tid /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अत्यंत दुबला-पतला / कमज़ोर (भूख या बीमारी से)",
+    "englishMeaning": "Abnormally thin and weak",
+    "trick": "'Mess'+'Ate' — हॉस्टल का Mess छोड़ा, कुछ Ate (खाया) नहीं तो शरीर अत्यंत दुबला हो गया।",
+    "synonyms": [
+      "Skeletal",
+      "Gaunt",
+      "Wasted"
+    ],
+    "antonyms": [
+      "Plump",
+      "Fat",
+      "Robust"
+    ],
+    "example": "The rescue team found a herd of emaciated cattle in the drought-hit village.",
+    "imageUrl": "/picture-vocab/316-emaciated.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-317-embellish",
+    "sno": 317,
+    "word": "Embellish",
+    "phonetic": "/ em-BEL-ish /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "सजाना / संवारना / बात बढ़ा-चढ़ाकर कहना",
+    "englishMeaning": "To make more attractive by adding decorative details",
+    "trick": "'Bell'+'Polish' — दिवाली पर घर में घंटियाँ (Bell) लगाकर और Polish करके सुंदर सजाना।",
+    "synonyms": [
+      "Adorn",
+      "Decorate",
+      "Embroider"
+    ],
+    "antonyms": [
+      "Simplify",
+      "Strip",
+      "Plain"
+    ],
+    "example": "Do not embellish your resume with fake skills before the interview.",
+    "imageUrl": "/picture-vocab/317-embellish.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-318-embezzle",
+    "sno": 318,
+    "word": "Embezzle",
+    "phonetic": "/ em-BEZ-uhl /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "गबन करना / हेराफेरी करना",
+    "englishMeaning": "To steal money entrusted to one's care",
+    "trick": "'Em'+'बेइज़्ज़त' — Employee ने बैंक का पैसा गबन किया, पकड़ा गया तो पूरी बेइज़्ज़ती हुई।",
+    "synonyms": [
+      "Misappropriate",
+      "Steal",
+      "Defraud"
+    ],
+    "antonyms": [
+      "Restore",
+      "Return",
+      "Compensate"
+    ],
+    "example": "The cashier was arrested for trying to embezzle bank funds.",
+    "imageUrl": "/picture-vocab/318-embezzle.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-319-emollient",
+    "sno": 319,
+    "word": "Emollient",
+    "phonetic": "/ ih-MOL-yuhnt /",
+    "partOfSpeech": "Adjective/Noun",
+    "hindiMeaning": "मुलायम करने वाला / शांत करने वाला",
+    "englishMeaning": "Soothing or calming",
+    "trick": "'मुलायम' — मुलायम क्रीम जो जलन शांत करे, मुलायम बात जो गुस्सा शांत करे।",
+    "synonyms": [
+      "Soothing",
+      "Softening",
+      "Pacifying"
+    ],
+    "antonyms": [
+      "Irritating",
+      "Harsh",
+      "Aggravating"
+    ],
+    "example": "Her emollient words helped calm the angry customer quickly.",
+    "imageUrl": "/picture-vocab/319-emollient.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-320-empathy",
+    "sno": 320,
+    "word": "Empathy",
+    "phonetic": "/ EM-puh-thee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "सहानुभूति / संवेदना",
+    "englishMeaning": "The ability to understand and share another's feelings",
+    "trick": "'Sympathy' का बड़ा भाई — जिसमें दूसरे का दर्द अपना लगे।",
+    "synonyms": [
+      "Compassion",
+      "Understanding",
+      "Sympathy"
+    ],
+    "antonyms": [
+      "Indifference",
+      "Apathy",
+      "Coldness"
+    ],
+    "example": "Customer service agents must handle complaints with empathy.",
+    "imageUrl": "/picture-vocab/320-empathy.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-321-empirical",
+    "sno": 321,
+    "word": "Empirical",
+    "phonetic": "/ em-PIR-i-kuhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अनुभवजन्य / प्रयोग पर आधारित",
+    "englishMeaning": "Based on observation or experiment rather than theory",
+    "trick": "'Practical' — Theory नहीं, Practical करके देखा गया सच, यानी प्रयोग पर आधारित।",
+    "synonyms": [
+      "Experimental",
+      "Observational",
+      "Practical"
+    ],
+    "antonyms": [
+      "Theoretical",
+      "Hypothetical",
+      "Speculative"
+    ],
+    "example": "The RBI relies on empirical data before deciding on interest rates.",
+    "imageUrl": "/picture-vocab/321-empirical.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-322-emulate",
+    "sno": 322,
+    "word": "Emulate",
+    "phonetic": "/ EM-yuh-layt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "अनुकरण करना / नकल करना",
+    "englishMeaning": "To match or surpass by imitation",
+    "trick": "'Amul'+'Rate' — हर नई डेयरी कंपनी अमूल की सफलता की नकल करके उसके जैसा बनना चाहती है।",
+    "synonyms": [
+      "Imitate",
+      "Copy",
+      "Mimic"
+    ],
+    "antonyms": [
+      "Originate",
+      "Innovate",
+      "Create"
+    ],
+    "example": "Many developing nations are trying to emulate India's UPI payment model.",
+    "imageUrl": "/picture-vocab/322-emulate.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-323-endemic",
+    "sno": 323,
+    "word": "Endemic",
+    "phonetic": "/ en-DEM-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "स्थानिक / किसी विशेष क्षेत्र तक सीमित",
+    "englishMeaning": "Native to or confined to a certain region",
+    "trick": "'In'+'Desh' — Pandemic पूरी दुनिया में फैलता है लेकिन Endemic सिर्फ किसी एक खास क्षेत्र तक सीमित रहता है।",
+    "synonyms": [
+      "Native",
+      "Local",
+      "Indigenous"
+    ],
+    "antonyms": [
+      "Pandemic",
+      "Global",
+      "Widespread"
+    ],
+    "example": "Malaria is endemic to certain tropical regions of the world.",
+    "imageUrl": "/picture-vocab/323-endemic.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-324-endorse",
+    "sno": 324,
+    "word": "Endorse",
+    "phonetic": "/ en-DAWRS /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "सार्वजनिक समर्थन / पृष्ठांकन",
+    "englishMeaning": "To publicly declare approval or support",
+    "trick": "Cheque के पीछे Sign = Endorsement — जिसके पीछे आप Sign करते हो, उसका समर्थन करते हो।",
+    "synonyms": [
+      "Support",
+      "Approve",
+      "Back"
+    ],
+    "antonyms": [
+      "Reject",
+      "Oppose",
+      "Condemn"
+    ],
+    "example": "The RBI endorsed the new digital lending guidelines.",
+    "imageUrl": "/picture-vocab/324-endorse.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-325-enervate",
+    "sno": 325,
+    "word": "Enervate",
+    "phonetic": "/ EN-er-vayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "कमज़ोर करना / शक्तिहीन करना",
+    "englishMeaning": "To make someone feel drained of energy",
+    "trick": "'Energy'+'Waste' — फालतू कामों में एनर्जी वेस्ट करोगे तो शरीर कमज़ोर हो जाएगा।",
+    "synonyms": [
+      "Weaken",
+      "Exhaust",
+      "Deplete"
+    ],
+    "antonyms": [
+      "Energize",
+      "Strengthen",
+      "Invigorate"
+    ],
+    "example": "The long stressful working hours began to enervate him.",
+    "imageUrl": "/picture-vocab/325-enervate.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-326-enfranchise",
+    "sno": 326,
+    "word": "Enfranchise",
+    "phonetic": "/ en-FRAN-chahyz /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "अधिकार देना / वोट का अधिकार देना",
+    "englishMeaning": "To give someone the right to vote",
+    "trick": "'Franchise' = अधिकार (Domino's Franchise = दुकान का अधिकार); Enfranchise = वोट का अधिकार देना।",
+    "synonyms": [
+      "Empower",
+      "Liberate",
+      "Grant rights"
+    ],
+    "antonyms": [
+      "Disenfranchise",
+      "Deprive",
+      "Suppress"
+    ],
+    "example": "The new bill aims to enfranchise migrant workers in city elections.",
+    "imageUrl": "/picture-vocab/326-enfranchise.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-327-enigma",
+    "sno": 327,
+    "word": "Enigma",
+    "phonetic": "/ uh-NIG-muh /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "रहस्य / पहेली",
+    "englishMeaning": "A person or thing that is mysterious or difficult to understand",
+    "trick": "'In' + 'Magic' — जादूगर का मैजिक कैसे हुआ, यह सबके लिए एक पहेली और रहस्यमयी बात होती है।",
+    "synonyms": [
+      "Mystery",
+      "Puzzle",
+      "Riddle"
+    ],
+    "antonyms": [
+      "Clarity",
+      "Certainty",
+      "Obviousness"
+    ],
+    "example": "The sudden resignation of the CEO remains an enigma to the employees.",
+    "imageUrl": "/picture-vocab/327-enigma.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-328-ennui",
+    "sno": 328,
+    "word": "Ennui",
+    "phonetic": "/ ahn-WEE /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "ऊब / उदासीनता",
+    "englishMeaning": "A feeling of listlessness from lack of interest",
+    "trick": "'On'+'WiFi' — WiFi On, पर करने को कुछ नहीं = ऊब।",
+    "synonyms": [
+      "Boredom",
+      "Listlessness",
+      "Apathy"
+    ],
+    "antonyms": [
+      "Excitement",
+      "Enthusiasm",
+      "Interest"
+    ],
+    "example": "The repetitive nature of data entry caused deep ennui among staff.",
+    "imageUrl": "/picture-vocab/328-ennui.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-329-ensue",
+    "sno": 329,
+    "word": "Ensue",
+    "phonetic": "/ en-SOO /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "परिणामस्वरूप होना / बाद में आना",
+    "englishMeaning": "To happen afterward as a result",
+    "trick": "'इन'+'सुई' — गलत Injection की सुई लगी, उसके बाद बुखार आ गया, यानी परिणामस्वरूप होना।",
+    "synonyms": [
+      "Follow",
+      "Result"
+    ],
+    "antonyms": [
+      "Precede",
+      "Cause"
+    ],
+    "example": "A massive sell-off ensued after the RBI announced the rate hike.",
+    "imageUrl": "/picture-vocab/329-ensue.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-330-enunciate",
+    "sno": 330,
+    "word": "Enunciate",
+    "phonetic": "/ ih-NUHN-see-ayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "स्पष्ट उच्चारण करना / साफ़-साफ़ कहना",
+    "englishMeaning": "To pronounce words clearly and distinctly",
+    "trick": "'Announce' — Railway Announcer की तरह हर शब्द साफ़-साफ़ और स्पष्ट बोलना।",
+    "synonyms": [
+      "Articulate",
+      "Pronounce",
+      "Utter"
+    ],
+    "antonyms": [
+      "Mumble",
+      "Mutter",
+      "Slur"
+    ],
+    "example": "The RBI governor enunciated the new policy measures clearly in his speech.",
+    "imageUrl": "/picture-vocab/330-enunciate.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-331-ephemeral",
+    "sno": 331,
+    "word": "Ephemeral",
+    "phonetic": "/ ih-FEM-er-uhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "क्षणिक / अल्पकालिक",
+    "englishMeaning": "Lasting for a very short time",
+    "trick": "'E'+'Fever' — वायरल फीवर सिर्फ 2-3 दिन के लिए आता है।",
+    "synonyms": [
+      "Transient",
+      "Fleeting",
+      "Temporary"
+    ],
+    "antonyms": [
+      "Permanent",
+      "Lasting",
+      "Enduring"
+    ],
+    "example": "The spike in sales was ephemeral and dropped the next week.",
+    "imageUrl": "/picture-vocab/331-ephemeral.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-332-epiphany",
+    "sno": 332,
+    "word": "Epiphany",
+    "phonetic": "/ ih-PIF-uh-nee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अचानक ज्ञान की प्राप्ति / अचानक समझ आना",
+    "englishMeaning": "A sudden, profound realization",
+    "trick": "'Apple'+'Fell' — जब न्यूटन के सिर पर सेब गिरा तो अचानक गुरुत्वाकर्षण का दिव्य ज्ञान प्राप्त हुआ।",
+    "synonyms": [
+      "Realization",
+      "Insight",
+      "Revelation"
+    ],
+    "antonyms": [
+      "Confusion",
+      "Ignorance",
+      "Unawareness"
+    ],
+    "example": "While reading the customer complaints, the founder had an epiphany for a new banking app.",
+    "imageUrl": "/picture-vocab/332-epiphany.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-333-epistaxis",
+    "sno": 333,
+    "word": "Epistaxis",
+    "phonetic": "/ ep-uh-STAK-sis /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "नाक से खून आना",
+    "englishMeaning": "A nosebleed",
+    "trick": "'पिस्टा' — गर्मी में ज्यादा पिस्ता खाया तो नाक से खून (नकसीर) आने लगा।",
+    "synonyms": [
+      "Nosebleed",
+      "Rhinorrhagia"
+    ],
+    "antonyms": [
+      "Health",
+      "Wellness"
+    ],
+    "example": "Epistaxis is common in dry weather when the nasal membranes get dry.",
+    "imageUrl": "/picture-vocab/333-epistaxis.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-334-epistolary",
+    "sno": 334,
+    "word": "Epistolary",
+    "phonetic": "/ ih-PIS-tl-er-ee /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "पत्रों से जुड़ा / पत्राचार संबंधी",
+    "englishMeaning": "Relating to or denoting the writing of letters",
+    "trick": "'Post' — Post (डाक) से जाने वाली चिट्ठियों से जुड़ा, यानी पत्रों से संबंधित।",
+    "synonyms": [
+      "Letter-writing",
+      "Corresponding"
+    ],
+    "antonyms": [
+      "Oral",
+      "Verbal"
+    ],
+    "example": "The novel was written in an epistolary format, using letters between the characters.",
+    "imageUrl": "/picture-vocab/334-epistolary.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-335-epitome",
+    "sno": 335,
+    "word": "Epitome",
+    "phonetic": "/ ih-PIT-uh-mee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "सटीक उदाहरण / प्रतीक",
+    "englishMeaning": "A perfect example of a quality",
+    "trick": "'A Picture of Me' — \"ईमानदारी का सबसे अच्छा Example चाहिए? मेरी Picture देखो!\"",
+    "synonyms": [
+      "Embodiment",
+      "Model",
+      "Paragon"
+    ],
+    "antonyms": [
+      "Antithesis",
+      "Opposite",
+      "Worst"
+    ],
+    "example": "The new CEO is the epitome of professional excellence and integrity.",
+    "imageUrl": "/picture-vocab/335-epitome.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-336-equanimity",
+    "sno": 336,
+    "word": "Equanimity",
+    "phonetic": "/ ee-kwuh-NIM-i-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "धैर्य / समभाव",
+    "englishMeaning": "Mental calmness under stress",
+    "trick": "'Equal'+'Enemy' — सामने Enemy हो तब भी दिमाग का बेलेंस Equal रखना।",
+    "synonyms": [
+      "Composure",
+      "Poise",
+      "Serenity"
+    ],
+    "antonyms": [
+      "Agitation",
+      "Anxiety",
+      "Panic"
+    ],
+    "example": "A good manager handles crisis situations with equanimity.",
+    "imageUrl": "/picture-vocab/336-equanimity.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-337-equestrian",
+    "sno": 337,
+    "word": "Equestrian",
+    "phonetic": "/ ih-KWES-tree-uhn /",
+    "partOfSpeech": "Adjective/Noun",
+    "hindiMeaning": "अश्वारोही / घुड़सवार",
+    "englishMeaning": "Relating to horses or horse riding",
+    "trick": "'इक्का' — इक्का (घोड़ा-गाड़ी / तांगा) चलाने वाला, यानी घुड़सवार; घोड़ों से जुड़ा।",
+    "synonyms": [
+      "Horseman",
+      "Rider"
+    ],
+    "antonyms": [
+      "Pedestrian",
+      "Walker"
+    ],
+    "example": "She won a gold medal in the equestrian event at the Olympics.",
+    "imageUrl": "/picture-vocab/337-equestrian.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-338-equitable",
+    "sno": 338,
+    "word": "Equitable",
+    "phonetic": "/ EK-wi-tuh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "न्यायसंगत / निष्पक्ष / बराबर",
+    "englishMeaning": "Fair and impartial",
+    "trick": "'Equal' — सबको बराबर और बिना भेदभाव के हिस्सा देना यानी न्यायसंगत।",
+    "synonyms": [
+      "Fair",
+      "Just",
+      "Impartial"
+    ],
+    "antonyms": [
+      "Unfair",
+      "Biased",
+      "Partial"
+    ],
+    "example": "The government aims for an equitable distribution of wealth across the country.",
+    "imageUrl": "/picture-vocab/338-equitable.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-339-equivocal",
+    "sno": 339,
+    "word": "Equivocal",
+    "phonetic": "/ ih-KWIV-uh-kuhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अस्पष्ट / द्वैअर्थी",
+    "englishMeaning": "Open to more than one interpretation",
+    "trick": "'Equal'+'Vocal' — दोनों तरफ Equal Vocal होने से बात अस्पष्ट हो जाती है।",
+    "synonyms": [
+      "Ambiguous",
+      "Vague",
+      "Unclear"
+    ],
+    "antonyms": [
+      "Clear",
+      "Definite",
+      "Explicit"
+    ],
+    "example": "The management's equivocal statement left employees confused.",
+    "imageUrl": "/picture-vocab/339-equivocal.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-340-erratic",
+    "sno": 340,
+    "word": "Erratic",
+    "phonetic": "/ ih-RAT-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अनियमित / अस्थिर",
+    "englishMeaning": "Irregular and unpredictable in behavior",
+    "trick": "'Error'+'Automatic' — जिस मशीन में अपने आप बार-बार Error आए वह अनियमित चलती है।",
+    "synonyms": [
+      "Irregular",
+      "Unpredictable",
+      "Inconsistent"
+    ],
+    "antonyms": [
+      "Consistent",
+      "Steady",
+      "Regular"
+    ],
+    "example": "Erratic monsoon rains often hurt agricultural production in India.",
+    "imageUrl": "/picture-vocab/340-erratic.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-341-erudite",
+    "sno": 341,
+    "word": "Erudite",
+    "phonetic": "/ ER-yoo-dahyt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "विद्वान / ज्ञानी",
+    "englishMeaning": "Having or showing great knowledge",
+    "trick": "'E'+'Read'+'Diet' — जिसकी डाइट ही किताबें पढ़ना हो वो पक्का विद्वान होगा।",
+    "synonyms": [
+      "Learned",
+      "Scholarly",
+      "Knowledgeable"
+    ],
+    "antonyms": [
+      "Ignorant",
+      "Illiterate",
+      "Uneducated"
+    ],
+    "example": "The professor wrote an erudite book on the Indian banking system.",
+    "imageUrl": "/picture-vocab/341-erudite.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-342-esoteric",
+    "sno": 342,
+    "word": "Esoteric",
+    "phonetic": "/ es-uh-TER-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "गुप्त / गूढ़",
+    "englishMeaning": "Understood by only a small group with special knowledge",
+    "trick": "'Ishwar'+'Trick' — ईश्वर की माया बहुत गुप्त होती है, आम आदमी नहीं समझ सकता।",
+    "synonyms": [
+      "Obscure",
+      "Arcane",
+      "Cryptic"
+    ],
+    "antonyms": [
+      "Obvious",
+      "Common",
+      "Accessible"
+    ],
+    "example": "The financial models used by hedge funds are highly esoteric.",
+    "imageUrl": "/picture-vocab/342-esoteric.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-343-espouse",
+    "sno": 343,
+    "word": "Espouse",
+    "phonetic": "/ ih-SPOWZ /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "समर्थन करना / अपनाना",
+    "englishMeaning": "To adopt or support a cause or belief",
+    "trick": "'Spouse' — जैसे इंसान अपने जीवनसाथी का साथ देता है वैसे किसी विचार या नीति का समर्थन करना।",
+    "synonyms": [
+      "Support",
+      "Embrace",
+      "Adopt"
+    ],
+    "antonyms": [
+      "Reject",
+      "Oppose",
+      "Abandon"
+    ],
+    "example": "Modern economists espouse the use of green energy for sustainable growth.",
+    "imageUrl": "/picture-vocab/343-espouse.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-344-esteem",
+    "sno": 344,
+    "word": "Esteem",
+    "phonetic": "/ ih-STEEM /",
+    "partOfSpeech": "Noun/Verb",
+    "hindiMeaning": "सम्मान / आदर",
+    "englishMeaning": "Respect and admiration",
+    "trick": "'Team' — पूरी Team जिसका आदर करे, उसका Esteem (सम्मान) बढ़ा; Self-esteem = आत्मसम्मान।",
+    "synonyms": [
+      "Respect",
+      "Admiration",
+      "Regard"
+    ],
+    "antonyms": [
+      "Disrespect",
+      "Contempt",
+      "Disdain"
+    ],
+    "example": "The retired bank chairman is held in high esteem by all employees.",
+    "imageUrl": "/picture-vocab/344-esteem.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-345-ethereal",
+    "sno": 345,
+    "word": "Ethereal",
+    "phonetic": "/ ih-THEER-ee-uhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "आकाशीय / अलौकिक / हल्का",
+    "englishMeaning": "Extremely delicate and light, seemingly not of this world",
+    "trick": "'Air'+'real' — हवा में तैरती परी जैसा हल्का, अलौकिक।",
+    "synonyms": [
+      "Airy",
+      "Celestial",
+      "Delicate"
+    ],
+    "antonyms": [
+      "Earthy",
+      "Heavy",
+      "Tangible"
+    ],
+    "example": "The ethereal beauty of the mountains at sunrise left everyone speechless.",
+    "imageUrl": "/picture-vocab/345-ethereal.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-346-eulogy",
+    "sno": 346,
+    "word": "Eulogy",
+    "phonetic": "/ YOO-luh-jee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "प्रशंसा भाषण / स्तुति",
+    "englishMeaning": "A speech of high praise, especially for the dead",
+    "trick": "'You'+'Log'+'Ji' — \"आप लोग जी बहुत महान थे\" कहकर किसी के जाने के बाद उसकी प्रशंसा में भाषण देना।",
+    "synonyms": [
+      "Tribute",
+      "Praise",
+      "Panegyric"
+    ],
+    "antonyms": [
+      "Criticism",
+      "Condemnation",
+      "Censure"
+    ],
+    "example": "He delivered a touching eulogy at the tribute ceremony of the founder.",
+    "imageUrl": "/picture-vocab/346-eulogy.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-347-euphoria",
+    "sno": 347,
+    "word": "Euphoria",
+    "phonetic": "/ yoo-FAWR-ee-uh /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अत्यधिक खुशी",
+    "englishMeaning": "A feeling of intense excitement and happiness",
+    "trick": "'UFO' — UFO देखकर लोग खुशी से पागल हो गए।",
+    "synonyms": [
+      "Elation",
+      "Excitement",
+      "Jubilation"
+    ],
+    "antonyms": [
+      "Depression",
+      "Despair",
+      "Gloom"
+    ],
+    "example": "There was market euphoria following the corporate tax cut.",
+    "imageUrl": "/picture-vocab/347-euphoria.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-348-evanescent",
+    "sno": 348,
+    "word": "Evanescent",
+    "phonetic": "/ ev-uh-NES-uhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "जल्दी गायब हो जाने वाला",
+    "englishMeaning": "Quickly fading; fleeting",
+    "trick": "'E' + 'Vanescent' (Vanishing) — जल्दी गायब हो जाने वाला।",
+    "synonyms": [
+      "Fleeting",
+      "Ephemeral"
+    ],
+    "antonyms": [
+      "Permanent",
+      "Enduring"
+    ],
+    "example": "The beauty of the cherry blossoms is evanescent, lasting only a week.",
+    "imageUrl": "/picture-vocab/348-evanescent.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-349-exacerbate",
+    "sno": 349,
+    "word": "Exacerbate",
+    "phonetic": "/ ig-ZAS-er-bayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बदतर करना / बिगाड़ देना",
+    "englishMeaning": "To make a problem or situation worse",
+    "trick": "'Extra'+'Baat' — लड़ाई के बीच में एक्स्ट्रा बातें बोलने से स्थिति और बदतर हो जाती है।",
+    "synonyms": [
+      "Worsen",
+      "Aggravate",
+      "Intensify"
+    ],
+    "antonyms": [
+      "Improve",
+      "Alleviate",
+      "Relieve"
+    ],
+    "example": "Rising crude oil prices will exacerbate the country's trade deficit.",
+    "imageUrl": "/picture-vocab/349-exacerbate.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-350-exacting",
+    "sno": 350,
+    "word": "Exacting",
+    "phonetic": "/ ig-ZAK-ting /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अत्यंत कठोर / सख्त",
+    "englishMeaning": "Demanding great care, effort, or precision",
+    "trick": "'Exact'+'ing' — Exact (सटीक) से काम कराने वाला।",
+    "synonyms": [
+      "Demanding",
+      "Rigorous",
+      "Stringent"
+    ],
+    "antonyms": [
+      "Lenient",
+      "Easygoing",
+      "Flexible"
+    ],
+    "example": "The exacting standards of the RBI audit left no room for errors.",
+    "imageUrl": "/picture-vocab/350-exacting.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-351-exchequer",
+    "sno": 351,
+    "word": "Exchequer",
+    "phonetic": "/ eks-CHEK-er /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "राजकोष / खजाना",
+    "englishMeaning": "A country's treasury or national fund",
+    "trick": "'Extra'+'Cheque' — एक्स्ट्रा चेक सरकारी खजाने में जमा होगा।",
+    "synonyms": [
+      "Treasury",
+      "Coffers",
+      "National fund"
+    ],
+    "antonyms": [
+      "Debt",
+      "Deficit",
+      "Bankruptcy"
+    ],
+    "example": "Subsidies place a huge financial burden on the national exchequer.",
+    "imageUrl": "/picture-vocab/351-exchequer.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-352-exculpate",
+    "sno": 352,
+    "word": "Exculpate",
+    "phonetic": "/ EK-skuhl-payt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "दोषमुक्त करना / बरी करना",
+    "englishMeaning": "To clear someone of blame",
+    "trick": "'Ex'+'Culprit' — किसी को Culprit (अपराधी) की लिस्ट से बाहर निकाल देना यानी दोषमुक्त करना।",
+    "synonyms": [
+      "Absolve",
+      "Exonerate",
+      "Acquit"
+    ],
+    "antonyms": [
+      "Convict",
+      "Blame",
+      "Accuse"
+    ],
+    "example": "The audit report helped exculpate the branch manager from all fraud charges.",
+    "imageUrl": "/picture-vocab/352-exculpate.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-353-exemplary",
+    "sno": 353,
+    "word": "Exemplary",
+    "phonetic": "/ ig-ZEM-pluh-ree /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अनुकरणीय / उत्कृष्ट",
+    "englishMeaning": "Serving as a perfect model for others",
+    "trick": "'Example' — जो काम इतना अच्छा हो कि दूसरों के लिए Example बन जाए।",
+    "synonyms": [
+      "Model",
+      "Outstanding",
+      "Commendable"
+    ],
+    "antonyms": [
+      "Inferior",
+      "Mediocre",
+      "Poor"
+    ],
+    "example": "He was awarded for his exemplary service in the rural banking sector.",
+    "imageUrl": "/picture-vocab/353-exemplary.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-354-exigent",
+    "sno": 354,
+    "word": "Exigent",
+    "phonetic": "/ EK-si-juhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "तुरंत ज़रूरी / अत्यावश्यक",
+    "englishMeaning": "Requiring immediate action; urgent",
+    "trick": "'Emergency'+'Urgent' — ऐसा काम जो बहुत Urgent हो और जिसे तुरंत करना ज़रूरी हो।",
+    "synonyms": [
+      "Urgent",
+      "Pressing",
+      "Critical"
+    ],
+    "antonyms": [
+      "Trivial",
+      "Unimportant",
+      "Minor"
+    ],
+    "example": "The central bank held a midnight meeting due to exigent market conditions.",
+    "imageUrl": "/picture-vocab/354-exigent.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-355-exiguous",
+    "sno": 355,
+    "word": "Exiguous",
+    "phonetic": "/ ig-ZIG-yoo-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बहुत कम / अत्यल्प",
+    "englishMeaning": "Very small; scanty",
+    "trick": "'एक'+'ज़रा-सा' — महीने के अंत में बस ज़रा-सा बैलेंस।",
+    "synonyms": [
+      "Meager",
+      "Scanty"
+    ],
+    "antonyms": [
+      "Ample",
+      "Abundant"
+    ],
+    "example": "The family survived on an exiguous income after the factory closed.",
+    "imageUrl": "/picture-vocab/355-exiguous.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-356-exonerate",
+    "sno": 356,
+    "word": "Exonerate",
+    "phonetic": "/ ig-ZON-uh-rayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बरी करना / दोषमुक्त करना",
+    "englishMeaning": "To officially clear someone of blame",
+    "trick": "'Ex'+'Honor' — पुराने कर्मचारी को स-सम्मान दोषों से बरी करना।",
+    "synonyms": [
+      "Acquit",
+      "Absolve",
+      "Clear"
+    ],
+    "antonyms": [
+      "Convict",
+      "Blame",
+      "Accuse"
+    ],
+    "example": "The CCTV footage helped exonerate the bank manager from fraud charges.",
+    "imageUrl": "/picture-vocab/356-exonerate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-357-expatiate",
+    "sno": 357,
+    "word": "Expatiate",
+    "phonetic": "/ ik-SPAY-shee-ayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "विस्तार से बोलना",
+    "englishMeaning": "To speak or write at length on a subject",
+    "trick": "'Ex'+'Space' — बात को पूरी Space देकर फैलाना, यानी विस्तार से बोलना या लिखना।",
+    "synonyms": [
+      "Elaborate",
+      "Expound",
+      "Dilate"
+    ],
+    "antonyms": [
+      "Summarize",
+      "Condense",
+      "Abbreviate"
+    ],
+    "example": "The finance minister expatiated on the benefits of the new tax reform.",
+    "imageUrl": "/picture-vocab/357-expatiate.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-358-expedite",
+    "sno": 358,
+    "word": "Expedite",
+    "phonetic": "/ EK-spi-dahyt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "शीघ्रता करना / जल्दी निपटाना",
+    "englishMeaning": "To make an action happen faster",
+    "trick": "'Extra' + 'Speed' — Extra Speed लगाकर काम को जल्दी पूरा करना।",
+    "synonyms": [
+      "Accelerate",
+      "Hasten",
+      "Speed up"
+    ],
+    "antonyms": [
+      "Delay",
+      "Hinder",
+      "Slow down"
+    ],
+    "example": "The manager promised to expedite the loan approval process.",
+    "imageUrl": "/picture-vocab/358-expedite.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-359-expeditious",
+    "sno": 359,
+    "word": "Expeditious",
+    "phonetic": "/ ek-spi-DISH-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "तेज़ / शीघ्र",
+    "englishMeaning": "Done quickly and efficiently",
+    "trick": "'Expedite'+'ious' — जो काम को Expedite (तेज़) करे।",
+    "synonyms": [
+      "Prompt",
+      "Swift",
+      "Efficient"
+    ],
+    "antonyms": [
+      "Slow",
+      "Delayed",
+      "Sluggish"
+    ],
+    "example": "The bank used expeditious methods to clear the customer's loan.",
+    "imageUrl": "/picture-vocab/359-expeditious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-360-extant",
+    "sno": 360,
+    "word": "Extant",
+    "phonetic": "/ EK-stuhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "जीवित / वर्तमान में मौजूद",
+    "englishMeaning": "Still in existence",
+    "trick": "'Exist' — Extinct का मतलब विलुप्त और Extant का मतलब जो आज भी जीवित या मौजूद है।",
+    "synonyms": [
+      "Existing",
+      "Current",
+      "Surviving"
+    ],
+    "antonyms": [
+      "Extinct",
+      "Vanished",
+      "Dead"
+    ],
+    "example": "All banks must follow the extant guidelines issued by the RBI.",
+    "imageUrl": "/picture-vocab/360-extant.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-361-extenuate",
+    "sno": 361,
+    "word": "Extenuate",
+    "phonetic": "/ ik-STEN-yoo-ayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "कम करना (गलती की गंभीरता)",
+    "englishMeaning": "To lessen the seriousness of a fault",
+    "trick": "'Extra'+'Tension'+'ghata' — मजबूरी बताकर अपराध या गलती की गंभीरता को कम करना।",
+    "synonyms": [
+      "Lessen",
+      "Mitigate",
+      "Palliate"
+    ],
+    "antonyms": [
+      "Aggravate",
+      "Worsen",
+      "Intensify"
+    ],
+    "example": "Even extreme poverty cannot extenuate the crime of bank robbery.",
+    "imageUrl": "/picture-vocab/361-extenuate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-362-extol",
+    "sno": 362,
+    "word": "Extol",
+    "phonetic": "/ ik-STOHL /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "प्रशंसा करना",
+    "englishMeaning": "To praise enthusiastically",
+    "trick": "'Extra'+'Tall' — जो एक्स्ट्रा ऊंचे दर्जे का काम करे उसकी सब प्रशंसा करते हैं।",
+    "synonyms": [
+      "Praise",
+      "Glorify",
+      "Laud"
+    ],
+    "antonyms": [
+      "Criticize",
+      "Condemn",
+      "Denounce"
+    ],
+    "example": "Financial experts extol the benefits of long-term investments.",
+    "imageUrl": "/picture-vocab/362-extol.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-363-extraneous",
+    "sno": 363,
+    "word": "Extraneous",
+    "phonetic": "/ ik-STRAY-nee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "गैर-ज़रूरी / बाहरी / असंबद्ध",
+    "englishMeaning": "Irrelevant or unrelated to the subject",
+    "trick": "'Extra' — जो बात मुद्दे से बाहर और Extra (गैर-ज़रूरी) हो।",
+    "synonyms": [
+      "Irrelevant",
+      "Unrelated",
+      "Extrinsic"
+    ],
+    "antonyms": [
+      "Relevant",
+      "Essential",
+      "Intrinsic"
+    ],
+    "example": "Please remove all extraneous details from the final project report.",
+    "imageUrl": "/picture-vocab/363-extraneous.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-364-facetious",
+    "sno": 364,
+    "word": "Facetious",
+    "phonetic": "/ fuh-SEE-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "मज़ाकिया (गंभीर विषय पर अनुचित मज़ाक)",
+    "englishMeaning": "Treating serious matters with inappropriate humor",
+    "trick": "'Face'+'Hasi' — गंभीर मीटिंग में भी चेहरे पर हंसी लाकर मज़ाकिया बात करना।",
+    "synonyms": [
+      "Joking",
+      "Flippant",
+      "Frivolous"
+    ],
+    "antonyms": [
+      "Serious",
+      "Earnest",
+      "Solemn"
+    ],
+    "example": "The boss did not like his facetious remarks during the serious audit meeting.",
+    "imageUrl": "/picture-vocab/364-facetious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-365-fallacious",
+    "sno": 365,
+    "word": "Fallacious",
+    "phonetic": "/ fuh-LAY-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "गलत / भ्रामक",
+    "englishMeaning": "Based on a mistaken belief",
+    "trick": "'False' — जो बात False हो वो गलत और भ्रामक होती है।",
+    "synonyms": [
+      "Misleading",
+      "False",
+      "Erroneous"
+    ],
+    "antonyms": [
+      "True",
+      "Valid",
+      "Accurate"
+    ],
+    "example": "The rumor about the bank going bankrupt was completely fallacious.",
+    "imageUrl": "/picture-vocab/365-fallacious.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-366-fallacy",
+    "sno": 366,
+    "word": "Fallacy",
+    "phonetic": "/ FAL-uh-see /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "भ्रांति / गलत विश्वास",
+    "englishMeaning": "A mistaken belief or false idea",
+    "trick": "'False'+'acy' — False (झूठी) बात।",
+    "synonyms": [
+      "Misconception",
+      "Delusion",
+      "Myth"
+    ],
+    "antonyms": [
+      "Truth",
+      "Fact",
+      "Reality"
+    ],
+    "example": "It is a fallacy that all debt is bad; some borrowing fuels growth.",
+    "imageUrl": "/picture-vocab/366-fallacy.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-367-falter",
+    "sno": 367,
+    "word": "Falter",
+    "phonetic": "/ FAWL-ter /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "लड़खड़ाना / हिचकिचाना / कमज़ोर पड़ना",
+    "englishMeaning": "To lose strength or momentum; to hesitate",
+    "trick": "'Fall' — चलते-चलते अचानक Fall होने लगना यानी लड़खड़ाना या कमज़ोर पड़ना।",
+    "synonyms": [
+      "Hesitate",
+      "Waver",
+      "Stumble"
+    ],
+    "antonyms": [
+      "Persist",
+      "Steady",
+      "Continue"
+    ],
+    "example": "The economic recovery began to falter due to high inflation.",
+    "imageUrl": "/picture-vocab/367-falter.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-368-farrago",
+    "sno": 368,
+    "word": "Farrago",
+    "phonetic": "/ fuh-RAY-goh /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "मिली-जुली अव्यवस्थित चीज़ें",
+    "englishMeaning": "A confused mixture; a hodgepodge",
+    "trick": "'Fair'+'Go' — मेले में सब चीज़ों का मिला-जुला ढेर।",
+    "synonyms": [
+      "Medley",
+      "Mishmash",
+      "Jumble"
+    ],
+    "antonyms": [
+      "Order",
+      "Arrangement"
+    ],
+    "example": "The report was a farrago of half-truths and unrelated statistics.",
+    "imageUrl": "/picture-vocab/368-farrago.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-369-fastidious",
+    "sno": 369,
+    "word": "Fastidious",
+    "phonetic": "/ fa-STID-ee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "नखरेबाज़ / हर चीज़ में परफेक्शन चाहने वाला",
+    "englishMeaning": "Very attentive to detail; hard to please",
+    "trick": "'Fussy'+'Tidy' — Fussy (नखरेबाज़) + Tidy (साफ़-सुथरा) = हर चीज़ में Perfection चाहने वाला।",
+    "synonyms": [
+      "Meticulous",
+      "Particular",
+      "Punctilious"
+    ],
+    "antonyms": [
+      "Casual",
+      "Easygoing",
+      "Sloppy"
+    ],
+    "example": "Auditors are fastidious when checking the company's financial statements.",
+    "imageUrl": "/picture-vocab/369-fastidious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-370-fathom",
+    "sno": 370,
+    "word": "Fathom",
+    "phonetic": "/ FATH-uhm /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "गहराई से समझना / थाह लेना",
+    "englishMeaning": "To understand after much thought",
+    "trick": "'Thah' — समुद्र की गहराई की थाह लेना यानी किसी गहरी बात को पूरी तरह समझना।",
+    "synonyms": [
+      "Understand",
+      "Comprehend",
+      "Grasp"
+    ],
+    "antonyms": [
+      "Misunderstand",
+      "Confuse",
+      "Ignore"
+    ],
+    "example": "It is hard to fathom why the company took such a huge financial risk.",
+    "imageUrl": "/picture-vocab/370-fathom.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-371-fatuous",
+    "sno": 371,
+    "word": "Fatuous",
+    "phonetic": "/ FACH-oo-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "मूर्खतापूर्ण / बेवकूफी भरा",
+    "englishMeaning": "Silly and pointless; foolish",
+    "trick": "'फालतू' — फालतू की बेवकूफी भरी बातें करना, यानी मूर्खतापूर्ण।",
+    "synonyms": [
+      "Foolish",
+      "Silly",
+      "Absurd"
+    ],
+    "antonyms": [
+      "Wise",
+      "Sensible",
+      "Intelligent"
+    ],
+    "example": "It was a fatuous decision to take a massive loan without a business plan.",
+    "imageUrl": "/picture-vocab/371-fatuous.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-372-fecund",
+    "sno": 372,
+    "word": "Fecund",
+    "phonetic": "/ FEE-kuhnd /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "उपजाऊ / उर्वर",
+    "englishMeaning": "Capable of producing a lot; fertile",
+    "trick": "'Fertile'+'कुंड' — Fertile ज़मीन जो फसलों का कुंड (भंडार) भर दे, यानी उपजाऊ।",
+    "synonyms": [
+      "Fertile",
+      "Productive",
+      "Prolific"
+    ],
+    "antonyms": [
+      "Barren",
+      "Infertile",
+      "Sterile"
+    ],
+    "example": "The Indian startup ecosystem is highly fecund for new innovations.",
+    "imageUrl": "/picture-vocab/372-fecund.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-373-felicitous",
+    "sno": 373,
+    "word": "Felicitous",
+    "phonetic": "/ fi-LIS-i-tuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "उचित / सटीक",
+    "englishMeaning": "Well-chosen; apt and pleasing",
+    "trick": "'Fit'+'Delicious' — मौके पर बिलकुल Fit और सुनने में मीठी लगने वाली बात, यानी उचित।",
+    "synonyms": [
+      "Apt",
+      "Appropriate",
+      "Fitting"
+    ],
+    "antonyms": [
+      "Inapt",
+      "Unsuitable",
+      "Inappropriate"
+    ],
+    "example": "His felicitous remarks lightened the mood of the tense meeting.",
+    "imageUrl": "/picture-vocab/373-felicitous.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-374-fervor",
+    "sno": 374,
+    "word": "Fervor",
+    "phonetic": "/ FUR-ver /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "जोश / उत्साह",
+    "englishMeaning": "Intense passion or enthusiasm",
+    "trick": "'Fever' — देशभक्ति का फीवर चढ़ना मतलब जोश में आना।",
+    "synonyms": [
+      "Passion",
+      "Zeal",
+      "Ardor"
+    ],
+    "antonyms": [
+      "Apathy",
+      "Indifference",
+      "Coolness"
+    ],
+    "example": "The scheme was promoted with great fervor across the country.",
+    "imageUrl": "/picture-vocab/374-fervor.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-375-fetter",
+    "sno": 375,
+    "word": "Fetter",
+    "phonetic": "/ FET-er /",
+    "partOfSpeech": "Noun/Verb",
+    "hindiMeaning": "बंधन / जंजीर",
+    "englishMeaning": "A restraint; something that restricts freedom",
+    "trick": "'Feet'+'Tie' — Feet (पैरों) को Tie करके बांधने वाली जंजीर, यानी बेड़ी / बंधन।",
+    "synonyms": [
+      "Restrain",
+      "Shackle",
+      "Chain"
+    ],
+    "antonyms": [
+      "Liberate",
+      "Free",
+      "Release"
+    ],
+    "example": "Excessive regulations can fetter the growth of small businesses.",
+    "imageUrl": "/picture-vocab/375-fetter.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-376-fiasco",
+    "sno": 376,
+    "word": "Fiasco",
+    "phonetic": "/ fee-AS-koh /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "भारी विफलता / शर्मनाक असफलता",
+    "englishMeaning": "A complete failure, often humiliating",
+    "trick": "'फीस'+'खो' — कोचिंग की पूरी फीस खो दी और Result zero, यानी भारी विफलता।",
+    "synonyms": [
+      "Debacle",
+      "Failure",
+      "Disaster"
+    ],
+    "antonyms": [
+      "Success",
+      "Triumph",
+      "Victory"
+    ],
+    "example": "The product launch was a complete fiasco with zero customer interest.",
+    "imageUrl": "/picture-vocab/376-fiasco.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-377-fickle",
+    "sno": 377,
+    "word": "Fickle",
+    "phonetic": "/ FIK-uhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "चंचल / अस्थिर",
+    "englishMeaning": "Changing frequently; unreliable",
+    "trick": "'Fikar'+'Kal' — जिसे हर Kal (पल) Fikar (चिंता) बदल जाए वो चंचल मन है।",
+    "synonyms": [
+      "Capricious",
+      "Inconstant",
+      "Erratic"
+    ],
+    "antonyms": [
+      "Constant",
+      "Steady",
+      "Loyal"
+    ],
+    "example": "Fickle market conditions make day trading very risky.",
+    "imageUrl": "/picture-vocab/377-fickle.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-378-fidelity",
+    "sno": 378,
+    "word": "Fidelity",
+    "phonetic": "/ fuh-DEL-i-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "निष्ठा / वफादारी",
+    "englishMeaning": "Faithfulness and loyalty",
+    "trick": "'Fi'+'दिल' — दिल सिर्फ एक के लिए, यानी वफादारी।",
+    "synonyms": [
+      "Loyalty",
+      "Faithfulness",
+      "Devotion"
+    ],
+    "antonyms": [
+      "Treachery",
+      "Betrayal",
+      "Disloyalty"
+    ],
+    "example": "Fidelity to customer data privacy is a core value of the bank.",
+    "imageUrl": "/picture-vocab/378-fidelity.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-379-fiduciary",
+    "sno": 379,
+    "word": "Fiduciary",
+    "phonetic": "/ fi-DOO-shee-er-ee /",
+    "partOfSpeech": "Adjective/Noun",
+    "hindiMeaning": "विश्वासपात्र / न्यासी",
+    "englishMeaning": "Involving trust, especially with money",
+    "trick": "'FD'+'Bharosa' — आप बैंक में FD तभी कराते हैं जब बैंक आपका विश्वासपात्र होता है।",
+    "synonyms": [
+      "Trustee",
+      "Custodial",
+      "Guardian"
+    ],
+    "antonyms": [
+      "Untrustworthy",
+      "Negligent",
+      "Irresponsible"
+    ],
+    "example": "A fund manager has a fiduciary duty to protect the investors' money.",
+    "imageUrl": "/picture-vocab/379-fiduciary.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-380-filch",
+    "sno": 380,
+    "word": "Filch",
+    "phonetic": "/ FILCH /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "छोटी चोरी करना",
+    "englishMeaning": "To steal something small",
+    "trick": "'फिसला' — दुकान से छोटी चीज़ चुपके से जेब में फिसला ली, यानी छोटी चोरी।",
+    "synonyms": [
+      "Steal",
+      "Pilfer",
+      "Swipe"
+    ],
+    "antonyms": [
+      "Restore",
+      "Give back"
+    ],
+    "example": "The clerk was caught trying to filch cash from the till.",
+    "imageUrl": "/picture-vocab/380-filch.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-381-fiscal",
+    "sno": 381,
+    "word": "Fiscal",
+    "phonetic": "/ FIS-kuhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "राजकोषीय",
+    "englishMeaning": "Related to government revenue, taxes, and spending",
+    "trick": "'Fees'+'Tax' — सरकार की Tax-कमाई और खर्च का हिसाब।",
+    "synonyms": [
+      "Financial",
+      "Monetary",
+      "Budgetary"
+    ],
+    "antonyms": [
+      "Non-financial",
+      "Personal"
+    ],
+    "example": "The finance minister presented the fiscal deficit report.",
+    "imageUrl": "/picture-vocab/381-fiscal.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-382-flagrant",
+    "sno": 382,
+    "word": "Flagrant",
+    "phonetic": "/ FLAY-gruhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "खुलेआम / घोर / निंदनीय",
+    "englishMeaning": "Conspicuously offensive or bad",
+    "trick": "'Flag' — Flag (झंडा) लहराकर सबके सामने खुलेआम नियम तोड़ना, यानी घोर उल्लंघन।",
+    "synonyms": [
+      "Blatant",
+      "Glaring",
+      "Outrageous"
+    ],
+    "antonyms": [
+      "Subtle",
+      "Hidden",
+      "Concealed"
+    ],
+    "example": "The company was fined for its flagrant violation of tax laws.",
+    "imageUrl": "/picture-vocab/382-flagrant.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-383-flamboyant",
+    "sno": 383,
+    "word": "Flamboyant",
+    "phonetic": "/ flam-BOI-uhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "भड़कीला / दिखावटी स्टाइल वाला",
+    "englishMeaning": "Showy and elaborate in style",
+    "trick": "'Flame'+'ant' — Flame (आग) जैसी भड़कीली स्टाइल।",
+    "synonyms": [
+      "Showy",
+      "Extravagant",
+      "Theatrical"
+    ],
+    "antonyms": [
+      "Subdued",
+      "Modest",
+      "Simple"
+    ],
+    "example": "The flamboyant businessman always arrived in the flashiest car.",
+    "imageUrl": "/picture-vocab/383-flamboyant.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-384-florid",
+    "sno": 384,
+    "word": "Florid",
+    "phonetic": "/ FLAWR-id /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "भड़कीला / अत्यधिक सजावटी",
+    "englishMeaning": "Excessively ornate or flushed",
+    "trick": "'Flower' — फूलों की तरह बहुत सजी हुई और भड़कीली चीज़।",
+    "synonyms": [
+      "Ornate",
+      "Flamboyant",
+      "Showy"
+    ],
+    "antonyms": [
+      "Plain",
+      "Simple",
+      "Subdued"
+    ],
+    "example": "The manager's florid language could not hide the company's losses.",
+    "imageUrl": "/picture-vocab/384-florid.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-385-flout",
+    "sno": 385,
+    "word": "Flout",
+    "phonetic": "/ FLOWT /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "अवज्ञा करना / नियम तोड़ना",
+    "englishMeaning": "To openly disregard a rule",
+    "trick": "'Foul'+'Out' — मैच में फाउल करके रेफरी के नियमों की अवज्ञा करना।",
+    "synonyms": [
+      "Defy",
+      "Violate",
+      "Disregard"
+    ],
+    "antonyms": [
+      "Obey",
+      "Respect",
+      "Comply"
+    ],
+    "example": "Companies that flout environmental regulations will face heavy fines.",
+    "imageUrl": "/picture-vocab/385-flout.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-386-foment",
+    "sno": 386,
+    "word": "Foment",
+    "phonetic": "/ foh-MENT /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "भड़काना / उकसाना (अशांति)",
+    "englishMeaning": "To stir up or incite trouble",
+    "trick": "'Foam'+'Mental' — लोगों का दिमाग भड़का कर दंगे या अशांति को हवा देना।",
+    "synonyms": [
+      "Incite",
+      "Provoke",
+      "Instigate"
+    ],
+    "antonyms": [
+      "Calm",
+      "Soothe",
+      "Pacify"
+    ],
+    "example": "Fake news on social media was used to foment panic among bank depositors.",
+    "imageUrl": "/picture-vocab/386-foment.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-387-forbearance",
+    "sno": 387,
+    "word": "Forbearance",
+    "phonetic": "/ fawr-BAIR-uhns /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "संयम / सहनशीलता / रियायत",
+    "englishMeaning": "Patient self-control; tolerance",
+    "trick": "'Bear' — मुसीबत में खुद पर काबू रखना और धैर्य दिखाना।",
+    "synonyms": [
+      "Patience",
+      "Tolerance",
+      "Restraint"
+    ],
+    "antonyms": [
+      "Impatience",
+      "Intolerance",
+      "Aggression"
+    ],
+    "example": "The RBI announced regulatory forbearance to help small businesses during the crisis.",
+    "imageUrl": "/picture-vocab/387-forbearance.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-388-forlorn",
+    "sno": 388,
+    "word": "Forlorn",
+    "phonetic": "/ fawr-LAWRN /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अकेला / उदास / अनाथ सा",
+    "englishMeaning": "Pitifully sad and abandoned",
+    "trick": "'For'+'Loan' — लोन न चुका पाने के कारण आदमी अकेला और उदास महसूस कर रहा है।",
+    "synonyms": [
+      "Desolate",
+      "Abandoned",
+      "Wretched"
+    ],
+    "antonyms": [
+      "Cheerful",
+      "Happy",
+      "Hopeful"
+    ],
+    "example": "The abandoned office building looked completely forlorn.",
+    "imageUrl": "/picture-vocab/388-forlorn.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-389-formidable",
+    "sno": 389,
+    "word": "Formidable",
+    "phonetic": "/ FAWR-mi-duh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "भयानक / डरावना / दुर्जेय",
+    "englishMeaning": "Inspiring fear or respect through being large or powerful",
+    "trick": "'फौजी'+'Able' — फौजी जैसा ताकतवर Opponent, जिससे डर भी लगे और सम्मान भी।",
+    "synonyms": [
+      "Daunting",
+      "Intimidating",
+      "Fearful"
+    ],
+    "antonyms": [
+      "Weak",
+      "Easy",
+      "Insignificant"
+    ],
+    "example": "The bank faces a formidable challenge in recovering the bad loans.",
+    "imageUrl": "/picture-vocab/389-formidable.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-390-fortitude",
+    "sno": 390,
+    "word": "Fortitude",
+    "phonetic": "/ FAWR-ti-tood /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "साहस / धैर्य",
+    "englishMeaning": "Courage in facing pain or adversity",
+    "trick": "'Fort'+'Attitude' — मुसीबत के समय किले जैसा मजबूत Attitude और साहस रखना।",
+    "synonyms": [
+      "Courage",
+      "Bravery",
+      "Resilience"
+    ],
+    "antonyms": [
+      "Cowardice",
+      "Weakness",
+      "Timidity"
+    ],
+    "example": "She bore the financial losses with great fortitude and rebuilt her business.",
+    "imageUrl": "/picture-vocab/390-fortitude.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-391-fortuitous",
+    "sno": 391,
+    "word": "Fortuitous",
+    "phonetic": "/ fawr-TOO-i-tuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "संयोग से (अक्सर भाग्यशाली)",
+    "englishMeaning": "Happening by chance, often lucky",
+    "trick": "'Fortune' — जो किस्मत या संयोग से अचानक मिल जाए।",
+    "synonyms": [
+      "Accidental",
+      "Lucky",
+      "Chance"
+    ],
+    "antonyms": [
+      "Planned",
+      "Intentional",
+      "Deliberate"
+    ],
+    "example": "Meeting the angel investor on the train was a fortuitous event for his startup.",
+    "imageUrl": "/picture-vocab/391-fortuitous.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-392-fracas",
+    "sno": 392,
+    "word": "Fracas",
+    "phonetic": "/ FRAY-kuhs /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "हंगामा / शोरगुल वाला झगड़ा",
+    "englishMeaning": "A noisy disturbance or quarrel",
+    "trick": "'Fracture'+'Case' — झगड़ा, Fracture, फिर पुलिस Case!",
+    "synonyms": [
+      "Brawl",
+      "Scuffle",
+      "Uproar"
+    ],
+    "antonyms": [
+      "Peace",
+      "Harmony",
+      "Calm"
+    ],
+    "example": "A fracas broke out between rival groups at the bank's annual meeting.",
+    "imageUrl": "/picture-vocab/392-fracas.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-393-fractious",
+    "sno": 393,
+    "word": "Fractious",
+    "phonetic": "/ FRAK-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "चिड़चिड़ा / उद्दंड",
+    "englishMeaning": "Irritable and quarrelsome",
+    "trick": "'Fracture' + 'ious' — जिसका मिज़ाज हर बात पर Fracture (टूट) जाए, यानी चिड़चिड़ा।",
+    "synonyms": [
+      "Irritable",
+      "Unruly",
+      "Peevish"
+    ],
+    "antonyms": [
+      "Calm",
+      "Compliant",
+      "Docile"
+    ],
+    "example": "The fractious crowd refused to listen to the security guards.",
+    "imageUrl": "/picture-vocab/393-fractious.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-394-fragile",
+    "sno": 394,
+    "word": "Fragile",
+    "phonetic": "/ FRAJ-uhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "नाज़ुक",
+    "englishMeaning": "Easily broken or damaged",
+    "trick": "Parcel पर लिखा 'FRAGILE' — काँच का सामान, Handle with care, ज़रा-सा गिरा तो टूटा।",
+    "synonyms": [
+      "Delicate",
+      "Brittle",
+      "Breakable"
+    ],
+    "antonyms": [
+      "Strong",
+      "Sturdy",
+      "Tough"
+    ],
+    "example": "The global supply chain is still fragile.",
+    "imageUrl": "/picture-vocab/394-fragile.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-395-frenetic",
+    "sno": 395,
+    "word": "Frenetic",
+    "phonetic": "/ fruh-NET-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "पागलपन भरा / अति उत्तेजित / ताबड़तोड़",
+    "englishMeaning": "Fast and energetic in a wild, uncontrolled way",
+    "trick": "'Free'+'Net' — Free WiFi मिलते ही सब पागलों की तरह ताबड़तोड़ Download करने लगे।",
+    "synonyms": [
+      "Frantic",
+      "Frenzied",
+      "Manic"
+    ],
+    "antonyms": [
+      "Calm",
+      "Composed",
+      "Relaxed"
+    ],
+    "example": "There was frenetic buying on the stock exchange after the rate cut news.",
+    "imageUrl": "/picture-vocab/395-frenetic.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-396-frivolous",
+    "sno": 396,
+    "word": "Frivolous",
+    "phonetic": "/ FRIV-uh-luhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "तुच्छ / गंभीर नहीं",
+    "englishMeaning": "Not having any serious purpose or value",
+    "trick": "'Free'+'LOL' — Free time में बस LOL वाले Memes देखना, यानी तुच्छ और बेकार काम।",
+    "synonyms": [
+      "Trivial",
+      "Silly",
+      "Flippant"
+    ],
+    "antonyms": [
+      "Serious",
+      "Important",
+      "Significant"
+    ],
+    "example": "The court dismissed the lawsuit, calling it completely frivolous.",
+    "imageUrl": "/picture-vocab/396-frivolous.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-397-frugal",
+    "sno": 397,
+    "word": "Frugal",
+    "phonetic": "/ FROO-guhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "मितव्ययी / किफायती / कंजूस",
+    "englishMeaning": "Sparing with money; economical",
+    "trick": "'Free'+'Google' — जो पैसे बचाने के लिए हर चीज़ बस Free में Google पर ढूंढे वो मितव्ययी है।",
+    "synonyms": [
+      "Thrifty",
+      "Economical",
+      "Sparing"
+    ],
+    "antonyms": [
+      "Extravagant",
+      "Wasteful",
+      "Lavish"
+    ],
+    "example": "Living a frugal life in your twenties helps build a strong retirement fund.",
+    "imageUrl": "/picture-vocab/397-frugal.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-398-fugacious",
+    "sno": 398,
+    "word": "Fugacious",
+    "phonetic": "/ fyoo-GAY-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "क्षणिक / जल्दी गायब होने वाला",
+    "englishMeaning": "Tending to disappear; fleeting",
+    "trick": "'Fuse' (फ्यूज) + 'Gious' — फ्यूज होकर हवा में उड़ जाना, यानी जल्दी गायब होने वाला।",
+    "synonyms": [
+      "Fleeting",
+      "Transient",
+      "Ephemeral"
+    ],
+    "antonyms": [
+      "Permanent",
+      "Lasting",
+      "Enduring"
+    ],
+    "example": "The beauty of the cherry blossoms is fugacious, lasting only a few weeks.",
+    "imageUrl": "/picture-vocab/398-fugacious.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-399-fulminate",
+    "sno": 399,
+    "word": "Fulminate",
+    "phonetic": "/ FUHL-muh-nayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "कड़ी निंदा करना / भड़कना",
+    "englishMeaning": "To protest strongly or criticize harshly",
+    "trick": "'Full'+'Minute' — Full Minute तक ज़ोरदार विरोध में बोलना।",
+    "synonyms": [
+      "Denounce",
+      "Protest",
+      "Condemn"
+    ],
+    "antonyms": [
+      "Praise",
+      "Approve",
+      "Support"
+    ],
+    "example": "The union fulminated against the sudden salary deductions.",
+    "imageUrl": "/picture-vocab/399-fulminate.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-400-fulsome",
+    "sno": 400,
+    "word": "Fulsome",
+    "phonetic": "/ FUHL-suhm /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अति चापलूसी भरा / ज़रूरत से ज़्यादा",
+    "englishMeaning": "Excessive, especially of praise, to the point of being insincere",
+    "trick": "'Full'+'Some' — Full ज़्यादा होकर झूठी तारीफ हो जाना।",
+    "synonyms": [
+      "Excessive",
+      "Overdone",
+      "Insincere"
+    ],
+    "antonyms": [
+      "Genuine",
+      "Moderate",
+      "Sincere"
+    ],
+    "example": "The CEO received fulsome praise from his inner circle, which rang hollow.",
+    "imageUrl": "/picture-vocab/400-fulsome.webp",
     "accentColor": "teal"
   }
 ];

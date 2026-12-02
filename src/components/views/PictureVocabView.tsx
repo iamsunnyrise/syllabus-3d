@@ -71,7 +71,7 @@ export const PictureVocabView: React.FC = () => {
   const [viewMode, setViewMode] = useState<'cards' | 'flashcards' | 'quiz'>('cards');
   const [searchQuery, setSearchQuery] = useState('');
   const [filterMode, setFilterMode] = useState<'all' | 'unmastered' | 'mastered' | 'starred'>('all');
-  const [batchRange, setBatchRange] = useState<'all' | '1-20' | '21-40' | '41-60' | '61-80' | '81-100' | '101-120' | '121-140' | '141-160' | '161-180' | '181-200' | '201-220' | '221-240' | '241-260' | '261-280' | '281-300'>('1-20');
+  const [batchRange, setBatchRange] = useState<string>('1-20');
 
   const [masteredIds, setMasteredIds] = useState<Set<string>>(() => {
     try {
@@ -245,6 +245,16 @@ export const PictureVocabView: React.FC = () => {
   const totalCount = PICTURE_VOCAB_WORDS.length;
   const progressPct = totalCount > 0 ? Math.round((masteredCount / totalCount) * 100) : 0;
 
+  const batchOptions = useMemo(() => {
+    const opts: { id: string; label: string }[] = [];
+    for (let start = 1; start <= totalCount; start += 20) {
+      const end = Math.min(start + 19, totalCount);
+      opts.push({ id: `${start}-${end}`, label: `#${start}–${end}` });
+    }
+    opts.push({ id: 'all', label: `All (${totalCount})` });
+    return opts;
+  }, [totalCount]);
+
   return (
     <div className="space-y-4 animate-fade-in">
       {/* Header Banner */}
@@ -346,30 +356,13 @@ export const PictureVocabView: React.FC = () => {
         <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mr-1">
           Set:
         </span>
-        {[
-          { id: '1-20', label: '#1–20' },
-          { id: '21-40', label: '#21–40' },
-          { id: '41-60', label: '#41–60' },
-          { id: '61-80', label: '#61–80' },
-          { id: '81-100', label: '#81–100' },
-          { id: '101-120', label: '#101–120' },
-          { id: '121-140', label: '#121–140' },
-          { id: '141-160', label: '#141–160' },
-          { id: '161-180', label: '#161–180' },
-          { id: '181-200', label: '#181–200' },
-          { id: '201-220', label: '#201–220' },
-          { id: '221-240', label: '#221–240' },
-          { id: '241-260', label: '#241–260' },
-          { id: '261-280', label: '#261–280' },
-          { id: '281-300', label: '#281–300' },
-          { id: 'all', label: `All (${totalCount})` }
-        ].map(b => (
+        {batchOptions.map(b => (
           <button
             key={b.id}
             type="button"
             onClick={() => {
               soundManager.playClick();
-              setBatchRange(b.id as any);
+              setBatchRange(b.id);
               setFlashcardIndex(0);
               setIsFlashcardFlipped(false);
               setQuizIndex(0);
