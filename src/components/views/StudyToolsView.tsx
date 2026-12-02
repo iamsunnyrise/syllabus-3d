@@ -56,7 +56,8 @@ import {
   Download,
   RefreshCw,
   X,
-  Image as ImageIcon
+  Image as ImageIcon,
+  ClipboardCheck
 } from 'lucide-react';
 import { AppView } from '../layout/Sidebar';
 import { soundManager } from '../../utils/soundEffects';
@@ -107,6 +108,7 @@ const HomographsView = lazyWithOfflineRetry(() => import('./HomographsView').the
 const FixedPrepositionsView = lazyWithOfflineRetry(() => import('./FixedPrepositionsView').then(m => ({ default: m.FixedPrepositionsView })));
 const ThemeBasedIdiomsView = lazyWithOfflineRetry(() => import('./ThemeBasedIdiomsView').then(m => ({ default: m.ThemeBasedIdiomsView })));
 const PictureVocabView = lazyWithOfflineRetry(() => import('./PictureVocabView').then(m => ({ default: m.PictureVocabView })));
+const IdiomsExamView = lazyWithOfflineRetry(() => import('./IdiomsExamView').then(m => ({ default: m.IdiomsExamView })));
 import { 
   LEVEL_1_SET_01_WORDS, 
   LEVEL_1_SET_02_WORDS, 
@@ -814,6 +816,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const [vocabSearch, setVocabSearch] = useState('');
   const [vocabTypeFilter, setVocabTypeFilter] = useState<'all' | 'word' | 'ows' | 'idiom' | 'root'>('word');
   const [idiomSubMode, setIdiomSubMode] = useState<'themes' | 'sets'>('themes');
+  const [idiomSetsViewMode, setIdiomSetsViewMode] = useState<'cards' | 'exam'>('cards');
   const [activeLevel, setActiveLevel] = useState<VocabLevel>('level-1');
   const [activeSet, setActiveSet] = useState<string>('set-01');
   const [activeCardIndex, setActiveCardIndex] = useState(0);
@@ -982,6 +985,14 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
     });
   }, [vocabSearch, vocabTypeFilter, vocabSubTab, activeLevel, activeSet]);
 
+  const allIdiomItems = useMemo(() => {
+    return DEFAULT_VOCAB_DATA.filter(item => item.type === 'idiom');
+  }, []);
+
+  const activeIdiomSetItems = useMemo(() => {
+    return allIdiomItems.filter(item => item.level === activeLevel && item.set === activeSet);
+  }, [allIdiomItems, activeLevel, activeSet]);
+
   const currentFlashcard = filteredVocab[activeCardIndex] || filteredVocab[0];
 
   const handleNextCard = () => {
@@ -1012,7 +1023,13 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
 
   // Keyboard navigation for Vocabulary flashcards (Space to Flip, Arrow keys to navigate)
   useEffect(() => {
-    if (activeTab !== 'vocab' || (vocabSubTab === 'idioms' && idiomSubMode === 'themes')) return;
+    if (
+      activeTab !== 'vocab' ||
+      vocabSubTab === 'picture-vocab' ||
+      (vocabSubTab === 'idioms' && (idiomSubMode === 'themes' || idiomSetsViewMode === 'exam'))
+    ) {
+      return;
+    }
     const handleKeyDown = (e: KeyboardEvent) => {
       if (['INPUT', 'TEXTAREA'].includes((e.target as HTMLElement)?.tagName)) return;
       if (e.key === ' ' || e.key === 'Enter') {
@@ -1703,58 +1720,96 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         Idioms & Phrases (Sets Mode)
                       </h4>
                       <p className="text-[11px] text-slate-500 dark:text-slate-400">
-                        Practicing Level Sets. You can switch to 89 Theme Topics anytime.
+                        Study Level Sets or take Set-Wise CBT Exam Tests (Sentence Context, Direct Meaning &amp; Reverse Idiom).
                       </p>
                     </div>
                   </div>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      soundManager.playClick();
-                      setIdiomSubMode('themes');
-                    }}
-                    className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-rose-500 text-white font-bold text-xs hover:bg-rose-600 transition-all cursor-pointer shadow-xs shrink-0 self-start sm:self-auto"
-                  >
-                    <Sparkles className="w-3.5 h-3.5" />
-                    <span>← Back to 89 Themes</span>
-                  </button>
+                  <div className="flex items-center gap-2 flex-wrap shrink-0 self-start sm:self-auto">
+                    <div className="flex items-center gap-1 p-1 rounded-xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          soundManager.playClick();
+                          setIdiomSetsViewMode('cards');
+                        }}
+                        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                          idiomSetsViewMode === 'cards'
+                            ? 'bg-rose-500 text-white shadow-xs font-black'
+                            : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5'
+                        }`}
+                      >
+                        <BookOpen className="w-3.5 h-3.5" />
+                        <span>Study Cards</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          soundManager.playClick();
+                          setIdiomSetsViewMode('exam');
+                        }}
+                        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                          idiomSetsViewMode === 'exam'
+                            ? 'bg-indigo-600 text-white shadow-xs font-black'
+                            : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5'
+                        }`}
+                      >
+                        <ClipboardCheck className="w-3.5 h-3.5" />
+                        <span>Set Exam Test</span>
+                      </button>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        soundManager.playClick();
+                        setIdiomSetsViewMode('cards');
+                        setIdiomSubMode('themes');
+                      }}
+                      className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-rose-500 text-white font-bold text-xs hover:bg-rose-600 transition-all cursor-pointer shadow-xs"
+                    >
+                      <Sparkles className="w-3.5 h-3.5" />
+                      <span>← Back to 89 Themes</span>
+                    </button>
+                  </div>
                 </div>
               )}
 
-              {/* Top Control Bar: Search + Category Pills */}
-              <div className="flex flex-col gap-3 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
-                {/* Search Input */}
-                <div className="relative w-full">
-                  <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-                  <input
-                    type="text"
-                    value={vocabSearch}
-                    onChange={e => {
-                      setVocabSearch(e.target.value);
-                      setActiveCardIndex(0);
-                    }}
-                    placeholder={
-                      vocabSubTab === 'roots'
-                        ? 'Search root words, prefixes, suffixes, meanings...'
-                        : vocabSubTab === 'ows'
-                        ? 'Search 1,200+ One Word Substitutions, meanings, Hindi...'
-                        : vocabSubTab === 'idioms'
-                        ? 'Search idioms & phrases, meanings, Hindi...'
-                        : 'Search core words, hindi meanings...'
-                    }
-                    className="w-full pl-9 pr-8 py-2 text-xs sm:text-sm rounded-xl bg-slate-50 dark:bg-[#161826] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-amber-500/50 shadow-2xs"
-                  />
-                  {vocabSearch && (
-                    <button
-                      type="button"
-                      onClick={() => setVocabSearch('')}
-                      className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-white text-xs p-1"
-                    >
-                      ✕
-                    </button>
-                  )}
+              {/* Top Control Bar: Search + Category Pills (Hidden inside Idioms Exam Test) */}
+              {!(vocabSubTab === 'idioms' && idiomSubMode === 'sets' && idiomSetsViewMode === 'exam') && (
+                <div className="flex flex-col gap-3 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
+                  {/* Search Input */}
+                  <div className="relative w-full">
+                    <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                    <input
+                      type="text"
+                      value={vocabSearch}
+                      onChange={e => {
+                        setVocabSearch(e.target.value);
+                        setActiveCardIndex(0);
+                      }}
+                      placeholder={
+                        vocabSubTab === 'roots'
+                          ? 'Search root words, prefixes, suffixes, meanings...'
+                          : vocabSubTab === 'ows'
+                          ? 'Search 1,200+ One Word Substitutions, meanings, Hindi...'
+                          : vocabSubTab === 'idioms'
+                          ? 'Search idioms & phrases, meanings, Hindi...'
+                          : 'Search core words, hindi meanings...'
+                      }
+                      className="w-full pl-9 pr-8 py-2 text-xs sm:text-sm rounded-xl bg-slate-50 dark:bg-[#161826] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-amber-500/50 shadow-2xs"
+                    />
+                    {vocabSearch && (
+                      <button
+                        type="button"
+                        onClick={() => setVocabSearch('')}
+                        className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-white text-xs p-1"
+                      >
+                        ✕
+                      </button>
+                    )}
+                  </div>
                 </div>
-              </div>
+              )}
 
               {/* OWS Set Navigation (10 High-Yield Sets) */}
               {vocabSubTab === 'ows' && (
@@ -2159,8 +2214,29 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
               )}
 
-          {/* Universal Horizontal Vocabulary Strip (One-Tap Navigation for All Categories with Mobile List Drawer Trigger) */}
-          {filteredVocab.length > 0 && (
+          {vocabSubTab === 'idioms' && idiomSubMode === 'sets' && idiomSetsViewMode === 'exam' ? (
+            <Suspense fallback={
+              <div className="w-full h-72 flex flex-col items-center justify-center rounded-2xl bg-slate-100/60 dark:bg-white/[0.02] border border-slate-200/60 dark:border-white/5 animate-pulse">
+                <ClipboardCheck className="w-8 h-8 text-rose-500 animate-spin mb-3" />
+                <span className="text-sm font-bold text-slate-700 dark:text-slate-300">Loading Set-Wise Idioms Exam...</span>
+              </div>
+            }>
+              <IdiomsExamView
+                setId={activeSet}
+                setLabel={currentLevelConfig.sets.find(s => s.id === activeSet)?.label || activeSet}
+                setIdioms={activeIdiomSetItems}
+                allIdioms={allIdiomItems}
+                onSelectSet={(targetSetId) => {
+                  setActiveSet(targetSetId);
+                  setActiveCardIndex(0);
+                }}
+                onBackToCards={() => setIdiomSetsViewMode('cards')}
+              />
+            </Suspense>
+          ) : (
+            <>
+              {/* Universal Horizontal Vocabulary Strip (One-Tap Navigation for All Categories with Mobile List Drawer Trigger) */}
+              {filteredVocab.length > 0 && (
             <div className={`p-2 sm:p-2.5 rounded-2xl bg-white dark:bg-[#0E101B] ${
               vocabTypeFilter === 'root' ? 'border-emerald-500/30' : 'border-amber-500/30'
             } border dark:border-white/10 shadow-xs flex items-center gap-1.5 sm:gap-2`}>
@@ -2994,6 +3070,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </button>
               </div>
             )
+          )}
+            </>
           )}
             </>
           )}
