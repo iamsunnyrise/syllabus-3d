@@ -55,7 +55,8 @@ import {
   WifiOff,
   Download,
   RefreshCw,
-  X
+  X,
+  Image as ImageIcon
 } from 'lucide-react';
 import { AppView } from '../layout/Sidebar';
 import { soundManager } from '../../utils/soundEffects';
@@ -105,6 +106,7 @@ const HomophonesView = lazyWithOfflineRetry(() => import('./HomophonesView').the
 const HomographsView = lazyWithOfflineRetry(() => import('./HomographsView').then(m => ({ default: m.HomographsView })));
 const FixedPrepositionsView = lazyWithOfflineRetry(() => import('./FixedPrepositionsView').then(m => ({ default: m.FixedPrepositionsView })));
 const ThemeBasedIdiomsView = lazyWithOfflineRetry(() => import('./ThemeBasedIdiomsView').then(m => ({ default: m.ThemeBasedIdiomsView })));
+const PictureVocabView = lazyWithOfflineRetry(() => import('./PictureVocabView').then(m => ({ default: m.PictureVocabView })));
 import { 
   LEVEL_1_SET_01_WORDS, 
   LEVEL_1_SET_02_WORDS, 
@@ -191,7 +193,7 @@ import { HIGH_YIELD_ROOT_WORDS } from '../../data/highYieldRootData';
 export type { VocabItem, VocabLevel };
 
 export type StudyToolTab = 'vocab' | 'maths' | 'ga';
-export type VocabSubTab = 'core' | 'roots' | 'ows' | 'idioms' | 'homophones' | 'homographs' | 'fixed-prepositions' | 'ssc-special';
+export type VocabSubTab = 'core' | 'picture-vocab' | 'roots' | 'ows' | 'idioms' | 'homophones' | 'homographs' | 'fixed-prepositions' | 'ssc-special';
 export type MathsSubTab = 'overview' | 'calc-booster';
 export type CalcBoosterTool = 'addition' | 'subtraction' | 'multiplication' | 'division' | 'tables' | 'squares' | 'cubes' | 'fractions' | 'triplets' | 'powers' | 'primes';
 
@@ -1261,7 +1263,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 <p className="text-[11px] text-slate-600 dark:text-slate-300 truncate">
                   {isDeviceOffline
                     ? 'Working completely offline • 5,200+ words, idioms, homophones & rules cached'
-                    : 'All 8 modules, flashcards & native speech work anywhere without internet'}
+                    : 'All 9 modules, flashcards & native speech work anywhere without internet'}
                 </p>
               </div>
             </div>
@@ -1293,12 +1295,12 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
           <div className="sm:hidden flex items-center justify-between p-2.5 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
             <div className="flex items-center gap-2 min-w-0">
               <span className="text-xl shrink-0">
-                {vocabSubTab === 'core' ? '📖' : vocabSubTab === 'roots' ? '🌳' : vocabSubTab === 'ows' ? '🎯' : vocabSubTab === 'idioms' ? '🔥' : vocabSubTab === 'homophones' ? '🔊' : vocabSubTab === 'homographs' ? '📑' : vocabSubTab === 'fixed-prepositions' ? '🧭' : '✨'}
+                {vocabSubTab === 'core' ? '📖' : vocabSubTab === 'picture-vocab' ? '🖼️' : vocabSubTab === 'roots' ? '🌳' : vocabSubTab === 'ows' ? '🎯' : vocabSubTab === 'idioms' ? '🔥' : vocabSubTab === 'homophones' ? '🔊' : vocabSubTab === 'homographs' ? '📑' : vocabSubTab === 'fixed-prepositions' ? '🧭' : '✨'}
               </span>
               <div className="min-w-0">
                 <span className="text-[10px] uppercase font-mono font-bold text-slate-500 dark:text-slate-400 block leading-tight">Module</span>
                 <span className="text-xs font-black text-slate-900 dark:text-white truncate block">
-                  {vocabSubTab === 'core' ? 'Core Vocabulary' : vocabSubTab === 'roots' ? 'Root Words (30 Roots)' : vocabSubTab === 'ows' ? 'One Word Substitution' : vocabSubTab === 'idioms' ? 'Idioms & Phrases' : vocabSubTab === 'homophones' ? 'Homophones' : vocabSubTab === 'homographs' ? 'Homographs' : vocabSubTab === 'fixed-prepositions' ? 'Fixed Prepositions' : 'SSC Special'}
+                  {vocabSubTab === 'core' ? 'Core Vocabulary' : vocabSubTab === 'picture-vocab' ? 'Picture Vocabulary' : vocabSubTab === 'roots' ? 'Root Words (30 Roots)' : vocabSubTab === 'ows' ? 'One Word Substitution' : vocabSubTab === 'idioms' ? 'Idioms & Phrases' : vocabSubTab === 'homophones' ? 'Homophones' : vocabSubTab === 'homographs' ? 'Homographs' : vocabSubTab === 'fixed-prepositions' ? 'Fixed Prepositions' : 'SSC Special'}
                 </span>
               </div>
             </div>
@@ -1311,7 +1313,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               }}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500 text-slate-950 text-xs font-black shrink-0 shadow-xs active:scale-95 transition-all"
             >
-              <span>All 8 Modules</span>
+              <span>All 9 Modules</span>
               <ChevronDown className="w-3.5 h-3.5" />
             </button>
           </div>
@@ -1355,6 +1357,32 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               >
                 <BookOpen className="w-4 h-4 shrink-0" />
                 <span>Core Vocabulary</span>
+              </button>
+
+              {/* 2. Picture Vocabulary */}
+              <button
+                id="vocab-subtab-picture-vocab"
+                type="button"
+                onClick={() => {
+                  soundManager.playClick();
+                  haptics.selection();
+                  setVocabSubTab('picture-vocab');
+                }}
+                className={`flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center whitespace-nowrap shrink-0 ${
+                  vocabSubTab === 'picture-vocab'
+                    ? 'bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-xs font-black ring-1 ring-violet-400/40'
+                    : 'text-slate-700 dark:text-slate-300 hover:text-slate-950 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/[0.05]'
+                }`}
+              >
+                <ImageIcon className="w-4 h-4 text-violet-500 shrink-0" />
+                <span>Picture Vocab</span>
+                <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold shrink-0 ${
+                  vocabSubTab === 'picture-vocab'
+                    ? 'bg-white/20 text-white font-black'
+                    : 'bg-violet-500/10 text-violet-600 dark:text-violet-400 border border-violet-500/20'
+                }`}>
+                  5 Words
+                </span>
               </button>
 
               {/* 2. Root Words */}
@@ -1563,7 +1591,16 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             </button>
           </div>
 
-          {vocabSubTab === 'fixed-prepositions' ? (
+          {vocabSubTab === 'picture-vocab' ? (
+            <Suspense fallback={
+              <div className="w-full h-72 flex flex-col items-center justify-center rounded-2xl bg-slate-100/60 dark:bg-white/[0.02] border border-slate-200/60 dark:border-white/5 animate-pulse">
+                <ImageIcon className="w-8 h-8 text-violet-500 animate-spin mb-3" />
+                <span className="text-sm font-bold text-slate-700 dark:text-slate-300">Loading Picture Vocabulary Studio...</span>
+              </div>
+            }>
+              <PictureVocabView />
+            </Suspense>
+          ) : vocabSubTab === 'fixed-prepositions' ? (
             <Suspense fallback={
               <div className="w-full h-72 flex flex-col items-center justify-center rounded-2xl bg-slate-100/60 dark:bg-white/[0.02] border border-slate-200/60 dark:border-white/5 animate-pulse">
                 <Compass className="w-8 h-8 text-sky-500 animate-spin mb-3" />
@@ -3514,7 +3551,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
                 <div>
                   <h3 className="text-base font-black text-slate-900 dark:text-white">Select Vocab Module</h3>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-400">8 specialized vocabulary learning systems</p>
+                  <p className="text-[11px] text-slate-500 dark:text-slate-400">9 specialized vocabulary learning systems</p>
                 </div>
               </div>
               <button
@@ -3529,6 +3566,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             <div className="grid grid-cols-1 gap-2">
               {[
                 { id: 'core', label: 'Core Vocabulary', badge: 'L1, L2 & L3 (1700 Words)', icon: '📖', desc: 'High-frequency exam words with Hindi & definitions' },
+                { id: 'picture-vocab', label: 'Picture Vocabulary', badge: '5 Words', icon: '🖼️', desc: 'Visual mnemonic pictures with Hindi meanings & tricks' },
                 { id: 'roots', label: 'Root Words & Etymology', badge: '30 Roots', icon: '🌳', desc: 'Latin & Greek roots to decode unfamiliar words' },
                 { id: 'ows', label: 'One Word Substitution', badge: '1400+ Terms', icon: '🎯', desc: 'Frequently asked single-word substitutes for SSC/Bank' },
                 { id: 'idioms', label: 'Idioms & Phrases', badge: '89 Themes / 800+', icon: '🔥', desc: 'Color, Body, Animal, Action themed idioms' },
@@ -3859,7 +3897,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     </span>
                   </h3>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    All 8 vocabulary systems are saved on your device storage
+                    All 9 vocabulary systems are saved on your device storage
                   </p>
                 </div>
               </div>
@@ -3895,14 +3933,15 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               </div>
             </div>
 
-            {/* 8 Module Offline Checklist */}
+            {/* 9 Module Offline Checklist */}
             <div className="space-y-2">
               <h4 className="text-xs font-mono font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
-                Cached Offline Modules (8 Systems)
+                Cached Offline Modules (9 Systems)
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
                 {[
                   { icon: '📖', label: 'Core Vocabulary', count: '1,700 Words (L1, L2, L3)' },
+                  { icon: '🖼️', label: 'Picture Vocabulary', count: '5 Visual Cards' },
                   { icon: '🌳', label: 'Root Words & Etymology', count: '30 Master Roots' },
                   { icon: '🎯', label: 'One Word Substitution', count: '1,400+ Terms' },
                   { icon: '🔥', label: 'Idioms & Phrases', count: '800+ (89 Themes)' },

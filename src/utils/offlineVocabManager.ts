@@ -27,6 +27,7 @@ export interface VocabOfflineStatus {
 
 export const VOCAB_MODULE_STATS = {
   coreWords: 1700,
+  pictureVocab: 5,
   rootWords: 30,
   owsTerms: 1400,
   idioms: 800,
@@ -37,6 +38,7 @@ export const VOCAB_MODULE_STATS = {
   get total() {
     return (
       this.coreWords +
+      this.pictureVocab +
       this.rootWords +
       this.owsTerms +
       this.idioms +
@@ -88,7 +90,7 @@ export function getVocabOfflineStatus(): VocabOfflineStatus {
 
   return {
     isReady,
-    totalModules: 8,
+    totalModules: 9,
     totalItems: VOCAB_MODULE_STATS.total,
     lastSynced,
     cachedFilesCount: SSC_VOCAB_STATIC_FILES.length
@@ -96,19 +98,21 @@ export function getVocabOfflineStatus(): VocabOfflineStatus {
 }
 
 /**
- * Preloads all 6 dynamic React vocabulary views and datasets in memory.
+ * Preloads all dynamic React vocabulary views and datasets in memory.
  * Browser Service Worker intercepts each request and stores it in DYNAMIC_CACHE.
  */
 export async function preloadAllVocabModules(): Promise<boolean> {
   try {
     await Promise.allSettled([
       import('../components/views/StudyToolsView'),
+      import('../components/views/PictureVocabView'),
       import('../components/views/ThemeBasedIdiomsView'),
       import('../components/views/HomophonesView'),
       import('../components/views/HomographsView'),
       import('../components/views/FixedPrepositionsView'),
       import('../components/views/SscSpecialVocabView'),
       import('../data/highYieldVocabData'),
+      import('../data/pictureVocabData'),
       import('../data/highYieldIdiomsData'),
       import('../data/highYieldOwsData'),
       import('../data/highYieldRootData'),
