@@ -1351,28 +1351,7 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
         </div>
 
         {/* RIGHT: High-Impact Action Buttons */}
-        <div className="relative z-10 grid grid-cols-2 md:flex items-center gap-2 sm:gap-2.5 w-full md:w-auto shrink-0 pt-1 sm:pt-0">
-          {/* AI Architect Button */}
-          {onOpenAiArchitect && (
-            <button
-              type="button"
-              onClick={() => {
-                soundManager.playClick();
-                onOpenAiArchitect();
-              }}
-              className="group relative inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-2.5 rounded-xl sm:rounded-full bg-gradient-to-r from-[#6366F1] via-[#7C3AED] to-[#4F46E5] hover:from-[#4F46E5] hover:via-[#6D28D9] hover:to-[#4338CA] text-white text-xs sm:text-sm font-bold shadow-md shadow-indigo-500/25 hover:shadow-lg hover:shadow-indigo-500/40 border border-white/20 hover:border-white/30 transition-all duration-200 active:scale-95 cursor-pointer overflow-hidden select-none w-full md:w-auto"
-              title="Extract complete syllabus from PDF, text, or prompt using AI"
-            >
-              {/* Shimmer sweep effect */}
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/25 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700 pointer-events-none" />
-              <Sparkles className="w-4 h-4 stroke-[2.3] text-indigo-200 group-hover:rotate-12 transition-transform duration-300" />
-              <span>AI Architect</span>
-              <span className="hidden md:inline-block px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wider rounded-md bg-white/20 text-white border border-white/25">
-                AI 3.0
-              </span>
-            </button>
-          )}
-
+        <div className="relative z-10 flex items-center gap-2 sm:gap-2.5 w-full md:w-auto shrink-0 pt-1 sm:pt-0">
           {/* Add Subject Button */}
           <button
             type="button"
