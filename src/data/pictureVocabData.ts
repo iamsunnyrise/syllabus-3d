@@ -1,6 +1,6 @@
 // ============================================================================
 // PICTURE VOCABULARY DATA (VISUAL MNEMONIC DICTIONARY)
-// Extracted from E:\picture vocabulary\picture vocab.pdf (Words 1–700)
+// Extracted from E:\picture vocabulary\picture vocab.pdf (Words 1–800)
 // ============================================================================
 
 export interface PictureVocabWord {
@@ -16038,6 +16038,2301 @@ export const PICTURE_VOCAB_WORDS: PictureVocabWord[] = [
     ],
     "example": "The peremptory tone of the email offended even senior employees.",
     "imageUrl": "/picture-vocab/700-peremptory.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-701-perennial",
+    "sno": 701,
+    "word": "Perennial",
+    "phonetic": "/ puh-REN-ee-uhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बार-बार होने वाला / चिरस्थायी",
+    "englishMeaning": "Lasting or existing for a long time; recurring",
+    "trick": "'Per'+'Annual' — जो Per (हर) Annual (साल) खिलता रहे यानी बार-बार होने वाला।",
+    "synonyms": [
+      "Recurring",
+      "Constant",
+      "Enduring"
+    ],
+    "antonyms": [
+      "Temporary",
+      "Fleeting",
+      "Occasional"
+    ],
+    "example": "Inflation is a perennial problem that central banks constantly battle.",
+    "imageUrl": "/picture-vocab/701-perennial.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-702-perfunctory",
+    "sno": 702,
+    "word": "Perfunctory",
+    "phonetic": "/ per-FUHNGK-tuh-ree /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "औपचारिकता मात्र / बेमन से",
+    "englishMeaning": "Done routinely with little interest",
+    "trick": "'Par'+'Function' — किसी Function में बिना मन के बस हाज़िरी लगाना।",
+    "synonyms": [
+      "Cursory",
+      "Routine",
+      "Superficial"
+    ],
+    "antonyms": [
+      "Thorough",
+      "Careful",
+      "Meticulous"
+    ],
+    "example": "The guard did a perfunctory check of the bags at the gate.",
+    "imageUrl": "/picture-vocab/702-perfunctory.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-703-perilous",
+    "sno": 703,
+    "word": "Perilous",
+    "phonetic": "/ PER-uh-luhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "खतरनाक / संकटपूर्ण",
+    "englishMeaning": "Full of danger or risk",
+    "trick": "'Per'+'Loose' — पहाड़ पर चलते हुए पैर (Per) Loose हुआ तो बहुत खतरा! यानी खतरनाक।",
+    "synonyms": [
+      "Dangerous",
+      "Risky",
+      "Hazardous"
+    ],
+    "antonyms": [
+      "Safe",
+      "Secure",
+      "Harmless"
+    ],
+    "example": "Investing in unregulated markets without research is a perilous gamble.",
+    "imageUrl": "/picture-vocab/703-perilous.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-704-periphery",
+    "sno": 704,
+    "word": "Periphery",
+    "phonetic": "/ puh-RIF-uh-ree /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "परिधि / बाहरी सीमा / किनारा",
+    "englishMeaning": "The outer limits or edge of something",
+    "trick": "'Peri'+'Ferry' — Peri (चारों तरफ) Ferry (नाव) घूमती है यानी बाहरी घेरा।",
+    "synonyms": [
+      "Edge",
+      "Boundary",
+      "Margin"
+    ],
+    "antonyms": [
+      "Center",
+      "Core",
+      "Middle"
+    ],
+    "example": "Small towns on the periphery of metro cities are seeing rapid bank branch expansion.",
+    "imageUrl": "/picture-vocab/704-periphery.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-705-permeable",
+    "sno": 705,
+    "word": "Permeable",
+    "phonetic": "/ PUR-mee-uh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "पारगम्य / जिससे होकर पानी या हवा पार जा सके",
+    "englishMeaning": "Allowing liquids or gases to pass through",
+    "trick": "'Paar'+'Me'+'Able' — जिसके पार में पानी जाने में Able हो, जैसे छन्नी यानी पारगम्य।",
+    "synonyms": [
+      "Porous",
+      "Pervious",
+      "Penetrable"
+    ],
+    "antonyms": [
+      "Impermeable",
+      "Solid",
+      "Watertight"
+    ],
+    "example": "The roof proved to be permeable during heavy monsoon rains.",
+    "imageUrl": "/picture-vocab/705-permeable.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-706-permeate",
+    "sno": 706,
+    "word": "Permeate",
+    "phonetic": "/ PUR-mee-ayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "फैलना / रिसकर अंदर जाना",
+    "englishMeaning": "To spread throughout",
+    "trick": "'Permit' — परमिट मिलते ही कंपनी का माल पूरे बाज़ार में फैल गया।",
+    "synonyms": [
+      "Pervade",
+      "Infuse",
+      "Saturate"
+    ],
+    "antonyms": [
+      "Contain",
+      "Restrict",
+      "Confine"
+    ],
+    "example": "Optimism began to permeate the financial markets after the tax cuts.",
+    "imageUrl": "/picture-vocab/706-permeate.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-707-pernicious",
+    "sno": 707,
+    "word": "Pernicious",
+    "phonetic": "/ per-NISH-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "हानिकारक / घातक / विनाशकारी",
+    "englishMeaning": "Having a harmful effect, especially in a gradual way",
+    "trick": "'Par'+'Nishan' — चोट का ऐसा निशान जो शरीर के अंदर ही अंदर घातक असर छोड़े।",
+    "synonyms": [
+      "Harmful",
+      "Destructive",
+      "Noxious"
+    ],
+    "antonyms": [
+      "Beneficial",
+      "Helpful",
+      "Wholesome"
+    ],
+    "example": "Corruption has a pernicious effect on the economic growth of a nation.",
+    "imageUrl": "/picture-vocab/707-pernicious.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-708-perpetuate",
+    "sno": 708,
+    "word": "Perpetuate",
+    "phonetic": "/ per-PECH-oo-ayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "बनाए रखना / स्थायी बनाना / जारी रखना",
+    "englishMeaning": "To make something continue indefinitely",
+    "trick": "'Per'+'Petu'+'Ate' — पेटू हमेशा Ate (खाता) रहता है, कभी रुकता नहीं यानी जारी रखना।",
+    "synonyms": [
+      "Continue",
+      "Sustain",
+      "Maintain"
+    ],
+    "antonyms": [
+      "End",
+      "Stop",
+      "Discontinue"
+    ],
+    "example": "Such outdated policies only perpetuate inequality in the banking system.",
+    "imageUrl": "/picture-vocab/708-perpetuate.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-709-perspicacious",
+    "sno": 709,
+    "word": "Perspicacious",
+    "phonetic": "/ pur-spi-KAY-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "तेज़ बुद्धि वाला / दूरदर्शी",
+    "englishMeaning": "Having keen insight and good judgment",
+    "trick": "'Par'+'Spy' — Spy की तरह तेज़ नज़र और तेज़ बुद्धि रखने वाला।",
+    "synonyms": [
+      "Insightful",
+      "Shrewd",
+      "Perceptive"
+    ],
+    "antonyms": [
+      "Obtuse",
+      "Dull",
+      "Unperceptive"
+    ],
+    "example": "A perspicacious investor spotted the market trend before anyone else.",
+    "imageUrl": "/picture-vocab/709-perspicacious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-710-pertinent",
+    "sno": 710,
+    "word": "Pertinent",
+    "phonetic": "/ PUR-tn-uhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "प्रासंगिक / उचित / मुद्दे से जुड़ा हुआ",
+    "englishMeaning": "Directly relevant to a matter at hand",
+    "trick": "'Per'+'Tika' — जो बात मुद्दे पर टिकी (Tika) रहे, इधर-उधर न भटके यानी प्रासंगिक।",
+    "synonyms": [
+      "Relevant",
+      "Applicable",
+      "Related"
+    ],
+    "antonyms": [
+      "Irrelevant",
+      "Unrelated",
+      "Extraneous"
+    ],
+    "example": "The manager asked only pertinent questions during the interview.",
+    "imageUrl": "/picture-vocab/710-pertinent.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-711-perturb",
+    "sno": 711,
+    "word": "Perturb",
+    "phonetic": "/ per-TURB /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "परेशान करना / बेचैन करना",
+    "englishMeaning": "To disturb or trouble greatly",
+    "trick": "'Per'+'Turbine' — Turbine अचानक रुक जाए तो पूरा सिस्टम परेशान और बेचैन हो जाता है।",
+    "synonyms": [
+      "Disturb",
+      "Unsettle",
+      "Upset"
+    ],
+    "antonyms": [
+      "Calm",
+      "Soothe",
+      "Comfort"
+    ],
+    "example": "The sudden rate hike perturbed small borrowers across the country.",
+    "imageUrl": "/picture-vocab/711-perturb.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-712-pervade",
+    "sno": 712,
+    "word": "Pervade",
+    "phonetic": "/ per-VAYD /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "फैलना / व्याप्त होना",
+    "englishMeaning": "To spread through all parts of something",
+    "trick": "'Par'+'Vaidya' — वैद्य जी की जड़ी-बूटियों की खुशबू पूरे घर में फैल गई।",
+    "synonyms": [
+      "Permeate",
+      "Suffuse",
+      "Saturate"
+    ],
+    "antonyms": [
+      "Confine",
+      "Restrict",
+      "Isolate"
+    ],
+    "example": "A sense of fear pervaded the stock exchange during the crisis.",
+    "imageUrl": "/picture-vocab/712-pervade.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-713-petrichor",
+    "sno": 713,
+    "word": "Petrichor",
+    "phonetic": "/ PET-ri-kor /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "बारिश के बाद मिट्टी की सोंधी खुशबू",
+    "englishMeaning": "The pleasant smell of earth after rain",
+    "trick": "'Pet'+'Ichor' — Pet (पालतू) कुत्ता भी बारिश के बाद मिट्टी की खुशबू सूंघने दौड़ पड़ता है।",
+    "synonyms": [
+      "Earth-scent",
+      "Rain-smell",
+      "Fragrance"
+    ],
+    "antonyms": [
+      "Stench",
+      "Stink"
+    ],
+    "example": "The petrichor after the first monsoon shower refreshed the whole town.",
+    "imageUrl": "/picture-vocab/713-petrichor.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-714-petulant",
+    "sno": 714,
+    "word": "Petulant",
+    "phonetic": "/ PECH-uh-luhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "चिड़चिड़ा / बात-बात पर झल्लाने वाला",
+    "englishMeaning": "Childishly sulky or bad-tempered",
+    "trick": "'Petty'+'Ulant' — छोटी-छोटी (Petty) बातों पर बच्चों की तरह चिढ़ने वाला।",
+    "synonyms": [
+      "Irritable",
+      "Peevish",
+      "Sulky"
+    ],
+    "antonyms": [
+      "Patient",
+      "Calm",
+      "Easygoing"
+    ],
+    "example": "The customer service agent calmly handled the petulant complaints of the buyer.",
+    "imageUrl": "/picture-vocab/714-petulant.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-715-phenomenon",
+    "sno": 715,
+    "word": "Phenomenon",
+    "phonetic": "/ fi-NOM-uh-non /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "घटना / अद्भुत घटना",
+    "englishMeaning": "A fact or situation that is observed to exist or happen",
+    "trick": "'Phenomenal' — जो कुछ इतना अद्भुत और असाधारण हो कि वो Phenomenal (गज़ब) लगे।",
+    "synonyms": [
+      "Event",
+      "Occurrence",
+      "Marvel"
+    ],
+    "antonyms": [
+      "Normality",
+      "Regularity",
+      "Ordinary"
+    ],
+    "example": "The sudden surge in digital payments is a global phenomenon.",
+    "imageUrl": "/picture-vocab/715-phenomenon.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-716-phlegmatic",
+    "sno": 716,
+    "word": "Phlegmatic",
+    "phonetic": "/ fleg-MAT-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शांत / आवेगहीन",
+    "englishMeaning": "Calm and unemotional, especially in difficult situations",
+    "trick": "'Phlegm' (कफ) — जिसे कफ की तरह ठंडा और शांत रहना आता है।",
+    "synonyms": [
+      "Calm",
+      "Composed",
+      "Unemotional"
+    ],
+    "antonyms": [
+      "Excitable",
+      "Emotional",
+      "Agitated"
+    ],
+    "example": "Even during the bank robbery, the cashier remained remarkably phlegmatic.",
+    "imageUrl": "/picture-vocab/716-phlegmatic.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-717-pinnacle",
+    "sno": 717,
+    "word": "Pinnacle",
+    "phonetic": "/ PIN-uh-kuhl /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "शिखर / चरम बिंदु / सर्वोच्च स्थान",
+    "englishMeaning": "The highest point of success",
+    "trick": "'Pin'+'Nacle' — जो Pin (सुई) की नोक की तरह सबसे ऊपर और शिखर पर हो।",
+    "synonyms": [
+      "Peak",
+      "Summit",
+      "Zenith"
+    ],
+    "antonyms": [
+      "Bottom",
+      "Nadir",
+      "Base"
+    ],
+    "example": "Winning the banking award was the pinnacle of his long career.",
+    "imageUrl": "/picture-vocab/717-pinnacle.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-718-placid",
+    "sno": 718,
+    "word": "Placid",
+    "phonetic": "/ PLAS-id /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शांत / स्थिर",
+    "englishMeaning": "Calm and not easily upset",
+    "trick": "'Place'+'Aid' — शांत Place पर Aid मिले तो मन शांत रहता है।",
+    "synonyms": [
+      "Calm",
+      "Serene",
+      "Tranquil"
+    ],
+    "antonyms": [
+      "Agitated",
+      "Turbulent",
+      "Stormy"
+    ],
+    "example": "The placid lake reflected the mountains perfectly.",
+    "imageUrl": "/picture-vocab/718-placid.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-719-plaintive",
+    "sno": 719,
+    "word": "Plaintive",
+    "phonetic": "/ PLAYN-tiv /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "दुखी / शोकपूर्ण / विलाप भरी (आवाज़)",
+    "englishMeaning": "Expressing sadness or sorrow",
+    "trick": "'Plain'+'Tive' — Plain (सीधी) और दुख भरी आवाज़ में Complain करना।",
+    "synonyms": [
+      "Mournful",
+      "Sorrowful",
+      "Melancholy"
+    ],
+    "antonyms": [
+      "Cheerful",
+      "Joyful",
+      "Happy"
+    ],
+    "example": "The plaintive cries of the farmers moved the entire audience.",
+    "imageUrl": "/picture-vocab/719-plaintive.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-720-plausible",
+    "sno": 720,
+    "word": "Plausible",
+    "phonetic": "/ PLAW-zuh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "विश्वसनीय / तर्कसंगत / संभव दिखने वाला",
+    "englishMeaning": "Seeming reasonable or probable",
+    "trick": "'Plaus'+'Able' — बहाना ऐसा हो जो सुनने में बिल्कुल भरोसेमंद और सच लगे।",
+    "synonyms": [
+      "Believable",
+      "Credible",
+      "Convincing"
+    ],
+    "antonyms": [
+      "Implausible",
+      "Unbelievable",
+      "Far-fetched"
+    ],
+    "example": "He gave a plausible explanation for missing the project deadline.",
+    "imageUrl": "/picture-vocab/720-plausible.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-721-pliable",
+    "sno": 721,
+    "word": "Pliable",
+    "phonetic": "/ PLAHY-uh-buhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "लचीला / नरम",
+    "englishMeaning": "Easily bent or influenced",
+    "trick": "'Ply'+'able' — Ply (मोड़ना) आसान हो जिसे।",
+    "synonyms": [
+      "Flexible",
+      "Malleable",
+      "Supple"
+    ],
+    "antonyms": [
+      "Rigid",
+      "Stiff",
+      "Inflexible"
+    ],
+    "example": "Young minds are pliable and can be shaped with the right education.",
+    "imageUrl": "/picture-vocab/721-pliable.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-722-plight",
+    "sno": 722,
+    "word": "Plight",
+    "phonetic": "/ PLAHYT /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "दुर्दशा / बुरी हालत",
+    "englishMeaning": "A dangerous or difficult situation",
+    "trick": "'P'+'Light' — जिसकी Life में P (पैसा) और Light (रोशनी) दोनों खत्म हो जाएं वो दुर्दशा में है।",
+    "synonyms": [
+      "Predicament",
+      "Trouble",
+      "Difficulty"
+    ],
+    "antonyms": [
+      "Fortune",
+      "Prosperity",
+      "Ease"
+    ],
+    "example": "The farmers were in a terrible plight after the crop failure.",
+    "imageUrl": "/picture-vocab/722-plight.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-723-plummet",
+    "sno": 723,
+    "word": "Plummet",
+    "phonetic": "/ PLUHM-it /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "तेज़ी से गिरना",
+    "englishMeaning": "To fall very quickly and steeply",
+    "trick": "'Plum'+'Met' — Plum धड़ाम से गिरा, ज़मीन से Met।",
+    "synonyms": [
+      "Plunge",
+      "Tumble",
+      "Crash"
+    ],
+    "antonyms": [
+      "Soar",
+      "Rise",
+      "Climb"
+    ],
+    "example": "The company's shares plummeted by 20% today.",
+    "imageUrl": "/picture-vocab/723-plummet.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-724-poignant",
+    "sno": 724,
+    "word": "Poignant",
+    "phonetic": "/ POIN-yuhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "मार्मिक / हृदयस्पर्शी",
+    "englishMeaning": "Deeply affecting; emotionally moving",
+    "trick": "'Poison'+'Ant' — Poison (ज़हर) की तरह दिल को चुभने वाला दुख।",
+    "synonyms": [
+      "Touching",
+      "Moving",
+      "Heartfelt"
+    ],
+    "antonyms": [
+      "Unmoving",
+      "Cold",
+      "Emotionless"
+    ],
+    "example": "The documentary showed a poignant reunion of refugees with their families.",
+    "imageUrl": "/picture-vocab/724-poignant.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-725-polyhistor",
+    "sno": 725,
+    "word": "Polyhistor",
+    "phonetic": "/ pol-ee-HIS-ter /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "बहुज्ञ / सर्वज्ञ",
+    "englishMeaning": "A person of great and varied learning",
+    "trick": "'Poly' (Many) + 'History' — जिसे हर विषय का इतिहास और ज्ञान हो।",
+    "synonyms": [
+      "Genius",
+      "Polymath",
+      "Scholar"
+    ],
+    "antonyms": [
+      "Ignoramus",
+      "Novice"
+    ],
+    "example": "The polyhistor was consulted by the government on multiple complex issues.",
+    "imageUrl": "/picture-vocab/725-polyhistor.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-726-pompous",
+    "sno": 726,
+    "word": "Pompous",
+    "phonetic": "/ POM-puhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "आडंबरपूर्ण / घमंडी",
+    "englishMeaning": "Self-important and arrogant",
+    "trick": "'Pump'+'ous' — Pump (पंप) की तरह हवा भरा घमंडी।",
+    "synonyms": [
+      "Arrogant",
+      "Conceited",
+      "Grandiose"
+    ],
+    "antonyms": [
+      "Humble",
+      "Modest",
+      "Simple"
+    ],
+    "example": "His pompous speeches about his achievements bored everyone.",
+    "imageUrl": "/picture-vocab/726-pompous.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-727-ponder",
+    "sno": 727,
+    "word": "Ponder",
+    "phonetic": "/ PON-der /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "गहराई से विचार करना",
+    "englishMeaning": "To think about something deeply",
+    "trick": "'Pond'+'er' — Pond (तालाब) के किनारे बैठकर गहराई से सोचना।",
+    "synonyms": [
+      "Contemplate",
+      "Consider",
+      "Reflect"
+    ],
+    "antonyms": [
+      "Ignore",
+      "Dismiss",
+      "Overlook"
+    ],
+    "example": "The RBI is pondering over the impact of rate cuts on inflation.",
+    "imageUrl": "/picture-vocab/727-ponder.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-728-pragmatic",
+    "sno": 728,
+    "word": "Pragmatic",
+    "phonetic": "/ prag-MAT-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "व्यावहारिक / यथार्थवादी",
+    "englishMeaning": "Dealing with things sensibly and realistically",
+    "trick": "'Practical'+'Magic' — सिर्फ Magic नहीं, Practical तरीके से हल निकालना।",
+    "synonyms": [
+      "Practical",
+      "Realistic",
+      "Sensible"
+    ],
+    "antonyms": [
+      "Impractical",
+      "Unrealistic"
+    ],
+    "example": "A pragmatic banker focuses on repayment capacity, not just collateral.",
+    "imageUrl": "/picture-vocab/728-pragmatic.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-729-preamble",
+    "sno": 729,
+    "word": "Preamble",
+    "phonetic": "/ PREE-am-buhl /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "प्रस्तावना / भूमिका",
+    "englishMeaning": "An introductory statement or preliminary part",
+    "trick": "'Pre' (पहले) — संविधान की Preamble सबसे पहले आती है यानी प्रस्तावना (GA में भी काम आएगा!)।",
+    "synonyms": [
+      "Introduction",
+      "Preface",
+      "Prelude"
+    ],
+    "antonyms": [
+      "Conclusion",
+      "Ending",
+      "Epilogue"
+    ],
+    "example": "The preamble of the banking regulation act explains its objectives.",
+    "imageUrl": "/picture-vocab/729-preamble.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-730-precarious",
+    "sno": 730,
+    "word": "Precarious",
+    "phonetic": "/ pri-KAIR-ee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अनिश्चित / खतरनाक",
+    "englishMeaning": "Not securely held; dangerously unstable",
+    "trick": "'Pre'+'Care' — जिस रास्ते पर Pre (पहले से) Care (सावधानी) रखनी पड़े।",
+    "synonyms": [
+      "Unstable",
+      "Risky",
+      "Insecure"
+    ],
+    "antonyms": [
+      "Stable",
+      "Safe",
+      "Secure"
+    ],
+    "example": "Heavy borrowing put the company in a precarious financial position.",
+    "imageUrl": "/picture-vocab/730-precarious.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-731-precedent",
+    "sno": 731,
+    "word": "Precedent",
+    "phonetic": "/ PRES-i-duhnt /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "पूर्व उदाहरण / मिसाल",
+    "englishMeaning": "An earlier event serving as an example for future cases",
+    "trick": "'President' — President का फैसला हमेशा भविष्य के मुकदमों के लिए पूर्व उदाहरण बनता है।",
+    "synonyms": [
+      "Example",
+      "Model",
+      "Prior case"
+    ],
+    "antonyms": [
+      "Exception",
+      "Novelty",
+      "New case"
+    ],
+    "example": "The court ruling set a legal precedent for similar banking fraud cases.",
+    "imageUrl": "/picture-vocab/731-precedent.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-732-precipitate",
+    "sno": 732,
+    "word": "Precipitate",
+    "phonetic": "/ pri-SIP-i-tayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "जल्दबाज़ी में करना / अचानक तेज़ी से घटाना",
+    "englishMeaning": "To cause to happen suddenly or prematurely",
+    "trick": "'Pre'+'Sip'+'Tate' — चाय Sip करते ही बिना सोचे-समझे जल्दी से कोई काम हड़बड़ी में कर देना।",
+    "synonyms": [
+      "Hasten",
+      "Trigger",
+      "Accelerate"
+    ],
+    "antonyms": [
+      "Delay",
+      "Postpone",
+      "Prevent"
+    ],
+    "example": "The sudden rumor could precipitate a panic withdrawal of deposits.",
+    "imageUrl": "/picture-vocab/732-precipitate.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-733-preclude",
+    "sno": 733,
+    "word": "Preclude",
+    "phonetic": "/ pri-KLOOD /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "रोकना / असंभव बनाना",
+    "englishMeaning": "To prevent from happening",
+    "trick": "'Pre'+'Include' — Include (शामिल) होने से Pre (पहले) ही रोक देना।",
+    "synonyms": [
+      "Prevent",
+      "Hinder",
+      "Prohibit"
+    ],
+    "antonyms": [
+      "Allow",
+      "Permit",
+      "Enable"
+    ],
+    "example": "Strict audit rules preclude any possibility of hidden corruption.",
+    "imageUrl": "/picture-vocab/733-preclude.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-734-precocious",
+    "sno": 734,
+    "word": "Precocious",
+    "phonetic": "/ pri-KOH-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "समय से पहले विकसित (बौद्धिक रूप से)",
+    "englishMeaning": "Mature or developed earlier than usual",
+    "trick": "'Pre'+'Conscious' — जो बच्चा उम्र से पहले ही बड़ों जैसी समझदारी दिखाए।",
+    "synonyms": [
+      "Advanced",
+      "Mature",
+      "Gifted"
+    ],
+    "antonyms": [
+      "Slow",
+      "Backward",
+      "Immature"
+    ],
+    "example": "The precocious ten-year-old boy already understands how the stock market works.",
+    "imageUrl": "/picture-vocab/734-precocious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-735-predicament",
+    "sno": 735,
+    "word": "Predicament",
+    "phonetic": "/ pri-DIK-uh-muhnt /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "कठिन स्थिति / संकट / दुविधा",
+    "englishMeaning": "A difficult or unpleasant situation",
+    "trick": "'Pre'+'Dikkat'+'Ment' — चारों तरफ दिक्कत ही दिक्कत यानी कठिन स्थिति।",
+    "synonyms": [
+      "Dilemma",
+      "Difficulty",
+      "Quandary"
+    ],
+    "antonyms": [
+      "Ease",
+      "Comfort",
+      "Solution"
+    ],
+    "example": "Losing his wallet put him in a difficult financial predicament.",
+    "imageUrl": "/picture-vocab/735-predicament.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-736-predilection",
+    "sno": 736,
+    "word": "Predilection",
+    "phonetic": "/ pred-l-EK-shuhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "झुकाव / विशेष पसंद",
+    "englishMeaning": "A preference or special liking for something",
+    "trick": "'Pre'+'Dil'+'Election' — आपका दिल पहले से ही जिस चीज़ को चुन ले यानी विशेष झुकाव।",
+    "synonyms": [
+      "Preference",
+      "Liking",
+      "Fondness"
+    ],
+    "antonyms": [
+      "Aversion",
+      "Dislike",
+      "Indifference"
+    ],
+    "example": "Conservative investors have a strong predilection for gold and fixed deposits.",
+    "imageUrl": "/picture-vocab/736-predilection.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-737-preeminent",
+    "sno": 737,
+    "word": "Preeminent",
+    "phonetic": "/ pree-EM-uh-nuhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "प्रमुख / सर्वश्रेष्ठ",
+    "englishMeaning": "Outstanding; above all others",
+    "trick": "'Pre'+'Main' — जो सबसे Pre (आगे) और सबसे Main हो यानी सर्वश्रेष्ठ।",
+    "synonyms": [
+      "Supreme",
+      "Dominant",
+      "Outstanding"
+    ],
+    "antonyms": [
+      "Inferior",
+      "Minor",
+      "Subordinate"
+    ],
+    "example": "SBI holds a preeminent position in the Indian banking industry.",
+    "imageUrl": "/picture-vocab/737-preeminent.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-738-prerogative",
+    "sno": 738,
+    "word": "Prerogative",
+    "phonetic": "/ pri-ROG-uh-tiv /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "विशेषाधिकार / पहले से मिला अधिकार",
+    "englishMeaning": "A right or privilege exclusive to a particular individual or class",
+    "trick": "'Pre' (पहले से) + 'Right' — जो अधिकार जन्म या पद से पहले से ही मिला हो।",
+    "synonyms": [
+      "Right",
+      "Privilege",
+      "Entitlement"
+    ],
+    "antonyms": [
+      "Duty",
+      "Obligation",
+      "Restriction"
+    ],
+    "example": "It is the manager's prerogative to approve or reject the leave request.",
+    "imageUrl": "/picture-vocab/738-prerogative.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-739-prescient",
+    "sno": 739,
+    "word": "Prescient",
+    "phonetic": "/ PRESH-uhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "भविष्य जानने वाला / दूरदर्शी",
+    "englishMeaning": "Having foreknowledge of events",
+    "trick": "'Pre'+'Science' — जिसे Pre (पहले) ही Science की तरह भविष्य का पता चल जाए।",
+    "synonyms": [
+      "Foreseeing",
+      "Prophetic",
+      "Visionary"
+    ],
+    "antonyms": [
+      "Unaware",
+      "Myopic",
+      "Ignorant"
+    ],
+    "example": "A prescient analyst predicted the banking crisis months before it occurred.",
+    "imageUrl": "/picture-vocab/739-prescient.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-740-prevaricate",
+    "sno": 740,
+    "word": "Prevaricate",
+    "phonetic": "/ pri-VAR-i-kayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "टालना / सच छुपाना / गोलमोल बोलना",
+    "englishMeaning": "To speak evasively or avoid telling the truth",
+    "trick": "'Pre'+'Variable' — जो बात हर बार Variable (बदलती) रहे वो टालना और सच छुपाना है।",
+    "synonyms": [
+      "Evade",
+      "Equivocate",
+      "Dodge"
+    ],
+    "antonyms": [
+      "Confess",
+      "Admit",
+      "Tell truth"
+    ],
+    "example": "The witness tried to prevaricate when asked about the money trail.",
+    "imageUrl": "/picture-vocab/740-prevaricate.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-741-probity",
+    "sno": 741,
+    "word": "Probity",
+    "phonetic": "/ PROH-bi-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "ईमानदारी / सत्यनिष्ठा",
+    "englishMeaning": "Complete honesty and integrity",
+    "trick": "'Prove'+'Biti' — जिसने हर कसौटी पर अपनी ईमानदारी Prove कर दी हो।",
+    "synonyms": [
+      "Integrity",
+      "Honesty",
+      "Rectitude"
+    ],
+    "antonyms": [
+      "Dishonesty",
+      "Corruption",
+      "Fraud"
+    ],
+    "example": "Financial probity is the most important quality for a bank officer.",
+    "imageUrl": "/picture-vocab/741-probity.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-742-proclivity",
+    "sno": 742,
+    "word": "Proclivity",
+    "phonetic": "/ proh-KLIV-i-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "झुकाव / प्रवृत्ति",
+    "englishMeaning": "A natural tendency to do something",
+    "trick": "'Pro'+'Click' — Reels पर बार-बार Click करने की आदत यानी झुकाव / प्रवृत्ति।",
+    "synonyms": [
+      "Tendency",
+      "Inclination",
+      "Predisposition"
+    ],
+    "antonyms": [
+      "Aversion",
+      "Disinterest",
+      "Disinclination"
+    ],
+    "example": "Successful traders have a natural proclivity for risk management.",
+    "imageUrl": "/picture-vocab/742-proclivity.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-743-procrastinate",
+    "sno": 743,
+    "word": "Procrastinate",
+    "phonetic": "/ proh-KRAS-tuh-nayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "टालना / आगे बढ़ाना",
+    "englishMeaning": "To delay or postpone action",
+    "trick": "'Pro'+'Crash' — हर काम कल पर टाला तो Exam से पहले तैयारी Crash हो गई यानी टालना।",
+    "synonyms": [
+      "Delay",
+      "Postpone",
+      "Dawdle"
+    ],
+    "antonyms": [
+      "Act",
+      "Begin",
+      "Advance"
+    ],
+    "example": "Students who procrastinate often fail to clear banking exams on time.",
+    "imageUrl": "/picture-vocab/743-procrastinate.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-744-prodigal",
+    "sno": 744,
+    "word": "Prodigal",
+    "phonetic": "/ PROD-i-guhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "फिज़ूलखर्च / अपव्ययी",
+    "englishMeaning": "Wastefully extravagant with money",
+    "trick": "'Product'+'Gal' — फालतू Products खरीद कर पैसा पानी की तरह बहाने वाला फिज़ूलखर्च।",
+    "synonyms": [
+      "Extravagant",
+      "Wasteful",
+      "Spendthrift"
+    ],
+    "antonyms": [
+      "Frugal",
+      "Thrifty",
+      "Economical"
+    ],
+    "example": "His prodigal spending habits quickly emptied his bank account.",
+    "imageUrl": "/picture-vocab/744-prodigal.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-745-profligate",
+    "sno": 745,
+    "word": "Profligate",
+    "phonetic": "/ PROF-li-git /",
+    "partOfSpeech": "Adjective/Noun",
+    "hindiMeaning": "फिज़ूलखर्च / अपव्ययी",
+    "englishMeaning": "Recklessly extravagant with money",
+    "trick": "'Profit'+'Gate' — Profit की Gate खोलकर पैसे पानी की तरह फिज़ूलखर्ची में उड़ा दिए।",
+    "synonyms": [
+      "Extravagant",
+      "Spendthrift",
+      "Wasteful"
+    ],
+    "antonyms": [
+      "Frugal",
+      "Thrifty",
+      "Economical"
+    ],
+    "example": "His profligate lifestyle soon drained his family's generational wealth.",
+    "imageUrl": "/picture-vocab/745-profligate.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-746-profound",
+    "sno": 746,
+    "word": "Profound",
+    "phonetic": "/ pruh-FOUND /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "गहरा / गंभीर / अगाध",
+    "englishMeaning": "Very deep or intense; showing great insight",
+    "trick": "'Pro'+'Found' — Professor ने रिसर्च करके बहुत गहरा और गंभीर ज्ञान खोज निकाला।",
+    "synonyms": [
+      "Deep",
+      "Intense",
+      "Substantial"
+    ],
+    "antonyms": [
+      "Superficial",
+      "Shallow",
+      "Trivial"
+    ],
+    "example": "The digital revolution had a profound impact on traditional banking.",
+    "imageUrl": "/picture-vocab/746-profound.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-747-proliferate",
+    "sno": 747,
+    "word": "Proliferate",
+    "phonetic": "/ pruh-LIF-uh-rayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "तेज़ी से फैलना / बहुसंख्या में बढ़ना",
+    "englishMeaning": "To increase rapidly in number",
+    "trick": "'Pro'+'Life'+'Rate' — जीवन की दर इतनी तेज़ी से बढ़ना कि हर तरफ फैल जाए।",
+    "synonyms": [
+      "Multiply",
+      "Escalate",
+      "Mushroom"
+    ],
+    "antonyms": [
+      "Decrease",
+      "Decline",
+      "Diminish"
+    ],
+    "example": "UPI-enabled online apps continue to proliferate across small towns.",
+    "imageUrl": "/picture-vocab/747-proliferate.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-748-prolific",
+    "sno": 748,
+    "word": "Prolific",
+    "phonetic": "/ pruh-LIF-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बहुत उत्पादक / बहुफलदायक",
+    "englishMeaning": "Producing a great deal of something",
+    "trick": "'Pro'+'Leaf' — जिस पेड़ पर ढेरों Leaf (पत्ते) और फल आएं यानी बहुत उत्पादक।",
+    "synonyms": [
+      "Productive",
+      "Fertile",
+      "Fruitful"
+    ],
+    "antonyms": [
+      "Unproductive",
+      "Barren",
+      "Sterile"
+    ],
+    "example": "He is a prolific writer who has published twenty books on finance.",
+    "imageUrl": "/picture-vocab/748-prolific.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-749-propensity",
+    "sno": 749,
+    "word": "Propensity",
+    "phonetic": "/ pruh-PEN-si-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "प्रवृत्ति / स्वाभाविक झुकाव",
+    "englishMeaning": "A natural inclination or tendency",
+    "trick": "'Pro'+'Pension' — बैंक की नौकरी चाहने वालों का स्वाभाविक झुकाव Pension की तरफ होता है।",
+    "synonyms": [
+      "Tendency",
+      "Inclination",
+      "Leaning"
+    ],
+    "antonyms": [
+      "Aversion",
+      "Disinclination",
+      "Avoidance"
+    ],
+    "example": "Indian households have a high propensity to save money in gold.",
+    "imageUrl": "/picture-vocab/749-propensity.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-750-proponent",
+    "sno": 750,
+    "word": "Proponent",
+    "phonetic": "/ pruh-POH-nuhnt /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "समर्थक / पैरवी करने वाला",
+    "englishMeaning": "A person who advocates for something",
+    "trick": "'Pro'+'Component' — जो किसी Component (विचार) के Pro (समर्थन में) हो।",
+    "synonyms": [
+      "Supporter",
+      "Advocate",
+      "Champion"
+    ],
+    "antonyms": [
+      "Opponent",
+      "Critic",
+      "Adversary"
+    ],
+    "example": "He is a strong proponent of digital currency in India.",
+    "imageUrl": "/picture-vocab/750-proponent.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-751-propriety",
+    "sno": 751,
+    "word": "Propriety",
+    "phonetic": "/ pruh-PRAHY-i-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "मर्यादा / उचितता / शिष्टाचार",
+    "englishMeaning": "Conformity to proper behavior and morals",
+    "trick": "'Proper'+'Priority' — जो हर काम में Proper तरीका और Priority अपनाए वो उचित आचरण करता है।",
+    "synonyms": [
+      "Decorum",
+      "Correctness",
+      "Decency"
+    ],
+    "antonyms": [
+      "Impropriety",
+      "Rudeness",
+      "Indecency"
+    ],
+    "example": "Officials must maintain complete propriety in all financial dealings.",
+    "imageUrl": "/picture-vocab/751-propriety.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-752-proscribe",
+    "sno": 752,
+    "word": "Proscribe",
+    "phonetic": "/ proh-SKRAHYB /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "प्रतिबंधित करना / मना करना",
+    "englishMeaning": "To officially forbid something",
+    "trick": "Doctor 'Prescribe' करता है = ये लो; सरकार 'Proscribe' करती है = ये मत लो (Ban)!",
+    "synonyms": [
+      "Forbid",
+      "Ban",
+      "Prohibit"
+    ],
+    "antonyms": [
+      "Permit",
+      "Allow",
+      "Authorize"
+    ],
+    "example": "The government proscribed the use of certain chemicals in food processing.",
+    "imageUrl": "/picture-vocab/752-proscribe.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-753-protean",
+    "sno": 753,
+    "word": "Protean",
+    "phonetic": "/ PROH-tee-uhn /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बहुरूपी / तेज़ी से बदलने वाला",
+    "englishMeaning": "Readily taking on different forms or roles",
+    "trick": "'Pro'+'Teen' — Teenager रोज़ नया रूप बदलता है।",
+    "synonyms": [
+      "Versatile",
+      "Adaptable",
+      "Shifting"
+    ],
+    "antonyms": [
+      "Fixed",
+      "Rigid",
+      "Invariable"
+    ],
+    "example": "The protean nature of digital banking demands adaptable skills.",
+    "imageUrl": "/picture-vocab/753-protean.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-754-prowess",
+    "sno": 754,
+    "word": "Prowess",
+    "phonetic": "/ PROU-is /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "कुशलता / वीरता / महारत",
+    "englishMeaning": "Great skill or expertise in a particular activity",
+    "trick": "'Pro'+'Wise' — जो Pro की तरह Wise होकर काम करे उसमें कुशलता है।",
+    "synonyms": [
+      "Skill",
+      "Expertise",
+      "Mastery"
+    ],
+    "antonyms": [
+      "Ineptitude",
+      "Incompetence",
+      "Weakness"
+    ],
+    "example": "The new CEO was hired for his prowess in digital banking.",
+    "imageUrl": "/picture-vocab/754-prowess.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-755-proximity",
+    "sno": 755,
+    "word": "Proximity",
+    "phonetic": "/ prok-SIM-i-tee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "निकटता / करीबी",
+    "englishMeaning": "Nearness in space or time",
+    "trick": "'Proxy' — Proxy लगाने वाला दोस्त हमेशा पास बैठता है।",
+    "synonyms": [
+      "Nearness",
+      "Closeness",
+      "Adjacency"
+    ],
+    "antonyms": [
+      "Distance",
+      "Remoteness",
+      "Separation"
+    ],
+    "example": "The proximity of the new bank branch to the market boosted daily transactions.",
+    "imageUrl": "/picture-vocab/755-proximity.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-756-prudent",
+    "sno": 756,
+    "word": "Prudent",
+    "phonetic": "/ PROO-dnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "समझदार",
+    "englishMeaning": "Wise and careful in making decisions",
+    "trick": "'Prudent' ≈ 'Student' — समझदार Student हर कदम सोच-समझकर उठाता है।",
+    "synonyms": [
+      "Wise",
+      "Cautious",
+      "Judicious"
+    ],
+    "antonyms": [
+      "Reckless",
+      "Foolish",
+      "Imprudent"
+    ],
+    "example": "It is prudent to invest a portion of your income in fixed deposits.",
+    "imageUrl": "/picture-vocab/756-prudent.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-757-psephology",
+    "sno": 757,
+    "word": "Psephology",
+    "phonetic": "/ see-FOL-uh-jee /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "चुनाव-विज्ञान",
+    "englishMeaning": "The study of elections and voting",
+    "trick": "'See'+'Poll'+'Logy' (P silent) — Poll (चुनाव) को See करके Study करना यानी चुनाव-विज्ञान।",
+    "synonyms": [
+      "Election study",
+      "Political"
+    ],
+    "antonyms": [
+      "Apathy",
+      "Ignorance"
+    ],
+    "example": "Psephology helps banks predict economic policies based on election results.",
+    "imageUrl": "/picture-vocab/757-psephology.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-758-puerile",
+    "sno": 758,
+    "word": "Puerile",
+    "phonetic": "/ PYOO-er-il /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बचकाना / बच्चों जैसा",
+    "englishMeaning": "Childishly silly and immature",
+    "trick": "'Pure'+'Child' — बच्चों की Pure (मासूम) और कभी-कभी मूर्खतापूर्ण बातें।",
+    "synonyms": [
+      "Childish",
+      "Immature",
+      "Juvenile"
+    ],
+    "antonyms": [
+      "Mature",
+      "Adult",
+      "Sophisticated"
+    ],
+    "example": "His puerile arguments failed to convince the bank board.",
+    "imageUrl": "/picture-vocab/758-puerile.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-759-pugnacious",
+    "sno": 759,
+    "word": "Pugnacious",
+    "phonetic": "/ puhg-NAY-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "लड़ाकू / झगड़ालू",
+    "englishMeaning": "Eager to fight or argue",
+    "trick": "'Pug'+'Nacious' — Pug (कुत्ता) की तरह लड़ने को तैयार।",
+    "synonyms": [
+      "Combative",
+      "Bellicose",
+      "Aggressive"
+    ],
+    "antonyms": [
+      "Peaceful",
+      "Pacifist",
+      "Friendly"
+    ],
+    "example": "His pugnacious attitude often landed him in trouble with management.",
+    "imageUrl": "/picture-vocab/759-pugnacious.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-760-puissant",
+    "sno": 760,
+    "word": "Puissant",
+    "phonetic": "/ PYOO-uh-suhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शक्तिशाली / प्रबल",
+    "englishMeaning": "Having great power or influence",
+    "trick": "'Power'+'Sant' — Power से भरा संत यानी शक्तिशाली।",
+    "synonyms": [
+      "Powerful",
+      "Mighty",
+      "Strong"
+    ],
+    "antonyms": [
+      "Weak",
+      "Feeble",
+      "Powerless"
+    ],
+    "example": "The puissant central bank can move markets with a single statement.",
+    "imageUrl": "/picture-vocab/760-puissant.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-761-punctilious",
+    "sno": 761,
+    "word": "Punctilious",
+    "phonetic": "/ puhngk-TIL-ee-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "नियम-निष्ठ / बारीकी से नियम मानने वाला",
+    "englishMeaning": "Showing great attention to detail and correct behavior",
+    "trick": "'Punctual'+'ious' — Punctual की तरह हर नियम का पालन।",
+    "synonyms": [
+      "Meticulous",
+      "Scrupulous",
+      "Precise"
+    ],
+    "antonyms": [
+      "Careless",
+      "Negligent",
+      "Sloppy"
+    ],
+    "example": "The punctilious auditor flagged every minor discrepancy in the report.",
+    "imageUrl": "/picture-vocab/761-punctilious.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-762-pungent",
+    "sno": 762,
+    "word": "Pungent",
+    "phonetic": "/ PUHN-juhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "तीखा / कटु (गंध या टिप्पणी)",
+    "englishMeaning": "Having a sharply strong taste, smell, or comment",
+    "trick": "'Punch'+'Gent' — जिसका Punch (वार) बहुत तीखा हो वो कटु है।",
+    "synonyms": [
+      "Sharp",
+      "Acrid",
+      "Caustic"
+    ],
+    "antonyms": [
+      "Mild",
+      "Bland",
+      "Sweet"
+    ],
+    "example": "The editorial was full of pungent criticism of the new tax policy.",
+    "imageUrl": "/picture-vocab/762-pungent.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-763-pusillanimous",
+    "sno": 763,
+    "word": "Pusillanimous",
+    "phonetic": "/ pyoo-suh-LAN-uh-muhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "कायर / डरपोक",
+    "englishMeaning": "Cowardly; lacking courage",
+    "trick": "'Push'+'Lena'+'Mat' — \"मुझे आगे Push मत करना, मुझे डर लगता है\" यानी कायर।",
+    "synonyms": [
+      "Cowardly",
+      "Timid",
+      "Fearful"
+    ],
+    "antonyms": [
+      "Brave",
+      "Courageous",
+      "Bold"
+    ],
+    "example": "The pusillanimous manager refused to take a stand against corruption.",
+    "imageUrl": "/picture-vocab/763-pusillanimous.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-764-quagmire",
+    "sno": 764,
+    "word": "Quagmire",
+    "phonetic": "/ KWAG-mahyuhr /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "दलदल / कठिन उलझी स्थिति",
+    "englishMeaning": "A difficult, complex, or dangerous situation",
+    "trick": "'Quack'+'Mire' — बत्तख कीचड़ के दलदल में फँस गई यानी ऐसी कठिन स्थिति जिससे निकलना मुश्किल।",
+    "synonyms": [
+      "Mire",
+      "Predicament",
+      "Mess"
+    ],
+    "antonyms": [
+      "Solution",
+      "Clarity",
+      "Resolution"
+    ],
+    "example": "Taking multiple credit cards can trap you in a financial quagmire.",
+    "imageUrl": "/picture-vocab/764-quagmire.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-765-quaint",
+    "sno": 765,
+    "word": "Quaint",
+    "phonetic": "/ KWAYNT /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अनोखा / पुराने ज़माने का",
+    "englishMeaning": "Attractively unusual or old-fashioned",
+    "trick": "'Q'+'Ancient' — पुराना (Ancient) पर प्यारा, अनोखा।",
+    "synonyms": [
+      "Charming",
+      "Old-fashioned",
+      "Picturesque"
+    ],
+    "antonyms": [
+      "Modern",
+      "Contemporary",
+      "Ordinary"
+    ],
+    "example": "The quaint village bank still used handwritten ledgers.",
+    "imageUrl": "/picture-vocab/765-quaint.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-766-quandary",
+    "sno": 766,
+    "word": "Quandary",
+    "phonetic": "/ KWON-duh-ree /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "दुविधा / असमंजस",
+    "englishMeaning": "A state of uncertainty or confusion",
+    "trick": "'Kaun'+'Dairy' — कौन सी Dairy खरीदूँ इसी दुविधा में पड़ गया।",
+    "synonyms": [
+      "Dilemma",
+      "Predicament",
+      "Puzzle"
+    ],
+    "antonyms": [
+      "Certainty",
+      "Clarity",
+      "Resolution"
+    ],
+    "example": "The board was in a quandary over whether to merge with the rival bank.",
+    "imageUrl": "/picture-vocab/766-quandary.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-767-quarantine",
+    "sno": 767,
+    "word": "Quarantine",
+    "phonetic": "/ KWAWR-uhn-teen /",
+    "partOfSpeech": "Noun/Verb",
+    "hindiMeaning": "संगरोध / अलगाव (बीमारी से बचने के लिए)",
+    "englishMeaning": "A state of isolation to prevent the spread of disease",
+    "trick": "'Quarter' + 'Ensure' — एक Quarter (कमरे) में Ensure (पक्का) करके किसी को अलग रखना।",
+    "synonyms": [
+      "Isolation",
+      "Segregation",
+      "Separation"
+    ],
+    "antonyms": [
+      "Integration",
+      "Freedom",
+      "Interaction"
+    ],
+    "example": "The travelers were put in quarantine for two weeks after arriving.",
+    "imageUrl": "/picture-vocab/767-quarantine.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-768-quash",
+    "sno": 768,
+    "word": "Quash",
+    "phonetic": "/ KWOSH /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "रद्द करना / निरस्त करना / कुचल देना",
+    "englishMeaning": "To reject or void, especially a legal decision",
+    "trick": "'Squash' — किसी चीज़ को पैर के नीचे दबाकर कुचल देना या कोर्ट द्वारा आदेश रद्द कर देना।",
+    "synonyms": [
+      "Reject",
+      "Annul",
+      "Overturn"
+    ],
+    "antonyms": [
+      "Uphold",
+      "Approve",
+      "Validate"
+    ],
+    "example": "The High Court decided to quash the fraudulent charges against the employee.",
+    "imageUrl": "/picture-vocab/768-quash.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-769-quell",
+    "sno": 769,
+    "word": "Quell",
+    "phonetic": "/ KWEL /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "दबाना / शांत करना",
+    "englishMeaning": "To put an end to something, usually by force",
+    "trick": "'Cool' — पुलिस ने दंगे को दबाकर Cool कर दिया।",
+    "synonyms": [
+      "Suppress",
+      "Subdue",
+      "Crush"
+    ],
+    "antonyms": [
+      "Provoke",
+      "Stir",
+      "Incite"
+    ],
+    "example": "The bank issued a statement to quell rumours of insolvency.",
+    "imageUrl": "/picture-vocab/769-quell.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-770-querulous",
+    "sno": 770,
+    "word": "Querulous",
+    "phonetic": "/ KWER-uh-luhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शिकायती / चिड़चिड़ा",
+    "englishMeaning": "Complaining in a whining manner",
+    "trick": "'Query' — जो आदमी हर बात पर सौ Query निकाले और रोना रोए।",
+    "synonyms": [
+      "Complaining",
+      "Peevish",
+      "Petulant"
+    ],
+    "antonyms": [
+      "Content",
+      "Satisfied",
+      "Cheerful"
+    ],
+    "example": "The customer care executive patiently handled the querulous caller.",
+    "imageUrl": "/picture-vocab/770-querulous.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-771-quiescent",
+    "sno": 771,
+    "word": "Quiescent",
+    "phonetic": "/ kwee-ES-uhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शांत / निष्क्रिय / निश्चल",
+    "englishMeaning": "Inactive or dormant; temporarily at rest",
+    "trick": "'Quiet'+'Saint' — शांत Saint की तरह जो बिल्कुल स्थिर और निश्चल बैठा हो।",
+    "synonyms": [
+      "Dormant",
+      "Latent",
+      "Inactive"
+    ],
+    "antonyms": [
+      "Active",
+      "Awake",
+      "Dynamic"
+    ],
+    "example": "The real estate market remained quiescent during the monsoon season.",
+    "imageUrl": "/picture-vocab/771-quiescent.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-772-quintessential",
+    "sno": 772,
+    "word": "Quintessential",
+    "phonetic": "/ kwin-tuh-SEN-shuhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "सर्वोत्कृष्ट उदाहरण",
+    "englishMeaning": "The most perfect example of a quality",
+    "trick": "'Quint'+'Essential' — Most Essential यानी सबसे Perfect उदाहरण; जैसे Maggi = Quintessential hostel food!",
+    "synonyms": [
+      "Typical",
+      "Ideal",
+      "Perfect"
+    ],
+    "antonyms": [
+      "Atypical",
+      "Abnormal",
+      "Unusual"
+    ],
+    "example": "The Taj Mahal is the quintessential symbol of Indian architecture.",
+    "imageUrl": "/picture-vocab/772-quintessential.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-773-quisling",
+    "sno": 773,
+    "word": "Quisling",
+    "phonetic": "/ KWIZ-ling /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "गद्दार / देशद्रोही",
+    "englishMeaning": "A traitor who collaborates with the enemy",
+    "trick": "'Quisling' ≈ 'किसलिए?' — \"किसलिए अपना देश बेचा?\" गद्दार से यही पूछा जाता है।",
+    "synonyms": [
+      "Traitor",
+      "Betrayer",
+      "Collaborator"
+    ],
+    "antonyms": [
+      "Patriot",
+      "Loyalist",
+      "Hero"
+    ],
+    "example": "The quisling leaked the bank's strategic plans to a competitor.",
+    "imageUrl": "/picture-vocab/773-quisling.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-774-quiver",
+    "sno": 774,
+    "word": "Quiver",
+    "phonetic": "/ KWIV-er /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "कांपना / थरथराना",
+    "englishMeaning": "To tremble or shake with a slight rapid motion",
+    "trick": "'Quick' + 'Waver' — डर या ठंड से Quick Waver (तेज़ी से कांपना)।",
+    "synonyms": [
+      "Tremble",
+      "Shake",
+      "Shudder"
+    ],
+    "antonyms": [
+      "Steady",
+      "Still",
+      "Calm"
+    ],
+    "example": "Her voice quivered with emotion as she gave the farewell speech.",
+    "imageUrl": "/picture-vocab/774-quiver.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-775-quixotic",
+    "sno": 775,
+    "word": "Quixotic",
+    "phonetic": "/ kwik-SOT-ik /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अव्यावहारिक / ख्याली",
+    "englishMeaning": "Impractical and idealistic in an unrealistic way",
+    "trick": "'Quick'+'Exotic' — एक Quick दिन में सारे Exotic (विदेशी) देश घूमने का प्लान यानी ख्याली।",
+    "synonyms": [
+      "Idealistic",
+      "Impractical",
+      "Utopian"
+    ],
+    "antonyms": [
+      "Realistic",
+      "Practical",
+      "Pragmatic"
+    ],
+    "example": "Doubling your money in two days is a quixotic dream.",
+    "imageUrl": "/picture-vocab/775-quixotic.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-776-quizzical",
+    "sno": 776,
+    "word": "Quizzical",
+    "phonetic": "/ KWIZ-i-kuhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "हैरान / पूछताछ भरा",
+    "englishMeaning": "Showing mild confusion or amusement",
+    "trick": "'Quiz' — Quiz के सवाल जैसा हैरान करने वाला भाव।",
+    "synonyms": [
+      "Puzzled",
+      "Inquiring",
+      "Curious"
+    ],
+    "antonyms": [
+      "Certain",
+      "Clear",
+      "Understanding"
+    ],
+    "example": "She gave a quizzical look when told about the strange new policy.",
+    "imageUrl": "/picture-vocab/776-quizzical.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-777-quotidian",
+    "sno": 777,
+    "word": "Quotidian",
+    "phonetic": "/ kwoh-TID-ee-uhn /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "रोज़मर्रा का / साधारण",
+    "englishMeaning": "Occurring every day; ordinary",
+    "trick": "'Quote'+'Daily' — Daily Quote होने वाली रोज़मर्रा की बात।",
+    "synonyms": [
+      "Daily",
+      "Everyday",
+      "Ordinary"
+    ],
+    "antonyms": [
+      "Rare",
+      "Exceptional",
+      "Extraordinary"
+    ],
+    "example": "The quotidian tasks of a bank clerk can become monotonous.",
+    "imageUrl": "/picture-vocab/777-quotidian.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-778-rambunctious",
+    "sno": 778,
+    "word": "Rambunctious",
+    "phonetic": "/ ram-BUHNGK-shuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "शरारती / उधमी / उच्छृंखल",
+    "englishMeaning": "Uncontrollably exuberant; boisterous",
+    "trick": "'Ram'+'Bunk' — Ram ने Class Bunk की और पूरे Hostel में उधम मचाया यानी शरारती।",
+    "synonyms": [
+      "Boisterous",
+      "Rowdy",
+      "Unruly"
+    ],
+    "antonyms": [
+      "Calm",
+      "Quiet",
+      "Orderly"
+    ],
+    "example": "The rambunctious interns made the workplace lively every morning.",
+    "imageUrl": "/picture-vocab/778-rambunctious.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-779-rancor",
+    "sno": 779,
+    "word": "Rancor",
+    "phonetic": "/ RANG-ker /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "द्वेष / कड़वाहट / गहरी नफरत",
+    "englishMeaning": "Long-lasting bitterness or hatred",
+    "trick": "'Rank' — जब दोस्त की Rank आपसे अच्छी आ जाए तो मन में द्वेष पैदा होता है।",
+    "synonyms": [
+      "Bitterness",
+      "Resentment",
+      "Hatred"
+    ],
+    "antonyms": [
+      "Goodwill",
+      "Forgiveness",
+      "Kindness"
+    ],
+    "example": "Despite losing the election, he spoke without any rancor toward his opponent.",
+    "imageUrl": "/picture-vocab/779-rancor.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-780-rancorous",
+    "sno": 780,
+    "word": "Rancorous",
+    "phonetic": "/ RANG-ker-uhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "द्वेषपूर्ण / कटुतापूर्ण",
+    "englishMeaning": "Characterized by bitterness and hatred",
+    "trick": "'Rank'+'Rous' — Rank (ऊंचा) बढ़ने पर Rancour (द्वेष) भी बढ़ता है।",
+    "synonyms": [
+      "Bitter",
+      "Spiteful",
+      "Resentful"
+    ],
+    "antonyms": [
+      "Friendly",
+      "Cordial",
+      "Warm"
+    ],
+    "example": "Their rancorous divorce battle dragged on for years.",
+    "imageUrl": "/picture-vocab/780-rancorous.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-781-rapport",
+    "sno": 781,
+    "word": "Rapport",
+    "phonetic": "/ ra-POR /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "तालमेल / अच्छा संबंध",
+    "englishMeaning": "A close and harmonious relationship",
+    "trick": "'Rapport' ≈ 'Report' — Boss से अच्छा तालमेल हो तो Report भी अच्छी आती है।",
+    "synonyms": [
+      "Harmony",
+      "Bond",
+      "Understanding"
+    ],
+    "antonyms": [
+      "Discord",
+      "Rift",
+      "Hostility"
+    ],
+    "example": "The manager built a strong rapport with the branch's rural customers.",
+    "imageUrl": "/picture-vocab/781-rapport.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-782-rapscallion",
+    "sno": 782,
+    "word": "Rapscallion",
+    "phonetic": "/ rap-SKAL-yuhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "धूर्त बदमाश / शरारती",
+    "englishMeaning": "A mischievous or dishonest person",
+    "trick": "'Rascal' — Rascal (शरारती) से भी बढ़कर धूर्त बदमाश।",
+    "synonyms": [
+      "Rogue",
+      "Rascal",
+      "Scoundrel"
+    ],
+    "antonyms": [
+      "Saint",
+      "Gentleman",
+      "Hero"
+    ],
+    "example": "The rapscallion was caught trying to hack the bank's ATM.",
+    "imageUrl": "/picture-vocab/782-rapscallion.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-783-ratify",
+    "sno": 783,
+    "word": "Ratify",
+    "phonetic": "/ RAT-uh-fahy /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "पुष्टि करना / औपचारिक मंज़ूरी देना",
+    "englishMeaning": "To formally approve or confirm",
+    "trick": "'Rate'+'Verify' — जब Rate तय हो जाए तो उसे सबकी मंज़ूरी से Verify और पक्का करना।",
+    "synonyms": [
+      "Approve",
+      "Confirm",
+      "Endorse"
+    ],
+    "antonyms": [
+      "Reject",
+      "Deny",
+      "Veto"
+    ],
+    "example": "The RBI needs parliament to ratify the new banking amendment.",
+    "imageUrl": "/picture-vocab/783-ratify.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-784-ratiocinate",
+    "sno": 784,
+    "word": "Ratiocinate",
+    "phonetic": "/ rash-ee-OS-uh-nayt /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "तर्क करना / विवेचन करना",
+    "englishMeaning": "To reason logically and methodically",
+    "trick": "'Ratio' — Quant के Ratio सवाल तर्क से हल करना।",
+    "synonyms": [
+      "Reason",
+      "Think",
+      "Deduce"
+    ],
+    "antonyms": [
+      "Guess",
+      "Assume",
+      "React"
+    ],
+    "example": "Great leaders ratiocinate before taking any major policy decision.",
+    "imageUrl": "/picture-vocab/784-ratiocinate.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-785-rationale",
+    "sno": 785,
+    "word": "Rationale",
+    "phonetic": "/ rash-uh-NAL /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "तर्क / मूल कारण / आधार",
+    "englishMeaning": "The fundamental reason or justification",
+    "trick": "'Ration'+'Analyze' — Ration (हिस्सा) बांटने के पहले सरकार का मुख्य तर्क और आधार क्या है?",
+    "synonyms": [
+      "Reason",
+      "Justification",
+      "Basis"
+    ],
+    "antonyms": [
+      "Illogicality",
+      "Irrationality",
+      "Absurdity"
+    ],
+    "example": "The finance minister explained the rationale behind the new tax slabs.",
+    "imageUrl": "/picture-vocab/785-rationale.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-786-raucous",
+    "sno": 786,
+    "word": "Raucous",
+    "phonetic": "/ RAW-kuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "कर्कश / शोर भरा",
+    "englishMeaning": "Making a harsh, loud noise",
+    "trick": "'Rock'+'ous' — Rock concert का कर्कश शोर।",
+    "synonyms": [
+      "Harsh",
+      "Loud",
+      "Strident"
+    ],
+    "antonyms": [
+      "Soft",
+      "Quiet",
+      "Melodious"
+    ],
+    "example": "The raucous laughter from the next room kept him awake all night.",
+    "imageUrl": "/picture-vocab/786-raucous.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-787-ravenous",
+    "sno": 787,
+    "word": "Ravenous",
+    "phonetic": "/ RAV-uh-nuhs /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "बहुत भूखा / लालची",
+    "englishMeaning": "Extremely hungry",
+    "trick": "'Raven'+'ous' — Raven (कौआ) की तरह हमेशा भूखा।",
+    "synonyms": [
+      "Starving",
+      "Famished",
+      "Voracious"
+    ],
+    "antonyms": [
+      "Satisfied",
+      "Full",
+      "Satiated"
+    ],
+    "example": "After the long trek, the group was ravenous and devoured the meal.",
+    "imageUrl": "/picture-vocab/787-ravenous.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-788-rebuff",
+    "sno": 788,
+    "word": "Rebuff",
+    "phonetic": "/ ri-BUHF /",
+    "partOfSpeech": "Noun/Verb",
+    "hindiMeaning": "अस्वीकार करना / झिड़की / साफ़ मना करना",
+    "englishMeaning": "An abrupt refusal of an offer or advance",
+    "trick": "'Re'+'Buff' — Buff (मज़बूत) दीवार की तरह Re (फिर से) किसी को पीछे धकेल कर मना करना।",
+    "synonyms": [
+      "Rejection",
+      "Snub",
+      "Refusal"
+    ],
+    "antonyms": [
+      "Acceptance",
+      "Approval",
+      "Welcome"
+    ],
+    "example": "The startup's application for a banking license was rebuffed by the regulator.",
+    "imageUrl": "/picture-vocab/788-rebuff.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-789-rebut",
+    "sno": 789,
+    "word": "Rebut",
+    "phonetic": "/ ri-BUHT /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "खंडन करना / जवाब देना",
+    "englishMeaning": "To refute or argue against",
+    "trick": "'Re'+'But' — 'But' बोलकर विरोध करना।",
+    "synonyms": [
+      "Refute",
+      "Contradict",
+      "Disprove"
+    ],
+    "antonyms": [
+      "Confirm",
+      "Support",
+      "Validate"
+    ],
+    "example": "The bank issued a statement to rebut the allegations of mis-selling.",
+    "imageUrl": "/picture-vocab/789-rebut.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-790-recalcitrant",
+    "sno": 790,
+    "word": "Recalcitrant",
+    "phonetic": "/ ri-KAL-si-truhnt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "हठीला / आज्ञा न मानने वाला",
+    "englishMeaning": "Stubbornly defiant of authority",
+    "trick": "'Re'+'Calcium' — Calcium वाली सख्त हड्डी की तरह अकड़ा, किसी के आगे न झुके यानी हठीला।",
+    "synonyms": [
+      "Defiant",
+      "Stubborn",
+      "Unruly"
+    ],
+    "antonyms": [
+      "Compliant",
+      "Obedient",
+      "Docile"
+    ],
+    "example": "The central bank imposed heavy penalties on recalcitrant banks.",
+    "imageUrl": "/picture-vocab/790-recalcitrant.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-791-recession",
+    "sno": 791,
+    "word": "Recession",
+    "phonetic": "/ ri-SESH-uhn /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "आर्थिक मंदी",
+    "englishMeaning": "A period of economic decline",
+    "trick": "'Recess' — स्कूल में खेलकूद की छुट्टी (Recess) की तरह मार्केट में आर्थिक मंदी छा जाना।",
+    "synonyms": [
+      "Downturn",
+      "Slump",
+      "Depression"
+    ],
+    "antonyms": [
+      "Boom",
+      "Growth",
+      "Expansion"
+    ],
+    "example": "Many tech companies laid off workers to prepare for a potential recession.",
+    "imageUrl": "/picture-vocab/791-recession.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-792-recidivism",
+    "sno": 792,
+    "word": "Recidivism",
+    "phonetic": "/ ri-SID-uh-viz-uhm /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "अपराध दोहराने की प्रवृत्ति",
+    "englishMeaning": "The tendency to relapse into criminal behavior",
+    "trick": "'Re'+'CD' — पुरानी CD की तरह अपराधी बार-बार वही अपराध Re-play करे।",
+    "synonyms": [
+      "Relapse",
+      "Recurrence",
+      "Backsliding"
+    ],
+    "antonyms": [
+      "Reform",
+      "Rehabilitation",
+      "Improvement"
+    ],
+    "example": "Strict laws aim to reduce recidivism among financial fraudsters.",
+    "imageUrl": "/picture-vocab/792-recidivism.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-793-reciprocal",
+    "sno": 793,
+    "word": "Reciprocal",
+    "phonetic": "/ ri-SIP-ruh-kuhl /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "पारस्परिक / दोनों तरफ का",
+    "englishMeaning": "Given or felt by each toward the other; mutual",
+    "trick": "'Re' + 'Sip' + 'Proposal' — जब दोनों तरफ से Sip (चाय) पीकर Proposal (समझौता) किया जाए।",
+    "synonyms": [
+      "Mutual",
+      "Shared",
+      "Corresponding"
+    ],
+    "antonyms": [
+      "One-sided",
+      "Unilateral",
+      "Unequal"
+    ],
+    "example": "The two banks signed a reciprocal agreement to share ATM networks.",
+    "imageUrl": "/picture-vocab/793-reciprocal.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-794-reclusive",
+    "sno": 794,
+    "word": "Reclusive",
+    "phonetic": "/ ri-KLOO-siv /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "अकेला रहने वाला / एकांतप्रिय",
+    "englishMeaning": "Preferring to live alone and avoid company",
+    "trick": "'Exclusive' — जो खुद को सबसे अलग (Exclusive) करके अकेले कमरे में बंद रखे।",
+    "synonyms": [
+      "Solitary",
+      "Secluded",
+      "Isolated"
+    ],
+    "antonyms": [
+      "Sociable",
+      "Outgoing",
+      "Gregarious"
+    ],
+    "example": "The billionaire founder is known for his reclusive lifestyle.",
+    "imageUrl": "/picture-vocab/794-reclusive.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-795-recondite",
+    "sno": 795,
+    "word": "Recondite",
+    "phonetic": "/ REK-uhn-dahyt /",
+    "partOfSpeech": "Adjective",
+    "hindiMeaning": "कठिन / गूढ़ (कम ज्ञात)",
+    "englishMeaning": "Difficult to understand; obscure",
+    "trick": "'Record'+'Code' — जो बात Code language में Record हो, आम आदमी न समझ पाए यानी गूढ़।",
+    "synonyms": [
+      "Obscure",
+      "Abstruse",
+      "Esoteric"
+    ],
+    "antonyms": [
+      "Simple",
+      "Obvious",
+      "Clear"
+    ],
+    "example": "The legal document was full of recondite terms that needed a lawyer to explain.",
+    "imageUrl": "/picture-vocab/795-recondite.webp",
+    "accentColor": "teal"
+  },
+  {
+    "id": "pv-796-recourse",
+    "sno": 796,
+    "word": "Recourse",
+    "phonetic": "/ REE-kawrs /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "सहारा / उपाय",
+    "englishMeaning": "A source of help in a difficult situation",
+    "trick": "'Re'+'Course' — फिर से Course (रास्ता) खोजना।",
+    "synonyms": [
+      "Resort",
+      "Option",
+      "Resource"
+    ],
+    "antonyms": [
+      "Abandonment",
+      "Helplessness",
+      "Despair"
+    ],
+    "example": "The bank had no recourse but to write off the bad loan.",
+    "imageUrl": "/picture-vocab/796-recourse.webp",
+    "accentColor": "indigo"
+  },
+  {
+    "id": "pv-797-recreant",
+    "sno": 797,
+    "word": "Recreant",
+    "phonetic": "/ REK-ree-uhnt /",
+    "partOfSpeech": "Adjective/Noun",
+    "hindiMeaning": "कायर / विश्वासघाती",
+    "englishMeaning": "Cowardly or disloyal",
+    "trick": "'Re'+'Create' — जो फिर से Create (बहादुरी) न कर सके, यानी कायर।",
+    "synonyms": [
+      "Cowardly",
+      "Disloyal",
+      "Craven"
+    ],
+    "antonyms": [
+      "Brave",
+      "Loyal",
+      "Courageous"
+    ],
+    "example": "The recreant soldier was stripped of his medals for abandoning his troop.",
+    "imageUrl": "/picture-vocab/797-recreant.webp",
+    "accentColor": "purple"
+  },
+  {
+    "id": "pv-798-recrudescence",
+    "sno": 798,
+    "word": "Recrudescence",
+    "phonetic": "/ ree-kroo-DES-uhns /",
+    "partOfSpeech": "Noun",
+    "hindiMeaning": "बीमारी या समस्या का फिर उभरना",
+    "englishMeaning": "The return of something unpleasant after a period of absence",
+    "trick": "'Re'+'Crude' — Crude Oil के दाम फिर से (Re) बढ़ गए यानी पुरानी समस्या का फिर उभरना।",
+    "synonyms": [
+      "Reappearance",
+      "Recurrence",
+      "Resurgence"
+    ],
+    "antonyms": [
+      "Cure",
+      "Resolution",
+      "Disappearance"
+    ],
+    "example": "The recrudescence of inflation worries the RBI.",
+    "imageUrl": "/picture-vocab/798-recrudescence.webp",
+    "accentColor": "amber"
+  },
+  {
+    "id": "pv-799-rectify",
+    "sno": 799,
+    "word": "Rectify",
+    "phonetic": "/ REK-tuh-fahy /",
+    "partOfSpeech": "Verb",
+    "hindiMeaning": "सुधारना / ठीक करना",
+    "englishMeaning": "To correct something wrong",
+    "trick": "'Right'+'ify' — जो सही (Right) न हो उसे ठीक करना।",
+    "synonyms": [
+      "Correct",
+      "Fix",
+      "Amend"
+    ],
+    "antonyms": [
+      "Worsen",
+      "Damage",
+      "Corrupt"
+    ],
+    "example": "The bank promised to rectify the billing error within 24 hours.",
+    "imageUrl": "/picture-vocab/799-rectify.webp",
+    "accentColor": "rose"
+  },
+  {
+    "id": "pv-800-recusant",
+    "sno": 800,
+    "word": "Recusant",
+    "phonetic": "/ REK-yuh-zuhnt /",
+    "partOfSpeech": "Adjective/Noun",
+    "hindiMeaning": "अवज्ञाकारी / इनकार करने वाला",
+    "englishMeaning": "Refusing to submit to authority",
+    "trick": "'Refuse'+'Ant' — लाइन में चलने से Refuse करने वाली Ant (चींटी) यानी नियम न मानने वाला।",
+    "synonyms": [
+      "Defiant",
+      "Nonconformist",
+      "Dissenting"
+    ],
+    "antonyms": [
+      "Compliant",
+      "Obedient",
+      "Submissive"
+    ],
+    "example": "The recusant clerk refused to follow the new banking protocol.",
+    "imageUrl": "/picture-vocab/800-recusant.webp",
     "accentColor": "teal"
   }
 ];
