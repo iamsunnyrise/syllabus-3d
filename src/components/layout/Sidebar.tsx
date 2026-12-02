@@ -91,7 +91,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   activeView,
   onSelectView,
   onOpenAddTopic: _onOpenAddTopic,
-  onOpenAiArchitect,
+  onOpenAiArchitect: _onOpenAiArchitect,
   onOpenFocus,
   onOpenShortcuts,
   onOpenPricing,
@@ -460,7 +460,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             {/* Divider */}
             <div className="w-7 h-px bg-[#E2D1B3] dark:bg-white/[0.08] my-1 shrink-0" />
 
-            {/* 5. Account & Utility Icons (Profile, Pricing, Shortcuts, AI Studio, Focus) */}
+            {/* 5. Account & Utility Icons (Profile, Pricing, Shortcuts, Focus) */}
             <div className="relative group flex items-center justify-center w-full">
               <button
                 type="button"
@@ -503,25 +503,6 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 </button>
                 <div className="absolute left-full ml-3 top-1/2 -translate-y-1/2 px-2.5 py-1.5 rounded-xl bg-zinc-900/95 text-white text-xs font-bold whitespace-nowrap shadow-xl border border-white/10 pointer-events-none opacity-0 group-hover:opacity-100 transition-all duration-150 z-50">
                   Shortcuts Cheatsheet
-                </div>
-              </div>
-            )}
-
-            {onOpenAiArchitect && (
-              <div className="relative group flex items-center justify-center w-full">
-                <button
-                  type="button"
-                  onClick={() => {
-                    soundManager.playClick();
-                    onOpenAiArchitect();
-                  }}
-                  className="w-10 h-10 rounded-xl text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 hover:bg-purple-100 dark:hover:bg-purple-500/10 flex items-center justify-center transition-all cursor-pointer active:scale-95"
-                  aria-label="AI Studio"
-                >
-                  <Sparkles className="w-5 h-5 stroke-[2]" />
-                </button>
-                <div className="absolute left-full ml-3 top-1/2 -translate-y-1/2 px-2.5 py-1.5 rounded-xl bg-zinc-900/95 text-white text-xs font-bold whitespace-nowrap shadow-xl border border-white/10 pointer-events-none opacity-0 group-hover:opacity-100 transition-all duration-150 z-50">
-                  AI Studio
                 </div>
               </div>
             )}
@@ -820,37 +801,20 @@ export const Sidebar: React.FC<SidebarProps> = ({
 
           {/* Bottom Area: Quick Utility Tools */}
           <div className="sidebar-bottom-bar p-3 pt-2 border-t border-[#E2D1B3] dark:border-white/[0.08] bg-[#FFFDF8] dark:bg-[#080A12] text-[#38370D] dark:text-white space-y-1.5 shrink-0">
-            <div className="grid grid-cols-2 gap-1.5">
-              {onOpenAiArchitect && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    soundManager.playClick();
-                    onOpenAiArchitect();
-                  }}
-                  className="sidebar-utility-btn py-1.5 px-2 rounded-xl bg-[#FAF4E6] dark:bg-white/[0.04] text-[#38370D] dark:text-zinc-300 border border-[#E2D1B3] dark:border-white/[0.08] hover:bg-[#F7EBD3] dark:hover:bg-white/[0.08] font-semibold text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer truncate"
-                  title="AI Syllabus Architect"
-                >
-                  <Sparkles className="w-3.5 h-3.5 text-purple-500 dark:text-purple-400" />
-                  <span className="truncate">AI Studio</span>
-                </button>
-              )}
-
-              {onOpenFocus && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    soundManager.playClick();
-                    onOpenFocus();
-                  }}
-                  className="sidebar-utility-btn py-1.5 px-2 rounded-xl bg-[#FAF4E6] dark:bg-white/[0.04] text-[#38370D] dark:text-zinc-300 border border-[#E2D1B3] dark:border-white/[0.08] hover:bg-[#F7EBD3] dark:hover:bg-white/[0.08] font-semibold text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer truncate"
-                  title="Focus Mode"
-                >
-                  <Timer className="w-3.5 h-3.5 text-[#8D7A02] dark:text-amber-400" />
-                  <span className="truncate">Focus</span>
-                </button>
-              )}
-            </div>
+            {onOpenFocus && (
+              <button
+                type="button"
+                onClick={() => {
+                  soundManager.playClick();
+                  onOpenFocus();
+                }}
+                className="sidebar-utility-btn w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-[#FAF4E6] dark:bg-white/[0.04] text-[#38370D] dark:text-zinc-300 border border-[#E2D1B3] dark:border-white/[0.08] hover:bg-[#F7EBD3] dark:hover:bg-white/[0.08] transition-all cursor-pointer text-xs font-semibold"
+                title="Focus Mode"
+              >
+                <Timer className="w-3.5 h-3.5 text-[#8D7A02] dark:text-amber-400" />
+                <span className="truncate">Focus</span>
+              </button>
+            )}
 
             {onOpenShortcuts && (
               <button
