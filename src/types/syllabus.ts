@@ -72,6 +72,18 @@ export interface TopicImageAttachment {
   originalFileName?: string;
 }
 
+export interface TopicHtmlNoteAttachment {
+  id: string;
+  title: string;
+  fileName: string;
+  fileSize: number;
+  addedAt: string;
+  storageKey?: string;
+  sourceType: 'file' | 'pasted';
+  previewText?: string;
+  inlineHtml?: string;
+}
+
 export interface TopicNoteItem {
   id: string;
   title: string;
@@ -102,6 +114,7 @@ export interface Topic {
   lectures?: TopicLecture[];
   audioMemos?: TopicAudioMemo[];
   images?: TopicImageAttachment[];
+  htmlNotes?: TopicHtmlNoteAttachment[];
 }
 
 export interface Chapter {

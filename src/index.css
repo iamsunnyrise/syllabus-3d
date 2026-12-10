@@ -5693,5 +5693,23 @@ html.warm-cream .fixed-prepositions-root .fixed-prep-quiz-option:hover:not(:disa
   border-color: #E1A837 !important;
 }
 
+/* Native Modal Dialog Scroll Containment & Open Layout Scoping */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(6px);
+}
+
+dialog.html-reader-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+
 
 

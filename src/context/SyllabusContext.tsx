@@ -9,6 +9,7 @@ import {
   TopicLecture,
   TopicAudioMemo,
   TopicImageAttachment,
+  TopicHtmlNoteAttachment,
   TopicNoteItem,
   LectureTimestamp,
   MistakeType,
@@ -359,6 +360,9 @@ interface SyllabusContextType {
   addTopicImageAttachment?: (topicId: string, image: { id?: string; title?: string; dataUrl: string; fileSize?: number; storageKey?: string; originalFileName?: string }) => void;
   deleteTopicImageAttachment?: (topicId: string, imageId: string) => void;
   updateTopicImageTitle?: (topicId: string, imageId: string, newTitle: string) => void;
+  addTopicHtmlNote?: (topicId: string, htmlNote: TopicHtmlNoteAttachment) => void;
+  deleteTopicHtmlNote?: (topicId: string, noteId: string) => void;
+  updateTopicHtmlNoteTitle?: (topicId: string, noteId: string, newTitle: string) => void;
 
   logStudySession: (minutes: number, topicId?: string) => void;
   updateTopicMetrics?: (topicId: string, updates: { accuracy?: number; studyTimeMinutes?: number; addMinutes?: number }) => void;
@@ -2625,6 +2629,42 @@ export const SyllabusProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     soundManager.playClick();
   };
 
+  const updateTopicHtmlNotes = (
+    topicId: string,
+    updater: (existing: TopicHtmlNoteAttachment[]) => TopicHtmlNoteAttachment[]
+  ) => {
+    setExams(prev => prev.map(exam => ({
+      ...exam,
+      subjects: exam.subjects.map(subj => ({
+        ...subj,
+        chapters: subj.chapters.map(ch => ({
+          ...ch,
+          topics: ch.topics.map(t => (
+            t.id === topicId
+              ? { ...t, htmlNotes: updater(t.htmlNotes || []) }
+              : t
+          ))
+        }))
+      }))
+    })));
+  };
+
+  const addTopicHtmlNote = (topicId: string, htmlNote: TopicHtmlNoteAttachment) => {
+    updateTopicHtmlNotes(topicId, existing => [...existing, htmlNote]);
+    soundManager.playClick();
+  };
+
+  const deleteTopicHtmlNote = (topicId: string, noteId: string) => {
+    updateTopicHtmlNotes(topicId, existing => existing.filter(n => n.id !== noteId));
+    soundManager.playClick();
+  };
+
+  const updateTopicHtmlNoteTitle = (topicId: string, noteId: string, newTitle: string) => {
+    updateTopicHtmlNotes(topicId, existing =>
+      existing.map(n => (n.id === noteId ? { ...n, title: newTitle } : n))
+    );
+  };
+
   const updateTopicPdfProgress = (topicId: string, attachmentId: string, pageNum: number, totalPages?: number) => {
     setExams(prev => prev.map(exam => ({
       ...exam,
@@ -3098,7 +3138,8 @@ export const SyllabusProvider: React.FC<{ children: React.ReactNode }> = ({ chil
             pdfAttachments: [],
             lectures: [],
             audioMemos: [],
-            imageAttachments: []
+            imageAttachments: [],
+            htmlNotes: []
           }))
         }))
       }))
@@ -3803,6 +3844,9 @@ export const SyllabusProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     addTopicImageAttachment,
     deleteTopicImageAttachment,
     updateTopicImageTitle,
+    addTopicHtmlNote,
+    deleteTopicHtmlNote,
+    updateTopicHtmlNoteTitle,
     updateTopicMetrics,
     logStudySession,
     resetToDemo,

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo, useRef, useCallback, lazy, Suspense } from 'react';
 import { createPortal } from 'react-dom';
-import { Topic, TopicStatus, DifficultyLevel, TopicPdfAttachment, TopicNoteItem } from '../../types/syllabus';
+import { Topic, TopicStatus, DifficultyLevel, TopicPdfAttachment, TopicHtmlNoteAttachment, TopicNoteItem } from '../../types/syllabus';
 import { useSyllabus } from '../../context/SyllabusContext';
 import {
   X,
@@ -62,6 +62,9 @@ const TopicAudioMemosSection = lazy(() =>
 const TopicPhotoNotesSection = lazy(() =>
   import('../common/TopicPhotoNotesSection').then(m => ({ default: m.TopicPhotoNotesSection }))
 );
+const TopicHtmlNotesSection = lazy(() =>
+  import('../common/TopicHtmlNotesSection').then(m => ({ default: m.TopicHtmlNotesSection }))
+);
 const SplitScreenPdfStudyModal = lazy(() =>
   import('../common/SplitScreenPdfStudyModal').then(m => ({ default: m.SplitScreenPdfStudyModal }))
 );
@@ -87,6 +90,7 @@ const DrawerTabSkeleton: React.FC<{ label?: string }> = ({ label = 'Loading sect
 );
 
 const EMPTY_PDF_ATTACHMENTS: TopicPdfAttachment[] = [];
+const EMPTY_HTML_NOTES: TopicHtmlNoteAttachment[] = [];
 
 interface TopicDetailDrawerProps {
   topic: Topic | null;
@@ -123,6 +127,9 @@ export const TopicDetailDrawer: React.FC<TopicDetailDrawerProps> = ({
     addTopicImageAttachment,
     deleteTopicImageAttachment,
     updateTopicImageTitle,
+    addTopicHtmlNote,
+    deleteTopicHtmlNote,
+    updateTopicHtmlNoteTitle,
     currentExam,
     revisions,
     resyncAllRevisions
@@ -1849,6 +1856,34 @@ export const TopicDetailDrawer: React.FC<TopicDetailDrawerProps> = ({
                       onOpenSplitStudy={(attachmentId) => {
                         setSplitPdfAttachmentId(attachmentId);
                         setIsSplitPdfOpen(true);
+                      }}
+                    />
+                  </Suspense>
+                </ViewErrorBoundary>
+
+                {/* AUDIO VOICE MEMOS */}
+                <ViewErrorBoundary compact sectionName="HTML Notes & Web Sheets">
+                  <Suspense fallback={<DrawerTabSkeleton label="Loading HTML Notes..." />}>
+                    <TopicHtmlNotesSection
+                      topicId={liveTopic.id}
+                      topicName={liveTopic.name}
+                      subjectName={subjectName}
+                      chapterName={chapterName}
+                      htmlNotes={liveTopic.htmlNotes || EMPTY_HTML_NOTES}
+                      onAddHtmlNote={(htmlNote) => {
+                        if (addTopicHtmlNote) {
+                          addTopicHtmlNote(liveTopic.id, htmlNote);
+                        }
+                      }}
+                      onDeleteHtmlNote={(noteId) => {
+                        if (deleteTopicHtmlNote) {
+                          deleteTopicHtmlNote(liveTopic.id, noteId);
+                        }
+                      }}
+                      onUpdateHtmlNoteTitle={(noteId, newTitle) => {
+                        if (updateTopicHtmlNoteTitle) {
+                          updateTopicHtmlNoteTitle(liveTopic.id, noteId, newTitle);
+                        }
                       }}
                     />
                   </Suspense>
