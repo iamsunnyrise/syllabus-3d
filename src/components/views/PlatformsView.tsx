@@ -37,9 +37,9 @@ export const getTrackBadgeClass = (track: ExamTrackCategory): string => {
     case 'coding':
       return 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/25';
     case 'ssc':
-      return 'bg-sky-500/10 text-sky-700 dark:text-sky-300 border-sky-500/25';
+      return 'bg-orange-500/10 dark:bg-sky-500/10 text-orange-800 dark:text-sky-300 border-orange-500/25 dark:border-sky-500/25';
     case 'banking':
-      return 'bg-purple-500/10 text-purple-700 dark:text-purple-300 border-purple-500/25';
+      return 'bg-amber-500/10 dark:bg-purple-500/10 text-amber-800 dark:text-purple-300 border-amber-500/25 dark:border-purple-500/25';
     case 'upsc':
       return 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/25';
     case 'railway':
@@ -47,7 +47,7 @@ export const getTrackBadgeClass = (track: ExamTrackCategory): string => {
     case 'defence':
       return 'bg-green-500/10 text-green-700 dark:text-green-300 border-green-500/25';
     default:
-      return 'bg-slate-500/10 text-slate-700 dark:text-slate-300 border-slate-500/25';
+      return 'bg-orange-50/80 dark:bg-slate-500/10 text-stone-700 dark:text-slate-300 border-orange-200/70 dark:border-slate-500/25';
   }
 };
 
@@ -549,13 +549,13 @@ export const getCategoryMeta = (category: string, customName?: string) => {
       return {
         label: 'Course Batch',
         icon: <GraduationCap className="w-3 h-3 stroke-[2.2]" />,
-        badgeClass: 'bg-purple-500/10 dark:bg-purple-500/15 text-purple-800 dark:text-purple-200 border-purple-500/30 dark:border-purple-500/35'
+        badgeClass: 'bg-amber-500/12 dark:bg-purple-500/15 text-amber-900 dark:text-purple-200 border-amber-500/30 dark:border-purple-500/35'
       };
     case 'test_series':
       return {
         label: 'Mock Series',
         icon: <FileCheck2 className="w-3 h-3 stroke-[2.2]" />,
-        badgeClass: 'bg-sky-500/10 dark:bg-sky-500/15 text-sky-800 dark:text-sky-200 border-sky-500/30 dark:border-sky-500/35'
+        badgeClass: 'bg-orange-500/12 dark:bg-sky-500/15 text-orange-900 dark:text-sky-200 border-orange-500/30 dark:border-sky-500/35'
       };
     case 'reference':
       return {
@@ -567,7 +567,7 @@ export const getCategoryMeta = (category: string, customName?: string) => {
       return {
         label: 'Study Portal',
         icon: <Globe className="w-3 h-3 stroke-[2.2]" />,
-        badgeClass: 'bg-slate-100 dark:bg-white/[0.06] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10'
+        badgeClass: 'bg-orange-50 dark:bg-white/[0.06] text-orange-800 dark:text-slate-300 border-orange-200/80 dark:border-white/10'
       };
   }
 };
@@ -582,6 +582,7 @@ export const PlatformsView: React.FC = () => {
   } = useSyllabus();
   const { theme, isDark } = useTheme();
   const isWarmCream = theme === 'warm-cream';
+  const isLight = !isDark && !isWarmCream;
 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -1024,15 +1025,27 @@ export const PlatformsView: React.FC = () => {
       <div 
         className="p-3.5 sm:p-4 rounded-2xl border shadow-lg space-y-3 backdrop-blur-xl transition-all"
         style={{
-          background: isDark ? 'linear-gradient(135deg, rgba(15, 19, 36, 0.95) 0%, rgba(10, 13, 26, 0.95) 100%)' : '#FFFFFF',
-          borderColor: isDark ? 'rgba(255, 255, 255, 0.1)' : '#E2E8F0',
-          boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.4)' : '0 8px 24px -4px rgba(15, 23, 42, 0.08)'
+          background: isDark
+            ? 'linear-gradient(135deg, rgba(15, 19, 36, 0.95) 0%, rgba(10, 13, 26, 0.95) 100%)'
+            : isWarmCream
+              ? '#FFFDF8'
+              : 'linear-gradient(135deg, #FFFFFF 0%, #FFFDF9 58%, #FFF4E8 100%)',
+          borderColor: isDark
+            ? 'rgba(255, 255, 255, 0.1)'
+            : isWarmCream
+              ? '#EAD9BC'
+              : 'rgba(251, 146, 60, 0.35)',
+          boxShadow: isDark
+            ? '0 8px 30px rgba(0, 0, 0, 0.4)'
+            : isWarmCream
+              ? '0 8px 24px -4px rgba(56, 55, 13, 0.08)'
+              : '0 10px 28px -6px rgba(234, 88, 12, 0.10), 0 2px 6px rgba(15, 23, 42, 0.03)'
         }}
       >
         {/* Row 0: Target Exam Track Scope */}
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 pb-2.5 border-b border-slate-200 dark:border-white/10">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 pb-2.5 border-b border-orange-200/70 dark:border-white/10 warm-cream:border-[#EAD9BC]">
           <div className="flex items-center gap-1.5 overflow-x-auto w-full sm:w-auto py-0.5 scrollbar-thin">
-            <span className="text-[11px] font-mono font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider shrink-0 mr-1 flex items-center gap-1">
+            <span className="text-[11px] font-mono font-bold text-stone-600 dark:text-slate-400 uppercase tracking-wider shrink-0 mr-1 flex items-center gap-1">
               <span>🎯 Exam Track:</span>
             </span>
 
@@ -1045,14 +1058,22 @@ export const PlatformsView: React.FC = () => {
               }}
               className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 cursor-pointer border ${
                 examScope === 'active'
-                  ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
-                  : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-blue-400'
+                  ? isLight
+                    ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] text-white border-[#C2410C] shadow-[0_4px_12px_rgba(194,65,12,0.28)]'
+                    : 'bg-blue-600 text-white border-blue-600 shadow-sm'
+                  : isLight
+                    ? 'bg-gradient-to-b from-white to-[#FFF7ED] text-stone-700 border-orange-200/80 hover:border-orange-400 hover:text-orange-900'
+                    : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-blue-400'
               }`}
             >
               <span>{activeTrackMeta.icon}</span>
               <span>Active: {currentExam?.name || 'Current Exam'}</span>
               <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono font-black ${
-                examScope === 'active' ? 'bg-white/20 text-white' : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
+                examScope === 'active'
+                  ? 'bg-white/20 text-white'
+                  : isLight
+                    ? 'bg-orange-100/90 text-orange-800'
+                    : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
               }`}>
                 {trackCounts.active}
               </span>
@@ -1067,13 +1088,21 @@ export const PlatformsView: React.FC = () => {
               }}
               className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 cursor-pointer border ${
                 examScope === 'coding'
-                  ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
-                  : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-emerald-400'
+                  ? isLight
+                    ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] text-white border-[#C2410C] shadow-[0_4px_12px_rgba(194,65,12,0.28)]'
+                    : 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
+                  : isLight
+                    ? 'bg-gradient-to-b from-white to-[#FFF7ED] text-stone-700 border-orange-200/80 hover:border-orange-400 hover:text-orange-900'
+                    : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-emerald-400'
               }`}
             >
               <span>💻 Coding & Tech</span>
               <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono font-black ${
-                examScope === 'coding' ? 'bg-white/20 text-white' : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
+                examScope === 'coding'
+                  ? 'bg-white/20 text-white'
+                  : isLight
+                    ? 'bg-orange-100/90 text-orange-800'
+                    : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
               }`}>
                 {trackCounts.coding}
               </span>
@@ -1089,13 +1118,21 @@ export const PlatformsView: React.FC = () => {
                 }}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 cursor-pointer border ${
                   examScope === 'ssc'
-                    ? 'bg-sky-600 text-white border-sky-600 shadow-sm'
-                    : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-sky-400'
+                    ? isLight
+                      ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] text-white border-[#C2410C] shadow-[0_4px_12px_rgba(194,65,12,0.28)]'
+                      : 'bg-sky-600 text-white border-sky-600 shadow-sm'
+                    : isLight
+                      ? 'bg-gradient-to-b from-white to-[#FFF7ED] text-stone-700 border-orange-200/80 hover:border-orange-400 hover:text-orange-900'
+                      : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-sky-400'
                 }`}
               >
                 <span>🏛️ SSC CGL</span>
                 <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono font-black ${
-                  examScope === 'ssc' ? 'bg-white/20 text-white' : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
+                  examScope === 'ssc'
+                    ? 'bg-white/20 text-white'
+                    : isLight
+                      ? 'bg-orange-100/90 text-orange-800'
+                      : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
                 }`}>
                   {trackCounts.ssc}
                 </span>
@@ -1112,13 +1149,21 @@ export const PlatformsView: React.FC = () => {
                 }}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 cursor-pointer border ${
                   examScope === 'banking'
-                    ? 'bg-purple-600 text-white border-purple-600 shadow-sm'
-                    : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-purple-400'
+                    ? isLight
+                      ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] text-white border-[#C2410C] shadow-[0_4px_12px_rgba(194,65,12,0.28)]'
+                      : 'bg-purple-600 text-white border-purple-600 shadow-sm'
+                    : isLight
+                      ? 'bg-gradient-to-b from-white to-[#FFF7ED] text-stone-700 border-orange-200/80 hover:border-orange-400 hover:text-orange-900'
+                      : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-purple-400'
                 }`}
               >
                 <span>🏦 Banking</span>
                 <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono font-black ${
-                  examScope === 'banking' ? 'bg-white/20 text-white' : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
+                  examScope === 'banking'
+                    ? 'bg-white/20 text-white'
+                    : isLight
+                      ? 'bg-orange-100/90 text-orange-800'
+                      : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
                 }`}>
                   {trackCounts.banking}
                 </span>
@@ -1135,13 +1180,21 @@ export const PlatformsView: React.FC = () => {
                 }}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 cursor-pointer border ${
                   examScope === 'upsc'
-                    ? 'bg-amber-600 text-white border-amber-600 shadow-sm'
-                    : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-amber-400'
+                    ? isLight
+                      ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] text-white border-[#C2410C] shadow-[0_4px_12px_rgba(194,65,12,0.28)]'
+                      : 'bg-amber-600 text-white border-amber-600 shadow-sm'
+                    : isLight
+                      ? 'bg-gradient-to-b from-white to-[#FFF7ED] text-stone-700 border-orange-200/80 hover:border-orange-400 hover:text-orange-900'
+                      : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-amber-400'
                 }`}
               >
                 <span>🇮🇳 UPSC</span>
                 <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono font-black ${
-                  examScope === 'upsc' ? 'bg-white/20 text-white' : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
+                  examScope === 'upsc'
+                    ? 'bg-white/20 text-white'
+                    : isLight
+                      ? 'bg-orange-100/90 text-orange-800'
+                      : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
                 }`}>
                   {trackCounts.upsc}
                 </span>
@@ -1157,13 +1210,23 @@ export const PlatformsView: React.FC = () => {
               }}
               className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 cursor-pointer border ${
                 examScope === 'all'
-                  ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 border-transparent shadow-sm'
-                  : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-slate-400'
+                  ? isLight
+                    ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] text-white border-[#C2410C] shadow-[0_4px_12px_rgba(194,65,12,0.28)]'
+                    : 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 border-transparent shadow-sm'
+                  : isLight
+                    ? 'bg-gradient-to-b from-white to-[#FFF7ED] text-stone-700 border-orange-200/80 hover:border-orange-400 hover:text-orange-900'
+                    : 'bg-slate-100 dark:bg-white/[0.05] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-slate-400'
               }`}
             >
               <span>🌐 All Portals</span>
               <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono font-black ${
-                examScope === 'all' ? 'bg-white/20 text-white dark:text-black dark:bg-black/20' : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
+                examScope === 'all'
+                  ? isLight
+                    ? 'bg-white/20 text-white'
+                    : 'bg-white/20 text-white dark:text-black dark:bg-black/20'
+                  : isLight
+                    ? 'bg-orange-100/90 text-orange-800'
+                    : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300'
               }`}>
                 {trackCounts.all}
               </span>
@@ -1175,23 +1238,35 @@ export const PlatformsView: React.FC = () => {
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 sm:gap-3">
           {/* Prominent Search Bar (Full Width / Never Hidden) */}
           <div className="relative flex-1 max-w-xl">
-            <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" />
+            <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-orange-500/80 dark:text-slate-400 pointer-events-none" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search platforms or URLs..."
               style={{
-                background: isDark ? 'rgba(255, 255, 255, 0.05)' : '#F8FAFC',
-                borderColor: isDark ? 'rgba(255, 255, 255, 0.12)' : '#CBD5E1',
-                color: isDark ? '#FFFFFF' : '#0F172A'
+                background: isDark
+                  ? 'rgba(255, 255, 255, 0.05)'
+                  : isWarmCream
+                    ? '#F8FAFC'
+                    : 'linear-gradient(180deg, #FFFFFF 0%, #FFF9F2 100%)',
+                borderColor: isDark
+                  ? 'rgba(255, 255, 255, 0.12)'
+                  : isWarmCream
+                    ? '#CBD5E1'
+                    : '#FED7AA',
+                color: isDark ? '#FFFFFF' : '#1C1917'
               }}
-              className="w-full pl-10 pr-9 py-2.5 rounded-xl border text-xs sm:text-[13px] font-medium placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition-all"
+              className={`w-full pl-10 pr-9 py-2.5 rounded-xl border text-xs sm:text-[13px] font-medium placeholder-stone-400 dark:placeholder-slate-400 focus:outline-none transition-all ${
+                isLight
+                  ? 'focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20'
+                  : 'focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20'
+              }`}
             />
             {searchQuery && (
               <button
                 onClick={() => setSearchQuery('')}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-700/60 transition-colors cursor-pointer"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-stone-400 dark:text-slate-400 hover:text-orange-800 dark:hover:text-white hover:bg-orange-100/70 dark:hover:bg-slate-700/60 transition-colors cursor-pointer"
                 title="Clear search"
                 aria-label="Clear search query"
               >
@@ -1202,11 +1277,15 @@ export const PlatformsView: React.FC = () => {
 
           {/* Quick Metrics & Reset Filter */}
           <div className="flex items-center justify-between sm:justify-end gap-2 shrink-0">
-            <span className="text-xs font-mono font-bold text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-[#1B1C28] px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700">
+            <span className={`text-xs font-mono font-bold px-3 py-1.5 rounded-xl border ${
+              isLight
+                ? 'text-orange-900 bg-gradient-to-r from-white to-[#FFF7ED] border-orange-200/90'
+                : 'text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-[#1B1C28] border-slate-200 dark:border-slate-700'
+            }`}>
               {filteredPlatforms.length === platforms.length ? (
-                <span><strong className="text-slate-900 dark:text-white font-black tabular-nums">{platforms.length}</strong> Portals</span>
+                <span><strong className="text-orange-700 dark:text-white font-black tabular-nums">{platforms.length}</strong> Portals</span>
               ) : (
-                <span><strong className="text-slate-900 dark:text-white font-black tabular-nums">{filteredPlatforms.length}</strong> of {platforms.length} Portals</span>
+                <span><strong className="text-orange-700 dark:text-white font-black tabular-nums">{filteredPlatforms.length}</strong> of {platforms.length} Portals</span>
               )}
             </span>
 
@@ -1216,7 +1295,7 @@ export const PlatformsView: React.FC = () => {
                   setSelectedCategory('all');
                   soundManager.playClick();
                 }}
-                className="text-xs font-bold text-primary-600 dark:text-primary-400 hover:underline cursor-pointer px-2 py-1 active:scale-95 transition-transform"
+                className="text-xs font-bold text-orange-700 dark:text-primary-400 hover:underline cursor-pointer px-2 py-1 active:scale-95 transition-transform"
               >
                 Reset Filter
               </button>
@@ -1255,10 +1334,14 @@ export const PlatformsView: React.FC = () => {
                   }}
                   className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all duration-150 cursor-pointer whitespace-nowrap active:scale-95 flex items-center gap-1.5 shrink-0 border ${
                     isSelected
-                      ? 'bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-md shadow-blue-500/25 border-blue-400/40'
+                      ? isLight
+                        ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] text-white shadow-[0_6px_16px_rgba(194,65,12,0.28)] border-[#C2410C]'
+                        : 'bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-md shadow-blue-500/25 border-blue-400/40'
                       : isDark
                         ? 'bg-white/[0.05] hover:bg-white/[0.1] text-slate-300 hover:text-white border-white/10 hover:border-white/20'
-                        : 'bg-slate-100 hover:bg-slate-200/80 text-slate-700 hover:text-slate-900 border-slate-200'
+                        : isLight
+                          ? 'bg-gradient-to-b from-white to-[#FFF7ED] hover:from-[#FFF7ED] hover:to-[#FFEDD5] text-stone-700 hover:text-orange-900 border-orange-200/85 hover:border-orange-300'
+                          : 'bg-slate-100 hover:bg-slate-200/80 text-slate-700 hover:text-slate-900 border-slate-200'
                   }`}
                   style={
                     isSelected
@@ -1291,7 +1374,9 @@ export const PlatformsView: React.FC = () => {
                               : 'bg-white/25 text-white'
                           : isWarmCream
                             ? 'bg-[#EAD9BC] text-[#38370D]'
-                            : 'bg-slate-200 dark:bg-slate-700/80 text-slate-700 dark:text-slate-200'
+                            : isLight
+                              ? 'bg-orange-100/85 text-orange-800'
+                              : 'bg-slate-200 dark:bg-slate-700/80 text-slate-700 dark:text-slate-200'
                       }`}
                       style={
                         isSelected
@@ -1314,8 +1399,16 @@ export const PlatformsView: React.FC = () => {
 
       {/* 3. PLATFORM CARDS GRID (Issues 1, 2, 3, 5, 6, 7, 8, 12) */}
       {filteredPlatforms.length === 0 ? (
-        <div className="p-8 sm:p-14 rounded-2xl bg-white dark:bg-[#151622] border border-slate-200 dark:border-slate-800 text-center space-y-4 shadow-sm">
-          <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-primary-500/10 text-primary-600 dark:text-primary-400 border border-primary-500/20 flex items-center justify-center mx-auto shadow-xs text-2xl sm:text-3xl">
+        <div className={`p-8 sm:p-14 rounded-2xl border text-center space-y-4 shadow-sm ${
+          isLight
+            ? 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF4E8] border-orange-200/85'
+            : 'bg-white dark:bg-[#151622] border-slate-200 dark:border-slate-800'
+        }`}>
+          <div className={`w-14 h-14 sm:w-16 sm:h-16 rounded-2xl border flex items-center justify-center mx-auto shadow-xs text-2xl sm:text-3xl ${
+            isLight
+              ? 'bg-orange-50 text-orange-700 border-orange-200/90'
+              : 'bg-primary-500/10 text-primary-600 dark:text-primary-400 border-primary-500/20'
+          }`}>
             {scopedPlatforms.length === 0 ? activeTrackMeta.icon : <Globe className="w-7 h-7 stroke-[1.8]" />}
           </div>
           <div className="space-y-1">
@@ -1351,7 +1444,11 @@ export const PlatformsView: React.FC = () => {
                   setSelectedCategory('all');
                   soundManager.playClick();
                 }}
-                className="w-full sm:w-auto px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-primary-600 dark:text-primary-400 hover:bg-slate-200/70 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition-all"
+                className={`w-full sm:w-auto px-4 py-2 rounded-xl border text-xs font-bold cursor-pointer active:scale-95 transition-all ${
+                  isLight
+                    ? 'bg-orange-50 border-orange-200 text-orange-800 hover:bg-orange-100'
+                    : 'bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-primary-600 dark:text-primary-400 hover:bg-slate-200/70 dark:hover:bg-slate-700'
+                }`}
               >
                 Clear Search & Filter
               </button>
@@ -1377,7 +1474,7 @@ export const PlatformsView: React.FC = () => {
             // Clean 2-digit index
             const stepNumber = String(index + 1).padStart(2, '0');
             const isKnownBrand = Boolean(theme.brandColor && theme.brandColor !== '#2563EB');
-            const accentColor = isKnownBrand ? theme.brandColor : (platform.color || '#6366F1');
+            const accentColor = isKnownBrand ? theme.brandColor : (platform.color || (isLight ? '#EA580C' : '#6366F1'));
 
             return (
               <div
@@ -1396,7 +1493,7 @@ export const PlatformsView: React.FC = () => {
                     ? 'bg-gradient-to-b from-[#101426] to-[#0A0D18] border-white/10 hover:border-blue-400/50 shadow-[0_4px_20px_rgba(0,0,0,0.4)] hover:shadow-[0_16px_40px_rgba(0,0,0,0.65)]'
                     : isWarmCream
                       ? 'bg-[#FFFDF8] hover:bg-white border-[#EAD9BC] hover:border-[#D49B28] shadow-[0_2px_12px_rgba(28,27,5,0.04)] hover:shadow-[0_10px_24px_rgba(212,155,40,0.12)]'
-                      : 'bg-white hover:bg-slate-50/60 border-slate-200/90 hover:border-slate-300 shadow-[0_2px_10px_rgba(0,0,0,0.03)] hover:shadow-[0_10px_24px_rgba(0,0,0,0.07)]'
+                      : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF4E8] hover:from-white hover:to-[#FFEDD5]/75 border-orange-200/85 hover:border-orange-400/85 shadow-[0_4px_18px_-4px_rgba(234,88,12,0.09),0_2px_6px_rgba(15,23,42,0.03)] hover:shadow-[0_14px_30px_-6px_rgba(234,88,12,0.18)]'
                 }`}
               >
                 <div className="space-y-3">
@@ -1418,7 +1515,7 @@ export const PlatformsView: React.FC = () => {
                         {/* Title */}
                         <div className="flex items-center gap-2">
                           <h2
-                            className="text-base sm:text-[17px] font-bold text-slate-900 dark:text-white truncate font-sans tracking-tight group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+                            className="text-base sm:text-[17px] font-bold text-stone-900 dark:text-white truncate font-sans tracking-tight group-hover:text-orange-700 dark:group-hover:text-primary-400 transition-colors"
                             title={platform.name}
                           >
                             {formatTitleCase(platform.name)}
@@ -1447,7 +1544,7 @@ export const PlatformsView: React.FC = () => {
                             );
                           })()}
 
-                          <span className="text-[10px] font-mono font-bold text-slate-400 dark:text-slate-500 bg-slate-100/90 dark:bg-white/[0.05] border border-slate-200/60 dark:border-white/[0.06] px-1.5 py-0.5 rounded-md">
+                          <span className="text-[10px] font-mono font-bold text-orange-800/80 dark:text-slate-500 bg-orange-50/90 dark:bg-white/[0.05] border border-orange-200/75 dark:border-white/[0.06] px-1.5 py-0.5 rounded-md">
                             #{stepNumber}
                           </span>
                         </div>
@@ -1462,7 +1559,9 @@ export const PlatformsView: React.FC = () => {
                         className={`w-7 h-7 sm:w-8 sm:h-8 rounded-lg flex items-center justify-center transition-all cursor-pointer active:scale-90 border ${
                           platform.pinned
                             ? 'bg-amber-400 text-slate-950 font-bold border-amber-500 shadow-xs'
-                            : 'bg-slate-100/80 hover:bg-amber-50 dark:bg-white/[0.04] dark:hover:bg-amber-950/30 text-slate-500 hover:text-amber-600 dark:text-slate-400 dark:hover:text-amber-300 border-slate-200/70 dark:border-white/[0.08]'
+                            : isLight
+                              ? 'bg-orange-50/80 hover:bg-orange-100 text-stone-600 hover:text-orange-800 border-orange-200/80'
+                              : 'bg-slate-100/80 hover:bg-amber-50 dark:bg-white/[0.04] dark:hover:bg-amber-950/30 text-slate-500 hover:text-amber-600 dark:text-slate-400 dark:hover:text-amber-300 border-slate-200/70 dark:border-white/[0.08]'
                         }`}
                         title={platform.pinned ? 'Unpin portal' : 'Pin to top'}
                         aria-label={platform.pinned ? 'Unpin portal' : 'Pin portal to top'}
@@ -1473,7 +1572,11 @@ export const PlatformsView: React.FC = () => {
                       <button
                         type="button"
                         onClick={(e) => handleEdit(e, platform)}
-                        className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-slate-100/80 hover:bg-blue-50 dark:bg-white/[0.04] dark:hover:bg-blue-950/30 text-slate-500 hover:text-blue-600 dark:text-slate-400 dark:hover:text-blue-300 border border-slate-200/70 dark:border-white/[0.08] flex items-center justify-center transition-all cursor-pointer active:scale-90"
+                        className={`w-7 h-7 sm:w-8 sm:h-8 rounded-lg border flex items-center justify-center transition-all cursor-pointer active:scale-90 ${
+                          isLight
+                            ? 'bg-orange-50/80 hover:bg-orange-100 text-stone-600 hover:text-orange-800 border-orange-200/80'
+                            : 'bg-slate-100/80 hover:bg-blue-50 dark:bg-white/[0.04] dark:hover:bg-blue-950/30 text-slate-500 hover:text-blue-600 dark:text-slate-400 dark:hover:text-blue-300 border-slate-200/70 dark:border-white/[0.08]'
+                        }`}
                         title="Edit portal"
                         aria-label={`Edit ${platform.name}`}
                       >
@@ -1483,7 +1586,11 @@ export const PlatformsView: React.FC = () => {
                       <button
                         type="button"
                         onClick={(e) => handleDelete(e, platform)}
-                        className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-slate-100/80 hover:bg-rose-50 dark:bg-white/[0.04] dark:hover:bg-rose-950/30 text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-300 border border-slate-200/70 dark:border-white/[0.08] flex items-center justify-center transition-all cursor-pointer active:scale-90"
+                        className={`w-7 h-7 sm:w-8 sm:h-8 rounded-lg border flex items-center justify-center transition-all cursor-pointer active:scale-90 ${
+                          isLight
+                            ? 'bg-orange-50/80 hover:bg-rose-50 text-stone-600 hover:text-rose-600 border-orange-200/80 hover:border-rose-200'
+                            : 'bg-slate-100/80 hover:bg-rose-50 dark:bg-white/[0.04] dark:hover:bg-rose-950/30 text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-300 border-slate-200/70 dark:border-white/[0.08]'
+                        }`}
                         title="Delete portal"
                         aria-label={`Delete ${platform.name}`}
                       >
@@ -1501,13 +1608,17 @@ export const PlatformsView: React.FC = () => {
                 </div>
 
                 {/* Bottom Footer: Domain & Login Hint & Launch Button */}
-                <div className="pt-3 border-t border-slate-100 dark:border-white/[0.06] flex items-center justify-between gap-2 mt-3">
+                <div className="pt-3 border-t border-orange-100 dark:border-white/[0.06] flex items-center justify-between gap-2 mt-3">
                   <div className="flex items-center gap-1.5 min-w-0 flex-1">
                     <span
-                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100/90 dark:bg-white/[0.05] text-[11px] font-mono font-medium text-slate-600 dark:text-slate-300 border border-slate-200/70 dark:border-white/[0.08] truncate max-w-[150px] sm:max-w-[210px]"
+                      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-mono font-medium border truncate max-w-[150px] sm:max-w-[210px] ${
+                        isLight
+                          ? 'bg-gradient-to-r from-white to-[#FFF7ED] text-stone-700 border-orange-200/85'
+                          : 'bg-slate-100/90 dark:bg-white/[0.05] text-slate-600 dark:text-slate-300 border-slate-200/70 dark:border-white/[0.08]'
+                      }`}
                       title={`Domain: ${cleanDomain}`}
                     >
-                      <Globe className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                      <Globe className={`w-3.5 h-3.5 shrink-0 ${isLight ? 'text-orange-500/85' : 'text-slate-400'}`} />
                       <span className="truncate">{cleanDomain}</span>
                     </span>
 
@@ -1532,7 +1643,11 @@ export const PlatformsView: React.FC = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => soundManager.playClick()}
-                      className="py-1.5 px-3.5 rounded-xl text-xs font-bold inline-flex items-center gap-1.5 active:scale-95 cursor-pointer transition-all duration-200 bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-500 hover:from-blue-500 hover:to-indigo-400 text-white shadow-[inset_0_1px_1px_rgba(255,255,255,0.45),0_6px_18px_rgba(37,99,235,0.38)] hover:shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.65),0_10px_24px_rgba(37,99,235,0.55)] border border-blue-400/30"
+                      className={`py-1.5 px-3.5 rounded-xl text-xs font-bold inline-flex items-center gap-1.5 active:scale-95 cursor-pointer transition-all duration-200 text-white border ${
+                        isLight
+                          ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] hover:from-[#DC4C0E] hover:to-[#C2410C] shadow-[inset_0_1px_1px_rgba(255,255,255,0.4),0_6px_16px_rgba(194,65,12,0.32)] hover:shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.55),0_10px_22px_rgba(194,65,12,0.45)] border-orange-400/35'
+                          : 'bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-500 hover:from-blue-500 hover:to-indigo-400 shadow-[inset_0_1px_1px_rgba(255,255,255,0.45),0_6px_18px_rgba(37,99,235,0.38)] hover:shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.65),0_10px_24px_rgba(37,99,235,0.55)] border-blue-400/30'
+                      }`}
                       style={{ color: '#FFFFFF' }}
                       aria-label={`Open ${platform.name}`}
                     >
