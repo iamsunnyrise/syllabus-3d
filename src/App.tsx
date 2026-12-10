@@ -837,7 +837,7 @@ export const App: React.FC = () => {
   }
 
   return (
-    <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#F8FAFC] dark:bg-[#090A12] warm-cream:bg-[#FAEED9] text-slate-900 dark:text-[#F8FAFC] warm-cream:text-[#38370D] ${
+    <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#FFFDF9] dark:bg-[#090A12] warm-cream:bg-[#FAEED9] text-stone-900 dark:text-[#F8FAFC] warm-cream:text-[#38370D] ${
       currentView === 'overview' ? 'lg:h-screen lg:overflow-hidden' : ''
     }`}>
       {/* 🖼️ User Custom Website Wallpaper Layer (Optional, GPU-Accelerated) */}
@@ -860,7 +860,7 @@ export const App: React.FC = () => {
                   ? `rgba(9, 10, 18, ${customBackground.overlayDim / 100})`
                   : theme === 'warm-cream'
                   ? `rgba(250, 238, 217, ${customBackground.overlayDim / 100})`
-                  : `rgba(248, 250, 252, ${customBackground.overlayDim / 100})`
+                  : `rgba(255, 251, 247, ${customBackground.overlayDim / 100})`
             }}
           />
         </div>
@@ -872,9 +872,10 @@ export const App: React.FC = () => {
             <div className="absolute top-1/3 -left-48 w-[500px] h-[500px] bg-cyan-500/[0.03] rounded-full blur-[160px]" />
           </div>
 
-          {/* ☀️ Pristine Atmospheric Ambient Mesh (Light Mode Only, GPU-Accelerated) */}
-          <div className="block dark:hidden warm-cream:hidden fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#F8FAFC]">
-            <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[450px] bg-gradient-to-b from-indigo-500/[0.04] via-purple-500/[0.02] to-transparent rounded-full blur-[140px]" />
+          {/* ☀️ White & Warm Orange Gradient Atmospheric Mesh (Light Mode Only, GPU-Accelerated) */}
+          <div className="block dark:hidden warm-cream:hidden fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-gradient-to-b from-white via-[#FFFBF6] to-[#FFF4E8]">
+            <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[450px] bg-gradient-to-b from-orange-400/[0.11] via-amber-400/[0.06] to-transparent rounded-full blur-[140px]" />
+            <div className="absolute bottom-0 -right-32 w-[500px] h-[500px] bg-orange-300/[0.09] rounded-full blur-[160px]" />
           </div>
 
           {/* 📜 Royal Warm Parchment Ambient Canvas (Warm Cream Mode, GPU-Accelerated) */}

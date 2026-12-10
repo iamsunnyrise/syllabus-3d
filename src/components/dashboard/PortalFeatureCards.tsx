@@ -199,12 +199,12 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
   // Unified Signature Button Styling across all 3 cards (Eradicates Rainbow/Carnival effect)
   const unifiedCtaClass = isWarmCream
     ? 'bg-gradient-to-r from-amber-500 via-orange-600 to-amber-600 hover:from-amber-400 hover:to-orange-500 text-slate-950 font-black shadow-[inset_0_1px_1px_rgba(255,255,255,0.4),0_8px_20px_-3px_rgba(180,83,9,0.38)] border border-amber-400/40'
-    : 'bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-black shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.45),0_8px_20px_-3px_rgba(245,158,11,0.35)] hover:shadow-[inset_0_1px_2px_rgba(255,255,255,0.65),0_12px_25px_-3px_rgba(245,158,11,0.5)] border border-amber-400/40';
+    : 'bg-gradient-to-r from-orange-400 via-[#FF7A18] to-amber-500 hover:from-orange-300 hover:via-[#FF8B2E] hover:to-amber-400 text-slate-950 font-black shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.55),0_8px_20px_-3px_rgba(234,88,12,0.32)] hover:shadow-[inset_0_1px_2px_rgba(255,255,255,0.7),0_12px_25px_-3px_rgba(234,88,12,0.48)] border border-orange-300/60 dark:border-amber-400/40';
 
   // Unified Feature Tag Badge Styling
   const unifiedTagClass = isWarmCream
     ? 'bg-[#FAF0DC] text-[#7D6C02] border border-[#E1A837]/40'
-    : 'bg-amber-500/10 dark:bg-amber-500/15 text-amber-900 dark:text-amber-300 border border-amber-500/30 dark:border-amber-400/30';
+    : 'bg-gradient-to-r from-orange-50 to-amber-50/90 dark:from-amber-500/15 dark:to-amber-500/15 text-orange-800 dark:text-amber-300 border border-orange-200/90 dark:border-amber-400/30';
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 w-full select-none">
@@ -221,13 +221,13 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
         className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1.5 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden backdrop-blur-xl ${
           isWarmCream
             ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837]/70 shadow-[0_10px_30px_-5px_rgba(56,55,13,0.07)] hover:shadow-[0_20px_40px_-8px_rgba(225,168,55,0.18)]'
-            : 'bg-white dark:bg-[#0D101E]/95 border border-slate-200/90 dark:border-white/[0.08] hover:border-amber-500/60 dark:hover:border-amber-400/40 shadow-[0_10px_30px_-5px_rgba(15,23,42,0.08)] hover:shadow-[0_20px_40px_-8px_rgba(245,158,11,0.18)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
+            : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF4E8] dark:from-[#0D101E]/95 dark:via-[#0D101E]/95 dark:to-[#0D101E]/95 border border-orange-200/80 dark:border-white/[0.08] hover:border-orange-400/80 dark:hover:border-amber-400/40 shadow-[0_10px_30px_-5px_rgba(234,88,12,0.10),0_2px_6px_rgba(15,23,42,0.03)] hover:shadow-[0_20px_42px_-8px_rgba(249,115,22,0.20)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
         }`}
         title="Open Syllabus Explorer & Track Subjects"
       >
         {/* Subtle Ambient Hover Glow */}
         <div className={`absolute -top-12 -right-12 w-40 h-40 rounded-full blur-2xl transition-all pointer-events-none ${
-          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'bg-amber-500/10 dark:bg-amber-500/15 group-hover:bg-amber-500/25'
+          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'bg-orange-400/15 dark:bg-amber-500/15 group-hover:bg-orange-500/25 dark:group-hover:bg-amber-500/25'
         }`} />
 
         {/* Top Feature Tag */}
@@ -255,7 +255,7 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
             <circle cx="46" cy="24" r="2.5" fill="#10B981" />
 
             {/* SYLLABUS Badge in Header */}
-            <rect x="75" y="18" width="90" height="12" rx="6" fill="#2563EB" />
+            <rect x="75" y="18" width="90" height="12" rx="6" fill={effectiveIsDark ? "#2563EB" : isWarmCream ? "#B45309" : "#EA580C"} />
             <circle cx="84" cy="24" r="2" fill="#10B981" className="animate-pulse" />
             <text x="120" y="27" fill="#FFFFFF" fontSize="6.5" fontWeight="bold" textAnchor="middle" letterSpacing="0.5">
               SYLLABUS 3D
@@ -270,12 +270,12 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
                 width="86"
                 height="18"
                 rx="5"
-                fill={effectiveIsDark ? "#10182E" : isWarmCream ? "#FAF2E4" : "#EFF6FF"}
-                stroke={effectiveIsDark ? "rgba(59,130,246,0.35)" : isWarmCream ? "#E2D1B3" : "#BFDBFE"}
+                fill={effectiveIsDark ? "#10182E" : isWarmCream ? "#FAF2E4" : "#FFF7ED"}
+                stroke={effectiveIsDark ? "rgba(59,130,246,0.35)" : isWarmCream ? "#E2D1B3" : "#FED7AA"}
                 strokeWidth="1"
-                className="fill-[#EFF6FF] dark:fill-[#10182E] warm-cream:fill-[#FAF2E4] stroke-[#BFDBFE] dark:stroke-blue-500/35 warm-cream:stroke-[#E2D1B3]"
+                className="fill-[#FFF7ED] dark:fill-[#10182E] warm-cream:fill-[#FAF2E4] stroke-[#FED7AA] dark:stroke-blue-500/35 warm-cream:stroke-[#E2D1B3]"
               />
-              <rect x="4" y="4" width="10" height="10" rx="3" fill="#3B82F6" />
+              <rect x="4" y="4" width="10" height="10" rx="3" fill={effectiveIsDark ? "#3B82F6" : isWarmCream ? "#C2410C" : "#F97316"} />
               <text x="9" y="11.5" fill="#FFFFFF" fontSize="6" fontWeight="bold" textAnchor="middle">∑</text>
               <rect
                 x="18"
@@ -283,8 +283,8 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
                 width="46"
                 height="3"
                 rx="1.5"
-                fill={effectiveIsDark ? "#93C5FD" : isWarmCream ? "#8D7A02" : "#1E40AF"}
-                className="fill-[#1E40AF] dark:fill-[#93C5FD] warm-cream:fill-[#8D7A02]"
+                fill={effectiveIsDark ? "#93C5FD" : isWarmCream ? "#8D7A02" : "#C2410C"}
+                className="fill-[#C2410C] dark:fill-[#93C5FD] warm-cream:fill-[#8D7A02]"
               />
               <rect
                 x="18"
@@ -292,22 +292,22 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
                 width="30"
                 height="2"
                 rx="1"
-                fill={effectiveIsDark ? "#3B82F6" : isWarmCream ? "#E1A837" : "#93C5FD"}
-                className="fill-[#93C5FD] dark:fill-[#3B82F6] warm-cream:fill-[#E1A837]"
+                fill={effectiveIsDark ? "#3B82F6" : isWarmCream ? "#E1A837" : "#FDBA74"}
+                className="fill-[#FDBA74] dark:fill-[#3B82F6] warm-cream:fill-[#E1A837]"
               />
               <circle
                 cx="78"
                 cy="9"
                 r="3"
-                fill={effectiveIsDark ? "#1E293B" : isWarmCream ? "#FAF0DC" : "#DBEAFE"}
-                className="fill-[#DBEAFE] dark:fill-[#1E293B] warm-cream:fill-[#FAF0DC]"
+                fill={effectiveIsDark ? "#1E293B" : isWarmCream ? "#FAF0DC" : "#FFEDD5"}
+                className="fill-[#FFEDD5] dark:fill-[#1E293B] warm-cream:fill-[#FAF0DC]"
               />
               <polyline
                 points="76.5,9 77.5,10 79.5,8"
-                stroke={effectiveIsDark ? "#60A5FA" : isWarmCream ? "#8D7A02" : "#1E40AF"}
+                stroke={effectiveIsDark ? "#60A5FA" : isWarmCream ? "#8D7A02" : "#C2410C"}
                 strokeWidth="0.8"
                 fill="none"
-                className="stroke-[#1E40AF] dark:stroke-[#60A5FA] warm-cream:stroke-[#8D7A02]"
+                className="stroke-[#C2410C] dark:stroke-[#60A5FA] warm-cream:stroke-[#8D7A02]"
               />
 
               {/* Subject 2: Reasoning */}
@@ -411,22 +411,22 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
                 cx="0"
                 cy="0"
                 r="22"
-                fill={effectiveIsDark ? "#0F162A" : isWarmCream ? "#FAF0DC" : "#EFF6FF"}
-                stroke={effectiveIsDark ? "rgba(59,130,246,0.2)" : isWarmCream ? "#E2D1B3" : "#DBEAFE"}
+                fill={effectiveIsDark ? "#0F162A" : isWarmCream ? "#FAF0DC" : "#FFF7ED"}
+                stroke={effectiveIsDark ? "rgba(59,130,246,0.2)" : isWarmCream ? "#E2D1B3" : "#FED7AA"}
                 strokeWidth="3"
-                className="fill-[#EFF6FF] dark:fill-[#0F162A] warm-cream:fill-[#FAF0DC] stroke-[#DBEAFE] dark:stroke-blue-500/20 warm-cream:stroke-[#E2D1B3]"
+                className="fill-[#FFF7ED] dark:fill-[#0F162A] warm-cream:fill-[#FAF0DC] stroke-[#FED7AA] dark:stroke-blue-500/20 warm-cream:stroke-[#E2D1B3]"
               />
-              <circle cx="0" cy="0" r="22" fill="none" stroke="#2563EB" strokeWidth="3" strokeDasharray="138" strokeDashoffset="40" strokeLinecap="round" transform="rotate(-90)" />
+              <circle cx="0" cy="0" r="22" fill="none" stroke={effectiveIsDark ? "#2563EB" : isWarmCream ? "#E1A837" : "#EA580C"} strokeWidth="3" strokeDasharray="138" strokeDashoffset="40" strokeLinecap="round" transform="rotate(-90)" />
               
               {/* Inner Book Icon */}
               <g transform="translate(-8.5, -9) scale(0.75)">
-                <path d="M 4 19.5 A 2.5 2.5 0 0 1 6.5 17 H 20" stroke={effectiveIsDark ? "#60A5FA" : "#1D4ED8"} strokeWidth="2" fill="none" strokeLinecap="round" />
-                <path d="M 6.5 2 H 20 V 22 H 6.5 A 2.5 2.5 0 0 1 4 19.5 V 4.5 A 2.5 2.5 0 0 1 6.5 2 Z" stroke={effectiveIsDark ? "#60A5FA" : "#1D4ED8"} strokeWidth="2" fill={effectiveIsDark ? "#1E293B" : "#DBEAFE"} strokeLinecap="round" />
-                <line x1="9" y1="7" x2="15" y2="7" stroke={effectiveIsDark ? "#93C5FD" : "#1E40AF"} strokeWidth="1.5" strokeLinecap="round" />
-                <line x1="9" y1="11" x2="14" y2="11" stroke={effectiveIsDark ? "#93C5FD" : "#1E40AF"} strokeWidth="1.5" strokeLinecap="round" />
+                <path d="M 4 19.5 A 2.5 2.5 0 0 1 6.5 17 H 20" stroke={effectiveIsDark ? "#60A5FA" : isWarmCream ? "#8D7A02" : "#C2410C"} strokeWidth="2" fill="none" strokeLinecap="round" />
+                <path d="M 6.5 2 H 20 V 22 H 6.5 A 2.5 2.5 0 0 1 4 19.5 V 4.5 A 2.5 2.5 0 0 1 6.5 2 Z" stroke={effectiveIsDark ? "#60A5FA" : isWarmCream ? "#8D7A02" : "#C2410C"} strokeWidth="2" fill={effectiveIsDark ? "#1E293B" : isWarmCream ? "#FAF0DC" : "#FFEDD5"} strokeLinecap="round" />
+                <line x1="9" y1="7" x2="15" y2="7" stroke={effectiveIsDark ? "#93C5FD" : isWarmCream ? "#8D7A02" : "#C2410C"} strokeWidth="1.5" strokeLinecap="round" />
+                <line x1="9" y1="11" x2="14" y2="11" stroke={effectiveIsDark ? "#93C5FD" : isWarmCream ? "#8D7A02" : "#C2410C"} strokeWidth="1.5" strokeLinecap="round" />
               </g>
 
-              <text x="0" y="15" fill={effectiveIsDark ? "#93C5FD" : "#1E40AF"} fontSize="5.5" fontWeight="black" textAnchor="middle" className="fill-[#1E40AF] dark:fill-[#93C5FD]">
+              <text x="0" y="15" fill={effectiveIsDark ? "#93C5FD" : isWarmCream ? "#8D7A02" : "#C2410C"} fontSize="5.5" fontWeight="black" textAnchor="middle" className="fill-[#C2410C] dark:fill-[#93C5FD] warm-cream:fill-[#8D7A02]">
                 TRACK
               </text>
 
@@ -440,7 +440,7 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
         {/* Title & CTA */}
         <div className="mt-3 flex flex-col items-center gap-3 w-full">
           <h2 className={`text-lg sm:text-xl font-black tracking-tight transition-colors font-sans ${
-            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-slate-900 dark:text-white group-hover:text-amber-500 dark:group-hover:text-amber-400'
+            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-stone-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-amber-400'
           }`}>
             Syllabus Explorer
           </h2>
@@ -465,13 +465,13 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
         className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1.5 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden backdrop-blur-xl ${
           isWarmCream
             ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837]/70 shadow-[0_10px_30px_-5px_rgba(56,55,13,0.07)] hover:shadow-[0_20px_40px_-8px_rgba(225,168,55,0.18)]'
-            : 'bg-white dark:bg-[#0D101E]/95 border border-slate-200/90 dark:border-white/[0.08] hover:border-amber-500/60 dark:hover:border-amber-400/40 shadow-[0_10px_30px_-5px_rgba(15,23,42,0.08)] hover:shadow-[0_20px_40px_-8px_rgba(245,158,11,0.18)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
+            : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF4E8] dark:from-[#0D101E]/95 dark:via-[#0D101E]/95 dark:to-[#0D101E]/95 border border-orange-200/80 dark:border-white/[0.08] hover:border-orange-400/80 dark:hover:border-amber-400/40 shadow-[0_10px_30px_-5px_rgba(234,88,12,0.10),0_2px_6px_rgba(15,23,42,0.03)] hover:shadow-[0_20px_42px_-8px_rgba(249,115,22,0.20)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
         }`}
         title="Open Mock Test Tracker & Performance Analytics"
       >
         {/* Subtle Ambient Hover Glow */}
         <div className={`absolute -top-12 -right-12 w-40 h-40 rounded-full blur-2xl transition-all pointer-events-none ${
-          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'bg-amber-500/10 dark:bg-amber-500/15 group-hover:bg-amber-500/25'
+          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'bg-orange-400/15 dark:bg-amber-500/15 group-hover:bg-orange-500/25 dark:group-hover:bg-amber-500/25'
         }`} />
 
         {/* Top Feature Tag */}
@@ -572,7 +572,7 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
         {/* Title & CTA */}
         <div className="mt-3 flex flex-col items-center gap-3 w-full">
           <h2 className={`text-lg sm:text-xl font-black tracking-tight transition-colors font-sans ${
-            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-slate-900 dark:text-white group-hover:text-amber-500 dark:group-hover:text-amber-400'
+            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-stone-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-amber-400'
           }`}>
             Mock Test Tracker
           </h2>
@@ -597,13 +597,13 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
         className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1.5 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden backdrop-blur-xl ${
           isWarmCream
             ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837]/70 shadow-[0_10px_30px_-5px_rgba(56,55,13,0.07)] hover:shadow-[0_20px_40px_-8px_rgba(225,168,55,0.18)]'
-            : 'bg-white dark:bg-[#0D101E]/95 border border-slate-200/90 dark:border-white/[0.08] hover:border-amber-500/60 dark:hover:border-amber-400/40 shadow-[0_10px_30px_-5px_rgba(15,23,42,0.08)] hover:shadow-[0_20px_40px_-8px_rgba(245,158,11,0.18)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
+            : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF4E8] dark:from-[#0D101E]/95 dark:via-[#0D101E]/95 dark:to-[#0D101E]/95 border border-orange-200/80 dark:border-white/[0.08] hover:border-orange-400/80 dark:hover:border-amber-400/40 shadow-[0_10px_30px_-5px_rgba(234,88,12,0.10),0_2px_6px_rgba(15,23,42,0.03)] hover:shadow-[0_20px_42px_-8px_rgba(249,115,22,0.20)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
         }`}
         title="Open Mock Study Portals & Practice Platforms"
       >
         {/* Subtle Ambient Hover Glow */}
         <div className={`absolute -top-12 -right-12 w-40 h-40 rounded-full blur-2xl transition-all pointer-events-none ${
-          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'bg-amber-500/10 dark:bg-amber-500/15 group-hover:bg-amber-500/25'
+          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'bg-orange-400/15 dark:bg-amber-500/15 group-hover:bg-orange-500/25 dark:group-hover:bg-amber-500/25'
         }`} />
 
         {/* Top Feature Tag */}
@@ -833,7 +833,7 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
         {/* Title & CTA */}
         <div className="mt-3 flex flex-col items-center gap-3 w-full">
           <h2 className={`text-lg sm:text-xl font-black tracking-tight transition-colors font-sans ${
-            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-slate-900 dark:text-white group-hover:text-amber-500 dark:group-hover:text-amber-400'
+            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-stone-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-amber-400'
           }`}>
             Mock & Study Portals
           </h2>

@@ -94,7 +94,7 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
       isWarmCream
         ? 'bg-gradient-to-b from-[#241E06] via-[#1B1604] to-[#100D02] text-[#F8FAFC] border border-[#E1A837]/35 shadow-[0_20px_50px_rgba(56,55,13,0.22)]'
         : isLight
-        ? 'bg-gradient-to-b from-white via-[#F8FAFC] to-[#EEF4FF] text-slate-800 border border-slate-200/90 shadow-[0_16px_40px_-10px_rgba(15,23,42,0.08),0_2px_8px_rgba(0,0,0,0.03)]'
+        ? 'bg-gradient-to-br from-white via-[#FFFBF6] to-[#FFEDD5] text-stone-900 border border-orange-200/90 shadow-[0_18px_45px_-12px_rgba(234,88,12,0.14),0_4px_12px_rgba(249,115,22,0.06)]'
         : 'bg-gradient-to-b from-[#12162A] via-[#0D101E] to-[#080A16] text-[#F8FAFC] border border-white/10 dark:border-white/[0.08] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)]'
     }`}>
       {/* 🌟 Atmospheric Golden Background Lighting */}
@@ -102,14 +102,14 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
         isWarmCream
           ? 'bg-gradient-to-b from-amber-400/25 via-[#E1A837]/10 to-transparent'
           : isLight
-          ? 'bg-gradient-to-b from-amber-400/20 via-sky-400/10 to-transparent'
+          ? 'bg-gradient-to-b from-orange-400/25 via-amber-300/15 to-transparent'
           : 'bg-gradient-to-b from-amber-400/15 via-blue-500/5 to-transparent'
       }`} />
       <div className={`absolute -bottom-16 -left-10 w-48 h-48 rounded-full blur-[70px] pointer-events-none ${
-        isWarmCream ? 'bg-[#E1A837]/15' : isLight ? 'bg-sky-400/15' : 'bg-blue-500/10'
+        isWarmCream ? 'bg-[#E1A837]/15' : isLight ? 'bg-orange-400/20' : 'bg-blue-500/10'
       }`} />
       <div className={`absolute -bottom-16 -right-10 w-48 h-48 rounded-full blur-[70px] pointer-events-none ${
-        isWarmCream ? 'bg-[#8D7A02]/20' : isLight ? 'bg-indigo-400/15' : 'bg-indigo-500/10'
+        isWarmCream ? 'bg-[#8D7A02]/20' : isLight ? 'bg-amber-400/20' : 'bg-indigo-500/10'
       }`} />
 
       {/* Modern Radial Dot Matrix Accent */}
@@ -148,13 +148,17 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
           {/* Main Title: Compact Bold Sans Typography with Platinum & 3D Gold Sheen */}
           <div className="relative my-2 sm:my-2.5 flex items-center justify-center">
             {/* Ambient Breathing Background Glow Disc behind Title */}
-            <div className="absolute -inset-x-10 -inset-y-5 bg-gradient-to-r from-blue-500/0 via-amber-400/15 to-orange-500/15 rounded-full blur-2xl pointer-events-none animate-pulse-slow opacity-80" />
+            <div className={`absolute -inset-x-10 -inset-y-5 rounded-full blur-2xl pointer-events-none animate-pulse-slow opacity-80 ${
+              isLight
+                ? 'bg-gradient-to-r from-orange-400/0 via-amber-400/20 to-orange-500/25'
+                : 'bg-gradient-to-r from-blue-500/0 via-amber-400/15 to-orange-500/15'
+            }`} />
 
             <h1 className="relative font-sans font-black tracking-tight text-4xl sm:text-5xl md:text-6xl leading-none select-none flex items-center justify-center gap-3 sm:gap-4 flex-wrap group cursor-default transition-transform duration-300 hover:scale-[1.02]">
               {/* "SYLLABUS" */}
               <span className={`relative ${
                 isLight
-                  ? 'bg-gradient-to-r from-slate-950 via-slate-800 to-indigo-950 bg-clip-text text-transparent drop-shadow-[0_2px_8px_rgba(15,23,42,0.12)]'
+                  ? 'bg-gradient-to-r from-stone-950 via-stone-800 to-orange-800 bg-clip-text text-transparent drop-shadow-[0_2px_8px_rgba(234,88,12,0.12)]'
                   : 'animate-syllabus-shimmer drop-shadow-[0_4px_16px_rgba(0,0,0,0.85)]'
               }`}>
                 SYLLABUS

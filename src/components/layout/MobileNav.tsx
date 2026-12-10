@@ -126,7 +126,7 @@ export const MobileNav: React.FC<MobileNavProps> = ({
 
   // Seamless background adaptation for the dock in Dark / Light / Warm-Cream modes
   const isWarmCream = theme === 'warm-cream';
-  const pageBgColor = isWarmCream ? '#FAF3E7' : isDark ? '#090A12' : '#F8FAFC';
+  const pageBgColor = isWarmCream ? '#FAF3E7' : isDark ? '#090A12' : '#FFFDF9';
   const navBgColor = isWarmCream ? '#FFFDF8' : isDark ? '#121422' : '#FFFFFF';
 
   return (
@@ -148,14 +148,14 @@ export const MobileNav: React.FC<MobileNavProps> = ({
             ? 'bg-[#FFFDF8] border border-[#E2D1B3] shadow-[0_14px_36px_rgba(74,53,30,0.12),0_2px_8px_rgba(74,53,30,0.04)]'
             : isDark
             ? 'bg-[#121422] border border-white/[0.08] shadow-[0_16px_40px_rgba(0,0,0,0.85),0_0_0_1px_rgba(255,255,255,0.06)]'
-            : 'bg-white border border-slate-200/90 shadow-[0_14px_36px_rgba(15,23,42,0.12),0_2px_8px_rgba(15,23,42,0.04)]'
+            : 'bg-gradient-to-r from-white via-[#FFFDF9] to-[#FFF7ED] border border-orange-200/85 shadow-[0_14px_36px_rgba(234,88,12,0.12),0_2px_8px_rgba(15,23,42,0.04)]'
         }`}
       >
         {/* Top Ambient Subtle Glass Bevel */}
         <div className={`absolute top-0 left-6 right-6 h-[1px] pointer-events-none ${
           isWarmCream
             ? 'bg-gradient-to-r from-transparent via-[#E1A837]/35 to-transparent'
-            : 'bg-gradient-to-r from-transparent via-purple-500/30 dark:via-purple-400/30 to-transparent'
+            : 'bg-gradient-to-r from-transparent via-orange-400/40 dark:via-purple-400/30 to-transparent'
         }`} />
 
         {/* Sliding Magic Indicator Track & Notch Scoop Circle */}
