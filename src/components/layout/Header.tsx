@@ -20,7 +20,9 @@ import {
   Trash2,
   Check,
   Target,
-  User
+  User,
+  Maximize2,
+  Minimize2
 } from 'lucide-react';
 import { usePinLock } from '../../context/PinLockContext';
 import { soundManager } from '../../utils/soundEffects';
@@ -77,6 +79,61 @@ export const Header: React.FC<HeaderProps> = ({
   const [isAddExamModalOpen, setIsAddExamModalOpen] = useState(false);
   const [isPwaModalOpen, setIsPwaModalOpen] = useState(false);
   const [isOnline, setIsOnline] = useState<boolean>(() => typeof navigator !== 'undefined' ? navigator.onLine : true);
+  const getFullscreenElement = () =>
+    typeof document !== 'undefined'
+      ? document.fullscreenElement ||
+        (document as Document & { webkitFullscreenElement?: Element | null }).webkitFullscreenElement ||
+        null
+      : null;
+  const isFullscreenSupported =
+    typeof document !== 'undefined' &&
+    Boolean(
+      document.fullscreenEnabled ??
+        (document as Document & { webkitFullscreenEnabled?: boolean }).webkitFullscreenEnabled ??
+        document.documentElement?.requestFullscreen ??
+        (document.documentElement as HTMLElement & { webkitRequestFullscreen?: () => Promise<void> })?.webkitRequestFullscreen
+    );
+  const [isFullscreen, setIsFullscreen] = useState<boolean>(() => Boolean(getFullscreenElement()));
+
+  useEffect(() => {
+    const handleFullscreenChange = () => {
+      setIsFullscreen(Boolean(getFullscreenElement()));
+    };
+    document.addEventListener('fullscreenchange', handleFullscreenChange);
+    document.addEventListener('webkitfullscreenchange', handleFullscreenChange);
+    return () => {
+      document.removeEventListener('fullscreenchange', handleFullscreenChange);
+      document.removeEventListener('webkitfullscreenchange', handleFullscreenChange);
+    };
+  }, []);
+
+  const toggleFullscreen = async () => {
+    soundManager.playClick();
+    haptics.light();
+    try {
+      if (!getFullscreenElement()) {
+        const root = document.documentElement as HTMLElement & {
+          webkitRequestFullscreen?: () => Promise<void> | void;
+        };
+        if (root.requestFullscreen) {
+          await root.requestFullscreen();
+        } else if (root.webkitRequestFullscreen) {
+          await root.webkitRequestFullscreen();
+        }
+      } else {
+        const doc = document as Document & {
+          webkitExitFullscreen?: () => Promise<void> | void;
+        };
+        if (document.exitFullscreen) {
+          await document.exitFullscreen();
+        } else if (doc.webkitExitFullscreen) {
+          await doc.webkitExitFullscreen();
+        }
+      }
+    } catch {
+      // Ignore browser-blocked or user-cancelled fullscreen transitions
+    }
+  };
 
   const dueRevisionsSafe = Array.isArray(dueRevisions) ? dueRevisions : [];
   const dueRevisionCount = dueRevisionsSafe.length;
@@ -457,6 +514,32 @@ export const Header: React.FC<HeaderProps> = ({
             >
               <Download className={`w-3.5 h-3.5 ${isWarmCream ? "text-[#8D7A02]" : "text-orange-600 dark:text-blue-400"}`} />
               <span className="hidden sm:inline">Install App</span>
+            </button>
+          )}
+
+          {/* Full Screen Mode Toggle */}
+          {isFullscreenSupported && (
+            <button
+              type="button"
+              onClick={toggleFullscreen}
+              className={`group relative h-9 w-9 rounded-full transition-all cursor-pointer shadow-2xs active:scale-90 shrink-0 flex items-center justify-center overflow-hidden ${
+                isWarmCream
+                  ? isFullscreen
+                    ? 'bg-[#FAF0DC] border border-[#E1A837] text-[#8D7A02] shadow-[0_0_12px_rgba(225,168,55,0.25)]'
+                    : 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837] text-[#8D7A02]'
+                  : isFullscreen
+                    ? 'bg-gradient-to-br from-[#CC4309] to-[#B83908] dark:from-amber-500/20 dark:to-orange-500/20 border border-orange-500/60 dark:border-amber-400/50 text-white dark:text-amber-300 shadow-[0_4px_12px_rgba(194,65,12,0.28)] dark:shadow-[0_0_12px_rgba(245,158,11,0.2)]'
+                    : 'bg-gradient-to-b from-white to-orange-50/70 dark:from-[#131522] dark:to-[#131522] border border-orange-200/90 dark:border-white/10 text-orange-600 hover:text-orange-700 dark:text-slate-300 dark:hover:text-white hover:border-orange-400/70 dark:hover:border-white/30'
+              }`}
+              title={isFullscreen ? "Exit Full Screen (Esc)" : "Enter Full Screen"}
+              aria-label={isFullscreen ? "Exit full screen" : "Enter full screen"}
+              aria-pressed={isFullscreen}
+            >
+              {isFullscreen ? (
+                <Minimize2 className="w-4 h-4 transition-transform duration-300 group-hover:scale-95" />
+              ) : (
+                <Maximize2 className="w-4 h-4 transition-transform duration-300 group-hover:scale-110" />
+              )}
             </button>
           )}
 
