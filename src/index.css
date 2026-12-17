@@ -5710,6 +5710,59 @@ dialog.html-reader-dialog[open] {
   flex-direction: column;
 }
 
+/* Horizontal Tab/Set Rail Edge Fade & Active Underline (WCAG 1.4.1 shape cue) */
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@keyframes vocab-reveal-fade-start {
+  to {
+    --fade-start: var(--fade-size);
+  }
+}
+
+@keyframes vocab-hide-fade-end {
+  from {
+    --fade-end: var(--fade-size);
+  }
+}
+
+@supports (animation-timeline: scroll(self inline)) {
+  .vocab-scroll-fade-rail {
+    --fade-size: 2.25rem;
+    scroll-padding-inline: var(--fade-size);
+    mask:
+      linear-gradient(black, black) no-clip subtract,
+      linear-gradient(to right, black, transparent) 0 0 / var(--fade-start) 100% no-repeat no-clip,
+      linear-gradient(to right, transparent, black) 100% 0 / var(--fade-end) 100% no-repeat no-clip;
+    animation: vocab-reveal-fade-start linear both, vocab-hide-fade-end linear both;
+    animation-timeline: scroll(self inline);
+    animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
+  }
+}
+
+.vocab-tab-selected {
+  position: relative;
+}
+
+.vocab-tab-selected::after {
+  content: "";
+  position: absolute;
+  inset: auto 0.5rem -1px;
+  border-block-end: 2.5px solid currentColor;
+  border-radius: 999px;
+  opacity: 0.9;
+}
+
+
 
 
 

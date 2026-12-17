@@ -28,8 +28,12 @@ import {
   X,
   Trophy,
   Copy,
-  Check
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  LayoutGrid
 } from 'lucide-react';
+import { useTheme } from '../../context/ThemeContext';
 import { PICTURE_VOCAB_WORDS, PictureVocabWord } from '../../data/pictureVocabData';
 import {
   generateSetExamQuestions,
@@ -84,10 +88,16 @@ const ACCENT_STYLES: Record<
 };
 
 export const PictureVocabView: React.FC = () => {
+  const { isDark, theme } = useTheme();
+  const isWarmCream = theme === 'warm-cream';
+  const isLight = !isDark && !isWarmCream;
+
   const [viewMode, setViewMode] = useState<'cards' | 'flashcards' | 'quiz'>('cards');
   const [searchQuery, setSearchQuery] = useState('');
   const [filterMode, setFilterMode] = useState<'all' | 'unmastered' | 'mastered' | 'starred'>('all');
   const [batchRange, setBatchRange] = useState<string>('1-20');
+  const [isSetGridOpen, setIsSetGridOpen] = useState(false);
+  const setRailRef = useRef<HTMLDivElement>(null);
 
   const [masteredIds, setMasteredIds] = useState<Set<string>>(() => {
     try {
@@ -425,48 +435,169 @@ export const PictureVocabView: React.FC = () => {
   const progressPct = totalCount > 0 ? Math.round((masteredCount / totalCount) * 100) : 0;
 
   const batchOptions = useMemo(() => {
-    const opts: { id: string; label: string }[] = [];
+    const opts: { id: string; label: string; totalInSet: number; masteredInSet: number }[] = [];
     for (let start = 1; start <= totalCount; start += 20) {
       const end = Math.min(start + 19, totalCount);
-      opts.push({ id: `${start}-${end}`, label: `#${start}–${end}` });
+      const slice = PICTURE_VOCAB_WORDS.filter(w => w.sno >= start && w.sno <= end);
+      const masteredInSlice = slice.reduce((acc, w) => acc + (masteredIds.has(w.id) ? 1 : 0), 0);
+      opts.push({
+        id: `${start}-${end}`,
+        label: `#${start}–${end}`,
+        totalInSet: slice.length,
+        masteredInSet: masteredInSlice
+      });
     }
-    opts.push({ id: 'all', label: `All (${totalCount})` });
+    opts.push({
+      id: 'all',
+      label: `All (${totalCount})`,
+      totalInSet: totalCount,
+      masteredInSet: masteredIds.size
+    });
     return opts;
-  }, [totalCount]);
+  }, [totalCount, masteredIds]);
+
+  const activeBatchMeta = useMemo(
+    () => batchOptions.find(b => b.id === batchRange) || batchOptions[0],
+    [batchOptions, batchRange]
+  );
+
+  const handleSelectBatch = (batchId: string) => {
+    soundManager.playClick();
+    setBatchRange(batchId);
+    hasRecordedAttemptRef.current = false;
+    setFlashcardIndex(0);
+    setIsFlashcardFlipped(false);
+    setQuizIndex(0);
+    setQuizAnswers({});
+    setQuizMarkedIds(new Set());
+    setQuizVisitedIds(new Set());
+    setQuizFinished(false);
+    setExamReviewFilter('all');
+    setShowExamHistory(false);
+    setLastSubmittedAt(null);
+  };
+
+  useEffect(() => {
+    const rail = setRailRef.current;
+    if (!rail) return;
+    const activeBtn = rail.querySelector(`[data-set-id="${batchRange}"]`) as HTMLElement | null;
+    if (activeBtn && typeof activeBtn.scrollIntoView === 'function') {
+      activeBtn.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+    }
+  }, [batchRange]);
+
+  const scrollSetRailBy = (delta: number) => {
+    const rail = setRailRef.current;
+    if (!rail) return;
+    soundManager.playClick();
+    rail.scrollBy({ left: delta, behavior: 'smooth' });
+  };
 
   return (
     <div className="space-y-4 animate-fade-in">
-      {/* Header Banner */}
-      <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-violet-500/10 via-indigo-500/10 to-amber-500/10 dark:from-violet-950/35 dark:via-indigo-950/30 dark:to-[#121424] border border-violet-300/70 dark:border-violet-500/25 shadow-xs space-y-3">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
-          <div className="flex items-start sm:items-center gap-3">
-            <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-violet-600 to-indigo-600 text-white flex items-center justify-center shadow-md shrink-0">
-              <ImageIcon className="w-5 h-5" />
+      {/* Studio Cockpit Header Banner */}
+      <div
+        className={`relative overflow-hidden p-4 sm:p-6 rounded-2xl sm:rounded-3xl border transition-all duration-300 space-y-4 ${
+          isDark
+            ? 'bg-gradient-to-br from-[#13162B] via-[#0E1122] to-[#080A15] border-white/[0.09] shadow-[0_18px_45px_rgba(0,0,0,0.55)]'
+            : isWarmCream
+              ? 'bg-[#FFFDF8] border-[#E2D1B3] shadow-[0_10px_28px_rgba(56,55,13,0.08)]'
+              : 'bg-gradient-to-br from-white via-[#FFFBF7] to-[#FFF2E2] border-orange-200/90 shadow-[0_12px_32px_-8px_rgba(234,88,12,0.12)]'
+        }`}
+      >
+        {/* Subtle Ambient Glows */}
+        <div
+          className={`pointer-events-none absolute -top-20 -right-12 w-64 h-64 rounded-full blur-3xl ${
+            isDark
+              ? 'bg-violet-600/20'
+              : isWarmCream
+                ? 'bg-[#E1A837]/15'
+                : 'bg-orange-400/20'
+          }`}
+        />
+        <div
+          className={`pointer-events-none absolute -bottom-20 left-1/4 w-56 h-56 rounded-full blur-3xl ${
+            isDark
+              ? 'bg-indigo-500/15'
+              : isWarmCream
+                ? 'bg-amber-400/10'
+                : 'bg-amber-400/15'
+          }`}
+        />
+
+        <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          {/* Brand & Context */}
+          <div className="flex items-start sm:items-center gap-3.5">
+            <div
+              className={`w-12 h-12 rounded-2xl flex items-center justify-center shadow-lg shrink-0 ${
+                isDark
+                  ? 'bg-gradient-to-br from-violet-500 via-indigo-600 to-purple-700 text-white shadow-violet-600/30 ring-1 ring-white/20'
+                  : isWarmCream
+                    ? 'bg-gradient-to-br from-[#E1A837] to-[#8D7A02] text-white'
+                    : 'bg-gradient-to-br from-orange-500 via-[#EA580C] to-[#C2410C] text-white shadow-orange-500/25'
+              }`}
+            >
+              <ImageIcon className="w-6 h-6" />
             </div>
-            <div>
+            <div className="space-y-1">
               <div className="flex items-center gap-2 flex-wrap">
-                <h3 className="text-base sm:text-lg font-black text-slate-900 dark:text-white warm-cream:text-[#38370D]">
+                <h3 className="text-lg sm:text-xl font-black tracking-tight text-stone-900 dark:text-white warm-cream:text-[#38370D]">
                   Picture Vocabulary Studio
                 </h3>
-                <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-violet-500/15 text-violet-700 dark:text-violet-300 border border-violet-500/30">
-                  {totalCount} Illustrated Words
+                <span
+                  className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold border ${
+                    isDark
+                      ? 'bg-violet-500/15 text-violet-300 border-violet-400/30'
+                      : isWarmCream
+                        ? 'bg-[#FAF0DC] text-[#7D6C02] border-[#E1A837]/40'
+                        : 'bg-orange-100/90 text-orange-800 border-orange-300/70'
+                  }`}
+                >
+                  {totalCount.toLocaleString()} Illustrated Words
+                </span>
+                <span
+                  className={`hidden sm:inline-flex px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold border ${
+                    isDark
+                      ? 'bg-white/[0.06] text-slate-200 border-white/10'
+                      : isWarmCream
+                        ? 'bg-white text-[#655602] border-[#E2D1B3]'
+                        : 'bg-white/90 text-stone-700 border-orange-200/80'
+                  }`}
+                >
+                  Active: {activeBatchMeta?.label}
                 </span>
               </div>
-              <p className="text-xs text-slate-600 dark:text-slate-300 warm-cream:text-[#655602]">
-                Visual memory cards with Hindi meanings, memory tricks, synonyms, antonyms & real examples
+              <p className="text-xs sm:text-[13px] text-stone-600 dark:text-slate-300 warm-cream:text-[#655602] font-medium">
+                Visual memory cards with Hindi meanings, memory tricks, synonyms, antonyms &amp; SSC-pattern exams
               </p>
             </div>
           </div>
 
-          {/* Mode Switcher */}
-          <div className="flex items-center gap-1 p-1 rounded-xl bg-white/90 dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 self-start md:self-auto shrink-0">
+          {/* Mode Switcher Tabs */}
+          <div
+            role="tablist"
+            aria-label="Picture Vocabulary study mode"
+            className={`inline-flex items-center gap-1 p-1.5 rounded-2xl border self-start lg:self-auto shrink-0 ${
+              isDark
+                ? 'bg-[#090B15]/90 border-white/10 shadow-inner'
+                : isWarmCream
+                  ? 'bg-[#FAF0DC] border-[#E2D1B3]'
+                  : 'bg-white/90 border-orange-200/90 shadow-xs'
+            }`}
+          >
             <button
               type="button"
+              role="tab"
+              aria-selected={viewMode === 'cards'}
               onClick={() => { soundManager.playClick(); setViewMode('cards'); }}
-              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition-all ${
+              className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer transition-all ${
                 viewMode === 'cards'
-                  ? 'bg-violet-600 text-white shadow-xs'
-                  : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5'
+                  ? isDark
+                    ? 'vocab-tab-selected bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-[0_4px_14px_rgba(124,58,237,0.4)]'
+                    : isWarmCream
+                      ? 'vocab-tab-selected bg-[#8D7A02] text-white shadow-xs'
+                      : 'vocab-tab-selected bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white shadow-[0_4px_12px_rgba(194,65,12,0.3)]'
+                  : 'text-stone-600 dark:text-slate-300 hover:bg-orange-50 dark:hover:bg-white/[0.06]'
               }`}
             >
               <BookOpen className="w-3.5 h-3.5" />
@@ -474,16 +605,22 @@ export const PictureVocabView: React.FC = () => {
             </button>
             <button
               type="button"
+              role="tab"
+              aria-selected={viewMode === 'flashcards'}
               onClick={() => {
                 soundManager.playClick();
                 setViewMode('flashcards');
                 setFlashcardIndex(0);
                 setIsFlashcardFlipped(false);
               }}
-              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition-all ${
+              className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer transition-all ${
                 viewMode === 'flashcards'
-                  ? 'bg-violet-600 text-white shadow-xs'
-                  : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5'
+                  ? isDark
+                    ? 'vocab-tab-selected bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-[0_4px_14px_rgba(124,58,237,0.4)]'
+                    : isWarmCream
+                      ? 'vocab-tab-selected bg-[#8D7A02] text-white shadow-xs'
+                      : 'vocab-tab-selected bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white shadow-[0_4px_12px_rgba(194,65,12,0.3)]'
+                  : 'text-stone-600 dark:text-slate-300 hover:bg-orange-50 dark:hover:bg-white/[0.06]'
               }`}
             >
               <Layers className="w-3.5 h-3.5" />
@@ -491,15 +628,21 @@ export const PictureVocabView: React.FC = () => {
             </button>
             <button
               type="button"
+              role="tab"
+              aria-selected={viewMode === 'quiz'}
               onClick={() => {
                 soundManager.playClick();
                 setViewMode('quiz');
                 handleResetQuiz(false);
               }}
-              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition-all ${
+              className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer transition-all ${
                 viewMode === 'quiz'
-                  ? 'bg-violet-600 text-white shadow-xs'
-                  : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5'
+                  ? isDark
+                    ? 'vocab-tab-selected bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-[0_4px_14px_rgba(124,58,237,0.4)]'
+                    : isWarmCream
+                      ? 'vocab-tab-selected bg-[#8D7A02] text-white shadow-xs'
+                      : 'vocab-tab-selected bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white shadow-[0_4px_12px_rgba(194,65,12,0.3)]'
+                  : 'text-stone-600 dark:text-slate-300 hover:bg-orange-50 dark:hover:bg-white/[0.06]'
               }`}
             >
               <ClipboardCheck className="w-3.5 h-3.5" />
@@ -508,117 +651,327 @@ export const PictureVocabView: React.FC = () => {
           </div>
         </div>
 
-        {/* Progress Strip */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-violet-200/70 dark:border-white/10">
-          <div className="flex items-center gap-3 text-xs font-bold text-slate-700 dark:text-slate-300">
-            <span className="flex items-center gap-1 text-emerald-600 dark:text-emerald-400">
+        {/* Bottom Mastery KPI & Progress Strip */}
+        <div
+          className={`relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-3 pt-3.5 border-t ${
+            isDark
+              ? 'border-white/[0.08]'
+              : isWarmCream
+                ? 'border-[#E2D1B3]'
+                : 'border-orange-200/75'
+          }`}
+        >
+          <div className="flex items-center gap-2 flex-wrap">
+            <span
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-bold border ${
+                isDark
+                  ? 'bg-emerald-500/10 text-emerald-300 border-emerald-500/25'
+                  : 'bg-emerald-50 text-emerald-700 border-emerald-200/80'
+              }`}
+            >
               <CheckCircle2 className="w-3.5 h-3.5" />
-              <span>{masteredCount}/{totalCount} Mastered ({progressPct}%)</span>
+              <span>{masteredCount} / {totalCount} Mastered</span>
             </span>
-            <span className="text-slate-300 dark:text-slate-600">•</span>
-            <span className="flex items-center gap-1 text-amber-600 dark:text-amber-400">
+
+            <span
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-bold border ${
+                isDark
+                  ? 'bg-amber-500/10 text-amber-300 border-amber-500/25'
+                  : 'bg-amber-50 text-amber-800 border-amber-200/80'
+              }`}
+            >
               <Star className="w-3.5 h-3.5 fill-amber-500 text-amber-500" />
               <span>{starredIds.size} Starred</span>
             </span>
-          </div>
-          <div className="w-full sm:w-48 h-2 rounded-full bg-slate-200 dark:bg-white/10 overflow-hidden">
-            <div
-              className="h-full bg-gradient-to-r from-violet-500 via-indigo-500 to-emerald-500 transition-all duration-300"
-              style={{ width: `${progressPct}%` }}
-            />
-          </div>
-        </div>
-      </div>
 
-      {/* Batch Range Pills (Applies to Cards, Flashcards & Quiz) */}
-      <div className="flex items-center gap-1.5 flex-wrap">
-        <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mr-1">
-          Set:
-        </span>
-        {batchOptions.map(b => (
-          <button
-            key={b.id}
-            type="button"
-            onClick={() => {
-              soundManager.playClick();
-              setBatchRange(b.id);
-              hasRecordedAttemptRef.current = false;
-              setFlashcardIndex(0);
-              setIsFlashcardFlipped(false);
-              setQuizIndex(0);
-              setQuizAnswers({});
-              setQuizMarkedIds(new Set());
-              setQuizVisitedIds(new Set());
-              setQuizFinished(false);
-              setExamReviewFilter('all');
-              setShowExamHistory(false);
-              setLastSubmittedAt(null);
-            }}
-            className={`px-2.5 py-1 rounded-lg text-xs font-bold cursor-pointer transition-all ${
-              batchRange === b.id && (!searchQuery.trim() || viewMode === 'quiz')
-                ? 'bg-indigo-600 text-white shadow-xs'
-                : 'bg-white dark:bg-[#0E101B] text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10 hover:border-indigo-400'
-            }`}
-          >
-            {b.label}
-          </button>
-        ))}
-      </div>
-
-      {/* Search & Filter Row (Visible in Cards & Flashcards modes) */}
-      {viewMode !== 'quiz' && (
-        <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5">
-          <div className="relative flex-1">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
-            <input
-              type="text"
-              value={searchQuery}
-              onChange={e => {
-                setSearchQuery(e.target.value);
-                setFlashcardIndex(0);
-              }}
-              placeholder="Search word, Hindi meaning, trick, or synonym..."
-              className="w-full pl-9 pr-8 py-2 rounded-xl bg-white dark:bg-[#0E101B] border border-slate-200 dark:border-white/10 text-xs sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-violet-500"
-            />
-            {searchQuery && (
-              <button
-                type="button"
-                onClick={() => setSearchQuery('')}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-white cursor-pointer"
-                aria-label="Clear search"
+            {activeBatchMeta && (
+              <span
+                className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-mono font-bold border ${
+                  isDark
+                    ? 'bg-white/[0.05] text-slate-300 border-white/10'
+                    : 'bg-white/90 text-stone-700 border-orange-200/80'
+                }`}
               >
-                <X className="w-3.5 h-3.5" />
-              </button>
+                <span>Set Progress:</span>
+                <strong className={isDark ? 'text-white' : 'text-orange-700'}>
+                  {activeBatchMeta.masteredInSet}/{activeBatchMeta.totalInSet}
+                </strong>
+              </span>
             )}
           </div>
 
-          <div className="flex items-center gap-1.5 flex-wrap">
-            {[
-              { id: 'all', label: `All (${totalCount})` },
-              { id: 'unmastered', label: `To Learn (${totalCount - masteredCount})` },
-              { id: 'mastered', label: `Mastered (${masteredCount})` },
-              { id: 'starred', label: `Starred (${starredIds.size})` }
-            ].map(tab => (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => {
-                  soundManager.playClick();
-                  setFilterMode(tab.id as any);
-                  setFlashcardIndex(0);
-                }}
-                className={`px-2.5 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition-all ${
-                  filterMode === tab.id
-                    ? 'bg-violet-600 text-white shadow-xs'
-                    : 'bg-white dark:bg-[#0E101B] text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10 hover:bg-slate-50 dark:hover:bg-white/5'
+          <div className="flex items-center gap-3 w-full md:w-72">
+            <div className="flex-1 h-2.5 rounded-full bg-stone-200/80 dark:bg-white/10 overflow-hidden p-[1px]">
+              <div
+                className={`h-full rounded-full transition-all duration-500 ${
+                  isLight
+                    ? 'bg-gradient-to-r from-orange-500 via-amber-500 to-emerald-500'
+                    : 'bg-gradient-to-r from-violet-500 via-indigo-400 to-emerald-400'
                 }`}
-              >
-                {tab.label}
-              </button>
-            ))}
+                style={{ width: `${Math.max(progressPct, progressPct > 0 ? 3 : 0)}%` }}
+              />
+            </div>
+            <span
+              className={`px-2 py-0.5 rounded-lg text-[11px] font-mono font-black tabular-nums border shrink-0 ${
+                isDark
+                  ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                  : 'bg-white text-emerald-700 border-emerald-200'
+              }`}
+            >
+              {progressPct}%
+            </span>
           </div>
         </div>
-      )}
+      </div>
+
+      {/* Unified Studio Command Bar: Single-Row Scrollable Sets Rail + Search & Filters */}
+      <div
+        className={`p-3 sm:p-4 rounded-2xl border space-y-3 transition-all ${
+          isDark
+            ? 'bg-[#0E1120]/95 border-white/[0.08] shadow-[0_10px_28px_rgba(0,0,0,0.45)]'
+            : isWarmCream
+              ? 'bg-[#FFFDF8] border-[#E2D1B3] shadow-xs'
+              : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF6EC] border-orange-200/85 shadow-[0_8px_24px_-6px_rgba(234,88,12,0.09)]'
+        }`}
+      >
+        {/* Row 1: Compact Horizontal Set Rail + All Sets Grid Toggle */}
+        <div className="space-y-2.5">
+          <div className="flex items-center gap-2">
+            <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-stone-500 dark:text-slate-400 shrink-0 flex items-center gap-1.5">
+              <span>Sets:</span>
+            </span>
+
+            <button
+              type="button"
+              onClick={() => scrollSetRailBy(-280)}
+              className={`h-8 w-8 rounded-xl border flex items-center justify-center shrink-0 cursor-pointer transition-all active:scale-90 ${
+                isDark
+                  ? 'bg-white/[0.04] hover:bg-white/[0.1] border-white/10 text-slate-300'
+                  : 'bg-white hover:bg-orange-50 border-orange-200/80 text-stone-600 hover:text-orange-700'
+              }`}
+              title="Scroll sets left"
+              aria-label="Scroll sets left"
+            >
+              <ChevronLeft className="w-4 h-4" />
+            </button>
+
+            <div
+              ref={setRailRef}
+              className="vocab-scroll-fade-rail flex-1 flex items-center gap-1.5 overflow-x-auto scrollbar-none py-0.5 scroll-smooth"
+              style={{ scrollSnapType: 'inline proximity' }}
+            >
+              {batchOptions.map(b => {
+                const isActiveSet = batchRange === b.id && (!searchQuery.trim() || viewMode === 'quiz');
+                const isSetComplete = b.id !== 'all' && b.totalInSet > 0 && b.masteredInSet === b.totalInSet;
+
+                return (
+                  <button
+                    key={b.id}
+                    type="button"
+                    data-set-id={b.id}
+                    onClick={() => handleSelectBatch(b.id)}
+                    style={{ scrollSnapAlign: 'start' }}
+                    className={`flex-none px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition-all flex items-center gap-1.5 whitespace-nowrap border ${
+                      isActiveSet
+                        ? isDark
+                          ? 'bg-gradient-to-r from-violet-600 to-indigo-600 text-white border-violet-400/50 shadow-[0_4px_12px_rgba(99,102,241,0.35)]'
+                          : isWarmCream
+                            ? 'bg-[#8D7A02] text-white border-[#8D7A02] shadow-xs'
+                            : 'bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white border-[#C2410C] shadow-[0_4px_12px_rgba(194,65,12,0.28)]'
+                        : isDark
+                          ? 'bg-white/[0.04] hover:bg-white/[0.09] text-slate-300 border-white/10 hover:border-indigo-400/50'
+                          : 'bg-white hover:bg-orange-50 text-stone-700 border-orange-200/80 hover:border-orange-400'
+                    }`}
+                  >
+                    <span>{b.label}</span>
+                    {isSetComplete && (
+                      <CheckCircle2
+                        className={`w-3.5 h-3.5 shrink-0 ${
+                          isActiveSet ? 'text-emerald-200' : 'text-emerald-500'
+                        }`}
+                      />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => scrollSetRailBy(280)}
+              className={`h-8 w-8 rounded-xl border flex items-center justify-center shrink-0 cursor-pointer transition-all active:scale-90 ${
+                isDark
+                  ? 'bg-white/[0.04] hover:bg-white/[0.1] border-white/10 text-slate-300'
+                  : 'bg-white hover:bg-orange-50 border-orange-200/80 text-stone-600 hover:text-orange-700'
+              }`}
+              title="Scroll sets right"
+              aria-label="Scroll sets right"
+            >
+              <ChevronRight className="w-4 h-4" />
+            </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                soundManager.playClick();
+                setIsSetGridOpen(prev => !prev);
+              }}
+              aria-expanded={isSetGridOpen}
+              className={`h-8 px-2.5 sm:px-3 rounded-xl border text-xs font-bold flex items-center gap-1.5 shrink-0 cursor-pointer transition-all ${
+                isSetGridOpen
+                  ? isDark
+                    ? 'bg-violet-500/20 text-violet-200 border-violet-400/50'
+                    : 'bg-orange-100 text-orange-800 border-orange-300'
+                  : isDark
+                    ? 'bg-white/[0.05] hover:bg-white/[0.1] text-slate-300 border-white/10'
+                    : 'bg-white hover:bg-orange-50 text-stone-700 border-orange-200/90'
+              }`}
+              title="Expand or collapse all sets grid"
+            >
+              <LayoutGrid className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">{isSetGridOpen ? 'Compact' : 'All Sets'}</span>
+            </button>
+          </div>
+
+          {/* Optional Expandable All-Sets Quick Jump Grid */}
+          {isSetGridOpen && (
+            <div
+              className={`p-2.5 rounded-xl border grid grid-cols-4 sm:grid-cols-7 md:grid-cols-10 lg:grid-cols-12 gap-1.5 animate-fade-in ${
+                isDark
+                  ? 'bg-[#080A14]/80 border-white/[0.08]'
+                  : 'bg-orange-50/50 border-orange-200/70'
+              }`}
+            >
+              {batchOptions.map(b => {
+                const isActiveSet = batchRange === b.id && (!searchQuery.trim() || viewMode === 'quiz');
+                const isSetComplete = b.id !== 'all' && b.totalInSet > 0 && b.masteredInSet === b.totalInSet;
+
+                return (
+                  <button
+                    key={`grid-${b.id}`}
+                    type="button"
+                    onClick={() => {
+                      handleSelectBatch(b.id);
+                      setIsSetGridOpen(false);
+                    }}
+                    className={`px-2 py-1.5 rounded-lg text-[11px] font-bold cursor-pointer transition-all flex items-center justify-center gap-1 border ${
+                      isActiveSet
+                        ? isDark
+                          ? 'bg-violet-600 text-white border-violet-400/50'
+                          : 'bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white border-[#C2410C]'
+                        : isDark
+                          ? 'bg-white/[0.04] hover:bg-white/[0.1] text-slate-300 border-white/10'
+                          : 'bg-white hover:bg-orange-100/70 text-stone-700 border-orange-200/70'
+                    }`}
+                  >
+                    <span className="truncate">{b.label}</span>
+                    {isSetComplete && <CheckCircle2 className="w-3 h-3 text-emerald-400 shrink-0" />}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+        </div>
+
+        {/* Row 2: Search & Filter Pills (Visible in Cards & Flashcards modes) */}
+        {viewMode !== 'quiz' && (
+          <div
+            className={`flex flex-col md:flex-row items-stretch md:items-center justify-between gap-2.5 pt-2.5 border-t ${
+              isDark
+                ? 'border-white/[0.07]'
+                : isWarmCream
+                  ? 'border-[#E2D1B3]'
+                  : 'border-orange-200/70'
+            }`}
+          >
+            <div className="relative flex-1">
+              <Search
+                className={`w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none ${
+                  isDark ? 'text-slate-400' : 'text-orange-500/80'
+                }`}
+              />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={e => {
+                  setSearchQuery(e.target.value);
+                  setFlashcardIndex(0);
+                }}
+                placeholder="Search word, Hindi meaning, trick, or synonym..."
+                className={`w-full pl-10 pr-9 py-2 rounded-xl border text-xs sm:text-sm focus:outline-none transition-all ${
+                  isDark
+                    ? 'bg-[#080A14] border-white/10 text-white placeholder:text-slate-500 focus:border-violet-500 focus:ring-2 focus:ring-violet-500/20'
+                    : isWarmCream
+                      ? 'bg-white border-[#E2D1B3] text-[#38370D] placeholder:text-[#8D7A02]/60 focus:border-[#E1A837]'
+                      : 'bg-white border-orange-200/90 text-stone-900 placeholder:text-stone-400 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20'
+                }`}
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery('')}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-stone-400 hover:text-stone-700 dark:hover:text-white cursor-pointer"
+                  aria-label="Clear search"
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              )}
+            </div>
+
+            <div
+              role="tablist"
+              aria-label="Filter vocabulary status"
+              className="flex items-center gap-1.5 flex-wrap"
+            >
+              {[
+                { id: 'all', label: 'All', count: totalCount },
+                { id: 'unmastered', label: 'To Learn', count: totalCount - masteredCount },
+                { id: 'mastered', label: 'Mastered', count: masteredCount },
+                { id: 'starred', label: 'Starred', count: starredIds.size }
+              ].map(tab => {
+                const selected = filterMode === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={selected}
+                    onClick={() => {
+                      soundManager.playClick();
+                      setFilterMode(tab.id as any);
+                      setFlashcardIndex(0);
+                    }}
+                    className={`px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition-all flex items-center gap-1.5 border ${
+                      selected
+                        ? isDark
+                          ? 'vocab-tab-selected bg-gradient-to-r from-violet-600 to-indigo-600 text-white border-violet-400/50 shadow-xs'
+                          : isWarmCream
+                            ? 'vocab-tab-selected bg-[#8D7A02] text-white border-[#8D7A02]'
+                            : 'vocab-tab-selected bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white border-[#C2410C] shadow-xs'
+                        : isDark
+                          ? 'bg-white/[0.04] hover:bg-white/[0.09] text-slate-300 border-white/10'
+                          : 'bg-white hover:bg-orange-50 text-stone-700 border-orange-200/80'
+                    }`}
+                  >
+                    <span>{tab.label}</span>
+                    <span
+                      className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono font-black tabular-nums ${
+                        selected
+                          ? 'bg-white/20 text-white'
+                          : isDark
+                            ? 'bg-white/10 text-slate-300'
+                            : 'bg-orange-100/90 text-orange-800'
+                      }`}
+                    >
+                      {tab.count}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
+      </div>
 
       {/* MODE 1: VISUAL CARDS */}
       {viewMode === 'cards' && (
