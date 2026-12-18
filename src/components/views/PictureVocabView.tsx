@@ -56,32 +56,32 @@ const ACCENT_STYLES: Record<
   indigo: {
     headerBg: 'from-[#2A3F73] to-[#1E2E57]',
     border: 'border-indigo-300/70 dark:border-indigo-500/30',
-    hindiText: 'text-[#2A3F73] dark:text-indigo-300',
-    badgeBg: 'bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border-indigo-500/25'
+    hindiText: 'text-[#2A3F73] dark:text-[#A5B4FC]',
+    badgeBg: 'bg-indigo-500/10 text-indigo-700 dark:text-indigo-200 border-indigo-500/25'
   },
   purple: {
     headerBg: 'from-[#6D28D9] to-[#5B21B6]',
     border: 'border-purple-300/70 dark:border-purple-500/30',
-    hindiText: 'text-[#6D28D9] dark:text-purple-300',
-    badgeBg: 'bg-purple-500/10 text-purple-700 dark:text-purple-300 border-purple-500/25'
+    hindiText: 'text-[#6D28D9] dark:text-[#D8B4FE]',
+    badgeBg: 'bg-purple-500/10 text-purple-700 dark:text-purple-200 border-purple-500/25'
   },
   amber: {
     headerBg: 'from-[#C2410C] to-[#9A3412]',
     border: 'border-amber-300/70 dark:border-amber-500/30',
-    hindiText: 'text-[#B45309] dark:text-amber-300',
-    badgeBg: 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/25'
+    hindiText: 'text-[#B45309] dark:text-[#FDE68A]',
+    badgeBg: 'bg-amber-500/10 text-amber-700 dark:text-amber-200 border-amber-500/25'
   },
   rose: {
     headerBg: 'from-[#BE185D] to-[#9D174D]',
     border: 'border-rose-300/70 dark:border-rose-500/30',
-    hindiText: 'text-[#BE185D] dark:text-rose-300',
-    badgeBg: 'bg-rose-500/10 text-rose-700 dark:text-rose-300 border-rose-500/25'
+    hindiText: 'text-[#BE185D] dark:text-[#FDA4AF]',
+    badgeBg: 'bg-rose-500/10 text-rose-700 dark:text-rose-200 border-rose-500/25'
   },
   teal: {
     headerBg: 'from-[#0F766E] to-[#115E59]',
     border: 'border-teal-300/70 dark:border-teal-500/30',
-    hindiText: 'text-[#0F766E] dark:text-teal-300',
-    badgeBg: 'bg-teal-500/10 text-teal-700 dark:text-teal-300 border-teal-500/25'
+    hindiText: 'text-[#0F766E] dark:text-[#5EEAD4]',
+    badgeBg: 'bg-teal-500/10 text-teal-700 dark:text-teal-200 border-teal-500/25'
   }
 };
 
@@ -998,7 +998,13 @@ export const PictureVocabView: React.FC = () => {
                   {/* Word Banner Header */}
                   <div className={`px-5 sm:px-7 py-4 bg-gradient-to-r ${accent.headerBg} text-white border-b border-white/15 flex flex-wrap items-center justify-between gap-3`}>
                     <div className="flex items-center gap-3 sm:gap-3.5 flex-wrap min-w-0">
-                      <span className="min-w-10 h-9 px-2.5 rounded-xl bg-white/95 text-slate-900 font-mono font-black text-sm flex items-center justify-center shadow-sm shrink-0 tabular-nums">
+                      <span
+                        className={`min-w-10 h-9 px-2.5 rounded-xl font-mono font-black text-sm flex items-center justify-center shadow-sm shrink-0 tabular-nums border ${
+                          isDark
+                            ? 'bg-slate-950/75 text-white border-white/25'
+                            : 'bg-white/95 text-slate-900 border-white'
+                        }`}
+                      >
                         {item.sno}
                       </span>
                       <h4 className="text-[clamp(1.5rem,1.2rem+1.1vw,2.25rem)] font-black tracking-tight leading-tight text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.3)]">
@@ -1072,14 +1078,14 @@ export const PictureVocabView: React.FC = () => {
                             className="block w-full h-60 sm:h-76 lg:h-[21.5rem] object-contain rounded-xl transition-transform duration-300 group-hover:scale-[1.03]"
                           />
                         </div>
-                        <div className="flex items-center justify-between pt-2 border-t border-stone-200/70 dark:border-white/[0.07]">
-                          <span className="text-[11px] font-mono font-bold text-stone-500 dark:text-slate-400">
+                        <div className={`flex items-center justify-between pt-2 border-t ${isDark ? 'border-white/10' : 'border-stone-200/70'}`}>
+                          <span className={`text-[11px] font-mono font-bold ${isDark ? 'text-[#CBD5E1]' : 'text-stone-500'}`}>
                             Visual Mnemonic
                           </span>
                           <span
                             className={`px-2.5 py-1 rounded-lg text-[11px] font-bold flex items-center gap-1.5 transition-colors ${
                               isDark
-                                ? 'bg-white/10 text-slate-200 group-hover:bg-violet-600 group-hover:text-white'
+                                ? 'bg-white/15 text-[#F8FAFC] group-hover:bg-violet-600 group-hover:text-white'
                                 : 'bg-orange-100/90 text-orange-800 group-hover:bg-[#CC4309] group-hover:text-white'
                             }`}
                           >
@@ -1096,25 +1102,41 @@ export const PictureVocabView: React.FC = () => {
                         <div className={`text-[clamp(1.4rem,1.1rem+0.9vw,2rem)] font-black leading-snug ${accent.hindiText}`}>
                           {item.hindiMeaning}
                         </div>
-                        <p className="text-sm sm:text-base lg:text-[17px] font-semibold text-stone-700 dark:text-slate-200 leading-relaxed">
+                        <p className={`text-sm sm:text-base lg:text-[17px] font-semibold leading-relaxed ${
+                          isDark ? 'text-[#F1F5F9]' : 'text-stone-700'
+                        }`}>
                           {item.englishMeaning}
                         </p>
                       </div>
 
                       {/* Memory Trick Callout */}
-                      <div className="p-3.5 sm:p-4 rounded-2xl bg-gradient-to-r from-amber-50 via-orange-50/80 to-amber-50/40 dark:from-amber-500/12 dark:via-orange-500/8 dark:to-transparent border border-amber-300/75 dark:border-amber-500/25 flex items-start gap-3 shadow-2xs">
+                      <div
+                        className={`p-3.5 sm:p-4 rounded-2xl border flex items-start gap-3 shadow-2xs ${
+                          isDark
+                            ? 'bg-gradient-to-r from-[#241A0C] via-[#1B1717] to-[#131626] border-amber-400/35'
+                            : 'bg-gradient-to-r from-amber-50 via-orange-50/80 to-amber-50/40 border-amber-300/75'
+                        }`}
+                      >
                         <span className="px-2.5 py-1 rounded-lg bg-gradient-to-r from-amber-500 to-orange-600 text-white text-[11px] font-black tracking-wider shrink-0 mt-0.5 flex items-center gap-1.5 shadow-2xs">
                           <Lightbulb className="w-3.5 h-3.5" />
                           TRICK
                         </span>
-                        <p className="text-sm sm:text-base font-semibold text-stone-800 dark:text-amber-100 leading-relaxed min-w-0">
+                        <p className={`text-sm sm:text-base font-semibold leading-relaxed min-w-0 ${
+                          isDark ? 'text-[#FEF3C7]' : 'text-stone-800'
+                        }`}>
                           {item.trick}
                         </p>
                       </div>
 
                       {/* Synonyms & Antonyms Lexical Bento */}
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        <div className="p-3 rounded-2xl bg-emerald-50/75 dark:bg-emerald-500/[0.07] border border-emerald-200/85 dark:border-emerald-500/20 space-y-2">
+                        <div
+                          className={`p-3 rounded-2xl border space-y-2 ${
+                            isDark
+                              ? 'bg-[#091D16] border-emerald-400/30'
+                              : 'bg-emerald-50/75 border-emerald-200/85'
+                          }`}
+                        >
                           <span className="inline-flex items-center px-2.5 py-0.5 rounded-md bg-emerald-700 text-white text-[10.5px] font-black uppercase tracking-wider">
                             Synonyms
                           </span>
@@ -1125,7 +1147,11 @@ export const PictureVocabView: React.FC = () => {
                                 type="button"
                                 onClick={() => speakWord(syn, `${item.id}-syn-${syn}`)}
                                 title={`Pronounce ${syn}`}
-                                className="px-2.5 py-1 rounded-full bg-white dark:bg-emerald-950/70 hover:bg-emerald-100/80 dark:hover:bg-emerald-900/70 text-emerald-800 dark:text-emerald-200 border border-emerald-200/90 dark:border-emerald-500/30 text-xs font-bold shadow-2xs transition-colors cursor-pointer"
+                                className={`px-2.5 py-1 rounded-full border text-xs font-bold shadow-2xs transition-colors cursor-pointer ${
+                                  isDark
+                                    ? 'bg-emerald-950/90 hover:bg-emerald-900 text-[#D1FAE5] border-emerald-400/35'
+                                    : 'bg-white hover:bg-emerald-100/80 text-emerald-800 border-emerald-200/90'
+                                }`}
                               >
                                 {syn}
                               </button>
@@ -1133,7 +1159,13 @@ export const PictureVocabView: React.FC = () => {
                           </div>
                         </div>
 
-                        <div className="p-3 rounded-2xl bg-rose-50/75 dark:bg-rose-500/[0.07] border border-rose-200/85 dark:border-rose-500/20 space-y-2">
+                        <div
+                          className={`p-3 rounded-2xl border space-y-2 ${
+                            isDark
+                              ? 'bg-[#200E16] border-rose-400/30'
+                              : 'bg-rose-50/75 border-rose-200/85'
+                          }`}
+                        >
                           <span className="inline-flex items-center px-2.5 py-0.5 rounded-md bg-rose-700 text-white text-[10.5px] font-black uppercase tracking-wider">
                             Antonyms
                           </span>
@@ -1144,7 +1176,11 @@ export const PictureVocabView: React.FC = () => {
                                 type="button"
                                 onClick={() => speakWord(ant, `${item.id}-ant-${ant}`)}
                                 title={`Pronounce ${ant}`}
-                                className="px-2.5 py-1 rounded-full bg-white dark:bg-rose-950/70 hover:bg-rose-100/80 dark:hover:bg-rose-900/70 text-rose-800 dark:text-rose-200 border border-rose-200/90 dark:border-rose-500/30 text-xs font-bold shadow-2xs transition-colors cursor-pointer"
+                                className={`px-2.5 py-1 rounded-full border text-xs font-bold shadow-2xs transition-colors cursor-pointer ${
+                                  isDark
+                                    ? 'bg-rose-950/90 hover:bg-rose-900 text-[#FFE4E6] border-rose-400/35'
+                                    : 'bg-white hover:bg-rose-100/80 text-rose-800 border-rose-200/90'
+                                }`}
                               >
                                 {ant}
                               </button>
@@ -1157,12 +1193,14 @@ export const PictureVocabView: React.FC = () => {
                       <div
                         className={`p-3.5 sm:p-4 rounded-2xl border border-l-4 flex items-start gap-2.5 ${
                           isDark
-                            ? 'bg-white/[0.03] border-white/10 border-l-violet-500'
+                            ? 'bg-[#121629] border-white/15 border-l-violet-400'
                             : 'bg-gradient-to-r from-stone-50 to-orange-50/45 border-stone-200/90 border-l-orange-500'
                         }`}
                       >
-                        <Quote className={`w-4 h-4 shrink-0 mt-1 ${isDark ? 'text-violet-400' : 'text-orange-500'}`} />
-                        <p className="text-sm sm:text-base italic text-stone-700 dark:text-slate-300 leading-relaxed [text-wrap:pretty] min-w-0">
+                        <Quote className={`w-4 h-4 shrink-0 mt-1 ${isDark ? 'text-violet-300' : 'text-orange-500'}`} />
+                        <p className={`text-sm sm:text-base italic leading-relaxed [text-wrap:pretty] min-w-0 ${
+                          isDark ? 'text-[#E2E8F0]' : 'text-stone-700'
+                        }`}>
                           <span
                             className={`not-italic font-black text-[10.5px] uppercase tracking-wider px-2 py-0.5 rounded-md text-white mr-2 ${
                               isDark ? 'bg-violet-600' : 'bg-gradient-to-r from-[#CC4309] to-[#B83908]'
@@ -1235,16 +1273,22 @@ export const PictureVocabView: React.FC = () => {
 
             {isFlashcardFlipped ? (
               <div className="pt-4 border-t border-slate-200 dark:border-white/10 space-y-3 animate-fade-in text-left">
-                <div className="text-xl sm:text-2xl font-black text-violet-700 dark:text-violet-300 text-center">
+                <div className="text-xl sm:text-2xl font-black text-violet-700 dark:text-[#C4B5FD] text-center">
                   {currentFlashcard.hindiMeaning}
                 </div>
-                <p className="text-sm sm:text-base font-medium text-slate-700 dark:text-slate-200 text-center">
+                <p className={`text-sm sm:text-base font-medium text-center ${isDark ? 'text-[#F1F5F9]' : 'text-slate-700'}`}>
                   {currentFlashcard.englishMeaning}
                 </p>
-                <div className="p-3.5 rounded-2xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/25 text-sm sm:text-base font-semibold text-slate-800 dark:text-amber-100 leading-relaxed">
+                <div
+                  className={`p-3.5 rounded-2xl border text-sm sm:text-base font-semibold leading-relaxed ${
+                    isDark
+                      ? 'bg-[#241A0C] border-amber-400/35 text-[#FEF3C7]'
+                      : 'bg-amber-50 border-amber-200 text-slate-800'
+                  }`}
+                >
                   <strong>TRICK:</strong> {currentFlashcard.trick}
                 </div>
-                <p className="text-sm italic text-slate-600 dark:text-slate-300 text-center [text-wrap:pretty]">
+                <p className={`text-sm italic text-center [text-wrap:pretty] ${isDark ? 'text-[#E2E8F0]' : 'text-slate-600'}`}>
                   &ldquo;{currentFlashcard.example}&rdquo;
                 </p>
               </div>
