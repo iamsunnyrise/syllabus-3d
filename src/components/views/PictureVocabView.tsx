@@ -27,8 +27,6 @@ import {
   Maximize2,
   X,
   Trophy,
-  Copy,
-  Check,
   ChevronLeft,
   ChevronRight,
   LayoutGrid
@@ -118,7 +116,6 @@ export const PictureVocabView: React.FC = () => {
   });
 
   const [playingWordId, setPlayingWordId] = useState<string | null>(null);
-  const [copiedId, setCopiedId] = useState<string | null>(null);
   const [zoomedWord, setZoomedWord] = useState<PictureVocabWord | null>(null);
 
   // Flashcards state
@@ -190,14 +187,6 @@ export const PictureVocabView: React.FC = () => {
       else next.add(id);
       return next;
     });
-  };
-
-  const handleCopyWord = (item: PictureVocabWord) => {
-    const summary = `${item.word} (${item.partOfSpeech}) ${item.phonetic}\nHindi: ${item.hindiMeaning}\nMeaning: ${item.englishMeaning}\nTrick: ${item.trick}\nExample: ${item.example}`;
-    navigator.clipboard.writeText(summary);
-    soundManager.playClick();
-    setCopiedId(item.id);
-    setTimeout(() => setCopiedId(null), 1800);
   };
 
   const batchWords = useMemo(() => {
@@ -998,57 +987,63 @@ export const PictureVocabView: React.FC = () => {
               return (
                 <div
                   key={item.id}
-                  className={`rounded-3xl overflow-hidden bg-white dark:bg-[#0E101B] warm-cream:bg-[#FFFDF8] border-2 ${accent.border} shadow-md hover:shadow-xl transition-all`}
+                  className={`rounded-3xl overflow-hidden transition-all duration-300 ${
+                    isDark
+                      ? 'bg-gradient-to-b from-[#111528] via-[#0D1020] to-[#0A0D18] border border-white/[0.1] hover:border-white/25 shadow-[0_16px_42px_rgba(0,0,0,0.55)]'
+                      : isWarmCream
+                        ? 'bg-[#FFFDF8] border-2 border-[#E2D1B3] hover:border-[#E1A837] shadow-[0_10px_28px_rgba(56,55,13,0.08)]'
+                        : 'bg-gradient-to-br from-white via-[#FFFDFB] to-[#FFF6EC] border border-orange-200/85 hover:border-orange-400/80 shadow-[0_12px_36px_-10px_rgba(234,88,12,0.12),0_4px_12px_rgba(15,23,42,0.03)] hover:shadow-[0_20px_48px_-12px_rgba(234,88,12,0.20)]'
+                  } ${isMastered ? 'ring-1 ring-emerald-400/45 dark:ring-emerald-500/35' : ''}`}
                 >
-                  {/* Word Banner Header (Matching PDF Visual Style) */}
-                  <div className={`px-5 sm:px-7 py-4 bg-gradient-to-r ${accent.headerBg} text-white flex flex-wrap items-center justify-between gap-3`}>
+                  {/* Word Banner Header */}
+                  <div className={`px-5 sm:px-7 py-4 bg-gradient-to-r ${accent.headerBg} text-white border-b border-white/15 flex flex-wrap items-center justify-between gap-3`}>
                     <div className="flex items-center gap-3 sm:gap-3.5 flex-wrap min-w-0">
-                      <span className="min-w-10 min-h-9 px-2.5 py-1 rounded-xl bg-white text-slate-900 font-black text-sm flex items-center justify-center shadow-sm shrink-0">
+                      <span className="min-w-10 h-9 px-2.5 rounded-xl bg-white/95 text-slate-900 font-mono font-black text-sm flex items-center justify-center shadow-sm shrink-0 tabular-nums">
                         {item.sno}
                       </span>
-                      <h4 className="text-[clamp(1.5rem,1.2rem+1.1vw,2.25rem)] font-black tracking-tight leading-tight">
+                      <h4 className="text-[clamp(1.5rem,1.2rem+1.1vw,2.25rem)] font-black tracking-tight leading-tight text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.3)]">
                         {item.word}
                       </h4>
-                      <span className="text-sm sm:text-base lg:text-lg text-white/90 font-mono">
+                      <span className="px-2.5 py-0.5 rounded-lg bg-white/12 border border-white/15 text-xs sm:text-sm lg:text-base text-white/95 font-mono">
                         {item.phonetic}
                       </span>
                       <button
                         type="button"
                         onClick={() => speakWord(item.word, item.id)}
-                        className={`p-2 rounded-xl bg-white/15 hover:bg-white/25 transition-colors cursor-pointer ${isSpeaking ? 'animate-pulse ring-2 ring-white/50' : ''}`}
+                        className={`p-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/15 text-white transition-all cursor-pointer active:scale-95 ${
+                          isSpeaking ? 'animate-pulse ring-2 ring-white/60 bg-white/25' : ''
+                        }`}
                         title="Listen Pronunciation"
+                        aria-label={`Pronounce ${item.word}`}
                       >
-                        <Volume2 className="w-4 h-4 sm:w-5 sm:h-5" />
+                        <Volume2 className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
                       </button>
                     </div>
 
                     <div className="flex items-center gap-2 flex-wrap">
-                      <span className="px-3 py-1 rounded-full bg-white/15 border border-white/25 text-xs sm:text-sm font-bold">
+                      <span className="px-3 py-1 rounded-full bg-white/15 border border-white/25 text-xs sm:text-sm font-bold text-white backdrop-blur-xs">
                         {item.partOfSpeech}
                       </span>
                       <button
                         type="button"
                         onClick={() => toggleStarred(item.id)}
-                        className="p-2 rounded-xl bg-white/15 hover:bg-white/25 transition-colors cursor-pointer"
+                        className={`p-2 rounded-xl border transition-all cursor-pointer active:scale-95 ${
+                          isStarred
+                            ? 'bg-amber-400/20 border-amber-300/60 shadow-2xs'
+                            : 'bg-white/15 hover:bg-white/25 border-white/15'
+                        }`}
                         title={isStarred ? 'Remove Star' : 'Star Word'}
+                        aria-label={isStarred ? `Unstar ${item.word}` : `Star ${item.word}`}
                       >
-                        <Star className={`w-4 h-4 ${isStarred ? 'fill-amber-300 text-amber-300' : 'text-white/85'}`} />
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => handleCopyWord(item)}
-                        className="p-2 rounded-xl bg-white/15 hover:bg-white/25 transition-colors cursor-pointer"
-                        title="Copy Word Notes"
-                      >
-                        {copiedId === item.id ? <Check className="w-4 h-4 text-emerald-300" /> : <Copy className="w-4 h-4 text-white/85" />}
+                        <Star className={`w-4 h-4 ${isStarred ? 'fill-amber-300 text-amber-300' : 'text-white/90'}`} />
                       </button>
                       <button
                         type="button"
                         onClick={() => toggleMastered(item.id)}
-                        className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                        className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-black transition-all cursor-pointer active:scale-95 border ${
                           isMastered
-                            ? 'bg-emerald-400 text-slate-950 shadow-xs'
-                            : 'bg-white/15 hover:bg-white/25 text-white'
+                            ? 'bg-emerald-400 hover:bg-emerald-300 text-slate-950 border-emerald-300 shadow-[0_4px_14px_rgba(52,211,153,0.35)]'
+                            : 'bg-white/15 hover:bg-white/25 text-white border-white/20'
                         }`}
                       >
                         <CheckCircle2 className="w-4 h-4" />
@@ -1057,84 +1052,122 @@ export const PictureVocabView: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Card Body: Left Picture Frame + Right Details */}
+                  {/* Card Body: Left Picture Frame + Right Editorial Study Panel */}
                   <div className="p-5 sm:p-7 lg:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center">
                     {/* Picture Showcase */}
                     <div className="md:col-span-5 relative group min-w-0">
                       <div
                         onClick={() => { soundManager.playClick(); setZoomedWord(item); }}
-                        className="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-black/30 p-3 sm:p-4 cursor-zoom-in relative flex items-center justify-center"
+                        className={`rounded-2xl overflow-hidden border p-3 sm:p-4 cursor-zoom-in flex flex-col gap-2.5 transition-all ${
+                          isDark
+                            ? 'border-white/10 bg-gradient-to-b from-[#070912] to-[#0E1324] shadow-inner'
+                            : 'border-orange-200/75 bg-gradient-to-b from-white to-orange-50/50 shadow-inner hover:border-orange-300'
+                        }`}
                       >
-                        <img
-                          src={item.imageUrl}
-                          alt={`${item.word} visual mnemonic`}
-                          loading="lazy"
-                          className="block w-full h-64 sm:h-80 lg:h-[23rem] object-contain rounded-xl transition-transform duration-300 group-hover:scale-[1.03]"
-                        />
-                        <span className="absolute bottom-3.5 right-3.5 px-2.5 py-1.5 rounded-xl bg-slate-900/80 text-white text-xs font-bold flex items-center gap-1.5 opacity-85 group-hover:opacity-100 transition-opacity">
-                          <Maximize2 className="w-3.5 h-3.5" />
-                          <span>Zoom</span>
-                        </span>
+                        <div className="relative flex items-center justify-center rounded-xl overflow-hidden">
+                          <img
+                            src={item.imageUrl}
+                            alt={`${item.word} visual mnemonic`}
+                            loading="lazy"
+                            className="block w-full h-60 sm:h-76 lg:h-[21.5rem] object-contain rounded-xl transition-transform duration-300 group-hover:scale-[1.03]"
+                          />
+                        </div>
+                        <div className="flex items-center justify-between pt-2 border-t border-stone-200/70 dark:border-white/[0.07]">
+                          <span className="text-[11px] font-mono font-bold text-stone-500 dark:text-slate-400">
+                            Visual Mnemonic
+                          </span>
+                          <span
+                            className={`px-2.5 py-1 rounded-lg text-[11px] font-bold flex items-center gap-1.5 transition-colors ${
+                              isDark
+                                ? 'bg-white/10 text-slate-200 group-hover:bg-violet-600 group-hover:text-white'
+                                : 'bg-orange-100/90 text-orange-800 group-hover:bg-[#CC4309] group-hover:text-white'
+                            }`}
+                          >
+                            <Maximize2 className="w-3 h-3" />
+                            <span>Zoom Image</span>
+                          </span>
+                        </div>
                       </div>
                     </div>
 
                     {/* Meaning, Trick, Synonyms, Antonyms, Example */}
-                    <div className="md:col-span-7 space-y-4 sm:space-y-5 min-w-0">
-                      <div>
-                        <div className={`text-[clamp(1.375rem,1.1rem+0.9vw,2rem)] font-black leading-snug ${accent.hindiText}`}>
+                    <div className="md:col-span-7 space-y-4 sm:space-y-4.5 min-w-0">
+                      <div className="space-y-1.5">
+                        <div className={`text-[clamp(1.4rem,1.1rem+0.9vw,2rem)] font-black leading-snug ${accent.hindiText}`}>
                           {item.hindiMeaning}
                         </div>
-                        <p className="text-sm sm:text-base lg:text-lg font-semibold text-slate-700 dark:text-slate-200 mt-1.5 leading-relaxed">
+                        <p className="text-sm sm:text-base lg:text-[17px] font-semibold text-stone-700 dark:text-slate-200 leading-relaxed">
                           {item.englishMeaning}
                         </p>
                       </div>
 
                       {/* Memory Trick Callout */}
-                      <div className="p-3.5 sm:p-4 rounded-2xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200/80 dark:border-amber-500/25 flex items-start gap-3">
-                        <span className="px-2.5 py-1 rounded-lg bg-slate-900 dark:bg-amber-400 text-amber-300 dark:text-slate-950 text-xs font-black tracking-wider shrink-0 mt-0.5 flex items-center gap-1.5">
+                      <div className="p-3.5 sm:p-4 rounded-2xl bg-gradient-to-r from-amber-50 via-orange-50/80 to-amber-50/40 dark:from-amber-500/12 dark:via-orange-500/8 dark:to-transparent border border-amber-300/75 dark:border-amber-500/25 flex items-start gap-3 shadow-2xs">
+                        <span className="px-2.5 py-1 rounded-lg bg-gradient-to-r from-amber-500 to-orange-600 text-white text-[11px] font-black tracking-wider shrink-0 mt-0.5 flex items-center gap-1.5 shadow-2xs">
                           <Lightbulb className="w-3.5 h-3.5" />
                           TRICK
                         </span>
-                        <p className="text-sm sm:text-base font-semibold text-slate-800 dark:text-amber-100 leading-relaxed min-w-0">
+                        <p className="text-sm sm:text-base font-semibold text-stone-800 dark:text-amber-100 leading-relaxed min-w-0">
                           {item.trick}
                         </p>
                       </div>
 
-                      {/* Synonyms & Antonyms */}
-                      <div className="space-y-2.5">
-                        <div className="flex items-center gap-2 flex-wrap">
-                          <span className="px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-xs font-black uppercase tracking-wider shrink-0">
+                      {/* Synonyms & Antonyms Lexical Bento */}
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div className="p-3 rounded-2xl bg-emerald-50/75 dark:bg-emerald-500/[0.07] border border-emerald-200/85 dark:border-emerald-500/20 space-y-2">
+                          <span className="inline-flex items-center px-2.5 py-0.5 rounded-md bg-emerald-700 text-white text-[10.5px] font-black uppercase tracking-wider">
                             Synonyms
                           </span>
-                          {item.synonyms.map(syn => (
-                            <span
-                              key={syn}
-                              className="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 text-xs sm:text-sm font-bold"
-                            >
-                              {syn}
-                            </span>
-                          ))}
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            {item.synonyms.map(syn => (
+                              <button
+                                key={syn}
+                                type="button"
+                                onClick={() => speakWord(syn, `${item.id}-syn-${syn}`)}
+                                title={`Pronounce ${syn}`}
+                                className="px-2.5 py-1 rounded-full bg-white dark:bg-emerald-950/70 hover:bg-emerald-100/80 dark:hover:bg-emerald-900/70 text-emerald-800 dark:text-emerald-200 border border-emerald-200/90 dark:border-emerald-500/30 text-xs font-bold shadow-2xs transition-colors cursor-pointer"
+                              >
+                                {syn}
+                              </button>
+                            ))}
+                          </div>
                         </div>
-                        <div className="flex items-center gap-2 flex-wrap">
-                          <span className="px-2.5 py-1 rounded-lg bg-rose-700 text-white text-xs font-black uppercase tracking-wider shrink-0">
+
+                        <div className="p-3 rounded-2xl bg-rose-50/75 dark:bg-rose-500/[0.07] border border-rose-200/85 dark:border-rose-500/20 space-y-2">
+                          <span className="inline-flex items-center px-2.5 py-0.5 rounded-md bg-rose-700 text-white text-[10.5px] font-black uppercase tracking-wider">
                             Antonyms
                           </span>
-                          {item.antonyms.map(ant => (
-                            <span
-                              key={ant}
-                              className="px-3 py-1 rounded-full bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-500/25 text-xs sm:text-sm font-bold"
-                            >
-                              {ant}
-                            </span>
-                          ))}
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            {item.antonyms.map(ant => (
+                              <button
+                                key={ant}
+                                type="button"
+                                onClick={() => speakWord(ant, `${item.id}-ant-${ant}`)}
+                                title={`Pronounce ${ant}`}
+                                className="px-2.5 py-1 rounded-full bg-white dark:bg-rose-950/70 hover:bg-rose-100/80 dark:hover:bg-rose-900/70 text-rose-800 dark:text-rose-200 border border-rose-200/90 dark:border-rose-500/30 text-xs font-bold shadow-2xs transition-colors cursor-pointer"
+                              >
+                                {ant}
+                              </button>
+                            ))}
+                          </div>
                         </div>
                       </div>
 
                       {/* Example Box */}
-                      <div className="p-3.5 sm:p-4 rounded-2xl bg-slate-50 dark:bg-white/[0.03] border border-dashed border-slate-300 dark:border-white/15 flex items-start gap-2.5">
-                        <Quote className="w-4 h-4 text-violet-500 shrink-0 mt-1" />
-                        <p className="text-sm sm:text-base italic text-slate-700 dark:text-slate-300 leading-relaxed [text-wrap:pretty] min-w-0">
-                          <span className="not-italic font-black text-xs uppercase tracking-wider px-2 py-0.5 rounded-md bg-violet-600 text-white mr-2">
+                      <div
+                        className={`p-3.5 sm:p-4 rounded-2xl border border-l-4 flex items-start gap-2.5 ${
+                          isDark
+                            ? 'bg-white/[0.03] border-white/10 border-l-violet-500'
+                            : 'bg-gradient-to-r from-stone-50 to-orange-50/45 border-stone-200/90 border-l-orange-500'
+                        }`}
+                      >
+                        <Quote className={`w-4 h-4 shrink-0 mt-1 ${isDark ? 'text-violet-400' : 'text-orange-500'}`} />
+                        <p className="text-sm sm:text-base italic text-stone-700 dark:text-slate-300 leading-relaxed [text-wrap:pretty] min-w-0">
+                          <span
+                            className={`not-italic font-black text-[10.5px] uppercase tracking-wider px-2 py-0.5 rounded-md text-white mr-2 ${
+                              isDark ? 'bg-violet-600' : 'bg-gradient-to-r from-[#CC4309] to-[#B83908]'
+                            }`}
+                          >
                             Example
                           </span>
                           {item.example}
