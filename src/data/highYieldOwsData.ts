@@ -57,6 +57,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Grant / receive formal absolution",
     "derivatives": "Absolve (verb)",
+    "imageUrl": "/vocab-images/absolution.jpg",
     "level": "level-1",
     "set": "set-01"
   },

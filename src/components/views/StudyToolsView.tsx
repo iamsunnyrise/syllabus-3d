@@ -825,6 +825,21 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const [activeSet, setActiveSet] = useState<string>('set-01');
   const [activeCardIndex, setActiveCardIndex] = useState(0);
   const [isCardFlipped, setIsCardFlipped] = useState(false);
+  const [zoomedVocabImage, setZoomedVocabImage] = useState<{
+    url: string;
+    word: string;
+    hindi: string;
+    meaning: string;
+  } | null>(null);
+
+  useEffect(() => {
+    if (!zoomedVocabImage) return;
+    const handleEsc = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setZoomedVocabImage(null);
+    };
+    window.addEventListener('keydown', handleEsc);
+    return () => window.removeEventListener('keydown', handleEsc);
+  }, [zoomedVocabImage]);
   const [masteredVocabIds, setMasteredVocabIds] = useState<Set<string>>(() => {
     try {
       const saved = localStorage.getItem('syllabus3d_mastered_vocab');
@@ -2735,15 +2750,52 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         </div>
                       </div>
                     ) : (
-                      <div className="space-y-1.5">
-                        {!isCardFlipped && (
-                          <span className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-[#C2410C] dark:text-amber-300 block">
-                            Primary Exam Meaning
-                          </span>
+                      <div className={`flex flex-col gap-4 ${currentFlashcard.imageUrl ? 'md:flex-row md:items-center md:justify-between md:gap-6' : ''}`}>
+                        <div className="space-y-1.5 flex-1 min-w-0">
+                          {!isCardFlipped && (
+                            <span className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-[#C2410C] dark:text-amber-300 block">
+                              Primary Exam Meaning
+                            </span>
+                          )}
+                          <p className="text-lg sm:text-2xl md:text-3xl font-extrabold text-slate-950 dark:text-white leading-snug tracking-tight break-words">
+                            {currentFlashcard.meaning}
+                          </p>
+                        </div>
+
+                        {currentFlashcard.imageUrl && (
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              soundManager.playClick();
+                              setZoomedVocabImage({
+                                url: currentFlashcard.imageUrl!,
+                                word: currentFlashcard.word,
+                                hindi: currentFlashcard.hindi,
+                                meaning: currentFlashcard.meaning
+                              });
+                            }}
+                            title={`View full-size visual mnemonic for ${currentFlashcard.word}`}
+                            aria-label={`Zoom visual mnemonic image for ${currentFlashcard.word}`}
+                            className="group/img relative w-full md:w-[300px] lg:w-[340px] xl:w-[380px] aspect-[16/9] rounded-2xl overflow-hidden border border-[#E5E7EB] dark:border-white/15 bg-slate-100 dark:bg-slate-900 shadow-[0_6px_20px_-8px_rgba(15,23,42,0.22)] hover:shadow-[0_12px_28px_-8px_rgba(234,88,12,0.28)] hover:border-orange-300 dark:hover:border-amber-400/50 transition-all duration-200 cursor-zoom-in shrink-0"
+                          >
+                            <img
+                              src={currentFlashcard.imageUrl}
+                              alt={`Visual memory aid for ${currentFlashcard.word}: ${currentFlashcard.meaning}`}
+                              loading="lazy"
+                              className="w-full h-full object-cover transition-transform duration-300 group-hover/img:scale-[1.04]"
+                            />
+                            <div className="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-black/65 via-black/25 to-transparent pointer-events-none" />
+                            <span className="absolute bottom-2 left-2.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-black/55 backdrop-blur-sm text-[10px] font-bold text-white tracking-wide">
+                              <Sparkles className="w-3 h-3 text-amber-300" />
+                              Visual Memory
+                            </span>
+                            <span className="absolute bottom-2 right-2.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-white/90 text-slate-900 text-[10px] font-bold shadow-xs group-hover/img:bg-white transition-colors">
+                              <Maximize2 className="w-3 h-3" />
+                              Zoom
+                            </span>
+                          </button>
                         )}
-                        <p className="text-lg sm:text-2xl md:text-3xl font-extrabold text-slate-950 dark:text-white leading-snug tracking-tight break-words">
-                          {currentFlashcard.meaning}
-                        </p>
                       </div>
                     )}
 
@@ -4292,6 +4344,59 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               </div>
             )}
 
+          </div>
+        </div>,
+        document.body
+      )}
+
+      {/* Full-Size Visual Mnemonic Image Lightbox */}
+      {zoomedVocabImage && createPortal(
+        <div
+          className="fixed inset-0 z-[10000] bg-black/80 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 animate-fade-in"
+          onClick={() => setZoomedVocabImage(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Visual mnemonic for ${zoomedVocabImage.word}`}
+        >
+          <div
+            className="relative max-w-4xl w-full rounded-3xl overflow-hidden bg-white dark:bg-[#0D101D] border border-[#E5E7EB] dark:border-white/15 shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setZoomedVocabImage(null)}
+              aria-label="Close image preview"
+              className="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-black/60 hover:bg-black/80 text-white flex items-center justify-center transition-colors cursor-pointer backdrop-blur-sm"
+            >
+              <X className="w-4 h-4" />
+            </button>
+
+            <div className="w-full aspect-[16/9] bg-slate-950 overflow-hidden">
+              <img
+                src={zoomedVocabImage.url}
+                alt={`Visual memory aid for ${zoomedVocabImage.word}`}
+                className="w-full h-full object-contain"
+              />
+            </div>
+
+            <div className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-t border-[#E5E7EB] dark:border-white/10">
+              <div className="space-y-0.5 min-w-0">
+                <div className="flex items-center gap-2.5 flex-wrap">
+                  <h3 className="text-lg sm:text-xl font-black text-[#0F172A] dark:text-white">
+                    {zoomedVocabImage.word}
+                  </h3>
+                  <span className="text-sm sm:text-base font-semibold text-[#C2410C] dark:text-amber-300">
+                    {zoomedVocabImage.hindi}
+                  </span>
+                </div>
+                <p className="text-xs sm:text-sm text-[#475569] dark:text-slate-300">
+                  {zoomedVocabImage.meaning}
+                </p>
+              </div>
+              <span className="text-[11px] font-mono text-slate-400 shrink-0">
+                Press Esc or click outside
+              </span>
+            </div>
           </div>
         </div>,
         document.body

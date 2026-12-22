@@ -38,6 +38,7 @@ export interface VocabItem {
   derivatives?: string;
   level?: VocabLevel;
   set?: string;
+  imageUrl?: string;
   rootFamily?: RootWordFamily;
 }
 
