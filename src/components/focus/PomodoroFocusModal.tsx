@@ -615,17 +615,17 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
           label: 'Countdown',
           subLabel: 'Timed Sprint',
           icon: Hourglass,
-          primary: '#F59E0B',
-          accent: '#FBBF24',
-          glow: 'rgba(245, 158, 11, 0.42)',
-          gradient: 'from-amber-400 via-orange-500 to-amber-500',
-          badgeBg: 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30',
-          ringColor: '#F59E0B',
-          pulseColor: 'bg-amber-400',
+          primary: '#EA580C',
+          accent: '#F97316',
+          glow: 'rgba(234, 88, 12, 0.36)',
+          gradient: 'from-orange-500 via-[#EA580C] to-[#C2410C]',
+          badgeBg: 'bg-orange-50 dark:bg-orange-500/15 text-[#C2410C] dark:text-orange-300 border-orange-200/80 dark:border-orange-500/30',
+          ringColor: '#EA580C',
+          pulseColor: 'bg-orange-500',
           tickActiveGrad: 'activeTickAmberGrad',
-          btnGrad: 'linear-gradient(135deg, #FBBF24 0%, #F59E0B 50%, #EA580C 100%)',
-          btnTextClass: 'text-slate-950',
-          btnGlow: '0 0 28px rgba(245, 158, 11, 0.45), 0 0 50px rgba(234, 88, 12, 0.25)'
+          btnGrad: 'linear-gradient(135deg, #F97316 0%, #EA580C 55%, #C2410C 100%)',
+          btnTextClass: 'text-white',
+          btnGlow: '0 8px 24px rgba(234, 88, 12, 0.34), 0 0 42px rgba(249, 115, 22, 0.18)'
         };
       case 'stopwatch':
         return {
@@ -660,8 +660,8 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
           ringColor: '#F59E0B',
           pulseColor: 'bg-amber-400',
           tickActiveGrad: 'activeTickAmberGrad',
-          btnGrad: 'linear-gradient(135deg, #FBBF24 0%, #F59E0B 50%, #EA580C 100%)',
-          btnTextClass: 'text-slate-950',
+          btnGrad: 'linear-gradient(135deg, #F97316 0%, #EA580C 55%, #C2410C 100%)',
+          btnTextClass: 'text-white',
           btnGlow: '0 0 28px rgba(245, 158, 11, 0.45), 0 0 50px rgba(234, 88, 12, 0.25)'
         };
     }
@@ -762,29 +762,37 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
 
   // Sub-timer Card 1: Today's Focus Checklist
   const renderTodayFocusCard = () => (
-    <div className={`rounded-3xl ${cardBaseStyle} p-4 sm:p-4.5 space-y-3`}>
+    <div className={`rounded-3xl ${cardBaseStyle} p-4 sm:p-5 space-y-3.5`}>
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <div className="w-7 h-7 rounded-lg bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+        <div className="flex items-center gap-2.5">
+          <div className={`w-8 h-8 rounded-xl flex items-center justify-center shadow-xs ${
+            isSepia
+              ? 'bg-amber-500/15 text-amber-800 border border-amber-500/25'
+              : 'bg-gradient-to-br from-orange-500 to-[#C2410C] text-white shadow-orange-500/25 dark:from-orange-500/20 dark:to-amber-500/10 dark:text-orange-300 dark:border dark:border-orange-500/25 dark:shadow-none'
+          }`}>
             <Target className="w-4 h-4" />
           </div>
           <span className="text-xs sm:text-sm font-black tracking-tight">Today&apos;s Focus</span>
         </div>
-        <span className="px-2 py-0.5 rounded-full text-[11px] font-mono font-bold bg-amber-500/15 text-amber-600 dark:text-amber-400">
+        <span className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold border ${
+          isSepia
+            ? 'bg-amber-500/15 text-amber-900 border-amber-500/25'
+            : 'bg-orange-50 dark:bg-orange-500/15 text-[#C2410C] dark:text-orange-300 border-orange-200/80 dark:border-orange-500/30'
+        }`}>
           {completedCount}/{totalTasksCount}
         </span>
       </div>
 
       {/* Gradient Progress Bar */}
-      <div className="w-full h-1.5 rounded-full bg-slate-500/15 dark:bg-white/10 overflow-hidden">
+      <div className="w-full h-1.5 rounded-full bg-orange-100/80 dark:bg-white/10 overflow-hidden">
         <div
-          className="h-full rounded-full bg-gradient-to-r from-amber-500 to-orange-500 shadow-[0_0_8px_rgba(245,158,11,0.35)] transition-all duration-500"
+          className="h-full rounded-full bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] shadow-[0_0_10px_rgba(234,88,12,0.35)] transition-all duration-500"
           style={{ width: `${taskProgressPercent}%` }}
         />
       </div>
 
       {/* Task Checklist Items */}
-      <div className="space-y-1.5 pt-0.5 max-h-48 overflow-y-auto no-scrollbar">
+      <div className="space-y-2 pt-0.5 max-h-48 overflow-y-auto no-scrollbar">
         {todayTasks.map((t, idx) => {
           const isDone = t.status === 'completed';
           const taskTitle = t.title || (t as any).topicName || `Study Target #${idx + 1}`;
@@ -792,12 +800,12 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
           return (
             <div
               key={t.id || idx}
-              className={`flex items-center gap-2.5 px-2.5 py-2 rounded-xl transition-all cursor-pointer group border ${
+              className={`flex items-center gap-2.5 px-3 py-2.5 rounded-2xl transition-all cursor-pointer group border ${
                 isSelected
-                  ? 'bg-amber-500/15 border-amber-500/40 shadow-xs'
+                  ? 'bg-gradient-to-r from-orange-50 to-amber-50/80 dark:from-orange-500/18 dark:to-amber-500/10 border-orange-400/70 dark:border-orange-500/45 shadow-xs'
                   : isSepia
                   ? 'bg-[#FAF2E4]/95 hover:bg-[#F5E8CF] border-[#E5D5B8]'
-                  : 'bg-slate-50/90 dark:bg-white/[0.04] hover:bg-white dark:hover:bg-white/[0.08] border-slate-200/80 dark:border-white/[0.08]'
+                  : 'bg-white/95 dark:bg-white/[0.04] hover:bg-orange-50/70 dark:hover:bg-white/[0.08] border-orange-100/90 hover:border-orange-300/80 dark:border-white/[0.08] shadow-[0_1px_2px_rgba(234,88,12,0.03)]'
               }`}
             >
               <button
@@ -847,10 +855,14 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
 
   // Sub-timer Card 2: Current Focus Target Topic
   const renderCurrentTaskCard = () => (
-    <div className={`rounded-3xl ${cardBaseStyle} p-4 sm:p-4.5 space-y-2.5`}>
+    <div className={`rounded-3xl ${cardBaseStyle} p-4 sm:p-5 space-y-3`}>
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <div className="w-7 h-7 rounded-lg bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+        <div className="flex items-center gap-2.5">
+          <div className={`w-8 h-8 rounded-xl flex items-center justify-center shadow-xs ${
+            isSepia
+              ? 'bg-amber-500/15 text-amber-800 border border-amber-500/25'
+              : 'bg-gradient-to-br from-orange-500 to-[#C2410C] text-white shadow-orange-500/25 dark:from-orange-500/20 dark:to-amber-500/10 dark:text-orange-300 dark:border dark:border-orange-500/25 dark:shadow-none'
+          }`}>
             <Target className="w-4 h-4" />
           </div>
           <span className="text-xs sm:text-sm font-black tracking-tight">Current Target</span>
@@ -871,10 +883,10 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
       {/* Active Task Banner */}
       <div
         onClick={() => setIsTopicSearchOpen(true)}
-        className={`flex items-center justify-between p-3 rounded-2xl border hover:border-amber-500/50 transition-all cursor-pointer group ${
+        className={`flex items-center justify-between p-3.5 rounded-2xl border transition-all cursor-pointer group ${
           isSepia
-            ? 'bg-[#FAF2E4]/95 border-[#E5D5B8]'
-            : 'bg-slate-50/90 dark:bg-white/[0.04] border-slate-200/80 dark:border-white/[0.08]'
+            ? 'bg-[#FAF2E4]/95 border-[#E5D5B8] hover:border-amber-600/40'
+            : 'bg-gradient-to-r from-white to-orange-50/60 dark:from-white/[0.04] dark:to-orange-500/[0.04] border-orange-200/80 dark:border-white/[0.09] hover:border-orange-400 dark:hover:border-orange-500/50 shadow-[0_1px_4px_rgba(234,88,12,0.05)]'
         }`}
       >
         <div className="flex items-center gap-2.5 truncate min-w-0">
@@ -898,10 +910,14 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
 
   // Sub-timer Card 3: Focus Music & Waveform Ambience (Clean 2x2 Grid — Zero Horizontal Clipping)
   const renderFocusMusicCard = () => (
-    <div className={`rounded-3xl ${cardBaseStyle} p-4 sm:p-4.5 space-y-3`}>
+    <div className={`rounded-3xl ${cardBaseStyle} p-4 sm:p-5 space-y-3`}>
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <div className="w-7 h-7 rounded-lg bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+        <div className="flex items-center gap-2.5">
+          <div className={`w-8 h-8 rounded-xl flex items-center justify-center shadow-xs ${
+            isSepia
+              ? 'bg-amber-500/15 text-amber-800 border border-amber-500/25'
+              : 'bg-gradient-to-br from-orange-500 to-[#C2410C] text-white shadow-orange-500/25 dark:from-orange-500/20 dark:to-amber-500/10 dark:text-orange-300 dark:border dark:border-orange-500/25 dark:shadow-none'
+          }`}>
             <Music className="w-4 h-4" />
           </div>
           <h3 className="text-xs sm:text-sm font-black tracking-tight leading-tight">Focus Ambience</h3>
@@ -956,12 +972,12 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                 haptics.selection();
                 setActiveSound(isSelected ? 'none' : t.id);
               }}
-              className={`py-1.5 px-2.5 rounded-xl text-[11px] font-bold transition-all cursor-pointer border text-center truncate ${
+              className={`py-2 px-2.5 rounded-xl text-[11px] font-bold transition-all cursor-pointer border text-center truncate ${
                 isSelected
-                  ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-black border-transparent shadow-sm'
+                  ? 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] text-white font-black border-transparent shadow-[0_6px_14px_rgba(234,88,12,0.28)]'
                   : isSepia
                   ? 'bg-[#FAF2E4]/95 hover:bg-[#F5E8CF] border-[#E5D5B8] text-[#2D2414]'
-                  : 'bg-slate-50/90 dark:bg-white/[0.04] hover:bg-white dark:hover:bg-white/[0.08] border-slate-200/80 dark:border-white/[0.08]'
+                  : 'bg-white/95 dark:bg-white/[0.04] hover:bg-orange-50/75 dark:hover:bg-white/[0.08] border-orange-100/90 hover:border-orange-300/80 dark:border-white/[0.08] shadow-[0_1px_2px_rgba(234,88,12,0.03)]'
               }`}
             >
               {t.label}
@@ -1015,7 +1031,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
 
   // Sub-timer Card 4: Advanced Session Stats 2x2 Bento Grid + Compact Timeline CTA
   const renderSessionStatsCard = () => (
-    <div className={`rounded-3xl ${cardBaseStyle} p-4 sm:p-4.5 space-y-3.5 relative`}>
+    <div className={`rounded-3xl ${cardBaseStyle} p-4 sm:p-5 space-y-3.5 relative`}>
       {/* Top Header */}
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2">
@@ -1083,7 +1099,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
         <div className={`p-2.5 rounded-2xl border ${
           isSepia
             ? 'bg-[#FAF2E4]/95 border-[#E5D5B8]'
-            : 'bg-slate-50/90 dark:bg-white/[0.04] border-slate-200/80 dark:border-white/[0.08]'
+            : 'bg-white/95 dark:bg-white/[0.04] border-orange-100/90 hover:border-orange-300/80 dark:border-white/[0.08] shadow-[0_1px_3px_rgba(234,88,12,0.04)] transition-colors'
         }`}>
           <span className="text-[10px] font-bold uppercase opacity-60 block">Focus Time</span>
           <span className="text-sm sm:text-base font-black font-mono tabular-nums mt-0.5 block">
@@ -1095,7 +1111,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
         <div className={`p-2.5 rounded-2xl border ${
           isSepia
             ? 'bg-[#FAF2E4]/95 border-[#E5D5B8]'
-            : 'bg-slate-50/90 dark:bg-white/[0.04] border-slate-200/80 dark:border-white/[0.08]'
+            : 'bg-white/95 dark:bg-white/[0.04] border-orange-100/90 hover:border-orange-300/80 dark:border-white/[0.08] shadow-[0_1px_3px_rgba(234,88,12,0.04)] transition-colors'
         }`}>
           <span className="text-[10px] font-bold uppercase opacity-60 block">Sessions</span>
           <span className="text-sm sm:text-base font-black font-mono tabular-nums mt-0.5 block">
@@ -1107,7 +1123,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
         <div className={`p-2.5 rounded-2xl border ${
           isSepia
             ? 'bg-[#FAF2E4]/95 border-[#E5D5B8]'
-            : 'bg-slate-50/90 dark:bg-white/[0.04] border-slate-200/80 dark:border-white/[0.08]'
+            : 'bg-white/95 dark:bg-white/[0.04] border-orange-100/90 hover:border-orange-300/80 dark:border-white/[0.08] shadow-[0_1px_3px_rgba(234,88,12,0.04)] transition-colors'
         }`}>
           <span className="text-[10px] font-bold uppercase opacity-60 block">Focus Rate</span>
           <span className="text-sm sm:text-base font-black font-mono text-emerald-600 dark:text-emerald-400 tabular-nums mt-0.5 block">
@@ -1119,7 +1135,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
         <div className={`p-2.5 rounded-2xl border ${
           isSepia
             ? 'bg-[#FAF2E4]/95 border-[#E5D5B8]'
-            : 'bg-slate-50/90 dark:bg-white/[0.04] border-slate-200/80 dark:border-white/[0.08]'
+            : 'bg-white/95 dark:bg-white/[0.04] border-orange-100/90 hover:border-orange-300/80 dark:border-white/[0.08] shadow-[0_1px_3px_rgba(234,88,12,0.04)] transition-colors'
         }`}>
           <span className="text-[10px] font-bold uppercase opacity-60 block">Daily Goal</span>
           <span className="text-sm sm:text-base font-black font-mono text-amber-600 dark:text-amber-400 tabular-nums mt-0.5 block">
@@ -1163,7 +1179,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
           soundManager.playClick();
           setIsSessionHistoryModalOpen(true);
         }}
-        className="w-full py-2 px-3 rounded-xl border border-amber-500/25 bg-amber-500/10 hover:bg-amber-500/20 text-amber-700 dark:text-amber-400 text-xs font-bold flex items-center justify-center gap-2 transition-all cursor-pointer active:scale-95"
+        className="w-full py-2 px-3 rounded-xl border border-orange-200/90 bg-gradient-to-r from-orange-50 to-amber-50/80 hover:from-orange-100/80 hover:to-amber-100/70 text-[#C2410C] shadow-2xs dark:border-orange-500/25 dark:from-orange-500/12 dark:to-amber-500/10 dark:hover:from-orange-500/20 dark:hover:to-amber-500/15 dark:text-orange-300 text-xs font-bold flex items-center justify-center gap-2 transition-all cursor-pointer active:scale-95"
       >
         <Calendar className="w-3.5 h-3.5" />
         <span>View Session Timeline &amp; Logs</span>
@@ -1545,7 +1561,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               } shadow-[0_28px_70px_-15px_rgba(234,88,12,0.16),0_10px_25px_-5px_rgba(15,23,42,0.06),inset_0_2px_4px_rgba(255,255,255,1),inset_0_-2px_4px_rgba(234,88,12,0.05)] dark:shadow-[0_30px_70px_-15px_rgba(0,0,0,0.75)] ring-1 ring-orange-200/80 dark:ring-white/10 flex items-center justify-center p-3 sm:p-5 transition-all duration-500 cursor-pointer select-none group/chassis aspect-square shrink-0 ${
                 isBrowserFullscreen || hideSideCards
                   ? 'w-[clamp(270px,46vh,435px)] h-[clamp(270px,46vh,435px)]'
-                  : 'w-[270px] h-[270px] xs:w-76 xs:h-76 sm:w-84 sm:h-84 md:w-92 md:h-92'
+                  : 'w-[min(86vw,340px)] h-[min(86vw,340px)] sm:w-[370px] sm:h-[370px] lg:w-[388px] lg:h-[388px] xl:w-[412px] xl:h-[412px]'
               } ${
                 isRunning ? 'ring-2 sm:ring-4 ring-offset-2 dark:ring-offset-black' : ''
               }`}
@@ -1703,28 +1719,28 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                 <div className={`my-1 sm:my-1.5 flex items-baseline justify-center ${getTimerFontClass()} tabular-nums`}>
                   {hasHours ? (
                     <div className="flex items-baseline justify-center gap-0.5">
-                      <span className="text-2xl sm:text-3xl md:text-4xl font-extrabold opacity-40 text-slate-700 dark:text-slate-300">
+                      <span className="text-[clamp(1.35rem,2vw,2.1rem)] font-extrabold opacity-45 text-slate-700 dark:text-slate-300">
                         {hStr}:
                       </span>
-                      <span className="text-4xl sm:text-5xl md:text-6xl font-black text-slate-950 dark:text-white drop-shadow-sm">
+                      <span className="text-[clamp(2rem,2.85vw,3.1rem)] font-black text-slate-950 dark:text-white drop-shadow-sm">
                         {mStr}
                       </span>
-                      <span className={`text-3xl sm:text-4xl md:text-5xl font-black px-0.5 transition-colors ${isRunning ? 'animate-pulse text-amber-500' : 'text-slate-400 dark:text-slate-500'}`}>
+                      <span className={`text-[clamp(1.7rem,2.45vw,2.65rem)] font-black px-0.5 transition-colors ${isRunning ? 'animate-pulse text-orange-500' : 'text-slate-400 dark:text-slate-500'}`}>
                         :
                       </span>
-                      <span className="text-4xl sm:text-5xl md:text-6xl font-black text-slate-950 dark:text-white drop-shadow-sm">
+                      <span className="text-[clamp(2rem,2.85vw,3.1rem)] font-black text-slate-950 dark:text-white drop-shadow-sm">
                         {sStr}
                       </span>
                     </div>
                   ) : (
                     <div className="flex items-baseline justify-center gap-0.5">
-                      <span className="text-5xl sm:text-6xl md:text-7xl font-black text-slate-950 dark:text-white drop-shadow-sm">
+                      <span className="text-[clamp(2.4rem,3.3vw,3.7rem)] font-black text-slate-950 dark:text-white drop-shadow-sm">
                         {mStr}
                       </span>
-                      <span className={`text-4xl sm:text-5xl md:text-6xl font-black px-0.5 transition-colors ${isRunning ? 'animate-pulse text-amber-500' : 'text-slate-400 dark:text-slate-500'}`}>
+                      <span className={`text-[clamp(2rem,2.8vw,3.15rem)] font-black px-0.5 transition-colors ${isRunning ? 'animate-pulse text-orange-500' : 'text-slate-400 dark:text-slate-500'}`}>
                         :
                       </span>
-                      <span className="text-5xl sm:text-6xl md:text-7xl font-black text-slate-950 dark:text-white drop-shadow-sm">
+                      <span className="text-[clamp(2.4rem,3.3vw,3.7rem)] font-black text-slate-950 dark:text-white drop-shadow-sm">
                         {sStr}
                       </span>
                     </div>
