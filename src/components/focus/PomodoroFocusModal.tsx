@@ -180,7 +180,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
       if (isDark) {
         return 'bg-[#0C101E]/90 hover:bg-[#0E1324]/95 border border-white/[0.10] text-white shadow-[0_24px_60px_-12px_rgba(0,0,0,0.75),inset_0_1px_1px_rgba(255,255,255,0.08)] backdrop-blur-2xl transition-all duration-300';
       }
-      return 'bg-white/90 hover:bg-white/95 border border-slate-200/90 text-slate-900 shadow-[0_20px_50px_-12px_rgba(15,23,42,0.12),inset_0_1px_1px_rgba(255,255,255,0.95)] backdrop-blur-2xl transition-all duration-300';
+      return 'bg-gradient-to-b from-white/95 via-[#FFFDF9]/92 to-[#FFF5EB]/90 hover:to-[#FFF2E4]/95 border border-orange-200/85 text-stone-900 shadow-[0_20px_50px_-12px_rgba(234,88,12,0.12),inset_0_1px_1px_rgba(255,255,255,0.95)] backdrop-blur-2xl transition-all duration-300';
     }
     if (isSepia) {
       return 'bg-[#FFFDF8]/95 border border-[#E2D1B3] text-[#2D2414] shadow-[0_16px_45px_rgba(180,140,80,0.14)] backdrop-blur-2xl';
@@ -188,7 +188,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
     if (isDark) {
       return 'bg-[#101424]/95 border border-white/[0.09] text-white shadow-[0_20px_55px_rgba(0,0,0,0.65)] backdrop-blur-2xl';
     }
-    return 'bg-white/95 border border-slate-200/90 text-slate-900 shadow-[0_16px_45px_rgba(15,23,42,0.07)] backdrop-blur-2xl';
+    return 'bg-gradient-to-b from-white/95 via-[#FFFDF9]/95 to-[#FFF5EB]/95 border border-orange-200/85 text-stone-900 shadow-[0_16px_45px_rgba(234,88,12,0.09)] backdrop-blur-2xl';
   }, [enableWallpaper, isSepia, isDark]);
 
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
@@ -691,14 +691,14 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
       };
     }
 
-    // Default Light (Studio Alabaster)
+    // Default Light (White & Warm Orange Studio)
     return {
-      containerClass: 'bg-gradient-to-br from-[#F8FAFC] via-[#EFF6FF] to-[#F1F5F9] text-slate-900',
-      centerAura: `radial-gradient(ellipse at 50% 45%, ${modeTheme.glow.replace('0.42', '0.09')} 0%, rgba(241, 245, 249, 0.5) 42%, transparent 72%)`,
-      cornerAura1: 'radial-gradient(circle at 10% 10%, rgba(245, 158, 11, 0.07) 0%, transparent 55%)',
-      cornerAura2: 'radial-gradient(circle at 90% 90%, rgba(59, 130, 246, 0.06) 0%, transparent 55%)',
-      dotPattern: 'rgba(15, 23, 42, 0.03)',
-      runningAura: modeTheme.glow.replace('0.42', '0.16')
+      containerClass: 'bg-gradient-to-br from-white via-[#FFFBF6] to-[#FFF2E4] text-stone-900',
+      centerAura: `radial-gradient(ellipse at 50% 45%, ${modeTheme.glow.replace('0.42', '0.11')} 0%, rgba(255, 244, 232, 0.55) 45%, transparent 74%)`,
+      cornerAura1: 'radial-gradient(circle at 10% 10%, rgba(249, 115, 22, 0.11) 0%, transparent 55%)',
+      cornerAura2: 'radial-gradient(circle at 90% 90%, rgba(251, 146, 60, 0.09) 0%, transparent 55%)',
+      dotPattern: 'rgba(234, 88, 12, 0.045)',
+      runningAura: modeTheme.glow.replace('0.42', '0.18')
     };
   }, [theme, isDark, modeTheme]);
 
@@ -725,8 +725,8 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
       const isCardinal = i % 15 === 0;
       const isFiveMin = i % 5 === 0;
 
-      const outerR = 162;
-      const innerR = isCardinal ? 148 : isFiveMin ? 150 : 154;
+      const outerR = 149;
+      const innerR = isCardinal ? 137 : isFiveMin ? 140 : 143;
 
       const x1 = cx + innerR * Math.cos(angleRad);
       const y1 = cy + innerR * Math.sin(angleRad);
@@ -1275,19 +1275,19 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
       {/* 1. TOP UTILITY HEADER (Clean, Responsive, Mobile-Stable - Hidden in Fullscreen) */}
       {!isBrowserFullscreen && (
         <header
-          className={`relative z-30 shrink-0 h-14 sm:h-16 px-3.5 sm:px-8 border-b backdrop-blur-2xl flex items-center justify-between gap-2 sm:gap-4 transition-all duration-300 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.04)] ${
+          className={`relative z-30 shrink-0 h-14 sm:h-16 px-3.5 sm:px-8 border-b backdrop-blur-2xl flex items-center justify-between gap-2 sm:gap-4 transition-all duration-300 shadow-[0_4px_20px_-4px_rgba(234,88,12,0.06)] ${
             isSepia
-              ? 'bg-[#FFFBF2]/88 border-[#E2D1B3]'
-              : 'bg-white/85 dark:bg-[#0B0E18]/85 border-slate-200/80 dark:border-white/[0.08]'
+              ? 'bg-[#FFFBF2]/92 border-[#E2D1B3]'
+              : 'bg-gradient-to-r from-white/95 via-[#FFFBF7]/95 to-[#FFF5EA]/95 dark:from-[#0B0E18]/90 dark:via-[#0B0E18]/90 dark:to-[#0B0E18]/90 border-orange-200/80 dark:border-white/[0.08]'
           }`}
         >
           {/* Left Branding */}
           <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
-            <div className="w-8 h-8 rounded-xl flex items-center justify-center font-bold text-slate-950 shadow-md bg-gradient-to-br from-amber-500 to-orange-600 shrink-0">
-              <GraduationCap className="w-4 h-4 text-slate-950" />
+            <div className="w-8 h-8 rounded-xl flex items-center justify-center font-bold text-white shadow-md shadow-orange-500/20 bg-gradient-to-br from-orange-500 to-[#C2410C] shrink-0">
+              <GraduationCap className="w-4 h-4 text-white" />
             </div>
             <div className="truncate">
-              <h1 className="text-xs sm:text-sm font-black tracking-tight text-slate-900 dark:text-white truncate">
+              <h1 className="text-xs sm:text-sm font-black tracking-tight text-stone-900 dark:text-white truncate">
                 Focus Studio
               </h1>
             </div>
@@ -1300,14 +1300,14 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               onClick={handleToggleSideCards}
               className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer active:scale-95 border ${
                 hideSideCards
-                  ? 'bg-amber-500/20 text-amber-700 dark:text-amber-300 border-amber-500/40 shadow-xs'
+                  ? 'bg-gradient-to-r from-orange-50 to-amber-50 dark:from-amber-500/20 dark:to-amber-500/15 text-orange-800 dark:text-amber-300 border-orange-300/80 dark:border-amber-500/40 shadow-xs'
                   : isSepia
                   ? 'bg-[#FFFDF8] hover:bg-[#FAF0DC] text-[#4A3B22] border-[#E2D1B3] shadow-2xs'
-                  : 'bg-white/85 hover:bg-white dark:bg-white/[0.06] dark:hover:bg-white/10 text-slate-700 dark:text-slate-200 border-slate-200/80 dark:border-white/10 shadow-2xs'
+                  : 'bg-white/90 hover:bg-orange-50 dark:bg-white/[0.06] dark:hover:bg-white/10 text-stone-700 dark:text-slate-200 border-orange-200/80 dark:border-white/10 shadow-2xs'
               }`}
               title={hideSideCards ? "Switch to Studio View (Z)" : "Switch to Zen Clean View (Z)"}
             >
-              <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+              <Sparkles className="w-3.5 h-3.5 text-orange-500 dark:text-amber-400" />
               <span>{hideSideCards ? 'Zen View Active' : 'Zen View'}</span>
             </button>
           </div>
@@ -1321,7 +1321,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               className={`flex w-8 h-8 sm:w-9 sm:h-9 rounded-xl items-center justify-center transition-all cursor-pointer shadow-2xs active:scale-95 border ${
                 isBrowserFullscreen
                   ? 'bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border-emerald-500/30'
-                  : 'bg-white/70 hover:bg-white dark:bg-white/[0.05] dark:hover:bg-white/10 text-slate-700 dark:text-slate-300 border-white/80 dark:border-white/10'
+                  : 'bg-white/85 hover:bg-orange-50 dark:bg-white/[0.05] dark:hover:bg-white/10 text-stone-700 hover:text-orange-700 dark:text-slate-300 border-orange-200/80 dark:border-white/10'
               }`}
               title={isBrowserFullscreen ? 'Exit Fullscreen (F)' : 'Enter Fullscreen (F)'}
               aria-label="Toggle Fullscreen"
@@ -1335,8 +1335,8 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               onClick={handleToggleSideCards}
               className={`flex w-8 h-8 sm:w-9 sm:h-9 rounded-xl items-center justify-center transition-all cursor-pointer shadow-2xs active:scale-95 border ${
                 hideSideCards
-                  ? 'bg-[#0066FF] text-white border-blue-500 shadow-md'
-                  : 'bg-white/70 hover:bg-white dark:bg-white/[0.05] dark:hover:bg-white/10 text-slate-700 dark:text-slate-300 border-white/80 dark:border-white/10'
+                  ? 'bg-gradient-to-br from-[#CC4309] to-[#B83908] dark:from-amber-500 dark:to-orange-600 text-white dark:text-slate-950 border-orange-500 shadow-md shadow-orange-500/25'
+                  : 'bg-white/85 hover:bg-orange-50 dark:bg-white/[0.05] dark:hover:bg-white/10 text-stone-700 hover:text-orange-700 dark:text-slate-300 border-orange-200/80 dark:border-white/10'
               }`}
               title={hideSideCards ? "Show Side Cards (Z)" : "Panoramic Background View (Z)"}
               aria-label="Toggle Side Cards"
@@ -1352,7 +1352,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                 haptics.selection();
                 toggleTheme();
               }}
-              className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-white/70 hover:bg-white dark:bg-white/[0.05] dark:hover:bg-white/10 text-slate-700 dark:text-slate-300 border border-white/80 dark:border-white/10 flex items-center justify-center transition-all cursor-pointer active:scale-95 shadow-2xs"
+              className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-white/85 hover:bg-orange-50 dark:bg-white/[0.05] dark:hover:bg-white/10 text-stone-700 hover:text-orange-700 dark:text-slate-300 border border-orange-200/80 dark:border-white/10 flex items-center justify-center transition-all cursor-pointer active:scale-95 shadow-2xs"
               title={
                 theme === 'dark'
                   ? 'Switch to Day Ambience (D)'
@@ -1367,7 +1367,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               ) : theme === 'warm-cream' ? (
                 <Coffee className="w-4 h-4 text-amber-600" />
               ) : (
-                <Sun className="w-4 h-4 text-amber-500" />
+                <Sun className="w-4 h-4 text-orange-600" />
               )}
             </button>
 
@@ -1384,8 +1384,8 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               }}
               className={`hidden sm:flex w-8 h-8 sm:w-9 sm:h-9 rounded-xl items-center justify-center transition-all cursor-pointer shadow-2xs active:scale-95 border ${
                 isPiPActive
-                  ? 'bg-[#0066FF] text-white'
-                  : 'bg-white/70 hover:bg-white dark:bg-white/[0.05] dark:hover:bg-white/10 text-slate-700 dark:text-slate-300 border-white/80 dark:border-white/10'
+                  ? 'bg-gradient-to-br from-[#CC4309] to-[#B83908] text-white border-orange-500 shadow-md'
+                  : 'bg-white/85 hover:bg-orange-50 dark:bg-white/[0.05] dark:hover:bg-white/10 text-stone-700 hover:text-orange-700 dark:text-slate-300 border-orange-200/80 dark:border-white/10'
               }`}
               title="Popout Floating Window"
               aria-label="Picture-in-Picture"
@@ -1402,8 +1402,8 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               }}
               className={`w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center transition-all cursor-pointer active:scale-95 border ${
                 isSettingsOpen
-                  ? 'bg-[#0066FF] text-white shadow-md'
-                  : 'bg-white/70 hover:bg-white dark:bg-white/[0.05] dark:hover:bg-white/10 text-slate-700 dark:text-slate-300 border-white/80 dark:border-white/10 shadow-2xs'
+                  ? 'bg-gradient-to-br from-[#CC4309] to-[#B83908] text-white border-orange-500 shadow-md'
+                  : 'bg-white/85 hover:bg-orange-50 dark:bg-white/[0.05] dark:hover:bg-white/10 text-stone-700 hover:text-orange-700 dark:text-slate-300 border-orange-200/80 dark:border-white/10 shadow-2xs'
               }`}
               title="Timer Settings"
               aria-label="Settings"
@@ -1464,7 +1464,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               className={`inline-flex items-center p-1 sm:p-1.5 rounded-full border backdrop-blur-2xl shadow-sm max-w-full overflow-x-auto no-scrollbar gap-1 sm:gap-1.5 ${
                 isSepia
                   ? 'bg-[#FFFDF8]/92 border-[#E2D1B3]'
-                  : 'bg-white/88 dark:bg-[#101424]/90 border-slate-200/80 dark:border-white/12'
+                  : 'bg-white/95 dark:bg-[#101424]/90 border-orange-200/85 dark:border-white/12 shadow-[0_8px_24px_-6px_rgba(234,88,12,0.10)]'
               }`}
             >
               {[
@@ -1540,12 +1540,12 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               onClick={handleTogglePlay}
               className={`relative rounded-full ${
                 enableWallpaper
-                  ? 'bg-gradient-to-b from-white/95 via-white/80 to-slate-50/90 dark:from-[#111426]/90 dark:via-[#0D0F1E]/85 dark:to-[#070810]/90 backdrop-blur-3xl'
-                  : 'bg-gradient-to-b from-white via-slate-50 to-slate-100 dark:from-[#121424] dark:via-[#0E101D] dark:to-[#080912]'
-              } shadow-[0_30px_70px_-15px_rgba(15,23,42,0.18),0_10px_25px_-5px_rgba(15,23,42,0.08),inset_0_2px_4px_rgba(255,255,255,1),inset_0_-2px_4px_rgba(0,0,0,0.04)] ring-1 ring-white/80 dark:ring-white/10 flex items-center justify-center p-3 sm:p-5 transition-all duration-500 cursor-pointer select-none group/chassis aspect-square shrink-0 ${
+                  ? 'bg-gradient-to-b from-white/95 via-white/85 to-orange-50/90 dark:from-[#111426]/90 dark:via-[#0D0F1E]/85 dark:to-[#070810]/90 backdrop-blur-3xl'
+                  : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF4E8] dark:from-[#121424] dark:via-[#0E101D] dark:to-[#080912]'
+              } shadow-[0_28px_70px_-15px_rgba(234,88,12,0.16),0_10px_25px_-5px_rgba(15,23,42,0.06),inset_0_2px_4px_rgba(255,255,255,1),inset_0_-2px_4px_rgba(234,88,12,0.05)] dark:shadow-[0_30px_70px_-15px_rgba(0,0,0,0.75)] ring-1 ring-orange-200/80 dark:ring-white/10 flex items-center justify-center p-3 sm:p-5 transition-all duration-500 cursor-pointer select-none group/chassis aspect-square shrink-0 ${
                 isBrowserFullscreen || hideSideCards
-                  ? 'w-[clamp(240px,42vh,420px)] h-[clamp(240px,42vh,420px)]'
-                  : 'w-[260px] h-[260px] xs:w-72 xs:h-72 sm:w-80 sm:h-80 md:w-88 md:h-88'
+                  ? 'w-[clamp(270px,46vh,435px)] h-[clamp(270px,46vh,435px)]'
+                  : 'w-[270px] h-[270px] xs:w-76 xs:h-76 sm:w-84 sm:h-84 md:w-92 md:h-92'
               } ${
                 isRunning ? 'ring-2 sm:ring-4 ring-offset-2 dark:ring-offset-black' : ''
               }`}
@@ -1555,11 +1555,20 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               }}
               title={isRunning ? "Click to Pause (Space)" : "Click to Start (Space)"}
             >
+              {/* Native Semantic Progress Foundation for Assistive Tech */}
+              <progress
+                value={Math.round(progressPercent * 100)}
+                max={100}
+                aria-label={`${modeTheme.label} progress`}
+                aria-valuetext={`${hasHours ? `${hStr}:` : ''}${mStr}:${sStr} remaining, ${Math.round(progressPercent * 100)}% complete`}
+                className="sr-only"
+              />
+
               {/* Secondary precision bezel groove */}
-              <div className="absolute inset-2 sm:inset-3 rounded-full border border-slate-200/50 dark:border-white/[0.06] pointer-events-none" />
+              <div className="absolute inset-2 sm:inset-3 rounded-full border border-orange-200/60 dark:border-white/[0.06] pointer-events-none" />
 
               {/* SVG 360x360 Chronometer Gauge */}
-              <svg className="w-full h-full overflow-visible" viewBox="0 0 360 360">
+              <svg aria-hidden="true" className="w-full h-full overflow-visible" viewBox="0 0 360 360">
                 <defs>
                   {/* Mode Gradients */}
                   <linearGradient id="activeTickBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -1608,45 +1617,45 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                 <circle
                   cx="180"
                   cy="180"
-                  r="170"
+                  r="174"
                   fill="none"
-                  className="stroke-slate-300/60 dark:stroke-white/10"
+                  className="stroke-orange-200/75 dark:stroke-white/10"
                   strokeWidth="1.2"
                 />
 
                 {/* 60 Precision Radial Watchmaking Ticks */}
                 {renderDialTicks()}
 
-                {/* Cardinal Numeral Markers (Placed cleanly inside r=120 — Zero tick overlap!) */}
-                <text x="180" y="64" textAnchor="middle" className="text-[10px] font-mono font-black tracking-widest fill-slate-500 dark:fill-white/40 select-none">60</text>
-                <text x="298" y="184" textAnchor="middle" className="text-[10px] font-mono font-black tracking-widest fill-slate-500 dark:fill-white/40 select-none">15</text>
-                <text x="180" y="304" textAnchor="middle" className="text-[10px] font-mono font-black tracking-widest fill-slate-500 dark:fill-white/40 select-none">30</text>
-                <text x="62" y="184" textAnchor="middle" className="text-[10px] font-mono font-black tracking-widest fill-slate-500 dark:fill-white/40 select-none">45</text>
+                {/* Cardinal Numeral Markers (Placed on outer dial r=162 — Zero overlap with center timer!) */}
+                <text x="180" y="22" textAnchor="middle" className="text-[10px] font-mono font-black tracking-widest fill-stone-500 dark:fill-white/45 select-none">60</text>
+                <text x="342" y="183.5" textAnchor="middle" className="text-[10px] font-mono font-black tracking-widest fill-stone-500 dark:fill-white/45 select-none">15</text>
+                <text x="180" y="344" textAnchor="middle" className="text-[10px] font-mono font-black tracking-widest fill-stone-500 dark:fill-white/45 select-none">30</text>
+                <text x="18" y="183.5" textAnchor="middle" className="text-[10px] font-mono font-black tracking-widest fill-stone-500 dark:fill-white/45 select-none">45</text>
 
                 {/* Concentric Lathe Sunburst Rings (Swiss Chronometer Texture) */}
-                <circle cx="180" cy="180" r="110" fill="none" className="stroke-slate-200/50 dark:stroke-white/[0.04]" strokeWidth="0.8" />
-                <circle cx="180" cy="180" r="88" fill="none" className="stroke-slate-200/50 dark:stroke-white/[0.04]" strokeWidth="0.8" />
+                <circle cx="180" cy="180" r="108" fill="none" className="stroke-orange-200/55 dark:stroke-white/[0.05]" strokeWidth="0.9" />
+                <circle cx="180" cy="180" r="92" fill="none" className="stroke-orange-200/45 dark:stroke-white/[0.04]" strokeWidth="0.8" />
 
-                {/* Continuous Liquid-Laser Progress Track (Radius = 138, Circumference = 867.08) */}
+                {/* Continuous Liquid-Laser Progress Track (Radius = 127, Circumference = 797.96) */}
                 <circle
                   cx="180"
                   cy="180"
-                  r="138"
+                  r="127"
                   fill="none"
-                  className="stroke-slate-200/90 dark:stroke-white/10"
-                  strokeWidth="4.5"
+                  className="stroke-orange-100 dark:stroke-white/10"
+                  strokeWidth="5.5"
                 />
 
                 {/* Active Dynamic Progress Arc */}
                 <circle
                   cx="180"
                   cy="180"
-                  r="138"
+                  r="127"
                   fill="none"
                   stroke={`url(#${modeTheme.tickActiveGrad})`}
-                  strokeWidth="5"
-                  strokeDasharray={867.08}
-                  strokeDashoffset={867.08 * (1 - progressPercent)}
+                  strokeWidth="5.5"
+                  strokeDasharray={797.96}
+                  strokeDashoffset={797.96 * (1 - progressPercent)}
                   strokeLinecap="round"
                   transform="rotate(-90 180 180)"
                   className="transition-all duration-300"
@@ -1657,16 +1666,16 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                 {progressPercent > 0.003 && (
                   <g className="transition-all duration-150">
                     <circle
-                      cx={180 + 138 * Math.cos((-90 + progressPercent * 360) * (Math.PI / 180))}
-                      cy={180 + 138 * Math.sin((-90 + progressPercent * 360) * (Math.PI / 180))}
+                      cx={180 + 127 * Math.cos((-90 + progressPercent * 360) * (Math.PI / 180))}
+                      cy={180 + 127 * Math.sin((-90 + progressPercent * 360) * (Math.PI / 180))}
                       r="7.5"
                       fill={modeTheme.primary}
                       opacity="0.6"
                       filter="url(#dialSoftGlow)"
                     />
                     <circle
-                      cx={180 + 138 * Math.cos((-90 + progressPercent * 360) * (Math.PI / 180))}
-                      cy={180 + 138 * Math.sin((-90 + progressPercent * 360) * (Math.PI / 180))}
+                      cx={180 + 127 * Math.cos((-90 + progressPercent * 360) * (Math.PI / 180))}
+                      cy={180 + 127 * Math.sin((-90 + progressPercent * 360) * (Math.PI / 180))}
                       r="3.2"
                       fill="#FFFFFF"
                     />
@@ -1682,7 +1691,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
               </svg>
 
               {/* Inside Disc Typography & Status Display */}
-              <div className="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none select-none px-4">
+              <div aria-hidden="true" className="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none select-none px-4">
                 
                 {/* Header Mode Pill */}
                 <div className={`inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-[11px] font-black uppercase tracking-wider mb-1 sm:mb-2 border shadow-2xs ${modeTheme.badgeBg}`}>
@@ -1748,10 +1757,10 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
 
             {/* Zen Mode Study Goal Pill */}
             {hideSideCards && (
-              <div className="mt-2 sm:mt-2.5 inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/85 dark:bg-[#111322]/80 border border-slate-200/90 dark:border-white/10 backdrop-blur-xl shadow-xs text-xs font-semibold text-slate-800 dark:text-slate-200 animate-fade-in max-w-sm shrink-0">
-                <span className="w-2 h-2 rounded-full bg-[#0066FF] animate-pulse shrink-0" />
-                <span className="text-slate-400 dark:text-slate-500 font-medium shrink-0">Focusing:</span>
-                <span className="truncate font-bold text-slate-900 dark:text-white">
+              <div className="mt-2.5 sm:mt-3 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-white to-[#FFF7ED] dark:from-[#12162A] dark:to-[#12162A] border border-orange-200/90 dark:border-white/10 backdrop-blur-xl shadow-xs text-xs font-semibold text-stone-800 dark:text-slate-200 animate-fade-in max-w-sm shrink-0">
+                <span className="w-2 h-2 rounded-full bg-orange-500 dark:bg-amber-400 animate-pulse shrink-0" />
+                <span className="text-stone-500 dark:text-slate-400 font-medium shrink-0">Focusing:</span>
+                <span className="truncate font-bold text-stone-900 dark:text-white">
                   {selectedTopic ? selectedTopic.topic.name : session.topicName || (todayTasks.length > 0 ? todayTasks[0].title : 'General Study Session')}
                 </span>
               </div>
@@ -1765,10 +1774,10 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
             }`}>
               {/* Hardware Button Dock: Reset | -1m | Play/Pause | +5m | Stop */}
               <div
-                className={`inline-flex items-center gap-2 sm:gap-3 p-1.5 sm:p-2 rounded-full border backdrop-blur-2xl shadow-lg ${
+                className={`inline-flex items-center gap-2 sm:gap-3 p-1.5 sm:p-2 rounded-full border backdrop-blur-2xl shadow-[0_14px_34px_-8px_rgba(234,88,12,0.16)] dark:shadow-lg ${
                   isSepia
                     ? 'bg-[#FFFDF8]/92 border-[#E2D1B3]'
-                    : 'bg-white/90 dark:bg-[#101424]/90 border-slate-200/80 dark:border-white/12'
+                    : 'bg-gradient-to-b from-white to-[#FFF8F1] dark:from-[#101424]/90 dark:to-[#101424]/90 border-orange-200/85 dark:border-white/12'
                 }`}
               >
                 
@@ -1776,7 +1785,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                 <button
                   type="button"
                   onClick={handleResetOrStop}
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white hover:bg-slate-50 dark:bg-white/[0.06] dark:hover:bg-white/[0.14] text-slate-700 dark:text-slate-200 flex items-center justify-center transition-all cursor-pointer active:scale-95 group border border-slate-200/80 dark:border-white/10 shadow-2xs"
+                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white hover:bg-orange-50 dark:bg-white/[0.06] dark:hover:bg-white/[0.14] text-stone-700 hover:text-orange-700 dark:text-slate-200 flex items-center justify-center transition-all cursor-pointer active:scale-95 group border border-orange-200/80 dark:border-white/10 shadow-2xs"
                   title="Reset Timer (R)"
                   aria-label="Reset Timer"
                 >
@@ -1788,7 +1797,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                   <button
                     type="button"
                     onClick={() => handleAddMinutes(-1)}
-                    className="px-2.5 h-8 rounded-full bg-white hover:bg-slate-50 dark:bg-white/[0.06] dark:hover:bg-white/[0.14] text-[11px] font-mono font-bold text-slate-700 dark:text-slate-200 flex items-center justify-center transition-all cursor-pointer active:scale-90 border border-slate-200/80 dark:border-white/10 shadow-2xs"
+                    className="px-2.5 h-8 rounded-full bg-white hover:bg-orange-50 dark:bg-white/[0.06] dark:hover:bg-white/[0.14] text-[11px] font-mono font-bold text-stone-700 hover:text-orange-700 dark:text-slate-200 flex items-center justify-center transition-all cursor-pointer active:scale-90 border border-orange-200/80 dark:border-white/10 shadow-2xs"
                     title="Subtract 1 minute"
                   >
                     -1m
@@ -1826,7 +1835,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                 <button
                   type="button"
                   onClick={() => handleAddMinutes(5)}
-                  className="px-2.5 h-8 rounded-full bg-white hover:bg-slate-50 dark:bg-white/[0.06] dark:hover:bg-white/[0.14] text-[11px] font-mono font-bold text-slate-700 dark:text-slate-200 flex items-center justify-center transition-all cursor-pointer active:scale-90 border border-slate-200/80 dark:border-white/10 shadow-2xs"
+                  className="px-2.5 h-8 rounded-full bg-white hover:bg-orange-50 dark:bg-white/[0.06] dark:hover:bg-white/[0.14] text-[11px] font-mono font-bold text-stone-700 hover:text-orange-700 dark:text-slate-200 flex items-center justify-center transition-all cursor-pointer active:scale-90 border border-orange-200/80 dark:border-white/10 shadow-2xs"
                   title="Add 5 minutes"
                 >
                   +5m
@@ -1836,7 +1845,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                 <button
                   type="button"
                   onClick={handleResetOrStop}
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white hover:bg-slate-50 dark:bg-white/[0.06] dark:hover:bg-white/[0.14] text-slate-700 dark:text-slate-200 flex items-center justify-center transition-all cursor-pointer active:scale-95 border border-slate-200/80 dark:border-white/10 shadow-2xs"
+                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white hover:bg-orange-50 dark:bg-white/[0.06] dark:hover:bg-white/[0.14] text-stone-700 hover:text-orange-700 dark:text-slate-200 flex items-center justify-center transition-all cursor-pointer active:scale-95 border border-orange-200/80 dark:border-white/10 shadow-2xs"
                   title="Stop Session"
                   aria-label="Stop Session"
                 >
@@ -1851,7 +1860,7 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                     className={`flex items-center p-1 rounded-full border shadow-sm backdrop-blur-2xl ${
                       isSepia
                         ? 'bg-[#FFFDF8]/92 border-[#E2D1B3]'
-                        : 'bg-white/90 dark:bg-[#101424]/90 border-slate-200/80 dark:border-white/12'
+                        : 'bg-white/95 dark:bg-[#101424]/90 border-orange-200/85 dark:border-white/12'
                     }`}
                   >
                     {[
@@ -1881,8 +1890,8 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
                           }}
                           className={`flex-1 flex items-center justify-center gap-1.5 py-1.5 sm:py-2 px-2.5 sm:px-3 rounded-full text-[11px] sm:text-xs font-bold transition-all cursor-pointer active:scale-95 whitespace-nowrap ${
                             isActive
-                              ? 'bg-amber-500/20 text-amber-700 dark:text-amber-300 border border-amber-500/35 font-black shadow-2xs'
-                              : 'text-slate-600 dark:text-slate-400 hover:text-slate-950 dark:hover:text-white hover:bg-black/5 dark:hover:bg-white/[0.06] border border-transparent'
+                              ? 'bg-gradient-to-r from-[#CC4309] to-[#B83908] dark:from-amber-500/20 dark:to-amber-500/15 text-white dark:text-amber-300 border border-[#C2410C] dark:border-amber-500/35 font-black shadow-2xs'
+                              : 'text-stone-600 dark:text-slate-400 hover:text-orange-800 dark:hover:text-white hover:bg-orange-50 dark:hover:bg-white/[0.06] border border-transparent'
                           }`}
                         >
                           <Icon className="w-3.5 h-3.5 shrink-0" />
@@ -1896,8 +1905,8 @@ export const PomodoroFocusModal: React.FC<PomodoroFocusModalProps> = ({
 
               {/* Keyboard Shortcut Hint (Desktop only) */}
               {!isBrowserFullscreen && (
-                <span className="hidden sm:inline-flex items-center gap-1 text-[10.5px] font-medium text-slate-400 dark:text-slate-500">
-                  Press <kbd className="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 text-slate-700 dark:text-slate-300 font-mono text-[10px]">Space</kbd> {isRunning ? 'pause' : 'start'} · <kbd className="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 text-slate-700 dark:text-slate-300 font-mono text-[10px]">R</kbd> reset · <kbd className="px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-white/10 text-slate-700 dark:text-slate-300 font-mono text-[10px]">Z</kbd> zen view
+                <span className="hidden sm:inline-flex items-center gap-1 text-[10.5px] font-medium text-stone-500 dark:text-slate-500">
+                  Press <kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-white/10 border border-orange-200/80 dark:border-white/10 text-stone-700 dark:text-slate-300 font-mono text-[10px]">Space</kbd> {isRunning ? 'pause' : 'start'} · <kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-white/10 border border-orange-200/80 dark:border-white/10 text-stone-700 dark:text-slate-300 font-mono text-[10px]">R</kbd> reset · <kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-white/10 border border-orange-200/80 dark:border-white/10 text-stone-700 dark:text-slate-300 font-mono text-[10px]">Z</kbd> zen view
                 </span>
               )}
 
