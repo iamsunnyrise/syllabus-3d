@@ -160,20 +160,16 @@
     color: #38370D !important;
   }
 
-  /* ☀️ White & Warm Orange Gradient (Light) Theme (#FFFFFF -> #FFF7ED canvas, #1C1917 warm ink) */
+  /* ☀️ Executive Studio Light Theme (#F6F7F9 alabaster canvas, #FFFFFF crisp cards, #0F172A obsidian ink, #EA580C brand accent) */
   html:not(.dark):not(.warm-cream) body,
   html.light:not(.warm-cream) body,
   html:not(.dark):not(.warm-cream) #root,
   html:not(.dark):not(.warm-cream) .min-h-screen,
   html:not(.dark):not(.warm-cream) main:not(.pomodoro-focus-main):not(.focus-chamber-main) {
-    background-color: #FFFDF9 !important;
-    background-image:
-      radial-gradient(ellipse 85% 55% at 50% -10%, rgba(251, 146, 60, 0.14) 0%, rgba(255, 237, 213, 0.08) 45%, transparent 72%),
-      radial-gradient(ellipse 55% 45% at 95% 20%, rgba(249, 115, 22, 0.09) 0%, transparent 65%),
-      radial-gradient(ellipse 60% 50% at 5% 90%, rgba(251, 146, 60, 0.08) 0%, transparent 65%),
-      linear-gradient(to bottom var(--in-oklab), #FFFFFF 0%, #FFFBF5 55%, #FFF4E8 100%) !important;
+    background-color: #F6F7F9 !important;
+    background-image: linear-gradient(180deg, #F9FAFB 0%, #F4F5F8 100%) !important;
     background-attachment: fixed !important;
-    color: #1C1917 !important;
+    color: #0F172A !important;
   }
 
   .dark body {
@@ -949,21 +945,26 @@
     color: #1C1B05 !important;
   }
 
-  /* 2. WHITE & ORANGE GRADIENT (LIGHT) SIDEBAR */
+  /* 2. EXECUTIVE STUDIO (LIGHT) SIDEBAR */
   html:not(.dark):not(.warm-cream) aside,
   html.light:not(.warm-cream) aside {
     background-color: #FFFFFF !important;
-    background: linear-gradient(to bottom var(--in-oklab), #FFFFFF 0%, #FFFDF9 55%, #FFF7ED 100%) !important;
-    border-right: 1px solid rgba(251, 146, 60, 0.28) !important;
-    box-shadow: 2px 0 14px rgba(234, 88, 12, 0.05) !important;
-    color: #1C1917 !important;
+    background: #FFFFFF !important;
+    border-right: 1px solid #E5E7EB !important;
+    box-shadow: 1px 0 0 rgba(15, 23, 42, 0.02) !important;
+    color: #0F172A !important;
+  }
+
+  html:not(.dark):not(.warm-cream) aside .bg-\[\#E2D1B3\],
+  html.light:not(.warm-cream) aside .bg-\[\#E2D1B3\] {
+    background-color: #E5E7EB !important;
   }
 
   html:not(.dark):not(.warm-cream) aside .sidebar-header-bar,
   html.light:not(.warm-cream) aside .sidebar-header-bar {
-    border-color: rgba(251, 146, 60, 0.22) !important;
-    background-color: transparent !important;
-    background: linear-gradient(to right var(--in-oklab), #FFFFFF 0%, #FFFBF7 100%) !important;
+    border-color: #E5E7EB !important;
+    background-color: #FFFFFF !important;
+    background: #FFFFFF !important;
   }
 
   html:not(.dark):not(.warm-cream) aside .sidebar-inner-container,
@@ -974,17 +975,17 @@
   html.light:not(.warm-cream) aside .sidebar-bottom-bar {
     background-color: transparent !important;
     background: transparent !important;
-    color: #1C1917 !important;
+    color: #0F172A !important;
   }
 
   html:not(.dark):not(.warm-cream) aside .sidebar-title,
   html.light:not(.warm-cream) aside .sidebar-title {
-    color: #1C1917 !important;
+    color: #0F172A !important;
   }
 
   html:not(.dark):not(.warm-cream) aside .sidebar-subtitle,
   html.light:not(.warm-cream) aside .sidebar-subtitle {
-    color: #78716C !important;
+    color: #64748B !important;
   }
 
   html:not(.dark):not(.warm-cream) aside .sidebar-section-header,
@@ -994,7 +995,7 @@
     border: none !important;
     color: #64748B !important;
     font-size: 11px !important;
-    font-weight: 800 !important;
+    font-weight: 700 !important;
     letter-spacing: 0.08em !important;
     text-transform: uppercase !important;
   }
@@ -1010,9 +1011,9 @@
   html.light:not(.warm-cream) aside button[data-sidebar-item="true"]:not([data-sidebar-active="true"]) {
     background-color: transparent !important;
     background: transparent !important;
-    border: none !important;
-    color: #334155 !important;
-    border-radius: 1rem !important;
+    border: 1px solid transparent !important;
+    color: #475569 !important;
+    border-radius: 0.75rem !important;
     font-weight: 600 !important;
   }
 
@@ -1025,34 +1026,34 @@
   html:not(.dark):not(.warm-cream) aside button[data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover,
   html.light:not(.warm-cream) aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover,
   html.light:not(.warm-cream) aside button[data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover {
-    background-color: #FFF7ED !important;
-    background: linear-gradient(to right var(--in-oklab), #FFF7ED 0%, #FFEDD5 100%) !important;
-    color: #9A3412 !important;
+    background-color: #F3F4F6 !important;
+    background: #F3F4F6 !important;
+    color: #0F172A !important;
   }
 
   html:not(.dark):not(.warm-cream) aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover svg,
   html.light:not(.warm-cream) aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover svg {
-    color: #EA580C !important;
+    color: #0F172A !important;
   }
 
   html:not(.dark):not(.warm-cream) aside [data-sidebar-active="true"],
   html:not(.dark):not(.warm-cream) aside button[data-sidebar-active="true"],
   html.light:not(.warm-cream) aside [data-sidebar-active="true"],
   html.light:not(.warm-cream) aside button[data-sidebar-active="true"] {
-    background-color: #FFEDD5 !important;
-    background: linear-gradient(135deg var(--in-oklab), #FFF7ED 0%, #FFEDD5 100%) !important;
+    background-color: #FFF7ED !important;
+    background: #FFF7ED !important;
     border: 1px solid #FDBA74 !important;
-    color: #9A3412 !important;
-    border-radius: 1rem !important;
-    box-shadow: 0 2px 8px rgba(234, 88, 12, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
-    font-weight: 800 !important;
+    color: #C2410C !important;
+    border-radius: 0.75rem !important;
+    box-shadow: 0 1px 2px rgba(234, 88, 12, 0.08) !important;
+    font-weight: 700 !important;
   }
 
   html:not(.dark):not(.warm-cream) aside [data-sidebar-active="true"] *,
   html:not(.dark):not(.warm-cream) aside button[data-sidebar-active="true"] *,
   html.light:not(.warm-cream) aside [data-sidebar-active="true"] *,
   html.light:not(.warm-cream) aside button[data-sidebar-active="true"] * {
-    color: #9A3412 !important;
+    color: #C2410C !important;
   }
 
   html:not(.dark):not(.warm-cream) aside [data-sidebar-active="true"] svg,
@@ -1066,7 +1067,7 @@
   html.light:not(.warm-cream) aside button[data-sidebar-logout="true"] {
     background-color: transparent !important;
     color: #DC2626 !important;
-    border-radius: 1rem !important;
+    border-radius: 0.75rem !important;
   }
 
   html:not(.dark):not(.warm-cream) aside [data-sidebar-logout="true"] *,
@@ -1076,21 +1077,43 @@
 
   html:not(.dark):not(.warm-cream) aside [data-sidebar-logout="true"]:hover,
   html.light:not(.warm-cream) aside [data-sidebar-logout="true"]:hover {
-    background-color: rgba(239, 68, 68, 0.08) !important;
+    background-color: #FEF2F2 !important;
     color: #B91C1C !important;
   }
 
   html:not(.dark):not(.warm-cream) aside .sidebar-utility-btn,
   html.light:not(.warm-cream) aside .sidebar-utility-btn {
-    background: linear-gradient(to bottom var(--in-oklab), #FFFFFF 0%, #FFF7ED 100%) !important;
-    border: 1px solid rgba(251, 146, 60, 0.35) !important;
-    color: #431407 !important;
+    background: #FFFFFF !important;
+    border: 1px solid #E5E7EB !important;
+    color: #334155 !important;
   }
 
   html:not(.dark):not(.warm-cream) aside .sidebar-utility-btn:hover,
   html.light:not(.warm-cream) aside .sidebar-utility-btn:hover {
-    background: linear-gradient(to bottom var(--in-oklab), #FFF7ED 0%, #FFEDD5 100%) !important;
-    color: #9A3412 !important;
+    background: #F3F4F6 !important;
+    color: #0F172A !important;
+  }
+
+  /* Neutralize warm-cream utility icon tints inside Light Mode Sidebar */
+  html:not(.dark):not(.warm-cream) aside button:not([data-sidebar-active="true"]):not([data-sidebar-logout="true"]),
+  html.light:not(.warm-cream) aside button:not([data-sidebar-active="true"]):not([data-sidebar-logout="true"]) {
+    color: #64748B !important;
+  }
+
+  html:not(.dark):not(.warm-cream) aside button:not([data-sidebar-active="true"]):not([data-sidebar-logout="true"]) svg,
+  html.light:not(.warm-cream) aside button:not([data-sidebar-active="true"]):not([data-sidebar-logout="true"]) svg {
+    color: #64748B !important;
+  }
+
+  html:not(.dark):not(.warm-cream) aside button:not([data-sidebar-active="true"]):not([data-sidebar-logout="true"]):hover,
+  html.light:not(.warm-cream) aside button:not([data-sidebar-active="true"]):not([data-sidebar-logout="true"]):hover {
+    background-color: #F3F4F6 !important;
+    color: #0F172A !important;
+  }
+
+  html:not(.dark):not(.warm-cream) aside button:not([data-sidebar-active="true"]):not([data-sidebar-logout="true"]):hover svg,
+  html.light:not(.warm-cream) aside button:not([data-sidebar-active="true"]):not([data-sidebar-logout="true"]):hover svg {
+    color: #0F172A !important;
   }
 
   /* 2. DARK MODE SIDEBAR */
@@ -2149,14 +2172,14 @@
     @apply inline-flex items-center justify-center font-bold text-xs sm:text-sm 
            rounded-xl transition-all duration-150 select-none cursor-pointer 
            active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none 
-           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7C3AED]/50 
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EA580C]/50 
            focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950;
   }
 
-  /* 1. Primary CTA Button (#7C3AED Vibrant Violet) */
+  /* 1. Primary CTA Button (#EA580C Executive Sunset Orange) */
   .btn-primary {
-    @apply btn-base px-3.5 sm:px-4 py-2 bg-[#7C3AED] hover:bg-[#6D28D9] active:bg-[#5B21B6] 
-           text-white shadow-xs hover:shadow-md border border-[#6D28D9]/40 gap-1.5;
+    @apply btn-base px-3.5 sm:px-4 py-2 bg-[#EA580C] hover:bg-[#C2410C] active:bg-[#9A3412] 
+           text-white shadow-xs hover:shadow-md border border-[#C2410C]/40 gap-1.5;
   }
 
   /* 2. Secondary / Surface Action Button */
@@ -2184,7 +2207,7 @@
            rounded-xl bg-white dark:bg-[#131522] text-[#334155] dark:text-slate-300 
            hover:text-[#0F172A] dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/[0.08] 
            border border-slate-200/80 dark:border-white/[0.08] transition-all cursor-pointer 
-           active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7C3AED]/50;
+           active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EA580C]/50;
   }
 
   /* 🪟 World-Class Micro-Border & Translucent Glass Utilities */
@@ -2229,12 +2252,12 @@
   left: 1rem;
   z-index: 9999;
   padding: 0.6rem 1.25rem;
-  background: #7C3AED;
+  background: #EA580C;
   color: #FFFFFF;
   font-weight: 800;
   font-size: 0.85rem;
   border-radius: 0.75rem;
-  box-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.4);
+  box-shadow: 0 10px 25px -5px rgba(234, 88, 12, 0.4);
   transition: top 0.2s ease;
   text-decoration: none;
 }
@@ -2246,8 +2269,8 @@
 }
 
 .dark .skip-link {
-  background: #A78BFA;
-  color: #0F172A;
+  background: #F97316;
+  color: #FFFFFF;
 }
 
 
@@ -2264,7 +2287,7 @@
 /* ================================================================= */
 
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) body {
-  background-color: #F8FAFC !important;
+  background-color: #F6F7F9 !important;
   color: #0F172A !important;
 }
 
@@ -2391,41 +2414,44 @@ html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) textarea::placeholder 
 }
 
 /* ══════════════════════════════════════════════════════════════════
-   PRIMARY ACTIONS (#7C3AED), ACCENTS (#22D3EE) & TERTIARY (#A78BFA)
+   COHESIVE BRAND ACTIONS & SEMANTIC ACCENTS (Restores Blue + Brand Orange)
    ══════════════════════════════════════════════════════════════════ */
 
-/* Vibrant Violet Buttons & Badges */
+/* Crisp Royal Blue Primary Buttons (never hijacked to violet) */
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-blue-600,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-\[\#2563EB\],
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-\[\#1D4ED8\],
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-brand-500 {
-  background: linear-gradient(135deg, #7C3AED 0%, #6D28D9 100%) !important;
+  background: linear-gradient(180deg, #3B82F6 0%, #2563EB 100%) !important;
   color: #FFFFFF !important;
   font-weight: 700 !important;
-  border-color: #6D28D9 !important;
-  box-shadow: 0 4px 14px 0 rgba(124, 58, 237, 0.3) !important;
+  border-color: #1D4ED8 !important;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.2) !important;
 }
 
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .hover\:bg-blue-700:hover,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .hover\:bg-blue-600:hover {
-  background: linear-gradient(135deg, #6D28D9 0%, #5B21B6 100%) !important;
+  background: linear-gradient(180deg, #2563EB 0%, #1D4ED8 100%) !important;
   color: #FFFFFF !important;
 }
 
-/* Accent Text */
+/* Semantic Blue Text & Neutralized Legacy Warm-Cream Text in Light Mode */
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .text-blue-600,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .text-blue-700,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .text-\[\#2563EB\],
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .text-\[\#1D4ED8\],
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .text-\[\#596B35\],
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .text-\[\#354126\],
-html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .text-\[\#8D7A02\],
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .text-\[\#4A5A2B\] {
-  color: #7C3AED !important;
-  font-weight: 700;
+  color: #2563EB !important;
+  font-weight: 600;
 }
 
-/* Soft Lavender Accent Backgrounds / Pills / Badges */
+html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .text-\[\#8D7A02\] {
+  color: #475569 !important;
+}
+
+/* Soft Blue Accent Backgrounds / Pills / Badges */
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-blue-50,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-blue-100,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-\[\#EFF6FF\],
@@ -2434,19 +2460,22 @@ html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-\[\#2563EB\]\/15,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-\[\#596B35\]\/10,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-\[\#596B35\]\/15,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .bg-\[\#596B35\]\/20 {
-  background-color: rgba(124, 58, 237, 0.12) !important;
-  color: #6D28D9 !important;
-  border-color: rgba(167, 139, 250, 0.4) !important;
+  background-color: #EFF6FF !important;
+  color: #1D4ED8 !important;
+  border-color: #BFDBFE !important;
 }
 
-/* Accent Borders */
+/* Semantic Borders (no stray purple) */
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .border-blue-200,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .border-blue-300,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .border-blue-500,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .border-\[\#2563EB\],
-html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .border-\[\#596B35\],
+html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .border-\[\#596B35\] {
+  border-color: #93C5FD !important;
+}
+
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .border-\[\#E1A837\] {
-  border-color: #A78BFA !important;
+  border-color: #E5E7EB !important;
 }
 
 /* Interactive Hover States */
@@ -2454,19 +2483,19 @@ html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .hover\:bg-slate-100:h
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .hover\:bg-slate-50:hover,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .hover\:bg-\[\#EEEEE8\]:hover,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .hover\:bg-\[\#FAF9F5\]:hover {
-  background-color: #F1F5F9 !important;
+  background-color: #F3F4F6 !important;
   color: #0F172A !important;
 }
 
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .hover\:text-blue-600:hover,
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .hover\:text-\[\#596B35\],
 html:not(.dark):not(.sepia):not(.luxury):not(.warm-cream) .hover\:text-\[\#8D7A02\]:hover {
-  color: #7C3AED !important;
+  color: #EA580C !important;
 }
 
-/* Focus Rings */
-html:not(.dark) :focus-visible {
-  outline: 2px solid #7C3AED !important;
+/* Crisp Brand Focus Rings */
+html:not(.dark):not(.warm-cream) :focus-visible {
+  outline: 2px solid #EA580C !important;
   outline-offset: 2px !important;
 }
 

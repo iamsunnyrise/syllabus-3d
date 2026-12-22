@@ -837,7 +837,7 @@ export const App: React.FC = () => {
   }
 
   return (
-    <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#FFFDF9] dark:bg-[#090A12] warm-cream:bg-[#FAEED9] text-stone-900 dark:text-[#F8FAFC] warm-cream:text-[#38370D] ${
+    <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#F6F7F9] dark:bg-[#090A12] warm-cream:bg-[#FAEED9] text-[#0F172A] dark:text-[#F8FAFC] warm-cream:text-[#38370D] ${
       currentView === 'overview' ? 'lg:h-screen lg:overflow-hidden' : ''
     }`}>
       {/* 🖼️ User Custom Website Wallpaper Layer (Optional, GPU-Accelerated) */}

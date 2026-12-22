@@ -90,34 +90,42 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
   }, [currentExam]);
 
   return (
-    <div className={`relative w-full rounded-2xl sm:rounded-3xl shadow-2xl overflow-hidden select-none transition-all duration-300 ${
+    <div className={`relative w-full rounded-2xl sm:rounded-3xl overflow-hidden select-none transition-all duration-300 ${
       isWarmCream
         ? 'bg-gradient-to-b from-[#241E06] via-[#1B1604] to-[#100D02] text-[#F8FAFC] border border-[#E1A837]/35 shadow-[0_20px_50px_rgba(56,55,13,0.22)]'
         : isLight
-        ? 'bg-gradient-to-br from-white via-[#FFFBF6] to-[#FFEDD5] text-stone-900 border border-orange-200/90 shadow-[0_18px_45px_-12px_rgba(234,88,12,0.14),0_4px_12px_rgba(249,115,22,0.06)]'
-        : 'bg-gradient-to-b from-[#12162A] via-[#0D101E] to-[#080A16] text-[#F8FAFC] border border-white/10 dark:border-white/[0.08] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)]'
+        ? 'bg-white text-[#0F172A] border border-[#E5E7EB] shadow-[0_1px_3px_rgba(15,23,42,0.04),0_12px_32px_-12px_rgba(15,23,42,0.07)]'
+        : 'bg-gradient-to-b from-[#12162A] via-[#0D101E] to-[#080A16] text-[#F8FAFC] border border-white/10 dark:border-white/[0.08] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] shadow-2xl'
     }`}>
-      {/* 🌟 Atmospheric Golden Background Lighting */}
+      {/* Subtle Top Brand Hairline (Light Mode Executive Signature) */}
+      {isLight && (
+        <div className="absolute top-0 inset-x-0 h-[3px] bg-gradient-to-r from-transparent via-[#EA580C]/80 to-transparent pointer-events-none" />
+      )}
+      {/* Atmospheric Background Lighting */}
       <div className={`absolute -top-20 left-1/2 -translate-x-1/2 w-[600px] h-[200px] rounded-full blur-[90px] pointer-events-none ${
         isWarmCream
           ? 'bg-gradient-to-b from-amber-400/25 via-[#E1A837]/10 to-transparent'
           : isLight
-          ? 'bg-gradient-to-b from-orange-400/25 via-amber-300/15 to-transparent'
+          ? 'bg-gradient-to-b from-orange-400/10 via-amber-200/5 to-transparent'
           : 'bg-gradient-to-b from-amber-400/15 via-blue-500/5 to-transparent'
       }`} />
-      <div className={`absolute -bottom-16 -left-10 w-48 h-48 rounded-full blur-[70px] pointer-events-none ${
-        isWarmCream ? 'bg-[#E1A837]/15' : isLight ? 'bg-orange-400/20' : 'bg-blue-500/10'
-      }`} />
-      <div className={`absolute -bottom-16 -right-10 w-48 h-48 rounded-full blur-[70px] pointer-events-none ${
-        isWarmCream ? 'bg-[#8D7A02]/20' : isLight ? 'bg-amber-400/20' : 'bg-indigo-500/10'
-      }`} />
+      {!isLight && (
+        <>
+          <div className={`absolute -bottom-16 -left-10 w-48 h-48 rounded-full blur-[70px] pointer-events-none ${
+            isWarmCream ? 'bg-[#E1A837]/15' : 'bg-blue-500/10'
+          }`} />
+          <div className={`absolute -bottom-16 -right-10 w-48 h-48 rounded-full blur-[70px] pointer-events-none ${
+            isWarmCream ? 'bg-[#8D7A02]/20' : 'bg-indigo-500/10'
+          }`} />
+        </>
+      )}
 
       {/* Modern Radial Dot Matrix Accent */}
       <div className={`absolute inset-0 pointer-events-none ${
         isWarmCream
           ? 'opacity-35 bg-[radial-gradient(rgba(225,168,55,0.25)_1px,transparent_1px)] [background-size:24px_24px]'
           : isLight
-          ? 'opacity-35 bg-[radial-gradient(rgba(15,23,42,0.07)_1px,transparent_1px)] [background-size:24px_24px]'
+          ? 'opacity-50 bg-[radial-gradient(rgba(15,23,42,0.04)_1px,transparent_1px)] [background-size:22px_22px]'
           : 'opacity-30 bg-[radial-gradient(rgba(255,255,255,0.08)_1px,transparent_1px)] [background-size:24px_24px]'
       }`} />
 
@@ -131,14 +139,14 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
           <div className="flex items-center justify-center mb-1.5 sm:mb-2">
             <div className={`inline-flex items-center gap-1.5 px-3.5 py-1 sm:px-4 sm:py-1 rounded-full backdrop-blur-md group cursor-default ${
               isLight
-                ? 'bg-amber-500/15 border border-amber-500/35 shadow-[0_2px_10px_rgba(245,158,11,0.15)]'
+                ? 'bg-[#FFF7ED] border border-[#FED7AA] shadow-2xs'
                 : 'bg-amber-500/15 border border-amber-400/30 shadow-[0_0_18px_rgba(245,158,11,0.2)]'
             }`}>
-              <NamasteIcon className={`w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 animate-pulse-slow ${
-                isLight ? 'text-amber-600 drop-shadow-[0_0_4px_rgba(245,158,11,0.3)]' : 'drop-shadow-[0_0_6px_rgba(245,158,11,0.4)]'
+              <NamasteIcon className={`w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 ${
+                isLight ? '' : 'animate-pulse-slow drop-shadow-[0_0_6px_rgba(245,158,11,0.4)]'
               }`} />
-              <span className={`text-[10.5px] sm:text-xs font-black tracking-[0.22em] uppercase font-sans ${
-                isLight ? 'text-amber-800' : 'text-amber-300'
+              <span className={`text-[10.5px] sm:text-xs font-bold tracking-[0.2em] uppercase font-sans ${
+                isLight ? 'text-[#9A3412]' : 'text-amber-300'
               }`}>
                 WELCOME TO
               </span>
@@ -148,63 +156,69 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
           {/* Main Title: Compact Bold Sans Typography with Platinum & 3D Gold Sheen */}
           <div className="relative my-2 sm:my-2.5 flex items-center justify-center">
             {/* Ambient Breathing Background Glow Disc behind Title */}
-            <div className={`absolute -inset-x-10 -inset-y-5 rounded-full blur-2xl pointer-events-none animate-pulse-slow opacity-80 ${
-              isLight
-                ? 'bg-gradient-to-r from-orange-400/0 via-amber-400/20 to-orange-500/25'
-                : 'bg-gradient-to-r from-blue-500/0 via-amber-400/15 to-orange-500/15'
-            }`} />
+            {!isLight && (
+              <div className="absolute -inset-x-10 -inset-y-5 rounded-full blur-2xl pointer-events-none animate-pulse-slow opacity-80 bg-gradient-to-r from-blue-500/0 via-amber-400/15 to-orange-500/15" />
+            )}
 
-            <h1 className="relative font-sans font-black tracking-tight text-4xl sm:text-5xl md:text-6xl leading-none select-none flex items-center justify-center gap-3 sm:gap-4 flex-wrap group cursor-default transition-transform duration-300 hover:scale-[1.02]">
+            <h1 className="relative font-sans font-black tracking-tight text-4xl sm:text-5xl md:text-6xl leading-none select-none flex items-center justify-center gap-3 sm:gap-4 flex-wrap group cursor-default transition-transform duration-300 hover:scale-[1.01]">
               {/* "SYLLABUS" */}
               <span className={`relative ${
                 isLight
-                  ? 'bg-gradient-to-r from-stone-950 via-stone-800 to-orange-800 bg-clip-text text-transparent drop-shadow-[0_2px_8px_rgba(234,88,12,0.12)]'
+                  ? 'text-[#0F172A]'
                   : 'animate-syllabus-shimmer drop-shadow-[0_4px_16px_rgba(0,0,0,0.85)]'
               }`}>
                 SYLLABUS
               </span>
 
-              {/* "3D" with Floating Levitation + Liquid Gold Gradient + Radiant Holographic Glow + Specular Glint */}
+              {/* "3D" */}
               <span className="relative inline-flex items-center animate-float-3d">
-                <span className="relative inline-block animate-gold-flow animate-pulse-glow-3d font-black">
+                <span className={`relative inline-block font-black ${
+                  isLight
+                    ? 'bg-gradient-to-br from-[#F97316] via-[#EA580C] to-[#C2410C] bg-clip-text text-transparent'
+                    : 'animate-gold-flow animate-pulse-glow-3d'
+                }`}>
                   3D
                 </span>
 
                 {/* Specular Glint Twinkle Star at the Apex of 3D */}
                 <span className="absolute -top-1.5 -right-3 sm:-top-2 sm:-right-3.5 pointer-events-none select-none animate-glint-twinkle">
-                  <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-200 fill-amber-300 drop-shadow-[0_0_8px_rgba(251,191,36,0.95)]" />
+                  <Sparkles className={`w-3.5 h-3.5 sm:w-4 sm:h-4 ${
+                    isLight
+                      ? 'text-[#EA580C] fill-[#F97316]/80'
+                      : 'text-amber-200 fill-amber-300 drop-shadow-[0_0_8px_rgba(251,191,36,0.95)]'
+                  }`} />
                 </span>
               </span>
             </h1>
           </div>
 
           {/* Exam Target Capsule: Clean Modern Segmented Pill */}
-          <div className={`mt-1.5 sm:mt-2 inline-flex items-center flex-wrap justify-center gap-1.5 sm:gap-2.5 rounded-full px-3.5 sm:px-4.5 py-1.5 shadow-md backdrop-blur-md text-xs sm:text-[13px] ${
+          <div className={`mt-1.5 sm:mt-2 inline-flex items-center flex-wrap justify-center gap-1.5 sm:gap-2.5 rounded-full px-3.5 sm:px-4 py-1.5 backdrop-blur-md text-xs sm:text-[13px] ${
             isWarmCream
-              ? 'border border-[#E1A837]/40 bg-[#161304]/95 text-[#F5EBD7]'
+              ? 'border border-[#E1A837]/40 bg-[#161304]/95 text-[#F5EBD7] shadow-md'
               : isLight
-              ? 'border border-slate-200/90 bg-white/95 text-slate-700 shadow-sm'
-              : 'border border-white/10 dark:border-white/[0.08] bg-[#0C0F1D]/90'
+              ? 'border border-[#E5E7EB] bg-[#F8FAFC] text-[#475569] shadow-2xs'
+              : 'border border-white/10 dark:border-white/[0.08] bg-[#0C0F1D]/90 shadow-md'
           }`}>
-            <span className={`px-2.5 py-0.5 rounded-full font-black ${
+            <span className={`px-2.5 py-0.5 rounded-full font-bold ${
               isWarmCream
                 ? 'bg-[#E1A837]/25 text-[#FDE68A] border border-[#E1A837]/45'
                 : isLight
-                ? 'bg-amber-500/15 text-amber-800 border border-amber-500/30'
+                ? 'bg-[#FFF7ED] text-[#C2410C] border border-[#FED7AA]'
                 : 'bg-amber-500/20 text-amber-300 border border-amber-400/30'
             }`}>
               {examName.split(' ')[0] || 'SSC'}
             </span>
             <span className={`w-1 h-1 rounded-full ${isWarmCream ? 'bg-[#E1A837]/60' : isLight ? 'bg-slate-300' : 'bg-amber-400/50'}`} />
-            <span className={`px-1.5 py-0.5 font-bold transition-colors ${isLight ? 'text-slate-600 hover:text-slate-900' : 'text-slate-200 hover:text-white'}`}>
+            <span className={`px-1.5 py-0.5 font-semibold transition-colors ${isLight ? 'text-[#475569] hover:text-[#0F172A]' : 'text-slate-200 hover:text-white'}`}>
               BANK
             </span>
             <span className={`w-1 h-1 rounded-full ${isWarmCream ? 'bg-[#E1A837]/60' : isLight ? 'bg-slate-300' : 'bg-amber-400/50'}`} />
-            <span className={`px-1.5 py-0.5 font-bold transition-colors ${isLight ? 'text-slate-600 hover:text-slate-900' : 'text-slate-200 hover:text-white'}`}>
+            <span className={`px-1.5 py-0.5 font-semibold transition-colors ${isLight ? 'text-[#475569] hover:text-[#0F172A]' : 'text-slate-200 hover:text-white'}`}>
               UPSC
             </span>
             <span className={`w-1 h-1 rounded-full ${isWarmCream ? 'bg-[#E1A837]/60' : isLight ? 'bg-slate-300' : 'bg-amber-400/50'}`} />
-            <span className={`px-1.5 py-0.5 font-extrabold tracking-wide ${isWarmCream ? 'text-[#FDE68A]' : isLight ? 'text-amber-700' : 'text-amber-200/90'}`}>
+            <span className={`px-1.5 py-0.5 font-bold tracking-wide ${isWarmCream ? 'text-[#FDE68A]' : isLight ? 'text-[#C2410C]' : 'text-amber-200/90'}`}>
               ANY EXAM
             </span>
           </div>
@@ -224,20 +238,20 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
                 isWarmCream
                   ? 'bg-[#282107]/90 hover:bg-[#362D0A] border border-[#E1A837]/30 hover:border-[#E1A837]/70 shadow-[0_6px_20px_rgba(30,25,5,0.4)] hover:shadow-[0_12px_28px_rgba(225,168,55,0.25)]'
                   : isLight
-                  ? 'bg-white/95 hover:bg-white border border-slate-200/90 hover:border-amber-400/70 shadow-[0_4px_16px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_rgba(245,158,11,0.15)]'
+                  ? 'bg-[#F9FAFB] hover:bg-white border border-[#E5E7EB] hover:border-[#FDBA74] shadow-[0_1px_2px_rgba(15,23,42,0.03)] hover:shadow-[0_10px_24px_-8px_rgba(15,23,42,0.10)]'
                   : 'bg-[#0F1322]/90 hover:bg-[#141A30] border border-white/[0.08] hover:border-amber-400/50 hover:shadow-amber-500/10'
               }`}
             >
-              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-tr from-amber-500 to-orange-500 text-slate-950 flex items-center justify-center mb-2.5 shadow-[0_0_18px_rgba(245,158,11,0.35)] group-hover:scale-110 transition-transform">
-                <Play className="w-4 h-4 sm:w-4.5 sm:h-4.5 fill-current ml-0.5" />
+              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-[#F97316] to-[#C2410C] text-white flex items-center justify-center mb-2.5 shadow-[0_4px_12px_rgba(234,88,12,0.28)] group-hover:scale-105 transition-transform">
+                <Play className="w-4 h-4 sm:w-5 sm:h-5 fill-current ml-0.5" />
               </div>
-              <span className={`text-xs sm:text-sm font-black transition-colors leading-tight ${
-                isLight ? 'text-slate-900 group-hover:text-amber-600' : 'text-white group-hover:text-amber-300'
+              <span className={`text-xs sm:text-sm font-bold transition-colors leading-tight ${
+                isLight ? 'text-[#0F172A] group-hover:text-[#C2410C]' : 'text-white group-hover:text-amber-300'
               }`}>
                 Continue Study
               </span>
-              <span className={`text-[11px] sm:text-xs font-bold truncate max-w-full px-1 mt-1 ${
-                isLight ? 'text-amber-700' : 'text-amber-300/90'
+              <span className={`text-[11px] sm:text-xs font-semibold truncate max-w-full px-1 mt-1 ${
+                isLight ? 'text-[#C2410C]' : 'text-amber-300/90'
               }`}>
                 {activeTopic?.topic?.name || 'Resume Study'}
               </span>
@@ -259,20 +273,20 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
                 isWarmCream
                   ? 'bg-[#282107]/90 hover:bg-[#362D0A] border border-[#E1A837]/30 hover:border-sky-400/70 shadow-[0_6px_20px_rgba(30,25,5,0.4)] hover:shadow-[0_12px_28px_rgba(56,189,248,0.22)]'
                   : isLight
-                  ? 'bg-white/95 hover:bg-white border border-slate-200/90 hover:border-sky-400/70 shadow-[0_4px_16px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_rgba(14,165,233,0.15)]'
+                  ? 'bg-[#F9FAFB] hover:bg-white border border-[#E5E7EB] hover:border-sky-300 shadow-[0_1px_2px_rgba(15,23,42,0.03)] hover:shadow-[0_10px_24px_-8px_rgba(15,23,42,0.10)]'
                   : 'bg-[#0F1322]/90 hover:bg-[#141A30] border border-white/[0.08] hover:border-sky-400/50 hover:shadow-sky-500/10'
               }`}
             >
-              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-tr from-sky-400 to-blue-600 text-white flex items-center justify-center mb-2.5 shadow-[0_0_18px_rgba(56,189,248,0.35)] group-hover:scale-110 transition-transform">
-                <Timer className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
+              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-sky-500 to-blue-600 text-white flex items-center justify-center mb-2.5 shadow-[0_4px_12px_rgba(37,99,235,0.25)] group-hover:scale-105 transition-transform">
+                <Timer className="w-4 h-4 sm:w-5 sm:h-5" />
               </div>
-              <span className={`text-xs sm:text-sm font-black transition-colors leading-tight ${
-                isLight ? 'text-slate-900 group-hover:text-sky-600' : 'text-white group-hover:text-sky-300'
+              <span className={`text-xs sm:text-sm font-bold transition-colors leading-tight ${
+                isLight ? 'text-[#0F172A] group-hover:text-blue-700' : 'text-white group-hover:text-sky-300'
               }`}>
                 Focus Mode
               </span>
-              <span className={`text-[11px] sm:text-xs font-bold mt-1 ${
-                isLight ? 'text-sky-600' : 'text-sky-300/90'
+              <span className={`text-[11px] sm:text-xs font-semibold mt-1 ${
+                isLight ? 'text-blue-700' : 'text-sky-300/90'
               }`}>
                 & Pomodoro
               </span>
@@ -290,20 +304,20 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
                 isWarmCream
                   ? 'bg-[#282107]/90 hover:bg-[#362D0A] border border-[#E1A837]/30 hover:border-indigo-400/70 shadow-[0_6px_20px_rgba(30,25,5,0.4)] hover:shadow-[0_12px_28px_rgba(99,102,241,0.22)]'
                   : isLight
-                  ? 'bg-white/95 hover:bg-white border border-slate-200/90 hover:border-indigo-400/70 shadow-[0_4px_16px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_rgba(99,102,241,0.15)]'
+                  ? 'bg-[#F9FAFB] hover:bg-white border border-[#E5E7EB] hover:border-violet-300 shadow-[0_1px_2px_rgba(15,23,42,0.03)] hover:shadow-[0_10px_24px_-8px_rgba(15,23,42,0.10)]'
                   : 'bg-[#0F1322]/90 hover:bg-[#141A30] border border-white/[0.08] hover:border-indigo-400/50 hover:shadow-indigo-500/10'
               }`}
             >
-              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-tr from-indigo-400 to-purple-600 text-white flex items-center justify-center mb-2.5 shadow-[0_0_18px_rgba(99,102,241,0.35)] group-hover:scale-110 transition-transform">
-                <CalendarDays className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
+              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 text-white flex items-center justify-center mb-2.5 shadow-[0_4px_12px_rgba(99,102,241,0.25)] group-hover:scale-105 transition-transform">
+                <CalendarDays className="w-4 h-4 sm:w-5 sm:h-5" />
               </div>
-              <span className={`text-xs sm:text-sm font-black transition-colors leading-tight ${
-                isLight ? 'text-slate-900 group-hover:text-indigo-600' : 'text-white group-hover:text-indigo-300'
+              <span className={`text-xs sm:text-sm font-bold transition-colors leading-tight ${
+                isLight ? 'text-[#0F172A] group-hover:text-violet-700' : 'text-white group-hover:text-indigo-300'
               }`}>
                 Daily Schedule
               </span>
-              <span className={`text-[11px] sm:text-xs font-bold mt-1 ${
-                isLight ? 'text-indigo-600' : 'text-indigo-300/90'
+              <span className={`text-[11px] sm:text-xs font-semibold mt-1 ${
+                isLight ? 'text-indigo-700' : 'text-indigo-300/90'
               }`}>
                 & Practice
               </span>
@@ -325,20 +339,20 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
                 isWarmCream
                   ? 'bg-[#282107]/90 hover:bg-[#362D0A] border border-[#E1A837]/30 hover:border-rose-400/70 shadow-[0_6px_20px_rgba(30,25,5,0.4)] hover:shadow-[0_12px_28px_rgba(244,63,94,0.22)]'
                   : isLight
-                  ? 'bg-white/95 hover:bg-white border border-slate-200/90 hover:border-rose-400/70 shadow-[0_4px_16px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_rgba(244,63,94,0.15)]'
+                  ? 'bg-[#F9FAFB] hover:bg-white border border-[#E5E7EB] hover:border-rose-300 shadow-[0_1px_2px_rgba(15,23,42,0.03)] hover:shadow-[0_10px_24px_-8px_rgba(15,23,42,0.10)]'
                   : 'bg-[#0F1322]/90 hover:bg-[#141A30] border border-white/[0.08] hover:border-rose-400/50 hover:shadow-rose-500/10'
               }`}
             >
-              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-tr from-rose-400 to-orange-500 text-white flex items-center justify-center mb-2.5 shadow-[0_0_18px_rgba(244,63,94,0.35)] group-hover:scale-110 transition-transform">
-                <CalendarClock className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
+              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-rose-500 to-orange-500 text-white flex items-center justify-center mb-2.5 shadow-[0_4px_12px_rgba(244,63,94,0.25)] group-hover:scale-105 transition-transform">
+                <CalendarClock className="w-4 h-4 sm:w-5 sm:h-5" />
               </div>
-              <span className={`text-xs sm:text-sm font-black transition-colors leading-tight ${
-                isLight ? 'text-slate-900 group-hover:text-rose-600' : 'text-white group-hover:text-rose-300'
+              <span className={`text-xs sm:text-sm font-bold transition-colors leading-tight ${
+                isLight ? 'text-[#0F172A] group-hover:text-rose-700' : 'text-white group-hover:text-rose-300'
               }`}>
                 Exam Date
               </span>
-              <span className={`text-[11px] sm:text-xs font-bold mt-1 ${
-                isLight ? 'text-rose-600' : 'text-rose-300/90'
+              <span className={`text-[11px] sm:text-xs font-semibold mt-1 ${
+                isLight ? 'text-rose-700' : 'text-rose-300/90'
               }`}>
                 & Countdown
               </span>

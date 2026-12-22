@@ -196,15 +196,15 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
   const isWarmCream = theme === 'warm-cream';
   const effectiveIsDark = isDark || (typeof document !== 'undefined' && document.documentElement.classList.contains('dark'));
 
-  // Unified Signature Button Styling across all 3 cards (Eradicates Rainbow/Carnival effect)
+  // Unified Executive Button Styling across all 3 cards
   const unifiedCtaClass = isWarmCream
     ? 'bg-gradient-to-r from-amber-500 via-orange-600 to-amber-600 hover:from-amber-400 hover:to-orange-500 text-slate-950 font-black shadow-[inset_0_1px_1px_rgba(255,255,255,0.4),0_8px_20px_-3px_rgba(180,83,9,0.38)] border border-amber-400/40'
-    : 'bg-gradient-to-r from-orange-400 via-[#FF7A18] to-amber-500 hover:from-orange-300 hover:via-[#FF8B2E] hover:to-amber-400 text-slate-950 font-black shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.55),0_8px_20px_-3px_rgba(234,88,12,0.32)] hover:shadow-[inset_0_1px_2px_rgba(255,255,255,0.7),0_12px_25px_-3px_rgba(234,88,12,0.48)] border border-orange-300/60 dark:border-amber-400/40';
+    : 'bg-gradient-to-b from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:via-[#F97316] hover:to-[#EA580C] text-white font-bold shadow-[inset_0_1px_0_rgba(255,255,255,0.25),0_4px_14px_-2px_rgba(234,88,12,0.32)] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.35),0_8px_20px_-3px_rgba(234,88,12,0.42)] border border-[#C2410C]/40 dark:border-orange-400/30';
 
   // Unified Feature Tag Badge Styling
   const unifiedTagClass = isWarmCream
     ? 'bg-[#FAF0DC] text-[#7D6C02] border border-[#E1A837]/40'
-    : 'bg-gradient-to-r from-orange-50 to-amber-50/90 dark:from-amber-500/15 dark:to-amber-500/15 text-orange-800 dark:text-amber-300 border border-orange-200/90 dark:border-amber-400/30';
+    : 'bg-[#F8FAFC] dark:bg-amber-500/15 text-[#475569] dark:text-amber-300 border border-[#E5E7EB] dark:border-amber-400/30';
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 w-full select-none">
@@ -218,22 +218,22 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
           haptics.medium();
           onNavigate('syllabus');
         }}
-        className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1.5 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden backdrop-blur-xl ${
+        className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden ${
           isWarmCream
             ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837]/70 shadow-[0_10px_30px_-5px_rgba(56,55,13,0.07)] hover:shadow-[0_20px_40px_-8px_rgba(225,168,55,0.18)]'
-            : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF4E8] dark:from-[#0D101E]/95 dark:via-[#0D101E]/95 dark:to-[#0D101E]/95 border border-orange-200/80 dark:border-white/[0.08] hover:border-orange-400/80 dark:hover:border-amber-400/40 shadow-[0_10px_30px_-5px_rgba(234,88,12,0.10),0_2px_6px_rgba(15,23,42,0.03)] hover:shadow-[0_20px_42px_-8px_rgba(249,115,22,0.20)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
+            : 'bg-white dark:bg-[#0D101E]/95 border border-[#E5E7EB] dark:border-white/[0.08] hover:border-[#FDBA74] dark:hover:border-amber-400/40 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_8px_24px_-12px_rgba(15,23,42,0.07)] hover:shadow-[0_16px_32px_-12px_rgba(15,23,42,0.12)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
         }`}
         title="Open Syllabus Explorer & Track Subjects"
       >
-        {/* Subtle Ambient Hover Glow */}
+        {/* Subtle Ambient Hover Glow (Dark & Warm Cream only) */}
         <div className={`absolute -top-12 -right-12 w-40 h-40 rounded-full blur-2xl transition-all pointer-events-none ${
-          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'bg-orange-400/15 dark:bg-amber-500/15 group-hover:bg-orange-500/25 dark:group-hover:bg-amber-500/25'
+          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'opacity-0 dark:opacity-100 bg-amber-500/15 group-hover:bg-amber-500/25'
         }`} />
 
         {/* Top Feature Tag */}
         <div className="w-full flex items-center justify-center mb-3">
-          <span className={`px-3.5 py-1 rounded-full text-[10.5px] sm:text-[11px] font-mono font-black uppercase tracking-wider shadow-xs inline-flex items-center gap-1.5 ${unifiedTagClass}`}>
-            <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
+          <span className={`px-3.5 py-1 rounded-full text-[10.5px] sm:text-[11px] font-mono font-bold uppercase tracking-wider inline-flex items-center gap-1.5 ${unifiedTagClass}`}>
+            <span className="w-1.5 h-1.5 rounded-full bg-[#EA580C] dark:bg-amber-400" />
             CURRICULUM ENGINE
           </span>
         </div>
@@ -439,16 +439,16 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
 
         {/* Title & CTA */}
         <div className="mt-3 flex flex-col items-center gap-3 w-full">
-          <h2 className={`text-lg sm:text-xl font-black tracking-tight transition-colors font-sans ${
-            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-stone-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-amber-400'
+          <h2 className={`text-lg sm:text-xl font-bold tracking-tight transition-colors font-sans ${
+            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-[#0F172A] dark:text-white group-hover:text-[#C2410C] dark:group-hover:text-amber-400'
           }`}>
             Syllabus Explorer
           </h2>
 
-          {/* High-Contrast Unified Amber-Gold CTA Button */}
-          <div className={`w-full py-2.5 sm:py-3 px-4 sm:px-5 rounded-xl font-black text-xs sm:text-sm flex items-center justify-center gap-2 transition-all hover:scale-[1.02] active:scale-[0.98] ${unifiedCtaClass}`}>
+          {/* Executive Brand CTA Button */}
+          <div className={`w-full py-2.5 sm:py-3 px-4 sm:px-5 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-2 transition-all hover:scale-[1.01] active:scale-[0.98] ${unifiedCtaClass}`}>
             <span>Explore Syllabus</span>
-            <ArrowRight className="w-4 h-4 text-slate-950 transition-transform duration-200 group-hover:translate-x-1" />
+            <ArrowRight className={`w-4 h-4 transition-transform duration-200 group-hover:translate-x-1 ${isWarmCream ? 'text-slate-950' : 'text-white'}`} />
           </div>
         </div>
       </div>
@@ -462,22 +462,22 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
           haptics.medium();
           onNavigate('mock-tracker');
         }}
-        className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1.5 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden backdrop-blur-xl ${
+        className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden ${
           isWarmCream
             ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837]/70 shadow-[0_10px_30px_-5px_rgba(56,55,13,0.07)] hover:shadow-[0_20px_40px_-8px_rgba(225,168,55,0.18)]'
-            : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF4E8] dark:from-[#0D101E]/95 dark:via-[#0D101E]/95 dark:to-[#0D101E]/95 border border-orange-200/80 dark:border-white/[0.08] hover:border-orange-400/80 dark:hover:border-amber-400/40 shadow-[0_10px_30px_-5px_rgba(234,88,12,0.10),0_2px_6px_rgba(15,23,42,0.03)] hover:shadow-[0_20px_42px_-8px_rgba(249,115,22,0.20)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
+            : 'bg-white dark:bg-[#0D101E]/95 border border-[#E5E7EB] dark:border-white/[0.08] hover:border-[#FDBA74] dark:hover:border-amber-400/40 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_8px_24px_-12px_rgba(15,23,42,0.07)] hover:shadow-[0_16px_32px_-12px_rgba(15,23,42,0.12)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
         }`}
         title="Open Mock Test Tracker & Performance Analytics"
       >
-        {/* Subtle Ambient Hover Glow */}
+        {/* Subtle Ambient Hover Glow (Dark & Warm Cream only) */}
         <div className={`absolute -top-12 -right-12 w-40 h-40 rounded-full blur-2xl transition-all pointer-events-none ${
-          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'bg-orange-400/15 dark:bg-amber-500/15 group-hover:bg-orange-500/25 dark:group-hover:bg-amber-500/25'
+          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'opacity-0 dark:opacity-100 bg-amber-500/15 group-hover:bg-amber-500/25'
         }`} />
 
         {/* Top Feature Tag */}
         <div className="w-full flex items-center justify-center mb-3">
-          <span className={`px-3.5 py-1 rounded-full text-[10.5px] sm:text-[11px] font-mono font-black uppercase tracking-wider shadow-xs inline-flex items-center gap-1.5 ${unifiedTagClass}`}>
-            <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
+          <span className={`px-3.5 py-1 rounded-full text-[10.5px] sm:text-[11px] font-mono font-bold uppercase tracking-wider inline-flex items-center gap-1.5 ${unifiedTagClass}`}>
+            <span className="w-1.5 h-1.5 rounded-full bg-[#EA580C] dark:bg-amber-400" />
             PERFORMANCE ANALYTICS
           </span>
         </div>
@@ -571,16 +571,16 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
 
         {/* Title & CTA */}
         <div className="mt-3 flex flex-col items-center gap-3 w-full">
-          <h2 className={`text-lg sm:text-xl font-black tracking-tight transition-colors font-sans ${
-            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-stone-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-amber-400'
+          <h2 className={`text-lg sm:text-xl font-bold tracking-tight transition-colors font-sans ${
+            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-[#0F172A] dark:text-white group-hover:text-[#C2410C] dark:group-hover:text-amber-400'
           }`}>
             Mock Test Tracker
           </h2>
 
-          {/* High-Contrast Unified Amber-Gold CTA Button */}
-          <div className={`w-full py-2.5 sm:py-3 px-4 sm:px-5 rounded-xl font-black text-xs sm:text-sm flex items-center justify-center gap-2 transition-all hover:scale-[1.02] active:scale-[0.98] ${unifiedCtaClass}`}>
+          {/* Executive Brand CTA Button */}
+          <div className={`w-full py-2.5 sm:py-3 px-4 sm:px-5 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-2 transition-all hover:scale-[1.01] active:scale-[0.98] ${unifiedCtaClass}`}>
             <span>Open Mock Tracker</span>
-            <ArrowRight className="w-4 h-4 text-slate-950 transition-transform duration-200 group-hover:translate-x-1" />
+            <ArrowRight className={`w-4 h-4 transition-transform duration-200 group-hover:translate-x-1 ${isWarmCream ? 'text-slate-950' : 'text-white'}`} />
           </div>
         </div>
       </div>
@@ -594,22 +594,22 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
           haptics.medium();
           onNavigate('platforms');
         }}
-        className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1.5 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden backdrop-blur-xl ${
+        className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden ${
           isWarmCream
             ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837]/70 shadow-[0_10px_30px_-5px_rgba(56,55,13,0.07)] hover:shadow-[0_20px_40px_-8px_rgba(225,168,55,0.18)]'
-            : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF4E8] dark:from-[#0D101E]/95 dark:via-[#0D101E]/95 dark:to-[#0D101E]/95 border border-orange-200/80 dark:border-white/[0.08] hover:border-orange-400/80 dark:hover:border-amber-400/40 shadow-[0_10px_30px_-5px_rgba(234,88,12,0.10),0_2px_6px_rgba(15,23,42,0.03)] hover:shadow-[0_20px_42px_-8px_rgba(249,115,22,0.20)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
+            : 'bg-white dark:bg-[#0D101E]/95 border border-[#E5E7EB] dark:border-white/[0.08] hover:border-[#FDBA74] dark:hover:border-amber-400/40 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_8px_24px_-12px_rgba(15,23,42,0.07)] hover:shadow-[0_16px_32px_-12px_rgba(15,23,42,0.12)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
         }`}
         title="Open Mock Study Portals & Practice Platforms"
       >
-        {/* Subtle Ambient Hover Glow */}
+        {/* Subtle Ambient Hover Glow (Dark & Warm Cream only) */}
         <div className={`absolute -top-12 -right-12 w-40 h-40 rounded-full blur-2xl transition-all pointer-events-none ${
-          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'bg-orange-400/15 dark:bg-amber-500/15 group-hover:bg-orange-500/25 dark:group-hover:bg-amber-500/25'
+          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'opacity-0 dark:opacity-100 bg-amber-500/15 group-hover:bg-amber-500/25'
         }`} />
 
         {/* Top Feature Tag */}
         <div className="w-full flex items-center justify-center mb-3">
-          <span className={`px-3.5 py-1 rounded-full text-[10.5px] sm:text-[11px] font-mono font-black uppercase tracking-wider shadow-xs inline-flex items-center gap-1.5 ${unifiedTagClass}`}>
-            <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
+          <span className={`px-3.5 py-1 rounded-full text-[10.5px] sm:text-[11px] font-mono font-bold uppercase tracking-wider inline-flex items-center gap-1.5 ${unifiedTagClass}`}>
+            <span className="w-1.5 h-1.5 rounded-full bg-[#EA580C] dark:bg-amber-400" />
             DESK RESOURCES
           </span>
         </div>
@@ -832,16 +832,16 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
 
         {/* Title & CTA */}
         <div className="mt-3 flex flex-col items-center gap-3 w-full">
-          <h2 className={`text-lg sm:text-xl font-black tracking-tight transition-colors font-sans ${
-            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-stone-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-amber-400'
+          <h2 className={`text-lg sm:text-xl font-bold tracking-tight transition-colors font-sans ${
+            isWarmCream ? 'text-[#1C1B05] group-hover:text-amber-600' : 'text-[#0F172A] dark:text-white group-hover:text-[#C2410C] dark:group-hover:text-amber-400'
           }`}>
             Mock & Study Portals
           </h2>
 
-          {/* High-Contrast Unified Amber-Gold CTA Button */}
-          <div className={`w-full py-2.5 sm:py-3 px-4 sm:px-5 rounded-xl font-black text-xs sm:text-sm flex items-center justify-center gap-2 transition-all hover:scale-[1.02] active:scale-[0.98] ${unifiedCtaClass}`}>
+          {/* Executive Brand CTA Button */}
+          <div className={`w-full py-2.5 sm:py-3 px-4 sm:px-5 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-2 transition-all hover:scale-[1.01] active:scale-[0.98] ${unifiedCtaClass}`}>
             <span>Open Study Portals</span>
-            <ArrowRight className="w-4 h-4 text-slate-950 transition-transform duration-200 group-hover:translate-x-1" />
+            <ArrowRight className={`w-4 h-4 transition-transform duration-200 group-hover:translate-x-1 ${isWarmCream ? 'text-slate-950' : 'text-white'}`} />
           </div>
         </div>
       </div>
