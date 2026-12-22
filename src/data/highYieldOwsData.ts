@@ -243,6 +243,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Abnegate authority / pleasures",
     "derivatives": "Abnegation (noun)",
+    "imageUrl": "/vocab-images/abnegate.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -276,6 +277,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
       "OWS"
     ],
     "collocation": "Municipal abattoir",
+    "imageUrl": "/vocab-images/abattoir.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -312,6 +314,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Aboriginal tribes / art",
     "derivatives": "Aborigine (noun)",
+    "imageUrl": "/vocab-images/aboriginal.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -350,6 +353,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "A concise abridgement of",
     "derivatives": "Abridge (verb)",
+    "imageUrl": "/vocab-images/abridgement.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -388,6 +392,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Abrogate a treaty / law",
     "derivatives": "Abrogation (noun)",
+    "imageUrl": "/vocab-images/abrogate.jpg",
     "level": "level-1",
     "set": "set-01"
   },
