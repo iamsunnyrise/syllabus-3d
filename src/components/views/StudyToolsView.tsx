@@ -2500,10 +2500,10 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             <div className="w-full relative group/card">
               {/* Ambient Multi-Spectrum Glow Aura for luxury floating depth */}
               <div
-                className={`absolute -inset-1 sm:-inset-1.5 rounded-3xl sm:rounded-[32px] blur-xl opacity-40 dark:opacity-30 group-hover/card:opacity-60 transition-opacity duration-500 pointer-events-none ${
+                className={`absolute -inset-1 sm:-inset-1.5 rounded-3xl sm:rounded-[32px] blur-xl opacity-35 dark:opacity-30 group-hover/card:opacity-55 transition-opacity duration-500 pointer-events-none ${
                   vocabTypeFilter === 'root'
                     ? 'bg-gradient-to-r from-emerald-500/25 via-teal-500/20 to-cyan-500/25'
-                    : 'bg-gradient-to-r from-amber-500/25 via-orange-500/15 to-purple-500/25'
+                    : 'bg-gradient-to-r from-orange-400/25 via-amber-400/15 to-orange-500/20'
                 }`}
               />
 
@@ -2511,59 +2511,77 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               <div
                 onTouchStart={handleCardTouchStart}
                 onTouchEnd={handleCardTouchEnd}
-                className={`relative w-full flex flex-col justify-between p-3.5 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#0D101D]/95 backdrop-blur-2xl ${
+                className={`relative w-full flex flex-col justify-between p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl backdrop-blur-2xl ${
                   vocabTypeFilter === 'root'
-                    ? 'border-emerald-500/40 dark:border-emerald-500/30 shadow-[0_20px_50px_rgba(16,185,129,0.12)]'
-                    : 'border-slate-200/90 dark:border-white/[0.12] shadow-[0_25px_65px_-12px_rgba(0,0,0,0.35),0_0_25px_rgba(245,158,11,0.06)]'
-                } border sm:border-2 min-h-[390px] sm:min-h-[490px] lg:min-h-[530px] select-none transition-all duration-300 overflow-hidden`}
+                    ? 'bg-white/95 dark:bg-[#0D101D]/95 border-emerald-500/40 dark:border-emerald-500/30 shadow-[0_20px_50px_rgba(16,185,129,0.12)]'
+                    : 'bg-gradient-to-br from-white via-[#FFFDF9] to-[#FFF5EA] dark:bg-none dark:bg-[#0D101D]/95 border-orange-200/85 dark:border-white/[0.12] shadow-[0_20px_50px_-15px_rgba(234,88,12,0.13)] dark:shadow-[0_25px_65px_-12px_rgba(0,0,0,0.45)]'
+                } border sm:border-2 min-h-[390px] sm:min-h-[480px] lg:min-h-[515px] select-none transition-all duration-300 overflow-hidden`}
               >
                 {/* Subtle Corner Flare Radiants */}
-                <div className="absolute top-0 right-0 w-80 h-80 bg-amber-500/[0.04] dark:bg-amber-400/[0.03] rounded-full blur-3xl pointer-events-none" />
-                <div className="absolute bottom-0 left-0 w-80 h-80 bg-indigo-500/[0.04] dark:bg-indigo-500/[0.03] rounded-full blur-3xl pointer-events-none" />
+                <div className="absolute top-0 right-0 w-80 h-80 bg-orange-400/[0.06] dark:bg-amber-400/[0.03] rounded-full blur-3xl pointer-events-none" />
+                <div className="absolute bottom-0 left-0 w-80 h-80 bg-amber-400/[0.05] dark:bg-indigo-500/[0.03] rounded-full blur-3xl pointer-events-none" />
 
-                {/* 1. Top Card Meta Bar */}
-                <div className="relative z-10 flex items-center justify-between gap-1.5 sm:gap-2 border-b border-slate-100 dark:border-white/10 pb-3 sm:pb-4">
-                  {/* Left Badges: Card Index & High Frequency */}
-                  <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                    <span className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-mono font-black tracking-wider bg-slate-100/90 dark:bg-white/[0.08] text-slate-800 dark:text-slate-100 border border-slate-200/90 dark:border-white/15 shadow-2xs flex items-center gap-1 shrink-0">
-                      <Layers className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                      <span>{vocabTypeFilter === 'root' ? 'ROOT' : 'CARD'} {String(activeCardIndex + 1).padStart(2, '0')}/{String(filteredVocab.length).padStart(2, '0')}</span>
-                    </span>
+                {/* 1. Top Card Meta Bar + Set Progress Line */}
+                <div className="relative z-10 space-y-3 border-b border-orange-100/90 dark:border-white/10 pb-3.5 sm:pb-4">
+                  <div className="flex items-center justify-between gap-1.5 sm:gap-2">
+                    {/* Left Badges: Card Index & High Frequency */}
+                    <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                      <span className={`px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-mono font-black tracking-wider border shadow-2xs flex items-center gap-1.5 shrink-0 ${
+                        vocabTypeFilter === 'root'
+                          ? 'bg-emerald-50/90 dark:bg-white/[0.08] text-emerald-950 dark:text-slate-100 border-emerald-200/90 dark:border-white/15'
+                          : 'bg-orange-50/90 dark:bg-white/[0.08] text-stone-800 dark:text-slate-100 border-orange-200/80 dark:border-white/15'
+                      }`}>
+                        <Layers className={`w-3.5 h-3.5 shrink-0 ${vocabTypeFilter === 'root' ? 'text-emerald-600 dark:text-emerald-400' : 'text-[#EA580C] dark:text-amber-400'}`} />
+                        <span>{vocabTypeFilter === 'root' ? 'ROOT' : 'CARD'} {String(activeCardIndex + 1).padStart(2, '0')}/{String(filteredVocab.length).padStart(2, '0')}</span>
+                      </span>
 
-                    <span className="text-[11px] sm:text-xs font-bold text-amber-900 dark:text-amber-300 px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-xl bg-amber-500/15 dark:bg-amber-400/15 border border-amber-500/30 dark:border-amber-400/30 flex items-center gap-1 shadow-2xs shrink-0">
-                      <Flame className="w-3.5 h-3.5 text-amber-500 animate-pulse shrink-0" />
-                      <span>{currentFlashcard.frequency}</span>
-                    </span>
+                      <span className="text-[11px] sm:text-xs font-bold text-[#C2410C] dark:text-amber-300 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-orange-50/90 dark:bg-amber-400/15 border border-orange-200/80 dark:border-amber-400/30 flex items-center gap-1 shadow-2xs shrink-0">
+                        <Flame className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400 shrink-0" />
+                        <span>{currentFlashcard.frequency}</span>
+                      </span>
+                    </div>
+
+                    {/* Right Action: Mastered Toggle */}
+                    <button
+                      type="button"
+                      onClick={() => toggleMastered(currentFlashcard.id)}
+                      className={`flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all cursor-pointer shadow-xs shrink-0 ${
+                        masteredVocabIds.has(currentFlashcard.id)
+                          ? 'bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-black shadow-emerald-500/25 ring-2 ring-emerald-500/25'
+                          : 'bg-white dark:bg-white/[0.08] text-stone-700 dark:text-slate-200 hover:bg-orange-50 dark:hover:bg-white/15 border border-orange-200/80 dark:border-white/15'
+                      }`}
+                    >
+                      <CheckCircle2 className={`w-3.5 h-3.5 ${masteredVocabIds.has(currentFlashcard.id) ? 'text-white' : 'text-stone-400 dark:text-slate-500'} shrink-0`} />
+                      <span className="hidden xs:inline">{masteredVocabIds.has(currentFlashcard.id) ? 'Mastered' : 'Mark Mastered'}</span>
+                      <span className="xs:hidden">{masteredVocabIds.has(currentFlashcard.id) ? 'Mastered' : 'Master?'}</span>
+                    </button>
                   </div>
 
-                  {/* Right Action: Mastered Toggle */}
-                  <button
-                    type="button"
-                    onClick={() => toggleMastered(currentFlashcard.id)}
-                    className={`flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all cursor-pointer shadow-xs shrink-0 ${
-                      masteredVocabIds.has(currentFlashcard.id)
-                        ? 'bg-emerald-500 hover:bg-emerald-600 text-white font-black shadow-emerald-500/25 ring-2 ring-emerald-500/40'
-                        : 'bg-slate-100/90 dark:bg-white/[0.08] text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-white/15 border border-slate-200 dark:border-white/15'
-                    }`}
-                  >
-                    <CheckCircle2 className={`w-3.5 h-3.5 ${masteredVocabIds.has(currentFlashcard.id) ? 'text-white' : 'text-slate-400 dark:text-slate-500'} shrink-0`} />
-                    <span className="hidden xs:inline">{masteredVocabIds.has(currentFlashcard.id) ? 'Mastered ✓' : 'Mark Mastered'}</span>
-                    <span className="xs:hidden">{masteredVocabIds.has(currentFlashcard.id) ? 'Mastered ✓' : 'Mastered?'}</span>
-                  </button>
+                  {/* Thin Deck Progress Bar */}
+                  <div className="w-full h-1 rounded-full bg-orange-100/80 dark:bg-white/[0.07] overflow-hidden">
+                    <div
+                      className={`h-full rounded-full transition-all duration-300 ${
+                        vocabTypeFilter === 'root'
+                          ? 'bg-gradient-to-r from-emerald-500 to-teal-500'
+                          : 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C]'
+                      }`}
+                      style={{ width: `${Math.max(2, Math.round(((activeCardIndex + 1) / Math.max(1, filteredVocab.length)) * 100))}%` }}
+                    />
+                  </div>
                 </div>
 
                 {/* 2. Central Word, Pronunciation & Meaning Area */}
-                <div className="relative z-10 py-3 sm:py-6 space-y-3 sm:space-y-5 flex-1 flex flex-col justify-center">
+                <div className="relative z-10 py-3 sm:py-5 space-y-3 sm:space-y-4 flex-1 flex flex-col justify-center">
                   
                   {/* Word Header Block */}
-                  <div className="space-y-2.5 sm:space-y-3.5">
+                  <div className="space-y-3">
                     {/* Row 1: Word + Part of Speech + Audio Speaker + Phonetic Badge */}
-                    <div className="flex flex-wrap items-center gap-2 sm:gap-3.5">
-                      <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-slate-950 dark:text-white tracking-tight leading-none drop-shadow-xs">
+                    <div className="flex flex-wrap items-center gap-2.5 sm:gap-3.5">
+                      <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-slate-950 dark:text-white tracking-tight leading-none drop-shadow-2xs">
                         {currentFlashcard.word}
                       </h2>
                       
-                      <span className={`px-2.5 sm:px-3 py-1 rounded-xl text-[11px] sm:text-xs font-black uppercase tracking-wider border font-mono shadow-xs backdrop-blur-xs ${getPosBadgeColor(currentFlashcard.partOfSpeech)}`}>
+                      <span className={`px-2.5 sm:px-3 py-1 rounded-xl text-[11px] sm:text-xs font-black uppercase tracking-wider border font-mono shadow-2xs backdrop-blur-xs ${getPosBadgeColor(currentFlashcard.partOfSpeech)}`}>
                         {currentFlashcard.partOfSpeech}
                       </span>
 
@@ -2571,70 +2589,71 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         type="button"
                         onClick={() => speakWord(currentFlashcard.word)}
                         title="Pronounce word"
-                        className="p-2 sm:p-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 active:scale-95 text-amber-700 dark:text-amber-300 border border-amber-500/30 dark:border-amber-400/30 transition-all cursor-pointer shadow-xs hover:shadow-amber-500/20 group/audio"
+                        aria-label={`Pronounce ${currentFlashcard.word}`}
+                        className="p-2 sm:p-2.5 rounded-xl bg-gradient-to-br from-[#F97316] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] active:scale-95 text-white shadow-sm shadow-orange-500/25 dark:from-amber-500/25 dark:to-orange-500/20 dark:text-amber-300 dark:border dark:border-amber-400/35 dark:shadow-none transition-all cursor-pointer group/audio"
                       >
-                        <Volume2 className="w-4 h-4 text-amber-700 dark:text-amber-300 group-hover/audio:scale-110 transition-transform" />
+                        <Volume2 className="w-4 h-4 group-hover/audio:scale-110 transition-transform" />
                       </button>
 
                       {currentFlashcard.phonetic && (
-                        <span className="px-2.5 sm:px-3.5 py-1 rounded-xl text-xs sm:text-sm font-mono font-bold bg-slate-100/80 dark:bg-white/[0.07] text-slate-600 dark:text-amber-200/90 border border-slate-200/80 dark:border-white/10 shadow-2xs">
+                        <span className="px-3 sm:px-3.5 py-1 rounded-xl text-xs sm:text-sm font-mono font-bold bg-orange-50/75 dark:bg-white/[0.07] text-stone-700 dark:text-amber-200/90 border border-orange-200/75 dark:border-white/10 shadow-2xs">
                           {currentFlashcard.phonetic}
                         </span>
                       )}
                     </div>
 
-                    {/* Mobile & Tablet Gesture Guidance Ribbon */}
-                    <div className="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 py-1.5 px-3 rounded-xl bg-slate-100/70 dark:bg-white/[0.04] border border-slate-200/60 dark:border-white/[0.06] backdrop-blur-xs">
-                      <span className="flex items-center gap-1 font-semibold text-slate-700 dark:text-slate-300">
-                        <ChevronLeft className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                        <span>Swipe or Arrow Keys to Navigate</span>
-                        <ChevronRight className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                    {/* Mobile-Only Gesture Guidance Ribbon */}
+                    <div className="sm:hidden flex items-center justify-between text-[11px] text-stone-600 dark:text-slate-400 py-1.5 px-3 rounded-xl bg-orange-50/70 dark:bg-white/[0.04] border border-orange-200/70 dark:border-white/[0.06]">
+                      <span className="flex items-center gap-1 font-semibold text-stone-700 dark:text-slate-300">
+                        <ChevronLeft className="w-3.5 h-3.5 text-[#EA580C] shrink-0" />
+                        <span>Swipe to Navigate</span>
+                        <ChevronRight className="w-3.5 h-3.5 text-[#EA580C] shrink-0" />
                       </span>
-                      <span className="flex items-center gap-1 font-bold text-amber-600 dark:text-amber-400">
-                        <Sparkles className="w-3 h-3 text-amber-500 shrink-0" />
-                        <span className="hidden xs:inline">Tap Details Below</span>
+                      <span className="flex items-center gap-1 font-bold text-[#C2410C] dark:text-amber-400">
+                        <Sparkles className="w-3 h-3 text-[#EA580C] shrink-0" />
+                        <span>Tap Card to Flip</span>
                       </span>
                     </div>
 
                     {/* Row 2: Unified High-Contrast Hindi Meaning Ribbon */}
                     <div className={`p-3 sm:p-4 rounded-2xl ${
                       vocabTypeFilter === 'root'
-                        ? 'bg-emerald-500/[0.08] dark:bg-emerald-500/[0.10] border-emerald-500/30'
-                        : 'bg-amber-500/[0.08] dark:bg-amber-500/[0.10] border-amber-500/30 dark:border-amber-400/25'
-                    } border shadow-xs flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3.5 transition-colors`}>
+                        ? 'bg-gradient-to-r from-emerald-50 via-white to-white dark:bg-none dark:bg-emerald-500/[0.10] border-emerald-500/35 border-l-4 border-l-emerald-600'
+                        : 'bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.09] border-orange-200/85 border-l-4 border-l-[#EA580C] dark:border-amber-400/25 dark:border-l-amber-400'
+                    } border shadow-[0_2px_10px_-4px_rgba(234,88,12,0.08)] flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3.5 transition-colors`}>
                       <div className="flex items-center gap-1.5 shrink-0">
                         <span className={`px-2.5 py-1 rounded-lg text-[10px] sm:text-xs font-mono font-black uppercase tracking-wider ${
                           vocabTypeFilter === 'root'
-                            ? 'bg-emerald-500/25 text-emerald-950 dark:text-emerald-200 border-emerald-500/40'
-                            : 'bg-amber-500/25 text-amber-950 dark:text-amber-200 border-amber-500/40'
-                        } border flex items-center gap-1 shadow-2xs`}>
+                            ? 'bg-emerald-600 text-white shadow-xs shadow-emerald-600/20'
+                            : 'bg-gradient-to-r from-[#F97316] to-[#C2410C] text-white shadow-xs shadow-orange-500/20'
+                        } flex items-center gap-1.5`}>
                           <Languages className="w-3.5 h-3.5" />
                           <span>हिंदी अर्थ</span>
                         </span>
                       </div>
-                      <h3 className="text-base sm:text-xl font-bold font-sans text-slate-900 dark:text-slate-50 tracking-normal break-words leading-relaxed drop-shadow-xs">
+                      <h3 className="text-base sm:text-xl font-bold font-sans text-slate-900 dark:text-slate-50 tracking-normal break-words leading-relaxed">
                         {currentFlashcard.hindi}
                       </h3>
                     </div>
                   </div>
 
                   {/* 3. Exam Definition & Synonyms Panel */}
-                  <div className={`p-3 sm:p-5 md:p-6 rounded-2xl sm:rounded-3xl ${
+                  <div className={`p-3.5 sm:p-5 md:p-6 rounded-2xl sm:rounded-3xl ${
                     vocabTypeFilter === 'root'
-                      ? 'bg-slate-50/90 dark:bg-[#121528] border-emerald-500/35 dark:border-emerald-500/25 shadow-emerald-500/5'
-                      : 'bg-slate-50/90 dark:bg-[#121528] border-slate-200/90 dark:border-white/10'
-                  } border sm:border-2 shadow-xs space-y-3 sm:space-y-4`}>
+                      ? 'bg-white/95 dark:bg-[#121528] border-emerald-500/35 dark:border-emerald-500/25 shadow-emerald-500/5'
+                      : 'bg-white/95 dark:bg-[#121528] border-orange-200/80 dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(234,88,12,0.08)] dark:shadow-xs'
+                  } border sm:border-2 space-y-3.5 sm:space-y-4`}>
                     {/* Unified Horizontal Header Bar: Section Title + Flip/Hide Action */}
-                    <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-slate-200/60 dark:border-white/10 w-full min-w-0">
+                    <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-orange-100/90 dark:border-white/10 w-full min-w-0">
                       <div className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl ${
                         currentFlashcard.type === 'root'
-                          ? 'bg-emerald-500/15 dark:bg-emerald-400/20 border-emerald-500/30 text-emerald-950 dark:text-emerald-200'
-                          : 'bg-amber-500/15 dark:bg-amber-400/20 border-amber-500/30 text-amber-950 dark:text-amber-200'
+                          ? 'bg-emerald-50 dark:bg-emerald-400/20 border-emerald-200/80 dark:border-emerald-500/30 text-emerald-950 dark:text-emerald-200'
+                          : 'bg-orange-50 dark:bg-amber-400/20 border-orange-200/80 dark:border-amber-500/30 text-[#C2410C] dark:text-amber-200'
                       } border text-xs font-bold font-sans shadow-2xs shrink-0`}>
                         {currentFlashcard.type === 'root' ? (
                           <TreePine className="w-3.5 h-3.5 text-emerald-700 dark:text-emerald-300 shrink-0" />
                         ) : (
-                          <BookOpen className="w-3.5 h-3.5 text-amber-700 dark:text-amber-300 shrink-0" />
+                          <BookOpen className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-300 shrink-0" />
                         )}
                         <span>
                           {currentFlashcard.type === 'idiom'
@@ -2654,22 +2673,22 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                           soundManager.playClick();
                           setIsCardFlipped(prev => !prev);
                         }}
-                        className={`px-3 py-1.5 rounded-xl font-bold text-xs shadow-md flex items-center gap-1.5 transition-all cursor-pointer hover:scale-105 active:scale-95 shrink-0 ${
+                        className={`px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer hover:scale-[1.03] active:scale-95 shrink-0 ${
                           isCardFlipped
-                            ? 'bg-slate-200 dark:bg-white/10 hover:bg-slate-300 dark:hover:bg-white/15 text-slate-800 dark:text-slate-100 border border-slate-300/80 dark:border-white/15'
+                            ? 'bg-orange-50 dark:bg-white/10 hover:bg-orange-100/80 dark:hover:bg-white/15 text-[#C2410C] dark:text-slate-100 border border-orange-200/80 dark:border-white/15 shadow-2xs'
                             : currentFlashcard.type === 'root'
-                              ? 'bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 shadow-emerald-500/20'
-                              : 'bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 shadow-amber-500/20'
+                              ? 'bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white shadow-[0_6px_16px_rgba(16,185,129,0.28)]'
+                              : 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white shadow-[0_6px_18px_rgba(234,88,12,0.28)]'
                         }`}
                       >
                         {isCardFlipped ? (
                           <>
-                            <EyeOff className="w-3.5 h-3.5 text-slate-700 dark:text-slate-300" />
+                            <EyeOff className="w-3.5 h-3.5" />
                             <span>{currentFlashcard.type === 'root' ? 'Hide Tree' : 'Hide Details'}</span>
                           </>
                         ) : (
                           <>
-                            <Eye className="w-3.5 h-3.5 text-slate-950" />
+                            <Eye className="w-3.5 h-3.5 text-white" />
                             <span>{currentFlashcard.type === 'root' ? 'Explore Tree' : 'Flip to Reveal'}</span>
                           </>
                         )}
@@ -2711,9 +2730,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         </div>
                       </div>
                     ) : (
-                      <div className="space-y-1">
+                      <div className="space-y-1.5">
                         {!isCardFlipped && (
-                          <span className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300 block">
+                          <span className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-[#C2410C] dark:text-amber-300 block">
                             Primary Exam Meaning
                           </span>
                         )}
@@ -2960,14 +2979,14 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                           </div>
                         )}
 
-                        {/* Editorial Usage Example Card */}
-                        <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-amber-500/[0.08] via-amber-500/[0.04] to-transparent border-l-4 border-amber-500 border-y border-r border-amber-500/20 shadow-xs space-y-2">
+                        /* Editorial Usage Example Card */
+                        <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.06] border-l-4 border-l-[#EA580C] border border-orange-200/80 dark:border-amber-500/20 shadow-2xs space-y-2">
                           <div className="flex items-center justify-between">
-                            <span className="text-[11px] font-mono font-black uppercase tracking-wider text-amber-700 dark:text-amber-400 flex items-center gap-1.5">
-                              <Quote className="w-3.5 h-3.5 text-amber-500" />
+                            <span className="text-[11px] font-mono font-black uppercase tracking-wider text-[#C2410C] dark:text-amber-400 flex items-center gap-1.5">
+                              <Quote className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
                               Exam Usage Example
                             </span>
-                            <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400">Contextual Sentence</span>
+                            <span className="text-[10px] font-mono text-stone-500 dark:text-slate-400">Contextual Sentence</span>
                           </div>
                           <p className="text-base sm:text-xl font-medium text-slate-900 dark:text-slate-100 italic leading-relaxed">
                             "{currentFlashcard.example}"
@@ -2976,8 +2995,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
 
                         {/* Glowing Memory Trick / Mnemonic Vault */}
                         {currentFlashcard.mnemonic && (
-                          <div className="p-4 sm:p-5 rounded-2xl bg-purple-500/[0.08] dark:bg-purple-950/30 border border-purple-500/30 dark:border-purple-500/25 shadow-xs flex items-start gap-3 sm:gap-4">
-                            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-purple-500/20 text-purple-700 dark:text-purple-300 flex items-center justify-center text-lg sm:text-xl shrink-0 shadow-2xs">
+                          <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-purple-50/90 to-white dark:bg-none dark:bg-purple-950/30 border border-purple-200/80 dark:border-purple-500/25 shadow-2xs flex items-start gap-3 sm:gap-4">
+                            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-purple-100 dark:bg-purple-500/20 text-purple-700 dark:text-purple-300 flex items-center justify-center text-lg sm:text-xl shrink-0 shadow-2xs">
                               {currentFlashcard.type === 'idiom' ? '🏛️' : currentFlashcard.type === 'ows' ? '🎯' : '💡'}
                             </div>
                             <div className="space-y-1 flex-1 min-w-0">
@@ -3056,23 +3075,23 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             soundManager.playClick();
                             setIsCardFlipped(true);
                           }}
-                          className="mt-3 p-3.5 sm:p-4 rounded-2xl bg-slate-100/70 dark:bg-white/[0.03] hover:bg-slate-200/60 dark:hover:bg-white/[0.06] border border-slate-200/80 dark:border-white/10 transition-all cursor-pointer group/teaser shadow-2xs"
+                          className="mt-3 p-3.5 sm:p-4 rounded-2xl bg-[#FFF9F2] dark:bg-white/[0.03] hover:bg-[#FFF3E4] dark:hover:bg-white/[0.06] border border-orange-200/75 dark:border-white/10 transition-all cursor-pointer group/teaser shadow-2xs"
                         >
-                          <div className="flex items-center justify-between gap-2 pb-2 mb-2.5 border-b border-slate-200/60 dark:border-white/5">
-                            <span className="text-xs font-bold font-sans text-slate-700 dark:text-slate-300 flex items-center gap-1.5 shrink-0">
-                              <Brain className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                          <div className="flex items-center justify-between gap-2 pb-2.5 mb-3 border-b border-orange-200/60 dark:border-white/5">
+                            <span className="text-xs font-bold font-sans text-stone-700 dark:text-slate-300 flex items-center gap-1.5 shrink-0">
+                              <Brain className="w-4 h-4 text-[#EA580C] dark:text-amber-400 shrink-0" />
                               <span>Active Recall Challenge</span>
                             </span>
-                            <span className="text-xs font-bold text-amber-600 dark:text-amber-400 group-hover/teaser:translate-x-0.5 transition-transform flex items-center gap-0.5 shrink-0">
+                            <span className="text-xs font-bold text-[#C2410C] dark:text-amber-400 group-hover/teaser:translate-x-0.5 transition-transform flex items-center gap-0.5 shrink-0">
                               <span>Tap to Reveal</span>
-                              <ChevronRight className="w-3.5 h-3.5 text-amber-500" />
+                              <ChevronRight className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
                             </span>
                           </div>
 
-                          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                            <div className="p-2 sm:p-2.5 rounded-xl bg-emerald-500/10 dark:bg-emerald-500/15 border border-emerald-500/25 flex items-center gap-2">
-                              <div className="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 flex items-center justify-center font-bold text-xs shrink-0">
-                                ✓
+                          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                            <div className="p-2.5 sm:p-3 rounded-xl bg-white dark:bg-emerald-500/12 border border-emerald-200/80 dark:border-emerald-500/25 group-hover/teaser:border-emerald-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(16,185,129,0.06)]">
+                              <div className="w-7 h-7 rounded-lg bg-emerald-100 dark:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                                <Check className="w-3.5 h-3.5 stroke-[2.75]" />
                               </div>
                               <div className="min-w-0">
                                 <div className="text-[10px] font-mono uppercase font-bold text-emerald-700 dark:text-emerald-400">Synonyms</div>
@@ -3080,9 +3099,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                               </div>
                             </div>
 
-                            <div className="p-2 sm:p-2.5 rounded-xl bg-rose-500/10 dark:bg-rose-500/15 border border-rose-500/25 flex items-center gap-2">
-                              <div className="w-6 h-6 rounded-lg bg-rose-500/20 text-rose-700 dark:text-rose-300 flex items-center justify-center font-bold text-xs shrink-0">
-                                ✕
+                            <div className="p-2.5 sm:p-3 rounded-xl bg-white dark:bg-rose-500/12 border border-rose-200/80 dark:border-rose-500/25 group-hover/teaser:border-rose-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(244,63,94,0.06)]">
+                              <div className="w-7 h-7 rounded-lg bg-rose-100 dark:bg-rose-500/25 text-rose-700 dark:text-rose-300 flex items-center justify-center shrink-0">
+                                <XCircle className="w-3.5 h-3.5" />
                               </div>
                               <div className="min-w-0">
                                 <div className="text-[10px] font-mono uppercase font-bold text-rose-700 dark:text-rose-400">Antonyms</div>
@@ -3090,9 +3109,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                               </div>
                             </div>
 
-                            <div className="p-2 sm:p-2.5 rounded-xl bg-purple-500/10 dark:bg-purple-500/15 border border-purple-500/25 flex items-center gap-2">
-                              <div className="w-6 h-6 rounded-lg bg-purple-500/20 text-purple-700 dark:text-purple-300 flex items-center justify-center text-xs shrink-0">
-                                💡
+                            <div className="p-2.5 sm:p-3 rounded-xl bg-white dark:bg-purple-500/12 border border-purple-200/80 dark:border-purple-500/25 group-hover/teaser:border-purple-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(168,85,247,0.06)]">
+                              <div className="w-7 h-7 rounded-lg bg-purple-100 dark:bg-purple-500/25 text-purple-700 dark:text-purple-300 flex items-center justify-center shrink-0">
+                                <Lightbulb className="w-3.5 h-3.5" />
                               </div>
                               <div className="min-w-0">
                                 <div className="text-[10px] font-mono uppercase font-bold text-purple-700 dark:text-purple-400">Memory Trick</div>
@@ -3100,12 +3119,12 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                               </div>
                             </div>
 
-                            <div className="p-2 sm:p-2.5 rounded-xl bg-amber-500/10 dark:bg-amber-500/15 border border-amber-500/25 flex items-center gap-2">
-                              <div className="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-700 dark:text-amber-300 flex items-center justify-center text-xs shrink-0">
-                                💬
+                            <div className="p-2.5 sm:p-3 rounded-xl bg-white dark:bg-amber-500/12 border border-orange-200/85 dark:border-amber-500/25 group-hover/teaser:border-orange-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(234,88,12,0.06)]">
+                              <div className="w-7 h-7 rounded-lg bg-orange-100 dark:bg-amber-500/25 text-[#C2410C] dark:text-amber-300 flex items-center justify-center shrink-0">
+                                <Quote className="w-3.5 h-3.5" />
                               </div>
                               <div className="min-w-0">
-                                <div className="text-[10px] font-mono uppercase font-bold text-amber-700 dark:text-amber-400">Context</div>
+                                <div className="text-[10px] font-mono uppercase font-bold text-[#C2410C] dark:text-amber-400">Context</div>
                                 <div className="text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">Exam Example</div>
                               </div>
                             </div>
@@ -3117,22 +3136,22 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
 
                 {/* 4. Bottom Navigation Bar */}
-                <div className="relative z-10 flex items-center justify-between gap-2 sm:gap-4 pt-4 sm:pt-6 border-t border-slate-200/80 dark:border-white/10">
+                <div className="relative z-10 flex items-center justify-between gap-2 sm:gap-4 pt-4 sm:pt-5 border-t border-orange-100/90 dark:border-white/10">
                   <button
                     type="button"
                     onClick={handlePrevCard}
-                    className="flex-1 sm:flex-initial px-4 sm:px-7 py-3 rounded-2xl bg-slate-100 dark:bg-white/[0.08] hover:bg-slate-200 dark:hover:bg-white/15 text-slate-900 dark:text-white text-xs sm:text-sm font-black transition-all cursor-pointer shadow-xs hover:-translate-x-0.5 active:translate-x-0 border border-slate-200/90 dark:border-white/15 flex items-center justify-center gap-1.5"
+                    className="flex-1 sm:flex-initial px-4 sm:px-7 py-3 rounded-2xl bg-white dark:bg-white/[0.08] hover:bg-orange-50/90 dark:hover:bg-white/15 text-stone-900 dark:text-white text-xs sm:text-sm font-black transition-all cursor-pointer shadow-2xs hover:-translate-x-0.5 active:translate-x-0 border border-orange-200/85 dark:border-white/15 flex items-center justify-center gap-1.5"
                   >
                     <ChevronLeft className="w-4 h-4" />
                     <span>Prev</span>
                   </button>
 
-                  <div className="flex flex-col items-center justify-center gap-0.5 px-2">
+                  <div className="flex flex-col items-center justify-center gap-1 px-2">
                     <div className="text-xs sm:text-sm font-mono font-black text-slate-800 dark:text-slate-200">
-                      {activeCardIndex + 1} <span className="text-slate-400 dark:text-slate-500 font-normal">/</span> {filteredVocab.length}
+                      {activeCardIndex + 1} <span className="text-stone-400 dark:text-slate-500 font-normal">/</span> {filteredVocab.length}
                     </div>
-                    <div className="text-[10px] sm:text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
-                      <CheckCircle2 className="w-3 h-3 text-emerald-500" />
+                    <div className="text-[10px] sm:text-xs font-mono font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-500/15 border border-emerald-200/80 dark:border-emerald-500/30 px-2.5 py-0.5 rounded-full flex items-center gap-1">
+                      <CheckCircle2 className="w-3 h-3 text-emerald-600 dark:text-emerald-400" />
                       <span>{filteredVocab.filter(v => masteredVocabIds.has(v.id)).length} Mastered</span>
                     </div>
                   </div>
@@ -3142,9 +3161,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     onClick={handleNextCard}
                     className={`flex-1 sm:flex-initial px-5 sm:px-8 py-3 rounded-2xl ${
                       vocabTypeFilter === 'root'
-                        ? 'bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 shadow-[0_0_20px_rgba(16,185,129,0.3)]'
-                        : 'bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 shadow-[0_0_20px_rgba(245,158,11,0.35)]'
-                    } text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer shadow-md flex items-center justify-center gap-1.5 hover:scale-[1.02] active:scale-[0.98]`}
+                        ? 'bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white shadow-[0_8px_20px_rgba(16,185,129,0.28)]'
+                        : 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white shadow-[0_8px_22px_rgba(234,88,12,0.3)]'
+                    } text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer flex items-center justify-center gap-1.5 hover:scale-[1.02] active:scale-[0.98]`}
                   >
                     <span>Next</span>
                     <ChevronRight className="w-4 h-4" />
@@ -3152,19 +3171,19 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
 
                 {/* 5. Quick Tip Footer */}
-                <div className="relative z-10 mt-4 pt-3.5 border-t border-dashed border-slate-200/80 dark:border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 text-xs text-amber-900 dark:text-amber-300 font-medium bg-amber-500/[0.06] dark:bg-amber-500/[0.04] p-3.5 rounded-2xl border border-amber-500/20">
+                <div className="relative z-10 mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 text-xs text-[#9A3412] dark:text-amber-300 font-medium bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.04] p-3.5 rounded-2xl border border-orange-200/80 dark:border-amber-500/20">
                   <div className="flex items-center gap-2.5 min-w-0">
-                    <div className="w-7 h-7 rounded-lg bg-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
+                    <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#F97316] to-[#EA580C] text-white dark:bg-none dark:bg-amber-500/20 dark:text-amber-400 flex items-center justify-center shrink-0 shadow-2xs">
                       <Lightbulb className="w-4 h-4" />
                     </div>
-                    <span className="leading-relaxed"><strong>Active Recall Tip:</strong> Guess the Hindi meaning and at least 2 synonyms in your mind before tapping "Flip to Reveal".</span>
+                    <span className="leading-relaxed"><strong>Active Recall Tip:</strong> Guess the Hindi meaning and at least 2 synonyms in your mind before tapping &quot;Flip to Reveal&quot;.</span>
                   </div>
-                  <div className="hidden lg:flex items-center gap-2 shrink-0 text-[11px] font-mono text-slate-500 dark:text-slate-400 bg-white/60 dark:bg-white/[0.05] px-2.5 py-1 rounded-xl border border-slate-200/60 dark:border-white/10">
-                    <kbd className="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-white/10 border border-slate-200 dark:border-white/10 shadow-2xs font-bold">Space</kbd>
+                  <div className="hidden lg:flex items-center gap-2 shrink-0 text-[11px] font-mono text-stone-600 dark:text-slate-400 bg-white dark:bg-white/[0.05] px-2.5 py-1 rounded-xl border border-orange-200/75 dark:border-white/10 shadow-2xs">
+                    <kbd className="px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">Space</kbd>
                     <span>Flip</span>
                     <span className="opacity-40">•</span>
-                    <kbd className="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-white/10 border border-slate-200 dark:border-white/10 shadow-2xs font-bold">←</kbd>
-                    <kbd className="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-white/10 border border-slate-200 dark:border-white/10 shadow-2xs font-bold">→</kbd>
+                    <kbd className="px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">←</kbd>
+                    <kbd className="px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">→</kbd>
                     <span>Navigate</span>
                   </div>
                 </div>
