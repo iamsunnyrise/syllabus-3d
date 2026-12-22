@@ -2586,35 +2586,49 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
 
                 {/* 2. Central Word, Pronunciation & Meaning Area */}
-                <div className="relative z-10 py-3 sm:py-5 space-y-3 sm:space-y-4 flex-1 flex flex-col justify-center">
+                <div className={`relative z-10 py-3 sm:py-4 flex-1 ${
+                  currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
+                    ? 'grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-x-6 lg:gap-y-4 items-stretch'
+                    : 'space-y-3 sm:space-y-4 flex flex-col justify-center'
+                }`}>
                   
                   {/* Word Header Block */}
-                  <div className="space-y-3">
+                  <div className={
+                    currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
+                      ? 'space-y-3 lg:col-span-5 lg:col-start-1 lg:row-start-1 flex flex-col justify-center'
+                      : 'space-y-3'
+                  }>
                     {/* Row 1: Word + Part of Speech + Audio Speaker + Phonetic Badge */}
-                    <div className="flex flex-wrap items-center gap-2.5 sm:gap-3.5">
-                      <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-slate-950 dark:text-white tracking-tight leading-none drop-shadow-2xs">
+                    <div className={`flex flex-wrap items-center gap-2.5 ${currentFlashcard.imageUrl && currentFlashcard.type !== 'root' ? 'lg:flex-col lg:items-start lg:gap-3' : 'sm:gap-3.5'}`}>
+                      <h2 className={`font-black text-[#0F172A] dark:text-white tracking-tight leading-none drop-shadow-2xs ${
+                        currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
+                          ? 'text-4xl sm:text-5xl lg:text-[3.1rem] xl:text-[3.5rem]'
+                          : 'text-3xl sm:text-5xl md:text-6xl'
+                      }`}>
                         {currentFlashcard.word}
                       </h2>
-                      
-                      <span className={`px-2.5 sm:px-3 py-1 rounded-xl text-[11px] sm:text-xs font-black uppercase tracking-wider border font-mono shadow-2xs backdrop-blur-xs ${getPosBadgeColor(currentFlashcard.partOfSpeech)}`}>
-                        {currentFlashcard.partOfSpeech}
-                      </span>
 
-                      <button
-                        type="button"
-                        onClick={() => speakWord(currentFlashcard.word)}
-                        title="Pronounce word"
-                        aria-label={`Pronounce ${currentFlashcard.word}`}
-                        className="p-2 sm:p-2.5 rounded-xl bg-gradient-to-br from-[#F97316] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] active:scale-95 text-white shadow-sm shadow-orange-500/25 dark:from-amber-500/25 dark:to-orange-500/20 dark:text-amber-300 dark:border dark:border-amber-400/35 dark:shadow-none transition-all cursor-pointer group/audio"
-                      >
-                        <Volume2 className="w-4 h-4 group-hover/audio:scale-110 transition-transform" />
-                      </button>
-
-                      {currentFlashcard.phonetic && (
-                        <span className="px-3 sm:px-3.5 py-1 rounded-xl text-xs sm:text-sm font-mono font-bold bg-orange-50/75 dark:bg-white/[0.07] text-stone-700 dark:text-amber-200/90 border border-orange-200/75 dark:border-white/10 shadow-2xs">
-                          {currentFlashcard.phonetic}
+                      <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
+                        <span className={`px-2.5 sm:px-3 py-1 rounded-xl text-[11px] sm:text-xs font-black uppercase tracking-wider border font-mono shadow-2xs backdrop-blur-xs ${getPosBadgeColor(currentFlashcard.partOfSpeech)}`}>
+                          {currentFlashcard.partOfSpeech}
                         </span>
-                      )}
+
+                        <button
+                          type="button"
+                          onClick={() => speakWord(currentFlashcard.word)}
+                          title="Pronounce word"
+                          aria-label={`Pronounce ${currentFlashcard.word}`}
+                          className="p-2 sm:p-2.5 rounded-xl bg-gradient-to-br from-[#F97316] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] active:scale-95 text-white shadow-sm shadow-orange-500/25 dark:from-amber-500/25 dark:to-orange-500/20 dark:text-amber-300 dark:border dark:border-amber-400/35 dark:shadow-none transition-all cursor-pointer group/audio"
+                        >
+                          <Volume2 className="w-4 h-4 group-hover/audio:scale-110 transition-transform" />
+                        </button>
+
+                        {currentFlashcard.phonetic && (
+                          <span className="px-3 sm:px-3.5 py-1 rounded-xl text-xs sm:text-sm font-mono font-bold bg-[#F8FAFC] dark:bg-white/[0.07] text-[#334155] dark:text-amber-200/90 border border-[#E5E7EB] dark:border-white/10 shadow-2xs">
+                            {currentFlashcard.phonetic}
+                          </span>
+                        )}
+                      </div>
                     </div>
 
                     {/* Mobile-Only Gesture Guidance Ribbon */}
@@ -2657,12 +2671,67 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     </div>
                   </div>
 
+                  {/* Large Museum-Grade Visual Memory Gallery Frame (when imageUrl exists) */}
+                  {currentFlashcard.imageUrl && currentFlashcard.type !== 'root' && (
+                    <div className="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:row-span-2 flex">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          soundManager.playClick();
+                          setZoomedVocabImage({
+                            url: currentFlashcard.imageUrl!,
+                            word: currentFlashcard.word,
+                            hindi: currentFlashcard.hindi,
+                            meaning: currentFlashcard.meaning
+                          });
+                        }}
+                        aria-label={`Open full-size visual mnemonic for ${currentFlashcard.word}`}
+                        className="group/img w-full h-full rounded-[26px] p-2 sm:p-2.5 bg-gradient-to-br from-white via-[#F9FAFB] to-[#F1F5F9] dark:from-[#1B2034] dark:via-[#121626] dark:to-[#0C0F1C] border border-[#E2E8F0] dark:border-white/15 ring-1 ring-black/[0.03] dark:ring-white/[0.05] shadow-[0_18px_42px_-16px_rgba(15,23,42,0.18),0_4px_12px_-4px_rgba(15,23,42,0.06)] dark:shadow-[0_24px_55px_-14px_rgba(0,0,0,0.7)] hover:border-orange-300/90 dark:hover:border-amber-400/45 hover:shadow-[0_24px_52px_-14px_rgba(234,88,12,0.20)] transition-all duration-300 flex flex-col justify-between gap-2.5 cursor-zoom-in text-left"
+                      >
+                        <div className="relative w-full flex-1 aspect-[16/9] min-h-[210px] sm:min-h-[280px] lg:min-h-[325px] rounded-[18px] overflow-hidden ring-1 ring-black/10 dark:ring-white/10 bg-slate-900/5">
+                          <img
+                            src={currentFlashcard.imageUrl}
+                            alt={`Visual memory aid for ${currentFlashcard.word}: ${currentFlashcard.meaning}`}
+                            loading="eager"
+                            className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover/img:scale-[1.03]"
+                          />
+                          <div className="pointer-events-none absolute inset-0 rounded-[18px] ring-1 ring-inset ring-white/25 dark:ring-white/10" />
+                        </div>
+
+                        <div className="px-2 pt-0.5 pb-0.5 flex items-center justify-between gap-2 w-full">
+                          <div className="flex items-center gap-2 min-w-0">
+                            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FFF7ED] dark:bg-amber-500/15 border border-[#FED7AA] dark:border-amber-400/25 text-[10px] font-mono font-bold uppercase tracking-wider text-[#C2410C] dark:text-amber-300 shrink-0">
+                              <Sparkles className="w-3 h-3" />
+                              Visual Memory
+                            </span>
+                            <span className="hidden sm:inline text-[11px] font-medium text-[#64748B] dark:text-slate-400 truncate">
+                              Click artwork to enlarge
+                            </span>
+                          </div>
+                          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white dark:bg-white/[0.08] border border-[#E2E8F0] dark:border-white/15 text-[11px] font-bold text-[#0F172A] dark:text-white shadow-2xs group-hover/img:bg-[#FFF7ED] group-hover/img:border-orange-300 group-hover/img:text-[#C2410C] dark:group-hover/img:bg-amber-500/20 dark:group-hover/img:text-amber-200 transition-colors shrink-0">
+                            <Maximize2 className="w-3 h-3" />
+                            Zoom
+                          </span>
+                        </div>
+                      </button>
+                    </div>
+                  )}
+
                   {/* 3. Exam Definition & Synonyms Panel */}
-                  <div className={`p-3.5 sm:p-5 md:p-6 rounded-2xl sm:rounded-3xl ${
-                    vocabTypeFilter === 'root'
-                      ? 'bg-white/95 dark:bg-[#121528] border-emerald-500/35 dark:border-emerald-500/25 shadow-emerald-500/5'
-                      : 'bg-white/95 dark:bg-[#121528] border-orange-200/80 dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(234,88,12,0.08)] dark:shadow-xs'
-                  } border sm:border-2 space-y-3.5 sm:space-y-4`}>
+                  <div className={
+                    currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
+                      ? 'contents'
+                      : `p-3.5 sm:p-5 md:p-6 rounded-2xl sm:rounded-3xl ${
+                          vocabTypeFilter === 'root'
+                            ? 'bg-white/95 dark:bg-[#121528] border-emerald-500/35 dark:border-emerald-500/25 shadow-emerald-500/5'
+                            : 'bg-white/95 dark:bg-[#121528] border-orange-200/80 dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(234,88,12,0.08)] dark:shadow-xs'
+                        } border sm:border-2 space-y-3.5 sm:space-y-4`
+                  }>
+                    <div className={
+                      currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
+                        ? 'lg:col-span-5 lg:col-start-1 lg:row-start-2 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121528] border border-[#E5E7EB] dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(15,23,42,0.07)] flex flex-col justify-between gap-3.5'
+                        : 'space-y-3.5 sm:space-y-4'
+                    }>
                     {/* Unified Horizontal Header Bar: Section Title + Flip/Hide Action */}
                     <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-orange-100/90 dark:border-white/10 w-full min-w-0">
                       <div className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl ${
@@ -2750,52 +2819,19 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         </div>
                       </div>
                     ) : (
-                      <div className={`flex flex-col gap-4 ${currentFlashcard.imageUrl ? 'md:flex-row md:items-center md:justify-between md:gap-6' : ''}`}>
-                        <div className="space-y-1.5 flex-1 min-w-0">
-                          {!isCardFlipped && (
-                            <span className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-[#C2410C] dark:text-amber-300 block">
-                              Primary Exam Meaning
-                            </span>
-                          )}
-                          <p className="text-lg sm:text-2xl md:text-3xl font-extrabold text-slate-950 dark:text-white leading-snug tracking-tight break-words">
-                            {currentFlashcard.meaning}
-                          </p>
-                        </div>
-
-                        {currentFlashcard.imageUrl && (
-                          <button
-                            type="button"
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              soundManager.playClick();
-                              setZoomedVocabImage({
-                                url: currentFlashcard.imageUrl!,
-                                word: currentFlashcard.word,
-                                hindi: currentFlashcard.hindi,
-                                meaning: currentFlashcard.meaning
-                              });
-                            }}
-                            title={`View full-size visual mnemonic for ${currentFlashcard.word}`}
-                            aria-label={`Zoom visual mnemonic image for ${currentFlashcard.word}`}
-                            className="group/img relative w-full md:w-[300px] lg:w-[340px] xl:w-[380px] aspect-[16/9] rounded-2xl overflow-hidden border border-[#E5E7EB] dark:border-white/15 bg-slate-100 dark:bg-slate-900 shadow-[0_6px_20px_-8px_rgba(15,23,42,0.22)] hover:shadow-[0_12px_28px_-8px_rgba(234,88,12,0.28)] hover:border-orange-300 dark:hover:border-amber-400/50 transition-all duration-200 cursor-zoom-in shrink-0"
-                          >
-                            <img
-                              src={currentFlashcard.imageUrl}
-                              alt={`Visual memory aid for ${currentFlashcard.word}: ${currentFlashcard.meaning}`}
-                              loading="lazy"
-                              className="w-full h-full object-cover transition-transform duration-300 group-hover/img:scale-[1.04]"
-                            />
-                            <div className="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-black/65 via-black/25 to-transparent pointer-events-none" />
-                            <span className="absolute bottom-2 left-2.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-black/55 backdrop-blur-sm text-[10px] font-bold text-white tracking-wide">
-                              <Sparkles className="w-3 h-3 text-amber-300" />
-                              Visual Memory
-                            </span>
-                            <span className="absolute bottom-2 right-2.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-white/90 text-slate-900 text-[10px] font-bold shadow-xs group-hover/img:bg-white transition-colors">
-                              <Maximize2 className="w-3 h-3" />
-                              Zoom
-                            </span>
-                          </button>
+                      <div className="space-y-1.5 flex-1 min-w-0">
+                        {!isCardFlipped && (
+                          <span className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-[#C2410C] dark:text-amber-300 block">
+                            Primary Exam Meaning
+                          </span>
                         )}
+                        <p className={`font-extrabold text-[#0F172A] dark:text-white leading-snug tracking-tight break-words ${
+                          currentFlashcard.imageUrl
+                            ? 'text-lg sm:text-xl lg:text-[1.45rem]'
+                            : 'text-lg sm:text-2xl md:text-3xl'
+                        }`}>
+                          {currentFlashcard.meaning}
+                        </p>
                       </div>
                     )}
 
@@ -2862,8 +2898,21 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       </div>
                     )}
 
+                    </div>
+
+                    <div className={
+                      currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
+                        ? isCardFlipped
+                          ? 'lg:col-span-12 lg:row-start-3 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121528] border border-[#E5E7EB] dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(15,23,42,0.07)]'
+                          : 'lg:col-span-12 lg:row-start-3'
+                        : ''
+                    }>
                     {isCardFlipped ? (
-                      <div className="space-y-4 pt-3 sm:pt-4 border-t border-slate-200/80 dark:border-white/10 animate-fade-in text-sm sm:text-base">
+                      <div className={`space-y-4 animate-fade-in text-sm sm:text-base ${
+                        currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
+                          ? ''
+                          : 'pt-3 sm:pt-4 border-t border-slate-200/80 dark:border-white/10'
+                      }`}>
                         {/* 🌳 Interactive Word Family Tree (एक रूट, अनेक शब्द Matrix) */}
                         {currentFlashcard.rootFamily && (
                           <div className="p-3 sm:p-5 rounded-2xl sm:rounded-3xl bg-emerald-500/[0.05] dark:bg-emerald-950/20 border border-emerald-500/30 sm:border-2 shadow-xs space-y-3 sm:space-y-4">
@@ -3154,7 +3203,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             soundManager.playClick();
                             setIsCardFlipped(true);
                           }}
-                          className="mt-3 p-3.5 sm:p-4 rounded-2xl bg-[#FFF9F2] dark:bg-white/[0.03] hover:bg-[#FFF3E4] dark:hover:bg-white/[0.06] border border-orange-200/75 dark:border-white/10 transition-all cursor-pointer group/teaser shadow-2xs"
+                          className={`${currentFlashcard.imageUrl && currentFlashcard.type !== 'root' ? '' : 'mt-3'} p-3.5 sm:p-4 rounded-2xl bg-[#FFF9F2] dark:bg-white/[0.03] hover:bg-[#FFF3E4] dark:hover:bg-white/[0.06] border border-orange-200/75 dark:border-white/10 transition-all cursor-pointer group/teaser shadow-2xs`}
                         >
                           <div className="flex items-center justify-between gap-2 pb-2.5 mb-3 border-b border-orange-200/60 dark:border-white/5">
                             <span className="text-xs font-bold font-sans text-stone-700 dark:text-slate-300 flex items-center gap-1.5 shrink-0">
@@ -3211,6 +3260,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         </div>
                       )
                     )}
+                    </div>
                   </div>
                 </div>
 
