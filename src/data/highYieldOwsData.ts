@@ -93,6 +93,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Perform religious ablutions",
     "derivatives": "Ablutionary (adjective)",
+    "imageUrl": "/vocab-images/ablution.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -130,6 +131,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Abolish archaic taxes / slavery",
     "derivatives": "Abolition (noun), Abolitionist (noun)",
+    "imageUrl": "/vocab-images/abolish.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -165,6 +167,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Sign the instrument of abdication",
     "derivatives": "Abdicate (verb)",
+    "imageUrl": "/vocab-images/abdication.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -202,6 +205,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Mental / statistical aberration",
     "derivatives": "Aberrant (adjective)",
+    "imageUrl": "/vocab-images/aberration.jpg",
     "level": "level-1",
     "set": "set-01"
   },
