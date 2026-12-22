@@ -2616,11 +2616,16 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     </div>
 
                     {/* Row 2: Unified High-Contrast Hindi Meaning Ribbon */}
-                    <div className={`p-3 sm:p-4 rounded-2xl ${
+                    <div className={`relative overflow-hidden p-3 sm:p-3.5 pl-4 sm:pl-5 rounded-2xl ${
                       vocabTypeFilter === 'root'
-                        ? 'bg-gradient-to-r from-emerald-50 via-white to-white dark:bg-none dark:bg-emerald-500/[0.10] border-emerald-500/35 border-l-4 border-l-emerald-600'
-                        : 'bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.09] border-orange-200/85 border-l-4 border-l-[#EA580C] dark:border-amber-400/25 dark:border-l-amber-400'
+                        ? 'bg-gradient-to-r from-emerald-50 via-white to-white dark:bg-none dark:bg-emerald-500/[0.10] border-emerald-500/35'
+                        : 'bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.09] border-orange-200/85 dark:border-amber-400/25'
                     } border shadow-[0_2px_10px_-4px_rgba(234,88,12,0.08)] flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3.5 transition-colors`}>
+                      <div className={`absolute inset-y-0 left-0 w-1.5 ${
+                        vocabTypeFilter === 'root'
+                          ? 'bg-gradient-to-b from-emerald-500 to-teal-600'
+                          : 'bg-gradient-to-b from-[#F97316] to-[#C2410C]'
+                      }`} />
                       <div className="flex items-center gap-1.5 shrink-0">
                         <span className={`px-2.5 py-1 rounded-lg text-[10px] sm:text-xs font-mono font-black uppercase tracking-wider ${
                           vocabTypeFilter === 'root'
@@ -2906,109 +2911,131 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             </div>
                           </div>
                         )}
-                        {/* Elevated Synonyms Matrix */}
-                        <div className="p-3.5 sm:p-5 rounded-2xl bg-emerald-500/[0.04] dark:bg-emerald-950/20 border border-emerald-500/25 dark:border-emerald-500/20 space-y-2.5">
-                          <div className="flex items-center justify-between gap-2 flex-wrap pb-1.5 border-b border-emerald-500/15">
-                            <div className="flex items-center gap-2">
-                              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.6)] animate-pulse" />
-                              <span className="font-mono font-black text-xs sm:text-sm uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
-                                Synonyms (समानार्थक शब्द)
-                              </span>
-                            </div>
-                            <span className="px-2.5 py-0.5 rounded-lg text-[10px] font-mono font-black bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 border border-emerald-500/30">
-                              {currentFlashcard.synonyms.length} Exam Matches
-                            </span>
-                          </div>
-                          <div className="flex flex-wrap items-center gap-2 pt-1">
-                            {currentFlashcard.synonyms.map(syn => (
-                              <span
-                                key={syn}
-                                className="px-3 sm:px-4 py-1.5 rounded-xl bg-white dark:bg-emerald-500/15 text-slate-900 dark:text-emerald-100 font-bold text-xs sm:text-sm md:text-base border border-emerald-500/30 dark:border-emerald-500/30 hover:border-emerald-500 hover:scale-105 active:scale-95 transition-all shadow-xs inline-flex items-center"
-                              >
-                                {syn}
-                              </span>
-                            ))}
-                          </div>
-                        </div>
-
-                        {/* Elevated Antonyms Matrix */}
-                        {currentFlashcard.antonyms.length > 0 && (
-                          <div className="p-3.5 sm:p-5 rounded-2xl bg-rose-500/[0.04] dark:bg-rose-950/20 border border-rose-500/25 dark:border-rose-500/20 space-y-2.5">
-                            <div className="flex items-center justify-between gap-2 flex-wrap pb-1.5 border-b border-rose-500/15">
-                              <div className="flex items-center gap-2">
-                                <span className="w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_8px_rgba(244,63,94,0.6)]" />
-                                <span className="font-mono font-black text-xs sm:text-sm uppercase tracking-wider text-rose-800 dark:text-rose-300">
-                                  Antonyms (विलोम शब्द)
+                        {/* Balanced 2-Column Synonyms & Antonyms Matrix */}
+                        <div className={`grid grid-cols-1 gap-3 ${currentFlashcard.antonyms.length > 0 ? 'lg:grid-cols-2' : ''}`}>
+                          {/* Elevated Synonyms Card */}
+                          <div className="p-3.5 sm:p-4 rounded-2xl bg-gradient-to-br from-emerald-50/75 via-white to-white dark:bg-none dark:bg-emerald-950/20 border border-emerald-200/85 dark:border-emerald-500/25 shadow-[0_2px_10px_-4px_rgba(16,185,129,0.09)] flex flex-col gap-3">
+                            <div className="flex items-center justify-between gap-2 pb-2 border-b border-emerald-200/60 dark:border-emerald-500/15">
+                              <div className="flex items-center gap-2 min-w-0">
+                                <span className="w-6 h-6 rounded-lg bg-emerald-100 dark:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                                  <Check className="w-3.5 h-3.5 stroke-[2.75]" />
+                                </span>
+                                <span className="font-mono font-black text-[11px] sm:text-xs uppercase tracking-wider text-emerald-900 dark:text-emerald-300 truncate">
+                                  Synonyms <span className="font-sans font-bold normal-case opacity-80">(समानार्थक)</span>
                                 </span>
                               </div>
-                              <span className="px-2.5 py-0.5 rounded-lg text-[10px] font-mono font-black bg-rose-500/20 text-rose-800 dark:text-rose-300 border border-rose-500/30">
-                                {currentFlashcard.antonyms.length} Opposites
+                              <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-black bg-emerald-100/90 dark:bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-500/30 shrink-0">
+                                {currentFlashcard.synonyms.length} Matches
                               </span>
                             </div>
-                            <div className="flex flex-wrap items-center gap-2 pt-1">
-                              {currentFlashcard.antonyms.map(ant => (
+                            <div className="flex flex-wrap items-center gap-2">
+                              {currentFlashcard.synonyms.map(syn => (
                                 <span
-                                  key={ant}
-                                  className="px-3 sm:px-4 py-1.5 rounded-xl bg-white dark:bg-rose-500/15 text-slate-900 dark:text-rose-100 font-bold text-xs sm:text-sm md:text-base border border-rose-500/30 dark:border-rose-500/30 hover:border-rose-500 hover:scale-105 active:scale-95 transition-all shadow-xs inline-flex items-center"
+                                  key={syn}
+                                  className="px-3 py-1.5 rounded-xl bg-white dark:bg-emerald-500/15 text-slate-900 dark:text-emerald-100 font-bold text-xs sm:text-sm border border-emerald-200/90 dark:border-emerald-500/30 hover:border-emerald-400 hover:-translate-y-0.5 transition-all shadow-[0_1px_3px_rgba(16,185,129,0.08)] inline-flex items-center"
                                 >
-                                  {ant}
+                                  {syn}
                                 </span>
                               ))}
                             </div>
                           </div>
-                        )}
+
+                          {/* Elevated Antonyms Card */}
+                          {currentFlashcard.antonyms.length > 0 && (
+                            <div className="p-3.5 sm:p-4 rounded-2xl bg-gradient-to-br from-rose-50/75 via-white to-white dark:bg-none dark:bg-rose-950/20 border border-rose-200/85 dark:border-rose-500/25 shadow-[0_2px_10px_-4px_rgba(244,63,94,0.09)] flex flex-col gap-3">
+                              <div className="flex items-center justify-between gap-2 pb-2 border-b border-rose-200/60 dark:border-rose-500/15">
+                                <div className="flex items-center gap-2 min-w-0">
+                                  <span className="w-6 h-6 rounded-lg bg-rose-100 dark:bg-rose-500/25 text-rose-700 dark:text-rose-300 flex items-center justify-center shrink-0">
+                                    <XCircle className="w-3.5 h-3.5" />
+                                  </span>
+                                  <span className="font-mono font-black text-[11px] sm:text-xs uppercase tracking-wider text-rose-900 dark:text-rose-300 truncate">
+                                    Antonyms <span className="font-sans font-bold normal-case opacity-80">(विलोम)</span>
+                                  </span>
+                                </div>
+                                <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-black bg-rose-100/90 dark:bg-rose-500/20 text-rose-800 dark:text-rose-300 border border-rose-200/80 dark:border-rose-500/30 shrink-0">
+                                  {currentFlashcard.antonyms.length} Opposites
+                                </span>
+                              </div>
+                              <div className="flex flex-wrap items-center gap-2">
+                                {currentFlashcard.antonyms.map(ant => (
+                                  <span
+                                    key={ant}
+                                    className="px-3 py-1.5 rounded-xl bg-white dark:bg-rose-500/15 text-slate-900 dark:text-rose-100 font-bold text-xs sm:text-sm border border-rose-200/90 dark:border-rose-500/30 hover:border-rose-400 hover:-translate-y-0.5 transition-all shadow-[0_1px_3px_rgba(244,63,94,0.08)] inline-flex items-center"
+                                  >
+                                    {ant}
+                                  </span>
+                                ))}
+                              </div>
+                            </div>
+                          )}
+                        </div>
 
                         {/* Collocation & Word Family */}
                         {currentFlashcard.type !== 'root' && (currentFlashcard.collocation || currentFlashcard.derivatives) && (
-                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm">
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm">
                             {currentFlashcard.collocation && (
-                              <div className="p-3 rounded-xl bg-blue-500/10 dark:bg-blue-500/15 border border-blue-500/25 text-blue-900 dark:text-blue-300">
-                                📌 <strong>Collocation / Prep:</strong> {currentFlashcard.collocation}
+                              <div className="px-3.5 py-2.5 rounded-xl bg-sky-50/75 dark:bg-blue-500/12 border border-sky-200/80 dark:border-blue-500/25 text-sky-950 dark:text-blue-200 flex items-start gap-2">
+                                <BookMarked className="w-4 h-4 text-sky-600 dark:text-blue-300 shrink-0 mt-0.5" />
+                                <span><strong className="font-bold">Collocation / Prep:</strong> {currentFlashcard.collocation}</span>
                               </div>
                             )}
                             {currentFlashcard.derivatives && (
-                              <div className="p-3 rounded-xl bg-emerald-500/10 dark:bg-emerald-500/15 border border-emerald-500/25 text-emerald-900 dark:text-emerald-300">
-                                🌳 <strong>Word Family:</strong> {currentFlashcard.derivatives}
+                              <div className="px-3.5 py-2.5 rounded-xl bg-emerald-50/75 dark:bg-emerald-500/12 border border-emerald-200/80 dark:border-emerald-500/25 text-emerald-950 dark:text-emerald-200 flex items-start gap-2">
+                                <TreePine className="w-4 h-4 text-emerald-600 dark:text-emerald-300 shrink-0 mt-0.5" />
+                                <span><strong className="font-bold">Word Family:</strong> {currentFlashcard.derivatives}</span>
                               </div>
                             )}
                           </div>
                         )}
                         {currentFlashcard.type === 'root' && currentFlashcard.collocation && (
-                          <div className="p-3 rounded-xl bg-blue-500/10 dark:bg-blue-500/15 border border-blue-500/25 text-blue-900 dark:text-blue-300 text-xs sm:text-sm">
-                            📌 <strong>Root Collocations:</strong> {currentFlashcard.collocation}
+                          <div className="px-3.5 py-2.5 rounded-xl bg-sky-50/75 dark:bg-blue-500/12 border border-sky-200/80 dark:border-blue-500/25 text-sky-950 dark:text-blue-200 text-xs sm:text-sm flex items-start gap-2">
+                            <BookMarked className="w-4 h-4 text-sky-600 dark:text-blue-300 shrink-0 mt-0.5" />
+                            <span><strong className="font-bold">Root Collocations:</strong> {currentFlashcard.collocation}</span>
                           </div>
                         )}
 
-                        /* Editorial Usage Example Card */
-                        <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.06] border-l-4 border-l-[#EA580C] border border-orange-200/80 dark:border-amber-500/20 shadow-2xs space-y-2">
-                          <div className="flex items-center justify-between">
-                            <span className="text-[11px] font-mono font-black uppercase tracking-wider text-[#C2410C] dark:text-amber-400 flex items-center gap-1.5">
-                              <Quote className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
-                              Exam Usage Example
-                            </span>
-                            <span className="text-[10px] font-mono text-stone-500 dark:text-slate-400">Contextual Sentence</span>
-                          </div>
-                          <p className="text-base sm:text-xl font-medium text-slate-900 dark:text-slate-100 italic leading-relaxed">
-                            "{currentFlashcard.example}"
-                          </p>
-                        </div>
-
-                        {/* Glowing Memory Trick / Mnemonic Vault */}
-                        {currentFlashcard.mnemonic && (
-                          <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-purple-50/90 to-white dark:bg-none dark:bg-purple-950/30 border border-purple-200/80 dark:border-purple-500/25 shadow-2xs flex items-start gap-3 sm:gap-4">
-                            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-purple-100 dark:bg-purple-500/20 text-purple-700 dark:text-purple-300 flex items-center justify-center text-lg sm:text-xl shrink-0 shadow-2xs">
-                              {currentFlashcard.type === 'idiom' ? '🏛️' : currentFlashcard.type === 'ows' ? '🎯' : '💡'}
-                            </div>
-                            <div className="space-y-1 flex-1 min-w-0">
-                              <span className="text-[11px] font-mono font-black uppercase tracking-wider text-purple-700 dark:text-purple-300 block">
-                                {currentFlashcard.type === 'idiom' ? 'Origin & Memory Trick' : currentFlashcard.type === 'ows' ? 'OWS Memory Trick' : currentFlashcard.type === 'root' ? 'Root Origin & Trick' : 'Memory Trick (Mnemonic Vault)'}
+                        {/* Balanced 2-Column Exam Example & Memory Trick */}
+                        <div className={`grid grid-cols-1 gap-3 ${currentFlashcard.mnemonic ? 'lg:grid-cols-2' : ''}`}>
+                          {/* Editorial Usage Example Card */}
+                          <div className="relative overflow-hidden p-4 pl-5 rounded-2xl bg-gradient-to-br from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.06] border border-orange-200/85 dark:border-amber-500/25 shadow-[0_2px_10px_-4px_rgba(234,88,12,0.08)] flex flex-col gap-2.5 h-full">
+                            <div className="absolute inset-y-0 left-0 w-1.5 bg-gradient-to-b from-[#F97316] to-[#C2410C]" />
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="text-[11px] font-mono font-black uppercase tracking-wider text-[#C2410C] dark:text-amber-400 flex items-center gap-2">
+                                <span className="w-6 h-6 rounded-lg bg-gradient-to-br from-[#F97316] to-[#C2410C] text-white flex items-center justify-center shrink-0 shadow-xs shadow-orange-500/20">
+                                  <Quote className="w-3.5 h-3.5" />
+                                </span>
+                                Exam Usage Example
                               </span>
-                              <p className="text-sm sm:text-base md:text-lg font-medium text-purple-950 dark:text-purple-100 leading-relaxed">
+                              <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold text-[#C2410C]/80 dark:text-amber-300/80 bg-orange-100/70 dark:bg-amber-500/15 shrink-0">
+                                Context
+                              </span>
+                            </div>
+                            <p className="text-sm sm:text-base lg:text-[17px] font-medium text-slate-900 dark:text-slate-100 italic leading-relaxed">
+                              &ldquo;{currentFlashcard.example}&rdquo;
+                            </p>
+                          </div>
+
+                          {/* Glowing Memory Trick / Mnemonic Vault */}
+                          {currentFlashcard.mnemonic && (
+                            <div className="relative overflow-hidden p-4 pl-5 rounded-2xl bg-gradient-to-br from-purple-50/90 via-[#FCF9FF] to-white dark:bg-none dark:bg-purple-950/30 border border-purple-200/85 dark:border-purple-500/25 shadow-[0_2px_10px_-4px_rgba(168,85,247,0.09)] flex flex-col gap-2.5 h-full">
+                              <div className="absolute inset-y-0 left-0 w-1.5 bg-gradient-to-b from-purple-500 to-violet-600" />
+                              <div className="flex items-center justify-between gap-2">
+                                <span className="text-[11px] font-mono font-black uppercase tracking-wider text-purple-800 dark:text-purple-300 flex items-center gap-2">
+                                  <span className="w-6 h-6 rounded-lg bg-gradient-to-br from-purple-500 to-violet-600 text-white flex items-center justify-center shrink-0 shadow-xs shadow-purple-500/20">
+                                    <Lightbulb className="w-3.5 h-3.5" />
+                                  </span>
+                                  {currentFlashcard.type === 'idiom' ? 'Origin & Trick' : currentFlashcard.type === 'ows' ? 'OWS Memory Trick' : currentFlashcard.type === 'root' ? 'Root Origin & Trick' : 'Memory Trick'}
+                                </span>
+                                <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold text-purple-700/85 dark:text-purple-300/85 bg-purple-100/80 dark:bg-purple-500/20 shrink-0">
+                                  Mnemonic
+                                </span>
+                              </div>
+                              <p className="text-sm sm:text-base lg:text-[17px] font-medium text-purple-950 dark:text-purple-100 leading-relaxed">
                                 {currentFlashcard.mnemonic}
                               </p>
                             </div>
-                          </div>
-                        )}
+                          )}
+                        </div>
                       </div>
                     ) : (
                       /* 🌟 UN-FLIPPED ACTIVE RECALL PROMPT & WORD FAMILY TEASER */
