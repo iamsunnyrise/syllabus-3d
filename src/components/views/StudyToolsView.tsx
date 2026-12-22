@@ -2921,7 +2921,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                                   <Check className="w-3.5 h-3.5 stroke-[2.75]" />
                                 </span>
                                 <span className="font-mono font-black text-[11px] sm:text-xs uppercase tracking-wider text-emerald-900 dark:text-emerald-300 truncate">
-                                  Synonyms <span className="font-sans font-bold normal-case opacity-80">(समानार्थक)</span>
+                                  Synonyms
                                 </span>
                               </div>
                               <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-black bg-emerald-100/90 dark:bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-500/30 shrink-0">
@@ -2949,7 +2949,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                                     <XCircle className="w-3.5 h-3.5" />
                                   </span>
                                   <span className="font-mono font-black text-[11px] sm:text-xs uppercase tracking-wider text-rose-900 dark:text-rose-300 truncate">
-                                    Antonyms <span className="font-sans font-bold normal-case opacity-80">(विलोम)</span>
+                                    Antonyms
                                   </span>
                                 </div>
                                 <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-black bg-rose-100/90 dark:bg-rose-500/20 text-rose-800 dark:text-rose-300 border border-rose-200/80 dark:border-rose-500/30 shrink-0">
