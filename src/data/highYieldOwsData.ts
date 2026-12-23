@@ -430,6 +430,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Abscond with the company funds",
     "derivatives": "Absconder (noun)",
+    "imageUrl": "/vocab-images/abscond.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -467,6 +468,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Utterly / completely absurd",
     "derivatives": "Absurdity (noun), Absurdly (adverb)",
+    "imageUrl": "/vocab-images/absurd.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -503,6 +505,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
       "OWS"
     ],
     "collocation": "Receive the highest accolade",
+    "imageUrl": "/vocab-images/accolade.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -539,6 +542,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
       "OWS"
     ],
     "collocation": "Convicted with an accomplice",
+    "imageUrl": "/vocab-images/accomplice.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -576,6 +580,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Reach a peace accord",
     "derivatives": "According (preposition)",
+    "imageUrl": "/vocab-images/accord.jpg",
     "level": "level-1",
     "set": "set-01"
   },
