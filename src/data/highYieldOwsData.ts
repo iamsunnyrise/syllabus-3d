@@ -620,6 +620,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Acerbic tongue / commentary",
     "derivatives": "Acerbity (noun)",
+    "imageUrl": "/vocab-images/acerbic.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -655,6 +656,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Verdict of acquittal",
     "derivatives": "Acquit (verb)",
+    "imageUrl": "/vocab-images/acquittal.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -689,6 +691,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Trapeze acrobat",
     "derivatives": "Acrobatic (adjective), Acrobatics (noun)",
+    "imageUrl": "/vocab-images/acrobat.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -725,6 +728,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
       "OWS"
     ],
     "collocation": "Sharp business / political acumen",
+    "imageUrl": "/vocab-images/acumen.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -762,6 +766,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Adhere to guidelines / ethics",
     "derivatives": "Adherence (noun), Adherent (noun)",
+    "imageUrl": "/vocab-images/adhere.jpg",
     "level": "level-1",
     "set": "set-01"
   },
