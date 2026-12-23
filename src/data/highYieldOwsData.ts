@@ -1373,6 +1373,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
       "OWS"
     ],
     "collocation": "Amenable to compromise / reason",
+    "imageUrl": "/vocab-images/amenable.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1408,6 +1409,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Suffer from acute amnesia",
     "derivatives": "Amnesiac (noun/adjective)",
+    "imageUrl": "/vocab-images/amnesia.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1444,6 +1446,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
       "OWS"
     ],
     "collocation": "Declare a tax amnesty",
+    "imageUrl": "/vocab-images/amnesty.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1475,6 +1478,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Bilateral amputee",
     "derivatives": "Amputate (verb), Amputation (noun)",
+    "imageUrl": "/vocab-images/amputee.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1511,6 +1515,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Anile superstition / fears",
     "derivatives": "Anility (noun)",
+    "imageUrl": "/vocab-images/anile.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1545,6 +1550,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Battling severe anorexia",
     "derivatives": "Anorexic (adjective/noun)",
+    "imageUrl": "/vocab-images/anorexia.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1582,6 +1588,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Chief antagonist in the plot",
     "derivatives": "Antagonism (noun), Antagonize (verb)",
+    "imageUrl": "/vocab-images/antagonist.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1618,6 +1625,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
       "OWS"
     ],
     "collocation": "Administer an effective antidote",
+    "imageUrl": "/vocab-images/antidote.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1652,6 +1660,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "An antiquarian bookshop",
     "derivatives": "Antique (noun), Antiquity (noun)",
+    "imageUrl": "/vocab-images/antiquarian.jpg",
     "level": "level-1",
     "set": "set-01"
   },
