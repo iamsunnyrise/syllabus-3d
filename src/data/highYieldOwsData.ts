@@ -1156,6 +1156,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
       "OWS"
     ],
     "collocation": "Consult a farmers' almanac",
+    "imageUrl": "/vocab-images/almanac.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1191,6 +1192,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Devoted altruist",
     "derivatives": "Altruism (noun), Altruistic (adjective)",
+    "imageUrl": "/vocab-images/altruist.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1227,6 +1229,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Amateur photographer / athlete",
     "derivatives": "Amateurish (adjective)",
+    "imageUrl": "/vocab-images/amateur.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1262,6 +1265,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Distinguished alumnus",
     "derivatives": "Alumna (female), Alumni (plural)",
+    "imageUrl": "/vocab-images/alumnus.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1296,6 +1300,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Ambidextrous writer / bowler",
     "derivatives": "Ambidexterity (noun)",
+    "imageUrl": "/vocab-images/ambidextrous.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1331,6 +1336,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Pleasant / relaxing ambience",
     "derivatives": "Ambient (adjective)",
+    "imageUrl": "/vocab-images/ambience.jpg",
     "level": "level-1",
     "set": "set-01"
   },
