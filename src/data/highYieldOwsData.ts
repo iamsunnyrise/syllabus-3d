@@ -430,7 +430,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Abscond with the company funds",
     "derivatives": "Absconder (noun)",
-    "imageUrl": "/vocab-images/abscond.jpg",
+    "imageUrl": "/vocab-images/abscond.jpg?v=2",
     "level": "level-1",
     "set": "set-01"
   },
