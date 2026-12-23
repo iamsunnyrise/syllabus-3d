@@ -74,27 +74,30 @@
   }
 
   .warm-cream {
-    /* 👑 Royal Parchment Gold Theme (#FAEED9, #E1A837, #8D7A02, #38370D) */
-    --color-background: #FAEED9;
-    --color-primary: #38370D;
-    --color-primary-accent: #E1A837;
-    --color-accent-light: #FBF4E6;
-    --color-secondary-accent: #655602;
-    --color-tertiary-accent: #E1A837;
-    --color-surface: #FFFDF8;
-    --color-surface-soft: #F6EBD4;
-    --color-border: #E2D1B3;
-    --color-text-primary: #38370D;
-    --color-text-secondary: #58531A;
-    --color-text-muted: #655602;
-    --color-success: #15803D;
+    /* 📜 Luxury Archival Warm Parchment Theme (#F3ECE0, #FFFDF9, #C2591A, #211810) */
+    --color-background: #F3ECE0;
+    --color-primary: #211810;
+    --color-primary-accent: #C2591A;
+    --color-accent-light: #FBF0E2;
+    --color-secondary-accent: #9A3412;
+    --color-tertiary-accent: #B45309;
+    --color-surface: #FFFDF9;
+    --color-surface-soft: #F7F1E5;
+    --color-border: #DFD2BC;
+    --color-text-primary: #211810;
+    --color-text-secondary: #47392B;
+    --color-text-muted: #6C5944;
+    --color-success: #1E6F43;
     --color-warning: #B45309;
     --color-error: #B91C1C;
+    --wc-scrollbar-thumb: #967752;
+    --wc-scrollbar-thumb-hover: #765B3B;
+    --wc-scrollbar-track: rgba(62, 49, 36, 0.08);
   }
 
   ::selection {
-    background-color: rgba(225, 168, 55, 0.4) !important;
-    color: #38370D !important;
+    background-color: rgba(194, 89, 26, 0.24) !important;
+    color: #211810 !important;
   }
 
   .dark ::selection {
@@ -104,8 +107,8 @@
 
   .warm-cream ::selection,
   html.warm-cream ::selection {
-    background-color: rgba(225, 168, 55, 0.4) !important;
-    color: #38370D !important;
+    background-color: rgba(194, 89, 26, 0.24) !important;
+    color: #211810 !important;
   }
 
   /* 🎯 Global Clean Zero Rule: Eliminate slashed zero (line) and dotted zero (point) across the whole website */
@@ -146,18 +149,15 @@
     letter-spacing: -0.025em;
   }
 
-  /* 👑 Warm Parchment Gold Theme (#FAEED9, #E1A837, #8D7A02, #38370D) */
+  /* 📜 Refined Warm Parchment Linen Theme (#F3ECE0, #FFFDF9, #C2591A, #211810) */
   html.warm-cream body,
   html.warm-cream #root,
   html.warm-cream .min-h-screen,
   html.warm-cream main:not(.pomodoro-focus-main):not(.focus-chamber-main) {
-    background-color: #FAEED9 !important;
-    background-image: 
-      radial-gradient(ellipse at 50% -10%, rgba(225, 168, 55, 0.18) 0%, transparent 60%),
-      radial-gradient(ellipse at 95% 40%, rgba(141, 122, 2, 0.12) 0%, transparent 50%),
-      radial-gradient(ellipse at 5% 80%, rgba(225, 168, 55, 0.14) 0%, transparent 50%) !important;
+    background-color: #F3ECE0 !important;
+    background-image: linear-gradient(180deg, #F7F2E8 0%, #F3ECE0 52%, #ECE2D1 100%) !important;
     background-attachment: fixed !important;
-    color: #38370D !important;
+    color: #211810 !important;
   }
 
   /* ☀️ Executive Studio Light Theme (#F6F7F9 alabaster canvas, #FFFFFF crisp cards, #0F172A obsidian ink, #EA580C brand accent) */
@@ -182,23 +182,20 @@
     color: #FAEED9 !important;
   }
 
-  /* 👑 Warm Parchment Gold Theme (#FAEED9, #E1A837, #8D7A02, #38370D) */
+  /* 📜 Refined Warm Parchment Linen Theme (#F3ECE0, #FFFDF9, #C2591A, #211810) */
   html.warm-cream {
     color-scheme: light;
-    background-color: #FAEED9 !important;
+    background-color: #F3ECE0 !important;
   }
 
   html.warm-cream body,
   html.warm-cream #root,
   html.warm-cream .min-h-screen,
   html.warm-cream main:not(.pomodoro-focus-main):not(.focus-chamber-main) {
-    background-color: #FAEED9 !important;
-    background-image: 
-      radial-gradient(ellipse at 50% -10%, rgba(225, 168, 55, 0.18) 0%, transparent 60%),
-      radial-gradient(ellipse at 95% 40%, rgba(141, 122, 2, 0.10) 0%, transparent 50%),
-      radial-gradient(ellipse at 5% 80%, rgba(225, 168, 55, 0.14) 0%, transparent 50%) !important;
+    background-color: #F3ECE0 !important;
+    background-image: linear-gradient(180deg, #F7F2E8 0%, #F3ECE0 52%, #ECE2D1 100%) !important;
     background-attachment: fixed !important;
-    color: #38370D !important;
+    color: #211810 !important;
   }
 
   /* 🖼️ Keep layout wrappers transparent when a custom website wallpaper is active */
@@ -229,20 +226,20 @@
   html.warm-cream [class*="bg-[#F8FAFC]"],
   html.warm-cream .bg-\[\#090A12\],
   html.warm-cream [class*="bg-[#090A12]"] {
-    background-color: #FAEED9 !important;
+    background-color: #F3ECE0 !important;
   }
 
   html.warm-cream .bg-\[\#0F172A\]:not(header):not(aside),
   html.warm-cream .bg-\[\#0A0D14\],
   html.warm-cream .bg-\[\#0A0B12\] {
-    background-color: #FAF0DC !important;
+    background-color: #F7F1E5 !important;
   }
 
   /* ═══════════════════════════════════════════════════════════════
-     SURFACE CARDS IN WARM PARCHMENT THEME (4-Tier Luxury Depth)
+     SURFACE CARDS IN WARM PARCHMENT THEME (4-Tier Archival Depth)
      ═══════════════════════════════════════════════════════════════ */
 
-  /* Tier 1: Pure Ivory Parchment Card Surfaces (Cards, Panels, Modals, Topic Rows) */
+  /* Tier 1: Warm Cotton Ivory Card Surfaces (Cards, Panels, Modals, Topic Rows) */
   html.warm-cream .bg-white:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream [class*="bg-white/"]:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner):not(.bg-white\/20):not(.bg-white\/30):not(.bg-white\/40):not(.bg-white\/10):not(.bg-white\/15),
   html.warm-cream .bg-\[\#121424\]:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
@@ -251,12 +248,12 @@
   html.warm-cream .bg-\[\#131522\]:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream .bg-\[\#0E101B\]:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream .bg-\[\#11131F\]:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner) {
-    background-color: #FFFDF8 !important;
-    border-color: #E2D1B3 !important;
-    color: #38370D !important;
+    background-color: #FFFDF9 !important;
+    border-color: #DFD2BC !important;
+    color: #211810 !important;
   }
 
-  /* Tier 2: Sand-Parchment Elevated Plates, Secondary Sections & Metric Pills */
+  /* Tier 2: Soft Vellum Elevated Plates, Secondary Sections & Metric Pills */
   html.warm-cream .bg-slate-50:not(aside):not(aside *),
   html.warm-cream [class*="bg-slate-50"]:not(aside):not(aside *),
   html.warm-cream .bg-\[\#1B243B\]:not(aside):not(aside *),
@@ -264,28 +261,28 @@
   html.warm-cream .bg-\[\#161828\]:not(aside):not(aside *),
   html.warm-cream .bg-\[\#191C2C\]:not(aside):not(aside *),
   html.warm-cream .bg-\[\#1A1C2C\]:not(aside):not(aside *) {
-    background-color: #F7EBD3 !important;
-    border-color: #E2D1B3 !important;
-    color: #38370D !important;
+    background-color: #F7F1E5 !important;
+    border-color: #DFD2BC !important;
+    color: #211810 !important;
   }
 
-  /* Tier 3: Soft Muted Parchment Wells, Unselected Items & Table Headers */
+  /* Tier 3: Muted Parchment Wells, Unselected Items & Table Headers */
   html.warm-cream .bg-slate-100:not(aside):not(aside *),
   html.warm-cream [class*="bg-slate-100"]:not(aside):not(aside *),
   html.warm-cream .bg-\[\#1A1B29\]:not(aside):not(aside *),
   html.warm-cream .bg-\[\#202234\]:not(aside):not(aside *),
   html.warm-cream .bg-\[\#25283D\]:not(aside):not(aside *) {
-    background-color: #EFE0C2 !important;
-    border-color: #E2D1B3 !important;
-    color: #38370D !important;
+    background-color: #EFE6D5 !important;
+    border-color: #DFD2BC !important;
+    color: #3E3124 !important;
   }
 
   /* Tier 4: Inset Tracks, Deep Wells, Progress Meters & Segment Controls */
   html.warm-cream .bg-slate-200:not(aside):not(aside *),
   html.warm-cream [class*="bg-slate-200"]:not(aside):not(aside *),
   html.warm-cream .bg-\[\#0D1424\]:not(aside):not(aside *) {
-    background-color: #E5D5BA !important;
-    border-color: #D8C6A5 !important;
+    background-color: #E3D6BF !important;
+    border-color: #D2C0A3 !important;
   }
 
   /* ═══════════════════════════════════════════════════════════════
@@ -296,35 +293,35 @@
   html.warm-cream [class*="border-white/"]:not(aside):not(aside *),
   html.warm-cream [class*="border-indigo-100"]:not(aside):not(aside *),
   html.warm-cream [class*="border-blue-100"]:not(aside):not(aside *) {
-    border-color: #E2D1B3 !important;
+    border-color: #DFD2BC !important;
   }
 
   html.warm-cream [class*="border-slate-300"]:not(aside):not(aside *),
   html.warm-cream [class*="border-slate-400"]:not(aside):not(aside *),
   html.warm-cream [class*="border-blue-200"]:not(aside):not(aside *) {
-    border-color: #D4BE98 !important;
+    border-color: #CEBD9F !important;
   }
 
-  /* Subtle Warm Golden Ambient Shadows (Exclude SVGs & drop-shadow-* utilities to prevent rectangular box artifacts) */
+  /* Subtle Warm Sepia Paper Shadows (Exclude SVGs & drop-shadow-* utilities to prevent rectangular box artifacts) */
   html.warm-cream [class*="shadow-subtle-depth"]:not(svg):not([class*="drop-shadow"]),
   html.warm-cream [class*="shadow-xs"]:not(svg):not([class*="drop-shadow"]),
   html.warm-cream [class*="shadow-2xs"]:not(svg):not([class*="drop-shadow"]),
   html.warm-cream [class*="shadow-sm"]:not(svg):not([class*="drop-shadow"]) {
-    box-shadow: 0 1px 4px rgba(56, 55, 13, 0.05), 0 1px 2px rgba(56, 55, 13, 0.04) !important;
+    box-shadow: 0 1px 2px rgba(42, 28, 12, 0.04), 0 3px 10px -4px rgba(42, 28, 12, 0.06) !important;
   }
 
   html.warm-cream [class*="shadow-md"]:not(svg):not([class*="drop-shadow"]),
   html.warm-cream [class*="shadow-lg"]:not(svg):not([class*="drop-shadow"]) {
-    box-shadow: 0 4px 18px -2px rgba(56, 55, 13, 0.07), 0 2px 6px -1px rgba(56, 55, 13, 0.04) !important;
+    box-shadow: 0 4px 16px -4px rgba(42, 28, 12, 0.08), 0 2px 6px -2px rgba(42, 28, 12, 0.05) !important;
   }
 
   html.warm-cream [class*="shadow-xl"]:not(svg):not([class*="drop-shadow"]),
   html.warm-cream [class*="shadow-2xl"]:not(svg):not([class*="drop-shadow"]) {
-    box-shadow: 0 12px 36px -4px rgba(56, 55, 13, 0.12), 0 4px 12px -2px rgba(56, 55, 13, 0.06) !important;
+    box-shadow: 0 14px 36px -8px rgba(42, 28, 12, 0.13), 0 4px 12px -4px rgba(42, 28, 12, 0.06) !important;
   }
 
   /* ═══════════════════════════════════════════════════════════════
-     TEXT & TYPOGRAPHY READABILITY (WCAG AAA Contrast System)
+     TEXT & TYPOGRAPHY READABILITY (Walnut Espresso WCAG AAA System)
      ═══════════════════════════════════════════════════════════════ */
   html.warm-cream .text-slate-900:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream .text-slate-800:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
@@ -337,7 +334,7 @@
   html.warm-cream h4:not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner):not(.text-white):not([class*="text-white"]):not([class*="text-amber"]):not([style*="color: rgb(255"]):not([style*="color: #FFF"]):not([style*="color:#FFF"]),
   html.warm-cream h5:not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner):not(.text-white):not([class*="text-white"]):not([class*="text-amber"]):not([style*="color: rgb(255"]):not([style*="color: #FFF"]):not([style*="color:#FFF"]),
   html.warm-cream h6:not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner):not(.text-white):not([class*="text-white"]):not([class*="text-amber"]):not([style*="color: rgb(255"]):not([style*="color: #FFF"]):not([style*="color:#FFF"]) {
-    color: #1C1B05 !important;
+    color: #1E160F !important;
   }
 
   html.warm-cream .text-slate-700:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
@@ -350,7 +347,7 @@
   html.warm-cream .dark\:text-slate-300:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream .dark\:text-gray-200:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream .dark\:text-gray-300:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner) {
-    color: #38370D !important;
+    color: #3E3124 !important;
   }
 
   html.warm-cream .text-slate-500:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
@@ -365,7 +362,7 @@
   html.warm-cream .dark\:text-gray-500:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream .dark\:text-\[\#94A3B8\]:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream .dark\:text-\[\#CBD5E1\]:not(aside):not(aside *):not(.study-hub-hero-banner *):not(.mock-hero-banner *):not(.mock-hero-banner) {
-    color: #5C5716 !important;
+    color: #6A5844 !important;
   }
 
   /* ═══════════════════════════════════════════════════════════════
@@ -500,19 +497,19 @@
 
   /* Countdown & Stat Labels Contrast Guarantee */
   html.warm-cream [class*="tracking-widest"] {
-    color: #38370D !important;
+    color: #47392B !important;
     font-weight: 800 !important;
   }
 
   /* ═══════════════════════════════════════════════════════════════
      HEADER & NAVIGATION IN WARM PARCHMENT THEME
-     Clean ivory header bar, sharp buttons, high-contrast quick nav
+     Frosted warm ivory header bar, sandstone hairlines, cognac accents
      ═══════════════════════════════════════════════════════════════ */
   html.warm-cream header {
-    background-color: rgba(255, 253, 248, 0.96) !important;
-    border-bottom: 1px solid #E2D1B3 !important;
-    box-shadow: 0 1px 4px rgba(56, 55, 13, 0.05) !important;
-    color: #1C1B05 !important;
+    background-color: rgba(252, 249, 243, 0.94) !important;
+    border-bottom: 1px solid #DFD2BC !important;
+    box-shadow: 0 1px 4px rgba(42, 28, 12, 0.04) !important;
+    color: #211810 !important;
   }
 
   html.warm-cream header:not(.pdf-reader-isolated *):not(.pdf-reader-isolated) .text-slate-900,
@@ -521,7 +518,7 @@
   html.warm-cream header:not(.pdf-reader-isolated *):not(.pdf-reader-isolated) h2,
   html.warm-cream header:not(.pdf-reader-isolated *):not(.pdf-reader-isolated) h3,
   html.warm-cream header:not(.pdf-reader-isolated *):not(.pdf-reader-isolated) span.font-bold {
-    color: #1C1B05 !important;
+    color: #211810 !important;
   }
 
   /* ═══════════════════════════════════════════════════════════════
@@ -620,41 +617,41 @@
 
   html.warm-cream header:not(.pdf-reader-isolated *) .text-slate-400,
   html.warm-cream header:not(.pdf-reader-isolated *) .text-slate-500 {
-    color: #524E12 !important;
+    color: #6A5844 !important;
   }
 
   /* Header icon & utility buttons (menu, exam selector, search, streak, shortcuts) */
   html.warm-cream header button.bg-white,
   html.warm-cream header .h-9 {
-    background-color: #FFFFFF !important;
-    border: 1px solid #E2D1B3 !important;
-    color: #1C1B05 !important;
+    background-color: #FFFDF9 !important;
+    border: 1px solid #DFD2BC !important;
+    color: #2B2016 !important;
   }
 
   html.warm-cream header button.bg-white:hover,
   html.warm-cream header .h-9:hover {
-    background-color: #FAF4E6 !important;
-    border-color: #E1A837 !important;
-    color: #1C1B05 !important;
+    background-color: #FBF0E2 !important;
+    border-color: #D4A77A !important;
+    color: #211810 !important;
   }
 
   /* Install App trigger button in header */
   html.warm-cream header button:has(svg.lucide-download) {
-    background: linear-gradient(135deg, #E1A837 0%, #CCA32F 100%) !important;
-    border: 1px solid #C9962A !important;
-    color: #1C1B05 !important;
-    box-shadow: 0 2px 8px rgba(225, 168, 55, 0.25) !important;
+    background: linear-gradient(135deg, #C2591A 0%, #9A3412 100%) !important;
+    border: 1px solid #8C3B0C !important;
+    color: #FFFDF8 !important;
+    box-shadow: 0 2px 8px rgba(154, 52, 18, 0.22) !important;
     font-weight: 800 !important;
   }
 
   html.warm-cream header button:has(svg.lucide-download) * {
-    color: #1C1B05 !important;
+    color: #FFFDF8 !important;
   }
 
   /* Quick Navigation strip (Syllabus, Planner, Study Station Hub) */
   html.warm-cream header nav[aria-label="Quick Navigation"] {
-    background-color: #FAF4E6 !important;
-    border: 1px solid #E2D1B3 !important;
+    background-color: #F7F1E5 !important;
+    border: 1px solid #DFD2BC !important;
   }
 
   html.warm-cream header nav[aria-label="Quick Navigation"] button {
@@ -816,48 +813,48 @@
      Dark Mode: Deep Pitch-Black Canvas (#000000) & Radiant Amber Gold Capsule
      ═══════════════════════════════════════════════════════════════ */
 
-  /* 1. WARM PARCHMENT GOLD SIDEBAR */
+  /* 1. WARM PARCHMENT LINEN SIDEBAR (architecturally grounded beside ivory cards) */
   html.warm-cream aside {
-    background-color: #FFFDF8 !important;
-    background: #FFFDF8 !important;
-    border-right: 1px solid #E2D1B3 !important;
-    box-shadow: 1px 0 8px rgba(56, 55, 13, 0.03) !important;
-    color: #38370D !important;
+    background-color: #FAF5EC !important;
+    background: #FAF5EC !important;
+    border-right: 1px solid #DFD2BC !important;
+    box-shadow: 1px 0 10px rgba(42, 28, 12, 0.03) !important;
+    color: #3E3124 !important;
   }
 
   html.warm-cream aside .sidebar-header-bar {
-    border-color: #E2D1B3 !important;
-    background-color: #FFFDF8 !important;
+    border-color: #DFD2BC !important;
+    background-color: #FAF5EC !important;
   }
 
   html.warm-cream aside .sidebar-inner-container,
   html.warm-cream aside .sidebar-scroll-rail,
   html.warm-cream aside .sidebar-bottom-bar {
-    background-color: #FFFDF8 !important;
-    background: #FFFDF8 !important;
-    color: #38370D !important;
+    background-color: #FAF5EC !important;
+    background: #FAF5EC !important;
+    color: #3E3124 !important;
   }
 
   html.warm-cream aside .sidebar-title {
-    color: #1C1B05 !important;
+    color: #1E160F !important;
   }
 
   html.warm-cream aside .sidebar-subtitle {
-    color: #655602 !important;
+    color: #9A3412 !important;
   }
 
   html.warm-cream aside .sidebar-section-header {
     background-color: transparent !important;
     background: transparent !important;
     border: none !important;
-    color: #655602 !important;
+    color: #7A644B !important;
     font-size: 11px !important;
     font-weight: 800 !important;
     letter-spacing: 0.08em !important;
     text-transform: uppercase !important;
   }
   html.warm-cream aside .sidebar-section-header:hover {
-    color: #1C1B05 !important;
+    color: #1E160F !important;
   }
 
   /* Warm Parchment Inactive Tabs */
@@ -865,48 +862,47 @@
   html.warm-cream aside button[data-sidebar-item="true"]:not([data-sidebar-active="true"]) {
     background-color: transparent !important;
     background: transparent !important;
-    border: none !important;
-    border-color: transparent !important;
-    color: #38370D !important;
-    border-radius: 1rem !important;
+    border: 1px solid transparent !important;
+    color: #47392B !important;
+    border-radius: 0.9rem !important;
     box-shadow: none !important;
     font-weight: 600 !important;
   }
 
   html.warm-cream aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]) svg {
-    color: #7D6C02 !important;
+    color: #7D6448 !important;
   }
 
   html.warm-cream aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover,
   html.warm-cream aside button[data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover {
-    background-color: #FAF0DC !important;
-    background: #FAF0DC !important;
-    color: #1C1B05 !important;
+    background-color: #F2E9DA !important;
+    background: #F2E9DA !important;
+    color: #1E160F !important;
   }
 
   html.warm-cream aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover svg {
-    color: #1C1B05 !important;
+    color: #9A3412 !important;
   }
 
-  /* Warm Parchment Active Capsule Pill */
+  /* Warm Parchment Active Capsule Pill (cohesive terracotta-vellum) */
   html.warm-cream aside [data-sidebar-active="true"],
   html.warm-cream aside button[data-sidebar-active="true"] {
-    background: linear-gradient(135deg, #FAF0DC 0%, #F5E5C9 100%) !important;
-    background-color: #F5E8CF !important;
-    border: 1px solid #D8C6A5 !important;
-    color: #38370D !important;
-    border-radius: 1rem !important;
-    box-shadow: 0 2px 8px rgba(225, 168, 55, 0.18) !important;
+    background: linear-gradient(135deg, #FBF0E2 0%, #F4E0C8 100%) !important;
+    background-color: #F6E5D0 !important;
+    border: 1px solid #DEB78D !important;
+    color: #8C3B0C !important;
+    border-radius: 0.9rem !important;
+    box-shadow: 0 2px 10px -2px rgba(154, 52, 18, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.7) !important;
     font-weight: 800 !important;
   }
 
   html.warm-cream aside [data-sidebar-active="true"] *,
   html.warm-cream aside button[data-sidebar-active="true"] * {
-    color: #38370D !important;
+    color: #8C3B0C !important;
   }
 
   html.warm-cream aside [data-sidebar-active="true"] svg {
-    color: #8D7A02 !important;
+    color: #B45309 !important;
   }
 
   /* Warm Parchment Logout */
@@ -1279,7 +1275,7 @@
     font-weight: 800 !important;
   }
 
-  /* Buttons & Action Badges in Warm Parchment (WCAG AAA Contrast Guarantee) */
+  /* Buttons & Action Badges in Warm Parchment (Unified Burnished Terracotta — WCAG AA/AAA) */
   html.warm-cream button.bg-blue-600:not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream button.bg-\[\#3B82F6\]:not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream button.bg-\[\#4F46E5\]:not(.mock-hero-banner *):not(.mock-hero-banner),
@@ -1292,11 +1288,11 @@
   html.warm-cream button[class*="from-blue-600"]:not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream button[class*="from-indigo-600"]:not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream .btn-primary:not(.mock-hero-banner *):not(.mock-hero-banner) {
-    background-color: #E1A837 !important;
-    background-image: linear-gradient(135deg, #E1A837 0%, #D49D26 100%) !important;
-    border-color: #C9962A !important;
-    color: #1C1B05 !important;
-    box-shadow: 0 4px 14px rgba(225, 168, 55, 0.3) !important;
+    background-color: #C2591A !important;
+    background-image: linear-gradient(135deg, #C2591A 0%, #9A3412 100%) !important;
+    border-color: #8C3B0C !important;
+    color: #FFFDF8 !important;
+    box-shadow: 0 3px 12px -2px rgba(154, 52, 18, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
     font-weight: 800 !important;
   }
 
@@ -1312,9 +1308,9 @@
   html.warm-cream button[class*="from-blue-600"]:hover:not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream button[class*="from-indigo-600"]:hover:not(.mock-hero-banner *):not(.mock-hero-banner),
   html.warm-cream .btn-primary:hover:not(.mock-hero-banner *):not(.mock-hero-banner) {
-    background-color: #CCA32F !important;
-    background-image: linear-gradient(135deg, #ECC052 0%, #C9962A 100%) !important;
-    color: #1C1B05 !important;
+    background-color: #9A3412 !important;
+    background-image: linear-gradient(135deg, #D26522 0%, #8C2F10 100%) !important;
+    color: #FFFDF8 !important;
   }
 
   html.warm-cream button.bg-blue-600:not(.mock-hero-banner *):not(.mock-hero-banner) *,
@@ -1329,7 +1325,7 @@
   html.warm-cream button[class*="from-blue-600"]:not(.mock-hero-banner *):not(.mock-hero-banner) *,
   html.warm-cream button[class*="from-indigo-600"]:not(.mock-hero-banner *):not(.mock-hero-banner) *,
   html.warm-cream .btn-primary:not(.mock-hero-banner *):not(.mock-hero-banner) * {
-    color: #1C1B05 !important;
+    color: #FFFDF8 !important;
   }
 
   /* Elevated Add Task Button in Warm Parchment */
@@ -1590,8 +1586,8 @@
   html.warm-cream input:focus,
   html.warm-cream textarea:focus,
   html.warm-cream select:focus {
-    border-color: #E1A837 !important;
-    box-shadow: 0 0 0 3px rgba(225, 168, 55, 0.25) !important;
+    border-color: #C2591A !important;
+    box-shadow: 0 0 0 3px rgba(194, 89, 26, 0.2) !important;
     outline: none !important;
   }
 
@@ -1629,14 +1625,297 @@
     background-color: #F7EBD3 !important;
   }
 
-  /* 9. Scrollbars in Warm Parchment */
-  html.warm-cream ::-webkit-scrollbar-thumb {
-    background-color: #CDB994 !important;
-    border-radius: 9999px;
+  /* 9. Warm Parchment scrollbars are defined unlayered below alongside .visible-pill-scrollbar* so they win the cascade cleanly. */
+
+  /* 10. Editorial Flashcard & Pill Navigator Polish (Warm Parchment Only — #root scope beats :not() resets) */
+  html.warm-cream #root .wc-pill-bar {
+    background-color: #FCF8F0 !important;
+    border-color: #E2D4BD !important;
+    box-shadow: 0 1px 2px rgba(42, 28, 12, 0.03), 0 6px 18px -10px rgba(42, 28, 12, 0.09) !important;
   }
 
-  html.warm-cream ::-webkit-scrollbar-track {
-    background-color: #FAEED9 !important;
+  html.warm-cream #root .wc-scroll-arrow {
+    background-color: #F4EBDC !important;
+    border-color: #DCCBB1 !important;
+    color: #3E3124 !important;
+  }
+
+  html.warm-cream #root .wc-scroll-arrow:hover {
+    background-color: #EBDCC4 !important;
+    color: #1E160F !important;
+  }
+
+  html.warm-cream #root .wc-active-pill {
+    background: linear-gradient(135deg, #C2591A 0%, #9A3412 100%) !important;
+    border-color: #8C3B0C !important;
+    color: #FFFDF8 !important;
+    box-shadow: 0 3px 10px -2px rgba(154, 52, 18, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+    --tw-ring-color: rgba(194, 89, 26, 0.28) !important;
+  }
+
+  html.warm-cream #root .wc-active-pill * {
+    color: #FFFDF8 !important;
+  }
+
+  html.warm-cream #root .wc-active-count {
+    background-color: rgba(255, 253, 248, 0.22) !important;
+    color: #FFFDF8 !important;
+  }
+
+  html.warm-cream #root .wc-inactive-pill {
+    background-color: #F5EDE0 !important;
+    border: 1px solid #E5D7C0 !important;
+    color: #3E3124 !important;
+  }
+
+  html.warm-cream #root .wc-inactive-pill:hover {
+    background-color: #ECE0CB !important;
+    border-color: #D2BC9A !important;
+    color: #1E160F !important;
+  }
+
+  html.warm-cream #root .wc-inactive-count {
+    background-color: #E6D7BE !important;
+    color: #4A3826 !important;
+  }
+
+  html.warm-cream #root .wc-card-aura {
+    background: linear-gradient(135deg, rgba(194, 89, 26, 0.14) 0%, rgba(180, 120, 62, 0.08) 50%, rgba(154, 52, 18, 0.12) 100%) !important;
+    opacity: 0.4 !important;
+  }
+
+  html.warm-cream #root .wc-flashcard {
+    background: linear-gradient(168deg, #FFFDF9 0%, #FCF7EE 100%) !important;
+    border-color: #DFD1B9 !important;
+    box-shadow: 0 2px 6px rgba(42, 28, 12, 0.04), 0 14px 36px -14px rgba(42, 28, 12, 0.12), 0 28px 60px -28px rgba(154, 52, 18, 0.12) !important;
+  }
+
+  html.warm-cream #root .wc-card-divider {
+    border-bottom-color: #E9DEC9 !important;
+  }
+
+  html.warm-cream #root .wc-card-divider-top {
+    border-top-color: #E9DEC9 !important;
+  }
+
+  html.warm-cream #root .wc-meta-chip {
+    background-color: #F6EFE2 !important;
+    border-color: #DFCEB4 !important;
+    color: #3E3124 !important;
+  }
+
+  html.warm-cream #root .wc-freq-chip {
+    background-color: #FBF0E2 !important;
+    border-color: #E7C8A6 !important;
+    color: #8C3B0C !important;
+  }
+
+  html.warm-cream #root .wc-accent-icon {
+    color: #B45309 !important;
+  }
+
+  html.warm-cream #root .wc-eyebrow {
+    color: #9A3412 !important;
+  }
+
+  html.warm-cream #root .wc-word-title {
+    color: #1E160F !important;
+  }
+
+  html.warm-cream #root .wc-meaning-text {
+    color: #241A12 !important;
+  }
+
+  html.warm-cream #root .wc-muted-text {
+    color: #6C5944 !important;
+  }
+
+  html.warm-cream #root .wc-pos-badge {
+    background-color: #EAF2E7 !important;
+    border-color: #C4D6BC !important;
+    color: #1F4E26 !important;
+  }
+
+  html.warm-cream #root .wc-pos-badge svg {
+    color: #1E6F43 !important;
+  }
+
+  html.warm-cream #root .wc-mastered-btn,
+  html.warm-cream #root .wc-mastered-btn * {
+    color: #FFFDF8 !important;
+  }
+
+  html.warm-cream #root .wc-mastered-btn {
+    background: linear-gradient(135deg, #216E43 0%, #175433 100%) !important;
+    border-color: #144A2D !important;
+    box-shadow: 0 3px 10px -2px rgba(23, 84, 51, 0.28) !important;
+    --tw-ring-color: rgba(33, 110, 67, 0.22) !important;
+  }
+
+  html.warm-cream #root .wc-unmastered-btn {
+    background-color: #FFFDF9 !important;
+    border-color: #DFD2BC !important;
+    color: #3E3124 !important;
+  }
+
+  html.warm-cream #root .wc-unmastered-btn:hover {
+    background-color: #FBF0E2 !important;
+    border-color: #D4A77A !important;
+    color: #8C3B0C !important;
+  }
+
+  html.warm-cream #root .wc-primary-btn,
+  html.warm-cream #root .wc-primary-btn * {
+    color: #FFFDF8 !important;
+  }
+
+  html.warm-cream #root .wc-primary-btn {
+    background: linear-gradient(135deg, #C2591A 0%, #9A3412 100%) !important;
+    border-color: #8C3B0C !important;
+    box-shadow: 0 4px 14px -3px rgba(154, 52, 18, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+  }
+
+  html.warm-cream #root .wc-primary-btn:hover {
+    background: linear-gradient(135deg, #D26522 0%, #8C2F10 100%) !important;
+  }
+
+  html.warm-cream #root .wc-secondary-btn {
+    background-color: #FFFDF9 !important;
+    border-color: #DCCBB1 !important;
+    color: #2B2016 !important;
+  }
+
+  html.warm-cream #root .wc-secondary-btn:hover {
+    background-color: #FBF0E2 !important;
+    border-color: #D4A77A !important;
+    color: #8C3B0C !important;
+  }
+
+  html.warm-cream #root .wc-phonetic-chip {
+    background-color: #F5EEE2 !important;
+    border-color: #E0D2BC !important;
+    color: #4A3929 !important;
+  }
+
+  html.warm-cream #root .wc-hindi-ribbon {
+    background: linear-gradient(90deg, #FBF0E2 0%, #FDF8F0 65%, #FFFDF9 100%) !important;
+    border-color: #E4CEB2 !important;
+    box-shadow: 0 2px 10px -6px rgba(154, 52, 18, 0.12) !important;
+  }
+
+  html.warm-cream #root .wc-accent-bar {
+    background: linear-gradient(180deg, #C2591A 0%, #9A3412 100%) !important;
+  }
+
+  html.warm-cream #root .wc-hindi-text {
+    color: #1E160F !important;
+  }
+
+  html.warm-cream #root .wc-def-panel {
+    background-color: #FDF9F1 !important;
+    border-color: #E3D4BC !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 6px 18px -12px rgba(42, 28, 12, 0.12) !important;
+  }
+
+  html.warm-cream #root .wc-gallery-mat {
+    background: linear-gradient(150deg, #FFFDF8 0%, #F4EBDB 100%) !important;
+    border-color: #D8C5A8 !important;
+    box-shadow: 0 16px 38px -16px rgba(42, 28, 12, 0.22), 0 4px 12px -4px rgba(42, 28, 12, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
+    --tw-ring-color: rgba(62, 49, 36, 0.05) !important;
+  }
+
+  html.warm-cream #root .wc-gallery-mat:hover {
+    border-color: #C99665 !important;
+    box-shadow: 0 22px 46px -14px rgba(154, 52, 18, 0.18), 0 6px 16px -6px rgba(42, 28, 12, 0.1) !important;
+  }
+
+  html.warm-cream #root .wc-gallery-img-wrap {
+    --tw-ring-color: rgba(42, 28, 12, 0.14) !important;
+  }
+
+  html.warm-cream #root .wc-zoom-btn {
+    background-color: #FFFDF9 !important;
+    border-color: #D9C8AE !important;
+    color: #2B2016 !important;
+  }
+
+  html.warm-cream #root .wc-gallery-mat:hover .wc-zoom-btn {
+    background-color: #FBF0E2 !important;
+    border-color: #D4A77A !important;
+    color: #8C3B0C !important;
+  }
+
+  html.warm-cream #root .wc-progress-track {
+    background-color: #EAE0CE !important;
+  }
+
+  html.warm-cream #root .wc-progress-fill {
+    background: linear-gradient(90deg, #C2591A 0%, #9A3412 100%) !important;
+  }
+
+  html.warm-cream #root .wc-recall-tray {
+    background-color: #F7EFE2 !important;
+    border-color: #E2D2BA !important;
+  }
+
+  html.warm-cream #root .wc-recall-tray:hover {
+    background-color: #F2E7D5 !important;
+  }
+
+  html.warm-cream #root .wc-recall-tile {
+    background-color: #FFFDF9 !important;
+    border-color: #E4D6BF !important;
+    box-shadow: 0 1px 3px rgba(42, 28, 12, 0.04) !important;
+  }
+
+  html.warm-cream #root .wc-tile-sage {
+    background-color: #E7F0E4 !important;
+    color: #1F5127 !important;
+  }
+
+  html.warm-cream #root .wc-label-sage {
+    color: #21572B !important;
+  }
+
+  html.warm-cream #root .wc-tile-garnet {
+    background-color: #F5E6E4 !important;
+    color: #88322E !important;
+  }
+
+  html.warm-cream #root .wc-label-garnet {
+    color: #8E312D !important;
+  }
+
+  html.warm-cream #root .wc-tile-plum {
+    background-color: #EFEAEF !important;
+    color: #5C4467 !important;
+  }
+
+  html.warm-cream #root .wc-label-plum {
+    color: #5F446B !important;
+  }
+
+  html.warm-cream #root .wc-tile-amber {
+    background-color: #F7EBDA !important;
+    color: #9A3412 !important;
+  }
+
+  html.warm-cream #root .wc-tip-banner {
+    background: linear-gradient(90deg, #FBF0E2 0%, #FAF3E8 60%, #FCF8F0 100%) !important;
+    border-color: #E2CEB2 !important;
+    color: #6B3110 !important;
+  }
+
+  html.warm-cream #root .wc-kbd-wrap {
+    background-color: #FFFDF9 !important;
+    border-color: #DFD0B7 !important;
+    color: #5E4B37 !important;
+  }
+
+  html.warm-cream #root .wc-kbd {
+    background-color: #F5ECE0 !important;
+    border-color: #D8C5A8 !important;
+    color: #8C3B0C !important;
   }
 
   /* App Titles & Headings → Plus Jakarta Sans Bold with editorial tracking */
@@ -3300,6 +3579,48 @@ html:not(.warm-cream) .study-hub-hero-banner .study-hub-pill-badge {
 }
 .dark .visible-pill-scrollbar-indigo::-webkit-scrollbar-thumb:hover {
   background: rgba(129, 140, 248, 1);
+}
+
+/* Warm Parchment: Unified warm bronze scrollbars across every strip & panel */
+html.warm-cream,
+html.warm-cream .visible-pill-scrollbar,
+html.warm-cream .visible-pill-scrollbar-indigo,
+html.warm-cream .visible-pill-scrollbar-emerald {
+  --scrollbar-thumb: var(--wc-scrollbar-thumb, #967752);
+  --scrollbar-track: var(--wc-scrollbar-track, rgba(62, 49, 36, 0.08));
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  html.warm-cream .visible-pill-scrollbar,
+  html.warm-cream .visible-pill-scrollbar-indigo,
+  html.warm-cream .visible-pill-scrollbar-emerald {
+    scrollbar-width: auto;
+  }
+
+  html.warm-cream ::-webkit-scrollbar-thumb,
+  html.warm-cream .visible-pill-scrollbar::-webkit-scrollbar-thumb,
+  html.warm-cream .visible-pill-scrollbar-indigo::-webkit-scrollbar-thumb,
+  html.warm-cream .visible-pill-scrollbar-emerald::-webkit-scrollbar-thumb {
+    background: var(--wc-scrollbar-thumb, #967752) !important;
+    border-radius: 9999px;
+  }
+
+  html.warm-cream ::-webkit-scrollbar-thumb:hover,
+  html.warm-cream .visible-pill-scrollbar::-webkit-scrollbar-thumb:hover,
+  html.warm-cream .visible-pill-scrollbar-indigo::-webkit-scrollbar-thumb:hover,
+  html.warm-cream .visible-pill-scrollbar-emerald::-webkit-scrollbar-thumb:hover {
+    background: var(--wc-scrollbar-thumb-hover, #765B3B) !important;
+  }
+
+  html.warm-cream ::-webkit-scrollbar-track,
+  html.warm-cream .visible-pill-scrollbar::-webkit-scrollbar-track,
+  html.warm-cream .visible-pill-scrollbar-indigo::-webkit-scrollbar-track,
+  html.warm-cream .visible-pill-scrollbar-emerald::-webkit-scrollbar-track {
+    background: var(--wc-scrollbar-track, rgba(62, 49, 36, 0.08)) !important;
+    border-radius: 9999px;
+  }
 }
 
 /* On mobile devices, hide native scrollbars to prevent unsightly scrollbar bars under pill buttons */

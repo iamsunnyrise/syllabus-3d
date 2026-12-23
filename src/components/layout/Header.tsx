@@ -218,7 +218,7 @@ export const Header: React.FC<HeaderProps> = ({
   return (
     <header className={
       isWarmCream
-        ? "sticky top-0 z-30 h-14 w-full bg-[#FFFDF8]/95 backdrop-blur-xl border-b border-[#E2D1B3] shadow-[0_1px_4px_rgba(56,55,13,0.05)] px-3 sm:px-6 flex items-center transition-colors print:hidden"
+        ? "sticky top-0 z-30 h-14 w-full bg-[#FCF9F3]/95 backdrop-blur-xl border-b border-[#DFD2BC] shadow-[0_1px_4px_rgba(42,28,12,0.04)] px-3 sm:px-6 flex items-center transition-colors print:hidden"
         : "sticky top-0 z-30 h-14 w-full bg-white/90 dark:bg-[#090A12]/95 backdrop-blur-xl border-b border-[#E5E7EB] dark:border-white/[0.08] shadow-[0_1px_2px_rgba(15,23,42,0.03)] dark:shadow-xs px-3 sm:px-6 flex items-center transition-colors print:hidden"
     }>
       <div className="flex items-center justify-between gap-1 sm:gap-3 w-full min-w-0">
@@ -234,7 +234,7 @@ export const Header: React.FC<HeaderProps> = ({
             }}
             className={`md:hidden h-9 w-9 rounded-xl transition-all cursor-pointer shrink-0 tap-bounce shadow-subtle-depth active:scale-95 flex items-center justify-center ${
               isWarmCream
-                ? 'bg-[#FFFDF8] border border-[#E2D1B3] text-[#38370D] hover:bg-[#FAF4E6]'
+                ? 'bg-[#FFFDF9] border border-[#DFD2BC] text-[#2B2016] hover:bg-[#F7EFE1]'
                 : 'bg-white dark:bg-[#131522] border border-[#E5E7EB] dark:border-white/[0.08] text-slate-700 dark:text-[#F5F5F7] hover:bg-[#F3F4F6] dark:hover:bg-white/[0.06]'
             }`}
             title="Open Navigation Menu"
@@ -255,7 +255,7 @@ export const Header: React.FC<HeaderProps> = ({
               }}
               className={`hidden md:flex items-center justify-center h-9 w-9 rounded-xl transition-all cursor-pointer shrink-0 shadow-subtle-depth active:scale-95 animate-fade-in ${
                 isWarmCream
-                  ? 'bg-[#FFFDF8] border border-[#E2D1B3] text-[#38370D] hover:text-[#8D7A02] hover:border-[#E1A837] hover:bg-[#FAF4E6]'
+                  ? 'bg-[#FFFDF9] border border-[#DFD2BC] text-[#2B2016] hover:text-[#9A3412] hover:border-[#D4A77A] hover:bg-[#FBF0E2]'
                   : 'bg-white dark:bg-[#131522] border border-[#E5E7EB] dark:border-white/[0.08] text-slate-600 dark:text-zinc-300 hover:text-slate-900 dark:hover:text-amber-400 hover:border-[#CBD5E1] dark:hover:border-amber-500/40 hover:bg-[#F3F4F6] dark:hover:bg-white/[0.06]'
               }`}
               title="Expand sidebar (Ctrl+B)"
@@ -271,19 +271,19 @@ export const Header: React.FC<HeaderProps> = ({
               onClick={() => setIsExamMenuOpen(prev => !prev)}
               className={`flex items-center gap-1.5 sm:gap-2 h-9 px-2 sm:px-3 rounded-xl transition-all cursor-pointer text-xs sm:text-sm font-bold shadow-subtle-depth active:scale-95 group min-w-0 ${
                 isWarmCream
-                  ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837] text-[#38370D]'
+                  ? 'bg-[#FFFDF9] border border-[#DFD2BC] hover:border-[#D4A77A] text-[#211810]'
                   : 'bg-white dark:bg-[#131522] border border-[#E5E7EB] dark:border-white/[0.08] hover:border-[#CBD5E1] hover:bg-[#F9FAFB] dark:hover:border-blue-400 text-[#0F172A] dark:text-white'
               }`}
               title={`Switch Exam Target: ${rawExamName} (${targetYear})`}
             >
-              <GraduationCap className={`w-3.5 sm:w-4 h-3.5 sm:h-4 shrink-0 group-hover:scale-110 transition-transform ${isWarmCream ? 'text-[#8D7A02]' : 'text-orange-600 dark:text-blue-400'}`} />
+              <GraduationCap className={`w-3.5 sm:w-4 h-3.5 sm:h-4 shrink-0 group-hover:scale-110 transition-transform ${isWarmCream ? 'text-[#B45309]' : 'text-orange-600 dark:text-blue-400'}`} />
               <div className="flex items-center gap-1 sm:gap-1.5 min-w-0">
                 <span className="truncate max-w-[120px] min-[360px]:max-w-[145px] min-[390px]:max-w-[170px] sm:max-w-[220px] font-bold tracking-tight">
                   {examDisplayName}
                 </span>
                 <span className={`px-1.5 py-0.5 rounded-lg text-xs font-mono font-black shrink-0 tabular-nums leading-none ${
                   isWarmCream
-                    ? 'bg-[#FAF0DC] text-[#7D6C02] border border-[#E1A837]/30'
+                    ? 'bg-[#FBF0E2] text-[#8C3B0C] border border-[#E5C5A0]'
                     : 'bg-[#F3F4F6] dark:bg-blue-900/30 text-[#334155] dark:text-blue-400 border border-[#E5E7EB] dark:border-blue-700/50'
                 }`}>
                   {targetYear}
@@ -291,27 +291,27 @@ export const Header: React.FC<HeaderProps> = ({
                 {activeDaysRemaining !== null && activeDaysRemaining > 0 && (
                   <span className={`hidden md:inline-flex items-center px-1.5 py-0.5 rounded-lg text-xs font-mono font-bold shrink-0 tabular-nums ${
                     isWarmCream
-                      ? 'bg-[#FAF0DC] text-[#B45309] border border-[#E1A837]/30'
+                      ? 'bg-[#F7EFE1] text-[#9A3412] border border-[#DFC7A8]'
                       : 'bg-[#FFF7ED] text-[#C2410C] dark:text-amber-400 border border-[#FED7AA] dark:border-amber-500/25'
                   }`}>
                     ⏳ {activeDaysRemaining}d
                   </span>
                 )}
               </div>
-              <ChevronDown className={`w-3 sm:w-3.5 h-3 sm:h-3.5 shrink-0 transition-transform duration-200 ${isExamMenuOpen ? 'rotate-180' : ''} ${isWarmCream ? 'text-[#8D7A02]' : 'text-slate-400'}`} />
+              <ChevronDown className={`w-3 sm:w-3.5 h-3 sm:h-3.5 shrink-0 transition-transform duration-200 ${isExamMenuOpen ? 'rotate-180' : ''} ${isWarmCream ? 'text-[#8A6D4A]' : 'text-slate-400'}`} />
             </button>
 
             {isExamMenuOpen && (
               <div className={`absolute top-full left-0 mt-2 w-80 sm:w-96 rounded-2xl shadow-2xl p-2 z-50 animate-fade-in divide-y ${
                 isWarmCream
-                  ? 'bg-[#FFFDF8] border border-[#E2D1B3] divide-[#E2D1B3]/50'
+                  ? 'bg-[#FFFDF9] border border-[#DFD2BC] divide-[#DFD2BC]/60'
                   : 'bg-white dark:bg-[#131522] border border-[#E5E7EB] dark:border-white/[0.08] divide-[#F1F5F9] dark:divide-white/[0.06]'
               }`}>
                 {/* Header */}
                 <div className="px-3 py-2 flex items-center justify-between">
                   <div className="flex items-center gap-2">
-                    <Target className={`w-4 h-4 ${isWarmCream ? 'text-[#8D7A02]' : 'text-orange-600 dark:text-blue-400'}`} />
-                    <span className={`text-xs font-bold font-sans ${isWarmCream ? 'text-[#38370D]' : 'text-slate-800 dark:text-slate-200'}`}>
+                    <Target className={`w-4 h-4 ${isWarmCream ? 'text-[#B45309]' : 'text-orange-600 dark:text-blue-400'}`} />
+                    <span className={`text-xs font-bold font-sans ${isWarmCream ? 'text-[#211810]' : 'text-slate-800 dark:text-slate-200'}`}>
                       Target Exams ({examsSafe.length})
                     </span>
                   </div>
@@ -324,7 +324,7 @@ export const Header: React.FC<HeaderProps> = ({
                     }}
                     className={`px-2.5 py-1 rounded-lg text-xs font-semibold flex items-center gap-1 transition-colors cursor-pointer font-sans ${
                       isWarmCream
-                        ? 'text-[#8D7A02] hover:bg-[#FAF0DC]'
+                        ? 'text-[#9A3412] hover:bg-[#FBF0E2]'
                         : 'text-orange-600 dark:text-blue-400 hover:bg-orange-50 dark:hover:bg-blue-900/20'
                     }`}
                   >
@@ -485,7 +485,7 @@ export const Header: React.FC<HeaderProps> = ({
               }}
               className={`hidden md:flex h-9 w-9 rounded-xl transition-all cursor-pointer shadow-subtle-depth active:scale-90 shrink-0 items-center justify-center ${
                 isWarmCream
-                  ? 'bg-[#FFFDF8] border border-[#E2D1B3] text-[#8D7A02] hover:bg-[#FAF0DC] hover:border-[#E1A837]'
+                  ? 'bg-[#FFFDF9] border border-[#DFD2BC] text-[#9A3412] hover:bg-[#FBF0E2] hover:border-[#D4A77A]'
                   : 'bg-white dark:bg-[#131522] border border-slate-200/80 dark:border-white/[0.08] text-cyan-600 dark:text-cyan-400 hover:bg-cyan-500/10 hover:border-cyan-500/30'
               }`}
               title="Lock App Now (Safety PIN)"
@@ -506,13 +506,13 @@ export const Header: React.FC<HeaderProps> = ({
               }}
               className={`h-9 px-2 sm:px-2.5 rounded-xl transition-all cursor-pointer shadow-subtle-depth active:scale-95 shrink-0 flex items-center gap-1.5 text-xs font-bold ${
                 isWarmCream
-                  ? 'bg-[#FAF0DC] text-[#8D7A02] border border-[#E1A837]/30 hover:bg-[#F3E5CF]'
+                  ? 'bg-[#FBF0E2] text-[#8C3B0C] border border-[#E5C5A0] hover:bg-[#F5E2C8]'
                   : 'bg-[#FFF7ED] dark:bg-blue-950/30 hover:bg-[#FFEDD5] dark:hover:bg-blue-900/40 border border-[#FED7AA] dark:border-blue-400/20 text-[#C2410C] dark:text-blue-400'
               }`}
               title="Install Syllabus 3D App on Device"
               aria-label="Install App"
             >
-              <Download className={`w-3.5 h-3.5 ${isWarmCream ? "text-[#8D7A02]" : "text-orange-600 dark:text-blue-400"}`} />
+              <Download className={`w-3.5 h-3.5 ${isWarmCream ? "text-[#9A3412]" : "text-orange-600 dark:text-blue-400"}`} />
               <span className="hidden sm:inline">Install App</span>
             </button>
           )}
@@ -525,8 +525,8 @@ export const Header: React.FC<HeaderProps> = ({
               className={`group relative h-9 w-9 rounded-full transition-all cursor-pointer shadow-2xs active:scale-90 shrink-0 flex items-center justify-center overflow-hidden ${
                 isWarmCream
                   ? isFullscreen
-                    ? 'bg-[#FAF0DC] border border-[#E1A837] text-[#8D7A02] shadow-[0_0_12px_rgba(225,168,55,0.25)]'
-                    : 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837] text-[#8D7A02]'
+                    ? 'bg-[#FBF0E2] border border-[#D4A77A] text-[#9A3412] shadow-[0_0_12px_rgba(194,89,26,0.18)]'
+                    : 'bg-[#FFFDF9] border border-[#DFD2BC] hover:border-[#D4A77A] text-[#7A5E3E] hover:text-[#9A3412]'
                   : isFullscreen
                     ? 'bg-[#EA580C] dark:bg-amber-500/20 border border-[#C2410C] dark:border-amber-400/50 text-white dark:text-amber-300 shadow-[0_2px_8px_rgba(234,88,12,0.28)] dark:shadow-[0_0_12px_rgba(245,158,11,0.2)]'
                     : 'bg-white dark:bg-[#131522] border border-[#E5E7EB] dark:border-white/10 text-[#475569] hover:text-[#0F172A] hover:bg-[#F3F4F6] hover:border-[#D1D5DB] dark:text-slate-300 dark:hover:text-white dark:hover:border-white/30'
@@ -553,14 +553,14 @@ export const Header: React.FC<HeaderProps> = ({
             }}
             className={`group relative h-9 w-9 rounded-full transition-all cursor-pointer shadow-2xs active:scale-90 shrink-0 flex items-center justify-center overflow-hidden ${
               isWarmCream
-                ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837] text-[#8D7A02]'
+                ? 'bg-[#FFFDF9] border border-[#DFD2BC] hover:border-[#D4A77A] text-[#9A3412]'
                 : 'bg-white dark:bg-[#131522] border border-[#E5E7EB] dark:border-white/10 text-[#475569] hover:text-[#0F172A] hover:bg-[#F3F4F6] hover:border-[#D1D5DB] dark:text-slate-400 dark:hover:text-white dark:hover:border-white/30'
             }`}
             title={
               theme === 'dark'
                 ? "Switch to Pure Pro Light"
                 : theme === 'light'
-                ? "Switch to Warm Parchment Gold (#FAEED9)"
+                ? "Switch to Warm Parchment (#F3ECE0)"
                 : "Switch to Tokyo Night Dark"
             }
             aria-label="Toggle theme"
@@ -568,7 +568,7 @@ export const Header: React.FC<HeaderProps> = ({
             {theme === 'dark' ? (
               <Sun className="w-4 h-4 text-[#FF6105] transition-transform duration-500 group-hover:rotate-45" />
             ) : theme === 'warm-cream' ? (
-              <Sparkles className="w-4 h-4 text-[#E1A837] transition-transform duration-500 group-hover:rotate-45" />
+              <Sparkles className="w-4 h-4 text-[#B45309] transition-transform duration-500 group-hover:rotate-45" />
             ) : (
               <Sun className="w-4 h-4 text-[#EA580C] transition-transform duration-500 group-hover:rotate-45" />
             )}
@@ -580,7 +580,7 @@ export const Header: React.FC<HeaderProps> = ({
             onClick={onOpenSettings}
             className={`group relative h-9 w-9 rounded-full flex items-center justify-center cursor-pointer transition-all active:scale-90 shadow-2xs overflow-hidden shrink-0 ${
               isWarmCream
-                ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837]'
+                ? 'bg-[#FFFDF9] border border-[#DFD2BC] hover:border-[#D4A77A]'
                 : 'bg-white hover:bg-[#F3F4F6] dark:bg-white/[0.06] dark:hover:bg-white/10 border border-[#E5E7EB] dark:border-white/10 hover:border-[#CBD5E1] dark:hover:border-white/30'
             }`}
             title={`Profile: ${user?.name || profileSafe.name || 'Guest User'}`}

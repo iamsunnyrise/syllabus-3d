@@ -837,7 +837,7 @@ export const App: React.FC = () => {
   }
 
   return (
-    <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#F6F7F9] dark:bg-[#090A12] warm-cream:bg-[#FAEED9] text-[#0F172A] dark:text-[#F8FAFC] warm-cream:text-[#38370D] ${
+    <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#F6F7F9] dark:bg-[#090A12] warm-cream:bg-[#F3ECE0] text-[#0F172A] dark:text-[#F8FAFC] warm-cream:text-[#211810] ${
       currentView === 'overview' ? 'lg:h-screen lg:overflow-hidden' : ''
     }`}>
       {/* 🖼️ User Custom Website Wallpaper Layer (Optional, GPU-Accelerated) */}
@@ -859,7 +859,7 @@ export const App: React.FC = () => {
                 theme === 'dark'
                   ? `rgba(9, 10, 18, ${customBackground.overlayDim / 100})`
                   : theme === 'warm-cream'
-                  ? `rgba(250, 238, 217, ${customBackground.overlayDim / 100})`
+                  ? `rgba(243, 236, 224, ${customBackground.overlayDim / 100})`
                   : `rgba(255, 251, 247, ${customBackground.overlayDim / 100})`
             }}
           />
@@ -878,11 +878,10 @@ export const App: React.FC = () => {
             <div className="absolute bottom-0 -right-32 w-[500px] h-[500px] bg-orange-300/[0.09] rounded-full blur-[160px]" />
           </div>
 
-          {/* 📜 Royal Warm Parchment Ambient Canvas (Warm Cream Mode, GPU-Accelerated) */}
-          <div className="hidden warm-cream:block fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#FAEED9]">
-            <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[450px] bg-gradient-to-b from-amber-500/[0.14] via-[#8D7A02]/[0.08] to-transparent rounded-full blur-[140px]" />
-            <div className="absolute top-1/3 -left-48 w-[500px] h-[500px] bg-amber-500/[0.08] rounded-full blur-[160px]" />
-            <div className="absolute bottom-1/4 right-0 w-[400px] h-[400px] bg-[#E1A837]/[0.06] rounded-full blur-[140px]" />
+          {/* 📜 Refined Warm Parchment Linen Canvas (Warm Cream Mode, GPU-Accelerated) */}
+          <div className="hidden warm-cream:block fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-gradient-to-b from-[#F7F2E8] via-[#F3ECE0] to-[#ECE2D1]">
+            <div className="absolute -top-44 left-1/2 -translate-x-1/2 w-[960px] h-[420px] bg-gradient-to-b from-[#C2591A]/[0.06] via-[#B45309]/[0.03] to-transparent rounded-full blur-[150px]" />
+            <div className="absolute bottom-0 -right-40 w-[520px] h-[420px] bg-[#A0784E]/[0.07] rounded-full blur-[160px]" />
           </div>
         </>
       )}

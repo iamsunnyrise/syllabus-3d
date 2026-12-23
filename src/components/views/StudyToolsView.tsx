@@ -1913,9 +1913,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   </div>
 
                   {/* Sets Selector */}
-                  <div className="flex items-center gap-2 overflow-x-auto visible-pill-scrollbar-indigo pb-1.5 p-2 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
+                  <div className="wc-pill-bar flex items-center gap-2 overflow-x-auto visible-pill-scrollbar-indigo pb-1.5 p-2 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
                     <span className="text-xs font-bold text-slate-600 dark:text-slate-200 px-2 shrink-0 flex items-center gap-1.5">
-                      <Layers className="w-3.5 h-3.5 text-blue-500" />
+                      <Layers className="wc-accent-icon w-3.5 h-3.5 text-blue-500" />
                       <span>Sets:</span>
                     </span>
                     <div className="flex items-center gap-1.5 shrink-0">
@@ -1941,15 +1941,15 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                               }}
                               className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer whitespace-nowrap shrink-0 ${
                                 isSetSelected
-                                  ? 'bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-xs font-black ring-1 ring-blue-400/40'
-                                  : 'bg-slate-100 dark:bg-white/[0.08] text-slate-700 dark:text-slate-200 hover:text-slate-950 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-white/15'
+                                  ? 'wc-active-pill bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-xs font-black ring-1 ring-blue-400/40'
+                                  : 'wc-inactive-pill bg-slate-100 dark:bg-white/[0.08] text-slate-700 dark:text-slate-200 hover:text-slate-950 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-white/15'
                               }`}
                             >
                               <span>{s.label}</span>
                               <span className={`text-[10px] font-mono px-1.5 py-0.2 rounded-full ${
                                 isSetSelected
-                                  ? 'bg-white/20 text-white font-bold'
-                                  : 'bg-slate-200/80 dark:bg-white/15 text-slate-700 dark:text-slate-200 font-bold'
+                                  ? 'wc-active-count bg-white/20 text-white font-bold'
+                                  : 'wc-inactive-count bg-slate-200/80 dark:bg-white/15 text-slate-700 dark:text-slate-200 font-bold'
                               }`}>
                                 {s.countInSet}
                               </span>
@@ -2185,7 +2185,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   </div>
 
                   {/* Sets Selector */}
-                  <div className="flex items-center gap-2 overflow-x-auto visible-pill-scrollbar pb-1.5 p-2 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
+                  <div className="wc-pill-bar flex items-center gap-2 overflow-x-auto visible-pill-scrollbar pb-1.5 p-2 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
                     {/* Mobile Quick Set Button */}
                     <button
                       type="button"
@@ -2295,7 +2295,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     })}
                   </div>
 
-                  <div className="flex items-center gap-2 overflow-x-auto visible-pill-scrollbar pb-1.5 p-2 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
+                  <div className="wc-pill-bar flex items-center gap-2 overflow-x-auto visible-pill-scrollbar pb-1.5 p-2 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
                     <span className="text-xs font-bold text-slate-600 dark:text-slate-200 px-2 shrink-0 flex items-center gap-1.5">
                       <Layers className="w-3.5 h-3.5 text-rose-500" />
                       <span>Sets:</span>
@@ -2407,7 +2407,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             <>
               {/* Universal Horizontal Vocabulary Strip (One-Tap Navigation for All Categories with Mobile List Drawer Trigger) */}
               {filteredVocab.length > 0 && (
-            <div className={`p-2 sm:p-2.5 rounded-2xl bg-white dark:bg-[#0E101B] ${
+            <div className={`wc-pill-bar p-2 sm:p-2.5 rounded-2xl bg-white dark:bg-[#0E101B] ${
               vocabTypeFilter === 'root' ? 'border-emerald-500/30' : 'border-amber-500/30'
             } border dark:border-white/10 shadow-xs flex items-center gap-1.5 sm:gap-2`}>
               
@@ -2444,7 +2444,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 onClick={() => scrollPills('left')}
                 title="Scroll Left"
                 aria-label="Scroll left in word list"
-                className="hidden sm:flex p-1 sm:p-1.5 rounded-xl bg-slate-100 dark:bg-white/[0.08] hover:bg-slate-200 dark:hover:bg-white/20 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer shrink-0 border border-slate-200/80 dark:border-white/10 shadow-2xs hover:scale-105 active:scale-95 items-center justify-center"
+                className="wc-scroll-arrow hidden sm:flex p-1 sm:p-1.5 rounded-xl bg-slate-100 dark:bg-white/[0.08] hover:bg-slate-200 dark:hover:bg-white/20 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer shrink-0 border border-slate-200/80 dark:border-white/10 shadow-2xs hover:scale-105 active:scale-95 items-center justify-center"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
@@ -2476,8 +2476,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         isSelected
                           ? vocabTypeFilter === 'root'
                             ? 'bg-emerald-500 text-slate-950 font-black shadow-md ring-2 ring-emerald-400/40 scale-[1.02]'
-                            : 'bg-amber-500 text-slate-950 font-black shadow-md ring-2 ring-amber-400/40 scale-[1.02]'
-                          : 'bg-slate-100 dark:bg-white/[0.08] text-slate-700 dark:text-slate-200 hover:text-slate-950 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-white/15 border border-slate-200/60 dark:border-white/5'
+                            : 'wc-active-pill bg-amber-500 text-slate-950 font-black shadow-md ring-2 ring-amber-400/40 scale-[1.02]'
+                          : 'wc-inactive-pill bg-slate-100 dark:bg-white/[0.08] text-slate-700 dark:text-slate-200 hover:text-slate-950 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-white/15 border border-slate-200/60 dark:border-white/5'
                       }`}
                     >
                       <span className="text-[11px] opacity-75">{idx + 1}.</span>
@@ -2503,7 +2503,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 onClick={() => scrollPills('right')}
                 title="Scroll Right"
                 aria-label="Scroll right in word list"
-                className="hidden sm:flex p-1 sm:p-1.5 rounded-xl bg-slate-100 dark:bg-white/[0.08] hover:bg-slate-200 dark:hover:bg-white/20 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer shrink-0 border border-slate-200/80 dark:border-white/10 shadow-2xs hover:scale-105 active:scale-95 items-center justify-center"
+                className="wc-scroll-arrow hidden sm:flex p-1 sm:p-1.5 rounded-xl bg-slate-100 dark:bg-white/[0.08] hover:bg-slate-200 dark:hover:bg-white/20 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer shrink-0 border border-slate-200/80 dark:border-white/10 shadow-2xs hover:scale-105 active:scale-95 items-center justify-center"
               >
                 <ChevronRight className="w-4 h-4" />
               </button>
@@ -2515,7 +2515,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             <div className="w-full relative group/card">
               {/* Ambient Multi-Spectrum Glow Aura for luxury floating depth */}
               <div
-                className={`absolute -inset-1 sm:-inset-1.5 rounded-3xl sm:rounded-[32px] blur-xl opacity-35 dark:opacity-30 group-hover/card:opacity-55 transition-opacity duration-500 pointer-events-none ${
+                className={`wc-card-aura absolute -inset-1 sm:-inset-1.5 rounded-3xl sm:rounded-[32px] blur-xl opacity-35 dark:opacity-30 group-hover/card:opacity-55 transition-opacity duration-500 pointer-events-none ${
                   vocabTypeFilter === 'root'
                     ? 'bg-gradient-to-r from-emerald-500/25 via-teal-500/20 to-cyan-500/25'
                     : 'bg-gradient-to-r from-orange-400/25 via-amber-400/15 to-orange-500/20'
@@ -2526,7 +2526,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               <div
                 onTouchStart={handleCardTouchStart}
                 onTouchEnd={handleCardTouchEnd}
-                className={`relative w-full flex flex-col justify-between p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl backdrop-blur-2xl ${
+                className={`wc-flashcard relative w-full flex flex-col justify-between p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl backdrop-blur-2xl ${
                   vocabTypeFilter === 'root'
                     ? 'bg-white/95 dark:bg-[#0D101D]/95 border-emerald-500/40 dark:border-emerald-500/30 shadow-[0_20px_50px_rgba(16,185,129,0.12)]'
                     : 'bg-gradient-to-br from-white via-[#FFFDF9] to-[#FFF5EA] dark:bg-none dark:bg-[#0D101D]/95 border-orange-200/85 dark:border-white/[0.12] shadow-[0_20px_50px_-15px_rgba(234,88,12,0.13)] dark:shadow-[0_25px_65px_-12px_rgba(0,0,0,0.45)]'
@@ -2537,21 +2537,21 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 <div className="absolute bottom-0 left-0 w-80 h-80 bg-amber-400/[0.05] dark:bg-indigo-500/[0.03] rounded-full blur-3xl pointer-events-none" />
 
                 {/* 1. Top Card Meta Bar + Set Progress Line */}
-                <div className="relative z-10 space-y-3 border-b border-orange-100/90 dark:border-white/10 pb-3.5 sm:pb-4">
+                <div className="wc-card-divider relative z-10 space-y-3 border-b border-orange-100/90 dark:border-white/10 pb-3.5 sm:pb-4">
                   <div className="flex items-center justify-between gap-1.5 sm:gap-2">
                     {/* Left Badges: Card Index & High Frequency */}
                     <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                      <span className={`px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-mono font-black tracking-wider border shadow-2xs flex items-center gap-1.5 shrink-0 ${
+                      <span className={`wc-meta-chip px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-mono font-black tracking-wider border shadow-2xs flex items-center gap-1.5 shrink-0 ${
                         vocabTypeFilter === 'root'
                           ? 'bg-emerald-50/90 dark:bg-white/[0.08] text-emerald-950 dark:text-slate-100 border-emerald-200/90 dark:border-white/15'
                           : 'bg-orange-50/90 dark:bg-white/[0.08] text-stone-800 dark:text-slate-100 border-orange-200/80 dark:border-white/15'
                       }`}>
-                        <Layers className={`w-3.5 h-3.5 shrink-0 ${vocabTypeFilter === 'root' ? 'text-emerald-600 dark:text-emerald-400' : 'text-[#EA580C] dark:text-amber-400'}`} />
+                        <Layers className={`wc-accent-icon w-3.5 h-3.5 shrink-0 ${vocabTypeFilter === 'root' ? 'text-emerald-600 dark:text-emerald-400' : 'text-[#EA580C] dark:text-amber-400'}`} />
                         <span>{vocabTypeFilter === 'root' ? 'ROOT' : 'CARD'} {String(activeCardIndex + 1).padStart(2, '0')}/{String(filteredVocab.length).padStart(2, '0')}</span>
                       </span>
 
-                      <span className="text-[11px] sm:text-xs font-bold text-[#C2410C] dark:text-amber-300 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-orange-50/90 dark:bg-amber-400/15 border border-orange-200/80 dark:border-amber-400/30 flex items-center gap-1 shadow-2xs shrink-0">
-                        <Flame className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400 shrink-0" />
+                      <span className="wc-freq-chip text-[11px] sm:text-xs font-bold text-[#C2410C] dark:text-amber-300 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-orange-50/90 dark:bg-amber-400/15 border border-orange-200/80 dark:border-amber-400/30 flex items-center gap-1 shadow-2xs shrink-0">
+                        <Flame className="wc-accent-icon w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400 shrink-0" />
                         <span>{currentFlashcard.frequency}</span>
                       </span>
                     </div>
@@ -2562,8 +2562,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       onClick={() => toggleMastered(currentFlashcard.id)}
                       className={`flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all cursor-pointer shadow-xs shrink-0 ${
                         masteredVocabIds.has(currentFlashcard.id)
-                          ? 'bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-black shadow-emerald-500/25 ring-2 ring-emerald-500/25'
-                          : 'bg-white dark:bg-white/[0.08] text-stone-700 dark:text-slate-200 hover:bg-orange-50 dark:hover:bg-white/15 border border-orange-200/80 dark:border-white/15'
+                          ? 'wc-mastered-btn bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-black shadow-emerald-500/25 ring-2 ring-emerald-500/25'
+                          : 'wc-unmastered-btn bg-white dark:bg-white/[0.08] text-stone-700 dark:text-slate-200 hover:bg-orange-50 dark:hover:bg-white/15 border border-orange-200/80 dark:border-white/15'
                       }`}
                     >
                       <CheckCircle2 className={`w-3.5 h-3.5 ${masteredVocabIds.has(currentFlashcard.id) ? 'text-white' : 'text-stone-400 dark:text-slate-500'} shrink-0`} />
@@ -2573,9 +2573,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   </div>
 
                   {/* Thin Deck Progress Bar */}
-                  <div className="w-full h-1 rounded-full bg-orange-100/80 dark:bg-white/[0.07] overflow-hidden">
+                  <div className="wc-progress-track w-full h-1 rounded-full bg-orange-100/80 dark:bg-white/[0.07] overflow-hidden">
                     <div
-                      className={`h-full rounded-full transition-all duration-300 ${
+                      className={`wc-progress-fill h-full rounded-full transition-all duration-300 ${
                         vocabTypeFilter === 'root'
                           ? 'bg-gradient-to-r from-emerald-500 to-teal-500'
                           : 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C]'
@@ -2600,7 +2600,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   }>
                     {/* Row 1: Word + Part of Speech + Audio Speaker + Phonetic Badge */}
                     <div className={`flex flex-wrap items-center gap-2.5 ${currentFlashcard.imageUrl && currentFlashcard.type !== 'root' ? 'lg:flex-col lg:items-start lg:gap-3' : 'sm:gap-3.5'}`}>
-                      <h2 className={`font-black text-[#0F172A] dark:text-white tracking-tight leading-none drop-shadow-2xs ${
+                      <h2 className={`wc-word-title font-black text-[#0F172A] dark:text-white tracking-tight leading-none drop-shadow-2xs ${
                         currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
                           ? 'text-4xl sm:text-5xl lg:text-[3.1rem] xl:text-[3.5rem]'
                           : 'text-3xl sm:text-5xl md:text-6xl'
@@ -2609,7 +2609,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       </h2>
 
                       <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
-                        <span className={`px-2.5 sm:px-3 py-1 rounded-xl text-[11px] sm:text-xs font-black uppercase tracking-wider border font-mono shadow-2xs backdrop-blur-xs ${getPosBadgeColor(currentFlashcard.partOfSpeech)}`}>
+                        <span className={`wc-pos-badge px-2.5 sm:px-3 py-1 rounded-xl text-[11px] sm:text-xs font-black uppercase tracking-wider border font-mono shadow-2xs backdrop-blur-xs ${getPosBadgeColor(currentFlashcard.partOfSpeech)}`}>
                           {currentFlashcard.partOfSpeech}
                         </span>
 
@@ -2618,13 +2618,13 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                           onClick={() => speakWord(currentFlashcard.word)}
                           title="Pronounce word"
                           aria-label={`Pronounce ${currentFlashcard.word}`}
-                          className="p-2 sm:p-2.5 rounded-xl bg-gradient-to-br from-[#F97316] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] active:scale-95 text-white shadow-sm shadow-orange-500/25 dark:from-amber-500/25 dark:to-orange-500/20 dark:text-amber-300 dark:border dark:border-amber-400/35 dark:shadow-none transition-all cursor-pointer group/audio"
+                          className="wc-primary-btn p-2 sm:p-2.5 rounded-xl bg-gradient-to-br from-[#F97316] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] active:scale-95 text-white shadow-sm shadow-orange-500/25 dark:from-amber-500/25 dark:to-orange-500/20 dark:text-amber-300 dark:border dark:border-amber-400/35 dark:shadow-none transition-all cursor-pointer group/audio"
                         >
                           <Volume2 className="w-4 h-4 group-hover/audio:scale-110 transition-transform" />
                         </button>
 
                         {currentFlashcard.phonetic && (
-                          <span className="px-3 sm:px-3.5 py-1 rounded-xl text-xs sm:text-sm font-mono font-bold bg-[#F8FAFC] dark:bg-white/[0.07] text-[#334155] dark:text-amber-200/90 border border-[#E5E7EB] dark:border-white/10 shadow-2xs">
+                          <span className="wc-phonetic-chip px-3 sm:px-3.5 py-1 rounded-xl text-xs sm:text-sm font-mono font-bold bg-[#F8FAFC] dark:bg-white/[0.07] text-[#334155] dark:text-amber-200/90 border border-[#E5E7EB] dark:border-white/10 shadow-2xs">
                             {currentFlashcard.phonetic}
                           </span>
                         )}
@@ -2645,12 +2645,12 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     </div>
 
                     {/* Row 2: Unified High-Contrast Hindi Meaning Ribbon */}
-                    <div className={`relative overflow-hidden p-3 sm:p-3.5 pl-4 sm:pl-5 rounded-2xl ${
+                    <div className={`wc-hindi-ribbon relative overflow-hidden p-3 sm:p-3.5 pl-4 sm:pl-5 rounded-2xl ${
                       vocabTypeFilter === 'root'
                         ? 'bg-gradient-to-r from-emerald-50 via-white to-white dark:bg-none dark:bg-emerald-500/[0.10] border-emerald-500/35'
                         : 'bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.09] border-orange-200/85 dark:border-amber-400/25'
                     } border shadow-[0_2px_10px_-4px_rgba(234,88,12,0.08)] flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3.5 transition-colors`}>
-                      <div className={`absolute inset-y-0 left-0 w-1.5 ${
+                      <div className={`wc-accent-bar absolute inset-y-0 left-0 w-1.5 ${
                         vocabTypeFilter === 'root'
                           ? 'bg-gradient-to-b from-emerald-500 to-teal-600'
                           : 'bg-gradient-to-b from-[#F97316] to-[#C2410C]'
@@ -2659,13 +2659,13 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         <span className={`px-2.5 py-1 rounded-lg text-[10px] sm:text-xs font-mono font-black uppercase tracking-wider ${
                           vocabTypeFilter === 'root'
                             ? 'bg-emerald-600 text-white shadow-xs shadow-emerald-600/20'
-                            : 'bg-gradient-to-r from-[#F97316] to-[#C2410C] text-white shadow-xs shadow-orange-500/20'
+                            : 'wc-primary-btn bg-gradient-to-r from-[#F97316] to-[#C2410C] text-white shadow-xs shadow-orange-500/20'
                         } flex items-center gap-1.5`}>
                           <Languages className="w-3.5 h-3.5" />
                           <span>हिंदी अर्थ</span>
                         </span>
                       </div>
-                      <h3 className="text-base sm:text-xl font-bold font-sans text-slate-900 dark:text-slate-50 tracking-normal break-words leading-relaxed">
+                      <h3 className="wc-hindi-text text-base sm:text-xl font-bold font-sans text-slate-900 dark:text-slate-50 tracking-normal break-words leading-relaxed">
                         {currentFlashcard.hindi}
                       </h3>
                     </div>
@@ -2686,9 +2686,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                           });
                         }}
                         aria-label={`Open full-size visual mnemonic for ${currentFlashcard.word}`}
-                        className="group/img w-full h-full rounded-[26px] p-2 sm:p-2.5 bg-gradient-to-br from-white via-[#F9FAFB] to-[#F1F5F9] dark:from-[#1B2034] dark:via-[#121626] dark:to-[#0C0F1C] border border-[#E2E8F0] dark:border-white/15 ring-1 ring-black/[0.03] dark:ring-white/[0.05] shadow-[0_18px_42px_-16px_rgba(15,23,42,0.18),0_4px_12px_-4px_rgba(15,23,42,0.06)] dark:shadow-[0_24px_55px_-14px_rgba(0,0,0,0.7)] hover:border-orange-300/90 dark:hover:border-amber-400/45 hover:shadow-[0_24px_52px_-14px_rgba(234,88,12,0.20)] transition-all duration-300 flex flex-col justify-between gap-2.5 cursor-zoom-in text-left"
+                        className="wc-gallery-mat group/img w-full h-full rounded-[26px] p-2 sm:p-2.5 bg-gradient-to-br from-white via-[#F9FAFB] to-[#F1F5F9] dark:from-[#1B2034] dark:via-[#121626] dark:to-[#0C0F1C] border border-[#E2E8F0] dark:border-white/15 ring-1 ring-black/[0.03] dark:ring-white/[0.05] shadow-[0_18px_42px_-16px_rgba(15,23,42,0.18),0_4px_12px_-4px_rgba(15,23,42,0.06)] dark:shadow-[0_24px_55px_-14px_rgba(0,0,0,0.7)] hover:border-orange-300/90 dark:hover:border-amber-400/45 hover:shadow-[0_24px_52px_-14px_rgba(234,88,12,0.20)] transition-all duration-300 flex flex-col justify-between gap-2.5 cursor-zoom-in text-left"
                       >
-                        <div className="relative w-full flex-1 aspect-[16/9] min-h-[210px] sm:min-h-[280px] lg:min-h-[325px] rounded-[18px] overflow-hidden ring-1 ring-black/10 dark:ring-white/10 bg-slate-900/5">
+                        <div className="wc-gallery-img-wrap relative w-full flex-1 aspect-[16/9] min-h-[210px] sm:min-h-[280px] lg:min-h-[325px] rounded-[18px] overflow-hidden ring-1 ring-black/10 dark:ring-white/10 bg-slate-900/5">
                           <img
                             src={currentFlashcard.imageUrl}
                             alt={`Visual memory aid for ${currentFlashcard.word}: ${currentFlashcard.meaning}`}
@@ -2700,15 +2700,15 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
 
                         <div className="px-2 pt-0.5 pb-0.5 flex items-center justify-between gap-2 w-full">
                           <div className="flex items-center gap-2 min-w-0">
-                            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FFF7ED] dark:bg-amber-500/15 border border-[#FED7AA] dark:border-amber-400/25 text-[10px] font-mono font-bold uppercase tracking-wider text-[#C2410C] dark:text-amber-300 shrink-0">
-                              <Sparkles className="w-3 h-3" />
+                            <span className="wc-freq-chip inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FFF7ED] dark:bg-amber-500/15 border border-[#FED7AA] dark:border-amber-400/25 text-[10px] font-mono font-bold uppercase tracking-wider text-[#C2410C] dark:text-amber-300 shrink-0">
+                              <Sparkles className="wc-accent-icon w-3 h-3" />
                               Visual Memory
                             </span>
-                            <span className="hidden sm:inline text-[11px] font-medium text-[#64748B] dark:text-slate-400 truncate">
+                            <span className="wc-muted-text hidden sm:inline text-[11px] font-medium text-[#64748B] dark:text-slate-400 truncate">
                               Click artwork to enlarge
                             </span>
                           </div>
-                          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white dark:bg-white/[0.08] border border-[#E2E8F0] dark:border-white/15 text-[11px] font-bold text-[#0F172A] dark:text-white shadow-2xs group-hover/img:bg-[#FFF7ED] group-hover/img:border-orange-300 group-hover/img:text-[#C2410C] dark:group-hover/img:bg-amber-500/20 dark:group-hover/img:text-amber-200 transition-colors shrink-0">
+                          <span className="wc-zoom-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white dark:bg-white/[0.08] border border-[#E2E8F0] dark:border-white/15 text-[11px] font-bold text-[#0F172A] dark:text-white shadow-2xs group-hover/img:bg-[#FFF7ED] group-hover/img:border-orange-300 group-hover/img:text-[#C2410C] dark:group-hover/img:bg-amber-500/20 dark:group-hover/img:text-amber-200 transition-colors shrink-0">
                             <Maximize2 className="w-3 h-3" />
                             Zoom
                           </span>
@@ -2729,20 +2729,20 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   }>
                     <div className={
                       currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
-                        ? 'lg:col-span-5 lg:col-start-1 lg:row-start-2 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121528] border border-[#E5E7EB] dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(15,23,42,0.07)] flex flex-col justify-between gap-3.5'
+                        ? 'wc-def-panel lg:col-span-5 lg:col-start-1 lg:row-start-2 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121528] border border-[#E5E7EB] dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(15,23,42,0.07)] flex flex-col justify-between gap-3.5'
                         : 'space-y-3.5 sm:space-y-4'
                     }>
                     {/* Unified Horizontal Header Bar: Section Title + Flip/Hide Action */}
-                    <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-orange-100/90 dark:border-white/10 w-full min-w-0">
+                    <div className="wc-card-divider flex items-center justify-between gap-2 pb-2.5 border-b border-orange-100/90 dark:border-white/10 w-full min-w-0">
                       <div className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl ${
                         currentFlashcard.type === 'root'
                           ? 'bg-emerald-50 dark:bg-emerald-400/20 border-emerald-200/80 dark:border-emerald-500/30 text-emerald-950 dark:text-emerald-200'
-                          : 'bg-orange-50 dark:bg-amber-400/20 border-orange-200/80 dark:border-amber-500/30 text-[#C2410C] dark:text-amber-200'
+                          : 'wc-freq-chip bg-orange-50 dark:bg-amber-400/20 border-orange-200/80 dark:border-amber-500/30 text-[#C2410C] dark:text-amber-200'
                       } border text-xs font-bold font-sans shadow-2xs shrink-0`}>
                         {currentFlashcard.type === 'root' ? (
                           <TreePine className="w-3.5 h-3.5 text-emerald-700 dark:text-emerald-300 shrink-0" />
                         ) : (
-                          <BookOpen className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-300 shrink-0" />
+                          <BookOpen className="wc-accent-icon w-3.5 h-3.5 text-[#EA580C] dark:text-amber-300 shrink-0" />
                         )}
                         <span>
                           {currentFlashcard.type === 'idiom'
@@ -2767,7 +2767,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             ? 'bg-orange-50 dark:bg-white/10 hover:bg-orange-100/80 dark:hover:bg-white/15 text-[#C2410C] dark:text-slate-100 border border-orange-200/80 dark:border-white/15 shadow-2xs'
                             : currentFlashcard.type === 'root'
                               ? 'bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white shadow-[0_6px_16px_rgba(16,185,129,0.28)]'
-                              : 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white shadow-[0_6px_18px_rgba(234,88,12,0.28)]'
+                              : 'wc-primary-btn bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white shadow-[0_6px_18px_rgba(234,88,12,0.28)]'
                         }`}
                       >
                         {isCardFlipped ? (
@@ -2821,11 +2821,11 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     ) : (
                       <div className="space-y-1.5 flex-1 min-w-0">
                         {!isCardFlipped && (
-                          <span className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-[#C2410C] dark:text-amber-300 block">
+                          <span className="wc-eyebrow text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-[#C2410C] dark:text-amber-300 block">
                             Primary Exam Meaning
                           </span>
                         )}
-                        <p className={`font-extrabold text-[#0F172A] dark:text-white leading-snug tracking-tight break-words ${
+                        <p className={`wc-meaning-text font-extrabold text-[#0F172A] dark:text-white leading-snug tracking-tight break-words ${
                           currentFlashcard.imageUrl
                             ? 'text-lg sm:text-xl lg:text-[1.45rem]'
                             : 'text-lg sm:text-2xl md:text-3xl'
@@ -3203,57 +3203,57 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             soundManager.playClick();
                             setIsCardFlipped(true);
                           }}
-                          className={`${currentFlashcard.imageUrl && currentFlashcard.type !== 'root' ? '' : 'mt-3'} p-3.5 sm:p-4 rounded-2xl bg-[#FFF9F2] dark:bg-white/[0.03] hover:bg-[#FFF3E4] dark:hover:bg-white/[0.06] border border-orange-200/75 dark:border-white/10 transition-all cursor-pointer group/teaser shadow-2xs`}
+                          className={`${currentFlashcard.imageUrl && currentFlashcard.type !== 'root' ? '' : 'mt-3'} wc-recall-tray p-3.5 sm:p-4 rounded-2xl bg-[#FFF9F2] dark:bg-white/[0.03] hover:bg-[#FFF3E4] dark:hover:bg-white/[0.06] border border-orange-200/75 dark:border-white/10 transition-all cursor-pointer group/teaser shadow-2xs`}
                         >
-                          <div className="flex items-center justify-between gap-2 pb-2.5 mb-3 border-b border-orange-200/60 dark:border-white/5">
+                          <div className="wc-card-divider flex items-center justify-between gap-2 pb-2.5 mb-3 border-b border-orange-200/60 dark:border-white/5">
                             <span className="text-xs font-bold font-sans text-stone-700 dark:text-slate-300 flex items-center gap-1.5 shrink-0">
-                              <Brain className="w-4 h-4 text-[#EA580C] dark:text-amber-400 shrink-0" />
+                              <Brain className="wc-accent-icon w-4 h-4 text-[#EA580C] dark:text-amber-400 shrink-0" />
                               <span>Active Recall Challenge</span>
                             </span>
-                            <span className="text-xs font-bold text-[#C2410C] dark:text-amber-400 group-hover/teaser:translate-x-0.5 transition-transform flex items-center gap-0.5 shrink-0">
+                            <span className="wc-eyebrow text-xs font-bold text-[#C2410C] dark:text-amber-400 group-hover/teaser:translate-x-0.5 transition-transform flex items-center gap-0.5 shrink-0">
                               <span>Tap to Reveal</span>
-                              <ChevronRight className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
+                              <ChevronRight className="wc-accent-icon w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
                             </span>
                           </div>
 
                           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-                            <div className="p-2.5 sm:p-3 rounded-xl bg-white dark:bg-emerald-500/12 border border-emerald-200/80 dark:border-emerald-500/25 group-hover/teaser:border-emerald-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(16,185,129,0.06)]">
-                              <div className="w-7 h-7 rounded-lg bg-emerald-100 dark:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                            <div className="wc-recall-tile p-2.5 sm:p-3 rounded-xl bg-white dark:bg-emerald-500/12 border border-emerald-200/80 dark:border-emerald-500/25 group-hover/teaser:border-emerald-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(16,185,129,0.06)]">
+                              <div className="wc-tile-sage w-7 h-7 rounded-lg bg-emerald-100 dark:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shrink-0">
                                 <Check className="w-3.5 h-3.5 stroke-[2.75]" />
                               </div>
                               <div className="min-w-0">
-                                <div className="text-[10px] font-mono uppercase font-bold text-emerald-700 dark:text-emerald-400">Synonyms</div>
-                                <div className="text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">{currentFlashcard.synonyms.length} Words</div>
+                                <div className="wc-label-sage text-[10px] font-mono uppercase font-bold text-emerald-700 dark:text-emerald-400">Synonyms</div>
+                                <div className="wc-word-title text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">{currentFlashcard.synonyms.length} Words</div>
                               </div>
                             </div>
 
-                            <div className="p-2.5 sm:p-3 rounded-xl bg-white dark:bg-rose-500/12 border border-rose-200/80 dark:border-rose-500/25 group-hover/teaser:border-rose-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(244,63,94,0.06)]">
-                              <div className="w-7 h-7 rounded-lg bg-rose-100 dark:bg-rose-500/25 text-rose-700 dark:text-rose-300 flex items-center justify-center shrink-0">
+                            <div className="wc-recall-tile p-2.5 sm:p-3 rounded-xl bg-white dark:bg-rose-500/12 border border-rose-200/80 dark:border-rose-500/25 group-hover/teaser:border-rose-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(244,63,94,0.06)]">
+                              <div className="wc-tile-garnet w-7 h-7 rounded-lg bg-rose-100 dark:bg-rose-500/25 text-rose-700 dark:text-rose-300 flex items-center justify-center shrink-0">
                                 <XCircle className="w-3.5 h-3.5" />
                               </div>
                               <div className="min-w-0">
-                                <div className="text-[10px] font-mono uppercase font-bold text-rose-700 dark:text-rose-400">Antonyms</div>
-                                <div className="text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">{currentFlashcard.antonyms.length} Words</div>
+                                <div className="wc-label-garnet text-[10px] font-mono uppercase font-bold text-rose-700 dark:text-rose-400">Antonyms</div>
+                                <div className="wc-word-title text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">{currentFlashcard.antonyms.length} Words</div>
                               </div>
                             </div>
 
-                            <div className="p-2.5 sm:p-3 rounded-xl bg-white dark:bg-purple-500/12 border border-purple-200/80 dark:border-purple-500/25 group-hover/teaser:border-purple-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(168,85,247,0.06)]">
-                              <div className="w-7 h-7 rounded-lg bg-purple-100 dark:bg-purple-500/25 text-purple-700 dark:text-purple-300 flex items-center justify-center shrink-0">
+                            <div className="wc-recall-tile p-2.5 sm:p-3 rounded-xl bg-white dark:bg-purple-500/12 border border-purple-200/80 dark:border-purple-500/25 group-hover/teaser:border-purple-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(168,85,247,0.06)]">
+                              <div className="wc-tile-plum w-7 h-7 rounded-lg bg-purple-100 dark:bg-purple-500/25 text-purple-700 dark:text-purple-300 flex items-center justify-center shrink-0">
                                 <Lightbulb className="w-3.5 h-3.5" />
                               </div>
                               <div className="min-w-0">
-                                <div className="text-[10px] font-mono uppercase font-bold text-purple-700 dark:text-purple-400">Memory Trick</div>
-                                <div className="text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">{currentFlashcard.mnemonic ? 'Available' : 'Standard'}</div>
+                                <div className="wc-label-plum text-[10px] font-mono uppercase font-bold text-purple-700 dark:text-purple-400">Memory Trick</div>
+                                <div className="wc-word-title text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">{currentFlashcard.mnemonic ? 'Available' : 'Standard'}</div>
                               </div>
                             </div>
 
-                            <div className="p-2.5 sm:p-3 rounded-xl bg-white dark:bg-amber-500/12 border border-orange-200/85 dark:border-amber-500/25 group-hover/teaser:border-orange-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(234,88,12,0.06)]">
-                              <div className="w-7 h-7 rounded-lg bg-orange-100 dark:bg-amber-500/25 text-[#C2410C] dark:text-amber-300 flex items-center justify-center shrink-0">
+                            <div className="wc-recall-tile p-2.5 sm:p-3 rounded-xl bg-white dark:bg-amber-500/12 border border-orange-200/85 dark:border-amber-500/25 group-hover/teaser:border-orange-300 transition-colors flex items-center gap-2.5 shadow-[0_1px_4px_rgba(234,88,12,0.06)]">
+                              <div className="wc-tile-amber w-7 h-7 rounded-lg bg-orange-100 dark:bg-amber-500/25 text-[#C2410C] dark:text-amber-300 flex items-center justify-center shrink-0">
                                 <Quote className="w-3.5 h-3.5" />
                               </div>
                               <div className="min-w-0">
-                                <div className="text-[10px] font-mono uppercase font-bold text-[#C2410C] dark:text-amber-400">Context</div>
-                                <div className="text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">Exam Example</div>
+                                <div className="wc-eyebrow text-[10px] font-mono uppercase font-bold text-[#C2410C] dark:text-amber-400">Context</div>
+                                <div className="wc-word-title text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">Exam Example</div>
                               </div>
                             </div>
                           </div>
@@ -3265,21 +3265,21 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
 
                 {/* 4. Bottom Navigation Bar */}
-                <div className="relative z-10 flex items-center justify-between gap-2 sm:gap-4 pt-4 sm:pt-5 border-t border-orange-100/90 dark:border-white/10">
+                <div className="wc-card-divider-top relative z-10 flex items-center justify-between gap-2 sm:gap-4 pt-4 sm:pt-5 border-t border-orange-100/90 dark:border-white/10">
                   <button
                     type="button"
                     onClick={handlePrevCard}
-                    className="flex-1 sm:flex-initial px-4 sm:px-7 py-3 rounded-2xl bg-white dark:bg-white/[0.08] hover:bg-orange-50/90 dark:hover:bg-white/15 text-stone-900 dark:text-white text-xs sm:text-sm font-black transition-all cursor-pointer shadow-2xs hover:-translate-x-0.5 active:translate-x-0 border border-orange-200/85 dark:border-white/15 flex items-center justify-center gap-1.5"
+                    className="wc-secondary-btn flex-1 sm:flex-initial px-4 sm:px-7 py-3 rounded-2xl bg-white dark:bg-white/[0.08] hover:bg-orange-50/90 dark:hover:bg-white/15 text-stone-900 dark:text-white text-xs sm:text-sm font-black transition-all cursor-pointer shadow-2xs hover:-translate-x-0.5 active:translate-x-0 border border-orange-200/85 dark:border-white/15 flex items-center justify-center gap-1.5"
                   >
                     <ChevronLeft className="w-4 h-4" />
                     <span>Prev</span>
                   </button>
 
                   <div className="flex flex-col items-center justify-center gap-1 px-2">
-                    <div className="text-xs sm:text-sm font-mono font-black text-slate-800 dark:text-slate-200">
+                    <div className="wc-word-title text-xs sm:text-sm font-mono font-black text-slate-800 dark:text-slate-200">
                       {activeCardIndex + 1} <span className="text-stone-400 dark:text-slate-500 font-normal">/</span> {filteredVocab.length}
                     </div>
-                    <div className="text-[10px] sm:text-xs font-mono font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-500/15 border border-emerald-200/80 dark:border-emerald-500/30 px-2.5 py-0.5 rounded-full flex items-center gap-1">
+                    <div className="wc-pos-badge text-[10px] sm:text-xs font-mono font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-500/15 border border-emerald-200/80 dark:border-emerald-500/30 px-2.5 py-0.5 rounded-full flex items-center gap-1">
                       <CheckCircle2 className="w-3 h-3 text-emerald-600 dark:text-emerald-400" />
                       <span>{filteredVocab.filter(v => masteredVocabIds.has(v.id)).length} Mastered</span>
                     </div>
@@ -3291,7 +3291,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     className={`flex-1 sm:flex-initial px-5 sm:px-8 py-3 rounded-2xl ${
                       vocabTypeFilter === 'root'
                         ? 'bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white shadow-[0_8px_20px_rgba(16,185,129,0.28)]'
-                        : 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white shadow-[0_8px_22px_rgba(234,88,12,0.3)]'
+                        : 'wc-primary-btn bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white shadow-[0_8px_22px_rgba(234,88,12,0.3)]'
                     } text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer flex items-center justify-center gap-1.5 hover:scale-[1.02] active:scale-[0.98]`}
                   >
                     <span>Next</span>
@@ -3300,19 +3300,19 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
 
                 {/* 5. Quick Tip Footer */}
-                <div className="relative z-10 mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 text-xs text-[#9A3412] dark:text-amber-300 font-medium bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.04] p-3.5 rounded-2xl border border-orange-200/80 dark:border-amber-500/20">
+                <div className="wc-tip-banner relative z-10 mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 text-xs text-[#9A3412] dark:text-amber-300 font-medium bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.04] p-3.5 rounded-2xl border border-orange-200/80 dark:border-amber-500/20">
                   <div className="flex items-center gap-2.5 min-w-0">
-                    <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#F97316] to-[#EA580C] text-white dark:bg-none dark:bg-amber-500/20 dark:text-amber-400 flex items-center justify-center shrink-0 shadow-2xs">
+                    <div className="wc-primary-btn w-7 h-7 rounded-lg bg-gradient-to-br from-[#F97316] to-[#EA580C] text-white dark:bg-none dark:bg-amber-500/20 dark:text-amber-400 flex items-center justify-center shrink-0 shadow-2xs">
                       <Lightbulb className="w-4 h-4" />
                     </div>
                     <span className="leading-relaxed"><strong>Active Recall Tip:</strong> Guess the Hindi meaning and at least 2 synonyms in your mind before tapping &quot;Flip to Reveal&quot;.</span>
                   </div>
-                  <div className="hidden lg:flex items-center gap-2 shrink-0 text-[11px] font-mono text-stone-600 dark:text-slate-400 bg-white dark:bg-white/[0.05] px-2.5 py-1 rounded-xl border border-orange-200/75 dark:border-white/10 shadow-2xs">
-                    <kbd className="px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">Space</kbd>
+                  <div className="wc-kbd-wrap hidden lg:flex items-center gap-2 shrink-0 text-[11px] font-mono text-stone-600 dark:text-slate-400 bg-white dark:bg-white/[0.05] px-2.5 py-1 rounded-xl border border-orange-200/75 dark:border-white/10 shadow-2xs">
+                    <kbd className="wc-kbd px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">Space</kbd>
                     <span>Flip</span>
                     <span className="opacity-40">•</span>
-                    <kbd className="px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">←</kbd>
-                    <kbd className="px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">→</kbd>
+                    <kbd className="wc-kbd px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">←</kbd>
+                    <kbd className="wc-kbd px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">→</kbd>
                     <span>Navigate</span>
                   </div>
                 </div>
