@@ -1812,6 +1812,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Branded as an apostate",
     "derivatives": "Apostasy (noun)",
+    "imageUrl": "/vocab-images/apostate.jpg",
     "level": "level-1",
     "set": "set-01"
   },
