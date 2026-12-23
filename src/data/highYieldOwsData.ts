@@ -1699,6 +1699,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Feel deep mutual antipathy",
     "derivatives": "Antipathetic (adjective)",
+    "imageUrl": "/vocab-images/antipathy.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1736,6 +1737,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Public / political apathy",
     "derivatives": "Apathetic (adjective)",
+    "imageUrl": "/vocab-images/apathy.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1772,6 +1774,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "An apostle of non-violence",
     "derivatives": "Apostolic (adjective)",
+    "imageUrl": "/vocab-images/apostle.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1847,6 +1850,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Arbitrary decision / power",
     "derivatives": "Arbitrariness (noun), Arbitrarily (adverb)",
+    "imageUrl": "/vocab-images/arbitrary.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1884,6 +1888,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Archaic language / laws",
     "derivatives": "Archaism (noun)",
+    "imageUrl": "/vocab-images/archaic.jpg",
     "level": "level-1",
     "set": "set-01"
   },
