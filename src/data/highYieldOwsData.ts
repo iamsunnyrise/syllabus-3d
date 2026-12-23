@@ -803,6 +803,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Adjure someone to speak the truth",
     "derivatives": "Adjuration (noun)",
+    "imageUrl": "/vocab-images/adjure.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -839,6 +840,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "During troubled adolescence",
     "derivatives": "Adolescent (noun/adjective)",
+    "imageUrl": "/vocab-images/adolescence.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -873,6 +875,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
       "OWS"
     ],
     "collocation": "Aerial view / surveillance",
+    "imageUrl": "/vocab-images/aerial.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -910,6 +913,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Aggrandize oneself at public expense",
     "derivatives": "Aggrandizement (noun)",
+    "imageUrl": "/vocab-images/aggrandize.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -945,6 +949,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "An agnostic viewpoint on creation",
     "derivatives": "Agnosticism (noun)",
+    "imageUrl": "/vocab-images/agnostic.jpg",
     "level": "level-1",
     "set": "set-01"
   },
