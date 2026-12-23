@@ -983,6 +983,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Ancient art of alchemy",
     "derivatives": "Alchemist (noun), Alchemical (adjective)",
+    "imageUrl": "/vocab-images/alchemy.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1019,6 +1020,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Sense of deep alienation",
     "derivatives": "Alienate (verb)",
+    "imageUrl": "/vocab-images/alienation.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1052,6 +1054,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Use of poetic alliteration",
     "derivatives": "Alliterative (adjective)",
+    "imageUrl": "/vocab-images/alliteration.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1086,6 +1089,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
     ],
     "collocation": "Fertile river alluvium",
     "derivatives": "Alluvial (adjective)",
+    "imageUrl": "/vocab-images/alluvium.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -1118,6 +1122,7 @@ export const LEVEL_1_SET_01_OWS: VocabItem[] = [
       "OWS"
     ],
     "collocation": "Cherished alma mater",
+    "imageUrl": "/vocab-images/alma-mater.jpg",
     "level": "level-1",
     "set": "set-01"
   },
