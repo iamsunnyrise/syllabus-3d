@@ -73,6 +73,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "Turn out to be a bad egg",
+    "imageUrl": "/vocab-images/a-bad-egg.jpg",
     "level": "level-1",
     "set": "set-01"
   },
