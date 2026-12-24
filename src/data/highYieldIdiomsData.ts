@@ -283,6 +283,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "Prove to be a bed of nails",
+    "imageUrl": "/vocab-images/a-bed-of-nails-thorns.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -318,6 +319,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "Not a bed of roses",
+    "imageUrl": "/vocab-images/a-bed-of-roses.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -353,6 +355,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "Provoke / elicit a hearty belly laugh",
+    "imageUrl": "/vocab-images/a-belly-laugh.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -386,6 +389,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "Remember that a bird in the hand is worth two in the bush",
+    "imageUrl": "/vocab-images/a-bird-in-the-hand.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -421,6 +425,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "Get / offer a bird's eye view of",
+    "imageUrl": "/vocab-images/a-birds-eye-view.jpg",
     "level": "level-1",
     "set": "set-01"
   },
