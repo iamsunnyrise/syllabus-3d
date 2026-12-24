@@ -2515,10 +2515,14 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             <div className="w-full relative group/card">
               {/* Ambient Multi-Spectrum Glow Aura for luxury floating depth */}
               <div
-                className={`wc-card-aura absolute -inset-1 sm:-inset-1.5 rounded-3xl sm:rounded-[32px] blur-xl opacity-35 dark:opacity-30 group-hover/card:opacity-55 transition-opacity duration-500 pointer-events-none ${
+                className={`${
+                  currentFlashcard.type === 'idiom' ? 'wc-idiom-aura' : 'wc-card-aura'
+                } absolute -inset-1 sm:-inset-1.5 rounded-3xl sm:rounded-[32px] blur-xl opacity-35 dark:opacity-30 group-hover/card:opacity-55 transition-opacity duration-500 pointer-events-none ${
                   vocabTypeFilter === 'root'
                     ? 'bg-gradient-to-r from-emerald-500/25 via-teal-500/20 to-cyan-500/25'
-                    : 'bg-gradient-to-r from-orange-400/25 via-amber-400/15 to-orange-500/20'
+                    : currentFlashcard.type === 'idiom'
+                      ? 'bg-gradient-to-r from-rose-500/25 via-pink-500/18 to-fuchsia-500/20'
+                      : 'bg-gradient-to-r from-orange-400/25 via-amber-400/15 to-orange-500/20'
                 }`}
               />
 
@@ -2526,32 +2530,55 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               <div
                 onTouchStart={handleCardTouchStart}
                 onTouchEnd={handleCardTouchEnd}
-                className={`wc-flashcard relative w-full flex flex-col justify-between p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl backdrop-blur-2xl ${
+                className={`${
+                  currentFlashcard.type === 'idiom' ? 'wc-idiom-card' : 'wc-flashcard'
+                } relative w-full flex flex-col justify-between p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl backdrop-blur-2xl ${
                   vocabTypeFilter === 'root'
                     ? 'bg-white/95 dark:bg-[#0D101D]/95 border-emerald-500/40 dark:border-emerald-500/30 shadow-[0_20px_50px_rgba(16,185,129,0.12)]'
-                    : 'bg-gradient-to-br from-white via-[#FFFDF9] to-[#FFF5EA] dark:bg-none dark:bg-[#0D101D]/95 border-orange-200/85 dark:border-white/[0.12] shadow-[0_20px_50px_-15px_rgba(234,88,12,0.13)] dark:shadow-[0_25px_65px_-12px_rgba(0,0,0,0.45)]'
+                    : currentFlashcard.type === 'idiom'
+                      ? 'bg-gradient-to-br from-white via-[#FFF9FA] to-[#FFF0F3] dark:from-[#150E18] dark:via-[#100C15] dark:to-[#0C0A11] border-rose-200/90 dark:border-rose-500/25 shadow-[0_20px_50px_-15px_rgba(225,29,72,0.14)] dark:shadow-[0_25px_65px_-12px_rgba(0,0,0,0.55)]'
+                      : 'bg-gradient-to-br from-white via-[#FFFDF9] to-[#FFF5EA] dark:bg-none dark:bg-[#0D101D]/95 border-orange-200/85 dark:border-white/[0.12] shadow-[0_20px_50px_-15px_rgba(234,88,12,0.13)] dark:shadow-[0_25px_65px_-12px_rgba(0,0,0,0.45)]'
                 } border sm:border-2 min-h-[390px] sm:min-h-[480px] lg:min-h-[515px] select-none transition-all duration-300 overflow-hidden`}
               >
                 {/* Subtle Corner Flare Radiants */}
-                <div className="absolute top-0 right-0 w-80 h-80 bg-orange-400/[0.06] dark:bg-amber-400/[0.03] rounded-full blur-3xl pointer-events-none" />
-                <div className="absolute bottom-0 left-0 w-80 h-80 bg-amber-400/[0.05] dark:bg-indigo-500/[0.03] rounded-full blur-3xl pointer-events-none" />
+                {currentFlashcard.type === 'idiom' ? (
+                  <>
+                    <div className="absolute top-0 left-0 w-96 h-96 bg-rose-500/[0.07] dark:bg-rose-500/[0.06] rounded-full blur-3xl pointer-events-none" />
+                    <div className="absolute bottom-0 right-0 w-80 h-80 bg-pink-500/[0.06] dark:bg-fuchsia-500/[0.05] rounded-full blur-3xl pointer-events-none" />
+                  </>
+                ) : (
+                  <>
+                    <div className="absolute top-0 right-0 w-80 h-80 bg-orange-400/[0.06] dark:bg-amber-400/[0.03] rounded-full blur-3xl pointer-events-none" />
+                    <div className="absolute bottom-0 left-0 w-80 h-80 bg-amber-400/[0.05] dark:bg-indigo-500/[0.03] rounded-full blur-3xl pointer-events-none" />
+                  </>
+                )}
 
                 {/* 1. Top Card Meta Bar + Set Progress Line */}
-                <div className="wc-card-divider relative z-10 space-y-3 border-b border-orange-100/90 dark:border-white/10 pb-3.5 sm:pb-4">
+                <div className={`${currentFlashcard.type === 'idiom' ? 'wc-idiom-divider border-rose-200/70 dark:border-rose-500/15' : 'wc-card-divider border-orange-100/90 dark:border-white/10'} relative z-10 space-y-3 border-b pb-3.5 sm:pb-4`}>
                   <div className="flex items-center justify-between gap-1.5 sm:gap-2">
                     {/* Left Badges: Card Index & High Frequency */}
                     <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                      <span className={`wc-meta-chip px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-mono font-black tracking-wider border shadow-2xs flex items-center gap-1.5 shrink-0 ${
-                        vocabTypeFilter === 'root'
-                          ? 'bg-emerald-50/90 dark:bg-white/[0.08] text-emerald-950 dark:text-slate-100 border-emerald-200/90 dark:border-white/15'
-                          : 'bg-orange-50/90 dark:bg-white/[0.08] text-stone-800 dark:text-slate-100 border-orange-200/80 dark:border-white/15'
-                      }`}>
-                        <Layers className={`wc-accent-icon w-3.5 h-3.5 shrink-0 ${vocabTypeFilter === 'root' ? 'text-emerald-600 dark:text-emerald-400' : 'text-[#EA580C] dark:text-amber-400'}`} />
-                        <span>{vocabTypeFilter === 'root' ? 'ROOT' : 'CARD'} {String(activeCardIndex + 1).padStart(2, '0')}/{String(filteredVocab.length).padStart(2, '0')}</span>
+                      <span className={`${
+                        currentFlashcard.type === 'idiom'
+                          ? 'wc-idiom-meta bg-rose-50/95 dark:bg-rose-500/15 text-rose-900 dark:text-rose-200 border-rose-200/90 dark:border-rose-400/25'
+                          : vocabTypeFilter === 'root'
+                            ? 'wc-meta-chip bg-emerald-50/90 dark:bg-white/[0.08] text-emerald-950 dark:text-slate-100 border-emerald-200/90 dark:border-white/15'
+                            : 'wc-meta-chip bg-orange-50/90 dark:bg-white/[0.08] text-stone-800 dark:text-slate-100 border-orange-200/80 dark:border-white/15'
+                      } px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-mono font-black tracking-wider border shadow-2xs flex items-center gap-1.5 shrink-0`}>
+                        {currentFlashcard.type === 'idiom' ? (
+                          <Quote className="wc-idiom-icon w-3.5 h-3.5 shrink-0 text-rose-600 dark:text-rose-400" />
+                        ) : (
+                          <Layers className={`wc-accent-icon w-3.5 h-3.5 shrink-0 ${vocabTypeFilter === 'root' ? 'text-emerald-600 dark:text-emerald-400' : 'text-[#EA580C] dark:text-amber-400'}`} />
+                        )}
+                        <span>{vocabTypeFilter === 'root' ? 'ROOT' : currentFlashcard.type === 'idiom' ? 'IDIOM' : 'CARD'} {String(activeCardIndex + 1).padStart(2, '0')}/{String(filteredVocab.length).padStart(2, '0')}</span>
                       </span>
 
-                      <span className="wc-freq-chip text-[11px] sm:text-xs font-bold text-[#C2410C] dark:text-amber-300 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-orange-50/90 dark:bg-amber-400/15 border border-orange-200/80 dark:border-amber-400/30 flex items-center gap-1 shadow-2xs shrink-0">
-                        <Flame className="wc-accent-icon w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400 shrink-0" />
+                      <span className={`${
+                        currentFlashcard.type === 'idiom'
+                          ? 'wc-idiom-freq text-rose-800 dark:text-pink-300 bg-pink-50/90 dark:bg-pink-500/12 border-pink-200/85 dark:border-pink-400/25'
+                          : 'wc-freq-chip text-[#C2410C] dark:text-amber-300 bg-orange-50/90 dark:bg-amber-400/15 border-orange-200/80 dark:border-amber-400/30'
+                      } text-[11px] sm:text-xs font-bold px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl border flex items-center gap-1 shadow-2xs shrink-0`}>
+                        <Flame className={`${currentFlashcard.type === 'idiom' ? 'wc-idiom-icon text-rose-500 dark:text-pink-400' : 'wc-accent-icon text-[#EA580C] dark:text-amber-400'} w-3.5 h-3.5 shrink-0`} />
                         <span>{currentFlashcard.frequency}</span>
                       </span>
                     </div>
@@ -2563,29 +2590,184 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       className={`flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all cursor-pointer shadow-xs shrink-0 ${
                         masteredVocabIds.has(currentFlashcard.id)
                           ? 'wc-mastered-btn bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-black shadow-emerald-500/25 ring-2 ring-emerald-500/25'
-                          : 'wc-unmastered-btn bg-white dark:bg-white/[0.08] text-stone-700 dark:text-slate-200 hover:bg-orange-50 dark:hover:bg-white/15 border border-orange-200/80 dark:border-white/15'
+                          : currentFlashcard.type === 'idiom'
+                            ? 'wc-unmastered-btn bg-white dark:bg-white/[0.06] text-stone-700 dark:text-rose-100 hover:bg-rose-50 dark:hover:bg-rose-500/15 border border-rose-200/80 dark:border-rose-400/20'
+                            : 'wc-unmastered-btn bg-white dark:bg-white/[0.08] text-stone-700 dark:text-slate-200 hover:bg-orange-50 dark:hover:bg-white/15 border border-orange-200/80 dark:border-white/15'
                       }`}
                     >
-                      <CheckCircle2 className={`w-3.5 h-3.5 ${masteredVocabIds.has(currentFlashcard.id) ? 'text-white' : 'text-stone-400 dark:text-slate-500'} shrink-0`} />
+                      <CheckCircle2 className={`w-3.5 h-3.5 ${masteredVocabIds.has(currentFlashcard.id) ? 'text-white' : currentFlashcard.type === 'idiom' ? 'text-rose-400 dark:text-rose-300/70' : 'text-stone-400 dark:text-slate-500'} shrink-0`} />
                       <span className="hidden xs:inline">{masteredVocabIds.has(currentFlashcard.id) ? 'Mastered' : 'Mark Mastered'}</span>
                       <span className="xs:hidden">{masteredVocabIds.has(currentFlashcard.id) ? 'Mastered' : 'Master?'}</span>
                     </button>
                   </div>
 
                   {/* Thin Deck Progress Bar */}
-                  <div className="wc-progress-track w-full h-1 rounded-full bg-orange-100/80 dark:bg-white/[0.07] overflow-hidden">
+                  <div className={`${currentFlashcard.type === 'idiom' ? 'wc-idiom-progress-track bg-rose-100/90 dark:bg-rose-500/10' : 'wc-progress-track bg-orange-100/80 dark:bg-white/[0.07]'} w-full h-1 rounded-full overflow-hidden`}>
                     <div
-                      className={`wc-progress-fill h-full rounded-full transition-all duration-300 ${
+                      className={`${currentFlashcard.type === 'idiom' ? 'wc-idiom-progress-fill' : 'wc-progress-fill'} h-full rounded-full transition-all duration-300 ${
                         vocabTypeFilter === 'root'
                           ? 'bg-gradient-to-r from-emerald-500 to-teal-500'
-                          : 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C]'
+                          : currentFlashcard.type === 'idiom'
+                            ? 'bg-gradient-to-r from-rose-500 via-pink-500 to-fuchsia-500'
+                            : 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C]'
                       }`}
                       style={{ width: `${Math.max(2, Math.round(((activeCardIndex + 1) / Math.max(1, filteredVocab.length)) * 100))}%` }}
                     />
                   </div>
                 </div>
 
-                {/* 2. Central Word, Pronunciation & Meaning Area */}
+                {/* 2. Central Word / Idiom Storyboard Layout */}
+                {currentFlashcard.type === 'idiom' ? (
+                  <div className={`relative z-10 py-4 sm:py-5 flex-1 ${
+                    currentFlashcard.imageUrl
+                      ? 'grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-7 items-center'
+                      : 'space-y-5 flex flex-col justify-center'
+                  }`}>
+                    {/* Left Cinema Artwork Frame (Reversed from Word/OWS cards) */}
+                    {currentFlashcard.imageUrl && (
+                      <div className="lg:col-span-7 flex">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            soundManager.playClick();
+                            setZoomedVocabImage({
+                              url: currentFlashcard.imageUrl!,
+                              word: currentFlashcard.word,
+                              hindi: currentFlashcard.hindi,
+                              meaning: currentFlashcard.meaning
+                            });
+                          }}
+                          aria-label={`Open full-size visual story for ${currentFlashcard.word}`}
+                          className="wc-idiom-frame group/img relative w-full aspect-[16/9] min-h-[220px] sm:min-h-[290px] lg:min-h-[345px] rounded-[24px] overflow-hidden border-2 border-rose-200/80 dark:border-rose-400/25 ring-1 ring-rose-500/10 dark:ring-white/10 shadow-[0_20px_48px_-16px_rgba(190,18,60,0.22),0_4px_14px_-4px_rgba(15,23,42,0.08)] dark:shadow-[0_24px_60px_-14px_rgba(0,0,0,0.75)] hover:border-rose-400/90 dark:hover:border-rose-400/50 transition-all duration-300 cursor-zoom-in text-left bg-slate-950/5"
+                        >
+                          <img
+                            src={currentFlashcard.imageUrl}
+                            alt={`Visual story for idiom ${currentFlashcard.word}: ${currentFlashcard.meaning}`}
+                            loading="eager"
+                            className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover/img:scale-[1.035]"
+                          />
+                          {/* Subtle bottom gradient scrim so floating glass badges stay crisp on any scene */}
+                          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/65 via-black/25 to-transparent" />
+                          <div className="pointer-events-none absolute inset-0 rounded-[22px] ring-1 ring-inset ring-white/20" />
+
+                          {/* Floating Glass Corner Badges (No bulky bar below image) */}
+                          <div className="absolute inset-x-3 bottom-3 flex items-center justify-between gap-2">
+                            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/55 backdrop-blur-md border border-white/20 text-[10px] font-mono font-bold uppercase tracking-wider text-rose-100 shadow-sm">
+                              <Sparkles className="w-3 h-3 text-rose-300" />
+                              Visual Story
+                            </span>
+                            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/55 backdrop-blur-md border border-white/20 text-[11px] font-bold text-white group-hover/img:bg-rose-600/85 group-hover/img:border-rose-300/60 transition-colors shadow-sm">
+                              <Maximize2 className="w-3 h-3" />
+                              Zoom
+                            </span>
+                          </div>
+                        </button>
+                      </div>
+                    )}
+
+                    {/* Right Literary Expression Stack (No IDIOM/PHRASE badge, No IPA phonetic pill) */}
+                    <div className={`${currentFlashcard.imageUrl ? 'lg:col-span-5' : 'max-w-4xl'} flex flex-col justify-center gap-4 sm:gap-5 min-w-0`}>
+                      {/* Quoted Idiom Headline */}
+                      <div className="space-y-3">
+                        <div className="flex items-start gap-2 sm:gap-3">
+                          <span
+                            aria-hidden="true"
+                            className="wc-idiom-quote-mark font-serif text-5xl sm:text-6xl leading-[0.75] text-rose-500/45 dark:text-rose-400/50 select-none shrink-0 pt-1"
+                          >
+                            &ldquo;
+                          </span>
+                          <div className="space-y-2.5 min-w-0">
+                            <h2 className={`wc-word-title font-black tracking-tight text-slate-950 dark:text-white leading-[1.08] break-words ${
+                              currentFlashcard.imageUrl
+                                ? 'text-3xl sm:text-4xl lg:text-[2.65rem] xl:text-[2.95rem]'
+                                : 'text-3xl sm:text-5xl md:text-[3.4rem]'
+                            }`}>
+                              {currentFlashcard.word}
+                            </h2>
+                            <button
+                              type="button"
+                              onClick={() => speakWord(currentFlashcard.word)}
+                              title="Listen to idiom pronunciation"
+                              aria-label={`Pronounce ${currentFlashcard.word}`}
+                              className="wc-idiom-listen inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 dark:bg-rose-500/15 dark:hover:bg-rose-500/25 border border-rose-200/90 dark:border-rose-400/30 text-xs font-bold text-rose-700 dark:text-rose-200 transition-all cursor-pointer active:scale-95 group/audio shadow-2xs"
+                            >
+                              <Volume2 className="w-3.5 h-3.5 group-hover/audio:scale-110 transition-transform" />
+                              <span>Listen</span>
+                            </button>
+                          </div>
+                        </div>
+
+                        {/* Mobile-Only Gesture Guidance Ribbon */}
+                        <div className="sm:hidden flex items-center justify-between text-[11px] text-stone-600 dark:text-rose-200/75 py-1.5 px-3 rounded-xl bg-rose-50/75 dark:bg-rose-500/[0.08] border border-rose-200/75 dark:border-rose-400/15">
+                          <span className="flex items-center gap-1 font-semibold">
+                            <ChevronLeft className="w-3.5 h-3.5 text-rose-500 shrink-0" />
+                            <span>Swipe to Navigate</span>
+                            <ChevronRight className="w-3.5 h-3.5 text-rose-500 shrink-0" />
+                          </span>
+                          <span className="flex items-center gap-1 font-bold text-rose-700 dark:text-rose-300">
+                            <Sparkles className="w-3 h-3 shrink-0" />
+                            <span>Tap to Reveal</span>
+                          </span>
+                        </div>
+                      </div>
+
+                      {/* Minimalist Literary Hindi Callout (Clean left-rule, distinct from Word box) */}
+                      <div className="wc-idiom-hindi pl-4 border-l-[3px] border-rose-500 dark:border-rose-400 py-0.5 space-y-0.5">
+                        <span className="wc-idiom-eyebrow inline-flex items-center gap-1 text-[10px] font-mono font-black uppercase tracking-widest text-rose-600 dark:text-rose-300">
+                          <Languages className="w-3 h-3" />
+                          हिंदी भावार्थ
+                        </span>
+                        <h3 className="wc-hindi-text text-lg sm:text-xl lg:text-[1.35rem] font-bold font-sans text-slate-900 dark:text-rose-50 leading-relaxed break-words">
+                          {currentFlashcard.hindi}
+                        </h3>
+                      </div>
+
+                      {/* Open Editorial Figurative Meaning Block */}
+                      <div className="wc-idiom-divider-top pt-3.5 border-t border-rose-200/70 dark:border-rose-500/15 space-y-3">
+                        <div className="space-y-1.5">
+                          <span className="wc-idiom-eyebrow text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-widest text-rose-600 dark:text-rose-300 flex items-center gap-1.5">
+                            <BookOpen className="w-3.5 h-3.5" />
+                            Figurative Meaning
+                          </span>
+                          <p className={`wc-meaning-text font-semibold text-slate-900 dark:text-slate-100 leading-relaxed break-words ${
+                            currentFlashcard.imageUrl
+                              ? 'text-base sm:text-lg lg:text-[1.18rem]'
+                              : 'text-lg sm:text-2xl'
+                          }`}>
+                            {currentFlashcard.meaning}
+                          </p>
+                        </div>
+
+                        <div className="flex items-center gap-2 pt-0.5">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              soundManager.playClick();
+                              setIsCardFlipped(prev => !prev);
+                            }}
+                            className={`px-4 py-2 rounded-xl font-bold text-xs sm:text-sm flex items-center gap-2 transition-all cursor-pointer hover:scale-[1.02] active:scale-95 ${
+                              isCardFlipped
+                                ? 'wc-idiom-ghost-btn bg-rose-50 dark:bg-rose-500/15 hover:bg-rose-100 dark:hover:bg-rose-500/25 text-rose-800 dark:text-rose-100 border border-rose-200/90 dark:border-rose-400/30 shadow-2xs'
+                                : 'wc-idiom-primary-btn bg-gradient-to-r from-rose-600 via-rose-500 to-pink-600 hover:from-rose-500 hover:to-pink-500 text-white shadow-[0_8px_20px_rgba(225,29,72,0.3)]'
+                            }`}
+                          >
+                            {isCardFlipped ? (
+                              <>
+                                <EyeOff className="w-4 h-4" />
+                                <span>Hide Story Details</span>
+                              </>
+                            ) : (
+                              <>
+                                <Eye className="w-4 h-4" />
+                                <span>Reveal Origin &amp; Usage</span>
+                              </>
+                            )}
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ) : (
                 <div className={`relative z-10 py-3 sm:py-4 flex-1 ${
                   currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
                     ? 'grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-x-6 lg:gap-y-4 items-stretch'
@@ -2745,13 +2927,11 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                           <BookOpen className="wc-accent-icon w-3.5 h-3.5 text-[#EA580C] dark:text-amber-300 shrink-0" />
                         )}
                         <span>
-                          {currentFlashcard.type === 'idiom'
-                            ? 'Exam Idiom'
-                            : currentFlashcard.type === 'ows'
-                              ? 'OWS Definition'
-                              : currentFlashcard.type === 'root'
-                                ? 'Root Family'
-                                : 'Exam Meaning'}
+                          {currentFlashcard.type === 'ows'
+                            ? 'OWS Definition'
+                            : currentFlashcard.type === 'root'
+                              ? 'Root Family'
+                              : 'Exam Meaning'}
                         </span>
                       </div>
                       
@@ -2899,14 +3079,24 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     )}
 
                     </div>
+                    </div>
+                  </div>
+                )}
 
-                    <div className={
-                      currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
-                        ? isCardFlipped
-                          ? 'lg:col-span-12 lg:row-start-3 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121528] border border-[#E5E7EB] dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(15,23,42,0.07)]'
-                          : 'lg:col-span-12 lg:row-start-3'
-                        : ''
-                    }>
+                {/* Shared Full-Width Active Recall / Flipped Details Section */}
+                <div className={`relative z-10 ${
+                  currentFlashcard.type === 'idiom'
+                    ? isCardFlipped
+                      ? 'wc-idiom-flipped-panel mb-4 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white/90 dark:bg-[#16101B] border border-rose-200/85 dark:border-rose-500/20 shadow-[0_8px_28px_-10px_rgba(190,18,60,0.12)] dark:shadow-none'
+                      : 'mb-4'
+                    : currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
+                      ? isCardFlipped
+                        ? 'mb-4 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121528] border border-[#E5E7EB] dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(15,23,42,0.07)]'
+                        : 'mb-4'
+                      : isCardFlipped
+                        ? 'mb-4 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#121528] border border-slate-200/80 dark:border-white/10 shadow-xs'
+                        : 'mb-3'
+                }`}>
                     {isCardFlipped ? (
                       <div className={`space-y-4 animate-fade-in text-sm sm:text-base ${
                         currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
@@ -3203,16 +3393,24 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             soundManager.playClick();
                             setIsCardFlipped(true);
                           }}
-                          className={`${currentFlashcard.imageUrl && currentFlashcard.type !== 'root' ? '' : 'mt-3'} wc-recall-tray p-3.5 sm:p-4 rounded-2xl bg-[#FFF9F2] dark:bg-white/[0.03] hover:bg-[#FFF3E4] dark:hover:bg-white/[0.06] border border-orange-200/75 dark:border-white/10 transition-all cursor-pointer group/teaser shadow-2xs`}
+                          className={`${
+                            currentFlashcard.type === 'idiom'
+                              ? 'wc-idiom-recall-tray bg-rose-50/75 dark:bg-rose-500/[0.05] hover:bg-rose-50 dark:hover:bg-rose-500/[0.08] border-rose-200/80 dark:border-rose-400/20'
+                              : 'wc-recall-tray bg-[#FFF9F2] dark:bg-white/[0.03] hover:bg-[#FFF3E4] dark:hover:bg-white/[0.06] border-orange-200/75 dark:border-white/10'
+                          } p-3.5 sm:p-4 rounded-2xl border transition-all cursor-pointer group/teaser shadow-2xs`}
                         >
-                          <div className="wc-card-divider flex items-center justify-between gap-2 pb-2.5 mb-3 border-b border-orange-200/60 dark:border-white/5">
-                            <span className="text-xs font-bold font-sans text-stone-700 dark:text-slate-300 flex items-center gap-1.5 shrink-0">
-                              <Brain className="wc-accent-icon w-4 h-4 text-[#EA580C] dark:text-amber-400 shrink-0" />
-                              <span>Active Recall Challenge</span>
+                          <div className={`${
+                            currentFlashcard.type === 'idiom'
+                              ? 'wc-idiom-divider border-rose-200/65 dark:border-rose-500/15'
+                              : 'wc-card-divider border-orange-200/60 dark:border-white/5'
+                          } flex items-center justify-between gap-2 pb-2.5 mb-3 border-b`}>
+                            <span className="text-xs font-bold font-sans text-stone-700 dark:text-slate-200 flex items-center gap-1.5 shrink-0">
+                              <Brain className={`${currentFlashcard.type === 'idiom' ? 'wc-idiom-icon text-rose-500 dark:text-rose-400' : 'wc-accent-icon text-[#EA580C] dark:text-amber-400'} w-4 h-4 shrink-0`} />
+                              <span>{currentFlashcard.type === 'idiom' ? 'Story & Origin Recall' : 'Active Recall Challenge'}</span>
                             </span>
-                            <span className="wc-eyebrow text-xs font-bold text-[#C2410C] dark:text-amber-400 group-hover/teaser:translate-x-0.5 transition-transform flex items-center gap-0.5 shrink-0">
+                            <span className={`${currentFlashcard.type === 'idiom' ? 'wc-idiom-eyebrow text-rose-700 dark:text-rose-300' : 'wc-eyebrow text-[#C2410C] dark:text-amber-400'} text-xs font-bold group-hover/teaser:translate-x-0.5 transition-transform flex items-center gap-0.5 shrink-0`}>
                               <span>Tap to Reveal</span>
-                              <ChevronRight className="wc-accent-icon w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
+                              <ChevronRight className={`${currentFlashcard.type === 'idiom' ? 'wc-idiom-icon text-rose-500 dark:text-rose-400' : 'wc-accent-icon text-[#EA580C] dark:text-amber-400'} w-3.5 h-3.5`} />
                             </span>
                           </div>
 
@@ -3242,7 +3440,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                                 <Lightbulb className="w-3.5 h-3.5" />
                               </div>
                               <div className="min-w-0">
-                                <div className="wc-label-plum text-[10px] font-mono uppercase font-bold text-purple-700 dark:text-purple-400">Memory Trick</div>
+                                <div className="wc-label-plum text-[10px] font-mono uppercase font-bold text-purple-700 dark:text-purple-400">{currentFlashcard.type === 'idiom' ? 'Origin & Trick' : 'Memory Trick'}</div>
                                 <div className="wc-word-title text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">{currentFlashcard.mnemonic ? 'Available' : 'Standard'}</div>
                               </div>
                             </div>
@@ -3260,16 +3458,22 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         </div>
                       )
                     )}
-                    </div>
-                  </div>
                 </div>
 
                 {/* 4. Bottom Navigation Bar */}
-                <div className="wc-card-divider-top relative z-10 flex items-center justify-between gap-2 sm:gap-4 pt-4 sm:pt-5 border-t border-orange-100/90 dark:border-white/10">
+                <div className={`${
+                  currentFlashcard.type === 'idiom'
+                    ? 'wc-idiom-divider-top border-rose-200/70 dark:border-rose-500/15'
+                    : 'wc-card-divider-top border-orange-100/90 dark:border-white/10'
+                } relative z-10 flex items-center justify-between gap-2 sm:gap-4 pt-4 sm:pt-5 border-t`}>
                   <button
                     type="button"
                     onClick={handlePrevCard}
-                    className="wc-secondary-btn flex-1 sm:flex-initial px-4 sm:px-7 py-3 rounded-2xl bg-white dark:bg-white/[0.08] hover:bg-orange-50/90 dark:hover:bg-white/15 text-stone-900 dark:text-white text-xs sm:text-sm font-black transition-all cursor-pointer shadow-2xs hover:-translate-x-0.5 active:translate-x-0 border border-orange-200/85 dark:border-white/15 flex items-center justify-center gap-1.5"
+                    className={`${
+                      currentFlashcard.type === 'idiom'
+                        ? 'wc-idiom-secondary-btn hover:bg-rose-50 dark:hover:bg-rose-500/15 border-rose-200/85 dark:border-rose-400/20'
+                        : 'wc-secondary-btn hover:bg-orange-50/90 dark:hover:bg-white/15 border-orange-200/85 dark:border-white/15'
+                    } flex-1 sm:flex-initial px-4 sm:px-7 py-3 rounded-2xl bg-white dark:bg-white/[0.08] text-stone-900 dark:text-white text-xs sm:text-sm font-black transition-all cursor-pointer shadow-2xs hover:-translate-x-0.5 active:translate-x-0 border flex items-center justify-center gap-1.5`}
                   >
                     <ChevronLeft className="w-4 h-4" />
                     <span>Prev</span>
@@ -3291,7 +3495,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     className={`flex-1 sm:flex-initial px-5 sm:px-8 py-3 rounded-2xl ${
                       vocabTypeFilter === 'root'
                         ? 'bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white shadow-[0_8px_20px_rgba(16,185,129,0.28)]'
-                        : 'wc-primary-btn bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white shadow-[0_8px_22px_rgba(234,88,12,0.3)]'
+                        : currentFlashcard.type === 'idiom'
+                          ? 'wc-idiom-primary-btn bg-gradient-to-r from-rose-600 via-rose-500 to-pink-600 hover:from-rose-500 hover:to-pink-500 text-white shadow-[0_8px_22px_rgba(225,29,72,0.3)]'
+                          : 'wc-primary-btn bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white shadow-[0_8px_22px_rgba(234,88,12,0.3)]'
                     } text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer flex items-center justify-center gap-1.5 hover:scale-[1.02] active:scale-[0.98]`}
                   >
                     <span>Next</span>
@@ -3300,19 +3506,49 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
 
                 {/* 5. Quick Tip Footer */}
-                <div className="wc-tip-banner relative z-10 mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 text-xs text-[#9A3412] dark:text-amber-300 font-medium bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.04] p-3.5 rounded-2xl border border-orange-200/80 dark:border-amber-500/20">
+                <div className={`${
+                  currentFlashcard.type === 'idiom'
+                    ? 'wc-idiom-tip text-rose-900 dark:text-rose-200 bg-gradient-to-r from-rose-50 via-[#FFF8F9] to-white dark:bg-none dark:bg-rose-500/[0.06] border-rose-200/80 dark:border-rose-400/20'
+                    : 'wc-tip-banner text-[#9A3412] dark:text-amber-300 bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:bg-none dark:bg-amber-500/[0.04] border-orange-200/80 dark:border-amber-500/20'
+                } relative z-10 mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 text-xs font-medium p-3.5 rounded-2xl border`}>
                   <div className="flex items-center gap-2.5 min-w-0">
-                    <div className="wc-primary-btn w-7 h-7 rounded-lg bg-gradient-to-br from-[#F97316] to-[#EA580C] text-white dark:bg-none dark:bg-amber-500/20 dark:text-amber-400 flex items-center justify-center shrink-0 shadow-2xs">
+                    <div className={`${
+                      currentFlashcard.type === 'idiom'
+                        ? 'wc-idiom-primary-btn bg-gradient-to-br from-rose-600 to-pink-600 dark:bg-none dark:bg-rose-500/25 dark:text-rose-200'
+                        : 'wc-primary-btn bg-gradient-to-br from-[#F97316] to-[#EA580C] dark:bg-none dark:bg-amber-500/20 dark:text-amber-400'
+                    } w-7 h-7 rounded-lg text-white flex items-center justify-center shrink-0 shadow-2xs`}>
                       <Lightbulb className="w-4 h-4" />
                     </div>
-                    <span className="leading-relaxed"><strong>Active Recall Tip:</strong> Guess the Hindi meaning and at least 2 synonyms in your mind before tapping &quot;Flip to Reveal&quot;.</span>
+                    <span className="leading-relaxed">
+                      {currentFlashcard.type === 'idiom' ? (
+                        <><strong>Story Recall Tip:</strong> Visualize the scene first and guess the figurative meaning before tapping &quot;Reveal Origin &amp; Usage&quot;.</>
+                      ) : (
+                        <><strong>Active Recall Tip:</strong> Guess the Hindi meaning and at least 2 synonyms in your mind before tapping &quot;Flip to Reveal&quot;.</>
+                      )}
+                    </span>
                   </div>
-                  <div className="wc-kbd-wrap hidden lg:flex items-center gap-2 shrink-0 text-[11px] font-mono text-stone-600 dark:text-slate-400 bg-white dark:bg-white/[0.05] px-2.5 py-1 rounded-xl border border-orange-200/75 dark:border-white/10 shadow-2xs">
-                    <kbd className="wc-kbd px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">Space</kbd>
+                  <div className={`${
+                    currentFlashcard.type === 'idiom'
+                      ? 'wc-idiom-kbd-wrap border-rose-200/75 dark:border-rose-400/15'
+                      : 'wc-kbd-wrap border-orange-200/75 dark:border-white/10'
+                  } hidden lg:flex items-center gap-2 shrink-0 text-[11px] font-mono text-stone-600 dark:text-slate-400 bg-white dark:bg-white/[0.05] px-2.5 py-1 rounded-xl border shadow-2xs`}>
+                    <kbd className={`${
+                      currentFlashcard.type === 'idiom'
+                        ? 'wc-idiom-kbd bg-rose-50 border-rose-200/80 text-rose-700 dark:text-rose-200'
+                        : 'wc-kbd bg-orange-50 border-orange-200/80 text-[#C2410C] dark:text-slate-200'
+                    } px-1.5 py-0.5 rounded dark:bg-white/10 dark:border-white/10 font-bold`}>Space</kbd>
                     <span>Flip</span>
                     <span className="opacity-40">•</span>
-                    <kbd className="wc-kbd px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">←</kbd>
-                    <kbd className="wc-kbd px-1.5 py-0.5 rounded bg-orange-50 dark:bg-white/10 border border-orange-200/80 dark:border-white/10 font-bold text-[#C2410C] dark:text-slate-200">→</kbd>
+                    <kbd className={`${
+                      currentFlashcard.type === 'idiom'
+                        ? 'wc-idiom-kbd bg-rose-50 border-rose-200/80 text-rose-700 dark:text-rose-200'
+                        : 'wc-kbd bg-orange-50 border-orange-200/80 text-[#C2410C] dark:text-slate-200'
+                    } px-1.5 py-0.5 rounded dark:bg-white/10 dark:border-white/10 font-bold`}>←</kbd>
+                    <kbd className={`${
+                      currentFlashcard.type === 'idiom'
+                        ? 'wc-idiom-kbd bg-rose-50 border-rose-200/80 text-rose-700 dark:text-rose-200'
+                        : 'wc-kbd bg-orange-50 border-orange-200/80 text-[#C2410C] dark:text-slate-200'
+                    } px-1.5 py-0.5 rounded dark:bg-white/10 dark:border-white/10 font-bold`}>→</kbd>
                     <span>Navigate</span>
                   </div>
                 </div>

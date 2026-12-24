@@ -1918,6 +1918,153 @@
     color: #8C3B0C !important;
   }
 
+  /* 11. Distinct Archival Burgundy-Rose Idiom Storyboard Card (Warm Parchment Only) */
+  html.warm-cream #root .wc-idiom-aura {
+    background: linear-gradient(135deg, rgba(158, 42, 64, 0.14) 0%, rgba(180, 90, 95, 0.08) 50%, rgba(122, 30, 49, 0.12) 100%) !important;
+    opacity: 0.42 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-card {
+    background: linear-gradient(168deg, #FFFDFB 0%, #FAF1EE 100%) !important;
+    border-color: #DFC4BE !important;
+    box-shadow: 0 2px 6px rgba(62, 22, 30, 0.04), 0 14px 36px -14px rgba(122, 30, 49, 0.13), 0 28px 56px -28px rgba(122, 30, 49, 0.12) !important;
+  }
+
+  html.warm-cream #root .wc-idiom-divider {
+    border-bottom-color: #E7D0CB !important;
+  }
+
+  html.warm-cream #root .wc-idiom-divider-top {
+    border-top-color: #E7D0CB !important;
+  }
+
+  html.warm-cream #root .wc-idiom-meta {
+    background-color: #F6E6E4 !important;
+    border-color: #DEC0BA !important;
+    color: #6E1C2D !important;
+  }
+
+  html.warm-cream #root .wc-idiom-freq {
+    background-color: #F9ECEA !important;
+    border-color: #E3C9C4 !important;
+    color: #842537 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-icon {
+    color: #9E2A40 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-quote-mark {
+    color: rgba(158, 42, 64, 0.42) !important;
+  }
+
+  html.warm-cream #root .wc-idiom-eyebrow {
+    color: #8E2338 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-hindi {
+    border-left-color: #9E2A40 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-listen {
+    background-color: #F7E9E6 !important;
+    border-color: #DFC2BC !important;
+    color: #7A1E31 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-listen:hover {
+    background-color: #F0DCD8 !important;
+    border-color: #CE9FA0 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-frame {
+    border-color: #D9B7B0 !important;
+    box-shadow: 0 20px 44px -16px rgba(96, 26, 40, 0.24), 0 4px 12px -4px rgba(42, 20, 24, 0.08) !important;
+    --tw-ring-color: rgba(122, 30, 49, 0.1) !important;
+  }
+
+  html.warm-cream #root .wc-idiom-frame:hover {
+    border-color: #B46A72 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-primary-btn,
+  html.warm-cream #root .wc-idiom-primary-btn * {
+    color: #FFFDF8 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-primary-btn {
+    background: linear-gradient(135deg, #9E2A40 0%, #7A1E31 100%) !important;
+    border-color: #671728 !important;
+    box-shadow: 0 4px 14px -3px rgba(122, 30, 49, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+  }
+
+  html.warm-cream #root .wc-idiom-primary-btn:hover {
+    background: linear-gradient(135deg, #B2334B 0%, #6D192B 100%) !important;
+  }
+
+  html.warm-cream #root .wc-idiom-ghost-btn {
+    background-color: #F7EAE7 !important;
+    border-color: #DEC0BA !important;
+    color: #7A1E31 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-ghost-btn:hover {
+    background-color: #EFDDD9 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-secondary-btn {
+    background-color: #FFFDF9 !important;
+    border-color: #DEC5BF !important;
+    color: #2B1A1D !important;
+  }
+
+  html.warm-cream #root .wc-idiom-secondary-btn:hover {
+    background-color: #F8ECE9 !important;
+    border-color: #C99FA0 !important;
+    color: #7A1E31 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-progress-track {
+    background-color: #EDDCD8 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-progress-fill {
+    background: linear-gradient(90deg, #9E2A40 0%, #7A1E31 100%) !important;
+  }
+
+  html.warm-cream #root .wc-idiom-flipped-panel {
+    background-color: #FFFDFB !important;
+    border-color: #E2C7C1 !important;
+    box-shadow: 0 6px 20px -12px rgba(122, 30, 49, 0.14) !important;
+  }
+
+  html.warm-cream #root .wc-idiom-recall-tray {
+    background-color: #F6ECEA !important;
+    border-color: #E0C5BF !important;
+  }
+
+  html.warm-cream #root .wc-idiom-recall-tray:hover {
+    background-color: #F1E3E0 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-tip {
+    background: linear-gradient(90deg, #F7EAE7 0%, #FAF1EF 60%, #FCF6F4 100%) !important;
+    border-color: #E0C5BF !important;
+    color: #6B1F2E !important;
+  }
+
+  html.warm-cream #root .wc-idiom-kbd-wrap {
+    background-color: #FFFDFB !important;
+    border-color: #DEC5BF !important;
+    color: #5E4347 !important;
+  }
+
+  html.warm-cream #root .wc-idiom-kbd {
+    background-color: #F5E8E5 !important;
+    border-color: #D9B7B0 !important;
+    color: #7A1E31 !important;
+  }
+
   /* App Titles & Headings → Plus Jakarta Sans Bold with editorial tracking */
   h1, h2, h3, h4, h5, h6, .font-heading, .app-title {
     font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
