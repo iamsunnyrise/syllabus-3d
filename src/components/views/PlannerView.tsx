@@ -508,35 +508,38 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
         </div>
       </div>
 
-      {/* ═══════════════ 1. STUDY PLANNER EXECUTIVE HERO HEADER ═══════════════ */}
-      <div className="relative p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 shadow-xs sm:shadow-sm overflow-hidden print:hidden">
-        <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-amber-500/60 dark:via-amber-400/60 to-transparent pointer-events-none" />
-        <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-amber-500/[0.06] dark:bg-amber-500/[0.09] blur-3xl pointer-events-none" />
+      {/* ═══════════════ 1. UNIFIED STUDY PLANNER COMMAND DECK (HERO + STREAK) ═══════════════ */}
+      <div className="planner-streak-banner relative rounded-2xl sm:rounded-3xl bg-white dark:bg-gradient-to-b dark:from-[#13151C] dark:to-[#0F1117] border border-[#E5E7EB] dark:border-white/[0.08] shadow-[0_1px_3px_rgba(15,23,42,0.04),0_10px_28px_-14px_rgba(15,23,42,0.08)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_20px_48px_-16px_rgba(0,0,0,0.8)] overflow-hidden print:hidden">
+        <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-[#EA580C]/70 dark:via-orange-400/60 to-transparent pointer-events-none" />
+        <div className="absolute -top-24 right-0 w-72 h-56 rounded-full bg-orange-400/[0.06] dark:bg-orange-500/[0.07] blur-3xl pointer-events-none" />
 
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 relative z-10">
-          <div className="flex items-start sm:items-center gap-3.5 sm:gap-4 min-w-0">
-            <SectionBadgeIcon section="planner" size="lg" className="shrink-0 mt-0.5 sm:mt-0" />
-            <div className="min-w-0 space-y-1.5">
+        {/* Top Row: Identity, Exam Context & Primary Actions */}
+        <div className="relative z-10 p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-3.5">
+          <div className="flex items-center gap-3.5 min-w-0">
+            <SectionBadgeIcon section="planner" size="lg" className="shrink-0" />
+            <div className="min-w-0 space-y-1">
               <div className="flex items-center gap-2 flex-wrap">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/12 dark:bg-amber-500/15 border border-amber-500/25 text-amber-800 dark:text-amber-300 text-[11px] font-bold">
-                  <Calendar className="w-3 h-3 text-amber-600 dark:text-amber-400" />
-                  <span className="font-mono tabular-nums">{new Date().toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' })}</span>
+                <h1 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight leading-none">
+                  Study Planner
+                </h1>
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FFF7ED] dark:bg-amber-500/12 border border-[#FED7AA] dark:border-amber-400/25 text-[#9A3412] dark:text-amber-300 text-[11px] font-bold">
+                  <Calendar className="w-3 h-3 text-[#EA580C] dark:text-amber-400" />
+                  <span className="font-mono tabular-nums">{new Date().toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' })}</span>
                 </span>
                 {currentExam && (
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-white/[0.07] text-[11px] font-bold text-slate-700 dark:text-slate-200 border border-slate-200/70 dark:border-white/10">
-                    <Target className="w-3 h-3 text-amber-500" />
+                  <span className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-white/[0.06] text-[11px] font-bold text-slate-700 dark:text-zinc-200 border border-slate-200/80 dark:border-white/[0.09]">
+                    <Target className="w-3 h-3 text-[#EA580C] dark:text-amber-400" />
                     <span>{currentExam.name}</span>
                   </span>
                 )}
               </div>
-              <h1 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 dark:text-white tracking-tight leading-tight">
-                Study Planner
-              </h1>
+              <p className="text-xs text-slate-500 dark:text-zinc-400 font-medium truncate">
+                Plan daily sprints, protect your streak, and stay ahead of your exam timeline.
+              </p>
             </div>
           </div>
 
-          {/* Primary Action Buttons */}
-          <div className="flex items-center gap-2.5 w-full lg:w-auto self-stretch lg:self-auto justify-stretch sm:justify-end shrink-0">
+          <div className="flex items-center gap-2 w-full lg:w-auto justify-stretch sm:justify-end shrink-0">
             {onOpenBacklogRescue && (
               <button
                 type="button"
@@ -544,10 +547,10 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   soundManager.playClick();
                   onOpenBacklogRescue();
                 }}
-                className="flex-1 lg:flex-initial h-10 sm:h-11 px-3.5 sm:px-4 rounded-xl sm:rounded-2xl text-xs sm:text-[13px] font-bold bg-amber-500/10 hover:bg-amber-500/20 text-amber-800 dark:bg-amber-500/15 dark:hover:bg-amber-500/25 dark:text-amber-300 border border-amber-500/35 transition-all active:scale-[0.98] cursor-pointer shadow-xs flex items-center justify-center gap-2 shrink-0"
+                className="flex-1 lg:flex-initial h-10 px-3.5 sm:px-4 rounded-xl text-xs sm:text-[13px] font-bold bg-[#FFF7ED] hover:bg-[#FFEDD5] text-[#9A3412] dark:bg-white/[0.05] dark:hover:bg-white/[0.09] dark:text-amber-300 border border-[#FED7AA] dark:border-white/[0.1] transition-all active:scale-[0.98] cursor-pointer flex items-center justify-center gap-1.5 shrink-0"
                 title="Backlog Rescue - Rebalance overdue targets"
               >
-                <Zap className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+                <Zap className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
                 <span>Backlog Rescue</span>
               </button>
             )}
@@ -559,50 +562,46 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                 setTargetDate(getTodayDateString());
                 setShowAddModal(true);
               }}
-              className="flex-1 lg:flex-initial h-10 sm:h-11 px-4 sm:px-5 rounded-xl sm:rounded-2xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 text-xs sm:text-[13px] font-black shadow-md shadow-amber-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer active:scale-[0.98]"
+              className="dashboard-add-task-btn flex-1 lg:flex-initial h-10 px-4 sm:px-5 rounded-xl bg-gradient-to-b from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-xs sm:text-[13px] font-bold shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_4px_14px_-2px_rgba(234,88,12,0.35)] border border-[#C2410C]/40 dark:border-orange-400/30 transition-all flex items-center justify-center gap-1.5 cursor-pointer active:scale-[0.98]"
               title="Add Target"
             >
-              <Plus className="w-4 h-4 stroke-[3]" />
+              <Plus className="w-4 h-4 stroke-[2.75]" />
               <span>Add Target</span>
             </button>
           </div>
         </div>
-      </div>
 
-      {/* 2. STREAK & MOMENTUM COMMAND BANNER */}
-      <div className="planner-streak-banner rounded-2xl sm:rounded-3xl p-4 sm:p-5 bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl text-slate-900 dark:text-white border border-amber-300/80 dark:border-amber-500/30 shadow-xs sm:shadow-sm relative overflow-hidden group print:hidden">
-        <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-amber-400 to-transparent opacity-80 pointer-events-none" />
-        <div className="absolute -top-12 -left-12 w-48 h-48 bg-amber-500/10 dark:bg-amber-500/20 rounded-full blur-3xl pointer-events-none group-hover:bg-amber-500/15 dark:group-hover:bg-amber-500/25 transition-all duration-700" />
-        <div className="absolute -bottom-12 -right-12 w-48 h-48 bg-orange-500/10 dark:bg-orange-500/15 rounded-full blur-3xl pointer-events-none group-hover:bg-orange-500/15 dark:group-hover:bg-orange-500/20 transition-all duration-700" />
-
-        <div className="relative z-10 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
-          {/* Left: Flame Emblem + Streak Stat */}
-          <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
-            <div className="relative shrink-0">
-              <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-tr from-amber-500/20 via-orange-500/15 to-amber-400/30 dark:from-amber-500/25 dark:via-orange-500/20 dark:to-amber-400/35 border border-amber-400/50 backdrop-blur-md flex items-center justify-center shadow-md shadow-amber-500/15 group-hover:scale-105 transition-transform">
-                <Flame className="w-6 h-6 sm:w-7 sm:h-7 text-amber-500 fill-amber-500" />
-              </div>
+        {/* Bottom Docked Strip: Live Streak, 7-Day Consistency Matrix & Quick Sprint */}
+        <div className="relative z-10 px-4 sm:px-5 py-3 border-t border-slate-200/75 dark:border-white/[0.07] bg-slate-50/70 dark:bg-white/[0.02] flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">
+          {/* Streak Summary */}
+          <div className="flex items-center gap-3 min-w-0">
+            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#F97316]/15 to-amber-500/15 dark:from-orange-500/20 dark:to-amber-400/10 border border-[#FED7AA] dark:border-orange-400/25 flex items-center justify-center shrink-0">
+              <Flame className="w-4.5 h-4.5 text-[#EA580C] dark:text-amber-400 fill-[#F97316] dark:fill-amber-400" />
             </div>
-
             <div className="min-w-0">
               <div className="flex items-center gap-2 flex-wrap">
-                <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight leading-none">
-                  {profile.currentStreak || 7} Day Study Streak
+                <h2 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white tracking-tight leading-none">
+                  {profile.currentStreak || 7} Day Streak
                 </h2>
-                <span className="streak-conquered-badge px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-400/20 text-amber-900 dark:text-amber-300 border border-amber-300 dark:border-amber-400/40 text-[11px] font-black font-mono tabular-nums flex items-center gap-1 shadow-2xs">
-                  <Sparkles className="w-3 h-3 text-amber-700 dark:text-amber-300" />
+                <span className="streak-conquered-badge px-2 py-0.5 rounded-full bg-amber-100/90 dark:bg-amber-500/15 text-[#92400E] dark:text-amber-300 border border-amber-300/80 dark:border-amber-400/30 text-[10.5px] font-bold font-mono tabular-nums flex items-center gap-1">
+                  <Sparkles className="w-2.5 h-2.5" />
                   <span>{todayProgressPercent}% Today</span>
                 </span>
               </div>
-              <p className="text-xs sm:text-[13px] text-slate-500 dark:text-slate-400 font-medium mt-1 leading-snug">
-                Personal best:{' '}
-                <span className="streak-record-val text-amber-900 dark:text-amber-300 font-bold tabular-nums whitespace-nowrap">{profile.longestStreak || 24} days</span>
+              <p className="text-[11px] sm:text-xs text-slate-500 dark:text-zinc-400 font-medium mt-0.5">
+                Best:{' '}
+                <span className="streak-record-val text-slate-800 dark:text-amber-300 font-bold tabular-nums">{profile.longestStreak || 24} days</span>
+                <span className="mx-1.5 opacity-40">•</span>
+                <span className="streak-target-status font-semibold text-slate-700 dark:text-zinc-300 inline-flex items-center gap-1">
+                  <CheckCircle2 className="w-3 h-3 text-emerald-500" />
+                  <span>{completedTodayCount}/{totalTodayCount} Done</span>
+                </span>
               </p>
             </div>
           </div>
 
-          {/* Center: Interactive 7-Day Consistency Week Strip */}
-          <div className="streak-week-strip flex items-center gap-1.5 sm:gap-2 px-3 py-2 rounded-2xl bg-white/90 dark:bg-black/40 border border-amber-300/80 dark:border-white/15 backdrop-blur-md self-center lg:self-auto overflow-x-auto no-scrollbar shadow-inner">
+          {/* Center: Compact Interactive 7-Day Consistency Strip */}
+          <div className="streak-week-strip flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-white dark:bg-[#0B0D12]/90 border border-slate-200/80 dark:border-white/[0.08] self-center lg:self-auto overflow-x-auto no-scrollbar">
             {weekDays.map((wd) => {
               const isCurrentDay = wd.isToday;
               const dayTasksList = filteredTasks.filter(t => t.scheduledDate === wd.dateStr);
@@ -613,14 +612,14 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               return (
                 <div
                   key={wd.dateStr}
-                  className={`streak-day-card flex flex-col items-center justify-center w-8 sm:w-9 py-1 rounded-xl transition-all cursor-pointer ${
+                  className={`streak-day-card flex flex-col items-center justify-center w-9 py-1 rounded-lg transition-all cursor-pointer ${
                     isCurrentDay
-                      ? 'bg-gradient-to-b from-amber-400 to-amber-500 text-slate-950 font-black shadow-lg shadow-amber-500/40 ring-2 ring-amber-400 scale-105'
+                      ? 'bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white font-black shadow-sm shadow-orange-500/25 ring-1 ring-orange-400/50 scale-[1.03]'
                       : allDone
-                      ? 'bg-emerald-100 text-emerald-900 border border-emerald-300 dark:bg-emerald-500/30 dark:text-emerald-200 dark:border-emerald-400/40 shadow-2xs'
+                      ? 'bg-emerald-50 text-emerald-800 border border-emerald-200 dark:bg-emerald-500/20 dark:text-emerald-200 dark:border-emerald-400/30'
                       : dayDone
-                      ? 'bg-amber-100 text-amber-900 border border-amber-300 dark:bg-amber-500/30 dark:text-amber-200 dark:border-amber-400/40 shadow-2xs'
-                      : 'bg-slate-100/90 hover:bg-slate-200 text-slate-800 border border-slate-200/90 dark:bg-white/10 dark:hover:bg-white/20 dark:text-white dark:border-white/15 shadow-2xs'
+                      ? 'bg-amber-50 text-amber-800 border border-amber-200 dark:bg-amber-500/20 dark:text-amber-200 dark:border-amber-400/30'
+                      : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border border-slate-200/70 dark:bg-white/[0.04] dark:hover:bg-white/[0.09] dark:text-zinc-300 dark:border-white/[0.06]'
                   }`}
                   onClick={() => {
                     soundManager.playClick();
@@ -630,22 +629,22 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   title={`${wd.dayName} (${wd.dateStr}): ${dayTotal} targets`}
                 >
                   <span
-                    className={`streak-day-name text-[9.5px] font-mono uppercase font-black ${
-                      isCurrentDay ? 'text-slate-950' : 'text-slate-600 dark:text-amber-300'
+                    className={`streak-day-name text-[9px] font-mono uppercase font-bold ${
+                      isCurrentDay ? 'text-orange-50' : 'text-slate-500 dark:text-zinc-400'
                     }`}
                   >
                     {wd.dayName.slice(0, 2)}
                   </span>
                   <span
-                    className={`streak-day-num text-[12px] font-mono font-black mt-0.5 tabular-nums ${
-                      isCurrentDay ? 'text-slate-950' : 'text-slate-900 dark:text-white'
+                    className={`streak-day-num text-[11.5px] font-mono font-black tabular-nums leading-tight ${
+                      isCurrentDay ? 'text-white' : 'text-slate-900 dark:text-white'
                     }`}
                   >
                     {wd.dayNum}
                   </span>
                   <span
-                    className={`streak-day-dot text-[10px] mt-0.5 font-black ${
-                      isCurrentDay ? 'text-slate-950' : 'text-amber-700 dark:text-amber-400'
+                    className={`streak-day-dot text-[8px] leading-none mt-0.5 font-black ${
+                      isCurrentDay ? 'text-white' : allDone ? 'text-emerald-600 dark:text-emerald-400' : dayDone ? 'text-amber-600 dark:text-amber-400' : 'text-slate-400 dark:text-zinc-600'
                     }`}
                   >
                     {isCurrentDay ? '●' : allDone ? '✓' : dayDone ? '★' : '·'}
@@ -655,36 +654,25 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
             })}
           </div>
 
-          {/* Right: Quick Target Status & Action */}
-          <div className="flex items-center justify-between sm:justify-end gap-3 shrink-0">
-            <div className="text-right hidden sm:block">
-              <div
-                className="streak-target-status text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1.5 justify-end"
-              >
-                <CheckCircle2 className="w-3.5 h-3.5 text-amber-500" />
-                <span>{completedTodayCount} of {totalTodayCount} Done</span>
-              </div>
-            </div>
-
-            {onOpenFocusChamber && (
-              <button
-                type="button"
-                onClick={() => {
-                  soundManager.playClick();
-                  haptics.medium();
-                  onOpenFocusChamber();
-                }}
-                className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-black text-xs shadow-lg shadow-amber-500/25 flex items-center gap-1.5 transition-all active:scale-95 cursor-pointer shrink-0"
-              >
-                <Play className="w-3.5 h-3.5 fill-current" />
-                <span>Quick Sprint</span>
-              </button>
-            )}
-          </div>
+          {/* Right: Quick Sprint Trigger */}
+          {onOpenFocusChamber && (
+            <button
+              type="button"
+              onClick={() => {
+                soundManager.playClick();
+                haptics.medium();
+                onOpenFocusChamber();
+              }}
+              className="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-white/[0.08] dark:hover:bg-white/[0.14] text-white border border-slate-800 dark:border-white/[0.12] font-bold text-xs flex items-center justify-center gap-1.5 transition-all active:scale-95 cursor-pointer shrink-0 shadow-xs"
+            >
+              <Play className="w-3.5 h-3.5 fill-current text-orange-400" />
+              <span>Quick Sprint</span>
+            </button>
+          )}
         </div>
       </div>
 
-      {/* 3. FOUR CLEAN METRIC SUMMARY CARDS */}
+      {/* 3. FOUR COMPACT KPI SUMMARY CARDS */}
       {(() => {
         const studyProgressPercent = totalPlannedMinutes > 0 ? Math.min(100, Math.round((completedMinutes / totalPlannedMinutes) * 100)) : 0;
         const targetsCompletedRate = plannerTasks.length > 0 ? Math.round((completedTasks.length / plannerTasks.length) * 100) : 0;
@@ -692,172 +680,140 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
         const xpPercent = Math.min(100, Math.round((xpCurrent / 300) * 100));
 
         return (
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 print:hidden">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-3.5 print:hidden">
             {/* Card 1: Daily Progress */}
-            <div className="group relative rounded-2xl sm:rounded-3xl p-4 sm:p-5 bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 hover:border-amber-500/45 shadow-xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between overflow-hidden select-none">
+            <div className="group relative rounded-2xl p-3.5 sm:p-4 bg-white dark:bg-[#111319] border border-[#E5E7EB] dark:border-white/[0.08] hover:border-orange-300 dark:hover:border-orange-400/35 shadow-[0_1px_2px_rgba(15,23,42,0.03)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between gap-2.5 overflow-hidden select-none">
               <div className="flex items-center justify-between gap-2">
-                <div className="w-9 sm:w-10 h-9 sm:h-10 rounded-xl sm:rounded-2xl bg-amber-500/10 dark:bg-amber-500/15 border border-amber-500/25 text-amber-600 dark:text-amber-400 flex items-center justify-center transition-transform group-hover:scale-105 shrink-0">
-                  <TrendingUp className="w-4.5 sm:w-5 h-4.5 sm:h-5 stroke-[2.2]" />
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <div className="w-8 h-8 rounded-xl bg-amber-500/10 dark:bg-amber-500/15 border border-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
+                    <TrendingUp className="w-4 h-4 stroke-[2.2]" />
+                  </div>
+                  <span className="text-xs font-bold text-slate-600 dark:text-zinc-400 truncate">Daily Progress</span>
                 </div>
-
-                <span className="px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg text-[10px] sm:text-[11px] font-bold tracking-wide border shrink-0 bg-slate-50 dark:bg-white/[0.04] text-slate-600 dark:text-slate-300 border-slate-200/70 dark:border-white/10">
-                  {todayProgressPercent === 100
-                    ? '100% Done'
-                    : totalTodayCount > 0
-                    ? `${completedTodayCount}/${totalTodayCount} Done`
-                    : '0 Active'}
+                <span className="px-2 py-0.5 rounded-lg text-[10px] font-mono font-bold bg-slate-50 dark:bg-white/[0.04] text-slate-600 dark:text-zinc-300 border border-slate-200/70 dark:border-white/[0.08] shrink-0">
+                  {todayProgressPercent === 100 ? '100%' : `${completedTodayCount}/${totalTodayCount}`}
                 </span>
               </div>
 
-              <div className="my-3 sm:my-3.5 space-y-0.5">
-                <div className="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 dark:text-white tabular-nums leading-none">
+              <div className="flex items-baseline justify-between gap-2">
+                <div className="text-2xl sm:text-[1.7rem] font-black tracking-tight text-slate-900 dark:text-white tabular-nums leading-none">
                   {todayProgressPercent}%
                 </div>
-                <div className="text-xs sm:text-[13px] font-bold text-slate-500 dark:text-slate-400 pt-1">
-                  Daily Progress
-                </div>
+                <span className={`text-[11px] font-semibold shrink-0 ${todayProgressPercent === 100 ? 'text-emerald-600 dark:text-emerald-400' : 'text-slate-500 dark:text-zinc-400'}`}>
+                  {todayProgressPercent === 100 ? 'Complete' : `${Math.max(0, totalTodayCount - completedTodayCount)} left`}
+                </span>
               </div>
 
-              <div className="space-y-2 mt-auto">
-                <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-white/[0.06] overflow-hidden">
-                  {todayProgressPercent > 0 && (
-                    <div
-                      className="bg-gradient-to-r from-amber-400 to-orange-500 rounded-full h-full transition-all duration-500"
-                      style={{ width: `${todayProgressPercent}%` }}
-                    />
-                  )}
-                </div>
-
-                <div className="flex items-center justify-between text-[11px] sm:text-xs font-semibold text-slate-600 dark:text-slate-400">
-                  <span className="truncate">{completedTodayCount} of {totalTodayCount} completed</span>
-                  <span className={`shrink-0 ${todayProgressPercent === 100 ? 'text-emerald-600 dark:text-emerald-400 font-bold' : 'text-slate-500 dark:text-slate-400'}`}>
-                    {todayProgressPercent === 100 ? 'Complete' : `${Math.max(0, totalTodayCount - completedTodayCount)} left`}
-                  </span>
-                </div>
+              <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-white/[0.06] overflow-hidden">
+                {todayProgressPercent > 0 && (
+                  <div
+                    className="bg-gradient-to-r from-[#F97316] to-amber-400 rounded-full h-full transition-all duration-500"
+                    style={{ width: `${todayProgressPercent}%` }}
+                  />
+                )}
               </div>
             </div>
 
             {/* Card 2: Planned Study */}
-            <div className="group relative rounded-2xl sm:rounded-3xl p-4 sm:p-5 bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 hover:border-orange-500/45 shadow-xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between overflow-hidden select-none">
+            <div className="group relative rounded-2xl p-3.5 sm:p-4 bg-white dark:bg-[#111319] border border-[#E5E7EB] dark:border-white/[0.08] hover:border-orange-300 dark:hover:border-orange-400/35 shadow-[0_1px_2px_rgba(15,23,42,0.03)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between gap-2.5 overflow-hidden select-none">
               <div className="flex items-center justify-between gap-2">
-                <div className="w-9 sm:w-10 h-9 sm:h-10 rounded-xl sm:rounded-2xl bg-orange-500/10 dark:bg-orange-500/15 border border-orange-500/25 text-orange-600 dark:text-orange-400 flex items-center justify-center transition-transform group-hover:scale-105 shrink-0">
-                  <Clock className="w-4.5 sm:w-5 h-4.5 sm:h-5 stroke-[2.2]" />
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <div className="w-8 h-8 rounded-xl bg-orange-500/10 dark:bg-orange-500/15 border border-orange-500/20 text-[#EA580C] dark:text-orange-400 flex items-center justify-center shrink-0">
+                    <Clock className="w-4 h-4 stroke-[2.2]" />
+                  </div>
+                  <span className="text-xs font-bold text-slate-600 dark:text-zinc-400 truncate">Planned Study</span>
                 </div>
-
-                <span className="px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg text-[10px] sm:text-[11px] font-bold tracking-wide border shrink-0 bg-slate-50 dark:bg-white/[0.04] text-slate-600 dark:text-slate-300 border-slate-200/70 dark:border-white/10">
+                <span className="px-2 py-0.5 rounded-lg text-[10px] font-mono font-bold bg-slate-50 dark:bg-white/[0.04] text-slate-600 dark:text-zinc-300 border border-slate-200/70 dark:border-white/[0.08] shrink-0">
                   {(completedMinutes / 60).toFixed(1)}h done
                 </span>
               </div>
 
-              <div className="my-3 sm:my-3.5 space-y-0.5">
-                <div className="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 dark:text-white tabular-nums leading-none">
+              <div className="flex items-baseline justify-between gap-2">
+                <div className="text-2xl sm:text-[1.7rem] font-black tracking-tight text-slate-900 dark:text-white tabular-nums leading-none">
                   {(totalPlannedMinutes / 60).toFixed(1)}
-                  <span className="text-lg sm:text-xl font-bold text-slate-400 dark:text-slate-500 ml-0.5">h</span>
+                  <span className="text-base font-bold text-slate-400 dark:text-zinc-500 ml-0.5">h</span>
                 </div>
-                <div className="text-xs sm:text-[13px] font-bold text-slate-500 dark:text-slate-400 pt-1">
-                  Planned Study
-                </div>
+                <span className="text-[11px] font-semibold text-slate-500 dark:text-zinc-400 shrink-0">
+                  {Math.max(0, (totalPlannedMinutes - completedMinutes) / 60).toFixed(1)}h left
+                </span>
               </div>
 
-              <div className="space-y-2 mt-auto">
-                <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-white/[0.06] overflow-hidden">
-                  {studyProgressPercent > 0 && (
-                    <div
-                      className="bg-orange-500 rounded-full h-full transition-all duration-500"
-                      style={{ width: `${studyProgressPercent}%` }}
-                    />
-                  )}
-                </div>
-
-                <div className="flex items-center justify-between text-[11px] sm:text-xs font-semibold text-slate-600 dark:text-slate-400">
-                  <span className="truncate">Remaining study</span>
-                  <span className="font-bold text-slate-900 dark:text-white shrink-0">
-                    {Math.max(0, (totalPlannedMinutes - completedMinutes) / 60).toFixed(1)}h left
-                  </span>
-                </div>
+              <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-white/[0.06] overflow-hidden">
+                {studyProgressPercent > 0 && (
+                  <div
+                    className="bg-gradient-to-r from-[#EA580C] to-orange-400 rounded-full h-full transition-all duration-500"
+                    style={{ width: `${studyProgressPercent}%` }}
+                  />
+                )}
               </div>
             </div>
 
-            {/* Card 3: Targets */}
-            <div className="group relative rounded-2xl sm:rounded-3xl p-4 sm:p-5 bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 hover:border-sky-500/45 shadow-xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between overflow-hidden select-none">
+            {/* Card 3: Active Targets */}
+            <div className="group relative rounded-2xl p-3.5 sm:p-4 bg-white dark:bg-[#111319] border border-[#E5E7EB] dark:border-white/[0.08] hover:border-sky-300 dark:hover:border-sky-400/35 shadow-[0_1px_2px_rgba(15,23,42,0.03)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between gap-2.5 overflow-hidden select-none">
               <div className="flex items-center justify-between gap-2">
-                <div className="w-9 sm:w-10 h-9 sm:h-10 rounded-xl sm:rounded-2xl bg-sky-500/10 dark:bg-sky-500/15 border border-sky-500/25 text-sky-600 dark:text-sky-400 flex items-center justify-center transition-transform group-hover:scale-105 shrink-0">
-                  <Target className="w-4.5 sm:w-5 h-4.5 sm:h-5 stroke-[2.2]" />
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <div className="w-8 h-8 rounded-xl bg-sky-500/10 dark:bg-sky-500/15 border border-sky-500/20 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0">
+                    <Target className="w-4 h-4 stroke-[2.2]" />
+                  </div>
+                  <span className="text-xs font-bold text-slate-600 dark:text-zinc-400 truncate">Active Targets</span>
                 </div>
-
-                <span className="px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg text-[10px] sm:text-[11px] font-bold tracking-wide border shrink-0 bg-slate-50 dark:bg-white/[0.04] text-slate-600 dark:text-slate-300 border-slate-200/70 dark:border-white/10">
+                <span className="px-2 py-0.5 rounded-lg text-[10px] font-mono font-bold bg-slate-50 dark:bg-white/[0.04] text-slate-600 dark:text-zinc-300 border border-slate-200/70 dark:border-white/[0.08] shrink-0">
                   {todayTasks.length} Today
                 </span>
               </div>
 
-              <div className="my-3 sm:my-3.5 space-y-0.5">
-                <div className="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 dark:text-white tabular-nums leading-none">
+              <div className="flex items-baseline justify-between gap-2">
+                <div className="text-2xl sm:text-[1.7rem] font-black tracking-tight text-slate-900 dark:text-white tabular-nums leading-none">
                   {plannerTasks.length}
                 </div>
-                <div className="text-xs sm:text-[13px] font-bold text-slate-500 dark:text-slate-400 pt-1">
-                  Active Targets
-                </div>
-              </div>
-
-              <div className="space-y-2 mt-auto">
-                <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-white/[0.06] overflow-hidden">
-                  {targetsCompletedRate > 0 && (
-                    <div
-                      className="bg-sky-500 rounded-full h-full transition-all duration-500"
-                      style={{ width: `${targetsCompletedRate}%` }}
-                    />
-                  )}
-                </div>
-
-                <div className="flex items-center justify-between text-[11px] sm:text-xs font-semibold text-slate-600 dark:text-slate-400">
-                  <span className="truncate">{inProgressTasks.length} in focus</span>
-                  <span className="font-bold text-slate-900 dark:text-white shrink-0">
-                    {upcomingTasks.length} scheduled
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 4: Academic Level & XP */}
-            <div className="group relative rounded-2xl sm:rounded-3xl p-4 sm:p-5 bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 hover:border-emerald-500/45 shadow-xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between overflow-hidden select-none">
-              <div className="flex items-center justify-between gap-2">
-                <div className="w-9 sm:w-10 h-9 sm:h-10 rounded-xl sm:rounded-2xl bg-emerald-500/10 dark:bg-emerald-500/15 border border-emerald-500/25 text-emerald-600 dark:text-emerald-400 flex items-center justify-center transition-transform group-hover:scale-105 shrink-0">
-                  <Award className="w-4.5 sm:w-5 h-4.5 sm:h-5 stroke-[2.2]" />
-                </div>
-
-                <span
-                  className="px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg text-[10px] sm:text-[11px] font-bold tracking-wide border shrink-0 bg-slate-50 dark:bg-white/[0.04] text-slate-600 dark:text-slate-300 border-slate-200/70 dark:border-white/10 truncate max-w-[120px] sm:max-w-[140px]"
-                  title={profile.levelTitle || 'Novice Scholar'}
-                >
-                  {profile.levelTitle || 'Novice Scholar'}
+                <span className="text-[11px] font-semibold text-slate-500 dark:text-zinc-400 shrink-0 truncate">
+                  {inProgressTasks.length} focus • {upcomingTasks.length} later
                 </span>
               </div>
 
-              <div className="my-3 sm:my-3.5 space-y-0.5">
-                <div className="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 dark:text-white tabular-nums leading-none">
-                  Lvl {profile.level}
+              <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-white/[0.06] overflow-hidden">
+                {targetsCompletedRate > 0 && (
+                  <div
+                    className="bg-sky-500 rounded-full h-full transition-all duration-500"
+                    style={{ width: `${targetsCompletedRate}%` }}
+                  />
+                )}
+              </div>
+            </div>
+
+            {/* Card 4: Scholar Rank & XP */}
+            <div className="group relative rounded-2xl p-3.5 sm:p-4 bg-white dark:bg-[#111319] border border-[#E5E7EB] dark:border-white/[0.08] hover:border-emerald-300 dark:hover:border-emerald-400/35 shadow-[0_1px_2px_rgba(15,23,42,0.03)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between gap-2.5 overflow-hidden select-none">
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <div className="w-8 h-8 rounded-xl bg-emerald-500/10 dark:bg-emerald-500/15 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+                    <Award className="w-4 h-4 stroke-[2.2]" />
+                  </div>
+                  <span className="text-xs font-bold text-slate-600 dark:text-zinc-400 truncate">Scholar Rank</span>
                 </div>
-                <div className="text-xs sm:text-[13px] font-bold text-slate-500 dark:text-slate-400 pt-1">
-                  Scholar Rank
-                </div>
+                <span
+                  className="px-2 py-0.5 rounded-lg text-[10px] font-bold bg-slate-50 dark:bg-white/[0.04] text-slate-600 dark:text-zinc-300 border border-slate-200/70 dark:border-white/[0.08] shrink-0 truncate max-w-[95px]"
+                  title={profile.levelTitle || 'Novice Scholar'}
+                >
+                  {profile.levelTitle || 'Novice'}
+                </span>
               </div>
 
-              <div className="space-y-2 mt-auto">
-                <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-white/[0.06] overflow-hidden">
-                  {xpPercent > 0 && (
-                    <div
-                      className="bg-emerald-500 rounded-full h-full transition-all duration-500"
-                      style={{ width: `${xpPercent}%` }}
-                    />
-                  )}
+              <div className="flex items-baseline justify-between gap-2">
+                <div className="text-2xl sm:text-[1.7rem] font-black tracking-tight text-slate-900 dark:text-white tabular-nums leading-none">
+                  Lvl {profile.level}
                 </div>
+                <span className="text-[11px] font-semibold text-emerald-600 dark:text-emerald-400 shrink-0">
+                  {profile.xp} XP
+                </span>
+              </div>
 
-                <div className="flex items-center justify-between text-[11px] sm:text-xs font-semibold text-slate-600 dark:text-slate-400">
-                  <span className="truncate">{profile.xp} XP</span>
-                  <span className="font-bold text-emerald-600 dark:text-emerald-400 shrink-0">
-                    +25 XP / target
-                  </span>
-                </div>
+              <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-white/[0.06] overflow-hidden">
+                {xpPercent > 0 && (
+                  <div
+                    className="bg-emerald-500 rounded-full h-full transition-all duration-500"
+                    style={{ width: `${xpPercent}%` }}
+                  />
+                )}
               </div>
             </div>
           </div>
@@ -874,7 +830,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
           {smartSuggestions.map((sug, idx) => (
             <div
               key={idx}
-              className="flex items-center gap-2.5 px-3 py-1.5 rounded-xl bg-white dark:bg-[#161828] border border-slate-200/80 dark:border-white/10 text-xs shrink-0 shadow-2xs"
+              className="flex items-center gap-2.5 px-3 py-1.5 rounded-xl bg-white dark:bg-[#171A22] border border-slate-200/80 dark:border-white/10 text-xs shrink-0 shadow-2xs"
             >
               <div className="flex items-center gap-1.5 min-w-0">
                 <span
@@ -891,7 +847,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               <button
                 type="button"
                 onClick={() => handleAddSuggestion(sug.topicName, sug.subjectName, sug.subjectColor, sug.topicId)}
-                className="px-2.5 py-1 rounded-lg bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 text-[11px] font-black cursor-pointer transition-all active:scale-95 shrink-0 flex items-center gap-1 shadow-xs"
+                className="px-2.5 py-1 rounded-lg bg-gradient-to-b from-[#F97316] to-[#EA580C] hover:from-[#FB923C] hover:to-[#C2410C] text-white text-[11px] font-bold cursor-pointer transition-all active:scale-95 shrink-0 flex items-center gap-1 shadow-xs"
               >
                 <Plus className="w-3 h-3 stroke-[2.5]" />
                 <span>Add</span>
@@ -914,11 +870,11 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               }}
               className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 sm:px-4 py-2 text-xs font-bold rounded-xl transition-all cursor-pointer ${
                 viewMode === 'kanban'
-                  ? 'bg-white dark:bg-[#1E2032] text-slate-900 dark:text-white shadow-xs font-black'
-                  : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                  ? 'bg-white dark:bg-[#1E222D] text-slate-900 dark:text-white shadow-xs font-black'
+                  : 'text-slate-500 dark:text-zinc-400 hover:text-slate-800 dark:hover:text-zinc-200'
               }`}
             >
-              <LayoutGrid className="w-3.5 h-3.5 text-amber-500" />
+              <LayoutGrid className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
               <span>Target Board</span>
             </button>
 
@@ -930,11 +886,11 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               }}
               className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 sm:px-4 py-2 text-xs font-bold rounded-xl transition-all cursor-pointer ${
                 viewMode === 'calendar'
-                  ? 'bg-white dark:bg-[#1E2032] text-slate-900 dark:text-white shadow-xs font-black'
-                  : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                  ? 'bg-white dark:bg-[#1E222D] text-slate-900 dark:text-white shadow-xs font-black'
+                  : 'text-slate-500 dark:text-zinc-400 hover:text-slate-800 dark:hover:text-zinc-200'
               }`}
             >
-              <CalendarDays className="w-3.5 h-3.5 text-orange-500" />
+              <CalendarDays className="w-3.5 h-3.5 text-[#EA580C] dark:text-orange-400" />
               <span>Calendar</span>
             </button>
 
@@ -946,11 +902,11 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               }}
               className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 sm:px-4 py-2 text-xs font-bold rounded-xl transition-all cursor-pointer ${
                 viewMode === 'routine'
-                  ? 'bg-white dark:bg-[#1E2032] text-slate-900 dark:text-white shadow-xs font-black'
-                  : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                  ? 'bg-white dark:bg-[#1E222D] text-slate-900 dark:text-white shadow-xs font-black'
+                  : 'text-slate-500 dark:text-zinc-400 hover:text-slate-800 dark:hover:text-zinc-200'
               }`}
             >
-              <Clock className="w-3.5 h-3.5 text-amber-500" />
+              <Clock className="w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
               <span>Routine</span>
             </button>
           </div>
@@ -984,7 +940,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               className={`flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold whitespace-nowrap transition-all border cursor-pointer shrink-0 active:scale-95 ${
                 selectedSubjectFilter === 'all'
                   ? 'bg-amber-500/12 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300 border-amber-500/35 shadow-xs font-black'
-                  : 'bg-white dark:bg-[#121424] text-slate-700 dark:text-slate-300 border-slate-200/80 dark:border-white/[0.08] hover:border-amber-400/50'
+                  : 'bg-white dark:bg-[#111319] text-slate-700 dark:text-slate-300 border-slate-200/80 dark:border-white/[0.08] hover:border-amber-400/50'
               }`}
             >
               <Layers className="w-3.5 h-3.5 text-amber-500" />
@@ -1010,7 +966,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   className={`flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold whitespace-nowrap transition-all border cursor-pointer shrink-0 active:scale-95 ${
                     isSelected
                       ? 'bg-amber-500/12 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300 border-amber-500/35 shadow-xs font-black'
-                      : 'bg-white dark:bg-[#121424] text-slate-700 dark:text-slate-300 border-slate-200/80 dark:border-white/[0.08] hover:border-amber-400/50'
+                      : 'bg-white dark:bg-[#111319] text-slate-700 dark:text-slate-300 border-slate-200/80 dark:border-white/[0.08] hover:border-amber-400/50'
                   }`}
                 >
                   <SubjIcon className="w-3.5 h-3.5" style={{ color: isSelected ? undefined : s.color }} />
@@ -1033,7 +989,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
       ) : viewMode === 'kanban' ? (
         <div className="space-y-3.5">
           {/* Collapsible Top 3 Non-Negotiables Core Strip */}
-          <div className="rounded-2xl sm:rounded-3xl border border-slate-200/90 dark:border-white/10 bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl shadow-xs overflow-hidden transition-all">
+          <div className="rounded-2xl sm:rounded-3xl border border-slate-200/90 dark:border-white/10 bg-white/95 dark:bg-[#111319]/95 backdrop-blur-xl shadow-xs overflow-hidden transition-all">
             <button
               type="button"
               onClick={() => {
@@ -1075,7 +1031,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               }}
               className={`flex-1 flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold whitespace-nowrap cursor-pointer transition-all active:scale-[0.97] ${
                 mobileActiveColumn === 'all'
-                  ? 'bg-white dark:bg-[#1E2032] text-slate-900 dark:text-white shadow-xs font-black'
+                  ? 'bg-white dark:bg-[#1E222D] text-slate-900 dark:text-white shadow-xs font-black'
                   : 'text-slate-500 dark:text-slate-400'
               }`}
             >
@@ -1101,7 +1057,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   }}
                   className={`flex-1 flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap cursor-pointer transition-all active:scale-[0.97] ${
                     isActive
-                      ? 'bg-white dark:bg-[#1E2032] text-slate-900 dark:text-white shadow-xs font-black'
+                      ? 'bg-white dark:bg-[#1E222D] text-slate-900 dark:text-white shadow-xs font-black'
                       : 'text-slate-500 dark:text-slate-400'
                   }`}
                 >
@@ -1128,30 +1084,48 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               return (
                 <div
                   key={col.id}
-                  className={`${isHiddenOnMobile ? 'hidden sm:flex' : 'flex'} relative overflow-hidden flex-col rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 shadow-xs sm:shadow-sm p-3.5 sm:p-4 space-y-3 min-h-[160px] sm:min-h-[420px]`}
+                  className={`${isHiddenOnMobile ? 'hidden sm:flex' : 'flex'} relative overflow-hidden flex-col rounded-2xl sm:rounded-3xl bg-white dark:bg-[#111319] border border-[#E5E7EB] dark:border-white/[0.08] shadow-[0_1px_2px_rgba(15,23,42,0.03)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_14px_32px_-16px_rgba(0,0,0,0.65)] p-3.5 sm:p-4 space-y-3 min-h-[160px] sm:min-h-[420px]`}
                 >
-                  <div className={`absolute top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r ${col.accentBar} opacity-75 pointer-events-none`} />
+                  <div className={`absolute top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r ${col.accentBar} opacity-80 pointer-events-none`} />
 
                   {/* Column Header */}
                   <div className="flex items-center justify-between pb-3 border-b border-slate-200/70 dark:border-white/[0.06]">
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-2 min-w-0">
                       <div className={`p-1.5 rounded-xl ${col.badgeCol}`}>
                         <ColIcon className="w-3.5 sm:w-4 h-3.5 sm:h-4" />
                       </div>
-                      <h2 className="text-sm font-bold text-slate-900 dark:text-white tracking-tight">
+                      <h2 className="text-sm font-bold text-slate-900 dark:text-white tracking-tight truncate">
                         {col.title}
                       </h2>
                     </div>
-                    <span className={`px-2 py-0.5 text-[10.5px] font-bold rounded-full font-mono tabular-nums ${col.badgeCol}`}>
-                      {col.tasks.length}
-                    </span>
+                    <div className="flex items-center gap-1.5 shrink-0">
+                      <span className={`px-2 py-0.5 text-[10.5px] font-bold rounded-full font-mono tabular-nums ${col.badgeCol}`}>
+                        {col.tasks.length}
+                      </span>
+                      {(col.id === 'upcoming' || col.id === 'today') && (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            soundManager.playClick();
+                            setTargetColumn(col.id as any);
+                            setTargetDate(getTodayDateString());
+                            setShowAddModal(true);
+                          }}
+                          className="w-6 h-6 rounded-lg bg-slate-100 hover:bg-[#EA580C] text-slate-500 hover:text-white dark:bg-white/[0.06] dark:text-zinc-400 dark:hover:bg-[#EA580C] dark:hover:text-white flex items-center justify-center transition-all cursor-pointer active:scale-95"
+                          title={`Add target to ${col.title}`}
+                          aria-label={`Add target to ${col.title}`}
+                        >
+                          <Plus className="w-3.5 h-3.5 stroke-[2.5]" />
+                        </button>
+                      )}
+                    </div>
                   </div>
 
                   {/* Task Cards */}
                   <div className="flex-1 space-y-2.5 overflow-y-auto max-h-[520px] no-scrollbar">
                     {col.tasks.length === 0 ? (
                       <div className="py-7 px-3 flex flex-col items-center justify-center text-center border border-dashed border-slate-200/80 dark:border-white/10 rounded-2xl bg-slate-50/50 dark:bg-white/[0.02] space-y-2.5">
-                        <div className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-[#1A1B29] border border-slate-200/60 dark:border-white/[0.06] flex items-center justify-center text-slate-500 dark:text-slate-400">
+                        <div className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-[#1A1E28] border border-slate-200/60 dark:border-white/[0.06] flex items-center justify-center text-slate-500 dark:text-slate-400">
                           {col.id === 'upcoming' && <ListPlus className="w-4 h-4 text-sky-500" />}
                           {col.id === 'today' && <Target className="w-4 h-4 text-amber-500" />}
                           {col.id === 'in_progress' && <Zap className="w-4 h-4 text-orange-500 fill-current" />}
@@ -1198,8 +1172,8 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                             key={task.id}
                             className={`relative p-3 sm:p-3.5 rounded-2xl border transition-all space-y-2.5 group ${
                               isDone
-                                ? 'bg-emerald-500/5 dark:bg-emerald-500/[0.03] border-emerald-500/20 opacity-80'
-                                : 'bg-slate-50/75 dark:bg-[#161828] border-slate-200/80 dark:border-white/[0.08] hover:border-amber-500/45 shadow-2xs hover:shadow-xs'
+                                ? 'bg-emerald-500/5 dark:bg-emerald-500/[0.04] border-emerald-500/20 opacity-80'
+                                : 'bg-[#F8FAFC] dark:bg-[#171A22] border-slate-200/80 dark:border-white/[0.07] hover:border-orange-300 dark:hover:border-orange-400/35 hover:bg-white dark:hover:bg-[#1B1F29] shadow-[0_1px_2px_rgba(15,23,42,0.02)] hover:shadow-sm'
                             }`}
                           >
                             {/* Subtle Left Accent Indicator Bar */}
@@ -1271,7 +1245,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                                     soundManager.playClick();
                                     onOpenFocusChamber(task.topicId);
                                   }}
-                                  className="px-2.5 py-1 rounded-lg bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 text-[11px] font-black flex items-center gap-1 cursor-pointer transition-all active:scale-95 shadow-xs"
+                                  className="px-2.5 py-1 rounded-lg bg-gradient-to-b from-[#F97316] to-[#EA580C] hover:from-[#FB923C] hover:to-[#C2410C] text-white text-[11px] font-bold flex items-center gap-1 cursor-pointer transition-all active:scale-95 shadow-xs"
                                 >
                                   <Play className="w-2.5 h-2.5 fill-current" />
                                   <span>Focus</span>
@@ -1319,7 +1293,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
         /* ═══════════════ 5. STUDY CALENDAR HUB ═══════════════ */
         <div className="space-y-4 animate-fade-in">
           {/* Calendar Master Command Toolbar */}
-          <div className="p-3 sm:p-4 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 shadow-xs sm:shadow-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3">
+          <div className="p-3 sm:p-4 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#111319]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 shadow-xs sm:shadow-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3">
             {/* Left: Connected Navigation Segment & Current Date Range Display */}
             <div className="flex items-center justify-between md:justify-start gap-3 min-w-0">
               <div className="inline-flex items-center p-1 rounded-xl bg-slate-100/90 dark:bg-white/[0.05] border border-slate-200/70 dark:border-white/[0.08] shadow-inner shrink-0">
@@ -1352,7 +1326,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   }}
                   className={`px-3 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer ${
                     (calendarSubMode === 'month' ? monthOffset === 0 : weekOffset === 0)
-                      ? 'bg-white dark:bg-[#1E2032] text-amber-700 dark:text-amber-300 shadow-xs font-black'
+                      ? 'bg-white dark:bg-[#1E222D] text-amber-700 dark:text-amber-300 shadow-xs font-black'
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
@@ -1398,7 +1372,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   }}
                   className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl transition-all cursor-pointer ${
                     calendarSubMode === 'week'
-                      ? 'bg-white dark:bg-[#1E2032] text-slate-900 dark:text-white shadow-xs font-black'
+                      ? 'bg-white dark:bg-[#1E222D] text-slate-900 dark:text-white shadow-xs font-black'
                       : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
@@ -1414,7 +1388,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   }}
                   className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl transition-all cursor-pointer ${
                     calendarSubMode === 'month'
-                      ? 'bg-white dark:bg-[#1E2032] text-slate-900 dark:text-white shadow-xs font-black'
+                      ? 'bg-white dark:bg-[#1E222D] text-slate-900 dark:text-white shadow-xs font-black'
                       : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
@@ -1430,7 +1404,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   }}
                   className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl transition-all cursor-pointer ${
                     calendarSubMode === 'timeline'
-                      ? 'bg-white dark:bg-[#1E2032] text-slate-900 dark:text-white shadow-xs font-black'
+                      ? 'bg-white dark:bg-[#1E222D] text-slate-900 dark:text-white shadow-xs font-black'
                       : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
@@ -1447,7 +1421,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   setTargetDate(selectedCalendarDate || getTodayDateString());
                   setShowAddModal(true);
                 }}
-                className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 text-xs font-black transition-all shadow-xs shadow-amber-500/20 active:scale-95 cursor-pointer shrink-0"
+                className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-b from-[#F97316] to-[#EA580C] hover:from-[#FB923C] hover:to-[#C2410C] text-white text-xs font-black transition-all shadow-xs shadow-amber-500/20 active:scale-95 cursor-pointer shrink-0"
               >
                 <Plus className="w-3.5 h-3.5 stroke-[2.5]" />
                 <span className="hidden xs:inline">Schedule</span>
@@ -1486,10 +1460,10 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                       onClick={() => setSelectedCalendarDate(day.dateStr)}
                       className={`min-w-[195px] md:min-w-0 flex-1 p-3.5 rounded-2xl border transition-all duration-200 flex flex-col justify-between space-y-3 snap-start cursor-pointer relative overflow-hidden group min-h-[300px] ${
                         day.isToday
-                          ? 'bg-gradient-to-b from-amber-50/70 via-white to-white dark:from-[#1B1810] dark:via-[#141422] dark:to-[#121424] border-amber-400/80 dark:border-amber-500/60 shadow-md ring-1 ring-amber-500/20'
+                          ? 'bg-gradient-to-b from-amber-50/70 via-white to-white dark:from-[#1B1712] dark:via-[#14161D] dark:to-[#111319] border-amber-400/80 dark:border-amber-500/60 shadow-md ring-1 ring-amber-500/20'
                           : isSelected
-                          ? 'bg-slate-50/80 dark:bg-[#161828] border-amber-400/70 dark:border-amber-500/50 shadow-sm ring-1 ring-amber-400/20'
-                          : 'bg-white dark:bg-[#121424] border-slate-200/80 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-white/20 hover:shadow-xs'
+                          ? 'bg-slate-50/80 dark:bg-[#171A22] border-amber-400/70 dark:border-amber-500/50 shadow-sm ring-1 ring-amber-400/20'
+                          : 'bg-white dark:bg-[#111319] border-slate-200/80 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-white/20 hover:shadow-xs'
                       }`}
                     >
                       {day.isToday && (
@@ -1500,8 +1474,8 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                       <div>
                         {day.isToday && (
                           <div className="mb-2 flex items-center justify-between">
-                            <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[9px] font-mono font-black uppercase tracking-wider bg-amber-500 text-slate-950 shadow-xs">
-                              <span className="w-1.5 h-1.5 rounded-full bg-slate-950 animate-pulse" />
+                            <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[9px] font-mono font-black uppercase tracking-wider bg-[#EA580C] text-white shadow-xs">
+                              <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
                               <span>TODAY</span>
                             </span>
                             {dayTotal > 0 && (
@@ -1598,7 +1572,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                                 className={`p-2.5 rounded-xl border text-[11px] font-medium transition-all group/task relative ${
                                   isDone
                                     ? 'bg-emerald-500/[0.04] dark:bg-emerald-500/[0.03] border-emerald-500/20 text-slate-400 dark:text-slate-500'
-                                    : 'bg-white dark:bg-[#181A2B] border-slate-200/80 dark:border-white/[0.08] text-slate-900 dark:text-slate-100 hover:border-amber-400/60 shadow-2xs'
+                                    : 'bg-white dark:bg-[#171A22] border-slate-200/80 dark:border-white/[0.08] text-slate-900 dark:text-slate-100 hover:border-amber-400/60 shadow-2xs'
                                 }`}
                               >
                                 <div className="flex items-start gap-2 min-w-0">
@@ -1671,7 +1645,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               </div>
 
               {/* Weekly Sprint Summary Bar & 1-Click Quick Presets */}
-              <div className="p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#121424] border border-slate-200/90 dark:border-white/10 shadow-xs flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3">
+              <div className="p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#111319] border border-slate-200/90 dark:border-white/10 shadow-xs flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3">
                 {(() => {
                   const weekTasks = filteredTasks.filter(t => weekDays.some(d => d.dateStr === t.scheduledDate));
                   const weekTotal = weekTasks.length;
@@ -1747,7 +1721,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
           {calendarSubMode === 'month' && (
             <div className="space-y-4">
               {/* Month Statistics Banner */}
-              <div className="p-3 sm:p-4 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 shadow-xs sm:shadow-sm flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+              <div className="p-3 sm:p-4 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#111319]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 shadow-xs sm:shadow-sm flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
                 <div className="flex items-center gap-2 sm:gap-3 flex-wrap">
                   <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100/90 dark:bg-white/[0.05] border border-slate-200/70 dark:border-white/[0.08]">
                     <span className="text-[10.5px] font-mono font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
@@ -1784,7 +1758,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               </div>
 
               {/* 7-Column Month Matrix */}
-              <div className="rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 shadow-xs sm:shadow-sm overflow-hidden">
+              <div className="rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#111319]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 shadow-xs sm:shadow-sm overflow-hidden">
                 <div className="grid grid-cols-7 border-b border-slate-200/80 dark:border-white/[0.08] bg-slate-50/80 dark:bg-white/[0.02]">
                   {['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((dn, idx) => (
                     <div
@@ -1817,13 +1791,13 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                             : cell.isToday
                             ? 'bg-amber-50/40 dark:bg-amber-500/10 hover:bg-amber-50/70 dark:hover:bg-amber-500/15'
                             : cell.isCurrentMonth
-                            ? 'bg-white dark:bg-[#121424] hover:bg-slate-50/80 dark:hover:bg-white/[0.03]'
+                            ? 'bg-white dark:bg-[#111319] hover:bg-slate-50/80 dark:hover:bg-white/[0.03]'
                             : 'bg-slate-50/40 dark:bg-black/20 hover:bg-slate-50 dark:hover:bg-white/[0.02]'
                         }`}
                       >
                         <div className="flex items-center justify-between">
                           {cell.isToday ? (
-                            <span className="w-6 h-6 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center font-mono font-black text-xs shadow-xs">
+                            <span className="w-6 h-6 rounded-full bg-[#EA580C] text-white flex items-center justify-center font-mono font-black text-xs shadow-xs">
                               {cell.dayNum}
                             </span>
                           ) : (
@@ -1888,7 +1862,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               </div>
 
               {/* Day Focus Inspector Card for Selected Date */}
-              <div className="p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#121424]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 shadow-xs sm:shadow-sm space-y-4">
+              <div className="p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#111319]/95 backdrop-blur-xl border border-slate-200/90 dark:border-white/10 shadow-xs sm:shadow-sm space-y-4">
                 <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 pb-3 border-b border-slate-100 dark:border-white/[0.06]">
                   <div>
                     <div className="flex items-center gap-2 flex-wrap">
@@ -1899,7 +1873,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                         {formatSelectedDateReadable(selectedCalendarDate)}
                       </h3>
                       {selectedCalendarDate === getTodayDateString() && (
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-black uppercase tracking-wider bg-amber-500 text-slate-950 shadow-xs">
+                        <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-black uppercase tracking-wider bg-[#EA580C] text-white shadow-xs">
                           Today
                         </span>
                       )}
@@ -1927,7 +1901,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                       setTargetDate(selectedCalendarDate);
                       setShowAddModal(true);
                     }}
-                    className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 text-xs font-black transition-all cursor-pointer flex items-center gap-1.5 active:scale-95 shadow-xs shadow-amber-500/20 shrink-0"
+                    className="px-3.5 py-2 rounded-xl bg-gradient-to-b from-[#F97316] to-[#EA580C] hover:from-[#FB923C] hover:to-[#C2410C] text-white text-xs font-black transition-all cursor-pointer flex items-center gap-1.5 active:scale-95 shadow-xs shadow-amber-500/20 shrink-0"
                   >
                     <Plus className="w-3.5 h-3.5 stroke-[2.5]" />
                     <span>Schedule Target</span>
@@ -1954,7 +1928,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                         <button
                           type="button"
                           onClick={() => handleAddPresetTarget('50 MCQ Problem Sprint', 45, 'practice', 'high')}
-                          className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#161828] hover:bg-amber-500/15 hover:text-amber-800 dark:hover:text-amber-300 border border-slate-200/80 dark:border-white/10 text-xs font-bold transition-all cursor-pointer shadow-2xs active:scale-95 flex items-center gap-1.5"
+                          className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#171A22] hover:bg-amber-500/15 hover:text-amber-800 dark:hover:text-amber-300 border border-slate-200/80 dark:border-white/10 text-xs font-bold transition-all cursor-pointer shadow-2xs active:scale-95 flex items-center gap-1.5"
                         >
                           <Target className="w-3.5 h-3.5 text-emerald-500" />
                           <span>50 MCQs (45m)</span>
@@ -1962,7 +1936,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                         <button
                           type="button"
                           onClick={() => handleAddPresetTarget('Core Chapter Theory Deep Dive', 60, 'concept', 'high')}
-                          className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#161828] hover:bg-amber-500/15 hover:text-amber-800 dark:hover:text-amber-300 border border-slate-200/80 dark:border-white/10 text-xs font-bold transition-all cursor-pointer shadow-2xs active:scale-95 flex items-center gap-1.5"
+                          className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#171A22] hover:bg-amber-500/15 hover:text-amber-800 dark:hover:text-amber-300 border border-slate-200/80 dark:border-white/10 text-xs font-bold transition-all cursor-pointer shadow-2xs active:scale-95 flex items-center gap-1.5"
                         >
                           <BookOpen className="w-3.5 h-3.5 text-sky-500" />
                           <span>Theory (60m)</span>
@@ -1970,7 +1944,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                         <button
                           type="button"
                           onClick={() => handleAddPresetTarget('High-Yield Formula Recall', 30, 'revision', 'medium')}
-                          className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#161828] hover:bg-amber-500/15 hover:text-amber-800 dark:hover:text-amber-300 border border-slate-200/80 dark:border-white/10 text-xs font-bold transition-all cursor-pointer shadow-2xs active:scale-95 flex items-center gap-1.5"
+                          className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#171A22] hover:bg-amber-500/15 hover:text-amber-800 dark:hover:text-amber-300 border border-slate-200/80 dark:border-white/10 text-xs font-bold transition-all cursor-pointer shadow-2xs active:scale-95 flex items-center gap-1.5"
                         >
                           <RotateCcw className="w-3.5 h-3.5 text-amber-500" />
                           <span>Formulas (30m)</span>
@@ -1978,7 +1952,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                         <button
                           type="button"
                           onClick={() => handleAddPresetTarget('Full Mock Test Exam Review', 60, 'mock', 'high')}
-                          className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#161828] hover:bg-amber-500/15 hover:text-amber-800 dark:hover:text-amber-300 border border-slate-200/80 dark:border-white/10 text-xs font-bold transition-all cursor-pointer shadow-2xs active:scale-95 flex items-center gap-1.5"
+                          className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#171A22] hover:bg-amber-500/15 hover:text-amber-800 dark:hover:text-amber-300 border border-slate-200/80 dark:border-white/10 text-xs font-bold transition-all cursor-pointer shadow-2xs active:scale-95 flex items-center gap-1.5"
                         >
                           <Zap className="w-3.5 h-3.5 text-orange-500" />
                           <span>Mock (60m)</span>
@@ -1994,7 +1968,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                           className={`p-3 rounded-2xl border flex items-center justify-between gap-3 transition-all ${
                             isDone
                               ? 'bg-emerald-500/5 dark:bg-emerald-500/[0.03] border-emerald-500/20 text-slate-400 line-through'
-                              : 'bg-white dark:bg-[#161828] border-slate-200/80 dark:border-white/[0.08] text-slate-900 dark:text-slate-100 shadow-2xs hover:border-amber-400/50'
+                              : 'bg-white dark:bg-[#171A22] border-slate-200/80 dark:border-white/[0.08] text-slate-900 dark:text-slate-100 shadow-2xs hover:border-amber-400/50'
                           }`}
                         >
                           <div className="flex items-center gap-2.5 min-w-0">
@@ -2031,7 +2005,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                                   soundManager.playClick();
                                   onOpenFocusChamber(t.topicId);
                                 }}
-                                className="px-2.5 py-1 rounded-lg bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 text-xs font-black flex items-center gap-1 cursor-pointer transition-all active:scale-95 shadow-xs"
+                                className="px-2.5 py-1 rounded-lg bg-gradient-to-b from-[#F97316] to-[#EA580C] hover:from-[#FB923C] hover:to-[#C2410C] text-white text-xs font-black flex items-center gap-1 cursor-pointer transition-all active:scale-95 shadow-xs"
                               >
                                 <Play className="w-3 h-3 fill-current" />
                                 <span className="hidden sm:inline">Focus</span>
@@ -2084,7 +2058,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                       soundManager.playClick();
                       setSelectedCalendarDate(getTodayDateString());
                     }}
-                    className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#1A1D30] border border-slate-200 dark:border-white/10 text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-amber-400 cursor-pointer"
+                    className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#1A1E28] border border-slate-200 dark:border-white/10 text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-amber-400 cursor-pointer"
                   >
                     View Today
                   </button>
@@ -2093,7 +2067,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5 sm:gap-4">
                 {/* Zone 1: Morning Focus */}
-                <div className="p-4 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121424] border border-amber-500/30 shadow-xs flex flex-col justify-between space-y-3">
+                <div className="p-4 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#111319] border border-amber-500/30 shadow-xs flex flex-col justify-between space-y-3">
                   <div>
                     <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-white/[0.06]">
                       <div className="flex items-center gap-2">
@@ -2161,7 +2135,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                 </div>
 
                 {/* Zone 2: Afternoon Sprint */}
-                <div className="p-4 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121424] border border-sky-500/30 shadow-xs flex flex-col justify-between space-y-3">
+                <div className="p-4 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#111319] border border-sky-500/30 shadow-xs flex flex-col justify-between space-y-3">
                   <div>
                     <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-white/[0.06]">
                       <div className="flex items-center gap-2">
@@ -2229,7 +2203,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                 </div>
 
                 {/* Zone 3: Evening Revision */}
-                <div className="p-4 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121424] border border-emerald-500/30 shadow-xs flex flex-col justify-between space-y-3">
+                <div className="p-4 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#111319] border border-emerald-500/30 shadow-xs flex flex-col justify-between space-y-3">
                   <div>
                     <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-white/[0.06]">
                       <div className="flex items-center gap-2">
@@ -2304,11 +2278,11 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
       {/* ═══════════════ 6. STREAMLINED ADD TARGET MODAL ═══════════════ */}
       {showAddModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs animate-fade-in font-sans">
-          <div className="w-full max-w-lg rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121424] border border-slate-200/90 dark:border-white/10 shadow-2xl p-5 sm:p-6 space-y-4 animate-scale-in max-h-[92vh] overflow-y-auto">
+          <div className="w-full max-w-lg rounded-2xl sm:rounded-3xl bg-white dark:bg-[#111319] border border-slate-200/90 dark:border-white/10 shadow-2xl p-5 sm:p-6 space-y-4 animate-scale-in max-h-[92vh] overflow-y-auto">
             
             <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-white/[0.06]">
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 flex items-center justify-center font-bold shadow-xs">
+                <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-[#F97316] to-[#C2410C] text-white flex items-center justify-center font-bold shadow-xs">
                   <Plus className="w-4 h-4 stroke-[3]" />
                 </div>
                 <div>
@@ -2322,7 +2296,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               </div>
               <button
                 onClick={() => setShowAddModal(false)}
-                className="w-7 h-7 rounded-full bg-slate-100 dark:bg-[#1A1B29] flex items-center justify-center text-slate-400 hover:text-slate-900 dark:hover:text-white cursor-pointer transition-colors"
+                className="w-7 h-7 rounded-full bg-slate-100 dark:bg-[#1A1E28] flex items-center justify-center text-slate-400 hover:text-slate-900 dark:hover:text-white cursor-pointer transition-colors"
                 aria-label="Close dialog"
               >
                 <X className="w-4 h-4" />
@@ -2404,7 +2378,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                       onClick={() => setCategory(c.id)}
                       className={`py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
                         category === c.id
-                          ? 'bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 border-transparent font-black shadow-xs'
+                          ? 'bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white border-transparent font-black shadow-xs'
                           : 'bg-slate-50 dark:bg-white/[0.04] border-slate-200 dark:border-white/[0.08] text-slate-600 dark:text-slate-300'
                       }`}
                     >
