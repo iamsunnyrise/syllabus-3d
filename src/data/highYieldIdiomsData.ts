@@ -109,6 +109,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "Go through / hit a bad patch",
+    "imageUrl": "/vocab-images/a-bad-patch.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -141,6 +142,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "Buy / give a baker's dozen",
+    "imageUrl": "/vocab-images/a-bakers-dozen.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -176,6 +178,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "A real ball of fire",
+    "imageUrl": "/vocab-images/a-ball-of-fire.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -210,6 +213,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "Turn the room into a bear garden",
+    "imageUrl": "/vocab-images/a-bear-garden.jpg",
     "level": "level-1",
     "set": "set-01"
   },
@@ -244,6 +248,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
       "Idioms & Phrases"
     ],
     "collocation": "Treated like a beast of burden",
+    "imageUrl": "/vocab-images/a-beast-of-burden.jpg",
     "level": "level-1",
     "set": "set-01"
   },
