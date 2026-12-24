@@ -204,7 +204,7 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
   // Unified Feature Tag Badge Styling
   const unifiedTagClass = isWarmCream
     ? 'bg-[#FAF0DC] text-[#7D6C02] border border-[#E1A837]/40'
-    : 'bg-[#F8FAFC] dark:bg-amber-500/15 text-[#475569] dark:text-amber-300 border border-[#E5E7EB] dark:border-amber-400/30';
+    : 'bg-[#F8FAFC] dark:bg-white/[0.04] text-[#475569] dark:text-amber-300 border border-[#E5E7EB] dark:border-white/[0.09]';
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 w-full select-none">
@@ -221,13 +221,13 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
         className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden ${
           isWarmCream
             ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837]/70 shadow-[0_10px_30px_-5px_rgba(56,55,13,0.07)] hover:shadow-[0_20px_40px_-8px_rgba(225,168,55,0.18)]'
-            : 'bg-white dark:bg-[#0D101E]/95 border border-[#E5E7EB] dark:border-white/[0.08] hover:border-[#FDBA74] dark:hover:border-amber-400/40 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_8px_24px_-12px_rgba(15,23,42,0.07)] hover:shadow-[0_16px_32px_-12px_rgba(15,23,42,0.12)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
+            : 'bg-white dark:bg-gradient-to-b dark:from-[#13151C] dark:to-[#0E1015] border border-[#E5E7EB] dark:border-white/[0.08] hover:border-[#FDBA74] dark:hover:border-orange-400/35 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_8px_24px_-12px_rgba(15,23,42,0.07)] hover:shadow-[0_16px_32px_-12px_rgba(15,23,42,0.12)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_20px_48px_-12px_rgba(0,0,0,0.8)] dark:hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.09),0_24px_56px_-12px_rgba(0,0,0,0.9),0_0_28px_rgba(234,88,12,0.09)]'
         }`}
         title="Open Syllabus Explorer & Track Subjects"
       >
         {/* Subtle Ambient Hover Glow (Dark & Warm Cream only) */}
         <div className={`absolute -top-12 -right-12 w-40 h-40 rounded-full blur-2xl transition-all pointer-events-none ${
-          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'opacity-0 dark:opacity-100 bg-amber-500/15 group-hover:bg-amber-500/25'
+          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'opacity-0 dark:opacity-100 bg-orange-500/[0.07] group-hover:bg-orange-500/[0.14]'
         }`} />
 
         {/* Top Feature Tag */}
@@ -465,13 +465,13 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
         className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden ${
           isWarmCream
             ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837]/70 shadow-[0_10px_30px_-5px_rgba(56,55,13,0.07)] hover:shadow-[0_20px_40px_-8px_rgba(225,168,55,0.18)]'
-            : 'bg-white dark:bg-[#0D101E]/95 border border-[#E5E7EB] dark:border-white/[0.08] hover:border-[#FDBA74] dark:hover:border-amber-400/40 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_8px_24px_-12px_rgba(15,23,42,0.07)] hover:shadow-[0_16px_32px_-12px_rgba(15,23,42,0.12)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
+            : 'bg-white dark:bg-gradient-to-b dark:from-[#13151C] dark:to-[#0E1015] border border-[#E5E7EB] dark:border-white/[0.08] hover:border-[#FDBA74] dark:hover:border-orange-400/35 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_8px_24px_-12px_rgba(15,23,42,0.07)] hover:shadow-[0_16px_32px_-12px_rgba(15,23,42,0.12)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_20px_48px_-12px_rgba(0,0,0,0.8)] dark:hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.09),0_24px_56px_-12px_rgba(0,0,0,0.9),0_0_28px_rgba(234,88,12,0.09)]'
         }`}
         title="Open Mock Test Tracker & Performance Analytics"
       >
         {/* Subtle Ambient Hover Glow (Dark & Warm Cream only) */}
         <div className={`absolute -top-12 -right-12 w-40 h-40 rounded-full blur-2xl transition-all pointer-events-none ${
-          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'opacity-0 dark:opacity-100 bg-amber-500/15 group-hover:bg-amber-500/25'
+          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'opacity-0 dark:opacity-100 bg-orange-500/[0.07] group-hover:bg-orange-500/[0.14]'
         }`} />
 
         {/* Top Feature Tag */}
@@ -597,13 +597,13 @@ export const PortalFeatureCards: React.FC<PortalFeatureCardsProps> = ({
         className={`group relative rounded-2xl sm:rounded-3xl p-5 sm:p-6 hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col items-center justify-between text-center overflow-hidden ${
           isWarmCream
             ? 'bg-[#FFFDF8] border border-[#E2D1B3] hover:border-[#E1A837]/70 shadow-[0_10px_30px_-5px_rgba(56,55,13,0.07)] hover:shadow-[0_20px_40px_-8px_rgba(225,168,55,0.18)]'
-            : 'bg-white dark:bg-[#0D101E]/95 border border-[#E5E7EB] dark:border-white/[0.08] hover:border-[#FDBA74] dark:hover:border-amber-400/40 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_8px_24px_-12px_rgba(15,23,42,0.07)] hover:shadow-[0_16px_32px_-12px_rgba(15,23,42,0.12)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] dark:hover:shadow-[0_24px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(245,158,11,0.08)]'
+            : 'bg-white dark:bg-gradient-to-b dark:from-[#13151C] dark:to-[#0E1015] border border-[#E5E7EB] dark:border-white/[0.08] hover:border-[#FDBA74] dark:hover:border-orange-400/35 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_8px_24px_-12px_rgba(15,23,42,0.07)] hover:shadow-[0_16px_32px_-12px_rgba(15,23,42,0.12)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_20px_48px_-12px_rgba(0,0,0,0.8)] dark:hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.09),0_24px_56px_-12px_rgba(0,0,0,0.9),0_0_28px_rgba(234,88,12,0.09)]'
         }`}
         title="Open Mock Study Portals & Practice Platforms"
       >
         {/* Subtle Ambient Hover Glow (Dark & Warm Cream only) */}
         <div className={`absolute -top-12 -right-12 w-40 h-40 rounded-full blur-2xl transition-all pointer-events-none ${
-          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'opacity-0 dark:opacity-100 bg-amber-500/15 group-hover:bg-amber-500/25'
+          isWarmCream ? 'bg-[#E1A837]/10 group-hover:bg-[#E1A837]/20' : 'opacity-0 dark:opacity-100 bg-orange-500/[0.07] group-hover:bg-orange-500/[0.14]'
         }`} />
 
         {/* Top Feature Tag */}

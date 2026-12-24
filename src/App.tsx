@@ -837,7 +837,7 @@ export const App: React.FC = () => {
   }
 
   return (
-    <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#F6F7F9] dark:bg-[#090A12] warm-cream:bg-[#F3ECE0] text-[#0F172A] dark:text-[#F8FAFC] warm-cream:text-[#211810] ${
+    <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#F6F7F9] dark:bg-[#08090C] warm-cream:bg-[#F3ECE0] text-[#0F172A] dark:text-[#F4F4F5] warm-cream:text-[#211810] ${
       currentView === 'overview' ? 'lg:h-screen lg:overflow-hidden' : ''
     }`}>
       {/* 🖼️ User Custom Website Wallpaper Layer (Optional, GPU-Accelerated) */}
@@ -866,10 +866,10 @@ export const App: React.FC = () => {
         </div>
       ) : (
         <>
-          {/* 🌑 Clean Obsidian Ambient Canvas (Dark Mode, GPU-Accelerated) */}
-          <div className="hidden dark:block fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#090A12]">
-            <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-b from-purple-500/[0.07] via-blue-500/[0.04] to-transparent rounded-full blur-[140px]" />
-            <div className="absolute top-1/3 -left-48 w-[500px] h-[500px] bg-cyan-500/[0.03] rounded-full blur-[160px]" />
+          {/* 🌑 Refined Obsidian Charcoal Ambient Canvas (Dark Mode, GPU-Accelerated) */}
+          <div className="hidden dark:block fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#08090C]">
+            <div className="absolute -top-44 left-1/2 -translate-x-1/2 w-[900px] h-[420px] bg-gradient-to-b from-orange-500/[0.06] via-amber-400/[0.025] to-transparent rounded-full blur-[150px]" />
+            <div className="absolute bottom-0 right-0 w-[520px] h-[420px] bg-zinc-400/[0.03] rounded-full blur-[160px]" />
           </div>
 
           {/* ☀️ White & Warm Orange Gradient Atmospheric Mesh (Light Mode Only, GPU-Accelerated) */}

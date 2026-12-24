@@ -95,11 +95,13 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
         ? 'bg-gradient-to-b from-[#241E06] via-[#1B1604] to-[#100D02] text-[#F8FAFC] border border-[#E1A837]/35 shadow-[0_20px_50px_rgba(56,55,13,0.22)]'
         : isLight
         ? 'bg-white text-[#0F172A] border border-[#E5E7EB] shadow-[0_1px_3px_rgba(15,23,42,0.04),0_12px_32px_-12px_rgba(15,23,42,0.07)]'
-        : 'bg-gradient-to-b from-[#12162A] via-[#0D101E] to-[#080A16] text-[#F8FAFC] border border-white/10 dark:border-white/[0.08] dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)] shadow-2xl'
+        : 'bg-gradient-to-b from-[#13151C] via-[#0F1117] to-[#0B0D12] text-[#F4F4F5] border border-white/[0.08] shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_24px_60px_-16px_rgba(0,0,0,0.85)]'
     }`}>
-      {/* Subtle Top Brand Hairline (Light Mode Executive Signature) */}
-      {isLight && (
-        <div className="absolute top-0 inset-x-0 h-[3px] bg-gradient-to-r from-transparent via-[#EA580C]/80 to-transparent pointer-events-none" />
+      {/* Subtle Top Brand Hairline (Light & Dark Executive Signature) */}
+      {(isLight || isDark) && (
+        <div className={`absolute top-0 inset-x-0 pointer-events-none bg-gradient-to-r from-transparent to-transparent ${
+          isLight ? 'h-[3px] via-[#EA580C]/80' : 'h-px via-orange-400/55'
+        }`} />
       )}
       {/* Atmospheric Background Lighting */}
       <div className={`absolute -top-20 left-1/2 -translate-x-1/2 w-[600px] h-[200px] rounded-full blur-[90px] pointer-events-none ${
@@ -107,15 +109,15 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
           ? 'bg-gradient-to-b from-amber-400/25 via-[#E1A837]/10 to-transparent'
           : isLight
           ? 'bg-gradient-to-b from-orange-400/10 via-amber-200/5 to-transparent'
-          : 'bg-gradient-to-b from-amber-400/15 via-blue-500/5 to-transparent'
+          : 'bg-gradient-to-b from-orange-500/[0.12] via-amber-400/[0.05] to-transparent'
       }`} />
       {!isLight && (
         <>
-          <div className={`absolute -bottom-16 -left-10 w-48 h-48 rounded-full blur-[70px] pointer-events-none ${
-            isWarmCream ? 'bg-[#E1A837]/15' : 'bg-blue-500/10'
+          <div className={`absolute -bottom-16 -left-10 w-48 h-48 rounded-full blur-[75px] pointer-events-none ${
+            isWarmCream ? 'bg-[#E1A837]/15' : 'bg-orange-500/[0.04]'
           }`} />
-          <div className={`absolute -bottom-16 -right-10 w-48 h-48 rounded-full blur-[70px] pointer-events-none ${
-            isWarmCream ? 'bg-[#8D7A02]/20' : 'bg-indigo-500/10'
+          <div className={`absolute -bottom-16 -right-10 w-48 h-48 rounded-full blur-[75px] pointer-events-none ${
+            isWarmCream ? 'bg-[#8D7A02]/20' : 'bg-zinc-400/[0.04]'
           }`} />
         </>
       )}
@@ -126,7 +128,7 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
           ? 'opacity-35 bg-[radial-gradient(rgba(225,168,55,0.25)_1px,transparent_1px)] [background-size:24px_24px]'
           : isLight
           ? 'opacity-50 bg-[radial-gradient(rgba(15,23,42,0.04)_1px,transparent_1px)] [background-size:22px_22px]'
-          : 'opacity-30 bg-[radial-gradient(rgba(255,255,255,0.08)_1px,transparent_1px)] [background-size:24px_24px]'
+          : 'opacity-45 bg-[radial-gradient(rgba(255,255,255,0.05)_1px,transparent_1px)] [background-size:24px_24px]'
       }`} />
 
       {/* Main Banner Content Area */}
@@ -140,7 +142,7 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
             <div className={`inline-flex items-center gap-1.5 px-3.5 py-1 sm:px-4 sm:py-1 rounded-full backdrop-blur-md group cursor-default ${
               isLight
                 ? 'bg-[#FFF7ED] border border-[#FED7AA] shadow-2xs'
-                : 'bg-amber-500/15 border border-amber-400/30 shadow-[0_0_18px_rgba(245,158,11,0.2)]'
+                : 'bg-white/[0.04] border border-white/[0.1] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]'
             }`}>
               <NamasteIcon className={`w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 ${
                 isLight ? '' : 'animate-pulse-slow drop-shadow-[0_0_6px_rgba(245,158,11,0.4)]'
@@ -198,14 +200,14 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
               ? 'border border-[#E1A837]/40 bg-[#161304]/95 text-[#F5EBD7] shadow-md'
               : isLight
               ? 'border border-[#E5E7EB] bg-[#F8FAFC] text-[#475569] shadow-2xs'
-              : 'border border-white/10 dark:border-white/[0.08] bg-[#0C0F1D]/90 shadow-md'
+              : 'border border-white/[0.08] bg-white/[0.03] shadow-[inset_0_1px_0_rgba(255,255,255,0.04)]'
           }`}>
             <span className={`px-2.5 py-0.5 rounded-full font-bold ${
               isWarmCream
                 ? 'bg-[#E1A837]/25 text-[#FDE68A] border border-[#E1A837]/45'
                 : isLight
                 ? 'bg-[#FFF7ED] text-[#C2410C] border border-[#FED7AA]'
-                : 'bg-amber-500/20 text-amber-300 border border-amber-400/30'
+                : 'bg-orange-500/15 text-amber-300 border border-orange-400/30'
             }`}>
               {examName.split(' ')[0] || 'SSC'}
             </span>
@@ -239,7 +241,7 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
                   ? 'bg-[#282107]/90 hover:bg-[#362D0A] border border-[#E1A837]/30 hover:border-[#E1A837]/70 shadow-[0_6px_20px_rgba(30,25,5,0.4)] hover:shadow-[0_12px_28px_rgba(225,168,55,0.25)]'
                   : isLight
                   ? 'bg-[#F9FAFB] hover:bg-white border border-[#E5E7EB] hover:border-[#FDBA74] shadow-[0_1px_2px_rgba(15,23,42,0.03)] hover:shadow-[0_10px_24px_-8px_rgba(15,23,42,0.10)]'
-                  : 'bg-[#0F1322]/90 hover:bg-[#141A30] border border-white/[0.08] hover:border-amber-400/50 hover:shadow-amber-500/10'
+                  : 'bg-white/[0.028] hover:bg-white/[0.055] border border-white/[0.08] hover:border-orange-400/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] hover:shadow-[0_12px_28px_-10px_rgba(234,88,12,0.22)]'
               }`}
             >
               <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-[#F97316] to-[#C2410C] text-white flex items-center justify-center mb-2.5 shadow-[0_4px_12px_rgba(234,88,12,0.28)] group-hover:scale-105 transition-transform">
@@ -274,7 +276,7 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
                   ? 'bg-[#282107]/90 hover:bg-[#362D0A] border border-[#E1A837]/30 hover:border-sky-400/70 shadow-[0_6px_20px_rgba(30,25,5,0.4)] hover:shadow-[0_12px_28px_rgba(56,189,248,0.22)]'
                   : isLight
                   ? 'bg-[#F9FAFB] hover:bg-white border border-[#E5E7EB] hover:border-sky-300 shadow-[0_1px_2px_rgba(15,23,42,0.03)] hover:shadow-[0_10px_24px_-8px_rgba(15,23,42,0.10)]'
-                  : 'bg-[#0F1322]/90 hover:bg-[#141A30] border border-white/[0.08] hover:border-sky-400/50 hover:shadow-sky-500/10'
+                  : 'bg-white/[0.028] hover:bg-white/[0.055] border border-white/[0.08] hover:border-sky-400/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] hover:shadow-[0_12px_28px_-10px_rgba(56,189,248,0.18)]'
               }`}
             >
               <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-sky-500 to-blue-600 text-white flex items-center justify-center mb-2.5 shadow-[0_4px_12px_rgba(37,99,235,0.25)] group-hover:scale-105 transition-transform">
@@ -305,7 +307,7 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
                   ? 'bg-[#282107]/90 hover:bg-[#362D0A] border border-[#E1A837]/30 hover:border-indigo-400/70 shadow-[0_6px_20px_rgba(30,25,5,0.4)] hover:shadow-[0_12px_28px_rgba(99,102,241,0.22)]'
                   : isLight
                   ? 'bg-[#F9FAFB] hover:bg-white border border-[#E5E7EB] hover:border-violet-300 shadow-[0_1px_2px_rgba(15,23,42,0.03)] hover:shadow-[0_10px_24px_-8px_rgba(15,23,42,0.10)]'
-                  : 'bg-[#0F1322]/90 hover:bg-[#141A30] border border-white/[0.08] hover:border-indigo-400/50 hover:shadow-indigo-500/10'
+                  : 'bg-white/[0.028] hover:bg-white/[0.055] border border-white/[0.08] hover:border-violet-400/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] hover:shadow-[0_12px_28px_-10px_rgba(139,92,246,0.18)]'
               }`}
             >
               <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 text-white flex items-center justify-center mb-2.5 shadow-[0_4px_12px_rgba(99,102,241,0.25)] group-hover:scale-105 transition-transform">
@@ -340,7 +342,7 @@ export const PunditsHeroBanner: React.FC<PunditsHeroBannerProps> = ({
                   ? 'bg-[#282107]/90 hover:bg-[#362D0A] border border-[#E1A837]/30 hover:border-rose-400/70 shadow-[0_6px_20px_rgba(30,25,5,0.4)] hover:shadow-[0_12px_28px_rgba(244,63,94,0.22)]'
                   : isLight
                   ? 'bg-[#F9FAFB] hover:bg-white border border-[#E5E7EB] hover:border-rose-300 shadow-[0_1px_2px_rgba(15,23,42,0.03)] hover:shadow-[0_10px_24px_-8px_rgba(15,23,42,0.10)]'
-                  : 'bg-[#0F1322]/90 hover:bg-[#141A30] border border-white/[0.08] hover:border-rose-400/50 hover:shadow-rose-500/10'
+                  : 'bg-white/[0.028] hover:bg-white/[0.055] border border-white/[0.08] hover:border-rose-400/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] hover:shadow-[0_12px_28px_-10px_rgba(244,63,94,0.18)]'
               }`}
             >
               <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-rose-500 to-orange-500 text-white flex items-center justify-center mb-2.5 shadow-[0_4px_12px_rgba(244,63,94,0.25)] group-hover:scale-105 transition-transform">

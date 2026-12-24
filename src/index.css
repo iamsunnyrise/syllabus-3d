@@ -173,13 +173,12 @@
   }
 
   .dark body {
-    background-color: #121104 !important;
+    background-color: #08090C !important;
     background-image: 
-      radial-gradient(ellipse at 50% -10%, rgba(225, 168, 55, 0.16) 0%, transparent 60%),
-      radial-gradient(ellipse at 95% 40%, rgba(141, 122, 2, 0.12) 0%, transparent 50%),
-      radial-gradient(ellipse at 5% 80%, rgba(56, 55, 13, 0.25) 0%, transparent 50%) !important;
+      radial-gradient(ellipse at 50% -10%, rgba(234, 88, 12, 0.06) 0%, transparent 55%),
+      radial-gradient(ellipse at 95% 85%, rgba(161, 161, 170, 0.03) 0%, transparent 45%) !important;
     background-attachment: fixed !important;
-    color: #FAEED9 !important;
+    color: #F4F4F5 !important;
   }
 
   /* 📜 Refined Warm Parchment Linen Theme (#F3ECE0, #FFFDF9, #C2591A, #211810) */
@@ -1112,20 +1111,20 @@
     color: #0F172A !important;
   }
 
-  /* 2. DARK MODE SIDEBAR */
+  /* 2. DARK MODE SIDEBAR (Architectural Obsidian matching #08090C canvas) */
   .dark aside,
   html.dark aside {
-    background-color: #000000 !important;
-    background: #000000 !important;
-    border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
-    box-shadow: none !important;
-    color: #FFFFFF !important;
+    background-color: #0B0C10 !important;
+    background: #0B0C10 !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.06) !important;
+    box-shadow: 1px 0 0 rgba(255, 255, 255, 0.02) !important;
+    color: #F4F4F5 !important;
   }
 
   .dark aside .sidebar-header-bar,
   html.dark aside .sidebar-header-bar {
-    border-color: rgba(255, 255, 255, 0.08) !important;
-    background-color: #000000 !important;
+    border-color: rgba(255, 255, 255, 0.06) !important;
+    background-color: #0B0C10 !important;
   }
 
   .dark aside .sidebar-inner-container,
@@ -1134,9 +1133,9 @@
   html.dark aside .sidebar-inner-container,
   html.dark aside .sidebar-scroll-rail,
   html.dark aside .sidebar-bottom-bar {
-    background-color: #000000 !important;
-    background: #000000 !important;
-    color: #FFFFFF !important;
+    background-color: #0B0C10 !important;
+    background: #0B0C10 !important;
+    color: #F4F4F5 !important;
   }
 
   .dark aside .sidebar-title,
@@ -1203,12 +1202,12 @@
   .dark aside button[data-sidebar-active="true"],
   html.dark aside [data-sidebar-active="true"],
   html.dark aside button[data-sidebar-active="true"] {
-    background-color: #241F0A !important;
-    background: #241F0A !important;
-    border: 1px solid rgba(225, 168, 55, 0.25) !important;
-    color: #FBBF24 !important;
-    border-radius: 1rem !important;
-    box-shadow: 0 2px 12px rgba(225, 168, 55, 0.12) !important;
+    background-color: rgba(234, 88, 12, 0.14) !important;
+    background: linear-gradient(135deg, rgba(249, 115, 22, 0.18) 0%, rgba(245, 158, 11, 0.09) 100%) !important;
+    border: 1px solid rgba(251, 146, 60, 0.3) !important;
+    color: #FDBA74 !important;
+    border-radius: 0.9rem !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 4px 14px -4px rgba(234, 88, 12, 0.25) !important;
     font-weight: 700 !important;
   }
 
@@ -1216,7 +1215,7 @@
   .dark aside button[data-sidebar-active="true"] *,
   html.dark aside [data-sidebar-active="true"] *,
   html.dark aside button[data-sidebar-active="true"] * {
-    color: #FBBF24 !important;
+    color: #FDBA74 !important;
   }
 
   .dark aside [data-sidebar-logout="true"],
@@ -5521,10 +5520,10 @@ html[data-theme-anim="dark-to-light"]::view-transition-new(root) {
 
 @keyframes pulseGlow3D {
   0%, 100% {
-    filter: drop-shadow(0 2px 14px rgba(245, 158, 11, 0.55)) drop-shadow(0 0 24px rgba(234, 88, 12, 0.3));
+    filter: drop-shadow(0 2px 12px rgba(249, 115, 22, 0.42)) drop-shadow(0 0 22px rgba(245, 158, 11, 0.2));
   }
   50% {
-    filter: drop-shadow(0 4px 26px rgba(245, 158, 11, 0.9)) drop-shadow(0 0 45px rgba(245, 158, 11, 0.55));
+    filter: drop-shadow(0 4px 20px rgba(251, 146, 60, 0.65)) drop-shadow(0 0 32px rgba(249, 115, 22, 0.34));
   }
 }
 
@@ -5544,7 +5543,7 @@ html[data-theme-anim="dark-to-light"]::view-transition-new(root) {
 }
 
 .animate-syllabus-shimmer {
-  background-image: linear-gradient(110deg, #94A3B8 0%, #FFFFFF 18%, #F8FAFC 35%, #CBD5E1 50%, #FFFFFF 68%, #94A3B8 85%, #FFFFFF 100%);
+  background-image: linear-gradient(110deg, #D4D4D8 0%, #FFFFFF 22%, #FAFAFA 42%, #E4E4E7 58%, #FFFFFF 78%, #D4D4D8 100%);
   background-size: 250% 100%;
   animation: syllabusShimmer 6s linear infinite;
   -webkit-background-clip: text;
@@ -5554,7 +5553,7 @@ html[data-theme-anim="dark-to-light"]::view-transition-new(root) {
 }
 
 .animate-gold-flow {
-  background-image: linear-gradient(135deg, #FEF08A 0%, #F59E0B 26%, #FBBF24 50%, #EA580C 74%, #FCD34D 100%);
+  background-image: linear-gradient(135deg, #FEF08A 0%, #FBBF24 28%, #FB923C 54%, #F97316 78%, #FDE68A 100%);
   background-size: 200% 200%;
   animation: goldLiquidFlow 4.5s ease-in-out infinite;
   -webkit-background-clip: text;
