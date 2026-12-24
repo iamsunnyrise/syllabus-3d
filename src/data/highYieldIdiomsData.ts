@@ -37,6 +37,7 @@ export const LEVEL_1_SET_01_IDIOMS: VocabItem[] = [
     ],
     "collocation": "Act like a backseat driver",
     "derivatives": "Backseat driving (noun)",
+    "imageUrl": "/vocab-images/a-backseat-driver.jpg",
     "level": "level-1",
     "set": "set-01"
   },
