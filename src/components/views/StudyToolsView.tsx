@@ -427,7 +427,92 @@ interface GaTopic {
   htmlFile?: string;
   chapterTag?: string;
   isInteractiveMasterChapter?: boolean;
+  coverImage?: string;
+  quizAnchor?: string;
 }
+
+const renderGaPosterFallback = (topicId: string) => {
+  if (topicId === 'ga-polity-fundamentals') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="fr-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1B1926" />
+            <stop offset="48%" stopColor="#3B251A" />
+            <stop offset="100%" stopColor="#9A531C" />
+          </linearGradient>
+          <radialGradient id="fr-glow" cx="50%" cy="42%" r="52%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.65" />
+            <stop offset="55%" stopColor="#F59E0B" stopOpacity="0.16" />
+            <stop offset="100%" stopColor="#1B1926" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#fr-bg)" />
+        <rect width="640" height="400" fill="url(#fr-glow)" />
+        <path d="M90 360 V180 Q320 20 550 180 V360" fill="none" stroke="#F6C86E" strokeWidth="2.5" strokeOpacity="0.28" />
+        <path d="M135 360 V192 Q320 68 505 192 V360" fill="none" stroke="#FEF3C7" strokeWidth="1.5" strokeOpacity="0.22" />
+        <line x1="210" y1="150" x2="430" y2="150" stroke="#F6C86E" strokeWidth="6" strokeLinecap="round" />
+        <line x1="320" y1="104" x2="320" y2="275" stroke="#F6C86E" strokeWidth="6" strokeLinecap="round" />
+        <circle cx="320" cy="100" r="10" fill="#FEF3C7" />
+        <line x1="226" y1="152" x2="196" y2="220" stroke="#FDE68A" strokeWidth="2" />
+        <line x1="226" y1="152" x2="256" y2="220" stroke="#FDE68A" strokeWidth="2" />
+        <path d="M188 220 Q226 250 264 220 Z" fill="#F59E0B" fillOpacity="0.92" stroke="#FEF3C7" strokeWidth="1.5" />
+        <line x1="414" y1="152" x2="384" y2="220" stroke="#FDE68A" strokeWidth="2" />
+        <line x1="414" y1="152" x2="444" y2="220" stroke="#FDE68A" strokeWidth="2" />
+        <path d="M376 220 Q414 250 452 220 Z" fill="#F59E0B" fillOpacity="0.92" stroke="#FEF3C7" strokeWidth="1.5" />
+        <path d="M276 276 H364 L382 308 H258 Z" fill="#D97706" stroke="#FEF3C7" strokeWidth="1.5" />
+        <circle cx="320" cy="150" r="11" fill="#FEF3C7" stroke="#92400E" strokeWidth="2.5" />
+        <circle cx="105" cy="95" r="2" fill="#FEF3C7" fillOpacity="0.55" />
+        <circle cx="535" cy="88" r="2.5" fill="#FEF3C7" fillOpacity="0.45" />
+        <circle cx="490" cy="140" r="1.8" fill="#FDE68A" fillOpacity="0.5" />
+      </svg>
+    );
+  }
+  if (topicId === 'ga-polity-dpsp') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="dpsp-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#1D2B28" />
+            <stop offset="48%" stopColor="#9A5B25" />
+            <stop offset="100%" stopColor="#F4B860" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#dpsp-sky)" />
+        <circle cx="320" cy="182" r="76" fill="#FEF3C7" fillOpacity="0.88" />
+        <circle cx="320" cy="182" r="112" fill="#FDE68A" fillOpacity="0.22" />
+        <path d="M0 245 Q150 185 320 228 Q490 175 640 232 V400 H0 Z" fill="#2A4036" />
+        <path d="M0 278 Q190 226 365 268 Q510 230 640 262 V400 H0 Z" fill="#1E2F26" />
+        <path d="M295 256 C270 295 360 322 250 400 H365 C430 330 315 298 338 256 Z" fill="#F59E0B" fillOpacity="0.48" />
+        <path d="M168 254 L168 182 M168 182 L152 152 M168 182 L188 158 M168 182 L166 146" stroke="#FDE68A" strokeWidth="3" strokeLinecap="round" strokeOpacity="0.8" />
+        <path d="M472 250 L472 192 M472 192 L456 168 M472 192 L492 172" stroke="#FDE68A" strokeWidth="2.6" strokeLinecap="round" strokeOpacity="0.72" />
+        <path d="M0 326 Q320 290 640 326 V400 H0 Z" fill="#141C17" fillOpacity="0.72" />
+      </svg>
+    );
+  }
+  return (
+    <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="pres-bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#1B1622" />
+          <stop offset="52%" stopColor="#6D2E1E" />
+          <stop offset="100%" stopColor="#D97724" />
+        </linearGradient>
+      </defs>
+      <rect width="640" height="400" fill="url(#pres-bg)" />
+      <circle cx="320" cy="170" r="105" fill="#FDE68A" fillOpacity="0.22" />
+      <path d="M235 232 Q235 128 320 118 Q405 128 405 232 Z" fill="#2A1C15" stroke="#F6C86E" strokeWidth="2" />
+      <line x1="320" y1="90" x2="320" y2="120" stroke="#FEF3C7" strokeWidth="3" />
+      <circle cx="320" cy="86" r="6" fill="#FEF3C7" />
+      <rect x="115" y="230" width="410" height="86" rx="4" fill="#241712" stroke="#E5B662" strokeWidth="1.5" />
+      {[148, 190, 232, 274, 316, 358, 400, 442, 484].map((x) => (
+        <rect key={x} x={x} y="246" width="12" height="58" rx="2" fill="#F6C86E" fillOpacity="0.45" />
+      ))}
+      <rect x="65" y="316" width="510" height="84" fill="#171110" fillOpacity="0.82" />
+      <rect x="215" y="324" width="210" height="42" rx="8" fill="#FDE68A" fillOpacity="0.22" />
+    </svg>
+  );
+};
 
 const GA_TOPICS: GaTopic[] = [
   {
@@ -438,6 +523,8 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/making_of_indian_constitution.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/making-of-constitution.jpg',
+    quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Basics & Forms of Govt', detail: 'Tradition started in USA (1787). Partly rigid & partly flexible. Communist (State owns means of production), Monarchic (King), Totalitarian (North Korea), Oligarchic (Rule of few).' },
       { label: '02. Early Demand (1928-1935)', detail: '1928: Nehru Report (Motilal Nehru at Lucknow). 1934: M.N. Roy proposed idea of Constituent Assembly. 1935: INC officially demanded Constituent Assembly.' },
@@ -460,6 +547,8 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/salient_features_of_constitution.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/salient-features.jpg',
+    quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Lengthiest Written Constitution', detail: '395 Articles, 22 Parts, 8 Schedules (1950) -> 448 Articles, 25 Parts, 12 Schedules. Part VII deleted (7th CAA); 4 Parts added: IV-A (Duties), IX-A (Municipalities), IX-B (Co-operatives), XIV-A (Tribunals).' },
       { label: '02. Parliamentary System & Amendment', detail: 'Party winning majority forms government (borrowed from UK). Formal change to law/document = Amendment. Written (India/USA, rigid) vs Unwritten (UK, flexible).' },
@@ -482,6 +571,8 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/preamble.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/preamble.jpg',
+    quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Official Text & Adoption Date', detail: 'Adopted 26 Nov 1949 (Miti Margashirsha Shukla Saptami, Samvat 2006). Enacted AFTER the entire Constitution was compiled.' },
       { label: '02. Origins & Philosophy', detail: 'Concept from USA, Language from Australia. Modified version of Jawaharlal Nehru\'s Objective Resolution (13 Dec 1946 / 22 Jan 1947). Decorated by Beohar Rammanohar Sinha.' },
@@ -502,6 +593,8 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/part1_part2_union_citizenship.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/union-citizenship.jpg',
+    quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Article 1 & Type of Polity', detail: '"India, that is Bharat, shall be a Union of States". Indestructible Union of Destructible States (vs USA). 3 Categories: States (28), UTs (8), Acquired territories. States have no right to secede.' },
       { label: '02. Articles 2, 3 & 4 + 100th CAA', detail: 'Art 2 (External / foreign territory) vs Art 3 (Internal re-adjustment - FIDA: Form, Increase, Diminish, Alter boundary/name). Art 4(2): Passed by Simple Majority (>50%), NOT Art 368 amendment. 100th CAA (111 enclaves to Bangladesh, 51 from Bangladesh).' },
@@ -522,6 +615,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/fundamentals.html',
     isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Basics & Features (Art 12-13)', detail: 'Magna Carta of India & Conscience of Constitution. Borrowed from USA. 7 to 6 FRs (Right to Property made Legal Right under Art 300-A Part XII by 44th CAA 1978). Art 12: Definition of State. Art 13: Judicial review shield (null & void).' },
       { label: '02. Right to Equality (Art 14-15)', detail: 'Art 14: Equality before law (UK, Negative, Dicey Rule of Law) vs Equal protection of laws (USA, Positive). Art 15: 5 grounds (R-R-C-S-P). Champakam Dorairajan (1951) led to 1st CAA 1951 adding Art 15(4).' },
@@ -542,6 +636,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/dpsp.html',
     isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Features & Quotes (Art 36-37)', detail: 'Borrowed from Ireland. Non-justiciable Welfare State blueprint. Resembles GoI Act 1935 Instrument of Instructions (Dr. Ambedkar: "Novel Features"). B.N. Rau: "Moral Percepts", K.T. Shah: "Cheque payable by bank at convenience", Austin: "Conscience of Constitution".' },
       { label: '02. Articles 38 to 43B', detail: 'Art 38: Social order & reduce inequalities (44th CA). Art 39: Livelihood, resources distribution (b), avoid wealth concentration (c), equal pay for equal work (d), child health (f). Art 39A: Free Legal Aid (42nd CA). Art 40: Village Panchayats. Art 41-43: Work/Maternity/Living wage. Art 43A: Workers in management. Art 43B: Co-operatives (97th CA).' },
@@ -562,6 +657,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/president_and_vice_president.html',
     isInteractiveMasterChapter: true,
+    quizAnchor: '#quiz-section',
     keyPoints: [
       { label: '01. Part V Chapters & Art 52-53', detail: 'Part V has 5 chapters (Executive, Parliament, Pres. Legislative Art 123, Judiciary, CAG). President is Head of Union Executive, First Citizen, De jure head & Supreme Commander.' },
       { label: '02. Election & Vote Value (Art 54-55)', detail: 'Electoral College: Elected MPs (LS+RS) + Elected MLAs (States, Delhi, Puducherry). Nominated MPs & MLCs do NOT vote. Formulas for MLA vote value, MP vote value, and Electoral Quota.' },
@@ -582,6 +678,8 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/parliament_part_1.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/parliament-part-1.jpg',
+    quizAnchor: '#quiz-section',
     keyPoints: [
       { label: '01. Art 79 & 80: Parliament & RS', detail: 'Westminster model (UK). Parliament = President + LS + RS. 1st sitting both: 13 May 1952. RS max 250 (238 elected via PR+STV from S. Africa + 12 nominated LISAS from Ireland). Complete 31 States/UTs seats.' },
       { label: '02. 2014 Elections (FPTP) & Art 81 (LS)', detail: 'FPTP example: BSP ~4.2% vote share = 0 seats, AIADMK 3.27% = 37 seats. LS max 550 (530 states + 20 UTs); Anglo-Indians (Art 331) removed by 104th CAA 2019. Carpet symbolism: Green (LS - Agriculture/Grassroots), Red (RS - Royalty/Freedom Sacrifices). All 36 States/UTs seats.' },
@@ -600,6 +698,8 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/parliament_part_2.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/parliament-part-2.jpg',
+    quizAnchor: '#quiz-section',
     keyPoints: [
       { label: '01. Art 107-108: Bills & Joint Sitting', detail: 'Ordinary Bills originate in either House. Lapsing: Pending in RS without LS passing does NOT lapse. Public Bill (1 wk notice) vs Private Bill (1 mo notice). Joint Sitting (Art 108, from Australia): Simple majority, Speaker presides (VP cannot). 3 historical instances: Dowry (1960), Banking (1977), POTA (2002).' },
       { label: '02. Art 109-110: Money Bill & Speaker', detail: 'Money Bill introduced only in LS on President recommendation; RS gets max 14 days (deemed passed if idle). Speaker certifies (judicial review allowed). Art 110: 7 provisions (taxes, borrowings, Consolidated/Contingency funds, appropriation). Fines & local taxes excluded.' },
@@ -618,6 +718,8 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/state_legislature.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/state-legislature.jpg',
+    quizAnchor: '#sec-quiz',
     keyPoints: [
       { label: '01. Art 152-162: State Executive & Governor', detail: 'Part VI (Art 152-237). 4 Pillars: Governor + CM + CoM + Advocate General (No Vice-Gov!). Art 153: Common Gov for 2+ states (7th CA 1956). Art 155: Appointed by President (Pleasure Art 156, 5 yrs). Art 157: Min 35 yrs, Citizen. Art 159: Oath by CJ of High Court. Art 161: Cannot pardon death sentence or court martial.' },
       { label: '02. Magic Mapping Formula (+89 & +90)', detail: 'Art 72-111 + 89 = State Legislature (74+89=163 CoM, 75+89=164 CM, 76+89=165 Adv Gen, 79+89=168 State Leg). Art 112-124 + 90 = State Legislature (112+90=202 Budget, 123+90=213 Ordinance). Replacements: Pres->Gov, PM->CM, Attorney Gen->Advocate Gen.' },
@@ -636,6 +738,8 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/courts_in_india.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/courts-in-india.jpg',
+    quizAnchor: '#practice-quiz',
     keyPoints: [
       { label: '01. SC Basics & Part V (Art 124)', detail: 'Integrated & Independent (GoI Act 1935). Replaced Federal Court (est. 1937) & Privy Council. 1st Sitting: 28 Jan 1950. Strength: 1+7=8 (1950) -> 1 CJI + 33 = 34 Judges (Present). Known as Guardian of the Constitution.' },
       { label: '02. Qualifications, Tenure & Removal', detail: 'Max age 65 yrs. 3 Qualifications (5 yrs HC Judge OR 10 yrs HC Advocate OR Distinguished Jurist). Removal: Judges Enquiry Act 1968, 100 LS / 50 RS motion, Special Majority (Proved misbehaviour/incapacity). No SC Judge removed till date. 1st CJI: H.J. Kania; 53rd CJI: Justice Surya Kant.' },
@@ -654,6 +758,7 @@ const GA_TOPICS: GaTopic[] = [
     subject: 'Polity',
     title: 'Most Repeated Constitutional Articles',
     badge: 'Articles 14-51A',
+    coverImage: '/ga-covers/constitutional-articles.jpg',
     keyPoints: [
       { label: 'Article 14', detail: 'Equality before law and equal protection of the laws.' },
       { label: 'Article 19', detail: 'Protection of 6 fundamental freedoms (Speech, Assembly, Association, Movement, Residence, Profession).' },
@@ -673,6 +778,8 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/stone_age.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/stone-age.jpg',
+    quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Timeline & History Division', detail: 'BC/BCE decreases ahead in time, AD/CE increases (8th C BC = 700–800 BC; 3rd C AD = 200–300 AD). Earth is 4.5 billion yrs old. James Mill (1817, "The History of British India") split history into Hindu, Muslim & British.' },
       { label: '02. Pre, Proto & Three-Age System', detail: 'Archaeology (no written proof): Pre-history (Stone & Copper), Proto-history (Bronze). History: deciphered writing. C.J. Thomsen Three-Age System: Stone (Pre-history), Bronze (Proto-history), Iron (History).' },
@@ -696,6 +803,8 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/indus_valley_civilization.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/indus-valley-civilization.jpg',
+    quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Phases, ASI & 4 Boundaries', detail: '2500–1750 BCE (Bronze Age). Named by John Marshall. Harappa (1921, Dayaram Sahni) & Mohenjodaro (1922, R.D. Banerjee — Oasis of Sindh). ASI 1st Chair: Alexander Cunningham; 1st Female Director: Debala Mitra. Boundaries: N-Manda, S-Daimabad, E-Alamgirpur, W-Sutkagendor.' },
       { label: '02. Agriculture & Animal Trap', detail: 'Wheat, Barley, Cotton (Sindon), Rice, Millet, Sesame, Garlic. Ploughed field: Kalibangan (right-angle furrows). Terracotta plough: Cholistan & Banawali. Horse/Cow NOT found generally — exception: Horse bone at Surkotada (GJ).' },
@@ -716,6 +825,7 @@ const GA_TOPICS: GaTopic[] = [
     subject: 'History',
     title: 'Modern Indian Freedom Struggle Milestones',
     badge: '1885 - 1947',
+    coverImage: '/ga-covers/freedom-struggle.jpg',
     keyPoints: [
       { label: '1885', detail: 'Indian National Congress formed by A.O. Hume. 1st President: W.C. Bonnerjee (Bombay, 72 delegates).' },
       { label: '1905', detail: 'Partition of Bengal announced by Lord Curzon. Swadeshi & Boycott movement launched.' },
@@ -1138,8 +1248,15 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   // -------------------------------------------------------------
   const [gaSearch, setGaSearch] = useState('');
   const [gaSubject, setGaSubject] = useState<string>('All');
-  const [expandedGaId, setExpandedGaId] = useState<string | null>('ga-polity-making-constitution');
-  const [interactiveGaModal, setInteractiveGaModal] = useState<{ url: string; title: string } | null>(null);
+  const [expandedGaId, setExpandedGaId] = useState<string | null>(null);
+  const [gaRecallIds, setGaRecallIds] = useState<Record<string, boolean>>({});
+  const [gaRevealedPoints, setGaRevealedPoints] = useState<Record<string, boolean>>({});
+  const [interactiveGaModal, setInteractiveGaModal] = useState<{
+    url: string;
+    title: string;
+    quizAnchor?: string;
+    mode: 'notes' | 'practice';
+  } | null>(null);
   const [iframeLoading, setIframeLoading] = useState(true);
 
   // Background prefetch for instant 0.01s opening of current & future GA interactive capsules
@@ -4009,7 +4126,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             )}
           </div>
 
-          {/* GA Editorial 2-Column Chapter Library Grid */}
+          {/* GA Chapter Library: Poster Cards (Polity & History) + Classic Cards (Other Subjects) */}
           {filteredGaTopics.length === 0 ? (
             <div className="wc-flashcard p-10 sm:p-12 text-center rounded-3xl bg-white dark:bg-[#111319] border border-dashed border-slate-300 dark:border-white/[0.12] space-y-3">
               <div className="w-12 h-12 rounded-2xl bg-orange-50 dark:bg-orange-500/12 text-[#EA580C] dark:text-amber-400 flex items-center justify-center mx-auto border border-orange-200/70 dark:border-orange-400/20">
@@ -4035,211 +4152,386 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 Show All Chapters
               </button>
             </div>
-          ) : (
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-3.5 sm:gap-4 items-stretch">
-              {filteredGaTopics.map((topic, idx) => {
-                const isExpanded = expandedGaId === topic.id;
-                const chapterMatch = topic.badge.match(/Chapter\s+(\d+)/i);
-                const chapterNum = chapterMatch ? chapterMatch[1].padStart(2, '0') : String(idx + 1).padStart(2, '0');
-                const subjChipClass =
-                  topic.subject === 'Polity'
-                    ? 'wc-ga-chip-polity bg-orange-50 text-[#9A3412] border-orange-200/80 dark:bg-orange-500/12 dark:text-orange-300 dark:border-orange-400/25'
-                    : topic.subject === 'History'
-                      ? 'wc-ga-chip-history bg-amber-50 text-[#92400E] border-amber-200/80 dark:bg-amber-500/12 dark:text-amber-300 dark:border-amber-400/25'
-                      : topic.subject === 'Geography'
-                        ? 'wc-pos-badge bg-emerald-50 text-emerald-800 border-emerald-200/80 dark:bg-emerald-500/12 dark:text-emerald-300 dark:border-emerald-400/25'
-                        : topic.subject === 'Science'
-                          ? 'wc-ga-chip-science bg-sky-50 text-sky-800 border-sky-200/80 dark:bg-sky-500/12 dark:text-sky-300 dark:border-sky-400/25'
-                          : 'wc-ga-chip-static bg-rose-50 text-rose-800 border-rose-200/80 dark:bg-rose-500/12 dark:text-rose-300 dark:border-rose-400/25';
+          ) : (() => {
+            const posterTopics = filteredGaTopics.filter(t => t.subject === 'Polity' || t.subject === 'History');
+            const otherTopics = filteredGaTopics.filter(t => t.subject !== 'Polity' && t.subject !== 'History');
+            const openGaModal = (topic: GaTopic, mode: 'notes' | 'practice') => {
+              if (!topic.htmlFile) {
+                setExpandedGaId(topic.id);
+                if (mode === 'practice') {
+                  setGaRecallIds(prev => ({ ...prev, [topic.id]: true }));
+                } else {
+                  setGaRecallIds(prev => ({ ...prev, [topic.id]: false }));
+                }
+                return;
+              }
+              setIframeLoading(true);
+              setInteractiveGaModal({
+                url: topic.htmlFile,
+                title: topic.title,
+                quizAnchor: topic.quizAnchor,
+                mode,
+              });
+            };
 
-                return (
-                  <div
-                    key={topic.id}
-                    className={`wc-ga-card group rounded-2xl sm:rounded-3xl bg-white dark:bg-[#111319] border border-slate-200/85 dark:border-white/[0.08] hover:border-orange-300/90 dark:hover:border-orange-400/35 shadow-[0_1px_2px_rgba(15,23,42,0.03),0_8px_20px_-14px_rgba(15,23,42,0.08)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] hover:shadow-[0_12px_28px_-14px_rgba(234,88,12,0.16)] overflow-hidden transition-all duration-200 flex flex-col justify-between ${
-                      isExpanded ? 'lg:col-span-2 ring-1 ring-[#EA580C]/20' : ''
-                    }`}
-                  >
-                    {/* Card Top Body */}
-                    <div
-                      onClick={() => {
-                        soundManager.playClick();
-                        setExpandedGaId(isExpanded ? null : topic.id);
-                      }}
-                      role="button"
-                      tabIndex={0}
-                      onKeyDown={(e) => {
-                        if (e.key === 'Enter' || e.key === ' ') {
-                          e.preventDefault();
-                          soundManager.playClick();
-                          setExpandedGaId(isExpanded ? null : topic.id);
-                        }
-                      }}
-                      className="p-4 sm:p-5 flex items-start gap-3.5 sm:gap-4 text-left cursor-pointer hover:bg-orange-50/[0.25] dark:hover:bg-white/[0.02] transition-colors flex-1"
-                    >
-                      {/* Framed Subject / Constitution Emblem + Chapter Number */}
-                      <div className="relative shrink-0">
-                        {topic.subject === 'Polity' ? (
-                          <div className="wc-ga-emblem w-12 h-12 sm:w-14 sm:h-14 rounded-2xl overflow-hidden shadow-sm border border-amber-400/40 bg-[#14110B] flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
-                            <img
-                              src="/polity-constitution-icon.jpg"
-                              alt="Constitution of India"
-                              className="w-full h-full object-cover transform scale-[1.06]"
-                              loading="lazy"
-                            />
-                          </div>
-                        ) : (
-                          <div className="wc-freq-chip w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-orange-50 dark:bg-orange-500/12 text-[#C2410C] dark:text-amber-300 border border-orange-200/80 dark:border-orange-400/25 flex items-center justify-center font-bold transition-transform duration-300 group-hover:scale-105">
-                            <Compass className="w-5 h-5" />
-                          </div>
-                        )}
-                        <span className="wc-ga-num absolute -bottom-1.5 -right-1.5 px-1.5 py-0.2 rounded-md text-[9.5px] font-mono font-black bg-slate-900 dark:bg-white text-white dark:text-slate-950 shadow-xs tabular-nums">
-                          {chapterNum}
-                        </span>
-                      </div>
-
-                      <div className="min-w-0 flex-1 space-y-1.5">
-                        <div className="flex items-center gap-1.5 flex-wrap">
-                          <span className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded-md border ${subjChipClass}`}>
-                            {topic.subject}
+            const renderExpandedDetails = (topic: GaTopic) => {
+              const isRecallActive = Boolean(gaRecallIds[topic.id]);
+              return (
+                <div className="wc-ga-expanded-panel mt-3 p-4 sm:p-5 rounded-3xl bg-white dark:bg-[#111319] border border-slate-200/85 dark:border-white/[0.09] shadow-[0_12px_32px_-16px_rgba(15,23,42,0.16)] space-y-4 animate-fade-in">
+                  {topic.htmlFile ? (
+                    <div className="wc-hindi-ribbon p-4 rounded-2xl bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:from-orange-500/[0.09] dark:via-[#171A22] dark:to-[#13161E] border border-[#FED7AA] dark:border-orange-400/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                      <div className="space-y-1">
+                        <div className="flex items-center gap-2 flex-wrap">
+                          <span className="wc-primary-btn px-2 py-0.5 rounded-md text-[10px] font-bold bg-[#EA580C] text-white uppercase tracking-wider">
+                            Interactive Master Chapter
                           </span>
-                          <span className="wc-muted-text text-[11px] font-mono text-slate-500 dark:text-zinc-400">
-                            {topic.badge}
+                          <span className="wc-eyebrow text-xs text-[#9A3412] dark:text-amber-300 font-semibold">
+                            {topic.keyPoints.length} Modules • PYQ Quiz • Self-Test Mode
                           </span>
-                          {topic.htmlFile && (
-                            <span className="wc-meta-chip inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-white/[0.06] text-slate-700 dark:text-zinc-300 border border-slate-200/80 dark:border-white/[0.08]">
-                              <Sparkles className="wc-accent-icon w-2.5 h-2.5 text-[#EA580C] dark:text-amber-400" />
-                              Masterclass
-                            </span>
-                          )}
                         </div>
-                        <h4 className="wc-word-title text-base sm:text-[17px] font-extrabold text-slate-900 dark:text-white tracking-tight leading-snug group-hover:text-[#C2410C] dark:group-hover:text-amber-300 transition-colors">
-                          {topic.title}
-                        </h4>
-                        <p className="wc-muted-text text-xs text-slate-500 dark:text-zinc-400 line-clamp-1">
-                          {topic.keyPoints.length} key modules • Hinglish notes &amp; quick mnemonic
+                        <p className="wc-muted-text text-xs text-slate-600 dark:text-zinc-300">
+                          Complete high-yield Hinglish notes with interactive self-testing, PYQ practice quiz, and student note taking.
                         </p>
                       </div>
+                      <div className="flex items-center gap-2 w-full sm:w-auto flex-wrap">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            soundManager.playClick();
+                            openGaModal(topic, 'notes');
+                          }}
+                          className="wc-primary-btn flex-1 sm:flex-initial px-4 py-2 rounded-full bg-gradient-to-b from-[#F97316] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-xs font-bold flex items-center justify-center gap-1.5 shadow-sm transition-all cursor-pointer shrink-0"
+                        >
+                          <BookOpen className="w-3.5 h-3.5" />
+                          <span>Notes</span>
+                        </button>
+                        {topic.quizAnchor && (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              soundManager.playClick();
+                              openGaModal(topic, 'practice');
+                            }}
+                            className="wc-ga-practice-btn flex-1 sm:flex-initial px-4 py-2 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-950 border border-slate-900 dark:border-white text-xs font-bold flex items-center justify-center gap-1.5 transition-all cursor-pointer shrink-0"
+                          >
+                            <ClipboardCheck className="wc-ga-practice-icon w-3.5 h-3.5" />
+                            <span>Practice</span>
+                          </button>
+                        )}
+                        <a
+                          href={topic.htmlFile}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="wc-secondary-btn px-3 py-2 rounded-full bg-white dark:bg-white/[0.08] hover:bg-orange-50 dark:hover:bg-white/15 border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-zinc-200 text-xs font-semibold flex items-center gap-1.5 transition-colors shrink-0"
+                          title="Open in new tab"
+                        >
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                      </div>
                     </div>
-
-                    {/* Sleek Card Action Footer */}
-                    <div className="wc-card-divider-top px-4 sm:px-5 py-2.5 border-t border-slate-100 dark:border-white/[0.06] bg-slate-50/60 dark:bg-white/[0.015] flex items-center justify-between gap-2">
+                  ) : (
+                    <div className="flex flex-wrap items-center justify-between gap-2 pb-1">
+                      <div className="flex items-center gap-2">
+                        <span className="wc-primary-btn px-2 py-0.5 rounded-md text-[10px] font-bold bg-[#EA580C] text-white uppercase tracking-wider">
+                          Quick Revision Capsule
+                        </span>
+                        <span className="wc-muted-text text-xs text-slate-500 dark:text-zinc-400">
+                          {isRecallActive ? 'Tap any blurred card to reveal the answer' : 'Switch to Practice to blur answers for active recall'}
+                        </span>
+                      </div>
                       <button
                         type="button"
                         onClick={() => {
                           soundManager.playClick();
-                          setExpandedGaId(isExpanded ? null : topic.id);
+                          setGaRecallIds(prev => ({ ...prev, [topic.id]: !isRecallActive }));
                         }}
-                        className="wc-muted-text inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 dark:text-zinc-300 hover:text-slate-950 dark:hover:text-white transition-colors cursor-pointer"
+                        className="wc-ga-practice-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white dark:bg-white/[0.07] border border-slate-200 dark:border-white/12 text-xs font-bold text-slate-800 dark:text-white cursor-pointer transition-colors"
                       >
-                        <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                          isExpanded ? 'rotate-180 text-[#EA580C]' : 'rotate-0'
-                        }`} />
-                        <span>{isExpanded ? 'Hide Preview' : `Preview (${topic.keyPoints.length})`}</span>
+                        {isRecallActive ? <Eye className="w-3.5 h-3.5 text-[#EA580C]" /> : <EyeOff className="w-3.5 h-3.5 text-[#EA580C]" />}
+                        <span>{isRecallActive ? 'Recall Mode: ON' : 'Recall Mode: OFF'}</span>
                       </button>
-
-                      {topic.htmlFile && (
-                        <button
-                          type="button"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            soundManager.playClick();
-                            setIframeLoading(true);
-                            setInteractiveGaModal({ url: topic.htmlFile!, title: topic.title });
-                          }}
-                          className="wc-primary-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-b from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-xs font-bold shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_3px_10px_-2px_rgba(234,88,12,0.3)] border border-[#C2410C]/35 transition-all cursor-pointer shrink-0 active:scale-95"
-                        >
-                          <BookOpen className="w-3.5 h-3.5 shrink-0" />
-                          <span>Open Notes</span>
-                          <ArrowRight className="w-3.5 h-3.5 shrink-0" />
-                        </button>
-                      )}
                     </div>
+                  )}
 
-                    {/* Expanded Capsule Details */}
-                    {isExpanded && (
-                      <div className="wc-card-divider-top p-4 sm:p-5 border-t border-slate-100 dark:border-white/[0.08] space-y-4 animate-fade-in">
-                        {/* Masterclass Banner for interactive HTML capsule */}
-                        {topic.htmlFile && (
-                          <div className="wc-hindi-ribbon p-4 rounded-2xl bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:from-orange-500/[0.09] dark:via-[#171A22] dark:to-[#13161E] border border-[#FED7AA] dark:border-orange-400/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                            <div className="flex items-center gap-3.5">
-                              {topic.subject === 'Polity' && (
-                                <img
-                                  src="/polity-constitution-icon.jpg"
-                                  alt="Constitution of India"
-                                  className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl object-cover shadow-md border border-amber-400/40 shrink-0 transform scale-[1.05]"
-                                />
-                              )}
-                              <div className="space-y-1">
-                                <div className="flex items-center gap-2 flex-wrap">
-                                  <span className="wc-primary-btn px-2 py-0.5 rounded-md text-[10px] font-bold bg-[#EA580C] text-white uppercase tracking-wider">
-                                    Interactive Master Chapter
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                    {topic.keyPoints.map((kp, kpIdx) => {
+                      const revealKey = `${topic.id}:${kpIdx}`;
+                      const isRevealed = Boolean(gaRevealedPoints[revealKey]);
+                      const blurred = !topic.htmlFile && isRecallActive && !isRevealed;
+                      return (
+                        <div
+                          key={kpIdx}
+                          onClick={() => {
+                            if (!topic.htmlFile && isRecallActive) {
+                              soundManager.playClick();
+                              setGaRevealedPoints(prev => ({ ...prev, [revealKey]: !isRevealed }));
+                            }
+                          }}
+                          className={`wc-def-panel p-3.5 rounded-2xl bg-slate-50/90 dark:bg-[#171A22] border border-slate-200/75 dark:border-white/[0.07] space-y-1 transition-all ${
+                            !topic.htmlFile && isRecallActive ? 'cursor-pointer hover:border-orange-300 dark:hover:border-orange-400/35' : ''
+                          }`}
+                        >
+                          <span className="wc-eyebrow text-xs font-bold text-[#C2410C] dark:text-amber-300 block">
+                            {kp.label}
+                          </span>
+                          <p className={`wc-muted-text text-xs text-slate-700 dark:text-zinc-300 leading-relaxed transition-all duration-200 ${
+                            blurred ? 'blur-[5px] select-none opacity-80' : ''
+                          }`}>
+                            {kp.detail}
+                          </p>
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  <div className="wc-tip-banner p-3.5 rounded-2xl bg-[#FFF7ED] dark:bg-amber-500/[0.08] border border-[#FED7AA] dark:border-amber-400/20 text-xs text-[#7C2D12] dark:text-amber-200 leading-relaxed flex items-start gap-2.5">
+                    <div className="wc-primary-btn w-6 h-6 rounded-lg bg-[#EA580C] text-white flex items-center justify-center shrink-0 mt-0.5">
+                      <Lightbulb className="w-3.5 h-3.5" />
+                    </div>
+                    <span><strong>Memory Mnemonic / Quick Note:</strong> {topic.summaryNote}</span>
+                  </div>
+                </div>
+              );
+            };
+
+            return (
+              <div className="space-y-6">
+                {/* Flagship Poster Cards Grid for Polity & History */}
+                {posterTopics.length > 0 && (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-5 gap-y-6 items-start">
+                    {posterTopics.map((topic, idx) => {
+                      const isExpanded = expandedGaId === topic.id;
+                      const chapterMatch = topic.badge.match(/Chapter\s+(\d+)/i);
+                      const chapterLabel = chapterMatch
+                        ? `CH ${chapterMatch[1].padStart(2, '0')}`
+                        : topic.badge;
+                      const isPolity = topic.subject === 'Polity';
+                      const shortMeta = topic.htmlFile
+                        ? `${topic.keyPoints.length} modules • Hinglish Notes • PYQ Quiz`
+                        : `${topic.keyPoints.length} key facts • Quick Recall`;
+
+                      return (
+                        <article
+                          key={topic.id}
+                          className={`ga-poster-card wc-ga-poster-card group flex flex-col ${
+                            isExpanded ? 'sm:col-span-2 xl:col-span-3' : ''
+                          }`}
+                        >
+                          {/* Rounded Poster Image Frame (matching sketch) */}
+                          <div className="wc-ga-poster-frame relative rounded-[24px] sm:rounded-[26px] overflow-hidden border border-slate-200/90 dark:border-white/[0.11] bg-[#16110D] shadow-[0_2px_6px_rgba(15,23,42,0.06),0_16px_32px_-18px_rgba(15,23,42,0.28)] dark:shadow-[0_18px_36px_-18px_rgba(0,0,0,0.75)] transition-all duration-300 group-hover:border-orange-300/90 dark:group-hover:border-amber-400/40 group-hover:-translate-y-0.5 aspect-[16/10] w-full">
+                            {/* Cover Artwork */}
+                            {topic.coverImage ? (
+                              <img
+                                src={topic.coverImage}
+                                alt={topic.title}
+                                loading={idx < 3 ? 'eager' : 'lazy'}
+                                decoding="async"
+                                className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.05]"
+                              />
+                            ) : (
+                              <div className="w-full h-full transition-transform duration-500 ease-out group-hover:scale-[1.04]">
+                                {renderGaPosterFallback(topic.id)}
+                              </div>
+                            )}
+
+                            {/* Ambient Edge Vignettes for Readability */}
+                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/45 via-transparent to-black/82" />
+                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0D0906]/90 via-[#0D0906]/25 to-transparent" />
+
+                            {/* Clickable overlay to open Notes / toggle preview */}
+                            <button
+                              type="button"
+                              onClick={() => {
+                                soundManager.playClick();
+                                openGaModal(topic, 'notes');
+                              }}
+                              aria-label={`Open ${topic.title} notes`}
+                              className="absolute inset-0 z-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#F97316]"
+                            />
+
+                            {/* Top Edge Corner Badges + Preview Toggle */}
+                            <div className="pointer-events-none absolute top-3 left-3 right-3 flex items-center justify-between gap-2 z-10">
+                              <div className="flex items-center gap-1.5 flex-wrap">
+                                <span className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-black uppercase tracking-wider backdrop-blur-md border shadow-xs ${
+                                  isPolity
+                                    ? 'bg-[#EA580C]/85 text-white border-orange-200/35'
+                                    : 'bg-amber-600/85 text-white border-amber-200/35'
+                                }`}>
+                                  {topic.subject}
+                                </span>
+                                <span className="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold tracking-wide bg-black/50 text-white/95 backdrop-blur-md border border-white/15 tabular-nums">
+                                  {chapterLabel}
+                                </span>
+                              </div>
+
+                              <button
+                                type="button"
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  soundManager.playClick();
+                                  setExpandedGaId(isExpanded ? null : topic.id);
+                                }}
+                                aria-expanded={isExpanded}
+                                aria-label={isExpanded ? `Hide ${topic.title} preview` : `Preview ${topic.title} modules`}
+                                title={isExpanded ? 'Hide key points preview' : 'Preview key modules & mnemonic'}
+                                className={`pointer-events-auto w-8 h-8 rounded-full flex items-center justify-center backdrop-blur-md border transition-all cursor-pointer active:scale-95 ${
+                                  isExpanded
+                                    ? 'bg-[#EA580C] text-white border-orange-200/60 shadow-md'
+                                    : 'bg-black/50 text-white/90 border-white/20 hover:bg-black/75'
+                                }`}
+                              >
+                                <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isExpanded ? 'rotate-180' : ''}`} />
+                              </button>
+                            </div>
+
+                            {/* Overlaid Frosted Chapter Name Bar at Bottom (exact wireframe match) */}
+                            <header className="pointer-events-none absolute inset-x-3 bottom-3 z-10">
+                              <div className="rounded-2xl bg-[#100B08]/72 backdrop-blur-md border border-white/18 px-3.5 py-2.5 sm:px-4 sm:py-3 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.65)]">
+                                <h4 className="text-[15px] sm:text-[16px] font-extrabold text-white tracking-tight leading-snug line-clamp-2 drop-shadow-xs">
+                                  {topic.title}
+                                </h4>
+                                <p className="text-[11px] font-medium text-amber-100/85 mt-0.5 line-clamp-1 flex items-center gap-1.5">
+                                  <Sparkles className="w-3 h-3 text-amber-400 shrink-0" />
+                                  <span>{shortMeta}</span>
+                                </p>
+                              </div>
+                            </header>
+                          </div>
+
+                          {/* Split Action Pills Right Below Frame: [ Notes ]  <-->  [ Practice ] */}
+                          <footer className="flex items-center justify-between gap-3 pt-3 px-0.5">
+                            <button
+                              type="button"
+                              onClick={() => {
+                                soundManager.playClick();
+                                openGaModal(topic, 'notes');
+                              }}
+                              className="wc-primary-btn inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-xs sm:text-[13px] font-extrabold tracking-tight border border-[#C2410C]/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.24),0_6px_16px_-6px_rgba(234,88,12,0.45)] transition-all cursor-pointer active:scale-95 min-w-[116px]"
+                            >
+                              <BookOpen className="w-3.5 h-3.5 shrink-0" />
+                              <span>Notes</span>
+                            </button>
+
+                            <button
+                              type="button"
+                              onClick={() => {
+                                soundManager.playClick();
+                                openGaModal(topic, 'practice');
+                              }}
+                              className="wc-ga-practice-btn inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-white dark:bg-[#171A22] hover:bg-slate-900 dark:hover:bg-white text-slate-900 dark:text-white hover:text-white dark:hover:text-slate-950 text-xs sm:text-[13px] font-extrabold tracking-tight border border-slate-300/90 dark:border-white/[0.14] hover:border-slate-900 dark:hover:border-white shadow-[0_1px_2px_rgba(15,23,42,0.05)] transition-all cursor-pointer active:scale-95 min-w-[122px] group/prac"
+                            >
+                              <ClipboardCheck className="wc-ga-practice-icon w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400 group-hover/prac:text-amber-300 dark:group-hover/prac:text-[#EA580C] shrink-0 transition-colors" />
+                              <span>Practice</span>
+                            </button>
+                          </footer>
+
+                          {/* Expandable Key Modules & Mnemonic Preview Drawer */}
+                          {isExpanded && renderExpandedDetails(topic)}
+                        </article>
+                      );
+                    })}
+                  </div>
+                )}
+
+                {/* Other GA Subjects (Geography, Science, Static GK) */}
+                {otherTopics.length > 0 && (
+                  <div className="space-y-3">
+                    {posterTopics.length > 0 && (
+                      <div className="flex items-center gap-2 pt-2 px-1">
+                        <span className="wc-muted-text text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 dark:text-zinc-400">
+                          More Revision Capsules
+                        </span>
+                        <div className="flex-1 h-px bg-slate-200/80 dark:bg-white/[0.07]" />
+                      </div>
+                    )}
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-3.5 sm:gap-4 items-stretch">
+                      {otherTopics.map((topic, idx) => {
+                        const isExpanded = expandedGaId === topic.id;
+                        const chapterNum = String(idx + 1).padStart(2, '0');
+                        const subjChipClass =
+                          topic.subject === 'Geography'
+                            ? 'wc-pos-badge bg-emerald-50 text-emerald-800 border-emerald-200/80 dark:bg-emerald-500/12 dark:text-emerald-300 dark:border-emerald-400/25'
+                            : topic.subject === 'Science'
+                              ? 'wc-ga-chip-science bg-sky-50 text-sky-800 border-sky-200/80 dark:bg-sky-500/12 dark:text-sky-300 dark:border-sky-400/25'
+                              : 'wc-ga-chip-static bg-rose-50 text-rose-800 border-rose-200/80 dark:bg-rose-500/12 dark:text-rose-300 dark:border-rose-400/25';
+
+                        return (
+                          <div
+                            key={topic.id}
+                            className={`wc-ga-card group rounded-2xl sm:rounded-3xl bg-white dark:bg-[#111319] border border-slate-200/85 dark:border-white/[0.08] hover:border-orange-300/90 dark:hover:border-orange-400/35 shadow-[0_1px_2px_rgba(15,23,42,0.03),0_8px_20px_-14px_rgba(15,23,42,0.08)] overflow-hidden transition-all duration-200 flex flex-col justify-between ${
+                              isExpanded ? 'lg:col-span-2 ring-1 ring-[#EA580C]/20' : ''
+                            }`}
+                          >
+                            <div
+                              onClick={() => {
+                                soundManager.playClick();
+                                setExpandedGaId(isExpanded ? null : topic.id);
+                              }}
+                              role="button"
+                              tabIndex={0}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter' || e.key === ' ') {
+                                  e.preventDefault();
+                                  soundManager.playClick();
+                                  setExpandedGaId(isExpanded ? null : topic.id);
+                                }
+                              }}
+                              className="p-4 sm:p-5 flex items-start gap-3.5 sm:gap-4 text-left cursor-pointer hover:bg-orange-50/[0.25] dark:hover:bg-white/[0.02] transition-colors flex-1"
+                            >
+                              <div className="relative shrink-0">
+                                <div className="wc-freq-chip w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-orange-50 dark:bg-orange-500/12 text-[#C2410C] dark:text-amber-300 border border-orange-200/80 dark:border-orange-400/25 flex items-center justify-center font-bold transition-transform duration-300 group-hover:scale-105">
+                                  <Compass className="w-5 h-5" />
+                                </div>
+                                <span className="wc-ga-num absolute -bottom-1.5 -right-1.5 px-1.5 py-0.2 rounded-md text-[9.5px] font-mono font-black bg-slate-900 dark:bg-white text-white dark:text-slate-950 shadow-xs tabular-nums">
+                                  {chapterNum}
+                                </span>
+                              </div>
+                              <div className="min-w-0 flex-1 space-y-1.5">
+                                <div className="flex items-center gap-1.5 flex-wrap">
+                                  <span className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded-md border ${subjChipClass}`}>
+                                    {topic.subject}
                                   </span>
-                                  <span className="wc-eyebrow text-xs text-[#9A3412] dark:text-amber-300 font-semibold">
-                                    {topic.keyPoints.length} Modules • PYQ Quiz • Self-Test Mode
+                                  <span className="wc-muted-text text-[11px] font-mono text-slate-500 dark:text-zinc-400">
+                                    {topic.badge}
                                   </span>
                                 </div>
-                                <p className="wc-muted-text text-xs text-slate-600 dark:text-zinc-300">
-                                  Complete high-yield Hinglish notes with interactive self-testing, PYQ practice quiz, and student note taking.
+                                <h4 className="wc-word-title text-base sm:text-[17px] font-extrabold text-slate-900 dark:text-white tracking-tight leading-snug group-hover:text-[#C2410C] dark:group-hover:text-amber-300 transition-colors">
+                                  {topic.title}
+                                </h4>
+                                <p className="wc-muted-text text-xs text-slate-500 dark:text-zinc-400 line-clamp-1">
+                                  {topic.keyPoints.length} key facts • Quick mnemonic
                                 </p>
                               </div>
                             </div>
-                            <div className="flex items-center gap-2 w-full sm:w-auto">
+                            <div className="wc-card-divider-top px-4 sm:px-5 py-2.5 border-t border-slate-100 dark:border-white/[0.06] bg-slate-50/60 dark:bg-white/[0.015] flex items-center justify-between gap-2">
                               <button
                                 type="button"
                                 onClick={() => {
                                   soundManager.playClick();
-                                  setIframeLoading(true);
-                                  setInteractiveGaModal({ url: topic.htmlFile!, title: topic.title });
+                                  setExpandedGaId(isExpanded ? null : topic.id);
                                 }}
-                                className="wc-primary-btn flex-1 sm:flex-initial px-4 py-2 rounded-xl bg-gradient-to-b from-[#F97316] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition-all cursor-pointer shrink-0"
+                                className="wc-muted-text inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 dark:text-zinc-300 hover:text-slate-950 dark:hover:text-white transition-colors cursor-pointer"
                               >
-                                <BookOpen className="w-4 h-4" />
-                                <span>Launch Master Notes</span>
+                                <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                                  isExpanded ? 'rotate-180 text-[#EA580C]' : 'rotate-0'
+                                }`} />
+                                <span>{isExpanded ? 'Hide Notes' : `View Notes (${topic.keyPoints.length})`}</span>
                               </button>
-                              <a
-                                href={topic.htmlFile}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="wc-secondary-btn px-3 py-2 rounded-xl bg-white dark:bg-white/[0.08] hover:bg-orange-50 dark:hover:bg-white/15 border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-zinc-200 text-xs font-semibold flex items-center gap-1.5 transition-colors shrink-0"
-                                title="Open in new tab"
-                              >
-                                <ExternalLink className="w-3.5 h-3.5" />
-                                <span className="hidden sm:inline">New Tab</span>
-                              </a>
                             </div>
+                            {isExpanded && (
+                              <div className="px-4 pb-4 sm:px-5 sm:pb-5">
+                                {renderExpandedDetails(topic)}
+                              </div>
+                            )}
                           </div>
-                        )}
-
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                          {topic.keyPoints.map((kp, kpIdx) => (
-                            <div
-                              key={kpIdx}
-                              className="wc-def-panel p-3.5 rounded-2xl bg-slate-50/90 dark:bg-[#171A22] border border-slate-200/75 dark:border-white/[0.07] space-y-1"
-                            >
-                              <span className="wc-eyebrow text-xs font-bold text-[#C2410C] dark:text-amber-300 block">
-                                {kp.label}
-                              </span>
-                              <p className="wc-muted-text text-xs text-slate-700 dark:text-zinc-300 leading-relaxed">
-                                {kp.detail}
-                              </p>
-                            </div>
-                          ))}
-                        </div>
-
-                        {/* Summary Mnemonic Box */}
-                        <div className="wc-tip-banner p-3.5 rounded-2xl bg-[#FFF7ED] dark:bg-amber-500/[0.08] border border-[#FED7AA] dark:border-amber-400/20 text-xs text-[#7C2D12] dark:text-amber-200 leading-relaxed flex items-start gap-2.5">
-                          <div className="wc-primary-btn w-6 h-6 rounded-lg bg-[#EA580C] text-white flex items-center justify-center shrink-0 mt-0.5">
-                            <Lightbulb className="w-3.5 h-3.5" />
-                          </div>
-                          <span><strong>Memory Mnemonic / Quick Note:</strong> {topic.summaryNote}</span>
-                        </div>
-                      </div>
-                    )}
+                        );
+                      })}
+                    </div>
                   </div>
-                );
-              })}
-            </div>
-          )}
+                )}
+              </div>
+            );
+          })()}
         </div>
       )}
 
@@ -4247,7 +4539,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
       {interactiveGaModal && createPortal(
         <div className="fixed inset-0 z-[9999] flex flex-col bg-slate-950/95 backdrop-blur-md animate-fade-in">
           {/* Header Bar */}
-          <div className="h-14 px-4 sm:px-6 bg-slate-900/90 border-b border-white/10 flex items-center justify-between shrink-0">
+          <div className="h-14 px-4 sm:px-6 bg-[#101217]/95 border-b border-white/10 flex items-center justify-between gap-3 shrink-0">
             <div className="flex items-center gap-3 min-w-0">
               {interactiveGaModal.url.includes('polity') ? (
                 <img
@@ -4256,7 +4548,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   className="w-8 h-8 rounded-lg object-cover shadow-sm border border-amber-400/40 shrink-0 transform scale-[1.05]"
                 />
               ) : (
-                <div className="w-8 h-8 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center shrink-0">
+                <div className="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-400/25 flex items-center justify-center shrink-0">
                   <BookOpen className="w-4 h-4" />
                 </div>
               )}
@@ -4264,15 +4556,53 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 <h3 className="text-sm sm:text-base font-bold text-white truncate">
                   {interactiveGaModal.title}
                 </h3>
-                <span className="text-[11px] text-purple-300 font-medium hidden sm:inline">
-                  Interactive Study Capsule • Complete Hinglish Notes
+                <span className="text-[11px] text-amber-300/90 font-medium hidden sm:inline">
+                  {interactiveGaModal.mode === 'practice' ? 'Practice Quiz • SSC PYQs' : 'Interactive Study Capsule • Hinglish Notes'}
                 </span>
               </div>
             </div>
 
             <div className="flex items-center gap-2 shrink-0">
+              {interactiveGaModal.quizAnchor && (
+                <div className="inline-flex items-center p-0.5 rounded-full bg-white/[0.08] border border-white/10">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (interactiveGaModal.mode === 'notes') return;
+                      soundManager.playClick();
+                      setIframeLoading(true);
+                      setInteractiveGaModal({ ...interactiveGaModal, mode: 'notes' });
+                    }}
+                    className={`px-3 py-1 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                      interactiveGaModal.mode === 'notes'
+                        ? 'bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white shadow-xs'
+                        : 'text-slate-300 hover:text-white'
+                    }`}
+                  >
+                    Notes
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (interactiveGaModal.mode === 'practice') return;
+                      soundManager.playClick();
+                      setIframeLoading(true);
+                      setInteractiveGaModal({ ...interactiveGaModal, mode: 'practice' });
+                    }}
+                    className={`px-3 py-1 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                      interactiveGaModal.mode === 'practice'
+                        ? 'bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white shadow-xs'
+                        : 'text-slate-300 hover:text-white'
+                    }`}
+                  >
+                    Practice
+                  </button>
+                </div>
+              )}
               <a
-                href={interactiveGaModal.url}
+                href={interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor
+                  ? `${interactiveGaModal.url}${interactiveGaModal.quizAnchor}`
+                  : interactiveGaModal.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 text-slate-200 text-xs font-medium transition-colors"
@@ -4299,15 +4629,20 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
           <div className="flex-1 w-full h-full relative bg-slate-100 dark:bg-[#090A12]">
             {iframeLoading && (
               <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-slate-100 dark:bg-[#090A12] text-slate-800 dark:text-white transition-opacity duration-200">
-                <div className="w-12 h-12 rounded-2xl bg-purple-600/10 dark:bg-purple-500/20 text-purple-600 dark:text-purple-400 border border-purple-500/30 flex items-center justify-center shadow-lg animate-pulse mb-3">
-                  <BookOpen className="w-6 h-6 animate-spin text-purple-600 dark:text-purple-400" />
+                <div className="w-12 h-12 rounded-2xl bg-orange-500/10 dark:bg-orange-500/20 text-[#EA580C] dark:text-amber-400 border border-orange-400/30 flex items-center justify-center shadow-lg animate-pulse mb-3">
+                  <BookOpen className="w-6 h-6 animate-spin text-[#EA580C] dark:text-amber-400" />
                 </div>
-                <p className="text-sm font-extrabold text-slate-900 dark:text-white">Loading Master Notes...</p>
-                <span className="text-[11px] text-purple-600 dark:text-purple-400 font-semibold mt-1">Instant Pre-cached Engine</span>
+                <p className="text-sm font-extrabold text-slate-900 dark:text-white">
+                  {interactiveGaModal.mode === 'practice' ? 'Opening Practice Quiz...' : 'Loading Master Notes...'}
+                </p>
+                <span className="text-[11px] text-[#C2410C] dark:text-amber-400 font-semibold mt-1">Instant Pre-cached Engine</span>
               </div>
             )}
             <iframe
-              src={interactiveGaModal.url}
+              key={`${interactiveGaModal.url}:${interactiveGaModal.mode}`}
+              src={interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor
+                ? `${interactiveGaModal.url}${interactiveGaModal.quizAnchor}`
+                : interactiveGaModal.url}
               title={interactiveGaModal.title}
               onLoad={() => setIframeLoading(false)}
               className="w-full h-full border-none"
