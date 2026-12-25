@@ -2157,11 +2157,15 @@
     container-type: inline-size;
   }
 
-  #root .ga-poster-caption-bar {
-    background-color: rgba(15, 11, 8, 0.78) !important;
-    border-color: rgba(255, 255, 255, 0.2) !important;
-    -webkit-backdrop-filter: blur(12px);
-    backdrop-filter: blur(12px);
+  #root .ga-poster-caption-bar,
+  html.warm-cream #root .ga-poster-caption-bar,
+  html:not(.dark) #root .ga-poster-caption-bar,
+  html.dark #root .ga-poster-caption-bar {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
   }
 
   #root .ga-poster-title,
@@ -2169,21 +2173,7 @@
   html:not(.dark) #root .ga-poster-title,
   html.dark #root .ga-poster-title {
     color: #FFFFFF !important;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
-  }
-
-  #root .ga-poster-meta,
-  html.warm-cream #root .ga-poster-meta,
-  html:not(.dark) #root .ga-poster-meta,
-  html.dark #root .ga-poster-meta {
-    color: #FDE68A !important;
-  }
-
-  #root .ga-poster-meta-icon,
-  html.warm-cream #root .ga-poster-meta-icon,
-  html:not(.dark) #root .ga-poster-meta-icon,
-  html.dark #root .ga-poster-meta-icon {
-    color: #FBBF24 !important;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9), 0 1px 3px rgba(0, 0, 0, 0.85);
   }
 
   html.warm-cream #root .wc-ga-poster-frame {

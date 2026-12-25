@@ -5473,9 +5473,6 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         ? `CH ${chapterMatch[1].padStart(2, '0')}`
                         : topic.badge;
                       const isPolity = topic.subject === 'Polity';
-                      const shortMeta = topic.htmlFile
-                        ? `${topic.keyPoints.length} modules • Hinglish Notes • PYQ Quiz`
-                        : `${topic.keyPoints.length} key facts • Quick Recall`;
 
                       return (
                         <article
@@ -5503,8 +5500,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             )}
 
                             {/* Ambient Edge Vignettes for Readability */}
-                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/45 via-transparent to-black/80" />
-                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0D0906]/90 via-[#0D0906]/30 to-transparent" />
+                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-transparent" />
+                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0D0906]/88 via-[#0D0906]/38 to-transparent" />
 
                             {/* Clickable overlay to open Notes / toggle preview */}
                             <button
@@ -5554,16 +5551,12 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                               </button>
                             </div>
 
-                            {/* Overlaid Frosted Chapter Name Bar at Bottom (uses <div> to avoid global <header> theme rules) */}
-                            <div className="ga-poster-caption pointer-events-none absolute inset-x-3 bottom-3 z-10">
-                              <div className="ga-poster-caption-bar rounded-2xl bg-[#0F0B08]/[0.78] backdrop-blur-md border border-white/20 px-3.5 py-2.5 sm:px-4 sm:py-3 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.65)]">
-                                <h4 className="ga-poster-title text-[15px] sm:text-[16px] font-extrabold text-white tracking-tight leading-snug line-clamp-2">
+                            {/* Transparent Overlaid Chapter Name at Bottom (no opaque box) */}
+                            <div className="ga-poster-caption pointer-events-none absolute inset-x-3.5 bottom-3 z-10">
+                              <div className="ga-poster-caption-bar bg-transparent border-0 shadow-none px-1 py-0.5">
+                                <h4 className="ga-poster-title text-[16px] sm:text-[17px] font-extrabold text-white tracking-tight leading-snug line-clamp-2">
                                   {topic.title}
                                 </h4>
-                                <p className="ga-poster-meta text-[11px] font-semibold text-amber-200 mt-0.5 line-clamp-1 flex items-center gap-1.5">
-                                  <Sparkles className="ga-poster-meta-icon w-3 h-3 text-amber-400 shrink-0" />
-                                  <span>{shortMeta}</span>
-                                </p>
                               </div>
                             </div>
                           </div>
