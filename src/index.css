@@ -2176,14 +2176,38 @@
     text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9), 0 1px 3px rgba(0, 0, 0, 0.85);
   }
 
-  html.warm-cream #root .wc-ga-poster-frame {
-    border-color: #D8C5A6 !important;
-    box-shadow: 0 2px 4px rgba(42, 28, 12, 0.05), 0 16px 32px -18px rgba(42, 28, 12, 0.22) !important;
+  html.warm-cream #root .wc-ga-poster-card {
+    background-color: #FFFDF9 !important;
+    border-color: #DECBA9 !important;
+    box-shadow: 0 2px 6px rgba(42, 28, 12, 0.05), 0 14px 28px -18px rgba(42, 28, 12, 0.18) !important;
   }
 
-  html.warm-cream #root .wc-ga-poster-card:hover .wc-ga-poster-frame {
+  html.warm-cream #root .wc-ga-poster-card:hover {
     border-color: #C48A55 !important;
-    box-shadow: 0 18px 36px -16px rgba(154, 52, 18, 0.28) !important;
+    box-shadow: 0 18px 34px -18px rgba(154, 52, 18, 0.24) !important;
+  }
+
+  html.warm-cream #root .wc-ga-poster-frame {
+    border-bottom-color: #EDE2CE !important;
+    box-shadow: none !important;
+  }
+
+  html.warm-cream #root .wc-ga-poster-footer {
+    background-color: #FFFDF9 !important;
+  }
+
+  html.dark #root .wc-ga-poster-card {
+    background-color: #1B1B1B !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 16px 34px -18px rgba(0, 0, 0, 0.72) !important;
+  }
+
+  html.dark #root .wc-ga-poster-card:hover {
+    border-color: rgba(252, 235, 58, 0.45) !important;
+  }
+
+  html.dark #root .wc-ga-poster-footer {
+    background-color: #1B1B1B !important;
   }
 
   html.warm-cream #root .wc-ga-practice-btn {

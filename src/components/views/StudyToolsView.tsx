@@ -5432,10 +5432,12 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               });
             };
 
-            const renderExpandedDetails = (topic: GaTopic) => {
+            const renderExpandedDetails = (topic: GaTopic, embedded = false) => {
               const isRecallActive = Boolean(gaRecallIds[topic.id]);
               return (
-                <div className="wc-ga-expanded-panel mt-3 p-4 sm:p-5 rounded-3xl bg-white dark:bg-[#111319] border border-slate-200/85 dark:border-white/[0.09] shadow-[0_12px_32px_-16px_rgba(15,23,42,0.16)] space-y-4 animate-fade-in">
+                <div className={embedded
+                  ? 'wc-ga-expanded-panel p-4 sm:p-5 border-t border-slate-100 dark:border-white/[0.06] bg-white dark:bg-[#1B1B1B] space-y-4 animate-fade-in'
+                  : 'wc-ga-expanded-panel mt-3 p-4 sm:p-5 rounded-3xl bg-white dark:bg-[#1B1B1B] border border-slate-200/85 dark:border-white/[0.09] shadow-[0_12px_32px_-16px_rgba(15,23,42,0.16)] space-y-4 animate-fade-in'}>
                   {topic.htmlFile ? (
                     <div className="wc-hindi-ribbon p-4 rounded-2xl bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:from-orange-500/[0.09] dark:via-[#171A22] dark:to-[#13161E] border border-[#FED7AA] dark:border-orange-400/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                       <div className="space-y-1">
@@ -5568,12 +5570,12 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       return (
                         <article
                           key={topic.id}
-                          className={`ga-poster-card wc-ga-poster-card group flex flex-col ${
+                          className={`ga-poster-card wc-ga-poster-card group flex flex-col rounded-[24px] overflow-hidden bg-white dark:bg-[#1B1B1B] border border-slate-200/90 dark:border-white/[0.10] shadow-[0_2px_6px_rgba(15,23,42,0.05),0_14px_28px_-18px_rgba(15,23,42,0.22)] dark:shadow-[0_16px_34px_-18px_rgba(0,0,0,0.72)] transition-all duration-300 hover:border-orange-300/90 dark:hover:border-[#FCEB3A]/45 hover:-translate-y-0.5 ${
                             isExpanded ? 'sm:col-span-2 xl:col-span-3' : ''
                           }`}
                         >
-                          {/* Rounded Poster Image Frame (matching sketch) */}
-                          <div className="wc-ga-poster-frame relative rounded-[24px] sm:rounded-[26px] overflow-hidden border border-slate-200/90 dark:border-white/[0.11] bg-[#16110D] shadow-[0_2px_6px_rgba(15,23,42,0.06),0_16px_32px_-18px_rgba(15,23,42,0.28)] dark:shadow-[0_18px_36px_-18px_rgba(0,0,0,0.75)] transition-all duration-300 group-hover:border-orange-300/90 dark:group-hover:border-amber-400/40 group-hover:-translate-y-0.5 aspect-[16/10] w-full">
+                          {/* Unified Card Poster Image Area */}
+                          <div className="wc-ga-poster-frame relative overflow-hidden bg-[#16110D] border-b border-slate-100 dark:border-white/[0.06] aspect-[16/10] w-full">
                             {/* Cover Artwork */}
                             {topic.coverImage ? (
                               <img
@@ -5652,8 +5654,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             </div>
                           </div>
 
-                          {/* Split Action Pills Right Below Frame: [ Notes ]  <-->  [ Practice ] */}
-                          <footer className="flex items-center justify-between gap-3 pt-3 px-0.5">
+                          {/* Split Action Pills Inside Unified Card Footer */}
+                          <footer className="wc-ga-poster-footer flex items-center justify-between gap-3 px-3.5 py-3 bg-white dark:bg-[#1B1B1B]">
                             <button
                               type="button"
                               onClick={() => {
@@ -5672,15 +5674,15 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                                 soundManager.playClick();
                                 openGaModal(topic, 'practice');
                               }}
-                              className="wc-ga-practice-btn inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-white dark:bg-[#171A22] hover:bg-slate-900 dark:hover:bg-white text-slate-900 dark:text-white hover:text-white dark:hover:text-slate-950 text-xs sm:text-[13px] font-extrabold tracking-tight border border-slate-300/90 dark:border-white/[0.14] hover:border-slate-900 dark:hover:border-white shadow-[0_1px_2px_rgba(15,23,42,0.05)] transition-all cursor-pointer active:scale-95 min-w-[122px] group/prac"
+                              className="wc-ga-practice-btn inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-slate-50 dark:bg-[#242424] hover:bg-slate-900 dark:hover:bg-white text-slate-900 dark:text-white hover:text-white dark:hover:text-slate-950 text-xs sm:text-[13px] font-extrabold tracking-tight border border-slate-300/85 dark:border-white/[0.14] hover:border-slate-900 dark:hover:border-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-all cursor-pointer active:scale-95 min-w-[122px] group/prac"
                             >
-                              <ClipboardCheck className="wc-ga-practice-icon w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400 group-hover/prac:text-amber-300 dark:group-hover/prac:text-[#EA580C] shrink-0 transition-colors" />
+                              <ClipboardCheck className="wc-ga-practice-icon w-3.5 h-3.5 text-[#EA580C] dark:text-[#FCEB3A] group-hover/prac:text-amber-300 dark:group-hover/prac:text-[#EA580C] shrink-0 transition-colors" />
                               <span>Practice</span>
                             </button>
                           </footer>
 
                           {/* Expandable Key Modules & Mnemonic Preview Drawer */}
-                          {isExpanded && renderExpandedDetails(topic)}
+                          {isExpanded && renderExpandedDetails(topic, true)}
                         </article>
                       );
                     })}
