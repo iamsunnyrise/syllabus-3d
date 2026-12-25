@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Income Part-2 (GDP, GNP, NNP, Real vs Nominal &amp; PPP) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.84rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.25;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.4rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.4rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-landmark"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Illustrated Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">National Income (Part-2)</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search GDP, GNP, deflator, PPP..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% PDF Coverage • Aggregates, Deflator &amp; PPP (2026)
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        National Income <span class="text-gold underline decoration-olive">Part-2</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        3 Fundamental Problems, Final/Intermediate &amp; Durable/Non-Durable Goods, Depreciation, Asset/Liability, Stock vs Flow, Inventory, <strong class="text-gold">GDP (Simon Kuznets 1934)</strong>, Green GDP, <strong class="text-gold">GNP / NDP / NNP<sub>FC</sub></strong> Bridge, MP vs FC, <strong class="text-gold">Real vs Nominal GDP (Base Year 2022–23)</strong>, GDP Deflator, <strong class="text-gold">PPP (India #3)</strong>, Personal &amp; Disposable Income aur Potential GDP tak!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Base Year: <strong>2022–23</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">PPP Rank: <strong>#3 (2026)</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-coins"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 05 • NI-2</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Aggregates &amp; Indicators</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">GDP Creator</span><span class="text-sm font-extrabold">Kuznets (1934)</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Nat. Income</span><span class="text-sm font-extrabold">NNP<sub>FC</sub></span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">GDP Agency</span><span class="text-sm font-extrabold">NSO / MoSPI</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">GDP Rank</span><span class="text-sm font-extrabold">#5 | PPP #3</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 Modules • 4 Diagrams + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">3 Problems &amp; Goods Tree</h3><p class="text-xs text-olive mt-1">What/How/For Whom + Final vs Intermediate SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">Depreciation, Asset &amp; Debt</h3><p class="text-xs text-olive mt-1">Tax deduction rules, Assets &amp; Liabilities</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">Stock, Flow &amp; Inventory</h3><p class="text-xs text-olive mt-1">Static vs Dynamic table + Furniture example</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">GDP, Welfare &amp; Green GDP</h3><p class="text-xs text-olive mt-1">Kuznets 1934, 5 limitations &amp; Green GDP</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">GNP, NDP, NNP &amp; Bridge</h3><p class="text-xs text-olive mt-1">MP vs FC, Basic Price &amp; Conversion SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">Real vs Nominal &amp; Deflator</h3><p class="text-xs text-olive mt-1">Pizza Bar Chart, NSO, Base Year 2022–23</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">Per Capita Income &amp; PPP</h3><p class="text-xs text-olive mt-1">US $1000 vs India ₹20k basket + SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">PI, PDI, Potential &amp; GDCF</h3><p class="text-xs text-olive mt-1">Transfers, PM-KISAN, Recessionary GDP</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Interactive SSC PYQ Practice Quiz (20 MCQs)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">Live score counter, formula traps &amp; Hinglish explanations</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: 3 FUNDAMENTAL PROBLEMS & GOODS CLASSIFICATION -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Scarcity Decisions &amp; Goods Taxonomy</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">3 Fundamental Problems &amp; Types of Goods</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block text-sm mb-1">1. What to produce?</strong>
+                    <span class="text-[11px] font-bold uppercase text-olive">Resource Allocation</span>
+                    <p class="mt-1">Decision: <strong>Consumer Goods</strong> (immediate needs) vs <strong>Capital Goods</strong> (future development).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block text-sm mb-1">2. How to produce?</strong>
+                    <span class="text-[11px] font-bold uppercase text-olive">Choice of Technique</span>
+                    <p class="mt-1"><strong>Labor-intensive</strong> vs <strong>Capital-intensive</strong> techniques for efficiency.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block text-sm mb-1">3. For whom to produce?</strong>
+                    <span class="text-[11px] font-bold uppercase text-olive">Distribution of Income</span>
+                    <p class="mt-1">Capitalist = <strong>Purchasing power (price mechanism)</strong> | Socialist = <strong>Central planning</strong> | Mixed = <strong>Coordination of both</strong>.</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 1: GOODS TAXONOMY TREE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> Diagram 01 • Complete Goods Classification Tree</span>
+                <svg viewBox="0 0 640 165" class="eco-diagram-svg" role="img" aria-label="Classification tree splitting Economic Goods into Final Goods (Consumer Non-Durable, Consumer Durable, Capital Goods) and Intermediate Goods">
+                    <rect x="0" y="0" width="640" height="165" rx="8" fill="#FFFDF8"/>
+                    <rect x="235" y="10" width="170" height="30" rx="8" fill="#38370D"/>
+                    <text x="320" y="29" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FDE68A">GOODS IN ECONOMY</text>
+                    <path d="M320,40 V54 H185 V68 M320,54 H520 V68" stroke="#8D7A02" stroke-width="2.2" fill="none"/>
+                    <rect x="85" y="68" width="200" height="28" rx="6" fill="#E1A837" stroke="#38370D" stroke-width="1.5"/>
+                    <text x="185" y="86" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">FINAL GOODS (No more process)</text>
+                    <rect x="420" y="68" width="200" height="28" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                    <text x="520" y="86" text-anchor="middle" font-size="10.5" font-weight="800" fill="#B91C1C">INTERMEDIATE GOODS</text>
+                    <path d="M185,96 V108 H85 V118 M185,108 H220 V118 M185,108 H345 V118" stroke="#8D7A02" stroke-width="1.8" fill="none"/>
+                    <rect x="14" y="118" width="142" height="40" rx="6" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                    <text x="85" y="135" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Non-Durable</text>
+                    <text x="85" y="149" text-anchor="middle" font-size="8.2" font-weight="600" fill="#655602">Milk, food, drinks, fruits</text>
+                    <rect x="164" y="118" width="114" height="40" rx="6" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                    <text x="221" y="135" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Durable</text>
+                    <text x="221" y="149" text-anchor="middle" font-size="8.2" font-weight="600" fill="#655602">TV, fridge, AC, car</text>
+                    <rect x="286" y="118" width="122" height="40" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                    <text x="347" y="135" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">Capital Goods</text>
+                    <text x="347" y="149" text-anchor="middle" font-size="8.2" font-weight="600" fill="#38370D">Machines, tools (retains form)</text>
+                    <rect x="424" y="118" width="194" height="40" rx="6" fill="#FFF1F2" stroke="#B91C1C" stroke-width="1.4"/>
+                    <text x="521" y="135" text-anchor="middle" font-size="9.2" font-weight="800" fill="#B91C1C">Raw material / Resale</text>
+                    <text x="521" y="149" text-anchor="middle" font-size="8.2" font-weight="600" fill="#38370D">Book paper, hotel tea (loses form)</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive">
+                    <strong class="text-dark block mb-1">Final Goods (Consumer + Capital)</strong>
+                    <p>• Undergo <strong>NO further economic process</strong>; direct consumption or capital investment.<br>• <strong>Tea example:</strong> Buying tea for <strong>personal consumption</strong> = Final good.<br>• <strong>Book printing example:</strong> <strong>Printing machine</strong> = Capital good (retains original form long term).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15">
+                    <strong class="text-dark block mb-1">Intermediate Goods (Semi-Finished / Inputs)</strong>
+                    <p>• Undergo transformation / further processing or resale; <strong>lose original form</strong>.<br>• <strong>Tea example:</strong> Tea shop/hotel buys tea to <strong>prepare &amp; sell</strong> = Intermediate good.<br>• <strong>Book printing example:</strong> <strong>Paper</strong> = Intermediate good (becomes part of final book).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: DEPRECIATION, ASSET & LIABILITY -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Accounting &amp; Tax Concepts</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Depreciation, Asset &amp; Liability</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl border-2 border-gold bg-gold/15">
+                    <strong class="text-dark text-sm block mb-1.5"><i class="fa-solid fa-arrow-down-short-wide text-olive mr-1"></i>Depreciation</strong>
+                    <p>Normal decrease in value of <strong>capital assets</strong> (machinery, equipment) due to continuous use, <strong>wear &amp; tear</strong>, or passage of time.</p>
+                    <p class="mt-2 p-2.5 rounded bg-dark text-cream text-xs">• Claimed as a <strong class="quiz-item text-gold">'Tax Deduction'</strong> under <strong>Income Tax Act</strong> (reduces Tax Liability).<br>• Allowed <strong>ONLY on Capital Goods (fixed assets)</strong> — NOT intermediate goods!</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-2 border-olive">
+                    <strong class="text-dark text-sm block mb-1.5"><i class="fa-solid fa-vault text-olive mr-1"></i>Asset</strong>
+                    <p>Resource with <strong>economic value</strong> owned by an individual/org from which <strong>future income generation</strong> or benefit is expected.</p>
+                    <p class="mt-2 text-olive font-semibold"><strong>E.g.</strong> Cash reserves, machinery, commercial building, intellectual property (patents).</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-2 border-dark">
+                    <strong class="text-dark text-sm block mb-1.5"><i class="fa-solid fa-file-invoice-dollar text-olive mr-1"></i>Liability</strong>
+                    <p>Legal &amp; financial <strong>debt</strong> mandatory to settle with another party in the future (money, goods, or services).</p>
+                    <p class="mt-2 text-olive font-semibold"><strong>E.g.</strong> Bank loan, outstanding dues to raw material suppliers (creditors), taxes payable to govt.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: STOCK VS FLOW & INVENTORY -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Time Dimension &amp; Business Stock</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Stock vs Flow &amp; Inventory</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-xs sm:text-sm items-start">
+                <div class="lg:col-span-6 overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse">
+                        <thead class="bg-dark text-gold"><tr><th class="p-3 w-1/2">Stock</th><th class="p-3 border-l border-olive/40 w-1/2">Flow</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-semibold">
+                            <tr class="bg-cream"><td class="p-3"><strong class="quiz-item">Static</strong> in nature</td><td class="p-3 border-l border-olive/30"><strong class="quiz-item">Dynamic</strong> in nature</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3">Measured at a <strong>point of time</strong></td><td class="p-3 border-l border-olive/30">Measured over a <strong>period of time</strong></td></tr>
+                            <tr class="bg-cream"><td class="p-3"><strong>E.g.</strong> Wealth, loan, <strong>inventory</strong>, capital, <strong>Money Supply</strong></td><td class="p-3 border-l border-olive/30"><strong>E.g.</strong> Income, expenditure, <strong>change in inventory</strong>, depreciation</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-2">
+                    <h3 class="font-extrabold text-dark text-sm">Inventory (Stock)</h3>
+                    <p>• Goods kept in stock for sale/production: <strong>raw materials, work-in-progress, and finished goods</strong>.</p>
+                    <p>• Sales ↑ ⇒ Stock ↓ &nbsp;|&nbsp; Sales ↓ ⇒ Stock ↑ (can be <strong>planned or unplanned</strong>).</p>
+                    <p class="text-olive font-semibold"><strong>Furniture Company Example:</strong> Wood in warehouse (raw material) + half-built chairs for polishing (semi-finished) + sofas ready in showroom (finished) = all part of <strong>Inventory</strong>!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: GDP, LIMITATIONS & GREEN GDP -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Aggregates &amp; Welfare Limits</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Gross Domestic Product (GDP) &amp; Green GDP</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-xs sm:text-sm mb-4">
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl border-2 border-olive space-y-2">
+                    <h3 class="font-serif font-extrabold text-lg text-dark">GDP Core Rules</h3>
+                    <p>• Total value of <strong>all final goods &amp; services</strong> produced within a country's <strong>territory</strong> in a financial year (<strong>1st April – 31st March</strong>).</p>
+                    <p>• <strong>Second-hand goods:</strong> <strong class="quiz-item">NEVER counted</strong>.</p>
+                    <p>• Only <strong>final goods</strong> counted (avoid double counting).</p>
+                    <p>• Developed by Russian-American Economist <strong class="quiz-item">Simon Kuznets (1934)</strong>.</p>
+                    <p class="p-2.5 rounded bg-gold/25 border border-dark font-bold">★ Foreign company operating inside India's <strong>'Domestic Territory'</strong> IS mandatorily included in India's GDP!</p>
+                </div>
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl border-2 border-dark space-y-1.5">
+                    <h3 class="font-serif font-extrabold text-lg text-dark">5 Limitations of GDP as Welfare</h3>
+                    <p><strong>1. Ignores Income Distribution:</strong> High GDP can coexist with widespread poverty.</p>
+                    <p><strong>2. Excludes Non-Market Activities:</strong> Household work, voluntary service, caregiving.</p>
+                    <p><strong>3. Ignores Environmental Damage:</strong> Pollution raises GDP but lowers quality of life.</p>
+                    <p><strong>4. Excludes Quality of Life Factors:</strong> Health, education, leisure, safety, happiness.</p>
+                    <p><strong>5. Underground Economy Excluded:</strong> Informal / black market activities not counted.</p>
+                </div>
+            </div>
+            <div class="eco-formula w-full justify-center text-center text-xs sm:text-sm">
+                <span>Green GDP</span> = Traditional GDP − (<span>Cost of Environmental Degradation</span> + <span>Value of Natural Resource Depletion</span>)
+            </div>
+        </section>
+
+        <!-- MODULE 05: GNP, NDP, NNP, MP vs FC & CONVERSION BRIDGE -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Golden Rules of National Accounting</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">GNP, NDP, NNP, MP vs FC &amp; Bridge Trick</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 2: CONVERSION BRIDGE SVG -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-bridge text-gold"></i> Diagram 02 • The 3-Step National Income Conversion Bridge</span>
+                <svg viewBox="0 0 640 130" class="eco-diagram-svg" role="img" aria-label="Step-by-step bridge converting GDP at MP to GNP at MP, NNP at MP, and finally NNP at FC (National Income)">
+                    <rect x="0" y="0" width="640" height="130" rx="8" fill="#FFFDF8"/>
+                    <rect x="12" y="34" width="118" height="62" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2.2"/>
+                    <text x="71" y="61" text-anchor="middle" font-size="13" font-weight="800" fill="#38370D">GDP<tspan dy="3" font-size="9">MP</tspan></text>
+                    <text x="71" y="80" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">Nation's Territory</text>
+
+                    <line x1="130" y1="65" x2="178" y2="65" stroke="#047857" stroke-width="2.8"/>
+                    <polygon points="182,65 173,60 173,70" fill="#047857"/>
+                    <text x="155" y="54" text-anchor="middle" font-size="8.5" font-weight="800" fill="#047857">+ NFIA</text>
+
+                    <rect x="184" y="34" width="118" height="62" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2.2"/>
+                    <text x="243" y="61" text-anchor="middle" font-size="13" font-weight="800" fill="#38370D">GNP<tspan dy="3" font-size="9">MP</tspan></text>
+                    <text x="243" y="80" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">Nation's People</text>
+
+                    <line x1="302" y1="65" x2="354" y2="65" stroke="#B91C1C" stroke-width="2.8"/>
+                    <polygon points="358,65 349,60 349,70" fill="#B91C1C"/>
+                    <text x="329" y="54" text-anchor="middle" font-size="8.2" font-weight="800" fill="#B91C1C">− Depr.</text>
+
+                    <rect x="360" y="34" width="112" height="62" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2.2"/>
+                    <text x="416" y="61" text-anchor="middle" font-size="13" font-weight="800" fill="#38370D">NNP<tspan dy="3" font-size="9">MP</tspan></text>
+                    <text x="416" y="80" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">Net National</text>
+
+                    <line x1="472" y1="65" x2="516" y2="65" stroke="#1D4ED8" stroke-width="2.8"/>
+                    <polygon points="520,65 511,60 511,70" fill="#1D4ED8"/>
+                    <text x="495" y="54" text-anchor="middle" font-size="8.2" font-weight="800" fill="#1D4ED8">− NIT</text>
+
+                    <rect x="522" y="26" width="106" height="78" rx="12" fill="#38370D" stroke="#E1A837" stroke-width="3"/>
+                    <text x="575" y="58" text-anchor="middle" font-size="14" font-weight="800" fill="#FDE68A">NNP<tspan dy="3" font-size="9">FC</tspan></text>
+                    <text x="575" y="76" text-anchor="middle" font-size="9" font-weight="800" fill="#FAEED9">= NATIONAL</text>
+                    <text x="575" y="89" text-anchor="middle" font-size="9" font-weight="800" fill="#FAEED9">INCOME</text>
+
+                    <text x="320" y="118" text-anchor="middle" font-size="9.5" font-weight="700" fill="#655602">Gross → Net: − Depreciation  •  Domestic → National: + NFIA  •  MP → FC: − Net Indirect Tax (Indirect Tax − Subsidy)</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <strong class="text-dark block">GNP &amp; NFIA</strong>
+                    <p>• Final goods/services by <strong>nationals</strong>.<br>• <strong>GNP = GDP + NFIA</strong><br>• <code>NFIA = Factor Income from Abroad − Factor Income to Abroad</code></p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                    <strong class="text-dark block">NDP &amp; NNP</strong>
+                    <p>• <strong>NDP = GDP − Depreciation</strong><br>• <strong>NNP = GNP − Depreciation</strong><br>• <strong class="quiz-item">NNP<sub>FC</sub></strong> is officially called <strong>National Income</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                    <strong class="text-dark block">MP, FC, Basic Price &amp; Subsidy</strong>
+                    <p>• <strong>FC = MP − (Indirect Tax − Subsidy)</strong> = MP − NIT.<br>• <strong>Basic Price = FC + Net Production Tax</strong> (prod. tax − subsidy).<br>• <strong>Subsidy:</strong> govt grant/discount lowering cost.</p>
+                </div>
+            </div>
+            <div class="trick-box mt-4 p-3.5 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm">
+                <strong class="text-gold">Quick Hinglish Summary:</strong> <strong>Gross → Net</strong> = Depreciation subtract karo &nbsp;|&nbsp; <strong>Domestic → National</strong> = NFIA add karo &nbsp;|&nbsp; <strong>MP → FC</strong> = Net Indirect Tax subtract karo!
+            </div>
+        </section>
+
+        <!-- MODULE 06: REAL vs NOMINAL GDP, PIZZA BAR CHART & DEFLATOR -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Constant vs Current Prices • Base Year 2022–23</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Real GDP, Nominal GDP &amp; GDP Deflator</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start text-xs sm:text-sm mb-5">
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                        <table class="w-full text-left border-collapse">
+                            <thead class="bg-dark text-gold"><tr><th class="p-3 w-1/2">Real GDP</th><th class="p-3 border-l border-olive/40 w-1/2">Nominal GDP</th></tr></thead>
+                            <tbody class="divide-y divide-olive/40 font-semibold">
+                                <tr class="bg-cream"><td class="p-3">Base year taken as reference</td><td class="p-3 border-l border-olive/30">Higher than Real due to <strong>inflation</strong></td></tr>
+                                <tr class="bg-gold/15"><td class="p-3">Calculated on <strong class="quiz-item">constant prices</strong></td><td class="p-3 border-l border-olive/30">Calculated on <strong class="quiz-item">current prices</strong></td></tr>
+                                <tr class="bg-cream"><td class="p-3">✅ <strong>Inflation adjusted</strong></td><td class="p-3 border-l border-olive/30">❌ Not inflation adjusted</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="eco-formula">
+                        <span>GDP Deflator =</span>
+                        <span class="eco-frac">
+                            <span class="eco-frac-num">Nominal GDP</span>
+                            <span class="eco-frac-den">Real GDP</span>
+                        </span>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1">
+                        <p>• Also called <strong>"Implicit Price Deflation"</strong> &amp; <strong>"Price Index"</strong>.</p>
+                        <p>• Calculated in India by: <strong class="quiz-item">NSO (National Statistical Office)</strong> under <strong>MoSPI</strong>.</p>
+                        <p>• <strong>Current Base Year:</strong> <strong class="quiz-item">2022–2023</strong> (officially replaced 2011–2012 series in <strong>February 2026</strong>!).</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 3: PIZZA REAL vs NOMINAL BAR CHART -->
+                <div class="lg:col-span-6 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-pizza-slice text-gold"></i> Diagram 03 • Pizza Example: Nominal vs Real GDP</span>
+                    <svg viewBox="0 0 420 225" class="eco-diagram-svg" role="img" aria-label="Grouped bar chart comparing Year 1 Nominal and Real GDP ($500k each) vs Year 2 Nominal ($900k, +80%) and Real ($600k, +20%)">
+                        <rect x="0" y="0" width="420" height="225" rx="8" fill="#FFFDF8"/>
+                        <g stroke="#E2D1B3" stroke-width="1" stroke-dasharray="3,3">
+                            <line x1="62" y1="36" x2="395" y2="36"/><line x1="62" y1="84" x2="395" y2="84"/><line x1="62" y1="132" x2="395" y2="132"/>
+                        </g>
+                        <line x1="62" y1="180" x2="395" y2="180" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="62" y1="180" x2="62" y2="24" stroke="#38370D" stroke-width="2.2"/>
+                        <!-- Y labels: $900k => 144px => 16px per $100k -->
+                        <g font-size="9.5" font-weight="700" fill="#655602" text-anchor="end">
+                            <text x="55" y="39">$900k</text><text x="55" y="87">$600k</text><text x="55" y="135">$300k</text><text x="55" y="183">$0</text>
+                        </g>
+                        <!-- Year 1: 50k × $10 = $500k (h=80, y=100) -->
+                        <rect x="92" y="100" width="52" height="80" rx="5" fill="#B91C1C"/>
+                        <text x="118" y="94" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B91C1C">$500k</text>
+                        <rect x="150" y="100" width="52" height="80" rx="5" fill="#047857"/>
+                        <text x="176" y="94" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">$500k</text>
+                        <text x="147" y="196" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">Year 1 (Base)</text>
+                        <text x="147" y="209" text-anchor="middle" font-size="8.5" font-weight="600" fill="#655602">50k pizzas @ $10</text>
+                        <!-- Year 2: Nominal 60k × $15 = $900k (h=144, y=36); Real 60k × $10 = $600k (h=96, y=84) -->
+                        <rect x="252" y="36" width="52" height="144" rx="5" fill="#B91C1C"/>
+                        <text x="278" y="30" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B91C1C">$900k (+80%)</text>
+                        <rect x="310" y="84" width="52" height="96" rx="5" fill="#047857"/>
+                        <text x="336" y="78" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">$600k (+20%)</text>
+                        <text x="307" y="196" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">Year 2 (Inflation)</text>
+                        <text x="307" y="209" text-anchor="middle" font-size="8.5" font-weight="600" fill="#655602">60k pizzas @ $15 (Base $10)</text>
+                        <!-- Legend -->
+                        <rect x="76" y="24" width="12" height="10" rx="2" fill="#B91C1C"/><text x="92" y="33" font-size="9.5" font-weight="800" fill="#38370D">Nominal GDP</text>
+                        <rect x="76" y="40" width="12" height="10" rx="2" fill="#047857"/><text x="92" y="49" font-size="9.5" font-weight="800" fill="#38370D">Real GDP (True Output)</text>
+                    </svg>
+                    <p class="text-[11px] font-bold text-olive text-center mt-1.5">Base Year mein Nominal &amp; Real GDP hamesha EQUAL hote hain! Year 2 Deflator = $900k / $600k = 1.5</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: PER CAPITA INCOME & PURCHASING POWER PARITY -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Global Comparison &amp; Living Standards</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Per Capita Income &amp; Purchasing Power Parity (PPP)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center text-xs sm:text-sm">
+                <div class="lg:col-span-6 space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-2">
+                        <strong class="block text-dark text-sm">Per Capita Income (PCI)</strong>
+                        <p>Average money earned by each person in a specific area over a period of time.</p>
+                        <div class="eco-formula">
+                            <span>Per Capita Income =</span>
+                            <span class="eco-frac">
+                                <span class="eco-frac-num">National Income</span>
+                                <span class="eco-frac-den">Population</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                        <strong class="block text-dark text-sm">Purchasing Power Parity (PPP) — 2026</strong>
+                        <p>• Purchasing power = <em>"a common basket of goods"</em> (food, utilities, transport, services).</p>
+                        <p>• <strong>As of 2026:</strong> India's GDP ranked <strong class="quiz-item">5th in the world</strong> &amp; <strong class="quiz-item">3rd in PPP</strong> (after <strong>USA &amp; China</strong>).</p>
+                        <p>• World Bank India PPP factor: <strong>~₹20–₹23 per $1</strong> vs nominal market rate <strong>~₹82–₹87 per $1</strong>.</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 4: PPP BASKET + PI/PDI -->
+                <div class="lg:col-span-6 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-basket-shopping text-gold"></i> Diagram 04 • Absolute PPP Basket Calculation</span>
+                    <svg viewBox="0 0 420 175" class="eco-diagram-svg" role="img" aria-label="PPP exchange rate comparison showing same basket costs $1,000 in USA and ₹20,000 in India giving ₹20 per $1">
+                        <rect x="0" y="0" width="420" height="175" rx="8" fill="#FFFDF8"/>
+                        <rect x="16" y="22" width="142" height="84" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2"/>
+                        <text x="87" y="46" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">USA Basket</text>
+                        <text x="87" y="72" text-anchor="middle" font-size="18" font-weight="800" fill="#1D4ED8">$1,000</text>
+                        <text x="87" y="92" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">(Food, rent, transport)</text>
+
+                        <text x="210" y="70" text-anchor="middle" font-size="22" font-weight="800" fill="#8D7A02">=</text>
+
+                        <rect x="262" y="22" width="142" height="84" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="2"/>
+                        <text x="333" y="46" text-anchor="middle" font-size="11" font-weight="800" fill="#047857">Same India Basket</text>
+                        <text x="333" y="72" text-anchor="middle" font-size="18" font-weight="800" fill="#047857">₹20,000</text>
+                        <text x="333" y="92" text-anchor="middle" font-size="8.5" font-weight="700" fill="#38370D">(Lower domestic prices)</text>
+
+                        <rect x="40" y="118" width="340" height="44" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2.5"/>
+                        <text x="210" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">PPP Exchange Rate = ₹20,000 ÷ $1,000 = ₹20 per $1</text>
+                        <text x="210" y="153" text-anchor="middle" font-size="9" font-weight="600" fill="#FAEED9">($1 in USA has same purchasing power as ₹20 in India)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: PI, PDI, POTENTIAL GDP & GDCF -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Household Income &amp; Capacity</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Personal Income, PDI, Potential GDP &amp; GDCF</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-5 rounded-xl border-2 border-olive space-y-2">
+                    <h3 class="font-extrabold text-dark text-sm">Personal Income (PI — Before Taxes)</h3>
+                    <p>• <strong>PI = NI + Income received but not earned − Income earned but not received</strong></p>
+                    <p>• <strong>PI = NI + Govt. Transfers + Net interest paid by govt. − Corporate tax − Social security payment</strong></p>
+                    <p>• <strong>PI = NI + Transfer Payments − Undistributed corporate profit − Corporate Tax</strong></p>
+                    <p class="p-2.5 rounded bg-gold/25 border border-olive/50 text-xs font-semibold"><strong>Transfer Payments Examples:</strong> Govt subsidies, scholarships, pension, unemployment allowance, direct cash assistance (<strong>PM-KISAN</strong>).</p>
+                </div>
+                <div class="space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                        <strong class="text-dark block text-sm mb-1">Personal Disposable Income (PDI)</strong>
+                        <p>Money a person has left <strong>AFTER paying taxes &amp; mandatory withholding</strong> (ready to spend or save).</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                        <strong class="text-dark block text-sm mb-1">Potential GDP &amp; Recessionary Gap</strong>
+                        <p>Total output an economy produces if its resources are <strong>fully utilised</strong>.</p>
+                        <p class="mt-1 font-extrabold text-dark"><strong class="quiz-item">Potential GDP − Real GDP = Recessionary GDP</strong></p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                        <strong class="text-dark block text-sm mb-1">Gross Domestic Capital Formation (GDCF)</strong>
+                        <p>Total investment within a country to create/increase <strong>physical assets</strong> (e.g., factory building, new machinery).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • National Income Part-2 Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">4 Vector Diagrams • Zero-Omission Study Guide</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. 'How to produce?' relates to which fundamental economic problem?", options: ["Resource allocation", "Choice of technique (Labor vs Capital)", "Distribution of income", "Tax collection"], answer: 1, exp: "What = Resource Allocation, How = Choice of Technique, For Whom = Distribution of Income." },
+            { q: "2. When a tea shop buys tea leaves to prepare & sell tea to customers, it is:", options: ["Final Consumer Good", "Capital Good", "Intermediate Good", "Public Good"], answer: 2, exp: "Resale/further processing ke liye kharida gaya samaan Intermediate Good hota hai." },
+            { q: "3. In the book printing industry, the 'printing machine' is a:", options: ["Intermediate Good", "Capital Good", "Non-durable Consumer Good", "Free Good"], answer: 1, exp: "Printing machine apna original form retain karti hai aur lambe samay tak production mein assist karti hai; Paper intermediate hai." },
+            { q: "4. Depreciation tax deduction under the Income Tax Act is claimed ONLY on:", options: ["Intermediate goods", "Capital goods (fixed assets)", "Non-durable goods", "Second-hand gifts"], answer: 1, exp: "Intermediate goods ek hi cycle mein consume ho jaate hain; Depreciation sirf fixed capital goods par lagta hai." },
+            { q: "5. Which of the following is a 'Liability' for a business?", options: ["Cash reserves", "Patents", "Bank loan", "Machinery"], answer: 2, exp: "Bank loan, supplier dues (creditors) aur taxes payable = Liabilities (debt). Patents/machinery/cash = Assets." },
+            { q: "6. Which of the following is a 'STOCK' variable (point of time)?", options: ["Income", "Expenditure", "Money Supply", "Depreciation"], answer: 2, exp: "Stock (static, point of time): Wealth, loan, inventory, capital, Money Supply. Flow (dynamic): income, exp, change in inventory, depreciation." },
+            { q: "7. Who developed the modern concept of GDP in 1934?", options: ["J. M. Keynes", "Simon Kuznets", "Adam Smith", "P. C. Mahalanobis"], answer: 1, exp: "Russian-American economist Simon Kuznets ne 1934 mein GDP develop kiya." },
+            { q: "8. Which item is NEVER counted in GDP?", options: ["Foreign company output inside India", "Second-hand goods", "New factory machinery", "Software services"], answer: 1, exp: "Second-hand goods kabhi GDP mein count nahi hote (wo pehle count ho chuke hain)." },
+            { q: "9. Green GDP equals Traditional GDP MINUS:", options: ["Taxes & subsidies", "Environmental degradation + Natural resource depletion", "Depreciation only", "Imports only"], answer: 1, exp: "Green GDP = Traditional GDP − (Cost of env. degradation + Value of natural resource depletion)." },
+            { q: "10. To go from Gross to Net aggregates, we:", options: ["Add NFIA", "Subtract Depreciation", "Subtract Net Indirect Tax", "Add Exports"], answer: 1, exp: "Gross → Net = − Depreciation. Domestic → National = + NFIA. MP → FC = − NIT." },
+            { q: "11. Which aggregate is officially known as 'National Income'?", options: ["GDP at MP", "GNP at MP", "NDP at FC", "NNP at Factor Cost (NNP_FC)"], answer: 3, exp: "NNP at Factor Cost (NNP<sub>FC</sub>) ko National Income kaha jaata hai." },
+            { q: "12. Basic Price equals:", options: ["FC + Net Production Tax", "MP − Depreciation", "GDP + Imports", "NNP − Population"], answer: 0, exp: "Basic Price = FC + Net Production Tax (production tax − subsidy)." },
+            { q: "13. Which GDP is calculated at CONSTANT prices & adjusted for inflation?", options: ["Nominal GDP", "Real GDP", "Current GDP", "Green GDP"], answer: 1, exp: "Real GDP constant (base year) prices par calculate hota hai aur inflation-adjusted hota hai." },
+            { q: "14. GDP Deflator formula is:", options: ["Real GDP / Nominal GDP", "Nominal GDP / Real GDP", "GNP − GDP", "NI / Population"], answer: 1, exp: "GDP Deflator = Nominal GDP / Real GDP (also called Implicit Price Deflation / Price Index)." },
+            { q: "15. What is India's current GDP base year (replaced 2011–12 in Feb 2026)?", options: ["2017–2018", "2020–2021", "2022–2023", "2024–2025"], answer: 2, exp: "India ka current GDP base year 2022–2023 hai (Feb 2026 mein officially 2011–12 ko replace kiya)." },
+            { q: "16. As of 2026, what is India's world rank in Purchasing Power Parity (PPP)?", options: ["1st", "2nd", "3rd", "5th"], answer: 2, exp: "India Nominal GDP mein 5th aur PPP mein 3rd rank par hai (USA aur China ke baad)." },
+            { q: "17. If a basket costs $1,000 in USA and ₹20,000 in India, the PPP exchange rate is:", options: ["₹85 per $1", "₹20 per $1", "₹200 per $1", "₹2 per $1"], answer: 1, exp: "PPP Exchange Rate = ₹20,000 / $1,000 = ₹20 per $1." },
+            { q: "18. PM-KISAN cash assistance, scholarships, and pensions are examples of:", options: ["Capital Formation", "Transfer Payments", "Depreciation", "Intermediate Goods"], answer: 1, exp: "Transfer payments bina current production ke diye jaate hain — PI mein add hote hain." },
+            { q: "19. Potential GDP minus Real GDP is called:", options: ["Green GDP", "Recessionary GDP", "Nominal GDP", "Basic Price"], answer: 1, exp: "Potential GDP − Real GDP = Recessionary GDP." },
+            { q: "20. Total investment to create physical assets (factory buildings, machinery) is:", options: ["Subsidy", "Gross Domestic Capital Formation (GDCF)", "Personal Income", "Liability"], answer: 1, exp: "GDCF = physical assets (factory building, new machinery) banane mein total investment." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_national_income_p2_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'National_Income_Part2_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

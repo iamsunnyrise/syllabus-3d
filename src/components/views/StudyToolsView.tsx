@@ -561,6 +561,131 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-economics-national-income-part-1') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="ni1-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#142228" />
+            <stop offset="50%" stopColor="#1E3A34" />
+            <stop offset="100%" stopColor="#8A5218" />
+          </linearGradient>
+          <radialGradient id="ni1-glow" cx="50%" cy="44%" r="54%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.46" />
+            <stop offset="58%" stopColor="#E1A837" stopOpacity="0.10" />
+            <stop offset="100%" stopColor="#142228" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#ni1-bg)" />
+        <rect width="640" height="400" fill="url(#ni1-glow)" />
+        <circle cx="320" cy="176" r="108" fill="none" stroke="#FDE68A" strokeWidth="4" strokeOpacity="0.32" strokeDasharray="20 12" />
+        <circle cx="320" cy="176" r="76" fill="none" stroke="#5EEAD4" strokeWidth="3.5" strokeOpacity="0.48" />
+        <path d="M225 142 Q320 64 415 142" fill="none" stroke="#FDE68A" strokeWidth="4.5" strokeLinecap="round" />
+        <path d="M415 210 Q320 288 225 210" fill="none" stroke="#FDE68A" strokeWidth="4.5" strokeLinecap="round" />
+        <circle cx="196" cy="176" r="32" fill="#2A4036" stroke="#FDE68A" strokeWidth="3" />
+        <circle cx="444" cy="176" r="32" fill="#2A4036" stroke="#5EEAD4" strokeWidth="3" />
+        <circle cx="320" cy="176" r="36" fill="#E1A837" fillOpacity="0.26" stroke="#FEF3C7" strokeWidth="2.5" />
+        <path d="M310 162 H332 M310 172 H332 M312 162 C328 162 328 178 312 178 L329 194" fill="none" stroke="#FEF3C7" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#0D1719" fillOpacity="0.72" />
+      </svg>
+    );
+  }
+  if (topicId === 'ga-economics-national-income-part-2') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="ni2-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1B1F2A" />
+            <stop offset="52%" stopColor="#2A3E36" />
+            <stop offset="100%" stopColor="#9A5B25" />
+          </linearGradient>
+          <radialGradient id="ni2-glow" cx="55%" cy="44%" r="55%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.44" />
+            <stop offset="58%" stopColor="#E1A837" stopOpacity="0.10" />
+            <stop offset="100%" stopColor="#1B1F2A" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#ni2-bg)" />
+        <rect width="640" height="400" fill="url(#ni2-glow)" />
+        <g stroke="#FDE68A" strokeOpacity="0.12" strokeWidth="1.2">
+          <line x1="90" y1="80" x2="550" y2="80" /><line x1="90" y1="145" x2="550" y2="145" />
+          <line x1="90" y1="210" x2="550" y2="210" /><line x1="90" y1="275" x2="550" y2="275" />
+        </g>
+        <rect x="128" y="190" width="54" height="85" rx="8" fill="#5EEAD4" fillOpacity="0.45" stroke="#5EEAD4" strokeWidth="2" />
+        <rect x="200" y="152" width="54" height="123" rx="8" fill="#FDE68A" fillOpacity="0.6" stroke="#FDE68A" strokeWidth="2" />
+        <rect x="272" y="176" width="54" height="99" rx="8" fill="#5EEAD4" fillOpacity="0.5" stroke="#5EEAD4" strokeWidth="2" />
+        <rect x="344" y="112" width="54" height="163" rx="8" fill="#E1A837" fillOpacity="0.82" stroke="#FEF3C7" strokeWidth="2" />
+        <rect x="416" y="72" width="54" height="203" rx="8" fill="#FDE68A" fillOpacity="0.9" stroke="#FEF3C7" strokeWidth="2.5" />
+        <path d="M138 176 L227 138 L299 160 L371 96 L443 56" fill="none" stroke="#FEF3C7" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+        <circle cx="443" cy="56" r="8" fill="#FEF3C7" stroke="#1B1F2A" strokeWidth="2.5" />
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#11151C" fillOpacity="0.72" />
+      </svg>
+    );
+  }
+  if (topicId === 'ga-economics-budget-and-taxation') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="bt-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#16212C" />
+            <stop offset="52%" stopColor="#1D403B" />
+            <stop offset="100%" stopColor="#85511E" />
+          </linearGradient>
+          <radialGradient id="bt-glow" cx="50%" cy="42%" r="55%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.42" />
+            <stop offset="58%" stopColor="#E1A837" stopOpacity="0.10" />
+            <stop offset="100%" stopColor="#16212C" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#bt-bg)" />
+        <rect width="640" height="400" fill="url(#bt-glow)" />
+        <circle cx="210" cy="175" r="78" fill="none" stroke="#FDE68A" strokeOpacity="0.22" strokeWidth="28" />
+        <circle cx="210" cy="175" r="78" fill="none" stroke="#34D399" strokeWidth="28" strokeDasharray="118 372" strokeDashoffset="0" transform="rotate(-90 210 175)" />
+        <circle cx="210" cy="175" r="78" fill="none" stroke="#60A5FA" strokeWidth="28" strokeDasharray="103 387" strokeDashoffset="-118" transform="rotate(-90 210 175)" />
+        <circle cx="210" cy="175" r="78" fill="none" stroke="#FBBF24" strokeWidth="28" strokeDasharray="88 402" strokeDashoffset="-221" transform="rotate(-90 210 175)" />
+        <circle cx="210" cy="175" r="78" fill="none" stroke="#F87171" strokeWidth="28" strokeDasharray="74 416" strokeDashoffset="-309" transform="rotate(-90 210 175)" />
+        <path d="M198 156 H224 M198 168 H224 M200 156 C218 156 218 175 200 175 L220 194" fill="none" stroke="#FEF3C7" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+        <g transform="translate(350,86)">
+          <rect x="0" y="0" width="180" height="178" rx="14" fill="#0F172A" fillOpacity="0.55" stroke="#FDE68A" strokeOpacity="0.55" strokeWidth="2" />
+          <line x1="28" y1="42" x2="152" y2="42" stroke="#FDE68A" strokeWidth="3" strokeOpacity="0.85" />
+          <line x1="28" y1="74" x2="132" y2="74" stroke="#5EEAD4" strokeWidth="3" strokeOpacity="0.7" />
+          <line x1="28" y1="106" x2="146" y2="106" stroke="#60A5FA" strokeWidth="3" strokeOpacity="0.75" />
+          <line x1="28" y1="138" x2="112" y2="138" stroke="#FBBF24" strokeWidth="3" strokeOpacity="0.8" />
+        </g>
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#0D141C" fillOpacity="0.72" />
+      </svg>
+    );
+  }
+  if (topicId === 'ga-economics-inflation-and-unemployment') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="iu-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#26171C" />
+            <stop offset="52%" stopColor="#3B2320" />
+            <stop offset="100%" stopColor="#8F4C1D" />
+          </linearGradient>
+          <radialGradient id="iu-glow" cx="56%" cy="40%" r="55%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.40" />
+            <stop offset="58%" stopColor="#F87171" stopOpacity="0.14" />
+            <stop offset="100%" stopColor="#26171C" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#iu-bg)" />
+        <rect width="640" height="400" fill="url(#iu-glow)" />
+        <g stroke="#FDE68A" strokeOpacity="0.12" strokeWidth="1.2">
+          <line x1="90" y1="80" x2="550" y2="80" /><line x1="90" y1="145" x2="550" y2="145" />
+          <line x1="90" y1="210" x2="550" y2="210" /><line x1="90" y1="275" x2="550" y2="275" />
+        </g>
+        <path d="M126 78 C156 174 268 238 498 258" fill="none" stroke="#5EEAD4" strokeWidth="5" strokeLinecap="round" />
+        <circle cx="192" cy="156" r="10" fill="#FDE68A" stroke="#26171C" strokeWidth="3" />
+        <circle cx="358" cy="236" r="10" fill="#5EEAD4" stroke="#26171C" strokeWidth="3" />
+        <path d="M148 254 L232 206 L310 218 L404 140 L488 76" fill="none" stroke="#FCA5A5" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M466 76 H488 V98" fill="none" stroke="#FCA5A5" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#170E12" fillOpacity="0.72" />
+      </svg>
+    );
+  }
   if (topicId === 'ga-history-vedic-age') {
     return (
       <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -1386,6 +1511,89 @@ const GA_TOPICS: GaTopic[] = [
       { label: '08. Total Revenue Maximization', detail: 'TR peak when MR = 0 & Unitary Elasticity |e| = 1. Elastic (|e|>1): lower price raises TR. Inelastic (|e|<1): raise price raises TR.' }
     ],
     summaryNote: 'SSC Traps: AFC = rectangular hyperbola asymptotic to axes. Optimum Profit = MR = MC. TR Max = MR = 0 (|e| = 1). Perfect Competition = Perfectly Elastic. Multiplier = 1 / (1 − c).'
+  },
+  {
+    id: 'ga-economics-national-income-part-1',
+    subject: 'Economics',
+    title: 'National Income Part-1 (Circular Flow, GVA & 3 Methods)',
+    badge: 'Chapter 04 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/national_income_part_1.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Definition & Key Pioneers', detail: 'Macroeconomic concept (total goods/services by residents in a year). 1st concept: Dadabhai Naoroji. National Income Committee (1949): P.C. Mahalanobis. Scientific method + 2-sector (Agricultural, Corporate): V.K.R.V. Rao.' },
+      { label: '02. Circular Flow & Factor Payments', detail: 'Households ↔ Firms continuous loop (Product, Expenditure & Income methods). Land→Rent, Labour→Wages, Capital→Interest, Entrepreneurs→Profit.' },
+      { label: '03. Leakages, Injections & Flows', detail: 'Leakages (OUT): Savings, Taxes, Imports. Injections (IN): Investment, Govt. Spending, Exports. Real Flow (goods/factors) vs Money Flow (payments).' },
+      { label: '04. 2 / 3 / 4-Sector Models', detail: '2-sector (Households + Firms), 3-sector (+ Government), 4-sector / Open economy (+ Foreign trade X−M).' },
+      { label: '05. Value Added & GVA (CSO 2015)', detail: 'VA = Output − Intermediate Input. Cotton(100)→Yarn(200)→Fabric(400)→Shirt(800): true sum = ₹800 (NOT ₹1,500 double counting). GVA adopted by CSO in 2015.' },
+      { label: '06. Expenditure Method (GDP)', detail: 'Most common method: GDP = C + I + G + (X − M). Imports (M) subtracted since money leaves economy.' },
+      { label: '07. Income Method Components', detail: 'NI = Compensation of Employees (wages/allowances) + Operating Surplus (profit, rent, interest) + Mixed Income (self-employed e.g. doctor running own clinic).' }
+    ],
+    summaryNote: 'SSC Traps: 1st NI concept = Dadabhai Naoroji; Scientific = V.K.R.V. Rao; 1949 head = P.C. Mahalanobis; GVA adopted = CSO 2015. Leakages = S,T,M; Injections = I,G,X. Doctor own clinic = Mixed Income.'
+  },
+  {
+    id: 'ga-economics-national-income-part-2',
+    subject: 'Economics',
+    title: 'National Income Part-2 (GDP, GNP, NNP, Real/Nominal & PPP)',
+    badge: 'Chapter 05 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/national_income_part_2.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. 3 Problems & Goods Tree', detail: 'What (resource allocation), How (labor vs capital intensive), For Whom (price/planning/mixed). Final (Consumer Durable/Non-Durable + Capital) vs Intermediate (book paper vs printing machine; tea personal vs hotel).' },
+      { label: '02. Depreciation, Asset & Liability', detail: 'Depreciation = wear & tear on fixed capital assets; tax deduction under Income Tax Act ONLY on capital goods. Assets (cash, machinery, patents) vs Liabilities (bank loan, creditors, taxes payable).' },
+      { label: '03. Stock vs Flow & Inventory', detail: 'Stock (static, point of time: wealth, loan, inventory, Money Supply) vs Flow (dynamic, period of time: income, expenditure, change in inventory, depreciation). Furniture inventory stages.' },
+      { label: '04. GDP, Welfare & Green GDP', detail: 'Simon Kuznets (1934); FY 1 Apr–31 Mar; no second-hand goods; foreign cos inside India included. 5 welfare limits. Green GDP = Traditional GDP − (env. degradation + resource depletion).' },
+      { label: '05. GNP, NDP, NNP & Bridge', detail: 'Gross→Net (−Depr), Domestic→National (+NFIA), MP→FC (−NIT). NNP_FC = National Income. Basic Price = FC + Net Production Tax.' },
+      { label: '06. Real vs Nominal & Deflator', detail: 'Pizza example: Yr1 $500k=$500k; Yr2 Nominal $900k (+80%) vs Real $600k (+20%). Deflator = Nominal/Real. NSO (MoSPI); Base Year 2022–23 (replaced 2011–12 in Feb 2026).' },
+      { label: '07. Per Capita Income & PPP', detail: 'PCI = NI / Population. As of 2026: India #5 GDP, #3 PPP (after USA & China). Basket $1,000 US vs ₹20,000 India ⇒ PPP = ₹20/$1.' },
+      { label: '08. PI, PDI, Potential & GDCF', detail: 'PI adds Transfer Payments (PM-KISAN, pension, scholarship) & subtracts corporate tax/undistributed profit. PDI = after taxes. Potential GDP − Real GDP = Recessionary GDP. GDCF = physical assets.' }
+    ],
+    summaryNote: 'SSC Traps: NNP_FC = National Income. GDP base year = 2022–23 (NSO/MoSPI). India rank (2026) = #5 GDP, #3 PPP. Money Supply = Stock; Income/Depreciation = Flow. Second-hand goods NEVER in GDP.'
+  },
+  {
+    id: 'ga-economics-budget-and-taxation',
+    subject: 'Economics',
+    title: 'Budget and Taxation (Art 112, GST, 16th FC, Deficits & FRBM)',
+    badge: 'Chapter 06 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/budget_and_taxation.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Budget Basics & Articles', detail: 'Art 112 (AFS), Art 114 (Appropriation Bill), Art 117 (Finance Bill). 1st: R.K. Shanmukham Chetty; 2nd: John Mathai. Morarji Desai (10, record); Nirmala Sitharaman (9, 1st full-time woman FM). Railway merger: 1921 Acworth separated, 2016 Bibek Debroy merged (2017–18).' },
+      { label: '02. Revenue & Capital Tree', detail: 'Revenue (recurring; no asset/liability change) vs Capital (disinvestment/borrowings, roads/PSUs/loans). Interest payment = largest component of non-plan revenue exp.' },
+      { label: '03. Tax System & Laffer Curve', detail: 'Direct (progressive, cannot pass on; 2–3% pay) vs Indirect (regressive/proportional, can pass on). New Tax Regime: Sec 87A rebate ₹12L + ₹75k std deduction = ₹12.75L tax-free. Laffer Curve: bell-shaped Tax Revenue vs Rate.' },
+      { label: '04. GST & Special Taxes', detail: '101st CAA (1 Jul 2017), Art 279A GST Council (33 members), Art 246A. Slabs: 0%, 5%, 18%, 40% (sin/luxury). Petrol & Alcohol excluded. Surcharge & Cess NOT shared with states. Pigouvian tax on negative externalities.' },
+      { label: '05. Rupee Comes From / Goes To', detail: 'Comes From: Borrowings 24%, Income Tax 21%, Corp Tax 18%, GST 15%, Non-Tax 10%, Excise 6%, Customs 4%, Non-Debt Cap 2%. Goes To: States Share 22%, Interest 20%, Central Sector 17%, Defence 11%, CSS 8%, FC 7%, Other 7%, Subsidies 6%, Civil Pension 2%.' },
+      { label: '06. 16th Finance Commission', detail: 'Art 280(1), 31 Dec 2023, Arvind Panagariya (1+4), 2026–31. Vertical share = 41%. Horizontal: Income Distance 42.5%, Pop 17.5%, Demo 10%, Area 10%, Forest 10%, Contribution to GDP 10% (NEW). Debt target 50±1% by 2030.' },
+      { label: '07. 5 Deficit Formulas', detail: 'Budgetary = TE − TR; Revenue = RE − RR; Effective RD = RD − dev. grants; Fiscal = TE − (RR + Non-debt CR); Primary = FD − Interest Payment (prev. yr).' },
+      { label: '08. FRBM, WMA & Operation Twist', detail: 'N.K. Singh Committee (2016): Debt 60% (40% Centre + 20% States), FD 2.5% by 2023, 0.5% escape clause. WMA (1997): temp cash-flow mismatch. Operation Twist: buy long-term G-secs, sell short-term.' }
+    ],
+    summaryNote: 'SSC Traps: Art 112 = AFS; Art 279A = GST Council; Art 280 = FC. Petrol & Alcohol outside GST. Surcharge & Cess NOT shared with states. 16th FC adds Contribution to GDP (10%). Primary Deficit = FD − Interest.'
+  },
+  {
+    id: 'ga-economics-inflation-and-unemployment',
+    subject: 'Economics',
+    title: 'Inflation and Unemployment (WPI, CPI, Phillips Curve & Core Industries)',
+    badge: 'Chapter 07 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/inflation_and_unemployment.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Basics & Fisher MV=PT', detail: 'Debtors (borrowers) BENEFIT, Creditors (lenders) LOSE. Real Rate = Nominal − Inflation. Irving Fisher: Money Illusion & MV = PT. Seigniorage = Face Value − Cost of Production. Oct 2026 CPI: 6.09%.' },
+      { label: '02. 5 Types by Rate', detail: 'Creeping (3–4%, healthy like salt), Walking (4–10%, warning), Running (10–20%, intervention), Galloping (20–100%), Hyper (>100%, Zimbabwe 2008 & Venezuela).' },
+      { label: '03. Causes & Shrinkflation', detail: 'Demand-Pull ("too much money chasing too few goods") vs Cost-Push (wages/inputs/tax). Shrinkflation ($5 for 2L → 1.75L), Bottleneck, Skewflation (food), Imported (crude oil).' },
+      { label: '04. Disinflation & Deflation', detail: 'Disinflation = slowing inflation RATE (10%→8%→7%→5%, prices still rise). Deflation = negative inflation (falling prices, delayed demand, job loss).' },
+      { label: '05. Phillips Curve & Stagflation', detail: 'Phillips Curve: inverse Inflation vs Unemployment (A: 6%, 2.5%; B: 3%, 5.5%). Stagflation = Stagnation + Inflation (GDP↓, Demand↓, Unemp↑, Infl↑) — DEFIES Phillips Curve.' },
+      { label: '06. WPI, CPI, PPI & MPFA', detail: 'WPI (OEA, goods only, Base 2022–23; Mfg 63.13%, Primary 22.76%, Fuel 14.11%). CPI (NSO, incl. services, Food 45.8%; 4 types: IW/AL/RL/Combined). MPFA (Feb 2015): 4 ± 2%. Core = Headline − Volatile. IIP Base: 2022–23.' },
+      { label: '07. Core Industries (Base 2022–23)', detail: '~40.27% of IIP. Electricity 30.9% (highest), Refinery 22.5%, Steel 17.5%, Crude Oil 7.4%, Coal 5.5%, Iron ore (added new) 4.9%, Cement 4.4%, Natural Gas 3.8%, Fertilizers 2.7%.' },
+      { label: '08. Unemployment & 8 Types', detail: 'NSO: Usual Status (PS+SS, ≥30d), CWS (≥1hr in 7d), CDS (>4h=100%, 1–4h=50%). 8 Types incl. Disguised (MP=0). Marginal (<183d) vs Main Worker (>183d).' }
+    ],
+    summaryNote: 'SSC Traps: Borrowers benefit in inflation. WPI excludes services (Base 2022–23). MPFA target = CPI 4 ± 2%. Stagflation defies Phillips Curve. Disguised MP = 0. Main Worker > 183 days.'
   },
   {
     id: 'ga3',

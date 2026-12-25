@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inflation and Unemployment (WPI, CPI, Phillips Curve, Stagflation &amp; Core Industries) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.84rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.25;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.4rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.4rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Illustrated Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Inflation &amp; Unemployment</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search WPI, CPI, Phillips, disguised..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% PDF Coverage • Price Indices, Phillips Curve &amp; Labour Force
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Inflation &amp; <span class="text-gold underline decoration-olive">Unemployment</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        Fisher's <strong class="text-gold">MV = PT</strong> &amp; Money Illusion, 5 Types by Rate, Demand-Pull vs Cost-Push, <strong class="text-gold">Shrinkflation (2L → 1.75L)</strong>, Disinflation &amp; Deflation, <strong class="text-gold">Phillips Curve &amp; Stagflation</strong>, WPI/CPI (4 Types), MPFA (4 ± 2%), <strong class="text-gold">Core Industries (Base 2022–23)</strong>, NSO Unemployment Approaches &amp; 8 Types tak!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">MPFA: <strong>4 ± 2%</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">IIP Base: <strong>2022–23</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 07 • PRICES</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Inflation &amp; Labour Market</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">RBI Target</span><span class="text-sm font-extrabold">CPI 4±2%</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Oct 2026 CPI</span><span class="text-sm font-extrabold">6.09%</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">WPI Base</span><span class="text-sm font-extrabold">2022–23</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Main Worker</span><span class="text-sm font-extrabold">&gt; 183 Days</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 Modules • 5 Diagrams + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">Basics &amp; Fisher's MV=PT</h3><p class="text-xs text-olive mt-1">Debtors/Creditors, Real rate, Seigniorage</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">5 Types by Rate</h3><p class="text-xs text-olive mt-1">Creeping, Walking, Running, Galloping, Hyper</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">Causes &amp; Shrinkflation</h3><p class="text-xs text-olive mt-1">Demand-Pull vs Cost-Push + 2L→1.75L SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">Disinflation &amp; Deflation</h3><p class="text-xs text-olive mt-1">Target, Step Chart SVG &amp; Deflation spiral</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">Phillips Curve &amp; Stagflation</h3><p class="text-xs text-olive mt-1">B(3%,5.5%) / A(6%,2.5%) + Stagflation SVGs</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">WPI, CPI, PPI &amp; MPFA</h3><p class="text-xs text-olive mt-1">4 CPI types table, Core Inflation &amp; IIP</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">Core Industries Weights</h3><p class="text-xs text-olive mt-1">Horizontal Bar Chart SVG (Base 2022–23)</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">Unemployment &amp; 8 Types</h3><p class="text-xs text-olive mt-1">NSO PS+SS/CWS/CDS + Marginal vs Main</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Interactive SSC PYQ Practice Quiz (20 MCQs)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">Live score counter, WPI/CPI, Phillips Curve, core weights &amp; disguised traps</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: FUNDAMENTALS, BORROWERS/LENDERS & FISHER -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Core Concepts &amp; Money Value</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Inflation Basics, Debtors/Creditors &amp; Fisher's Theory</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">What is Inflation?</strong>
+                    <p>• Sustained increase in general price level over time.</p>
+                    <p>• Decreases <strong>purchasing power</strong> &amp; erodes the <strong>real value of money</strong>.</p>
+                    <p>• <strong>Oct 2026 Data:</strong> India's retail inflation (CPI) reached <span class="quiz-item">6.09%</span>.</p>
+                    <p>• <strong>Inflationary Gap:</strong> Demand &gt; Supply; Actual GDP &gt; Potential GDP (full employment).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">Borrowers vs Lenders</strong>
+                    <p class="text-xs text-olive font-semibold">Example: ₹10,000 repaid after 1 year during high inflation:</p>
+                    <p>• <strong>Debtors (Borrowers):</strong> <strong class="quiz-item text-emerald-700">BENEFIT</strong> (repay with weaker money).</p>
+                    <p>• <strong>Creditors (Lenders):</strong> <strong class="quiz-item text-red-700">LOSE</strong> real value.</p>
+                    <p>• <strong>Remedy:</strong> Charge Real Interest Rate!</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">Irving Fisher's Theories</strong>
+                    <p>• Gave the concept of <strong class="quiz-item">Money Illusion</strong>.</p>
+                    <p>• <strong>Quantity Theory of Money:</strong></p>
+                    <div class="eco-formula text-xs my-1">M · V = P · T</div>
+                    <p class="text-xs"><strong>M</strong> = Money Supply | <strong>V</strong> = Velocity | <strong>P</strong> = Price Level | <strong>T</strong> = Transactions. (If V &amp; T constant, ↑M ⇒ ↑P!)</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive flex flex-col justify-between gap-2">
+                    <strong class="text-dark text-sm">Key Monetary Formulas</strong>
+                    <div class="eco-formula">Real Interest Rate = Nominal Rate − Inflation</div>
+                    <div class="eco-formula">Seigniorage (Inflation Tax) = Face Value − Cost of Production</div>
+                    <p class="text-xs text-olive font-semibold"><strong>Seigniorage:</strong> Profit earned by central bank from printing/issuing currency.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">Why NOT Print Unlimited Money?</strong>
+                    <p>• Unlimited printing → <strong>↑M</strong> → surge in AD vs limited AS → Demand-pull inflation → <strong>Hyperinflation</strong> (e.g., <span class="quiz-item">Zimbabwe 2008, Venezuela</span>).</p>
+                    <p>• Printing money to repay loans = <strong>deficit financing</strong> (risks Venezuela-style collapse).</p>
+                    <p>• Inverse relation between Inflation &amp; Unemployment = <strong>Phillips Curve</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: 5 TYPES OF INFLATION BY RATE -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Speed &amp; Severity Scale</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">5 Types of Inflation by Rate</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-600 bg-emerald-50/40">
+                    <span class="px-2 py-0.5 rounded bg-emerald-700 text-white font-extrabold">1. Creeping</span>
+                    <p class="text-lg font-extrabold text-dark mt-2">3–4%</p>
+                    <p class="mt-1 font-semibold">Mild &amp; healthy for growth — like <strong>"salt" in food</strong>.</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-600 bg-blue-50/40">
+                    <span class="px-2 py-0.5 rounded bg-blue-700 text-white font-extrabold">2. Walking</span>
+                    <p class="text-lg font-extrabold text-dark mt-2">4–10%</p>
+                    <p class="mt-1 font-semibold"><strong>Warning signal</strong> for the economy to watch carefully.</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-500 bg-amber-50/50">
+                    <span class="px-2 py-0.5 rounded bg-amber-600 text-white font-extrabold">3. Running</span>
+                    <p class="text-lg font-extrabold text-dark mt-2">10–20%</p>
+                    <p class="mt-1 font-semibold">Needs <strong>strong monetary intervention</strong> immediately.</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-orange-600 bg-orange-50/50">
+                    <span class="px-2 py-0.5 rounded bg-orange-700 text-white font-extrabold">4. Galloping</span>
+                    <p class="text-lg font-extrabold text-dark mt-2">20–100%</p>
+                    <p class="mt-1 font-semibold">Currency value drops <strong>rapidly</strong>; money loses trust.</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-red-700 bg-red-50/50">
+                    <span class="px-2 py-0.5 rounded bg-red-700 text-white font-extrabold">5. Hyper</span>
+                    <p class="text-lg font-extrabold text-red-700 mt-2">&gt; 100%</p>
+                    <p class="mt-1 font-semibold">Uncontrollable! E.g., <strong>Venezuela, Zimbabwe (2008)</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: DEMAND-PULL VS COST-PUSH & SHRINKFLATION SVG -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Causes &amp; Special Forms</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Demand-Pull, Cost-Push &amp; 4 Special Inflations</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto mb-5">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">Dimension</th><th class="p-2.5 text-left">Demand-Pull (Demand-side)</th><th class="p-2.5 text-left">Cost-Push (Supply-side)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-bold">Primary Trigger</td><td class="p-2.5">Strong growth, ↑govt spending, ↑exports</td><td class="p-2.5">↑wages, raw materials, indirect taxes, input costs</td></tr>
+                        <tr><td class="p-2.5 font-bold">Duration</td><td class="p-2.5">Can be short-term</td><td class="p-2.5">Can be long-term / persistent</td></tr>
+                        <tr><td class="p-2.5 font-bold">Classic Phrase</td><td class="p-2.5 text-emerald-700 font-extrabold">"Too much money chasing too few goods"</td><td class="p-2.5 text-red-700 font-extrabold">Rising production/factor cost shifts AS left</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark">
+                        <strong class="text-dark block">1. Shrinkflation</strong>
+                        <p>Same price (<strong>$5</strong>), smaller quantity/size (<strong>2L → 1.75L</strong>) ⇒ higher price per unit.</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive">
+                        <strong class="text-dark block">2. Bottleneck Inflation</strong>
+                        <p>Production/supply restricted at a specific stage → slowdown, shortages &amp; rising prices.</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                        <strong class="text-dark block">3. Skewflation</strong>
+                        <p>Essential commodities (especially <strong>food</strong>) rise rapidly while non-essentials stay stable/slow.</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-red-700">
+                        <strong class="text-dark block">4. Imported Inflation</strong>
+                        <p>Rising prices of imported inputs — e.g., <strong>Crude Oil</strong> raises petrol/diesel &amp; transport costs → drives up vegetables, grains, clothes.</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 01: SHRINKFLATION SVG -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-bottle-water text-gold"></i> Diagram 01 • Shrinkflation Visual (2L → 1.75L at $5)</span>
+                    <svg viewBox="0 0 380 215" class="eco-diagram-svg" role="img" aria-label="Shrinkflation diagram comparing a 2 liter bottle priced at 5 dollars shrinking to a 1.75 liter bottle still priced at 5 dollars showing higher unit cost">
+                        <rect x="0" y="0" width="380" height="215" rx="8" fill="#FFFDF8"/>
+                        <!-- BEFORE -->
+                        <rect x="26" y="18" width="124" height="176" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                        <text x="88" y="36" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">BEFORE</text>
+                        <rect x="76" y="46" width="24" height="12" rx="3" fill="#38370D"/>
+                        <rect x="58" y="58" width="60" height="92" rx="10" fill="#0F766E" stroke="#38370D" stroke-width="1.8"/>
+                        <rect x="64" y="88" width="48" height="32" rx="4" fill="#FDE68A"/>
+                        <text x="88" y="108" text-anchor="middle" font-size="11.5" font-weight="800" fill="#38370D">2.0 L</text>
+                        <rect x="52" y="158" width="72" height="26" rx="13" fill="#38370D"/>
+                        <text x="88" y="175" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">$5.00</text>
+                        <!-- ARROW -->
+                        <path d="M162,108 H212 M202,98 L216,108 L202,118" stroke="#B91C1C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <text x="190" y="88" text-anchor="middle" font-size="8.6" font-weight="800" fill="#B91C1C">−12.5%</text>
+                        <text x="190" y="136" text-anchor="middle" font-size="8.2" font-weight="700" fill="#655602">Same Price</text>
+                        <!-- AFTER -->
+                        <rect x="230" y="18" width="124" height="176" rx="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+                        <text x="292" y="36" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B91C1C">AFTER</text>
+                        <rect x="280" y="60" width="24" height="12" rx="3" fill="#38370D"/>
+                        <rect x="266" y="72" width="52" height="78" rx="9" fill="#B91C1C" stroke="#38370D" stroke-width="1.8"/>
+                        <rect x="271" y="96" width="42" height="30" rx="4" fill="#FDE68A"/>
+                        <text x="292" y="115" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">1.75 L</text>
+                        <rect x="256" y="158" width="72" height="26" rx="13" fill="#38370D"/>
+                        <text x="292" y="175" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">$5.00</text>
+                        <text x="190" y="206" text-anchor="middle" font-size="8.5" font-weight="800" fill="#38370D">Price/Litre: $2.50/L → $2.86/L (Hidden Inflation!)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: DISINFLATION & DEFLATION -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Price Movement Dynamics</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Disinflation, Deflation &amp; Inflation Target</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                        <strong class="text-dark block">Inflation Target</strong>
+                        <p>A specific inflation rate the central bank aims to maintain using monetary policy tools.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 bg-blue-50/40">
+                        <strong class="text-dark block">1. Disinflation (Slowing Rate)</strong>
+                        <p>Decrease in the <strong>rate</strong> of inflation — prices are <em>still rising</em>, just at a slower pace! E.g., Yr1 <strong>10%</strong> → Yr2 <strong>8%</strong> → Yr3 <strong>5%</strong>.</p>
+                        <p class="mt-1"><strong>Cause:</strong> Tighter monetary policy slowing money supply.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 bg-red-50/40">
+                        <strong class="text-dark block">2. Deflation ("Negative Inflation")</strong>
+                        <p>General <strong>decrease</strong> in price level. Purchasing power ↑, but signals a shrinking economy.</p>
+                        <p class="mt-1"><strong>Spiral:</strong> Consumers delay purchases → lower demand → lower production → job losses.</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 02: DISINFLATION STEP GRAPHIC -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-arrow-trend-down text-gold"></i> Diagram 02 • Disinflation Step Chart (10% → 8% → 7% → 5%)</span>
+                    <svg viewBox="0 0 380 215" class="eco-diagram-svg" role="img" aria-label="Step bar chart illustrating Disinflation where inflation rate slows from 10 percent to 8 percent to 7 percent to 5 percent while prices stay positive">
+                        <rect x="0" y="0" width="380" height="215" rx="8" fill="#FFFDF8"/>
+                        <line x1="48" y1="172" x2="346" y2="172" stroke="#38370D" stroke-width="2"/>
+                        <line x1="48" y1="172" x2="48" y2="26" stroke="#38370D" stroke-width="2"/>
+                        <!-- Bars (10%=120px tall) -->
+                        <rect x="74" y="52" width="44" height="120" rx="5" fill="#B91C1C"/>
+                        <text x="96" y="45" text-anchor="middle" font-size="10.5" font-weight="800" fill="#B91C1C">10%</text>
+                        <rect x="142" y="76" width="44" height="96" rx="5" fill="#D97706"/>
+                        <text x="164" y="69" text-anchor="middle" font-size="10.5" font-weight="800" fill="#D97706">8%</text>
+                        <rect x="210" y="88" width="44" height="84" rx="5" fill="#0F766E"/>
+                        <text x="232" y="81" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0F766E">7%</text>
+                        <rect x="278" y="112" width="44" height="60" rx="5" fill="#047857"/>
+                        <text x="300" y="105" text-anchor="middle" font-size="10.5" font-weight="800" fill="#047857">5%</text>
+                        <!-- Trend Arrow -->
+                        <path d="M96,38 L300,98" stroke="#38370D" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+                        <!-- Labels -->
+                        <text x="96" y="187" text-anchor="middle" font-size="9" font-weight="700" fill="#38370D">Phase 1</text>
+                        <text x="164" y="187" text-anchor="middle" font-size="9" font-weight="700" fill="#38370D">Phase 2</text>
+                        <text x="232" y="187" text-anchor="middle" font-size="9" font-weight="700" fill="#38370D">Phase 3</text>
+                        <text x="300" y="187" text-anchor="middle" font-size="9" font-weight="700" fill="#38370D">Phase 4</text>
+                        <text x="196" y="205" text-anchor="middle" font-size="8.6" font-weight="800" fill="#047857">All rates &gt; 0%: Prices STILL rising, slower pace!</text>
+                        <text x="18" y="100" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D" transform="rotate(-90 18 100)">Inflation Rate (%)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: PHILLIPS CURVE & STAGFLATION -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Macro Trade-Off &amp; Exception</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Phillips Curve &amp; Stagflation</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                <!-- DIAGRAM 03: PHILLIPS CURVE -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-wave-square text-gold"></i> Diagram 03 • Phillips Curve (Inverse Relationship)</span>
+                    <svg viewBox="0 0 380 230" class="eco-diagram-svg" role="img" aria-label="Phillips Curve plotting Inflation Rate on Y axis against Unemployment Rate on X axis with point A at 6% inflation and 2.5% unemployment and point B at 3% inflation and 5.5% unemployment">
+                        <rect x="0" y="0" width="380" height="230" rx="8" fill="#FFFDF8"/>
+                        <line x1="56" y1="186" x2="345" y2="186" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="56" y1="186" x2="56" y2="24" stroke="#38370D" stroke-width="2.2"/>
+                        <!-- Curve -->
+                        <path d="M98,36 C118,98 188,148 318,162" fill="none" stroke="#1D4ED8" stroke-width="3.2"/>
+                        <!-- Point A (6%, 2.5%) -->
+                        <line x1="56" y1="62" x2="120" y2="62" stroke="#B91C1C" stroke-width="1.3" stroke-dasharray="4 3"/>
+                        <line x1="120" y1="62" x2="120" y2="186" stroke="#B91C1C" stroke-width="1.3" stroke-dasharray="4 3"/>
+                        <circle cx="120" cy="62" r="6" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/>
+                        <text x="164" y="57" font-size="8.8" font-weight="800" fill="#B91C1C">A (6%, 2.5%)</text>
+                        <text x="48" y="65" text-anchor="end" font-size="8.5" font-weight="800" fill="#38370D">6%</text>
+                        <text x="120" y="201" text-anchor="middle" font-size="8.5" font-weight="800" fill="#38370D">2.5%</text>
+                        <!-- Point B (3%, 5.5%) -->
+                        <line x1="56" y1="138" x2="240" y2="138" stroke="#047857" stroke-width="1.3" stroke-dasharray="4 3"/>
+                        <line x1="240" y1="138" x2="240" y2="186" stroke="#047857" stroke-width="1.3" stroke-dasharray="4 3"/>
+                        <circle cx="240" cy="138" r="6" fill="#047857" stroke="#FFFDF8" stroke-width="1.5"/>
+                        <text x="252" y="130" font-size="8.8" font-weight="800" fill="#047857">B (3%, 5.5%)</text>
+                        <text x="48" y="141" text-anchor="end" font-size="8.5" font-weight="800" fill="#38370D">3%</text>
+                        <text x="240" y="201" text-anchor="middle" font-size="8.5" font-weight="800" fill="#38370D">5.5%</text>
+                        <text x="200" y="220" text-anchor="middle" font-size="9.2" font-weight="800" fill="#38370D">Unemployment Rate (%)</text>
+                        <text x="18" y="106" text-anchor="middle" font-size="9.2" font-weight="800" fill="#38370D" transform="rotate(-90 18 106)">Inflation Rate (%)</text>
+                    </svg>
+                    <p class="text-[11px] font-semibold text-olive mt-2"><strong>Rule:</strong> High Inflation = Low Unemployment (Point A) | Low Inflation = High Unemployment (Point B).</p>
+                </div>
+                <!-- DIAGRAM 04: STAGFLATION BOX -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-triangle-exclamation text-gold"></i> Diagram 04 • Stagflation (Defies Phillips Curve!)</span>
+                    <svg viewBox="0 0 380 230" class="eco-diagram-svg" role="img" aria-label="Stagflation visual showing Stagnation plus Inflation resulting in GDP down, Demand down, Unemployment up, and Inflation up">
+                        <rect x="0" y="0" width="380" height="230" rx="8" fill="#FFFDF8"/>
+                        <rect x="18" y="16" width="344" height="36" rx="8" fill="#38370D"/>
+                        <text x="190" y="39" text-anchor="middle" font-size="13" font-weight="800" fill="#FDE68A" letter-spacing="3">S-T-A-G-F-L-A-T-I-O-N</text>
+                        <rect x="30" y="66" width="142" height="34" rx="7" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="101" y="87" text-anchor="middle" font-size="10.2" font-weight="800" fill="#B91C1C">Stagnation (Slow)</text>
+                        <text x="190" y="89" text-anchor="middle" font-size="16" font-weight="800" fill="#38370D">+</text>
+                        <rect x="208" y="66" width="142" height="34" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="279" y="87" text-anchor="middle" font-size="10.2" font-weight="800" fill="#92400E">Inflation (Prices ↑)</text>
+                        <!-- 4 Indicator Cards -->
+                        <rect x="22" y="118" width="160" height="44" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="102" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#B91C1C">GDP ↓</text>
+                        <text x="102" y="153" text-anchor="middle" font-size="8.2" font-weight="600" fill="#38370D">Economic Growth Slows</text>
+                        <rect x="198" y="118" width="160" height="44" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="278" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#B91C1C">Demand ↓</text>
+                        <text x="278" y="153" text-anchor="middle" font-size="8.2" font-weight="600" fill="#38370D">Recessionary Trend</text>
+                        <rect x="22" y="172" width="160" height="44" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="102" y="192" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">Unemployment ↑</text>
+                        <text x="102" y="207" text-anchor="middle" font-size="8.2" font-weight="600" fill="#38370D">High Joblessness</text>
+                        <rect x="198" y="172" width="160" height="44" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="278" y="192" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">Inflation ↑</text>
+                        <text x="278" y="207" text-anchor="middle" font-size="8.2" font-weight="600" fill="#38370D">Prices Keep Rising</text>
+                    </svg>
+                    <p class="text-[11px] font-semibold text-olive mt-2"><strong>Exam Trap:</strong> <span class="quiz-item">Stagflation</span> violates the Phillips Curve (dono Inflation ↑ aur Unemployment ↑ saath hote hain!).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: INFLATION MEASUREMENT (WPI, CPI, PPI, MPFA, CORE, IIP) -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Indices &amp; RBI Targeting</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">WPI, CPI (4 Types), PPI, MPFA, Core Inflation &amp; IIP</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="flex flex-wrap gap-3 mb-5">
+                <div class="eco-formula">GDP Deflator = <span class="eco-frac"><span class="eco-frac-num">Nominal GDP</span><span class="eco-frac-den">Real GDP</span></span> × 100</div>
+                <div class="eco-formula">Inflation % = <span class="eco-frac"><span class="eco-frac-num">Current Index − Previous Index</span><span class="eco-frac-den">Previous Index</span></span> × 100</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">WPI (Wholesale Price Index)</strong>
+                    <p>• Wholesale / bulk level; <strong class="quiz-item text-red-700">Services NOT included</strong> (goods only).</p>
+                    <p>• Published by: <strong>OEA</strong> (Office of Economic Adviser), <strong>Min. of Commerce &amp; Industry</strong>.</p>
+                    <p>• Base Year: <strong class="quiz-item">2022–23</strong> (prev: 2011–12) | Monthly (<strong>14th day</strong>).</p>
+                    <p>• <strong>Weights (sum=100%):</strong> Manufactured goods <strong>63.13%</strong> | Primary articles <strong>22.76%</strong> | Fuel &amp; power <strong>14.11%</strong>.</p>
+                    <p class="text-[11px] font-semibold text-olive">Formula: 100 × (Current fixed basket goods / Base year fixed basket goods).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">CPI (Consumer Price Index)</strong>
+                    <p>• Retail / consumer level (cost of living); <strong class="quiz-item text-emerald-700">Services INCLUDED</strong> (education, medical, transport).</p>
+                    <p>• Published by: <strong>NSO (MoSPI)</strong> | Monthly (usually <strong>12th day</strong>).</p>
+                    <p>• Base Year: <strong>2023–24</strong>* | <strong>RBI uses CPI (Combined)</strong> for inflation targeting.</p>
+                    <p>• <strong>Weights:</strong> Food &amp; Beverages <strong>45.8% (Highest)</strong> | Housing <strong>10%</strong> | Fuel &amp; power <strong>6.8%</strong> + services.</p>
+                    <p class="text-[11px] font-semibold text-olive">Formula: 100 × (Current basket goods+services / Base year basket goods+services).</p>
+                </div>
+            </div>
+            <div class="overflow-x-auto mb-5">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">CPI Type</th><th class="p-2.5 text-left">Target Group</th><th class="p-2.5 text-left">Published By</th><th class="p-2.5 text-center">Base Year</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-extrabold">CPI–IW</td><td class="p-2.5">Industrial Workers</td><td class="p-2.5">Labour Bureau (Min. of Labour)</td><td class="p-2.5 text-center">2016</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">CPI–AL</td><td class="p-2.5">Agricultural Labourers</td><td class="p-2.5">Labour Bureau (Min. of Labour)</td><td class="p-2.5 text-center">1986–87 (2019)</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">CPI–RL</td><td class="p-2.5">Rural Labourers</td><td class="p-2.5">Labour Bureau (Min. of Labour)</td><td class="p-2.5 text-center">1986–87 (2019)</td></tr>
+                        <tr class="bg-gold/25"><td class="p-2.5 font-extrabold">CPI (Combined)</td><td class="p-2.5">Rural + Urban (General)</td><td class="p-2.5">NSO (MoSPI)</td><td class="p-2.5 text-center font-extrabold">2012 (2024)*</td></tr>
+                    </tbody>
+                </table>
+                <p class="text-[11px] font-semibold text-olive mt-1">*Note: Lecture summary lists CPI (Combined) as 2012 (2024), while the main CPI page updates Base Year to 2023–24.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">PPI (Producer Price Index)</strong>
+                    <p>Seller's view ("factory gate" before taxes &amp; distribution); <strong>leading indicator</strong> (raw, intermediate, finished).</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block mb-1">MPFA (Feb 2015)</strong>
+                    <p>Govt–RBI agreement mandating CPI inflation target at <strong class="quiz-item">4 ± 2% (2%–6%)</strong>.</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block mb-1">Core Inflation</strong>
+                    <p>Excludes volatile food &amp; energy prices: <strong>Core = Headline − Volatile</strong> (via CPI).</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">IIP (NSO / MoSPI)</strong>
+                    <p>Measures production <strong>volume/growth</strong> (Mfg, Mining, Electricity). Base Year: <strong class="quiz-item">2022–23</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: CORE INDUSTRIES WEIGHTS -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">IIP Core Weightage (Base 2022–23)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Core Industries (~40.27% of IIP Weight)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 05: CORE INDUSTRIES HORIZONTAL BAR CHART -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-bars-progress text-gold"></i> Diagram 05 • Core Industries Weight Chart (Base Year 2022–23)</span>
+                <svg viewBox="0 0 640 282" class="eco-diagram-svg" role="img" aria-label="Horizontal bar chart of core industries weights under base year 2022-23: Electricity 30.9%, Refinery Products 22.5%, Steel 17.5%, Crude Oil 7.4%, Coal 5.5%, Iron ore newly added 4.9%, Cement 4.4%, Natural Gas 3.8%, Fertilizers 2.7%">
+                    <rect x="0" y="0" width="640" height="282" rx="8" fill="#FFFDF8"/>
+                    <text x="320" y="20" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">Historically called "Eight Core Industries" — Updated List Shows 9 (Iron Ore Added New)</text>
+                    <!-- Max scale: 32% = 380px (1% = 11.875px), bar starts at x=190 -->
+                    <g font-size="10" font-weight="700" fill="#38370D">
+                        <text x="180" y="48" text-anchor="end">1. Electricity (Highest)</text>
+                        <rect x="190" y="35" width="366.9" height="19" rx="4" fill="#1D4ED8"/>
+                        <text x="564" y="48" font-weight="800" fill="#1D4ED8">30.9%</text>
+
+                        <text x="180" y="75" text-anchor="end">2. Refinery Products</text>
+                        <rect x="190" y="62" width="267.2" height="19" rx="4" fill="#0F766E"/>
+                        <text x="464" y="75" font-weight="800" fill="#0F766E">22.5%</text>
+
+                        <text x="180" y="102" text-anchor="end">3. Steel</text>
+                        <rect x="190" y="89" width="207.8" height="19" rx="4" fill="#B45309"/>
+                        <text x="405" y="102" font-weight="800" fill="#B45309">17.5%</text>
+
+                        <text x="180" y="129" text-anchor="end">4. Crude Oil</text>
+                        <rect x="190" y="116" width="87.9" height="19" rx="4" fill="#38370D"/>
+                        <text x="285" y="129" font-weight="800" fill="#38370D">7.4%</text>
+
+                        <text x="180" y="156" text-anchor="end">5. Coal</text>
+                        <rect x="190" y="143" width="65.3" height="19" rx="4" fill="#475569"/>
+                        <text x="262" y="156" font-weight="800" fill="#475569">5.5%</text>
+
+                        <text x="180" y="183" text-anchor="end" fill="#047857">6. Iron ore (added new)</text>
+                        <rect x="190" y="170" width="58.2" height="19" rx="4" fill="#047857"/>
+                        <text x="255" y="183" font-weight="800" fill="#047857">4.9%</text>
+
+                        <text x="180" y="210" text-anchor="end">7. Cement</text>
+                        <rect x="190" y="197" width="52.3" height="19" rx="4" fill="#7C3AED"/>
+                        <text x="249" y="210" font-weight="800" fill="#7C3AED">4.4%</text>
+
+                        <text x="180" y="237" text-anchor="end">8. Natural Gas</text>
+                        <rect x="190" y="224" width="45.1" height="19" rx="4" fill="#B91C1C"/>
+                        <text x="242" y="237" font-weight="800" fill="#B91C1C">3.8%</text>
+
+                        <text x="180" y="264" text-anchor="end">9. Fertilizers</text>
+                        <rect x="190" y="251" width="32.1" height="19" rx="4" fill="#8D7A02"/>
+                        <text x="229" y="264" font-weight="800" fill="#8D7A02">2.7%</text>
+                    </g>
+                    <line x1="190" y1="30" x2="190" y2="274" stroke="#38370D" stroke-width="1.8"/>
+                </svg>
+                <p class="text-[11px] font-semibold text-olive mt-2"><strong>Note:</strong> Refinery Products heavily depends on imported crude oil. Sum of rounded weights shown = <strong>99.6%</strong> (~40.27% of total IIP).</p>
+            </div>
+        </section>
+
+        <!-- MODULE 08: UNEMPLOYMENT MEASUREMENT, 8 TYPES & WORKERS -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Labour Force &amp; Classification</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Unemployment Measurement, 8 Types &amp; Worker Categories</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">1. Usual Status (365 Days)</strong>
+                    <p>Long-term / chronic: <strong>Principal Status (PS)</strong> (majority time) + <strong>Subsidiary Status (SS)</strong> (≥ <strong>30 days</strong> additional activity) → <strong>PS + SS</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block mb-1">2. Current Weekly Status (CWS)</strong>
+                    <p><strong>7-day week:</strong> Worked ≥ <strong class="quiz-item">1 hour on any 1 day</strong> → Considered Employed.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block mb-1">3. Current Daily Status (CDS)</strong>
+                    <p>Intensity (1-day basis over 7 days): <strong>&gt;4 hrs</strong> = 100% engaged | <strong>1–4 hrs</strong> = 50% | <strong>&lt;1 hr</strong> = Unemployed.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-5 text-xs font-bold">
+                <div class="p-3 rounded-xl bg-dark text-gold text-center">LFPR = % of population in labour force (working or available)</div>
+                <div class="p-3 rounded-xl bg-dark text-gold text-center">WPR = % of total population actually employed</div>
+                <div class="p-3 rounded-xl bg-dark text-gold text-center">UR = % unemployed among the labour force</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-5 text-xs">
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">1. Structural</strong><p>Skill mismatch (new tech / AI / machinery replaces old skills).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">2. Educated</strong><p>Graduates/PGs without suitable jobs (urban India; lacking practical skills).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">3. Frictional (Search)</strong><p>Voluntary, short-term moving between jobs (e.g., resigning to prep for CGL).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dark bg-gold/20"><strong class="text-dark block mb-1">4. Disguised ★</strong><p>More workers than needed; <strong class="quiz-item">Marginal Productivity = ZERO</strong> (5 family members on farm needing 3).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">5. Cyclical / Economic</strong><p>Business cycle recessions/booms (Great Recession, COVID-19; urban/capitalist).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">6. Seasonal</strong><p>Non-sowing/harvesting months; Diwali fireworks / Holi colors sellers.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">7. Classical (Real Wage)</strong><p>Real wages kept above market-clearing level (unions / min wage laws).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">8. Natural</strong><p>Lowest unemployment sustainable without causing inflation (frictional + structural).</p></div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">Worker Category</th><th class="p-2.5 text-left">Employment Duration</th><th class="p-2.5 text-left">Examples</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-extrabold">Marginal Worker</td><td class="p-2.5"><strong class="quiz-item">&lt; 6 months (183 days)</strong></td><td class="p-2.5">Landless agricultural laborers, low-wage industries</td></tr>
+                        <tr class="bg-gold/20"><td class="p-2.5 font-extrabold">Main Worker</td><td class="p-2.5"><strong class="quiz-item">&gt; 6 months (183 days)</strong></td><td class="p-2.5">Construction workers, seasonal employees, independent contractors</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • Inflation &amp; Unemployment Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">5 Vector Diagrams • Zero-Omission Study Guide</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. During high inflation, who BENEFITS?", options: ["Creditors (Lenders)", "Debtors (Borrowers)", "Fixed-salary pensioners", "Bond holders"], answer: 1, exp: "Borrowers (debtors) weaker money mein loan repay karte hain, isliye unko benefit hota hai; Lenders ko loss." },
+            { q: "2. What is the correct formula for Real Interest Rate?", options: ["Nominal + Inflation", "Nominal − Inflation", "Inflation / Nominal", "GDP − Inflation"], answer: 1, exp: "Real Interest Rate = Nominal Interest Rate − Inflation." },
+            { q: "3. Who proposed the 'Quantity Theory of Money' (MV = PT) and 'Money Illusion'?", options: ["J. M. Keynes", "Irving Fisher", "Adam Smith", "A. W. Phillips"], answer: 1, exp: "Irving Fisher ne Money Illusion aur MV = PT (Quantity Theory of Money) diya." },
+            { q: "4. Profit earned by a central bank from printing/issuing currency is called:", options: ["Crowding Out", "Seigniorage (Inflation Tax)", "Disinflation", "Skewflation"], answer: 1, exp: "Seigniorage = Face Value − Cost of Production." },
+            { q: "5. Which inflation rate (3–4%) is considered mild & healthy, like 'salt in food'?", options: ["Walking", "Running", "Creeping", "Galloping"], answer: 2, exp: "Creeping (3–4%) healthy hoti hai; Walking (4–10%) warning; Running (10–20%); Galloping (20–100%); Hyper (>100%)." },
+            { q: "6. 'Too much money chasing too few goods' best describes:", options: ["Cost-Push Inflation", "Demand-Pull Inflation", "Deflation", "Disinflation"], answer: 1, exp: "Demand-Pull = demand-side inflation (strong growth, govt spending, exports)." },
+            { q: "7. A juice bottle keeping its price at $5 while shrinking from 2L to 1.75L is:", options: ["Skewflation", "Bottleneck Inflation", "Shrinkflation", "Imported Inflation"], answer: 2, exp: "Shrinkflation mein price same rehta hai aur size/quantity chhoti ho jaati hai." },
+            { q: "8. Essential food items rising rapidly while non-essentials remain stable is called:", options: ["Skewflation", "Stagflation", "Deflation", "Hyperinflation"], answer: 0, exp: "Skewflation = kuch sectors (esp. food) mein sharp rise, baaki stable." },
+            { q: "9. Inflation slowing from 10% → 8% → 7% → 5% (prices still rising) is:", options: ["Deflation", "Disinflation", "Stagflation", "Hyperinflation"], answer: 1, exp: "Disinflation = inflation ki RATE ghatna (prices abhi bhi badh rahe hote hain). Deflation = negative inflation." },
+            { q: "10. What does the Phillips Curve illustrate?", options: ["Tax rate vs revenue", "Inverse relation between Inflation & Unemployment", "GDP vs Exports", "Money supply vs bonds"], answer: 1, exp: "Phillips Curve: High inflation = Low unemployment; Low inflation = High unemployment." },
+            { q: "11. Which condition DEFIES the Phillips Curve (high inflation + high unemployment + low GDP)?", options: ["Creeping Inflation", "Disinflation", "Stagflation", "Deflation"], answer: 2, exp: "Stagflation = Stagnation + Inflation (GDP ↓, Demand ↓, Unemployment ↑, Inflation ↑)." },
+            { q: "12. Which index EXCLUDES services and is published by OEA (Min. of Commerce & Industry)?", options: ["CPI (Combined)", "WPI", "GDP Deflator", "IIP"], answer: 1, exp: "WPI sirf goods cover karta hai (Services NOT included). Base Year 2022–23; monthly 14th day." },
+            { q: "13. In WPI weights, which group has the HIGHEST share (63.13%)?", options: ["Primary Articles", "Fuel & Power", "Manufactured Goods", "Services"], answer: 2, exp: "WPI: Manufactured 63.13% | Primary Articles 22.76% | Fuel & Power 14.11%." },
+            { q: "14. Which CPI item holds the HIGHEST weight (45.8%)?", options: ["Housing", "Fuel & Power", "Food & Beverages", "Education"], answer: 2, exp: "CPI mein Food & Beverages = 45.8% (Highest), Housing = 10%, Fuel & Power = 6.8%." },
+            { q: "15. Under the Feb 2015 MPFA, RBI's inflation target is:", options: ["2 ± 1%", "4 ± 2% (2%–6%)", "6 ± 2%", "5% fixed"], answer: 1, exp: "Monetary Policy Framework Agreement (Feb 2015) mandates CPI at 4 ± 2% (2% to 6%)." },
+            { q: "16. Core Inflation excludes which two volatile categories?", options: ["Clothing & Education", "Food & Energy", "Housing & Rent", "Steel & Cement"], answer: 1, exp: "Core Inflation = Headline Inflation − Volatile inflation (food & energy)." },
+            { q: "17. Under the updated Core Industries list (Base Year 2022–23), which industry has the HIGHEST weight (30.9%)?", options: ["Refinery Products", "Steel", "Electricity", "Crude Oil"], answer: 2, exp: "Electricity = 30.9% (Highest), Refinery Products = 22.5%, Steel = 17.5%, Iron ore (added new) = 4.9%." },
+            { q: "18. In NSO's Current Weekly Status (CWS), working at least how much makes a person 'Employed'?", options: ["1 hour on any 1 day in 7 days", "4 hours every day", "30 days in a year", "183 days in a year"], answer: 0, exp: "CWS (7-day week): ≥1 hour on any 1 day = Employed. Usual Status SS = ≥30 days." },
+            { q: "19. When 5 family members work on a farm needing only 3 (Marginal Productivity = ZERO), it is:", options: ["Seasonal Unemployment", "Disguised Unemployment", "Cyclical Unemployment", "Frictional Unemployment"], answer: 1, exp: "Disguised Unemployment mein extra workers ki Marginal Productivity ZERO hoti hai." },
+            { q: "20. A 'Main Worker' is employed for:", options: ["Less than 30 days", "Less than 6 months (183 days)", "More than 6 months (183 days)", "Only 1 hour a week"], answer: 2, exp: "Main Worker = > 6 months (183 days). Marginal Worker = < 6 months (183 days)." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_inflation_unemployment_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Inflation_and_Unemployment_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

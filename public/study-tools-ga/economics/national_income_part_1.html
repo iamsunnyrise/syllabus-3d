@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Income Part-1 (Circular Flow, GVA &amp; 3 Methods) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.6rem 1rem;
+            font-weight: 800;
+            font-size: 0.86rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Illustrated Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">National Income (Part-1)</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search Naoroji, GVA, circular flow..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% PDF Coverage • 5 Interactive Vector Diagrams
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        National <span class="text-gold underline decoration-olive">Income (Part-1)</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Dadabhai Naoroji</strong>, PC Mahalanobis Committee (1949) &amp; V.K.R.V. Rao se lekar <strong class="text-gold">Circular Flow of Income</strong>, Leakages vs Injections, Real vs Money Flow, 2/3/4-Sector Models, <strong class="text-gold">Cotton-to-Shirt Value Added &amp; GVA (CSO 2015)</strong>, <strong class="text-gold">Expenditure Method (C+I+G+X−M)</strong> aur Income Method tak!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> Calculation Methods</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">GVA Adopted: <strong>2015</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-arrows-spin"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 04 • NI-1</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Circular Flow &amp; Methods</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">1st Concept</span><span class="text-sm font-extrabold">D. Naoroji</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">NI Committee</span><span class="text-sm font-extrabold">1949 (PCM)</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Scientific</span><span class="text-sm font-extrabold">V.K.R.V. Rao</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">CSO GVA</span><span class="text-sm font-extrabold">Year 2015</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">7 Modules • 5 Diagrams + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">Definition &amp; Pioneers</h3><p class="text-xs text-olive mt-1">Naoroji, Mahalanobis (1949), V.K.R.V. Rao</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">Circular Flow of Income</h3><p class="text-xs text-olive mt-1">Factors table &amp; Households↔Firms Diagram</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">Leakage, Injection &amp; Flows</h3><p class="text-xs text-olive mt-1">S/T/M vs I/G/X + Real vs Money Flow</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">2 / 3 / 4-Sector Models</h3><p class="text-xs text-olive mt-1">Closed vs Open Economy Architecture SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">1. Value Added &amp; GVA</h3><p class="text-xs text-olive mt-1">Cotton-to-Shirt chain (₹800) &amp; CSO 2015</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">2. Expenditure Method</h3><p class="text-xs text-olive mt-1">GDP = C + I + G + (X − M) breakdown</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">3. Income Method &amp; Map</h3><p class="text-xs text-olive mt-1">CoE, Operating Surplus, Mixed Income SVG</p></div></button>
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold text-xs inline-flex items-center justify-center mb-2">★</span><h3 class="font-bold text-sm">20 SSC PYQ Quiz</h3><p class="text-xs text-cream/80 mt-1">Live score &amp; Hinglish explanations</p></div></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: DEFINITION & PIONEERS -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Foundations • Historical Milestones</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">National Income Definition &amp; Key Pioneers</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-gold/20 border-l-4 border-l-dark mb-5 text-xs sm:text-sm">
+                <strong>Definition:</strong> National Income is the <strong>total value of all goods and services</strong> produced by a <strong>country's residents</strong> in a given year. It is a <strong class="quiz-item">"Macroeconomic" concept</strong>.
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-dark">
+                    <span class="px-2 py-0.5 rounded bg-dark text-gold text-[10px] font-bold uppercase">First Time</span>
+                    <h3 class="font-serif font-extrabold text-lg text-dark mt-2">Dadabhai Naoroji</h3>
+                    <p class="mt-1">Gave the <strong>concept of National Income</strong> for the <strong class="quiz-item">first time</strong> in India.</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <span class="px-2 py-0.5 rounded bg-olive text-cream text-[10px] font-bold uppercase">1949 Committee</span>
+                    <h3 class="font-serif font-extrabold text-lg text-dark mt-2">P. C. Mahalanobis</h3>
+                    <p class="mt-1">Headed the <strong class="quiz-item">National Income Committee (1949)</strong>.</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-olive">
+                    <span class="px-2 py-0.5 rounded bg-dark text-gold text-[10px] font-bold uppercase">Scientific Method</span>
+                    <h3 class="font-serif font-extrabold text-lg text-dark mt-2">V. K. R. V. Rao</h3>
+                    <p class="mt-1">Used a <strong class="quiz-item">scientific approach</strong> to calculate National Income. Gave <strong>two-sector classification</strong>:</p>
+                    <ol class="list-decimal list-inside mt-1.5 font-semibold text-olive">
+                        <li>Agricultural sector</li>
+                        <li>Corporate sector (Non-agricultural)</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: CIRCULAR FLOW OF INCOME -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Continuous Movement Model</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Circular Flow of Income &amp; Factor Payments</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start text-xs sm:text-sm">
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                        <p>Describes the <strong>continuous movement</strong> of goods, services, resources, and money in an economy:</p>
+                        <ul class="space-y-1 mt-1">
+                            <li>• <strong>Households</strong> own land, labour &amp; capital and give them to firms in return for income (wages, rent, profits).</li>
+                            <li>• <strong>Firms</strong> produce goods &amp; services and sell them to households.</li>
+                            <li>• <strong>Households spend money</strong> to buy goods/services (<strong>expenditure</strong>).</li>
+                            <li>• <strong>Firms pay money</strong> to households for resources used (<strong>income</strong>).</li>
+                        </ul>
+                    </div>
+                    <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                            <thead class="bg-dark text-gold">
+                                <tr><th class="p-3">Factors of Production</th><th class="p-3 border-l border-olive/40">Factors of Payment</th></tr>
+                            </thead>
+                            <tbody class="divide-y divide-olive/40 font-semibold">
+                                <tr class="bg-cream"><td class="p-3">• Land</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark"><span class="quiz-item">Rent</span></td></tr>
+                                <tr class="bg-gold/15"><td class="p-3">• Labour</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark"><span class="quiz-item">Wages</span></td></tr>
+                                <tr class="bg-cream"><td class="p-3">• Capital</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark"><span class="quiz-item">Interest</span></td></tr>
+                                <tr class="bg-gold/15"><td class="p-3">• Entrepreneurs</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark"><span class="quiz-item">Profit</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <!-- DIAGRAM 1: CIRCULAR FLOW OF INCOME SVG -->
+                <div class="lg:col-span-7 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-arrows-spin text-gold"></i> Diagram 01 • Circular Flow of Income (3 Methods Loop)</span>
+                    <svg viewBox="0 0 480 280" class="eco-diagram-svg" role="img" aria-label="Circular flow diagram connecting Households and Firms with Product, Expenditure and Income method loops">
+                        <rect x="0" y="0" width="480" height="280" rx="10" fill="#FFFDF8"/>
+                        <!-- Outer Product Method Arc (Top, Firms -> Households) -->
+                        <path d="M352,102 Q240,12 128,102" fill="none" stroke="#38370D" stroke-width="4"/>
+                        <polygon points="122,107 135,104 128,94" fill="#38370D"/>
+                        <rect x="172" y="20" width="136" height="24" rx="12" fill="#38370D"/>
+                        <text x="240" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">Product Method</text>
+                        <text x="240" y="64" text-anchor="middle" font-size="10.5" font-weight="700" fill="#38370D">Goods and Services</text>
+
+                        <!-- Inner Expenditure Method Arc (Households -> Firms) -->
+                        <path d="M138,118 Q240,74 342,118" fill="none" stroke="#B91C1C" stroke-width="3.2"/>
+                        <polygon points="348,121 335,121 340,111" fill="#B91C1C"/>
+                        <text x="240" y="96" text-anchor="middle" font-size="10.5" font-weight="800" fill="#B91C1C">Expenditure Method</text>
+                        <text x="240" y="112" text-anchor="middle" font-size="9.5" font-weight="700" fill="#655602">Consumer Expenditure (₹)</text>
+
+                        <!-- Inner Money Income Arc (Firms -> Households) -->
+                        <path d="M342,162 Q240,206 138,162" fill="none" stroke="#047857" stroke-width="3.2"/>
+                        <polygon points="132,159 145,159 140,169" fill="#047857"/>
+                        <text x="240" y="177" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">Wages, Rent, Interest &amp; Profit</text>
+
+                        <!-- Outer Income Method Arc (Bottom, Households -> Firms) -->
+                        <path d="M128,178 Q240,268 352,178" fill="none" stroke="#38370D" stroke-width="4"/>
+                        <polygon points="358,173 345,176 352,186" fill="#38370D"/>
+                        <text x="240" y="216" text-anchor="middle" font-size="10.5" font-weight="700" fill="#38370D">Factors of Production</text>
+                        <rect x="172" y="232" width="136" height="24" rx="12" fill="#E1A837" stroke="#38370D" stroke-width="1.5"/>
+                        <text x="240" y="248" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">Income Method</text>
+
+                        <!-- Households Box (Left) -->
+                        <g transform="translate(22,108)">
+                            <rect x="0" y="16" width="102" height="50" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="2.4"/>
+                            <polygon points="-6,18 51,-10 108,18" fill="#8D7A02" stroke="#38370D" stroke-width="2"/>
+                            <rect x="18" y="34" width="22" height="32" rx="2" fill="#38370D"/>
+                            <rect x="54" y="34" width="28" height="18" rx="2" fill="#FFFDF8" stroke="#38370D" stroke-width="1.5"/>
+                            <text x="51" y="83" text-anchor="middle" font-size="12" font-weight="800" fill="#38370D">Households</text>
+                        </g>
+
+                        <!-- Firms Box (Right) -->
+                        <g transform="translate(356,108)">
+                            <rect x="0" y="8" width="102" height="58" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="2.4"/>
+                            <rect x="14" y="20" width="16" height="12" fill="#8D7A02"/><rect x="43" y="20" width="16" height="12" fill="#8D7A02"/><rect x="72" y="20" width="16" height="12" fill="#8D7A02"/>
+                            <rect x="14" y="40" width="16" height="12" fill="#38370D"/><rect x="43" y="40" width="16" height="12" fill="#38370D"/><rect x="72" y="40" width="16" height="12" fill="#38370D"/>
+                            <rect x="12" y="-8" width="14" height="16" fill="#38370D"/><rect x="36" y="-8" width="14" height="16" fill="#38370D"/>
+                            <text x="51" y="83" text-anchor="middle" font-size="12" font-weight="800" fill="#38370D">Firms</text>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: LEAKAGES, INJECTIONS & REAL vs MONEY FLOW -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Money Leaving vs Entering</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Leakages, Injections, Real Flow &amp; Money Flow</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 2: LEAKAGES VS INJECTIONS SVG -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-scale-balanced text-gold"></i> Diagram 02 • Leakages (OUT) vs Injections (IN)</span>
+                <svg viewBox="0 0 640 165" class="eco-diagram-svg" role="img" aria-label="Balance diagram showing Leakages leaving circular flow (Savings, Taxes, Imports) vs Injections entering (Investment, Govt Spending, Exports)">
+                    <rect x="0" y="0" width="640" height="165" rx="8" fill="#FFFDF8"/>
+                    <!-- Left: Leakages -->
+                    <rect x="14" y="20" width="196" height="126" rx="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2"/>
+                    <text x="112" y="42" text-anchor="middle" font-size="11.5" font-weight="800" fill="#B91C1C">LEAKAGES (Money OUT)</text>
+                    <text x="112" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#38370D">1. Savings (S)</text>
+                    <text x="112" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#38370D">2. Taxes (T)</text>
+                    <text x="112" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="#38370D">3. Imports (M)</text>
+                    <text x="112" y="136" text-anchor="middle" font-size="9" font-weight="700" fill="#B91C1C">Slows economic growth</text>
+                    <!-- Arrows OUT/IN -->
+                    <line x1="252" y1="83" x2="216" y2="83" stroke="#B91C1C" stroke-width="3.2"/>
+                    <polygon points="212,83 222,77 222,89" fill="#B91C1C"/>
+                    <!-- Center Circular Flow Node -->
+                    <circle cx="320" cy="83" r="56" fill="#38370D" stroke="#E1A837" stroke-width="4"/>
+                    <text x="320" y="75" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FDE68A">CIRCULAR</text>
+                    <text x="320" y="91" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FDE68A">FLOW</text>
+                    <text x="320" y="108" text-anchor="middle" font-size="9" font-weight="700" fill="#FAEED9">Equilibrium: S+T+M = I+G+X</text>
+                    <!-- Arrow IN -->
+                    <line x1="428" y1="83" x2="386" y2="83" stroke="#047857" stroke-width="3.2"/>
+                    <polygon points="382,83 392,77 392,89" fill="#047857"/>
+                    <!-- Right: Injections -->
+                    <rect x="430" y="20" width="196" height="126" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="2"/>
+                    <text x="528" y="42" text-anchor="middle" font-size="11.5" font-weight="800" fill="#047857">INJECTIONS (Money IN)</text>
+                    <text x="528" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#38370D">1. Investment (I)</text>
+                    <text x="528" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#38370D">2. Govt. Spending (G)</text>
+                    <text x="528" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="#38370D">3. Exports (X)</text>
+                    <text x="528" y="136" text-anchor="middle" font-size="9" font-weight="700" fill="#047857">Expands economic activity</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <strong class="block text-dark text-sm mb-1">Leakage Details (Funds Exit Flow)</strong>
+                    <p>• <strong>Savings:</strong> Households save instead of spending income.<br>• <strong>Taxes:</strong> People pay taxes to the government.<br>• <strong>Imports:</strong> Money spent on foreign-produced goods &amp; services.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                    <strong class="block text-dark text-sm mb-1">Injection Details (Funds Enter Flow)</strong>
+                    <p>• <strong>Investment:</strong> Businesses spend on capital goods (machinery/buildings).<br>• <strong>Govt. Spending:</strong> Infrastructure, education, defense.<br>• <strong>Exports:</strong> Foreigners buy domestic goods, bringing money in.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="block text-dark text-sm mb-1">Real Flow</strong>
+                    <p>Movement of <strong>goods, services, and factors of production</strong> (land, labour, capital, entrepreneurship) between households and firms.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-gold bg-gold/15">
+                    <strong class="block text-dark text-sm mb-1">Money Flow</strong>
+                    <p>Movement of <strong>money (payments)</strong> between households and firms in exchange for goods, services, and factors of production.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: ECONOMIC MODELS (2, 3, 4 SECTOR) -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Closed vs Open Economy</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">2-Sector, 3-Sector &amp; 4-Sector Models</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-cubes text-gold"></i> Diagram 03 • Progression of Macroeconomic Sector Models</span>
+                <svg viewBox="0 0 640 140" class="eco-diagram-svg" role="img" aria-label="Three boxes comparing Two-sector, Three-sector and Four-sector open economy models">
+                    <rect x="0" y="0" width="640" height="140" rx="8" fill="#FFFDF8"/>
+                    <!-- 2-sector -->
+                    <rect x="14" y="16" width="186" height="108" rx="10" fill="#FAEED9" stroke="#8D7A02" stroke-width="2"/>
+                    <rect x="14" y="16" width="186" height="28" rx="8" fill="#38370D"/>
+                    <text x="107" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">2-SECTOR MODEL</text>
+                    <text x="107" y="64" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">Households + Firms</text>
+                    <text x="107" y="88" text-anchor="middle" font-size="9.5" font-weight="600" fill="#655602">Simplest closed model</text>
+                    <text x="107" y="106" text-anchor="middle" font-size="9" font-weight="700" fill="#8D7A02">(No govt, no foreign trade)</text>
+                    <!-- Arrow -->
+                    <text x="213" y="76" text-anchor="middle" font-size="18" font-weight="800" fill="#38370D">→</text>
+                    <!-- 3-sector -->
+                    <rect x="227" y="16" width="186" height="108" rx="10" fill="#FAEED9" stroke="#8D7A02" stroke-width="2"/>
+                    <rect x="227" y="16" width="186" height="28" rx="8" fill="#8D7A02"/>
+                    <text x="320" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFDF8">3-SECTOR MODEL</text>
+                    <text x="320" y="62" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">Households + Firms</text>
+                    <text x="320" y="80" text-anchor="middle" font-size="10.5" font-weight="800" fill="#B91C1C">+ Government Sector</text>
+                    <text x="320" y="105" text-anchor="middle" font-size="9" font-weight="700" fill="#655602">(Taxes &amp; Govt. Spending)</text>
+                    <!-- Arrow -->
+                    <text x="426" y="76" text-anchor="middle" font-size="18" font-weight="800" fill="#38370D">→</text>
+                    <!-- 4-sector -->
+                    <rect x="440" y="16" width="186" height="108" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="2"/>
+                    <rect x="440" y="16" width="186" height="28" rx="8" fill="#047857"/>
+                    <text x="533" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFDF8">4-SECTOR (OPEN)</text>
+                    <text x="533" y="60" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">Households + Firms + Govt.</text>
+                    <text x="533" y="80" text-anchor="middle" font-size="10.5" font-weight="800" fill="#047857">+ Foreign Trade (X − M)</text>
+                    <text x="533" y="105" text-anchor="middle" font-size="9" font-weight="700" fill="#047857">(Real-world Open Economy)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 05: METHOD 1 - VALUE ADDED & GVA -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Method 1 • Production / Output Method</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Value Added Method, Cotton-to-Shirt &amp; GVA</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 mb-5">
+                <div class="eco-formula">Value Added = Output − Intermediate Input</div>
+                <div class="eco-formula bg-olive border-dark">GVA = GVA<sub>1</sub> + GVA<sub>2</sub> + GVA<sub>3</sub> + … + GVA<sub>12</sub></div>
+                <span class="px-3 py-2 rounded-lg bg-gold/30 border-2 border-dark text-xs font-extrabold text-dark">Adopted by <strong class="quiz-item">CSO in 2015</strong></span>
+            </div>
+            <!-- DIAGRAM 4: COTTON TO SHIRT VALUE CHAIN -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-shirt text-gold"></i> Diagram 04 • Avoiding Double Counting (Cotton-to-Shirt Chain)</span>
+                <svg viewBox="0 0 640 128" class="eco-diagram-svg" role="img" aria-label="Value chain from Cotton 100 to Yarn 200 to Fabric 400 to Shirt 800 showing true value added sums to 800 not 1500">
+                    <rect x="0" y="0" width="640" height="128" rx="8" fill="#FFFDF8"/>
+                    <g font-weight="800" text-anchor="middle">
+                        <rect x="12" y="18" width="126" height="72" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2"/>
+                        <text x="75" y="40" font-size="12" fill="#38370D">Cotton</text>
+                        <text x="75" y="58" font-size="10" fill="#655602">Out: ₹100 | In: ₹0</text>
+                        <rect x="26" y="66" width="98" height="18" rx="9" fill="#047857"/>
+                        <text x="75" y="79" font-size="9.5" fill="#FFFDF8">VA = +₹100</text>
+
+                        <text x="152" y="58" font-size="16" fill="#8D7A02">→</text>
+
+                        <rect x="166" y="18" width="126" height="72" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2"/>
+                        <text x="229" y="40" font-size="12" fill="#38370D">Yarn</text>
+                        <text x="229" y="58" font-size="10" fill="#655602">Out: ₹200 | In: ₹100</text>
+                        <rect x="180" y="66" width="98" height="18" rx="9" fill="#047857"/>
+                        <text x="229" y="79" font-size="9.5" fill="#FFFDF8">VA = +₹100</text>
+
+                        <text x="306" y="58" font-size="16" fill="#8D7A02">→</text>
+
+                        <rect x="320" y="18" width="126" height="72" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2"/>
+                        <text x="383" y="40" font-size="12" fill="#38370D">Fabric</text>
+                        <text x="383" y="58" font-size="10" fill="#655602">Out: ₹400 | In: ₹200</text>
+                        <rect x="334" y="66" width="98" height="18" rx="9" fill="#047857"/>
+                        <text x="383" y="79" font-size="9.5" fill="#FFFDF8">VA = +₹200</text>
+
+                        <text x="460" y="58" font-size="16" fill="#8D7A02">→</text>
+
+                        <rect x="474" y="18" width="152" height="72" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2.5"/>
+                        <text x="550" y="40" font-size="12" fill="#FDE68A">Final Shirt</text>
+                        <text x="550" y="58" font-size="10" fill="#FAEED9">Out: ₹800 | In: ₹400</text>
+                        <rect x="498" y="66" width="104" height="18" rx="9" fill="#E1A837"/>
+                        <text x="550" y="79" font-size="9.5" fill="#38370D">VA = +₹400</text>
+                    </g>
+                    <rect x="12" y="98" width="302" height="22" rx="6" fill="#FEE2E2" stroke="#B91C1C"/>
+                    <text x="163" y="113" text-anchor="middle" font-size="10" font-weight="800" fill="#B91C1C">❌ Wrong Output Sum: 100+200+400+800 = ₹1,500</text>
+                    <rect x="326" y="98" width="300" height="22" rx="6" fill="#DCFCE7" stroke="#047857"/>
+                    <text x="476" y="113" text-anchor="middle" font-size="10" font-weight="800" fill="#047857">✅ Correct Value Added: 100+100+200+400 = ₹800</text>
+                </svg>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark text-xs sm:text-sm">
+                <table class="w-full text-left border-collapse">
+                    <thead class="bg-dark text-gold"><tr><th class="p-3">Stage</th><th class="p-3 border-l border-olive/40">Output (₹)</th><th class="p-3 border-l border-olive/40">Intermediate Input (₹)</th><th class="p-3 border-l border-olive/40">Value Added (₹)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-semibold">
+                        <tr class="bg-cream"><td class="p-3 font-extrabold">Cotton</td><td class="p-3 border-l border-olive/30">100</td><td class="p-3 border-l border-olive/30">0</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark">100</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-extrabold">Yarn</td><td class="p-3 border-l border-olive/30">200</td><td class="p-3 border-l border-olive/30">100</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark">100</td></tr>
+                        <tr class="bg-cream"><td class="p-3 font-extrabold">Fabric</td><td class="p-3 border-l border-olive/30">400</td><td class="p-3 border-l border-olive/30">200</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark">200</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-extrabold">Shirt</td><td class="p-3 border-l border-olive/30">800</td><td class="p-3 border-l border-olive/30">400</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark">400</td></tr>
+                        <tr class="bg-dark text-gold font-extrabold"><td class="p-3" colspan="3">Total Value Added (= Final Shirt Value)</td><td class="p-3 border-l border-olive/40">₹800</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 06: METHOD 2 - EXPENDITURE METHOD -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Method 2 • Most Common Method</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Expenditure Method (GDP Formula)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="eco-formula mb-5 text-sm sm:text-base">
+                GDP = Consumption (<span class="text-gold">C</span>) + Investment (<span class="text-gold">I</span>) + Govt. Spending (<span class="text-gold">G</span>) + Net Exports (<span class="text-gold">X − M</span>)
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark"><h3 class="font-extrabold text-dark text-sm mb-1">C — Consumption</h3><p>Spending done by <strong>households</strong> on goods and services.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive"><h3 class="font-extrabold text-dark text-sm mb-1">I — Investment</h3><p>Spending by <strong>businesses on capital goods</strong> (machinery, infrastructure).</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold"><h3 class="font-extrabold text-dark text-sm mb-1">G — Govt. Spending</h3><p>Public expenditure on goods &amp; services (<strong>defense, roads, salaries</strong>).</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark bg-gold/15"><h3 class="font-extrabold text-dark text-sm mb-1">X − M — Net Exports</h3><p><strong>X (Exports):</strong> Foreigners buying domestic goods.<br><strong>M (Imports):</strong> Residents buying foreign goods (<strong>subtracted</strong> — money leaves economy).</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: METHOD 3 - INCOME METHOD + CONVERGENCE DIAGRAM -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Method 3 • Factor Incomes</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Income Method &amp; 3-Methods Overview Map</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="eco-formula mb-5 text-sm sm:text-base">
+                National Income = <span class="text-gold">Compensation of Employees</span> + <span class="text-gold">Operating Surplus</span> + <span class="text-gold">Mixed Income</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm mb-6">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">a. Compensation of Employees</h3>
+                    <p>Total <strong>wages or allowances</strong> paid to workers for their productive services.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">b. Operating Surplus</h3>
+                    <p>Returns (<strong class="quiz-item">profit, rent, and interest</strong>) earned by businesses after deducting wages (compensation of employees).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">c. Mixed Income</h3>
+                    <p>Income earned by <strong>self-employed &amp; unincorporated businesses</strong> where labor &amp; capital can't be separated. <strong>E.g.</strong> <strong class="quiz-item">A doctor running their own clinic</strong>.</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 5: 3 METHODS CONVERGENCE MAP -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-code-merge text-gold"></i> Diagram 05 • All 3 Methods Converge to National Income</span>
+                <svg viewBox="0 0 640 132" class="eco-diagram-svg" role="img" aria-label="Three methods Value Added, Expenditure, and Income converging to National Income">
+                    <rect x="0" y="0" width="640" height="132" rx="8" fill="#FFFDF8"/>
+                    <rect x="14" y="12" width="194" height="32" rx="7" fill="#FAEED9" stroke="#38370D" stroke-width="1.8"/>
+                    <text x="111" y="32" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">1. Value Added (Out − In)</text>
+                    <rect x="14" y="50" width="194" height="32" rx="7" fill="#FAEED9" stroke="#38370D" stroke-width="1.8"/>
+                    <text x="111" y="70" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">2. Expenditure (C+I+G+X−M)</text>
+                    <rect x="14" y="88" width="194" height="32" rx="7" fill="#FAEED9" stroke="#38370D" stroke-width="1.8"/>
+                    <text x="111" y="108" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">3. Income (CoE + OS + MI)</text>
+                    <path d="M208,28 H258 V66 H300 M208,66 H300 M208,104 H258 V66" stroke="#8D7A02" stroke-width="2.6" fill="none"/>
+                    <polygon points="306,66 296,60 296,72" fill="#8D7A02"/>
+                    <rect x="308" y="34" width="318" height="64" rx="12" fill="#38370D" stroke="#E1A837" stroke-width="3"/>
+                    <text x="467" y="61" text-anchor="middle" font-size="14" font-weight="800" fill="#FDE68A">SAME NATIONAL INCOME / GDP</text>
+                    <text x="467" y="81" text-anchor="middle" font-size="10" font-weight="700" fill="#FAEED9">Product = Expenditure = Income (Circular Identity)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • National Income Part-1 Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">5 Vector Diagrams • Zero-Omission Study Guide</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. Who gave the concept of National Income in India for the FIRST time?", options: ["V.K.R.V. Rao", "Dadabhai Naoroji", "P.C. Mahalanobis", "R.C. Dutt"], answer: 1, exp: "Dadabhai Naoroji ne pehli baar National Income ka concept diya." },
+            { q: "2. Who headed the National Income Committee established in 1949?", options: ["Dadabhai Naoroji", "P.C. Mahalanobis", "V.K.R.V. Rao", "Manmohan Singh"], answer: 1, exp: "1949 ki National Income Committee ke head P.C. Mahalanobis the." },
+            { q: "3. Who used a scientific approach to calculate National Income & gave 2-sector classification?", options: ["P.C. Mahalanobis", "Adam Smith", "V.K.R.V. Rao", "J.M. Keynes"], answer: 2, exp: "V.K.R.V. Rao ne scientific method use kiya aur Agricultural vs Corporate (Non-agricultural) sector bataya." },
+            { q: "4. National Income is a:", options: ["Microeconomic concept", "Macroeconomic concept", "Firm-only concept", "Stock concept only"], answer: 1, exp: "National Income poore desh ke residents ka total production hai → Macroeconomic concept." },
+            { q: "5. What is the factor payment received for 'Capital'?", options: ["Rent", "Wages", "Interest", "Profit"], answer: 2, exp: "Land→Rent, Labour→Wages, Capital→Interest, Entrepreneurs→Profit." },
+            { q: "6. Which of the following is NOT a Leakage from the circular flow?", options: ["Savings", "Taxes", "Imports", "Exports"], answer: 3, exp: "Leakages (OUT) = Savings, Taxes, Imports. Exports Injection (IN) hai!" },
+            { q: "7. Which of the following IS an Injection into the economy?", options: ["Taxes", "Savings", "Government Spending", "Imports"], answer: 2, exp: "Injections (IN) = Investment, Government Spending, Exports." },
+            { q: "8. Movement of goods, services & factors of production (without money) is called:", options: ["Money Flow", "Real Flow", "Fiscal Flow", "Leakage"], answer: 1, exp: "Real Flow = goods, services & factors. Money Flow = payments between households & firms." },
+            { q: "9. Which economic model is known as an 'Open Economy'?", options: ["Two-sector model", "Three-sector model", "Four-sector model", "One-sector model"], answer: 2, exp: "Four-sector model mein Households, Firms, Government + Foreign Trade (open economy) shamil hai." },
+            { q: "10. Value Added Method formula is:", options: ["Output + Input", "Output − Intermediate Input", "Wages + Profit", "C + I + G"], answer: 1, exp: "Value Added = Output − Intermediate Input (double counting se bachne ke liye)." },
+            { q: "11. In the cotton-to-shirt chain (100→200→400→800), the TRUE total Value Added is:", options: ["₹1,500", "₹800", "₹700", "₹400"], answer: 1, exp: "100 + 100 + 200 + 400 = ₹800 (= final shirt value). ₹1,500 double counting ki galti hai." },
+            { q: "12. In which year did CSO (Central Statistics Office) adopt GVA?", options: ["2011", "2014", "2015", "2019"], answer: 2, exp: "Central Statistics Office (CSO) ne 2015 mein Gross Value Added (GVA) adopt kiya." },
+            { q: "13. Which is the MOST common method of measuring GDP?", options: ["Income Method", "Expenditure Method", "Lottery Method", "Tax Method"], answer: 1, exp: "Expenditure Method: GDP = C + I + G + (X − M)." },
+            { q: "14. In GDP = C + I + G + (X − M), why are Imports (M) subtracted?", options: ["Imports are free", "Money goes out of the economy", "Imports equal wages", "Govt collects no tax"], answer: 1, exp: "Residents foreign goods par kharch karte hain to paisa economy se bahar jata hai." },
+            { q: "15. Which component of Expenditure Method includes spending on machinery & infrastructure by businesses?", options: ["C (Consumption)", "I (Investment)", "G (Govt. Spending)", "X (Exports)"], answer: 1, exp: "Businesses ka capital goods (machinery, infrastructure) par kharcha Investment (I) hai." },
+            { q: "16. Operating Surplus in Income Method equals:", options: ["Wages + Allowances", "Profit + Rent + Interest", "Exports − Imports", "Output − Input"], answer: 1, exp: "Operating Surplus = Profit, Rent aur Interest (wages/CoE nikalne ke baad)." },
+            { q: "17. A doctor running their own private clinic earns which type of income?", options: ["Operating Surplus", "Compensation of Employees", "Mixed Income", "Transfer Income"], answer: 2, exp: "Self-employed logo (labour + capital alag nahi) ki income = Mixed Income." },
+            { q: "18. Total wages & allowances paid to workers are termed:", options: ["Operating Surplus", "Mixed Income", "Compensation of Employees", "Net Exports"], answer: 2, exp: "Workers ko diye jaane wale total wages/allowances = Compensation of Employees." },
+            { q: "19. Public spending on defense, roads, and salaries falls under:", options: ["C", "I", "G", "M"], answer: 2, exp: "Government Spending (G) mein defense, roads, salaries etc. shamil hain." },
+            { q: "20. Which factor of production receives 'Profit'?", options: ["Land", "Labour", "Capital", "Entrepreneurs"], answer: 3, exp: "Entrepreneurs risk lete hain aur unhe return mein Profit milta hai." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_national_income_p1_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'National_Income_Part1_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

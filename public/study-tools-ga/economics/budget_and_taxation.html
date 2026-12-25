@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget and Taxation (Art 112, GST, 16th FC, Deficits &amp; FRBM) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.84rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.25;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.4rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.4rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Illustrated Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Budget &amp; Taxation</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search Art 112, GST, Laffer, FRBM..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% PDF Coverage • Fiscal Policy, GST &amp; 16th Finance Commission
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Budget &amp; <span class="text-gold underline decoration-olive">Taxation</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Article 112</strong> Annual Financial Statement, CFI Charged vs Votable, Revenue vs Capital Tree, <strong class="text-gold">New Tax Regime Slabs (₹12.75L tax-free)</strong>, Laffer Curve, <strong class="text-gold">GST (101st CAA, 4 slabs)</strong>, Rupee Comes From / Goes To Donut Charts, <strong class="text-gold">16th Finance Commission (41% vertical)</strong>, 5 Deficit Formulas, FRBM (N.K. Singh), WMA, Crowding In/Out aur Operation Twist tak!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">GST: <strong>101st CAA</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">16th FC: <strong>41%</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 06 • FISCAL</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Union Budget &amp; Tax System</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">AFS Article</span><span class="text-sm font-extrabold">Art. 112</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">GST Council</span><span class="text-sm font-extrabold">Art. 279A</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">16th FC Head</span><span class="text-sm font-extrabold">Panagariya</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">FD BE 26–27</span><span class="text-sm font-extrabold">4.3% GDP</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 Modules • 4 Diagrams + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">Budget Basics &amp; Articles</h3><p class="text-xs text-olive mt-1">Art 112/114/117, Records, Railway merger</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">Revenue &amp; Capital Tree</h3><p class="text-xs text-olive mt-1">Personal analogy + Govt Budget SVG Tree</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">Tax System &amp; Laffer Curve</h3><p class="text-xs text-olive mt-1">Direct/Indirect, New Regime slabs &amp; SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">GST, Slabs &amp; Other Taxes</h3><p class="text-xs text-olive mt-1">101st CAA, 0/5/18/40%, Cess &amp; Pigouvian</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">Rupee Comes From &amp; Goes To</h3><p class="text-xs text-olive mt-1">2 exact 100% vector Donut Charts</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">16th Finance Commission</h3><p class="text-xs text-olive mt-1">15th vs 16th FC table, Consolidation &amp; Comms</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">Deficit Financing &amp; Formulas</h3><p class="text-xs text-olive mt-1">Budgetary, Revenue, Effective, Fiscal, Primary</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">FRBM, WMA &amp; Operation Twist</h3><p class="text-xs text-olive mt-1">N.K. Singh table, Crowding In/Out, Types</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Interactive SSC PYQ Practice Quiz (20 MCQs)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">Live score counter, articles, GST, 16th FC &amp; deficit formula traps</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: BUDGET BASICS & CONSTITUTIONAL ARTICLES -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Constitutional Framework &amp; Records</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Budget Basics, Articles &amp; Milestones</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">Constitutional Articles</strong>
+                    <p>• Budget = Approximation of <strong>revenue &amp; expenses</strong> over a specified period.</p>
+                    <p>• <strong class="quiz-item">Article 112:</strong> Annual Financial Statement (estimated Receipt &amp; Expenditure) laid before Parliament.</p>
+                    <p>• <strong class="quiz-item">Article 114:</strong> Appropriation Bill.</p>
+                    <p>• <strong class="quiz-item">Article 117:</strong> Finance Bill.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">Who Prepares &amp; Presents?</strong>
+                    <p>• <strong>President of India:</strong> Responsible for presenting AFS to both Houses.</p>
+                    <p>• <strong>Prepared by:</strong> Dept. of Economic Affairs (Min. of Finance).</p>
+                    <p>• <strong>Presented by:</strong> Finance Minister.</p>
+                    <p>• <strong>1st Budget:</strong> <span class="quiz-item">R. K. Shanmukham Chetty</span> | <strong>2nd:</strong> John Mathai.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">Ceremony &amp; Economic Survey</strong>
+                    <p>• <strong>Halwa Ceremony:</strong> Symbolic start of budget printing; officials are <strong>"quarantined"</strong> (isolated) for secrecy.</p>
+                    <p>• <strong>Economic Survey:</strong> Prepared by Economic Division (MoF) under <strong>CEA</strong>; presented ~1 day before Budget.</p>
+                    <p>• <strong>Current CEA:</strong> <span class="quiz-item">Dr. V. Anantha Nageswaran</span>.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">Consolidated Fund of India (CFI) Expenditure — 2 Parts</strong>
+                    <p>• <strong>Expenditure Charged on CFI:</strong> Salaries/allowances of President, Judges, etc. → <strong class="quiz-item">Non-votable</strong> (discussion only).</p>
+                    <p>• <strong>Expenditure Made from CFI:</strong> <strong class="quiz-item">Votable</strong>; presented in Lok Sabha as <strong>Demands for Grants</strong>.</p>
+                    <hr class="border-olive/30 my-2">
+                    <p>• <strong>Gender Sensitive Budget:</strong> introduced <span class="quiz-item">2005–06</span>.</p>
+                    <p>• <strong>Child Budgeting:</strong> introduced <span class="quiz-item">2008–09</span>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">Most Union Budgets Presented (Top 5)</strong>
+                    <p>1. <strong>Morarji Desai:</strong> <span class="quiz-item">10</span> (Record holder; <strong>6 times in a row</strong>)<br>
+                    2. <strong>P. Chidambaram:</strong> <strong>9</strong><br>
+                    3. <strong>Nirmala Sitharaman:</strong> <strong>9</strong> (1st woman <em>full-time</em> FM; record for <strong>highest consecutive budgets</strong>)<br>
+                    4. <strong>Pranab Mukherjee:</strong> 8 &nbsp;|&nbsp; 5. <strong>Yashwant Sinha:</strong> 8</p>
+                    <p class="p-2 rounded bg-gold/25 border border-olive/50 text-xs font-semibold"><strong>Indira Gandhi:</strong> 1st female Finance Minister of India (temporary charge).</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive">
+                    <strong class="text-dark block mb-1">Railway &amp; General Budget</strong>
+                    <p>• <strong>1921:</strong> <span class="quiz-item">Acworth Committee</span> recommended separation.<br>• <strong>2016:</strong> <span class="quiz-item">Bibek Debroy Committee</span> recommended merger.<br>• Implemented from <strong>2017–18 FY</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15">
+                    <strong class="text-dark block mb-1">3 Functions of Budget</strong>
+                    <p><strong>1. Allocation:</strong> Public vs private goods, social services, infra.<br><strong>2. Redistribution:</strong> Reduce inequality (progressive tax + welfare).<br><strong>3. Stabilisation:</strong> Recession → ↑spending; Inflation → ↓spending.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive">
+                    <strong class="text-dark block mb-1">Assets vs Liabilities (Quick Check)</strong>
+                    <p>• <strong>Assets:</strong> Economic value owned for future benefit (e.g., Gold, Property).<br>• <strong>Liabilities:</strong> Debt / obligation to another party (e.g., Payment of loan).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: REVENUE & CAPITAL TREE -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Receipts &amp; Expenditure Structure</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Revenue vs Capital Budget Tree</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 01: GOVT BUDGET HIERARCHY TREE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> Diagram 01 • Government Budget Structure &amp; Asset/Liability Impact</span>
+                <svg viewBox="0 0 680 232" class="eco-diagram-svg" role="img" aria-label="Government Budget hierarchy splitting into Revenue Budget (Revenue Receipts Tax and Non-Tax, Revenue Expenditure) and Capital Budget (Capital Receipts, Capital Expenditure) with asset and liability effects">
+                    <rect x="0" y="0" width="680" height="232" rx="8" fill="#FFFDF8"/>
+                    <rect x="240" y="10" width="200" height="30" rx="8" fill="#38370D"/>
+                    <text x="340" y="29" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FDE68A">GOVERNMENT BUDGET</text>
+                    <path d="M340,40 V54 H172 V68 M340,54 H508 V68" stroke="#8D7A02" stroke-width="2.2" fill="none"/>
+
+                    <!-- Revenue Head -->
+                    <rect x="52" y="68" width="240" height="32" rx="6" fill="#E1A837" stroke="#38370D" stroke-width="1.6"/>
+                    <text x="172" y="83" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">1. REVENUE (Recurring Nature)</text>
+                    <text x="172" y="95" text-anchor="middle" font-size="8.2" font-weight="700" fill="#655602">Assets: No Change | Liabilities: No Change</text>
+
+                    <!-- Capital Head -->
+                    <rect x="388" y="68" width="240" height="32" rx="6" fill="#0F766E" stroke="#38370D" stroke-width="1.6"/>
+                    <text x="508" y="83" text-anchor="middle" font-size="10.2" font-weight="800" fill="#FFFFFF">2. CAPITAL (Rare / Occasional)</text>
+                    <text x="508" y="95" text-anchor="middle" font-size="8.2" font-weight="700" fill="#CCFBF1">Changes Physical / Financial Assets &amp; Debt</text>
+
+                    <!-- Connectors -->
+                    <path d="M172,100 V114 H88 V126 M172,114 H256 V126" stroke="#8D7A02" stroke-width="1.8" fill="none"/>
+                    <path d="M508,100 V114 H424 V126 M508,114 H592 V126" stroke="#0F766E" stroke-width="1.8" fill="none"/>
+
+                    <!-- Revenue Receipts -->
+                    <rect x="12" y="126" width="152" height="94" rx="7" fill="#FAEED9" stroke="#38370D" stroke-width="1.5"/>
+                    <text x="88" y="142" text-anchor="middle" font-size="9.2" font-weight="800" fill="#38370D">A. Revenue Receipts</text>
+                    <text x="88" y="154" text-anchor="middle" font-size="7.6" font-weight="700" fill="#047857">Non-redeemable; No debt</text>
+                    <line x1="24" y1="160" x2="152" y2="160" stroke="#8D7A02" stroke-width="1"/>
+                    <text x="20" y="174" font-size="7.8" font-weight="800" fill="#38370D">• Tax:</text>
+                    <text x="48" y="174" font-size="7.6" font-weight="600" fill="#655602">Direct &amp; Indirect</text>
+                    <text x="20" y="187" font-size="7.8" font-weight="800" fill="#38370D">• Non-Tax:</text>
+                    <text x="64" y="187" font-size="7.5" font-weight="600" fill="#655602">Interest, PSU profit,</text>
+                    <text x="20" y="199" font-size="7.5" font-weight="600" fill="#655602">dividends, fees, fines,</text>
+                    <text x="20" y="211" font-size="7.5" font-weight="600" fill="#655602">railway tickets</text>
+
+                    <!-- Revenue Expenditure -->
+                    <rect x="176" y="126" width="160" height="94" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                    <text x="256" y="142" text-anchor="middle" font-size="9.2" font-weight="800" fill="#92400E">B. Revenue Expenditure</text>
+                    <text x="256" y="154" text-anchor="middle" font-size="7.6" font-weight="700" fill="#B45309">No asset ↑ | No liability ↓</text>
+                    <line x1="188" y1="160" x2="324" y2="160" stroke="#B45309" stroke-width="1"/>
+                    <text x="184" y="174" font-size="7.6" font-weight="600" fill="#38370D">• Salary, Wages, Pension</text>
+                    <text x="184" y="186" font-size="7.6" font-weight="600" fill="#38370D">• Subsidies, Grants</text>
+                    <text x="184" y="198" font-size="7.6" font-weight="700" fill="#B91C1C">• Interest Payment (largest</text>
+                    <text x="190" y="210" font-size="7.4" font-weight="600" fill="#655602">non-plan exp.), maintenance</text>
+
+                    <!-- Capital Receipts -->
+                    <rect x="348" y="126" width="152" height="94" rx="7" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                    <text x="424" y="142" text-anchor="middle" font-size="9.2" font-weight="800" fill="#B91C1C">A. Capital Receipts</text>
+                    <text x="424" y="154" text-anchor="middle" font-size="7.8" font-weight="800" fill="#B91C1C">Assets ↓  OR  Liabilities ↑</text>
+                    <line x1="360" y1="160" x2="488" y2="160" stroke="#B91C1C" stroke-width="1"/>
+                    <text x="356" y="176" font-size="7.7" font-weight="700" fill="#38370D">• Sale of Assets</text>
+                    <text x="364" y="188" font-size="7.5" font-weight="600" fill="#655602">(Disinvestment) → Assets ↓</text>
+                    <text x="356" y="202" font-size="7.7" font-weight="700" fill="#38370D">• Loans / Borrowings</text>
+                    <text x="364" y="213" font-size="7.5" font-weight="600" fill="#655602">(Debt) → Liabilities ↑</text>
+
+                    <!-- Capital Expenditure -->
+                    <rect x="512" y="126" width="156" height="94" rx="7" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <text x="590" y="142" text-anchor="middle" font-size="9.2" font-weight="800" fill="#047857">B. Capital Expenditure</text>
+                    <text x="590" y="154" text-anchor="middle" font-size="7.8" font-weight="800" fill="#047857">Assets ↑  OR  Liabilities ↓</text>
+                    <line x1="524" y1="160" x2="656" y2="160" stroke="#047857" stroke-width="1"/>
+                    <text x="520" y="175" font-size="7.6" font-weight="600" fill="#38370D">• Roads, Colleges, Hospitals</text>
+                    <text x="520" y="187" font-size="7.6" font-weight="600" fill="#38370D">• PSUs, Development work</text>
+                    <text x="520" y="199" font-size="7.6" font-weight="600" fill="#38370D">• Giving Loans (Assets ↑)</text>
+                    <text x="520" y="211" font-size="7.6" font-weight="600" fill="#38370D">• Loan Repayment (Liab. ↓)</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="text-dark block mb-2">Personal Budget Analogy (Easy Memory!)</strong>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs border-collapse">
+                            <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">Type</th><th class="p-2 text-left">Revenue (Recurring)</th><th class="p-2 text-left">Capital (Rare)</th></tr></thead>
+                            <tbody class="divide-y divide-olive/30">
+                                <tr><td class="p-2 font-bold">Receipts</td><td class="p-2">Salary, rent, interest, bonus</td><td class="p-2">Sale of property/vehicle, taking loan</td></tr>
+                                <tr><td class="p-2 font-bold">Expenditure</td><td class="p-2">Ration, EMI interest, electricity bill</td><td class="p-2">Loan repaying/giving, buying car/gold</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15">
+                    <strong class="text-dark block mb-1">Removed Sub-Classification (Revenue Exp.)</strong>
+                    <p>Govt ne pehle kiye jaane wale 2 sub-types hata diye hain:</p>
+                    <p class="mt-1">• <strong>Plan Revenue Exp.:</strong> Grants &amp; financial assistance.<br>• <strong>Non-Plan Revenue Exp.:</strong> Day-to-day operations, salary/pension, <strong>interest payment (largest component)</strong>, maintenance.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: TAXATION SYSTEM, NEW REGIME & LAFFER CURVE -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Direct, Indirect &amp; Optimal Rate</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Taxation System, New Tax Regime &amp; Laffer Curve</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">Direct Tax (Progressive)</strong>
+                    <p>• Directly payable to govt; <strong class="quiz-item">cannot be passed on</strong>.</p>
+                    <p>• <strong>Progressive:</strong> Marginal tax rate &gt; Average tax rate (higher income = higher rate).</p>
+                    <p>• Only <strong>2–3%</strong> of India's population pays direct tax (mainly Income Tax).</p>
+                    <p>• <strong>Examples:</strong> Income tax, wealth tax, gift tax, capital gain tax, corporate tax.</p>
+                    <p class="p-2 rounded bg-gold/25 border border-olive/50 text-xs"><strong>Paper Tax:</strong> Significance only on paper, negligible revenue — e.g., Wealth tax, Gift tax, Estate duty (not levied now).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">Indirect Tax (Regressive / Proportional)</strong>
+                    <p>• Indirectly payable; <strong class="quiz-item">can be passed on</strong> to end consumer.</p>
+                    <p>• <strong>Nature:</strong> Regressive / Proportional (same rate irrespective of income).</p>
+                    <p>• <strong>Examples:</strong> GST, Excise Duty (petrol, diesel, aviation turbine fuel), Custom Duty.</p>
+                    <p class="p-2.5 rounded bg-dark text-gold font-bold text-xs">⚠ GST NOT applicable on: Petrol &amp; Alcohol (State VAT / Excise applies).</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="text-dark block text-sm mb-2">New Tax Regime Slabs (Union Budget)</strong>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs border-collapse">
+                            <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">Annual Income Slab</th><th class="p-2 text-center">Tax Rate</th></tr></thead>
+                            <tbody class="divide-y divide-olive/30 font-semibold">
+                                <tr><td class="p-2">Up to ₹4 Lakh</td><td class="p-2 text-center font-extrabold text-emerald-700">Nil (0%)</td></tr>
+                                <tr><td class="p-2">₹4 Lakh – ₹8 Lakh</td><td class="p-2 text-center">5%</td></tr>
+                                <tr><td class="p-2">₹8 Lakh – ₹12 Lakh</td><td class="p-2 text-center">10%</td></tr>
+                                <tr><td class="p-2">₹12 Lakh – ₹16 Lakh</td><td class="p-2 text-center">15%</td></tr>
+                                <tr><td class="p-2">₹16 Lakh – ₹20 Lakh</td><td class="p-2 text-center">20%</td></tr>
+                                <tr><td class="p-2">₹20 Lakh – ₹24 Lakh</td><td class="p-2 text-center">25%</td></tr>
+                                <tr><td class="p-2">Above ₹24 Lakh</td><td class="p-2 text-center font-extrabold">30%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="mt-3 p-2.5 rounded-lg bg-gold/25 border border-olive text-xs font-bold space-y-1">
+                        <p>• <strong>Rebate (Sec 87A):</strong> Income up to <span class="quiz-item">₹12 lakh</span> = Zero tax!</p>
+                        <p>• <strong>Standard Deduction:</strong> <span class="quiz-item">₹75,000</span> for salaried → up to <strong>₹12.75 lakh</strong> tax-free!</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 02: LAFFER CURVE -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-chart-line text-gold"></i> Diagram 02 • Bell-Shaped Laffer Curve</span>
+                    <svg viewBox="0 0 380 230" class="eco-diagram-svg" role="img" aria-label="Bell-shaped Laffer Curve showing Tax Revenue on Y axis versus Tax Rate percentage on X axis peaking at Optimal Tax Rate T star">
+                        <rect x="0" y="0" width="380" height="230" rx="8" fill="#FFFDF8"/>
+                        <!-- Axes -->
+                        <line x1="56" y1="190" x2="345" y2="190" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="56" y1="190" x2="56" y2="26" stroke="#38370D" stroke-width="2.2"/>
+                        <!-- Bell Curve -->
+                        <path d="M56,190 C92,190 128,42 198,42 C268,42 304,190 338,190" fill="none" stroke="#1D4ED8" stroke-width="3.2"/>
+                        <path d="M56,190 C92,190 128,42 198,42 L198,190 Z" fill="#DCFCE7" fill-opacity="0.55"/>
+                        <path d="M198,42 C268,42 304,190 338,190 L198,190 Z" fill="#FEE2E2" fill-opacity="0.55"/>
+                        <!-- Optimal Peak Line -->
+                        <line x1="198" y1="42" x2="198" y2="190" stroke="#B91C1C" stroke-width="1.8" stroke-dasharray="5 4"/>
+                        <circle cx="198" cy="42" r="5" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/>
+                        <text x="198" y="32" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B91C1C">Max Tax Revenue</text>
+                        <text x="198" y="206" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D">T* (Optimal Rate)</text>
+                        <text x="56" y="206" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">0%</text>
+                        <text x="338" y="206" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">100%</text>
+                        <text x="130" y="156" text-anchor="middle" font-size="8.2" font-weight="800" fill="#047857">Normal Zone</text>
+                        <text x="130" y="168" text-anchor="middle" font-size="7.4" font-weight="600" fill="#047857">Rate ↑ ⇒ Rev ↑</text>
+                        <text x="266" y="156" text-anchor="middle" font-size="8.2" font-weight="800" fill="#B91C1C">Prohibitive Zone</text>
+                        <text x="266" y="168" text-anchor="middle" font-size="7.4" font-weight="600" fill="#B91C1C">Rate ↑ ⇒ Rev ↓</text>
+                        <text x="200" y="222" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Tax Rate (%)</text>
+                        <text x="18" y="110" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D" transform="rotate(-90 18 110)">Tax Revenue</text>
+                    </svg>
+                    <p class="text-[11px] font-semibold text-olive mt-2"><strong>Key Idea:</strong> Optimal rate (T*) ke baad tax badhane se work, investment aur consumption discourage hote hain — jisase total <strong>tax revenue gir jaata hai</strong>!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: GST, 4 SLABS & OTHER TAXES -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">One Nation, One Tax</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">GST Framework, 4 Main Slabs &amp; Special Taxes</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">GST Basics &amp; Launch</strong>
+                    <p>• <strong class="quiz-item">101st Constitutional Amendment Act</strong>.<br>• Effective from: <strong class="quiz-item">1st July 2017</strong>.<br>• <strong>Art. 246A:</strong> Both Parliament &amp; State Legislatures can legislate on GST.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block mb-1">GST Council (Art. 279A)</strong>
+                    <p>• Constitutional body under <strong class="quiz-item">Article 279A</strong>.<br>• Total <strong>33 members</strong>: <strong>2 Centre + 31 States/UTs</strong>.<br>• Chairman: <strong>Union Finance Minister</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block mb-1">Tax Split Rules</strong>
+                    <p>• <strong>Intra-state:</strong> <strong>CGST + SGST</strong> equal split (e.g., 18% = 9% + 9%).<br>• <strong>Inter-state:</strong> <strong>IGST</strong> (Integrated GST).</p>
+                </div>
+            </div>
+            <div class="overflow-x-auto mb-5">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">GST Slab</th><th class="p-2.5 text-left">Category</th><th class="p-2.5 text-left">Key Goods &amp; Services</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-extrabold text-emerald-700">0% (Nil)</td><td class="p-2.5">Essential</td><td class="p-2.5">Fresh fruits/vegetables, unbranded milk, bread, life-saving medicines, printed books, individual health &amp; life insurance.</td></tr>
+                        <tr><td class="p-2.5 font-extrabold text-blue-700">5% (Merit)</td><td class="p-2.5">Mass Consumption</td><td class="p-2.5">Packaged dairy (butter, ghee, cheese), daily toiletries (soap, toothpaste, shampoo), general medicines, tractors, apparel/footwear up to <strong>₹2,500</strong>.</td></tr>
+                        <tr><td class="p-2.5 font-extrabold text-amber-700">18% (Standard)</td><td class="p-2.5">Standard Goods/Services</td><td class="p-2.5">Consumer durables (ACs, TVs, fridges), small cars, two-wheelers, cement, mobile phones, most IT/financial/professional services.</td></tr>
+                        <tr><td class="p-2.5 font-extrabold text-red-700">40% (De-merit)</td><td class="p-2.5">Luxury &amp; "Sin" Goods</td><td class="p-2.5">Luxury automobiles, motorcycles above <strong>350cc</strong>, tobacco, pan masala, aerated/sugary drinks, online money gaming/gambling.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="text-dark block mb-1">Cascading Tax (Tax on Tax)</strong>
+                    <p>Tax levied at every production stage <strong>without credit</strong> for tax already paid at earlier stages (GST eliminates this via Input Tax Credit).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15">
+                    <strong class="text-dark block mb-1">Surcharge vs Cess</strong>
+                    <p>• <strong>Surcharge:</strong> Extra tax on income tax above a threshold.<br>• <strong>Cess:</strong> Tax on tax earmarked for a <em>specific purpose</em>.<br>• <strong class="quiz-item">BOTH levied by Centre &amp; NOT shared with States!</strong></p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="text-dark block mb-1">Pigouvian Tax</strong>
+                    <p>Tax levied on activities causing <strong>negative externalities</strong> (pollution/carbon/tobacco) to lower external social costs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: RUPEE COMES FROM & RUPEE GOES TO DONUT CHARTS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Union Budget Visual Breakdown</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Rupee Comes From &amp; Rupee Goes To</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                <!-- DIAGRAM 03: RUPEE COMES FROM -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-chart-pie text-gold"></i> Diagram 03 • Rupee Comes From (100%)</span>
+                    <svg viewBox="0 0 470 230" class="eco-diagram-svg" role="img" aria-label="Donut chart showing Rupee Comes From totaling 100 percent: Borrowings 24%, Income Tax 21%, Corporation Tax 18%, GST 15%, Non-Tax 10%, Excise 6%, Customs 4%, Non-Debt Capital 2%">
+                        <rect x="0" y="0" width="470" height="230" rx="8" fill="#FFFDF8"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#1D4ED8" stroke-width="40" stroke-dasharray="111.59 353.37" stroke-dashoffset="0.00" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#047857" stroke-width="40" stroke-dasharray="97.64 367.32" stroke-dashoffset="-111.59" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#B45309" stroke-width="40" stroke-dasharray="83.69 381.26" stroke-dashoffset="-209.23" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#0F766E" stroke-width="40" stroke-dasharray="69.74 395.21" stroke-dashoffset="-292.92" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#7C3AED" stroke-width="40" stroke-dasharray="46.50 418.46" stroke-dashoffset="-362.67" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#B91C1C" stroke-width="40" stroke-dasharray="27.90 437.06" stroke-dashoffset="-409.16" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#475569" stroke-width="40" stroke-dasharray="18.60 446.36" stroke-dashoffset="-437.06" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#8D7A02" stroke-width="40" stroke-dasharray="9.30 455.66" stroke-dashoffset="-455.66" transform="rotate(-90 115 115)"/>
+                        <text x="165.7" y="64.6" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">24%</text>
+                        <text x="176.2" y="160.1" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">21%</text>
+                        <text x="96.6" y="190.2" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">18%</text>
+                        <text x="43.9" y="139.1" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">15%</text>
+                        <text x="50.2" y="82.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">10%</text>
+                        <text x="75.3" y="56.0" text-anchor="middle" font-size="8.6" font-weight="800" fill="#FFFFFF">6%</text>
+                        <circle cx="115" cy="115" r="48" fill="#FFFDF8"/>
+                        <text x="115" y="111" text-anchor="middle" font-size="11.5" font-weight="800" fill="#38370D">₹1 IN</text>
+                        <text x="115" y="126" text-anchor="middle" font-size="8.8" font-weight="700" fill="#655602">100 Paise</text>
+                        <!-- Legend -->
+                        <g font-size="9.4" font-weight="700" fill="#38370D">
+                            <rect x="234" y="28" width="11" height="11" rx="2" fill="#1D4ED8"/><text x="252" y="37.5">Borrowings &amp; Liabilities — 24%</text>
+                            <rect x="234" y="51" width="11" height="11" rx="2" fill="#047857"/><text x="252" y="60.5">Income Tax — 21%</text>
+                            <rect x="234" y="74" width="11" height="11" rx="2" fill="#B45309"/><text x="252" y="83.5">Corporation Tax — 18%</text>
+                            <rect x="234" y="97" width="11" height="11" rx="2" fill="#0F766E"/><text x="252" y="106.5">GST &amp; other taxes — 15%</text>
+                            <rect x="234" y="120" width="11" height="11" rx="2" fill="#7C3AED"/><text x="252" y="129.5">Non-Tax Revenues — 10%</text>
+                            <rect x="234" y="143" width="11" height="11" rx="2" fill="#B91C1C"/><text x="252" y="152.5">Union Excise Duties — 6%</text>
+                            <rect x="234" y="166" width="11" height="11" rx="2" fill="#475569"/><text x="252" y="175.5">Customs — 4%</text>
+                            <rect x="234" y="189" width="11" height="11" rx="2" fill="#8D7A02"/><text x="252" y="198.5">Non-Debt Capital Receipts — 2%</text>
+                        </g>
+                    </svg>
+                </div>
+                <!-- DIAGRAM 04: RUPEE GOES TO -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-chart-pie text-gold"></i> Diagram 04 • Rupee Goes To (100%)</span>
+                    <svg viewBox="0 0 470 230" class="eco-diagram-svg" role="img" aria-label="Donut chart showing Rupee Goes To totaling 100 percent: States Share 22%, Interest Payment 20%, Central Sector Scheme 17%, Defence 11%, Centrally Sponsored Scheme 8%, FC Transfers 7%, Other Exp 7%, Subsidies 6%, Civil Pension 2%">
+                        <rect x="0" y="0" width="470" height="230" rx="8" fill="#FFFDF8"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#1D4ED8" stroke-width="40" stroke-dasharray="102.29 362.67" stroke-dashoffset="0.00" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#B91C1C" stroke-width="40" stroke-dasharray="92.99 371.96" stroke-dashoffset="-102.29" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#047857" stroke-width="40" stroke-dasharray="79.04 385.91" stroke-dashoffset="-195.28" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#38370D" stroke-width="40" stroke-dasharray="51.15 413.81" stroke-dashoffset="-274.32" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#0F766E" stroke-width="40" stroke-dasharray="37.20 427.76" stroke-dashoffset="-325.47" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#B45309" stroke-width="40" stroke-dasharray="32.55 432.41" stroke-dashoffset="-362.67" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#7C3AED" stroke-width="40" stroke-dasharray="32.55 432.41" stroke-dashoffset="-395.21" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#D97706" stroke-width="40" stroke-dasharray="27.90 437.06" stroke-dashoffset="-427.76" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#475569" stroke-width="40" stroke-dasharray="9.30 455.66" stroke-dashoffset="-455.66" transform="rotate(-90 115 115)"/>
+                        <text x="162.2" y="61.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">22%</text>
+                        <text x="182.0" y="150.0" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">20%</text>
+                        <text x="112.7" y="192.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">17%</text>
+                        <text x="56.5" y="163.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">11%</text>
+                        <text x="41.1" y="123.1" text-anchor="middle" font-size="8.6" font-weight="800" fill="#FFFFFF">8%</text>
+                        <text x="47.1" y="89.1" text-anchor="middle" font-size="8.4" font-weight="800" fill="#FFFFFF">7%</text>
+                        <text x="66.1" y="63.0" text-anchor="middle" font-size="8.4" font-weight="800" fill="#FFFFFF">7%</text>
+                        <text x="92.1" y="48.1" text-anchor="middle" font-size="8.2" font-weight="800" fill="#FFFFFF">6%</text>
+                        <circle cx="115" cy="115" r="48" fill="#FFFDF8"/>
+                        <text x="115" y="111" text-anchor="middle" font-size="11.5" font-weight="800" fill="#38370D">₹1 OUT</text>
+                        <text x="115" y="126" text-anchor="middle" font-size="8.8" font-weight="700" fill="#655602">100 Paise</text>
+                        <!-- Legend -->
+                        <g font-size="9.1" font-weight="700" fill="#38370D">
+                            <rect x="234" y="20" width="11" height="11" rx="2" fill="#1D4ED8"/><text x="252" y="29.5">States Share of Taxes — 22%</text>
+                            <rect x="234" y="42" width="11" height="11" rx="2" fill="#B91C1C"/><text x="252" y="51.5">Interest Payment — 20%</text>
+                            <rect x="234" y="64" width="11" height="11" rx="2" fill="#047857"/><text x="252" y="73.5">Central Sector Scheme — 17%</text>
+                            <rect x="234" y="86" width="11" height="11" rx="2" fill="#38370D"/><text x="252" y="95.5">Defence — 11%</text>
+                            <rect x="234" y="108" width="11" height="11" rx="2" fill="#0F766E"/><text x="252" y="117.5">Centrally Sponsored Scheme — 8%</text>
+                            <rect x="234" y="130" width="11" height="11" rx="2" fill="#B45309"/><text x="252" y="139.5">FC &amp; Other Transfers — 7%</text>
+                            <rect x="234" y="152" width="11" height="11" rx="2" fill="#7C3AED"/><text x="252" y="161.5">Other Expenditures — 7%</text>
+                            <rect x="234" y="174" width="11" height="11" rx="2" fill="#D97706"/><text x="252" y="183.5">Major Subsidies — 6%</text>
+                            <rect x="234" y="196" width="11" height="11" rx="2" fill="#475569"/><text x="252" y="205.5">Civil Pension — 2%</text>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: 16TH FINANCE COMMISSION & COMMITTEES -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Centre-State Tax Devolution</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">16th Finance Commission, Consolidation &amp; Committees</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">Finance Commission (Art. 280)</strong>
+                    <p>• Constitutional body constituted by <strong>President every 5 years</strong>.</p>
+                    <p>• <strong>16th FC:</strong> Constituted <strong>31 Dec 2023</strong> under <strong>Art. 280(1)</strong>; Recommendations: <strong>1 Apr 2026 – 31 Mar 2031</strong>.</p>
+                    <p>• Chairman: <strong class="quiz-item">Arvind Panagariya</strong> (<strong>1 Chairman + 4 Members</strong>; Chairman can be reappointed).</p>
+                    <p>• <strong>Vertical Devolution:</strong> <strong class="quiz-item">41%</strong> of divisible pool retained for all states collectively.</p>
+                    <p>• <strong>Grants-in-aid:</strong> <strong class="quiz-item">Article 275</strong> (from CFI) + measures for Panchayats &amp; Municipalities.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">Fiscal Consolidation &amp; Externalities</strong>
+                    <p>• <strong>Debt-to-GDP Target:</strong> <span class="quiz-item">50 ± 1% by 2030</span>.</p>
+                    <p>• Est. Debt-to-GDP: <strong>55.6%</strong> (BE 2026–27) vs <strong>56.1%</strong> (RE 2025–26).</p>
+                    <p>• <strong>Fiscal Deficit:</strong> <strong>4.4%</strong> of GDP (BE &amp; RE 2025–26) → <strong>4.3%</strong> (BE 2026–27).</p>
+                    <p>• <strong>Externalities:</strong> Indirect cost or benefit to an uninvolved third party (Positive or Negative).</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                        <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">Horizontal Devolution Criteria</th><th class="p-2 text-center">15th FC (21–26)</th><th class="p-2 text-center">16th FC (26–31)</th></tr></thead>
+                        <tbody class="divide-y divide-olive/30 font-semibold">
+                            <tr><td class="p-2">Income Distance</td><td class="p-2 text-center">45%</td><td class="p-2 text-center font-extrabold">42.5%</td></tr>
+                            <tr><td class="p-2">Population (2011)</td><td class="p-2 text-center">15%</td><td class="p-2 text-center font-extrabold">17.5%</td></tr>
+                            <tr><td class="p-2">Demographic Performance</td><td class="p-2 text-center">12.5%</td><td class="p-2 text-center">10%</td></tr>
+                            <tr><td class="p-2">Area</td><td class="p-2 text-center">15%</td><td class="p-2 text-center">10%</td></tr>
+                            <tr><td class="p-2">Forest (&amp; Ecology)</td><td class="p-2 text-center">10%</td><td class="p-2 text-center">10%</td></tr>
+                            <tr><td class="p-2">Tax &amp; Fiscal Efforts</td><td class="p-2 text-center">2.5%</td><td class="p-2 text-center">—</td></tr>
+                            <tr class="bg-gold/30"><td class="p-2 font-extrabold">Contribution to GDP (NEW!)</td><td class="p-2 text-center">—</td><td class="p-2 text-center font-extrabold text-emerald-700">10%</td></tr>
+                            <tr class="bg-dark text-gold font-extrabold"><td class="p-2">Total</td><td class="p-2 text-center">100%</td><td class="p-2 text-center">100%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-3.5 rounded-xl border-2 border-olive">
+                        <strong class="text-dark block">Raja Chelliah Committee (1991)</strong>
+                        <p>Tax reforms: lower PIT/corporate tax, widen tax base, remove exemptions, expand <strong>MODVAT</strong> (avoid cascading), gradually cut high customs duties.</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl border-2 border-olive">
+                        <strong class="text-dark block">Kelkar Committee (2002–03)</strong>
+                        <p><strong>Direct tax simplification</strong> post-liberalisation.</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl border-2 border-dark bg-gold/15">
+                        <strong class="text-dark block">Kelkar Committee (2015)</strong>
+                        <p>Improving the <strong>PPP model</strong> for infrastructure efficiency &amp; transparency.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: DEFICIT FINANCING & 5 FORMULAS -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Public Finance Equations</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Deficit Financing &amp; 5 Key Deficit Formulas</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <strong class="text-dark block text-sm mb-1">Deficit Financing (by J. M. Keynes)</strong>
+                    <p>Financing govt expenditure exceeding revenue via <strong>creating new money or borrowing</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                    <strong class="text-dark block text-sm mb-1">Debt Financing vs Equity Financing</strong>
+                    <p>• <strong>Debt Financing:</strong> Loans / bonds (must repay with interest).<br>• <strong>Equity Financing:</strong> Shares / dividends (no repayment obligation).</p>
+                </div>
+            </div>
+            <div class="space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-cream border-2 border-olive">
+                    <strong class="text-sm text-dark">1. Budgetary Deficit</strong>
+                    <div class="eco-formula">Total Expenditure − Total Receipt</div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-cream border-2 border-olive">
+                    <strong class="text-sm text-dark">2. Revenue Deficit</strong>
+                    <div class="eco-formula">Revenue Expenditure − Revenue Receipt</div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-cream border-2 border-olive">
+                    <strong class="text-sm text-dark">3. Effective Revenue Deficit</strong>
+                    <div class="eco-formula">Revenue Deficit − Grant for Developmental Purpose</div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-gold/20 border-2 border-dark">
+                    <div><strong class="text-sm text-dark block">4. Fiscal Deficit</strong><span class="text-xs text-olive font-bold">Total borrowing requirement of Govt</span></div>
+                    <div class="eco-formula">Total Exp − (RR + Non-debt Capital Receipt)</div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-cream border-2 border-olive">
+                    <div><strong class="text-sm text-dark block">5. Primary Deficit</strong><span class="text-xs text-olive font-bold">Current year deficit excl. past debt burden</span></div>
+                    <div class="eco-formula">Fiscal Deficit − Interest Payment (prev. year)</div>
+                </div>
+            </div>
+            <p class="mt-3 text-xs font-bold text-olive">Note: Fiscal Deficit also equals <code>Total Exp − [Total Receipt − Debt-creating Capital Receipt]</code>.</p>
+        </section>
+
+        <!-- MODULE 08: FRBM, WMA, CROWDING IN/OUT & OPERATION TWIST -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Discipline &amp; Monetary Tools</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">FRBM Act, WMA, Crowding In/Out &amp; Operation Twist</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">FRBM Act, 2003 &amp; N. K. Singh Committee (May 2016)</strong>
+                    <p>• <strong>FRBM 2003:</strong> Limit fiscal deficit to ~<strong>3% of GDP</strong>; improve transparency &amp; public debt management.</p>
+                    <p>• <strong>Debt Target:</strong> Total public debt <strong class="quiz-item">60% of GDP (40% Centre + 20% States)</strong>.</p>
+                    <p>• <strong>FD Target:</strong> <strong>2.5%</strong> by 2023.</p>
+                    <p>• <strong>Escape Clause:</strong> <strong class="quiz-item">0.5%</strong> deviation allowed for war, national security, natural disasters, slowdown.</p>
+                    <p>• Recommended independent <strong>Fiscal Council</strong> &amp; <strong>3 statements:</strong> Medium Term Fiscal Policy Statement (3-yr rolling), Fiscal Policy Strategy Statement, Macroeconomic Framework Statement.</p>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                        <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">Year</th><th class="p-2 text-center">Fiscal Deficit</th><th class="p-2 text-center">Revenue Deficit</th><th class="p-2 text-center">Central Debt</th></tr></thead>
+                        <tbody class="divide-y divide-olive/30 font-semibold text-center">
+                            <tr><td class="p-2 text-left font-bold">2017–18</td><td class="p-2">3.0%</td><td class="p-2">2.1%</td><td class="p-2">47.3%</td></tr>
+                            <tr><td class="p-2 text-left font-bold">2018–19</td><td class="p-2">3.0%</td><td class="p-2">1.8%</td><td class="p-2">45.5%</td></tr>
+                            <tr><td class="p-2 text-left font-bold">2019–20</td><td class="p-2">3.0%</td><td class="p-2">1.6%</td><td class="p-2">43.7%</td></tr>
+                            <tr><td class="p-2 text-left font-bold">2020–21</td><td class="p-2">2.8%</td><td class="p-2">1.3%</td><td class="p-2">42.0%</td></tr>
+                            <tr><td class="p-2 text-left font-bold">2021–22</td><td class="p-2">2.6%</td><td class="p-2">1.1%</td><td class="p-2">40.3%</td></tr>
+                            <tr class="bg-gold/30 font-extrabold"><td class="p-2 text-left">2022–23</td><td class="p-2">2.5%</td><td class="p-2">0.8%</td><td class="p-2">38.7%</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="text-[11px] font-semibold text-olive mt-1">All figures as % of GDP (N. K. Singh FRBM Review Committee roadmap).</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">WMA, 1997</strong>
+                    <p><strong>Ways &amp; Means Advances:</strong> RBI facility to Central Govt for <strong>temporary cash-flow mismatches</strong> (not permanent finance).</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block mb-1">Crowding In vs Out</strong>
+                    <p><strong>In:</strong> Govt infra spending <em>stimulates</em> private investment.<br><strong>Out:</strong> Govt borrowing ↑ interest rates → <em>reduces</em> private investment.</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block mb-1">3 Budget Types</strong>
+                    <p>• <strong>Balanced:</strong> R = E<br>• <strong>Surplus:</strong> R &gt; E<br>• <strong>Deficit:</strong> E &gt; R</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">Operation Twist</strong>
+                    <p>RBI simultaneously <strong>buys long-term G-secs</strong> (prices ↑, yields ↓, cheaper loans) &amp; <strong>sells short-term securities</strong> to manage yield curve.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • Budget &amp; Taxation Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">4 Vector Diagrams • Zero-Omission Study Guide</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. Which Article deals with the 'Annual Financial Statement' (Union Budget)?", options: ["Article 110", "Article 112", "Article 114", "Article 117"], answer: 1, exp: "Article 112 = Annual Financial Statement (AFS); Art 114 = Appropriation Bill; Art 117 = Finance Bill." },
+            { q: "2. Who presented independent India's FIRST Union Budget?", options: ["John Mathai", "R. K. Shanmukham Chetty", "Morarji Desai", "C. D. Deshmukh"], answer: 1, exp: "1st Budget = R. K. Shanmukham Chetty; 2nd Budget = John Mathai." },
+            { q: "3. Expenditure 'Charged on the Consolidated Fund of India' is:", options: ["Votable in Lok Sabha", "Non-votable (discussion only)", "Approved only by Rajya Sabha", "Exempt from Audit"], answer: 1, exp: "Charged expenditure (President, Judges ki salary) non-votable hoti hai; expenditure made from CFI votable hoti hai." },
+            { q: "4. Which committee recommended MERGING the Railway Budget with the General Budget (from 2017–18)?", options: ["Acworth Committee (1921)", "Bibek Debroy Committee (2016)", "Kelkar Committee (2015)", "Chelliah Committee (1991)"], answer: 1, exp: "1921 Acworth ne separate kiya; 2016 Bibek Debroy ne merge recommend kiya (implemented 2017–18)." },
+            { q: "5. Who holds the record for presenting the MOST Union Budgets (10 times)?", options: ["P. Chidambaram", "Pranab Mukherjee", "Morarji Desai", "Nirmala Sitharaman"], answer: 2, exp: "Morarji Desai = 10 budgets (6 in a row). Nirmala Sitharaman holds record for highest consecutive budgets." },
+            { q: "6. Which of the following is a 'Capital Receipt'?", options: ["Income Tax", "PSU Dividends", "Disinvestment / Borrowings", "Fines & Fees"], answer: 2, exp: "Capital Receipts ya to Assets ghatati hain (disinvestment) ya Liabilities badhati hain (borrowings)." },
+            { q: "7. Which item is the LARGEST component of non-plan revenue expenditure?", options: ["Subsidies", "Interest Payment", "Defence Pension", "Railway tickets"], answer: 1, exp: "Interest Payment non-plan revenue expenditure ka sabse bada component hai (Rupee Goes To mein 20%)." },
+            { q: "8. Under the New Tax Regime, salaried individuals get tax-free income up to:", options: ["₹7 Lakh", "₹10 Lakh", "₹12.75 Lakh", "₹15 Lakh"], answer: 2, exp: "Sec 87A rebate se ₹12 lakh zero tax + ₹75,000 standard deduction = ₹12.75 lakh tax-free." },
+            { q: "9. What does the bell-shaped Laffer Curve show?", options: ["Inflation vs Unemployment", "Tax Rate vs Tax Revenue", "Income vs Inequality", "GDP vs Exports"], answer: 1, exp: "Laffer Curve dikhata hai ki optimal tax rate ke baad tax badhane se total Tax Revenue gir jaata hai." },
+            { q: "10. GST was introduced via which Constitutional Amendment Act?", options: ["99th CAA", "100th CAA", "101st CAA (1 July 2017)", "103rd CAA"], answer: 2, exp: "101st Constitutional Amendment Act; effective 1 July 2017; GST Council Art 279A (33 members)." },
+            { q: "11. Which items are NOT covered under GST?", options: ["Mobile phones & TVs", "Cement & Tractors", "Petrol & Alcohol", "Packaged dairy"], answer: 2, exp: "Petrol aur Alcohol par GST nahi lagta (State VAT / Excise lagta hai)." },
+            { q: "12. Which of the following is true about Surcharge and Cess?", options: ["Shared 41% with States", "Levied by Centre & NOT shared with States", "Levied only by Panchayats", "Included in GST Council"], answer: 1, exp: "Surcharge aur Cess dono Centre levy karta hai aur States ke saath share nahi kiye jaate." },
+            { q: "13. In 'Rupee Comes From', which single source contributes the HIGHEST share (24%)?", options: ["Income Tax", "GST", "Borrowings & Liabilities", "Corporation Tax"], answer: 2, exp: "Borrowings & Liabilities = 24%, Income Tax = 21%, Corporation Tax = 18%, GST = 15%." },
+            { q: "14. Who is the Chairman of the 16th Finance Commission (2026–31)?", options: ["N. K. Singh", "Arvind Panagariya", "Y. V. Reddy", "Vijay Kelkar"], answer: 1, exp: "16th FC (31 Dec 2023, Art 280(1)): Chairman Arvind Panagariya (1+4 members); Vertical share = 41%." },
+            { q: "15. Which NEW criterion (10% weight) was introduced by the 16th Finance Commission in horizontal devolution?", options: ["Forest Cover", "Tax & Fiscal Efforts", "Contribution to GDP", "Urban Population"], answer: 2, exp: "16th FC ne Tax & Fiscal Efforts (2.5%) hata kar 'Contribution to GDP' (10%) naya add kiya." },
+            { q: "16. What is India's Fiscal Consolidation Debt-to-GDP target by 2030?", options: ["40% GDP", "50 ± 1% GDP", "60% GDP", "70% GDP"], answer: 1, exp: "Target = 50 ± 1% by 2030. Est. BE 2026–27 debt = 55.6% (FD = 4.3%)." },
+            { q: "17. Primary Deficit equals:", options: ["Total Exp − Total Receipt", "Fiscal Deficit − Interest Payment (prev. yr)", "Revenue Exp − Revenue Receipt", "GDP − GNP"], answer: 1, exp: "Primary Deficit = Fiscal Deficit − Interest Payment (previous year)." },
+            { q: "18. Under N. K. Singh FRBM Review Committee (2016), what is the allowed Escape Clause deviation?", options: ["0.2%", "0.5%", "1.5%", "3.0%"], answer: 1, exp: "Escape Clause = 0.5% deviation (war, security, natural disaster, slowdown). Debt target: 60% (40% Centre + 20% States)." },
+            { q: "19. Ways and Means Advances (WMA, 1997) is an RBI facility for:", options: ["Long-term infrastructure loans", "Temporary cash-flow mismatches", "Printing currency", "Foreign exchange reserves"], answer: 1, exp: "WMA sirf temporary cash-flow mismatches ke liye hai, permanent finance ke liye nahi." },
+            { q: "20. In 'Operation Twist', RBI simultaneously:", options: ["Prints money & cuts taxes", "Buys long-term G-secs & sells short-term securities", "Bans foreign bonds", "Raises GST rates"], answer: 1, exp: "Operation Twist mein RBI long-term G-secs buy karta hai (yield ↓, cheaper loans) aur short-term securities sell karta hai." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_budget_taxation_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Budget_and_Taxation_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>
