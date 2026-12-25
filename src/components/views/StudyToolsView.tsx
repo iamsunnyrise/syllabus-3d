@@ -517,6 +517,34 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-history-jainism-buddhism') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="jb-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1A1520" />
+            <stop offset="50%" stopColor="#5E2D16" />
+            <stop offset="100%" stopColor="#D98A2B" />
+          </linearGradient>
+          <radialGradient id="jb-sun" cx="50%" cy="46%" r="48%">
+            <stop offset="0%" stopColor="#FEF3C7" stopOpacity="0.88" />
+            <stop offset="50%" stopColor="#F59E0B" stopOpacity="0.22" />
+            <stop offset="100%" stopColor="#1A1520" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#jb-bg)" />
+        <rect width="640" height="400" fill="url(#jb-sun)" />
+        <circle cx="320" cy="184" r="108" fill="none" stroke="#FDE68A" strokeWidth="2" strokeOpacity="0.26" />
+        <circle cx="320" cy="184" r="82" fill="#FEF3C7" fillOpacity="0.16" />
+        <path d="M188 292 A132 104 0 0 1 452 292 Z" fill="#2A1C16" stroke="#F6C86E" strokeWidth="2" />
+        <rect x="292" y="168" width="56" height="22" rx="3" fill="#3B2418" stroke="#FDE68A" strokeWidth="1.5" />
+        <line x1="320" y1="136" x2="320" y2="168" stroke="#FEF3C7" strokeWidth="3.5" />
+        <ellipse cx="320" cy="136" rx="18" ry="5" fill="#FDE68A" />
+        <rect x="148" y="292" width="344" height="28" rx="4" fill="#1F1511" stroke="#E5B662" strokeWidth="1.5" />
+        <rect x="116" y="320" width="408" height="80" fill="#140D0B" fillOpacity="0.85" />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -870,6 +898,30 @@ const GA_TOPICS: GaTopic[] = [
       { label: '11. Early vs Later Contrast & 20 PYQs', detail: 'Side-by-side 6-point revision table + 20 interactive SSC PYQ MCQs with live scoring and Hinglish explanations.' }
     ],
     summaryNote: 'Priests Trick: R-H, S-U, Y-A, A-B (Rig=Hotri, Sama=Udgatri, Yajur=Adhvaryu, Atharva=Brahman). Rivers: Vitasta=Jhelum, Askini=Chenab, Purushini=Ravi, Bipasha=Beas, Shutudri=Sutlej.'
+  },
+  {
+    id: 'ga-history-jainism-buddhism',
+    subject: 'History',
+    title: 'Jainism & Buddhism',
+    badge: 'Chapter 04 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/jainism_and_buddhism.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Reasons for Origin', detail: 'Opposition to Brahmanical dominance, agrarian economy & punch-marked coins (Vaishyas), rejection of birth-based Varna, Ahimsa, Kshatriya leadership, Nastika philosophy, no supreme creator God.' },
+      { label: '02. 24 Tirthankaras & Mahavir', detail: '1st Rishabh Dev (Bull), 22nd Arishtanemi (Shankh), 23rd Parshvanath (Serpent), 24th Mahavir (Lion). Rigveda mentions only 1st & 22nd. Ajivika founder: Makkhali Gosala.' },
+      { label: '03. Triratnas, Panch Vrata & Sects', detail: 'Jain Triratnas (K-F-C). 5 vows (Brahmacharya added by Mahavir). Digambaras (Bhadrabahu, Shravanabelagola, Sallekhana by Chandragupta Maurya) vs Shwetambaras (Sthulabhadra).' },
+      { label: '04. Jain Councils, Books & Statues', detail: '1st: Pataliputra 298 BC (12 Angas, Sthulabhadra); 2nd: Valabhi 512 AD. Prakrit texts (Bhagavati Sutra, Kalpa Sutra). Ahimsa Statue 108 ft (Mangi Tungi), Bahubali 57 ft (Shravanabelagola).' },
+      { label: '05. Buddha & 5 Life Symbols', detail: '563–483 BC (Lumbini to Kushinagara). 1st teacher Alara Kalama. Birth=Lotus/Bull, Departure=Horse (Kanthak), Nirvana=Bodhi tree, 1st Sermon=Wheel, Death=Stupa. Eightfold Path.' },
+      { label: '06. 4 Councils & Mudras', detail: 'Rajgriha (Ajatshatru), Vaishali (Kalashoka), Pataliputra (Ashoka), Kundalvana 72 AD (Kanishka — Mahayana/Hinayana split). 6 Mudras (Bhumisparsha=Enlightenment).' },
+      { label: '07. Sects & Tripitaka', detail: 'Hinayana (Pali, Theravada), Mahayana (Sanskrit, idols), Vajrayana (Tibet/Tantric). Sutta (Ananda, 5 Nikayas), Vinaya (rules), Abhidhamma (philosophy).' },
+      { label: '08. Literature & Bodhisattvas', detail: 'Pali: Milindpanho (Nagasena), Visuddhimagga, Dipavamsa, Mahavamsa. Skt: Buddhacharita (Ashvaghosha), Jataka Tales. Bodhisattvas: Avalokitesvara, Manjusri, Vajrapani, Maitreya.' },
+      { label: '09. 10 Stupas & Sanchi Anatomy', detail: 'Kesariya (largest in India), Sanchi (oldest, Ashoka/Shunga/Satavahana), Borobudur (largest in world), Amaravati, Chir Tope, Piprahwa. Anda, Torana, Medhi, Harmika, Chattra.' },
+      { label: '10. Monasteries & 8 Holy Places', detail: 'Thiksey, Hemis, Alchi (Ladakh), Rumtek (Sikkim), Key Gompa (HP), Namdroling ("Golden Temple", KA). 8 pilgrimage sites.' },
+      { label: '11. 5 Yakshis & 25 SSC PYQs', detail: 'Hariti, Gaj Lakshmi, Didarganj Yakshi (Chauri & Antari, Patna Museum), Salabhanjika, Prajnaparamita + 25 interactive SSC PYQ MCQs.' }
+    ],
+    summaryNote: 'Councils Trick: R-V-P-K (Rajgriha, Vaishali, Pataliputra, Kundalvana) | Patrons: A-K-A-K (Ajatshatru, Kalashoka, Ashoka, Kanishka). Jain lang = Prakrit; Early Buddhist = Pali.'
   },
   {
     id: 'ga2',

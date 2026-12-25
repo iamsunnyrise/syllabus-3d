@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jainism &amp; Buddhism (Ancient History) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-dharmachakra"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Ancient History • Complete Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Jainism &amp; Buddhism</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search council, stupa, book..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya table row par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% Complete 10-Page PDF Coverage • Hinglish Notes
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Jainism <span class="text-gold underline decoration-olive">&amp; Buddhism</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Heterodox (Nastika) movements</strong> — <strong class="text-gold">24 Tirthankaras</strong>, Mahavir &amp; Buddha ki life, Panch Vrata, Triratnas, Jain &amp; Buddhist Councils, Sects, Tripitaka, Bodhisattvas, <strong class="text-gold">10 Stupas</strong>, Sanchi Stupa anatomy, Monasteries aur <strong class="text-gold">5 Yakshi sculptures</strong>!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>24</strong> Tirthankaras</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Buddhist Councils</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>10</strong> Major Stupas</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> Yakshi Sculptures</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-peace"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 04 • NASTIKA</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Ahimsa • Karma • Nirvana</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Mahavir</span><span class="text-sm font-extrabold">540–468 BC</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Buddha</span><span class="text-sm font-extrabold">563–483 BC</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Jain Lang</span><span class="text-sm font-extrabold">Prakrit</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Buddha Lang</span><span class="text-sm font-extrabold">Pali / Skt</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance (Click to Jump)</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">11 Modules + 25 SSC PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">01</span><i class="fa-solid fa-scale-balanced text-olive"></i></div><h3 class="font-bold text-sm">Reasons for Origin</h3><p class="text-xs text-olive mt-1">7 causes, Nastika, Ahimsa, God concept</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">02</span><i class="fa-solid fa-sun text-olive"></i></div><h3 class="font-bold text-sm">Jainism &amp; Tirthankaras</h3><p class="text-xs text-olive mt-1">1st, 22nd, 23rd, 24th Mahavir bio &amp; Ajivika</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">03</span><i class="fa-solid fa-gem text-olive"></i></div><h3 class="font-bold text-sm">Triratnas, Vows &amp; Sects</h3><p class="text-xs text-olive mt-1">Panch Vrata, Terms, Digambara vs Shwetambara</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">04</span><i class="fa-solid fa-landmark text-olive"></i></div><h3 class="font-bold text-sm">Jain Councils, Books &amp; Art</h3><p class="text-xs text-olive mt-1">298 BC / 512 AD, Angas, Mangi Tungi, Bahubali</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">05</span><i class="fa-solid fa-leaf text-olive"></i></div><h3 class="font-bold text-sm">Gautam Buddha &amp; Symbols</h3><p class="text-xs text-olive mt-1">563–483 BC, 5 life symbols, Eightfold Path</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">06</span><i class="fa-solid fa-hands-praying text-olive"></i></div><h3 class="font-bold text-sm">Philosophy, Mudras &amp; Councils</h3><p class="text-xs text-olive mt-1">4 Truths, Triratna, 6 Mudras, 4 Councils</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">07</span><i class="fa-solid fa-diagram-project text-olive"></i></div><h3 class="font-bold text-sm">Sects &amp; Tripitaka</h3><p class="text-xs text-olive mt-1">Hinayana, Mahayana, Vajrayana, Theravada, 3 Pitakas</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">08</span><i class="fa-solid fa-scroll text-olive"></i></div><h3 class="font-bold text-sm">Pali/Skt Books &amp; Bodhisattvas</h3><p class="text-xs text-olive mt-1">Milindpanho, Buddhacharita, Jataka, Maitreya</p></div></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">09</span><i class="fa-solid fa-monument text-olive"></i></div><h3 class="font-bold text-sm">10 Buddhist Stupas &amp; Sanchi</h3><p class="text-xs text-olive mt-1">Kesariya, Borobudur, Sanchi parts SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">10</span><i class="fa-solid fa-mountain-sun text-olive"></i></div><h3 class="font-bold text-sm">Monasteries &amp; 8 Holy Places</h3><p class="text-xs text-olive mt-1">Thiksey, Hemis, Namdroling, 8 pilgrimage sites</p></div></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">11</span><i class="fa-solid fa-chess-queen text-olive"></i></div><h3 class="font-bold text-sm">5 Famous Yakshi Sculptures</h3><p class="text-xs text-olive mt-1">Hariti, Gaj Lakshmi, Didarganj, Salabhanjika</p></div></button>
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex flex-col justify-between"><div><div class="flex justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold text-xs flex items-center justify-center">★</span><i class="fa-solid fa-bolt-lightning text-gold"></i></div><h3 class="font-bold text-sm">25 SSC PYQ Practice Quiz</h3><p class="text-xs text-cream/80 mt-1">Live score &amp; Hinglish explanations</p></div></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01 -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 2 • Historical Context</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Reasons for Origin of Jainism &amp; Buddhism</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block mb-1">1. Brahmanical Dominance</strong>Rejected ritualistic interpretation of Vedas &amp; Brahmanical supremacy.</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15"><strong class="text-dark block mb-1">2. Agrarian Economy &amp; Coins</strong>Animal sacrifices harmed farming; <strong>punch-marked coins</strong> boosted trade → prosperous <strong>Vaishyas</strong> financed non-violent faiths.</div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block mb-1">3. Varna System</strong>Birth-based hierarchy rejected; equality promoted. Jainism linked Varna to <strong>Karma</strong>, not birth.</div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block mb-1">4. Ahimsa (Non-violence)</strong>Both focused strictly on non-violence.</div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block mb-1">5. Kshatriya Leadership</strong>Both <strong>Mahavira &amp; Buddha</strong> were <strong>Kshatriyas</strong> (reaction against Brahmanical dominance).</div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block mb-1">6. Heterodox (Nastika)</strong>Rejected infallibility &amp; authority of the Vedas.</div>
+                <div class="bg-dark text-cream p-4 rounded-xl border-2 border-gold md:col-span-2 lg:col-span-3">
+                    <strong class="text-gold">7. Concept of God (Important Statement Trap):</strong> Neither believes in a <strong>supreme creator God</strong>. Jainism believes in <strong class="text-gold quiz-item">divine/perfected souls</strong>, whereas early Buddhism is <strong class="text-gold quiz-item">strictly agnostic</strong> regarding a creator.
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02 -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 2–3 • Jainism Foundations</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">24 Tirthankaras, Vardhaman Mahavir &amp; Ajivika Sect</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-6 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark"><span class="dark-badge px-2 py-0.5 rounded text-xs">1st Tirthankar</span><h4 class="font-extrabold text-base mt-2 quiz-item">Rishabh Dev</h4><p class="text-xs text-olive font-bold">Birth: Ayodhya</p><p class="mt-1">Symbol: <strong class="quiz-item">Bull</strong></p></div>
+                <div class="sub-card p-4 rounded-xl"><span class="gold-badge px-2 py-0.5 rounded text-xs">22nd Tirthankar</span><h4 class="font-extrabold text-base mt-2 quiz-item">Arishtanemi</h4><p class="text-xs text-olive font-bold">Birth: Sauripura</p><p class="mt-1">Symbol: <strong class="quiz-item">Shankh (Conch)</strong></p></div>
+                <div class="sub-card p-4 rounded-xl"><span class="gold-badge px-2 py-0.5 rounded text-xs">23rd Tirthankar</span><h4 class="font-extrabold text-base mt-2 quiz-item">Parshvanath</h4><p class="text-xs text-olive font-bold">Birth: Varanasi</p><p class="mt-1">Symbol: <strong class="quiz-item">Serpent</strong></p></div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark"><span class="dark-badge px-2 py-0.5 rounded text-xs">24th Tirthankar</span><h4 class="font-extrabold text-base mt-2 quiz-item">Vardhaman Mahavir</h4><p class="text-xs text-olive font-bold">Birth: Kundagram</p><p class="mt-1">Symbol: <strong class="quiz-item">Lion</strong></p></div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 text-xs sm:text-sm">
+                <div class="lg:col-span-8 sub-card p-5 rounded-xl space-y-1.5">
+                    <h3 class="font-bold text-base text-dark mb-1">Vardhaman Mahavir (also called <span class="quiz-item">Nayaputta</span>)</h3>
+                    <p>• <strong>Birth:</strong> ~<strong>540 BC</strong>, <strong class="quiz-item">Kundagram (Vaishali, Bihar)</strong> | <strong>Death:</strong> <strong>468 BC</strong>, <strong class="quiz-item">Pavapuri (Bihar)</strong>, age <strong>72</strong>.</p>
+                    <p>• <strong>Father:</strong> Siddhartha (<strong>Jnatrika</strong> clan, Kshatriya) | <strong>Mother:</strong> Trishala (<strong>Licchavi</strong> Princess).</p>
+                    <p>• <strong>Wife:</strong> Yashoda | <strong>Daughter:</strong> Priyadarshana (<em>Anojja</em>) → married <strong class="quiz-item">Jamali (1st disciple of Mahavir)</strong>.</p>
+                    <p>• Left home at age <strong>30</strong> along with <strong>Makkhali Gosala</strong>.</p>
+                    <p>• <strong>Enlightenment:</strong> Age <strong>42</strong>, under a <strong class="quiz-item">Sal tree</strong> at <strong>Jambhikagrama (Bihar)</strong> near River <strong class="quiz-item">Rijupalika</strong>.</p>
+                    <p>• <strong>First Sermon:</strong> <strong class="quiz-item">Pava, Kushinagar (UP)</strong>.</p>
+                    <p class="pt-1 font-bold text-dark">⭐ Rigveda mentions ONLY 2 Tirthankaras: <span class="quiz-item">Rishabh Dev (1st) &amp; Arishtanemi (22nd)</span>.</p>
+                </div>
+                <div class="lg:col-span-4 trick-box p-5 rounded-xl flex flex-col justify-center">
+                    <span class="text-xs font-extrabold uppercase text-gold">Allied Heterodox Sect</span>
+                    <h3 class="font-serif font-bold text-xl text-cream mt-1">Ajivika Sect</h3>
+                    <p class="mt-2"><strong>Founder:</strong> <strong class="text-gold quiz-item">Makkhali Gosala</strong></p>
+                    <p class="mt-2 text-cream/85 leading-relaxed">Believed in <strong>extreme fatalism (fate)</strong> and extreme asceticism (abstinence from worldly pleasure).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03 -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 3–4 • Jain Philosophy &amp; Division</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Triratnas, Panch Vrata, Terms &amp; Digambara vs Shwetambara</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-6 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Jain Triratnas (K-F-C)</span>
+                    <ul class="space-y-2 mt-3 font-bold">
+                        <li>1. Right <strong>Knowledge</strong> (<em>Samyaka Jnana</em>) — K</li>
+                        <li>2. Right <strong>Faith</strong> (<em>Samyaka Darshana</em>) — F</li>
+                        <li>3. Right <strong>Conduct</strong> (<em>Samyaka Charitra</em>) — C</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-l-4 border-l-gold">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">Panch Vrata (5 Vows)</span>
+                    <ul class="space-y-1 mt-2 font-semibold">
+                        <li>1. <strong>Ahimsa:</strong> Non-violence</li>
+                        <li>2. <strong>Satya:</strong> Speak truth</li>
+                        <li>3. <strong>Asteya:</strong> Do not steal</li>
+                        <li>4. <strong>Aparigraha:</strong> Non-attachment</li>
+                        <li>5. <strong class="quiz-item">Brahmacharya:</strong> Celibacy / fidelity (<em>added by Mahavir to Parshvanath's 4 vows — Chaturyama Dharma</em>)</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-5 rounded-xl">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Key Jain Terms</span>
+                    <div class="space-y-1.5 mt-2">
+                        <p>• Death → <strong class="quiz-item">Moksha</strong></p>
+                        <p>• Enlightenment → <strong class="quiz-item">Kaivalya</strong></p>
+                        <p>• Monasteries → <strong class="quiz-item">Basadis</strong></p>
+                        <p>• Perfectly Learned → <strong class="quiz-item">Kevalin</strong></p>
+                        <p>• Liberated from rebirth → <strong class="quiz-item">Jina</strong></p>
+                        <p>• Inflow of karma → <strong class="quiz-item">Asrava</strong></p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold">
+                    <span class="text-xs font-extrabold text-gold uppercase">Migrated South (Famine in Magadha)</span>
+                    <h4 class="font-serif font-bold text-lg text-cream mt-1">Digambaras (Sky-clad)</h4>
+                    <p class="mt-1.5 text-cream/90">Led by <strong class="text-gold quiz-item">Bhadrabahu</strong> with <strong>Chandragupta Maurya</strong> to <strong>Shravanabelagola (Chandragiri Mountains, Karnataka)</strong> where CM embraced Jainism &amp; died via <strong class="text-gold quiz-item">Sallekhana</strong> (ritual fasting). Strict asceticism incl. nudity.</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-2 border-dark bg-gold/15">
+                    <span class="text-xs font-extrabold text-olive uppercase">Stayed in Magadha</span>
+                    <h4 class="font-serif font-bold text-lg text-dark mt-1">Shwetambaras (White-clad)</h4>
+                    <p class="mt-1.5">Led by <strong class="quiz-item">Sthulabhadra</strong>. More liberal monastic rules; monks wore <strong>white clothes</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04 -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 4 • Jain Councils, Texts &amp; Architecture</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Jain Councils, Sacred Books &amp; Statues</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark"><strong class="text-dark text-base block">1st Jain Council (298 BC)</strong>Place: <strong class="quiz-item">Pataliputra</strong> | Leader: <strong class="quiz-item">Sthulabhadra</strong><br>Result: <strong>12 Angas</strong> compiled. <em>Bhadrabahu boycotted it!</em></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold"><strong class="text-dark text-base block">2nd Jain Council (512 AD)</strong>Place: <strong class="quiz-item">Valabhi, Gujarat</strong></div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-xs sm:text-sm">
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl space-y-1.5">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Jain Books (Language: Prakrit)</span>
+                    <p>• <strong>Angas</strong> (Jain literature) | <strong>Bhagavati Sutra</strong> (mentions Mahajanapadas)</p>
+                    <p>• <strong>Tattvartha Sutra</strong> | <strong>Agam Sutra</strong> (sacred books) | <strong>Kalpa Sutra</strong></p>
+                    <p>• <strong>Parishishtaparvan</strong> | <strong>Trishashtilakshana Mahapurana</strong></p>
+                    <p>• <strong>Uttaradhyayana Sutra</strong> (monk conduct, sermons &amp; poetic teachings)</p>
+                </div>
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl space-y-2">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">Statues &amp; Architecture</span>
+                    <p>• <strong>Statue of Ahimsa (Rishabh Dev):</strong> <strong class="quiz-item">108 ft</strong>, <strong>Mangi Tungi (Nashik, MH)</strong>.</p>
+                    <p>• <strong>Gommateshwara / Bahubali</strong> (son of Rishabh Dev): <strong class="quiz-item">57 ft</strong>, <strong>Shravanabelagola (KA)</strong>; <strong>Mahamastakabhisheka</strong> every <strong>12 yrs</strong>.</p>
+                    <p>• <strong>Sites:</strong> Rock-cut caves (Odisha), <strong>Hathigumpha</strong> (Odisha, Kharavela), Udayagiri &amp; Khandagiri (Odisha), <strong>Dilwara</strong> (Mt. Abu, RJ), Ellora (MH), Khajuraho (MP).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05 -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 5 • Buddhism Foundations</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Gautam Buddha, 5 Life Symbols &amp; Eightfold Path</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-6 text-xs sm:text-sm">
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl space-y-1.5">
+                    <h3 class="font-bold text-base text-dark">Gautam Buddha — <span class="quiz-item">"Light of Asia"</span></h3>
+                    <p>• Clan: <strong>Shakya</strong> | Also: <em>Shakyamuni, Tathagat</em> | Childhood name: <strong>Siddhartha</strong>.</p>
+                    <p>• <strong>Birth:</strong> <strong class="quiz-item">563 BC, Lumbini (Nepal)</strong> | <strong>Death:</strong> <strong class="quiz-item">483 BC, Kushinagara (UP)</strong>.</p>
+                    <p>• <strong>Father:</strong> Suddhodhana | <strong>Mother:</strong> Mahamaya (Koliya tribe) | <strong>Step-mother:</strong> <strong class="quiz-item">Mahaprajapati Gautami (1st Bhikkhuni)</strong>.</p>
+                    <p>• <strong>Wife:</strong> Yashodhara | <strong>Son:</strong> Rahul | Left home at age <strong>29</strong>.</p>
+                    <p>• <strong>1st Teacher:</strong> <strong class="quiz-item">Alara Kalama</strong> | <strong>2nd:</strong> <strong>Udraka Ramputra</strong>.</p>
+                    <p>• <strong>Enlightenment:</strong> Uruvela (<strong>Bodh Gaya</strong>), <strong>Bodhi (peepal) tree</strong>, <strong>49 days</strong>, River <strong class="quiz-item">Niranjana</strong>.</p>
+                    <p>• <strong>1st Sermon:</strong> <strong class="quiz-item">Sarnath (Varanasi)</strong>.</p>
+                </div>
+                <div class="lg:col-span-6 overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead><tr class="bg-dark text-gold uppercase text-xs"><th class="p-3 border-b-2 border-gold">Event</th><th class="p-3 border-b-2 border-gold">Term</th><th class="p-3 border-b-2 border-gold">Symbol</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-3 font-bold">Birth</td><td class="p-3">Janma</td><td class="p-3 font-extrabold quiz-item">Lotus / Bull</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3 font-bold">Renunciation</td><td class="p-3">Mahabhinishkramana</td><td class="p-3 font-extrabold quiz-item">Horse (Kanthak)</td></tr>
+                            <tr class="bg-cream"><td class="p-3 font-bold">Enlightenment</td><td class="p-3">Nirvana</td><td class="p-3 font-extrabold quiz-item">Bodhi Tree</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3 font-bold">First Sermon</td><td class="p-3">Dharmachakrapravartana</td><td class="p-3 font-extrabold quiz-item">Wheel</td></tr>
+                            <tr class="bg-cream"><td class="p-3 font-bold">Death</td><td class="p-3">Mahaparinirvana</td><td class="p-3 font-extrabold quiz-item">Stupa</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="sub-card p-5 rounded-xl bg-gold/15 text-xs sm:text-sm">
+                <strong class="text-dark block mb-2">Eightfold Path (Ashtangika Marga — to end suffering):</strong>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 font-bold">
+                    <span>1. Right Mindfulness</span><span>2. Right View</span><span>3. Right Intention</span><span>4. Right Concentration</span>
+                    <span>5. Right Speech</span><span>6. Right Action</span><span>7. Right Effort</span><span>8. Right Livelihood</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06 -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 6–7 • Teachings &amp; Councils</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">4 Noble Truths, Triratna, 6 Mudras &amp; 4 Buddhist Councils</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>4 Noble Truths:</strong><br>1. Suffering exists<br>2. Cause = <strong>Desire</strong><br>3. End of suffering<br>4. Path = Eightfold path</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20"><strong>Triratna (3 Jewels):</strong><br>• <strong>Buddha</strong><br>• <strong>Dhamma</strong><br>• <strong>Sangha</strong> (Monastic Community)</div>
+                <div class="sub-card p-4 rounded-xl"><strong>Key Disciples:</strong><br>Sariputta, Upali, Moggallana, Ananda, Mahakasyapa, Subhuti.</div>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-6 text-xs">
+                <div class="sub-card p-3 rounded-xl"><strong>Dharmachakra</strong><span class="block text-olive">Teaching Wheel</span></div>
+                <div class="sub-card p-3 rounded-xl"><strong>Abhaya</strong><span class="block text-olive">Fearless</span></div>
+                <div class="sub-card p-3 rounded-xl bg-gold/25"><strong>Bhumisparsha</strong><span class="block text-olive">Touching Earth</span></div>
+                <div class="sub-card p-3 rounded-xl"><strong>Varada</strong><span class="block text-olive">Generosity</span></div>
+                <div class="sub-card p-3 rounded-xl"><strong>Dhyana</strong><span class="block text-olive">Meditation</span></div>
+                <div class="sub-card p-3 rounded-xl"><strong>Vitarka</strong><span class="block text-olive">Wheel of Law</span></div>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead><tr class="bg-dark text-gold uppercase text-xs"><th class="p-3 border-b-2 border-gold">Council</th><th class="p-3 border-b-2 border-gold">Place &amp; Year</th><th class="p-3 border-b-2 border-gold">Patron King</th><th class="p-3 border-b-2 border-gold">President</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-3 font-extrabold">1st</td><td class="p-3 quiz-item">Rajgriha (400/483 BC)</td><td class="p-3 quiz-item">Ajatshatru</td><td class="p-3 quiz-item">Mahakashyap</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-extrabold">2nd</td><td class="p-3 quiz-item">Vaishali (383 BC)</td><td class="p-3 quiz-item">Kalashoka</td><td class="p-3 quiz-item">Sabakami</td></tr>
+                        <tr class="bg-cream"><td class="p-3 font-extrabold">3rd</td><td class="p-3 quiz-item">Pataliputra (250 BC)</td><td class="p-3 quiz-item">Ashoka</td><td class="p-3 quiz-item">Moggaliputta Tissa</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-extrabold">4th ★</td><td class="p-3 quiz-item">Kundalvana (72 AD)</td><td class="p-3 quiz-item">Kanishka</td><td class="p-3 quiz-item">Vasumitra (split into Mahayana &amp; Hinayana)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 07 -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 7 • Schools &amp; Canon</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Sects of Buddhism, Theravada &amp; Tripitaka</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>Hinayana:</strong> NO idol worship, <strong>Pali</strong>, NO rebirth of Buddha. Sri Lanka, Cambodia, S. India. (<em>Subtype:</em> <strong>Theravada</strong> = "Doctrine of the Elders", origin India; Theras/Theris).</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark"><strong>Mahayana:</strong> Idol worship, <strong>Sanskrit</strong>, believes in rebirth of Buddha. Japan, China, S. Korea.</div>
+                <div class="sub-card p-4 rounded-xl"><strong>Vajrayana:</strong> Tantric Buddhism (East), roots in <strong>Tibet</strong>; Sikkim, West Bengal.</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark"><strong>1. Sutta Pitaka</strong> (<em>Pitaka</em> = Basket): Teachings, sermons &amp; dialogues; compiled by <strong class="quiz-item">Ananda</strong>. <strong>5 Nikayas:</strong> Digha, Majjhima, Samyutta, Anguttara, Khuddaka.</div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold"><strong>2. Vinaya Pitaka:</strong> Monastic codes &amp; rules.</div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive"><strong>3. Abhidhamma Pitaka:</strong> Interpretation of Sutta Pitaka &amp; philosophical matters.</div>
+            </div>
+        </section>
+
+        <!-- MODULE 08 -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 7–8 • Literature &amp; Mahayana Ideals</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Pali &amp; Sanskrit Literature + Bodhisattvas</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl space-y-1.5">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Pali Literature</span>
+                    <p>• <strong class="quiz-item">Milindpanho:</strong> Dialogue between Milinda &amp; Nagasena.</p>
+                    <p>• <strong class="quiz-item">Visuddhimagga:</strong> Written by <strong>Buddhaghosa</strong>.</p>
+                    <p>• <strong>Nettipakarana</strong> | <strong>Dipavamsa:</strong> Oldest chronicle of Sri Lanka.</p>
+                    <p>• <strong class="quiz-item">Mahavamsa:</strong> 5th C CE epic poem by Monk <strong>Mahanama</strong>.</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl space-y-1.5">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">Sanskrit Literature</span>
+                    <p>• <strong class="quiz-item">Buddhacharita:</strong> Buddha's biography by <strong>Ashvaghosha</strong>.</p>
+                    <p>• <strong class="quiz-item">Jataka Tales:</strong> Previous births (human &amp; animal forms).</p>
+                    <p>• <strong>Avadanasataka</strong> | <strong>Divyavadana</strong> | <strong>Arya Manjushri Mula Kalpa</strong>.</p>
+                </div>
+            </div>
+            <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs sm:text-sm">
+                <div class="p-3 rounded bg-cream text-dark"><strong>Avalokitesvara</strong><span class="block text-olive font-bold quiz-item">Compassion</span></div>
+                <div class="p-3 rounded bg-cream text-dark"><strong>Manjusri</strong><span class="block text-olive font-bold quiz-item">Wisdom</span></div>
+                <div class="p-3 rounded bg-cream text-dark"><strong>Vajrapani</strong><span class="block text-olive font-bold quiz-item">Power &amp; Protection</span></div>
+                <div class="p-3 rounded bg-gold text-dark"><strong>Maitreya</strong><span class="block font-bold quiz-item">Future Buddha</span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: STUPAS & SANCHI -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 8–9 • Architecture</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">10 Major Buddhist Stupas, Sanchi &amp; Parts of a Stupa</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark mb-6">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead><tr class="bg-dark text-gold uppercase text-xs"><th class="p-3 border-b-2 border-gold">Stupa</th><th class="p-3 border-b-2 border-gold">Location / Key Exam Fact</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-2.5 font-extrabold">Kesariya Stupa</td><td class="p-2.5">Bihar, Ashoka (<strong>Largest in India</strong>) | Excav: <strong>K.K. Muhammed</strong> | Disc: <strong>Colin Mackenzie (1814)</strong> | Further: Gupta Dynasty</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">Sanchi Stupa</td><td class="p-2.5">MP (<strong>Oldest in India</strong>, Ashoka 3rd C BC; Shunga sandstone enlargement; Satavahana 4 toranas 1st C BCE; Disc: <strong>Henry Taylor 1818</strong>; Chethiyagiri festival; relics of Sariputta &amp; Moggallana)</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-extrabold">Borobudur Stupa</td><td class="p-2.5">Java, Indonesia (<strong class="quiz-item">Largest Stupa in the world</strong>)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">Amaravati Stupa</td><td class="p-2.5">AP, built by <strong>Satavahanas</strong> | Disc: <strong>Colin Mackenzie (1797)</strong></td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-extrabold">Dhamek / Ramabhar</td><td class="p-2.5">Sarnath (UP) / Kushinagara (UP)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">Shanti Stupa</td><td class="p-2.5">Ladakh (White in colour)</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-extrabold">Chir Tope</td><td class="p-2.5">Taxila, Pakistan (<em>Dharmarajika Stupa</em>)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">Piprahwa / Bharhut</td><td class="p-2.5">UP (1st built by <strong>Sakya Dynasty</strong>) / Madhya Pradesh</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- Parts of Stupa SVG + Key -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center bg-dark text-cream p-5 rounded-xl border-2 border-gold">
+                <div class="lg:col-span-6">
+                    <svg viewBox="0 0 420 210" class="w-full h-auto" role="img" aria-label="Parts of a Buddhist Stupa diagram">
+                        <rect x="30" y="175" width="360" height="16" rx="3" fill="#8D7A02" />
+                        <rect x="75" y="150" width="270" height="25" rx="3" fill="#E1A837" stroke="#38370D" stroke-width="2" />
+                        <path d="M95 150 A115 92 0 0 1 325 150 Z" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <rect x="184" y="46" width="52" height="16" fill="#E1A837" stroke="#38370D" stroke-width="2" />
+                        <line x1="210" y1="18" x2="210" y2="46" stroke="#FAEED9" stroke-width="4" />
+                        <ellipse cx="210" cy="18" rx="18" ry="5" fill="#E1A837" />
+                        <ellipse cx="210" cy="27" rx="13" ry="4" fill="#E1A837" />
+                        <rect x="345" y="102" width="12" height="75" fill="#E1A837" />
+                        <rect x="382" y="102" width="12" height="75" fill="#E1A837" />
+                        <rect x="336" y="108" width="66" height="8" fill="#FAEED9" />
+                        <rect x="336" y="122" width="66" height="8" fill="#FAEED9" />
+                        <text x="275" y="22" fill="#E1A837" font-size="11" font-weight="800">Chattra (Umbrella)</text>
+                        <text x="115" y="54" fill="#FAEED9" font-size="11" font-weight="700">Harmika</text>
+                        <text x="210" y="114" text-anchor="middle" fill="#38370D" font-size="14" font-weight="800">ANDA (Dome)</text>
+                        <text x="210" y="166" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">MEDHI (Terrace)</text>
+                        <text x="369" y="96" text-anchor="middle" fill="#E1A837" font-size="11" font-weight="800">Torana</text>
+                    </svg>
+                </div>
+                <div class="lg:col-span-6 text-xs sm:text-sm space-y-1.5">
+                    <h3 class="font-serif font-bold text-lg text-gold mb-2">Parts of a Stupa</h3>
+                    <p>• <strong>Anda:</strong> Hemispherical dome</p>
+                    <p>• <strong>Torana:</strong> Arched Gateway (4 cardinal directions)</p>
+                    <p>• <strong>Medhi:</strong> Elevated circular terrace supporting Anda</p>
+                    <p>• <strong>Vedika:</strong> Railings | <strong>Harmika:</strong> Railed pavilion on top</p>
+                    <p>• <strong>Yasti &amp; Chattra:</strong> Spire &amp; Umbrella</p>
+                    <p>• <strong>Pradakshina patha:</strong> Circumambulatory walking path</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 10 -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 9 • Sacred Geography</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Important Monasteries &amp; 8 Holy Places of Buddhism</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl space-y-1.5">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Important Monasteries</span>
+                    <p>• <strong>Thiksey, Hemis &amp; Alchi Gompa:</strong> <strong class="quiz-item">Ladakh</strong></p>
+                    <p>• <strong>Rumtek:</strong> <strong class="quiz-item">Sikkim</strong> | <strong>Kye / Key Gompa:</strong> <strong class="quiz-item">Himachal Pradesh</strong></p>
+                    <p>• <strong>Namdroling Monastery</strong> (Bylakuppe, Karnataka): Also known as <strong class="quiz-item">"The Golden Temple"</strong>.</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl bg-gold/15">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">8 Holy Places of Buddhism</span>
+                    <div class="grid grid-cols-2 gap-2 mt-3 font-bold">
+                        <span>1. Lumbini</span><span>5. Sarnath</span>
+                        <span>2. Rajgir</span><span>6. Shravasti</span>
+                        <span>3. Bodh Gaya</span><span>7. Kushinagara</span>
+                        <span>4. Vaishali</span><span>8. Sankosia</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: YAKSHIS -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 10 • Buddhist Iconography</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">5 Important Yakshi &amp; Sculpture Figures</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block">1. Hariti</strong>Bloodthirsty yakshi converted by Buddha into a <strong>benevolent maternal figure</strong>.</div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block">2. Gaj Lakshmi</strong>Goddess of good fortune (or Maya, mother of Buddha, surrounded by <strong>lotuses &amp; elephants</strong>).</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark"><strong class="text-dark block">3. Didarganj Yakshi</strong>Polished stone statue, <strong>Patna Museum (Bihar)</strong>. Right hand holds fly whisk <strong class="quiz-item">"Chauri"</strong>; lower garment <strong class="quiz-item">"Antari"</strong>.</div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block">4. Salabhanjika Yakshi</strong>Reference to Buddha's mother <strong>Maya</strong> under a <strong>sal tree</strong> giving birth.</div>
+                <div class="sub-card p-4 rounded-xl md:col-span-2 lg:col-span-2 bg-dark text-cream border-gold"><strong class="text-gold block">5. Prajnaparamita Yakshi</strong>Female deity in Buddhism — <strong>source of omniscience</strong> &amp; <strong>mother of all Buddhas</strong>.</div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 25 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (25 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 25</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- MY NOTES DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Ancient History • Jainism &amp; Buddhism Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">100% Zero-Omission Study Guide • Crafted for Fast Revision</span>
+        </div>
+    </footer>
+
+    <script>
+        function jumpToTopic(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase();
+            sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. What is the symbol of the 23rd Tirthankara Parshvanath?", options: ["Bull", "Shankh", "Serpent", "Lion"], answer: 2, exp: "1st Rishabh Dev = Bull, 22nd Arishtanemi = Shankh, 23rd Parshvanath = Serpent, 24th Mahavir = Lion." },
+            { q: "2. Which two Tirthankaras are mentioned in the Rigveda?", options: ["Parshvanath & Mahavir", "Rishabh Dev & Arishtanemi", "Rishabh Dev & Mahavir", "Arishtanemi & Parshvanath"], answer: 1, exp: "Rigveda mein sirf 1st (Rishabh Dev) aur 22nd (Arishtanemi) ka ullekh hai." },
+            { q: "3. Who was the first disciple of Vardhaman Mahavir?", options: ["Makkhali Gosala", "Jamali", "Bhadrabahu", "Sthulabhadra"], answer: 1, exp: "Mahavir ke damaad Jamali (Priyadarshana ke pati) unke pehle shishya the." },
+            { q: "4. Mahavir attained enlightenment under which tree and near which river?", options: ["Peepal, Niranjana", "Sal, Rijupalika", "Banyan, Ganga", "Sal, Yamuna"], answer: 1, exp: "Age 42 par Jambhikagrama (Bihar), Sal tree ke neeche, Rijupalika nadi ke kinare." },
+            { q: "5. Who founded the Ajivika sect believing in extreme fatalism?", options: ["Makkhali Gosala", "Sthulabhadra", "Upali", "Nagasena"], answer: 0, exp: "Makkhali Gosala ne Ajivika sect ki sthapna ki thi." },
+            { q: "6. Which 5th vow was added by Mahavir to Parshvanath's Chaturyama Dharma?", options: ["Ahimsa", "Satya", "Aparigraha", "Brahmacharya"], answer: 3, exp: "Parshvanath ke 4 vrat (Ahimsa, Satya, Asteya, Aparigraha) mein Mahavir ne Brahmacharya joda." },
+            { q: "7. In Jainism, what does 'Kaivalya' mean?", options: ["Death", "Monastery", "Enlightenment", "Karmic inflow"], answer: 2, exp: "Death = Moksha, Enlightenment = Kaivalya, Monastery = Basadis, Karmic inflow = Asrava." },
+            { q: "8. Chandragupta Maurya died via Sallekhana at Shravanabelagola with which leader?", options: ["Sthulabhadra", "Bhadrabahu", "Ananda", "Jamali"], answer: 1, exp: "Famine ke baad Bhadrabahu aur Chandragupta Maurya Karnataka (Chandragiri hills) gaye." },
+            { q: "9. Where was the 2nd Jain Council held in 512 AD?", options: ["Pataliputra", "Valabhi (Gujarat)", "Vaishali", "Rajgriha"], answer: 1, exp: "1st = Pataliputra (298 BC, Sthulabhadra); 2nd = Valabhi, Gujarat (512 AD)." },
+            { q: "10. Which Jain text specifically mentions the Mahajanapadas?", options: ["Kalpa Sutra", "Bhagavati Sutra", "Agam Sutra", "Tattvartha Sutra"], answer: 1, exp: "Bhagavati Sutra mein Mahajanapadas ka ullekh hai. Jain literature Prakrit mein likha gaya." },
+            { q: "11. Where is the 108 ft Statue of Ahimsa (Rishabh Dev) located?", options: ["Shravanabelagola", "Mt. Abu", "Mangi Tungi (Nashik)", "Khajuraho"], answer: 2, exp: "Statue of Ahimsa (108 ft) = Mangi Tungi, Nashik (MH). Bahubali (57 ft) = Shravanabelagola (KA)." },
+            { q: "12. Who was the first Bhikkhuni (Buddha's step-mother)?", options: ["Mahamaya", "Yashodhara", "Mahaprajapati Gautami", "Trishala"], answer: 2, exp: "Mahaprajapati Gautami pehli Bhikkhuni thi." },
+            { q: "13. Who was Gautam Buddha's first teacher?", options: ["Udraka Ramputra", "Alara Kalama", "Ananda", "Upali"], answer: 1, exp: "1st teacher = Alara Kalama, 2nd teacher = Udraka Ramputra." },
+            { q: "14. Which symbol represents Buddha's Great Departure (Mahabhinishkramana)?", options: ["Lotus", "Horse (Kanthak)", "Bodhi Tree", "Wheel"], answer: 1, exp: "Birth=Lotus/Bull, Departure=Horse (Kanthak), Nirvana=Bodhi tree, 1st Sermon=Wheel, Death=Stupa." },
+            { q: "15. Which Mudra signifies 'Touching the Earth' (Enlightenment)?", options: ["Abhaya", "Dhyana", "Bhumisparsha", "Varada"], answer: 2, exp: "Bhumisparsha Mudra Buddha ke Enlightenment (bhumi ko sparsh) ko darshati hai." },
+            { q: "16. Where and under whose patronage was the 3rd Buddhist Council held?", options: ["Rajgriha, Ajatshatru", "Vaishali, Kalashoka", "Pataliputra, Ashoka", "Kundalvana, Kanishka"], answer: 2, exp: "3rd Council = Pataliputra (250 BC), Patron Ashoka, President Moggaliputta Tissa." },
+            { q: "17. In which Buddhist Council did Buddhism split into Mahayana and Hinayana?", options: ["1st", "2nd", "3rd", "4th (Kundalvana, 72 AD)"], answer: 3, exp: "4th Council (72 AD, Kanishka, Vasumitra) mein Mahayana & Hinayana split hua." },
+            { q: "18. Who compiled the Sutta Pitaka?", options: ["Upali", "Ananda", "Mahakasyapa", "Buddhaghosa"], answer: 1, exp: "Sutta Pitaka (5 Nikayas) Ananda ne compile kiya." },
+            { q: "19. 'Milindpanho' is a dialogue between Milinda and which monk?", options: ["Mahanama", "Ashvaghosha", "Nagasena", "Buddhaghosa"], answer: 2, exp: "Milindpanho (Pali) = Milinda aur Nagasena ka dialogue." },
+            { q: "20. Who wrote 'Buddhacharita' in Sanskrit?", options: ["Nagasena", "Ashvaghosha", "Buddhaghosa", "Mahanama"], answer: 1, exp: "Buddhacharita = Ashvaghosha (Sanskrit). Visuddhimagga = Buddhaghosa (Pali)." },
+            { q: "21. Which Bodhisattva represents the 'Future Buddha'?", options: ["Avalokitesvara", "Manjusri", "Vajrapani", "Maitreya"], answer: 3, exp: "Avalokitesvara=Compassion, Manjusri=Wisdom, Vajrapani=Power, Maitreya=Future Buddha." },
+            { q: "22. Which is the LARGEST Buddhist Stupa in India and in the WORLD respectively?", options: ["Sanchi & Kesariya", "Kesariya & Borobudur", "Amaravati & Sanchi", "Dhamek & Borobudur"], answer: 1, exp: "Kesariya (Bihar, Ashoka) = Largest in India. Borobudur (Java, Indonesia) = Largest in World." },
+            { q: "23. Who added the 4 toranas (gateways) to Sanchi Stupa?", options: ["Ashoka", "Shungas", "Satavahanas", "Guptas"], answer: 2, exp: "Built by Ashoka, sandstone enlargement by Shungas, 4 toranas added by Satavahanas (1st C BCE)." },
+            { q: "24. Namdroling Monastery ('The Golden Temple') is located in which state?", options: ["Ladakh", "Sikkim", "Himachal Pradesh", "Karnataka"], answer: 3, exp: "Namdroling Monastery Bylakuppe, Karnataka mein hai." },
+            { q: "25. In the Didarganj Yakshi statue, what is the fly whisk held in the right hand called?", options: ["Antari", "Chauri", "Harmika", "Anda"], answer: 1, exp: "Right hand fly whisk = 'Chauri'; lower garment = 'Antari' (Patna Museum)." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_jainism_buddhism_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .trick-box, main table tbody tr, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'TR' && el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const html = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                if (t.tagName === 'TR') { const tr = document.createElement('tr'); tr.className = 'student-custom-note-wrapper'; const td = document.createElement('td'); td.colSpan = t.children.length||2; td.innerHTML = html; tr.appendChild(td); t.insertAdjacentElement('afterend', tr); }
+                else { const d = document.createElement('div'); d.className = 'student-custom-note-wrapper'; d.innerHTML = html; t.appendChild(d); }
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Jainism_Buddhism_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>
