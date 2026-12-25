@@ -48,29 +48,33 @@
   }
 
   .dark {
-    /* 🌑 Deep Obsidian & Cosmic Slate Premium Dark Theme */
+    /* 🌑 High-Contrast Matte Charcoal & Lemon-Gold Yellow Dark Theme */
     color-scheme: dark;
-    --color-background: #090A12;
-    --color-primary: #F8FAFC;
-    --color-primary-accent: #3B82F6;
-    --color-accent-light: rgba(59, 130, 246, 0.15);
-    --color-secondary-accent: #6366F1;
-    --color-tertiary-accent: #38BDF8;
-    --color-surface: #0F1322;
-    --color-surface-soft: #141828;
-    --color-border: rgba(255, 255, 255, 0.08);
-    --color-text-primary: #F8FAFC;
-    --color-text-secondary: #94A3B8;
-    --color-text-muted: #64748B;
-    --color-success: #22C55E;
-    --color-warning: #F59E0B;
-    --color-error: #EF4444;
-    --color-teal: #14B8A6;
-    --color-magenta: #EC4899;
-    --color-orange: #F97316;
-    --color-indigo: #6366F1;
-    --color-purple: #A855F7;
-    --color-azure: #0EA5E9;
+    accent-color: #FCEB3A;
+    --color-background: #141414;
+    --color-primary: #FFFFFF;
+    --color-primary-accent: #FCEB3A;
+    --color-accent-light: rgba(252, 235, 58, 0.14);
+    --color-secondary-accent: #FCEB3A;
+    --color-tertiary-accent: #FFF370;
+    --color-surface: #242424;
+    --color-surface-soft: #2E2E2E;
+    --color-border: #424242;
+    --color-text-primary: #FFFFFF;
+    --color-text-secondary: #D4D4D4;
+    --color-text-muted: #B5B5B5;
+    --color-success: #4ADE80;
+    --color-warning: #FCEB3A;
+    --color-error: #F87171;
+    --color-teal: #2DD4BF;
+    --color-magenta: #F472B6;
+    --color-orange: #FCEB3A;
+    --color-indigo: #FCEB3A;
+    --color-purple: #FCEB3A;
+    --color-azure: #60A5FA;
+    --hc-scrollbar-thumb: #7A7A7A;
+    --hc-scrollbar-thumb-hover: #FCEB3A;
+    --hc-scrollbar-track: #141414;
   }
 
   .warm-cream {
@@ -101,8 +105,8 @@
   }
 
   .dark ::selection {
-    background-color: rgba(225, 168, 55, 0.45) !important;
-    color: #FAEED9 !important;
+    background-color: #FCEB3A !important;
+    color: #141414 !important;
   }
 
   .warm-cream ::selection,
@@ -172,13 +176,16 @@
     color: #0F172A !important;
   }
 
-  .dark body {
-    background-color: #08090C !important;
-    background-image: 
-      radial-gradient(ellipse at 50% -10%, rgba(234, 88, 12, 0.06) 0%, transparent 55%),
-      radial-gradient(ellipse at 95% 85%, rgba(161, 161, 170, 0.03) 0%, transparent 45%) !important;
-    background-attachment: fixed !important;
-    color: #F4F4F5 !important;
+  .dark body,
+  html.dark body {
+    background-color: #141414 !important;
+    background-image: none !important;
+    color: #FFFFFF !important;
+  }
+
+  html.dark :focus-visible {
+    outline: 2px solid #FCEB3A;
+    outline-offset: 2px;
   }
 
   /* 📜 Refined Warm Parchment Linen Theme (#F3ECE0, #FFFDF9, #C2591A, #211810) */
@@ -1111,20 +1118,20 @@
     color: #0F172A !important;
   }
 
-  /* 2. DARK MODE SIDEBAR (Architectural Obsidian matching #08090C canvas) */
+  /* 2. DARK MODE SIDEBAR (Matte Charcoal Graphite #242424 + #FCEB3A Accent) */
   .dark aside,
   html.dark aside {
-    background-color: #0B0C10 !important;
-    background: #0B0C10 !important;
-    border-right: 1px solid rgba(255, 255, 255, 0.06) !important;
-    box-shadow: 1px 0 0 rgba(255, 255, 255, 0.02) !important;
-    color: #F4F4F5 !important;
+    background-color: #242424 !important;
+    background: #242424 !important;
+    border-right: 1px solid #3F3F3F !important;
+    box-shadow: none !important;
+    color: #FFFFFF !important;
   }
 
   .dark aside .sidebar-header-bar,
   html.dark aside .sidebar-header-bar {
-    border-color: rgba(255, 255, 255, 0.06) !important;
-    background-color: #0B0C10 !important;
+    border-color: #3F3F3F !important;
+    background-color: #242424 !important;
   }
 
   .dark aside .sidebar-inner-container,
@@ -1133,9 +1140,9 @@
   html.dark aside .sidebar-inner-container,
   html.dark aside .sidebar-scroll-rail,
   html.dark aside .sidebar-bottom-bar {
-    background-color: #0B0C10 !important;
-    background: #0B0C10 !important;
-    color: #F4F4F5 !important;
+    background-color: #242424 !important;
+    background: #242424 !important;
+    color: #FFFFFF !important;
   }
 
   .dark aside .sidebar-title,
@@ -1145,7 +1152,7 @@
 
   .dark aside .sidebar-subtitle,
   html.dark aside .sidebar-subtitle {
-    color: #FBBF24 !important;
+    color: #FCEB3A !important;
   }
 
   .dark aside .sidebar-section-header,
@@ -1153,7 +1160,7 @@
     background-color: transparent !important;
     background: transparent !important;
     border: none !important;
-    color: #A1A1AA !important;
+    color: #B5B5B5 !important;
     font-size: 11px !important;
     font-weight: 800 !important;
     letter-spacing: 0.08em !important;
@@ -1162,7 +1169,7 @@
 
   .dark aside .sidebar-section-header:hover,
   html.dark aside .sidebar-section-header:hover {
-    color: #FFFFFF !important;
+    color: #FCEB3A !important;
   }
 
   .dark aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]),
@@ -1173,7 +1180,7 @@
     background: transparent !important;
     border: none !important;
     border-color: transparent !important;
-    color: #D4D4D8 !important;
+    color: #E5E5E5 !important;
     border-radius: 1rem !important;
     box-shadow: none !important;
     font-weight: 500 !important;
@@ -1181,41 +1188,41 @@
 
   .dark aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]) svg,
   html.dark aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]) svg {
-    color: #A1A1AA !important;
+    color: #D4D4D4 !important;
   }
 
   .dark aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover,
   .dark aside button[data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover,
   html.dark aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover,
   html.dark aside button[data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover {
-    background-color: rgba(255, 255, 255, 0.06) !important;
-    background: rgba(255, 255, 255, 0.06) !important;
-    color: #FFFFFF !important;
+    background-color: #333333 !important;
+    background: #333333 !important;
+    color: #FCEB3A !important;
   }
 
   .dark aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover svg,
   html.dark aside [data-sidebar-item="true"]:not([data-sidebar-active="true"]):hover svg {
-    color: #FFFFFF !important;
+    color: #FCEB3A !important;
   }
 
   .dark aside [data-sidebar-active="true"],
   .dark aside button[data-sidebar-active="true"],
   html.dark aside [data-sidebar-active="true"],
   html.dark aside button[data-sidebar-active="true"] {
-    background-color: rgba(234, 88, 12, 0.14) !important;
-    background: linear-gradient(135deg, rgba(249, 115, 22, 0.18) 0%, rgba(245, 158, 11, 0.09) 100%) !important;
-    border: 1px solid rgba(251, 146, 60, 0.3) !important;
-    color: #FDBA74 !important;
-    border-radius: 0.9rem !important;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 4px 14px -4px rgba(234, 88, 12, 0.25) !important;
-    font-weight: 700 !important;
+    background-color: #FCEB3A !important;
+    background: #FCEB3A !important;
+    border: 1px solid #FCEB3A !important;
+    color: #141414 !important;
+    border-radius: 0.75rem !important;
+    box-shadow: none !important;
+    font-weight: 800 !important;
   }
 
   .dark aside [data-sidebar-active="true"] *,
   .dark aside button[data-sidebar-active="true"] *,
   html.dark aside [data-sidebar-active="true"] *,
   html.dark aside button[data-sidebar-active="true"] * {
-    color: #FDBA74 !important;
+    color: #141414 !important;
   }
 
   .dark aside [data-sidebar-logout="true"],
@@ -3289,9 +3296,9 @@ html:not(.dark):not(.warm-cream) .homographs-hero-banner {
 }
 
 html.dark .study-hub-hero-banner {
-  background: linear-gradient(135deg, #090A14 0%, #0E1224 50%, #06070E 100%) !important;
-  border-color: rgba(255, 255, 255, 0.12) !important;
-  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.7) !important;
+  background: #242424 !important;
+  border-color: #4A4A4A !important;
+  box-shadow: none !important;
   color: #FFFFFF !important;
 }
 
@@ -3341,8 +3348,14 @@ html.warm-cream .homographs-hero-banner .study-hub-banner-subtitle {
 /* ═══════════════════════════════════════════════════════════════
    MOCK TRACKER HERO BANNER (COSMIC MIDNIGHT OBSIDIAN & 3D BUTTONS)
    ═══════════════════════════════════════════════════════════════ */
+html.dark .mock-hero-banner {
+  background: #242424 !important;
+  border-color: #4A4A4A !important;
+  box-shadow: none !important;
+  color: #FFFFFF !important;
+}
+
 .mock-hero-banner,
-html.dark .mock-hero-banner,
 html.warm-cream .mock-hero-banner {
   background: linear-gradient(135deg, #0D1022 0%, #090B17 50%, #060812 100%) !important;
   border-color: rgba(255, 255, 255, 0.14) !important;
@@ -3639,19 +3652,24 @@ html:not(.warm-cream) .study-hub-hero-banner .study-hub-pill-badge {
 .dark .dark\:bg-\[\#07080B\],
 .dark .dark\:bg-black,
 .dark .dark\:bg-\[\#121316\],
-.dark .dark\:bg-\[\#12141A\] {
-  background-color: #1A1B26 !important;
+.dark .dark\:bg-\[\#12141A\],
+.dark .dark\:bg-\[\#090A12\],
+.dark .dark\:bg-\[\#050814\] {
+  background-color: #141414 !important;
 }
 
-/* Card & Surface Normalizers */
+/* Card & Surface Normalizers (Matte Graphite #242424) */
 .dark .dark\:bg-\[\#18181D\],
 .dark .dark\:bg-\[\#141418\],
 .dark .dark\:bg-\[\#151713\],
 .dark .dark\:bg-\[\#161616\],
 .dark .dark\:bg-\[\#171717\],
 .dark .dark\:bg-\[\#1A1A1A\],
-.dark .dark\:bg-\[\#222222\] {
-  background-color: #24283B !important;
+.dark .dark\:bg-\[\#222222\],
+.dark .dark\:bg-\[\#0F1322\],
+.dark .dark\:bg-\[\#0C1228\],
+.dark .dark\:bg-\[\#131522\] {
+  background-color: #242424 !important;
 }
 
 /* Elevated / Input normalizers */
@@ -3659,11 +3677,13 @@ html:not(.warm-cream) .study-hub-hero-banner .study-hub-pill-badge {
 .dark .dark\:bg-\[\#1D201A\],
 .dark .dark\:bg-\[\#1E1E1E\],
 .dark .dark\:bg-\[\#252525\],
-.dark .dark\:bg-\[\#2A2A2A\] {
-  background-color: #292E42 !important;
+.dark .dark\:bg-\[\#2A2A2A\],
+.dark .dark\:bg-\[\#141828\],
+.dark .dark\:bg-\[\#131B38\] {
+  background-color: #2E2E2E !important;
 }
 
-/* Border normalizers */
+/* Border normalizers (Crisp Neutral Hairlines) */
 .dark .dark\:border-\[\#272730\],
 .dark .dark\:border-\[\#30342B\],
 .dark .dark\:border-\[\#2A2A2A\],
@@ -3672,7 +3692,7 @@ html:not(.warm-cream) .study-hub-hero-banner .study-hub-pill-badge {
 .dark .dark\:border-\[\#252525\],
 .dark .dark\:border-\[\#24283B\],
 .dark .dark\:border-\[\#222\] {
-  border-color: #2E344E !important;
+  border-color: #424242 !important;
 }
 
 /* Text Primary / Headings in Dark Mode */
@@ -3694,11 +3714,11 @@ html:not(.warm-cream) .study-hub-hero-banner .study-hub-pill-badge {
 .dark .text-\[\#64748B\],
 .dark .text-\[\#6B7280\],
 .dark .text-\[\#787C99\] {
-  color: #CBD5E1 !important;
+  color: #D4D4D4 !important;
 }
 
 .dark .dark\:text-\[\#787C99\] {
-  color: #94A3B8 !important;
+  color: #B5B5B5 !important;
 }
 
 /* Pure OLED Pitch Black Contrast Tuning (High-Contrast Eye Comfort) */
@@ -3728,38 +3748,56 @@ html:not(.warm-cream) .study-hub-hero-banner .study-hub-pill-badge {
   opacity: 0.95 !important;
 }
 
-/* Accent #7AA2F7 Colors */
+/* High-Contrast Accent #FCEB3A Colors in Dark Mode */
 .dark .dark\:text-\[\#8B5CF6\],
 .dark .dark\:text-\[\#A4B879\],
 .dark .dark\:text-brand-500 {
-  color: #7AA2F7 !important;
+  color: #FCEB3A !important;
 }
 
 .dark .dark\:border-\[\#8B5CF6\],
 .dark .dark\:border-\[\#A4B879\] {
-  border-color: #7AA2F7 !important;
+  border-color: #FCEB3A !important;
 }
 
 .dark .dark\:bg-\[\#8B5CF6\],
 .dark .dark\:bg-\[\#A4B879\] {
-  background-color: #7AA2F7 !important;
+  background-color: #FCEB3A !important;
+  color: #141414 !important;
 }
 
 .dark .dark\:hover\:text-\[\#8B5CF6\]:hover,
 .dark .dark\:hover\:text-\[\#A4B879\]:hover {
-  color: #7AA2F7 !important;
+  color: #FCEB3A !important;
 }
 
 .dark .dark\:hover\:bg-\[\#354126\]:hover,
 .dark .dark\:bg-\[\#354126\],
 .dark .dark\:bg-\[\#8B5CF6\]\/20,
 .dark .dark\:bg-\[\#8B5CF6\]\/15 {
-  background-color: rgba(122, 162, 247, 0.18) !important;
+  background-color: rgba(252, 235, 58, 0.14) !important;
 }
 
 .dark .dark\:border-\[\#8B5CF6\]\/30,
 .dark .dark\:border-\[\#8B5CF6\]\/40 {
-  border-color: rgba(122, 162, 247, 0.35) !important;
+  border-color: rgba(252, 235, 58, 0.55) !important;
+}
+
+/* High-Contrast Dark Scrollbar (standard scrollbar-color + legacy WebKit fallback) */
+html.dark {
+  scrollbar-color: var(--hc-scrollbar-thumb, #7A7A7A) var(--hc-scrollbar-track, #141414);
+}
+
+@supports not (scrollbar-color: auto) {
+  html.dark ::-webkit-scrollbar-track {
+    background: var(--hc-scrollbar-track, #141414);
+  }
+  html.dark ::-webkit-scrollbar-thumb {
+    background: var(--hc-scrollbar-thumb, #7A7A7A);
+  }
+  html.dark ::-webkit-scrollbar-thumb:hover {
+    background: var(--hc-scrollbar-thumb-hover, #FCEB3A);
+  }
 }
 
 /* ================================================================= */
@@ -3783,7 +3821,7 @@ html:not(.warm-cream) .study-hub-hero-banner .study-hub-pill-badge {
   background: rgba(133, 135, 126, 0.5);
 }
 .dark ::-webkit-scrollbar-thumb:hover {
-  background: rgba(122, 162, 247, 0.6);
+  background: rgba(252, 235, 58, 0.85);
 }
 .no-scrollbar::-webkit-scrollbar {
   display: none;
@@ -5672,10 +5710,10 @@ html[data-theme-anim="dark-to-light"]::view-transition-new(root) {
 
 @keyframes pulseGlow3D {
   0%, 100% {
-    filter: drop-shadow(0 2px 12px rgba(249, 115, 22, 0.42)) drop-shadow(0 0 22px rgba(245, 158, 11, 0.2));
+    filter: drop-shadow(0 2px 10px rgba(252, 235, 58, 0.28));
   }
   50% {
-    filter: drop-shadow(0 4px 20px rgba(251, 146, 60, 0.65)) drop-shadow(0 0 32px rgba(249, 115, 22, 0.34));
+    filter: drop-shadow(0 4px 18px rgba(252, 235, 58, 0.48));
   }
 }
 
@@ -5705,7 +5743,7 @@ html[data-theme-anim="dark-to-light"]::view-transition-new(root) {
 }
 
 .animate-gold-flow {
-  background-image: linear-gradient(135deg, #FEF08A 0%, #FBBF24 28%, #FB923C 54%, #F97316 78%, #FDE68A 100%);
+  background-image: linear-gradient(135deg, #FFF8A6 0%, #FCEB3A 45%, #FDE047 75%, #FFF8A6 100%);
   background-size: 200% 200%;
   animation: goldLiquidFlow 4.5s ease-in-out infinite;
   -webkit-background-clip: text;
@@ -6106,24 +6144,24 @@ html:not(.dark):not(.warm-cream) .fixed-prepositions-root .fixed-prep-master-btn
   color: #065F46 !important;
 }
 
-/* ─── 3. DARK THEME (Deep Obsidian #0B0D14 / #121422) ─── */
+/* ─── 3. DARK THEME (High-Contrast Matte Charcoal #141414 / #242424 + #FCEB3A) ─── */
 html.dark .fixed-prepositions-root .fixed-prep-cluster-card,
 html.dark .fixed-prepositions-root .fixed-prep-box {
-  background-color: #0B0D14 !important;
-  border-color: rgba(255, 255, 255, 0.12) !important;
-  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5) !important;
+  background-color: #242424 !important;
+  border-color: #424242 !important;
+  box-shadow: none !important;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-card {
-  background-color: #121422 !important;
-  border-color: rgba(255, 255, 255, 0.08) !important;
-  color: #F8FAFC !important;
+  background-color: #1B1B1B !important;
+  border-color: #424242 !important;
+  color: #FFFFFF !important;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-card:hover {
-  background-color: #16182B !important;
-  border-color: rgba(56, 189, 248, 0.5) !important;
-  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.7) !important;
+  background-color: #2E2E2E !important;
+  border-color: #FCEB3A !important;
+  box-shadow: none !important;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-word {
@@ -6131,18 +6169,18 @@ html.dark .fixed-prepositions-root .fixed-prep-word {
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-label {
-  color: #94A3B8 !important;
+  color: #D4D4D4 !important;
   font-weight: 700 !important;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-hindi-box {
-  background-color: rgba(255, 255, 255, 0.04) !important;
-  border-color: rgba(255, 255, 255, 0.08) !important;
+  background-color: #2A2A2A !important;
+  border-color: #4A4A4A !important;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-hindi-text {
-  color: #FCD34D !important; /* Radiant vivid gold on dark */
-  text-shadow: 0 0 12px rgba(252, 211, 77, 0.25);
+  color: #FCEB3A !important;
+  text-shadow: none;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-english-text {

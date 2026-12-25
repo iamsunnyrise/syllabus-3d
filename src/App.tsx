@@ -837,7 +837,7 @@ export const App: React.FC = () => {
   }
 
   return (
-    <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#F6F7F9] dark:bg-[#08090C] warm-cream:bg-[#F3ECE0] text-[#0F172A] dark:text-[#F4F4F5] warm-cream:text-[#211810] ${
+    <div className={`min-h-screen flex flex-col transition-colors duration-300 relative bg-[#F6F7F9] dark:bg-[#141414] warm-cream:bg-[#F3ECE0] text-[#0F172A] dark:text-[#FFFFFF] warm-cream:text-[#211810] ${
       currentView === 'overview' ? 'lg:h-screen lg:overflow-hidden' : ''
     }`}>
       {/* 🖼️ User Custom Website Wallpaper Layer (Optional, GPU-Accelerated) */}
@@ -857,7 +857,7 @@ export const App: React.FC = () => {
             style={{
               backgroundColor:
                 theme === 'dark'
-                  ? `rgba(9, 10, 18, ${customBackground.overlayDim / 100})`
+                  ? `rgba(20, 20, 20, ${customBackground.overlayDim / 100})`
                   : theme === 'warm-cream'
                   ? `rgba(243, 236, 224, ${customBackground.overlayDim / 100})`
                   : `rgba(255, 251, 247, ${customBackground.overlayDim / 100})`
@@ -866,11 +866,8 @@ export const App: React.FC = () => {
         </div>
       ) : (
         <>
-          {/* 🌑 Refined Obsidian Charcoal Ambient Canvas (Dark Mode, GPU-Accelerated) */}
-          <div className="hidden dark:block fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#08090C]">
-            <div className="absolute -top-44 left-1/2 -translate-x-1/2 w-[900px] h-[420px] bg-gradient-to-b from-orange-500/[0.06] via-amber-400/[0.025] to-transparent rounded-full blur-[150px]" />
-            <div className="absolute bottom-0 right-0 w-[520px] h-[420px] bg-zinc-400/[0.03] rounded-full blur-[160px]" />
-          </div>
+          {/* 🌑 High-Contrast Matte Charcoal Canvas (Dark Mode, GPU-Accelerated) */}
+          <div className="hidden dark:block fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-[#141414]" />
 
           {/* ☀️ White & Warm Orange Gradient Atmospheric Mesh (Light Mode Only, GPU-Accelerated) */}
           <div className="block dark:hidden warm-cream:hidden fixed inset-0 pointer-events-none z-0 overflow-hidden select-none print:hidden bg-gradient-to-b from-white via-[#FFFBF6] to-[#FFF4E8]">
