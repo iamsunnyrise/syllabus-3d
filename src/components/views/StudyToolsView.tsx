@@ -420,7 +420,7 @@ const DEFAULT_VOCAB_DATA: VocabItem[] = [
 // -------------------------------------------------------------
 interface GaTopic {
   id: string;
-  subject: 'Polity' | 'History' | 'Geography' | 'Science' | 'Static GK';
+  subject: 'Polity' | 'History' | 'Economics' | 'Geography' | 'Science' | 'Static GK';
   title: string;
   badge: string;
   keyPoints: { label: string; detail: string }[];
@@ -1253,6 +1253,28 @@ const GA_TOPICS: GaTopic[] = [
       { label: '1942', detail: 'Quit India Movement launched on 8 August ("Do or Die" call by Gandhi).' }
     ],
     summaryNote: 'Governor-Generals: Warren Hastings (1st GG of Bengal), William Bentinck (1st GG of India), Lord Canning (1st Viceroy of India).'
+  },
+  {
+    id: 'ga-economics-basics-of-economy',
+    subject: 'Economics',
+    title: 'Basics of Economy (Micro, Macro & Sectors)',
+    badge: 'Chapter 01 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/basics_of_economy.html',
+    isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/basics-of-economy.jpg',
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Scarcity & Animal Spirits', detail: 'Lionel Robbins: relationship between limited resources & unlimited wants. Animal spirits quotes: J. M. Keynes (decisions result of animal spirits), Robert J. Shiller (active govt role), Manmohan Singh (revive animal spirit).' },
+      { label: '02. Micro vs Macro Economics', detail: 'Macro = Top-down, entire economy (GDP, inflation, fiscal policy, unemployment); Father: J. M. Keynes (England, 1936). Micro = Bottom-up, individuals/firms (pricing, demand-supply); Adam Smith (1776) & Alfred Marshall (1890).' },
+      { label: '03. 3 Economic Systems', detail: 'Capitalist (USA: private, profit, market, unequal), Socialist / Central Planned (USSR, N. Korea: state, welfare; Karl Marx — Das Kapital & Communist Manifesto), Mixed (India: public + private, limited freedom). Spillover effect: Great US Depression.' },
+      { label: '04. 3 Pioneer Economists', detail: 'Adam Smith (Wealth of Nations 1776: Invisible Hand, Laissez-faire), Alfred Marshall (Principles of Economics 1890: elasticity, consumer surplus, partial equilibrium), J. M. Keynes (General Theory 1936: fiscal policy & public spending).' },
+      { label: '05. 4 Types of Goods (2×2)', detail: 'Private (Excl+Rival: food, car), Club (Excl+Non-Rival: cinema, Netflix), Common Pool (Non-Excl+Rival: ocean fish, timber, coal), Public (Non-Excl+Non-Rival: defense, air, street lights). Opportunity Cost (sunlight ≈ 0) & Free Rider Problem.' },
+      { label: '06. 5 Sectors & Census 2011', detail: 'Primary (Red Collar; agri 70–75% colonial), Secondary (Blue Collar; manufacturing), Tertiary (White Collar; Transport = Derived Service), Quaternary (Knowledge), Quinary (Gold Collar). Census 2011: Primary LFPR 54.6% (14.39% GDP), Secondary 24.3% (31.46%), Tertiary 21.1% (54.15% GDP). Female Primary: 62.8% vs men 43.6%.' },
+      { label: '07. Organized/Unorganized & Real/Financial', detail: 'Organized follows Factories, Minimum Wages, Gratuity & Shops Acts; PF/paid leave & trade unions. Unorganized lacks rules & unions. Real sector = physical production (land, labour); Financial = stocks, mutual funds, banking.' },
+      { label: '08. Ownership, Views & Parallel Economy', detail: 'Public (BHEL, SAIL, ONGC — taxes/welfare; free-rider challenge) vs Private (Reliance, Wipro, ITC — profit/innovation; job insecurity). Normative ("what ought to be", opinions) vs Positive ("what is", verifiable facts). Parallel Economy = illicit black money.' }
+    ],
+    summaryNote: 'SSC Traps: Transport = Derived Service. Census 2011: Highest LFPR = Primary (54.6%), Highest GDP = Tertiary (54.15%). Netflix = Club Good; Ocean fish = Common Pool; Street light = Public Good (Free Rider). Normative = should / ought to be; Positive = verifiable data.'
   },
   {
     id: 'ga3',
@@ -4511,7 +4533,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 type="text"
                 value={gaSearch}
                 onChange={e => setGaSearch(e.target.value)}
-                placeholder="Search polity, history, geography, science..."
+                placeholder="Search polity, history, economics, geography, science..."
                 aria-label="Search General Awareness chapters"
                 className="w-full pl-10 pr-9 py-2.5 text-xs sm:text-sm rounded-xl bg-slate-50 dark:bg-[#171A22] border border-slate-200/90 dark:border-white/[0.09] text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#EA580C]/35 focus:border-[#EA580C] transition-all"
               />
@@ -4529,7 +4551,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
 
             {/* Subject Filter Pills with Live Counts */}
             <div className="flex flex-wrap items-center gap-1.5 py-0.5">
-              {(['All', 'Polity', 'History', 'Geography', 'Science', 'Static GK'] as const).map(subj => {
+              {(['All', 'Polity', 'History', 'Economics', 'Geography', 'Science', 'Static GK'] as const).map(subj => {
                 const count = subj === 'All'
                   ? GA_TOPICS.length
                   : GA_TOPICS.filter(t => t.subject === subj).length;
@@ -4614,8 +4636,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               </button>
             </div>
           ) : (() => {
-            const posterTopics = filteredGaTopics.filter(t => t.subject === 'Polity' || t.subject === 'History');
-            const otherTopics = filteredGaTopics.filter(t => t.subject !== 'Polity' && t.subject !== 'History');
+            const posterTopics = filteredGaTopics.filter(t => t.subject === 'Polity' || t.subject === 'History' || t.subject === 'Economics');
+            const otherTopics = filteredGaTopics.filter(t => t.subject !== 'Polity' && t.subject !== 'History' && t.subject !== 'Economics');
             const openGaModal = (topic: GaTopic, mode: 'notes' | 'practice') => {
               if (!topic.htmlFile) {
                 setExpandedGaId(topic.id);
@@ -4818,7 +4840,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                                 <span className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-black uppercase tracking-wider backdrop-blur-md border shadow-xs ${
                                   isPolity
                                     ? 'bg-[#EA580C]/90 text-white border-orange-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
-                                    : 'bg-amber-600/90 text-white border-amber-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
+                                    : topic.subject === 'Economics'
+                                      ? 'bg-teal-600/90 text-white border-teal-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
+                                      : 'bg-amber-600/90 text-white border-amber-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
                                 }`}>
                                   {topic.subject}
                                 </span>

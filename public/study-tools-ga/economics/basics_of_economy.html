@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basics of Economy (Economics) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Complete Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Basics of Economy</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search Keynes, goods, sector..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya table row par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% Complete PDF Coverage • Hinglish Notes
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Basics of <span class="text-gold underline decoration-olive">Economy</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        Scarcity &amp; <strong class="text-gold">Animal Spirits</strong> se lekar <strong class="text-gold">Micro vs Macro Economics</strong>, Economic Systems (Capitalist, Socialist, Mixed), 3 Pioneer Economists, <strong class="text-gold">Excludability × Rivalry Goods Matrix</strong>, 5 Sectors (Collar Jobs + Census 2011), Organized vs Unorganized, Real vs Financial, Public vs Private, Normative vs Positive aur <strong class="text-gold">Parallel Economy</strong> tak bilkul aasan Hinglish mein!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>2</strong> Branches (Micro/Macro)</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> Economic Systems</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Types of Goods</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> Activity Sectors</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 01 • ECONOMY</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Foundations &amp; Sectors</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Micro Father</span><span class="text-sm font-extrabold">Adam Smith</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Macro Father</span><span class="text-sm font-extrabold">J. M. Keynes</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Top LFPR</span><span class="text-sm font-extrabold">Primary 54.6%</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Top GDP</span><span class="text-sm font-extrabold">Tertiary 54.15%</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 Modules + 20 SSC PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">Definition &amp; Animal Spirits</h3><p class="text-xs text-olive mt-1">Lionel Robbins, Keynes, Shiller, Manmohan Singh</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">Micro vs Macro Economics</h3><p class="text-xs text-olive mt-1">Approach, scope, fathers, books &amp; examples</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">Economic Systems</h3><p class="text-xs text-olive mt-1">Capitalist, Socialist, Mixed, Marx &amp; Spillover</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">3 Pioneer Economists</h3><p class="text-xs text-olive mt-1">Adam Smith, Alfred Marshall &amp; J. M. Keynes</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">Classification of Goods</h3><p class="text-xs text-olive mt-1">2×2 Matrix, Opportunity Cost &amp; Free Rider</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">5 Sectors &amp; Census 2011</h3><p class="text-xs text-olive mt-1">Collar jobs, Derived service, LFPR vs GDP chart</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">Employment &amp; Real/Financial</h3><p class="text-xs text-olive mt-1">Organized vs Unorganized laws &amp; Tangible vs Assets</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">Ownership, Views &amp; Black Money</h3><p class="text-xs text-olive mt-1">Public/Private, Normative/Positive, Parallel</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Interactive SSC PYQ Practice Quiz (20 MCQs)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">Live score counter, instant answer check &amp; Hinglish explanations</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: DEFINITION, SCARCITY & ANIMAL SPIRITS -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Foundations • Core Meaning &amp; Quotes</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Economics Definition, Scarcity &amp; Animal Spirits</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch text-xs sm:text-sm">
+                <div class="lg:col-span-6 space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                        <strong class="block text-dark mb-1 text-sm"><i class="fa-solid fa-book-open text-olive mr-1.5"></i>What is Economics?</strong>
+                        <p>Economics is the study of how <strong>people, businesses, and governments</strong> use <strong class="quiz-item">limited resources</strong> to <strong>produce, distribute, and consume</strong> goods and services.</p>
+                        <p class="text-xs text-olive mt-1.5 font-semibold">Hinglish: Seemit sansadhano (limited resources) ko samajhdari se use karke zaruratein poori karne ka vigyan.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl bg-gold/25 border-2 border-gold">
+                        <span class="inline-block px-2 py-0.5 rounded bg-dark text-gold font-extrabold text-[11px] uppercase mb-1.5">Scarcity Definition (SSC Direct Q)</span>
+                        <h3 class="font-bold text-sm text-dark mb-1">Given by: <strong class="quiz-item">Lionel Robbins</strong></h3>
+                        <p class="italic font-semibold text-dark leading-relaxed">
+                            "Economics is the science that studies human behavior as a relationship between <strong class="quiz-item">limited resources and unlimited wants</strong>."
+                        </p>
+                    </div>
+                </div>
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl border-2 border-olive bg-cream flex flex-col justify-between gap-3">
+                    <div>
+                        <span class="inline-block px-2 py-0.5 rounded bg-olive text-cream font-extrabold text-[11px] uppercase mb-2"><i class="fa-solid fa-quote-left mr-1"></i>Key Wordings: "Animal Spirits"</span>
+                        <p class="text-xs text-olive font-semibold mb-3">Exam mein seedhe pucha jaata hai ki kaunsi statement kis economist ne di:</p>
+                        <div class="space-y-2.5">
+                            <div class="p-3 rounded-lg bg-gold/15 border border-olive/40">
+                                <p class="font-semibold text-dark italic">"Most of the decisions are taken as a result of animal spirits"</p>
+                                <span class="block text-right text-xs font-extrabold text-olive mt-1">— <strong class="quiz-item">John Maynard Keynes</strong></span>
+                            </div>
+                            <div class="p-3 rounded-lg bg-gold/15 border border-olive/40">
+                                <p class="font-semibold text-dark italic">"Managing animal spirits requires active role of the government"</p>
+                                <span class="block text-right text-xs font-extrabold text-olive mt-1">— <strong class="quiz-item">Robert J. Shiller</strong> (Nobel Prize-winning economist)</span>
+                            </div>
+                            <div class="p-3 rounded-lg bg-gold/15 border border-olive/40">
+                                <p class="font-semibold text-dark italic">"We need to revive the animal spirit in the country's economy"</p>
+                                <span class="block text-right text-xs font-extrabold text-olive mt-1">— <strong class="quiz-item">Manmohan Singh</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: BRANCHES OF ECONOMICS -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Branches of Economics</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Macroeconomics vs Microeconomics</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold text-dark mb-4">Economics is broadly divided into two main categories: <strong class="quiz-item">Macroeconomics</strong> and <strong class="quiz-item">Microeconomics</strong>.</p>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead class="bg-dark text-gold">
+                        <tr>
+                            <th class="p-3 w-1/6">Aspect</th>
+                            <th class="p-3 border-l border-olive/40 w-5/12">Macroeconomics (बड़ा स्तर)</th>
+                            <th class="p-3 border-l border-olive/40 w-5/12">Microeconomics (छोटा स्तर)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40">
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold text-dark">Definition</td>
+                            <td class="p-3 border-l border-olive/30">Studies the <strong>economy as a whole</strong>.</td>
+                            <td class="p-3 border-l border-olive/30">Studies <strong>individual consumers, firms, and markets</strong>.</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3 font-extrabold text-dark">Approach</td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">Top down</strong></td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">Bottom up</strong></td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold text-dark">Focus Area</td>
+                            <td class="p-3 border-l border-olive/30">Actions of governments and countries taken to influence broader economics like <strong>aggregate demand, aggregate supply, prices</strong>, etc.</td>
+                            <td class="p-3 border-l border-olive/30">Actions of individuals or businesses including concepts like <strong>demand, supply</strong>, etc.</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3 font-extrabold text-dark">Scope</td>
+                            <td class="p-3 border-l border-olive/30"><strong>Large-scale</strong>, entire economy.</td>
+                            <td class="p-3 border-l border-olive/30"><strong>Small-scale</strong>, specific sector.</td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold text-dark">Father &amp; Book</td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">J. M. Keynes</strong> (from England) — wrote <em>"General Theory of Employment, Interest and Money"</em> (1936).</td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">Adam Smith</strong> (Founding Father of Modern Economy) — <em>"The Wealth of Nations"</em> (1776).<br><span class="text-xs text-olive font-bold mt-1 block">• Father of Economy / Microeconomics: <strong class="quiz-item">Alfred Marshall</strong> — <em>"Principles of Economics"</em> (1890).</span></td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3 font-extrabold text-dark">Examples</td>
+                            <td class="p-3 border-l border-olive/30"><strong>GDP, inflation rates, fiscal policies, national income, unemployment rates</strong>.</td>
+                            <td class="p-3 border-l border-olive/30"><strong>Pricing of a product, consumer behavior, competition in a market</strong>.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="trick-box mt-4 p-3.5 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm">
+                <strong class="text-gold"><i class="fa-solid fa-lightbulb mr-1"></i> SSC Memory Trick:</strong> <strong>MI</strong>cro = <strong>I</strong>ndividual (Bottom-up, ek shop/product) | <strong>MA</strong>cro = <strong>A</strong>ggregate / All (Top-down, poora desh / GDP / Inflation).
+            </div>
+        </section>
+
+        <!-- MODULE 03: ECONOMIC SYSTEMS -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Ownership, Motive &amp; Government Role</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">3 Types of Economic Systems</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- Classification Flow Diagram SVG -->
+            <div class="mb-5 p-4 rounded-xl bg-dark text-cream border-2 border-gold flex flex-col items-center">
+                <span class="text-xs font-extrabold uppercase text-gold mb-2">Classification Basis Diagram</span>
+                <svg viewBox="0 0 680 120" class="w-full max-w-[660px] h-auto" role="img" aria-label="Economic system classified by ownership, motive and government role into Capitalist, Socialist and Mixed economy">
+                    <rect x="8" y="42" width="150" height="36" rx="8" fill="#E1A837" stroke="#FAEED9" stroke-width="2"/>
+                    <text x="83" y="65" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">Economic System</text>
+                    <path d="M158 60 H205 M205 22 V98 M205 22 H235 M205 60 H235 M205 98 H235" stroke="#E1A837" stroke-width="2.5" fill="none"/>
+                    <rect x="235" y="6" width="145" height="32" rx="6" fill="#FAEED9"/>
+                    <text x="307" y="27" text-anchor="middle" fill="#38370D" font-size="12" font-weight="700">1. Ownership</text>
+                    <rect x="235" y="44" width="145" height="32" rx="6" fill="#FAEED9"/>
+                    <text x="307" y="65" text-anchor="middle" fill="#38370D" font-size="12" font-weight="700">2. Motive</text>
+                    <rect x="235" y="82" width="145" height="32" rx="6" fill="#FAEED9"/>
+                    <text x="307" y="103" text-anchor="middle" fill="#38370D" font-size="12" font-weight="700">3. Govt. Role</text>
+                    <path d="M380 22 H410 M380 60 H410 M380 98 H410 M410 22 V98 M410 22 H440 M410 60 H440 M410 98 H440" stroke="#E1A837" stroke-width="2.5" fill="none"/>
+                    <rect x="440" y="6" width="230" height="32" rx="6" fill="#8D7A02" stroke="#FAEED9" stroke-width="1.5"/>
+                    <text x="555" y="27" text-anchor="middle" fill="#FAEED9" font-size="12" font-weight="800">1. Capitalist Economy (USA)</text>
+                    <rect x="440" y="44" width="230" height="32" rx="6" fill="#8D7A02" stroke="#FAEED9" stroke-width="1.5"/>
+                    <text x="555" y="65" text-anchor="middle" fill="#FAEED9" font-size="12" font-weight="800">2. Socialist Economy (USSR)</text>
+                    <rect x="440" y="82" width="230" height="32" rx="6" fill="#E1A837" stroke="#FAEED9" stroke-width="1.5"/>
+                    <text x="555" y="103" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">3. Mixed Economy (India)</text>
+                </svg>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead class="bg-dark text-gold">
+                        <tr>
+                            <th class="p-3">Criteria</th>
+                            <th class="p-3 border-l border-olive/40">Capitalist Economy</th>
+                            <th class="p-3 border-l border-olive/40">Socialist Economy</th>
+                            <th class="p-3 border-l border-olive/40">Mixed Economy</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40">
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold text-dark">Ownership</td>
+                            <td class="p-3 border-l border-olive/30">Private ownership</td>
+                            <td class="p-3 border-l border-olive/30">Public or State ownership</td>
+                            <td class="p-3 border-l border-olive/30"><strong>Public + Private ownership</strong></td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3 font-extrabold text-dark">Economic Motive</td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">Profit</strong></td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">Social welfare</strong></td>
+                            <td class="p-3 border-l border-olive/30"><strong>Both (Profit + Social welfare)</strong></td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold text-dark">Government Role</td>
+                            <td class="p-3 border-l border-olive/30">No role (Demand–supply)</td>
+                            <td class="p-3 border-l border-olive/30">Complete involvement</td>
+                            <td class="p-3 border-l border-olive/30">Limited role</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3 font-extrabold text-dark">Income Distribution</td>
+                            <td class="p-3 border-l border-olive/30">Unequal (High inequality)</td>
+                            <td class="p-3 border-l border-olive/30">Equal (Theoretically)</td>
+                            <td class="p-3 border-l border-olive/30">Less unequal</td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold text-dark">Economic Freedom</td>
+                            <td class="p-3 border-l border-olive/30">Complete</td>
+                            <td class="p-3 border-l border-olive/30">Lack of freedom</td>
+                            <td class="p-3 border-l border-olive/30">Limited freedom</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3 font-extrabold text-dark">Example</td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">USA</strong></td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">USSR, North Korea</strong></td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">India</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                    <strong class="block text-dark mb-1 text-sm">Socialist Economy (Central Planned Economy)</strong>
+                    <p>• Government controls and makes all decisions regarding production, exchange, and consumption of goods and services (e.g., <strong>USSR</strong>).</p>
+                    <p class="mt-1.5">• Concept of Socialism given by <strong class="quiz-item">Karl Marx</strong> (radical form of socialism). Key books: <strong class="quiz-item"><em>"Das Kapital"</em></strong> &amp; <strong class="quiz-item"><em>"The Communist Manifesto"</em></strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <strong class="block text-dark mb-1 text-sm">Spillover Effect</strong>
+                    <p>• Macroeconomics considers the <strong class="quiz-item">"spillover effect"</strong>, where an event in one part of the economy (or world) impacts others.</p>
+                    <p class="mt-1.5">• Classic Example: <strong>The Great US Depression</strong> affecting economies across the globe.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: 3 PIONEER ECONOMISTS -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Thinkers, Books &amp; Core Theories</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">3 Pioneer Economists (SSC Favorites)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 text-xs sm:text-sm">
+                <!-- Adam Smith -->
+                <div class="sub-card p-5 rounded-xl border-2 border-olive flex flex-col gap-2.5">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-0.5 rounded bg-dark text-gold font-extrabold text-[11px] uppercase">1776</span>
+                        <span class="text-xs font-bold text-olive">Classical</span>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-xl text-dark">Adam Smith</h3>
+                    <p class="text-xs font-bold text-olive">Known as: <strong class="quiz-item text-dark">Father of Microeconomics / Modern Economy</strong></p>
+                    <p class="bg-gold/25 px-3 py-1.5 rounded border border-olive/50 font-semibold"><strong>Key Work:</strong> <em class="quiz-item">The Wealth of Nations (1776)</em></p>
+                    <ul class="space-y-1.5 pt-1">
+                        <li>• <strong class="quiz-item">Invisible Hand:</strong> Markets regulate themselves through forces of demand and supply, leading to efficient outcomes.</li>
+                        <li>• <strong>Market Economy:</strong> Individuals pursuing their self-interest unintentionally promote overall economic welfare.</li>
+                        <li>• <strong class="quiz-item">Laissez-faire Policy:</strong> Advocated minimal government interference in economic activities.</li>
+                    </ul>
+                </div>
+                <!-- Alfred Marshall -->
+                <div class="sub-card p-5 rounded-xl border-2 border-olive flex flex-col gap-2.5">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-0.5 rounded bg-dark text-gold font-extrabold text-[11px] uppercase">1890</span>
+                        <span class="text-xs font-bold text-olive">Neo-Classical</span>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-xl text-dark">Alfred Marshall</h3>
+                    <p class="text-xs font-bold text-olive">Also Known as: <strong class="quiz-item text-dark">Father of Microeconomics</strong></p>
+                    <p class="bg-gold/25 px-3 py-1.5 rounded border border-olive/50 font-semibold"><strong>Key Work:</strong> <em class="quiz-item">Principles of Economics (1890)</em></p>
+                    <ul class="space-y-1.5 pt-1">
+                        <li>• Developed the <strong>modern theory of demand and supply</strong>.</li>
+                        <li>• Introduced <strong class="quiz-item">elasticity of demand</strong>.</li>
+                        <li>• Introduced <strong>consumer surplus</strong> and <strong>partial equilibrium analysis</strong>.</li>
+                    </ul>
+                </div>
+                <!-- J. M. Keynes -->
+                <div class="sub-card p-5 rounded-xl border-2 border-gold bg-gold/15 flex flex-col gap-2.5">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-0.5 rounded bg-dark text-gold font-extrabold text-[11px] uppercase">1936</span>
+                        <span class="text-xs font-bold text-dark">Keynesian</span>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-xl text-dark">John Maynard Keynes</h3>
+                    <p class="text-xs font-bold text-olive">Known as: <strong class="quiz-item text-dark">Father of Macroeconomics</strong> (England)</p>
+                    <p class="bg-cream px-3 py-1.5 rounded border border-dark font-semibold"><strong>Key Work:</strong> <em class="quiz-item">The General Theory of Employment, Interest and Money (1936)</em></p>
+                    <ul class="space-y-1.5 pt-1">
+                        <li>• Unlike strict Laissez-faire, argued <strong>government intervention is necessary</strong> to manage <strong class="quiz-item">"Animal spirits"</strong> and revive the economy during downturns.</li>
+                        <li>• Supported <strong>fiscal policy &amp; public spending</strong> to boost demand and employment.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: CLASSIFICATION OF GOODS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Excludability × Rivalry Matrix</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Classification of Goods (Very High Yield)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive">
+                    <h3 class="font-extrabold text-dark text-sm mb-1.5">Excludability (Paid)</h3>
+                    <p class="text-olive font-semibold mb-1.5">Kya kisi aise insaan ko rok sakte hain jisne pay nahi kiya?</p>
+                    <p>• <strong>Excludable:</strong> Must pay to use it (e.g., buying a ticket).</p>
+                    <p>• <strong>Non-Excludable:</strong> Cannot prevent anyone from using it (e.g., air, free YouTube videos).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive">
+                    <h3 class="font-extrabold text-dark text-sm mb-1.5">Rivalry (Limited)</h3>
+                    <p class="text-olive font-semibold mb-1.5">Kya ek ke use karne se doosre ke liye availability kam hoti hai?</p>
+                    <p>• <strong>Rivalrous:</strong> If I consume it, you cannot (e.g., eating an apple, limited edition car).</p>
+                    <p>• <strong>Non-Rivalrous:</strong> My consumption doesn't affect yours (e.g., watching a sunset, breathing air).</p>
+                </div>
+            </div>
+            <!-- 2x2 Goods Matrix -->
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead class="bg-dark text-gold">
+                        <tr>
+                            <th class="p-3 w-32"></th>
+                            <th class="p-3 border-l border-olive/40 text-center uppercase tracking-wider">Rivalrous (Limited)</th>
+                            <th class="p-3 border-l border-olive/40 text-center uppercase tracking-wider">Non-Rivalrous (Shared)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-dark">
+                        <tr>
+                            <th class="p-3 bg-olive text-cream font-extrabold text-center align-middle uppercase tracking-wider">Excludable<br><span class="text-[10px] font-semibold normal-case">(Pay to use)</span></th>
+                            <td class="p-4 border-l border-dark bg-cream align-top">
+                                <span class="inline-block px-2 py-0.5 rounded bg-dark text-gold font-extrabold text-xs uppercase mb-1.5">Private Goods</span>
+                                <p>• <strong class="quiz-item">Excludable &amp; Rivalrous</strong>. Paid for, and consumption reduces availability for others.</p>
+                                <p class="mt-1.5 text-olive font-semibold"><strong>Examples:</strong> Food, clothing, cars, parking spaces.</p>
+                            </td>
+                            <td class="p-4 border-l border-dark bg-gold/15 align-top">
+                                <span class="inline-block px-2 py-0.5 rounded bg-dark text-gold font-extrabold text-xs uppercase mb-1.5">Club Goods</span>
+                                <p>• <strong class="quiz-item">Excludable &amp; Non-Rivalrous</strong>. Paid for, but can be shared simultaneously without reducing supply.</p>
+                                <p class="mt-1.5 text-olive font-semibold"><strong>Examples:</strong> Cinemas, private parks, Netflix subscription.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th class="p-3 bg-dark text-gold font-extrabold text-center align-middle uppercase tracking-wider">Non-Excludable<br><span class="text-[10px] font-semibold text-cream/80 normal-case">(Free access)</span></th>
+                            <td class="p-4 border-l border-dark bg-gold/15 align-top">
+                                <span class="inline-block px-2 py-0.5 rounded bg-olive text-cream font-extrabold text-xs uppercase mb-1.5">Common Pool Resources</span>
+                                <p>• <strong class="quiz-item">Non-Excludable &amp; Rivalrous</strong>. Free to access, but finite supply (prone to depletion).</p>
+                                <p class="mt-1.5 text-olive font-semibold"><strong>Examples:</strong> Fish stocks in ocean, timber in forest, coal.</p>
+                            </td>
+                            <td class="p-4 border-l border-dark bg-cream align-top">
+                                <span class="inline-block px-2 py-0.5 rounded bg-olive text-cream font-extrabold text-xs uppercase mb-1.5">Public Goods</span>
+                                <p>• <strong class="quiz-item">Non-Excludable &amp; Non-Rivalrous</strong>. Free to all; one's use doesn't hurt another's.</p>
+                                <p class="mt-1.5 text-olive font-semibold"><strong>Examples:</strong> National defense, air, street lights, free-to-air TV.</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <strong class="block text-dark text-sm mb-1">Opportunity Cost (अवसर लागत)</strong>
+                    <p>The value of the <strong class="quiz-item">next best alternative given up</strong>. Natural resources like <strong>sunlight</strong> often have <strong>zero opportunity cost</strong> for the consumer.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                    <strong class="block text-dark text-sm mb-1">Free Rider Problem</strong>
+                    <p>A challenge with <strong class="quiz-item">Public Goods</strong> where people benefit <strong>without paying</strong> (e.g., using a street light without paying taxes).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: SECTORS BY NATURE OF ACTIVITIES + CENSUS 2011 -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Nature of Activities &amp; Census 2011 Data</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">5 Sectors of Economy &amp; Collar Jobs</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-dark">
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="font-serif font-extrabold text-lg text-dark">1. Primary Sector</h3>
+                        <span class="px-2 py-0.5 rounded bg-dark text-gold font-extrabold text-[10px] uppercase quiz-item">Red Collar</span>
+                    </div>
+                    <p class="mb-2">Directly dependent on the <strong>environment</strong>. In India, mostly agricultural activities.</p>
+                    <p class="font-semibold text-olive mb-2"><strong>Examples:</strong> Agriculture, Mining, Fishing, Raising livestock, Forestry, Hunting.</p>
+                    <div class="p-2.5 rounded-lg bg-gold/20 border border-olive/40 text-xs">
+                        <p>• During British colonial rule: <strong>85%</strong> population in villages; <strong>70–75%</strong> engaged in agriculture.</p>
+                        <p class="mt-1">• Agriculture = <strong>"The backbone of Indian Economy"</strong>.</p>
+                    </div>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-olive">
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="font-serif font-extrabold text-lg text-dark">2. Secondary Sector</h3>
+                        <span class="px-2 py-0.5 rounded bg-olive text-cream font-extrabold text-[10px] uppercase quiz-item">Blue Collar</span>
+                    </div>
+                    <p class="mb-2">Also called <strong>Manufacturing Sector</strong>. Adds value to natural resources by transforming raw materials into valuable products (physical work &amp; practical skills).</p>
+                    <p class="font-semibold text-olive mb-2"><strong>Examples:</strong> Construction, Manufacturing, Processing, Maintenance, Water supply, Solar power, Electricity production.</p>
+                    <div class="p-2.5 rounded-lg bg-gold/20 border border-olive/40 text-xs">
+                        <p>• Backbone of a country's <strong>industrialisation</strong> (e.g., China).</p>
+                        <p class="mt-1">• <strong>India Note:</strong> Secondary jobs not yet properly developed because India <strong>leaped directly to the Tertiary sector</strong>.</p>
+                    </div>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-gold">
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="font-serif font-extrabold text-lg text-dark">3. Tertiary Sector</h3>
+                        <span class="px-2 py-0.5 rounded bg-gold text-dark font-extrabold text-[10px] uppercase border border-dark quiz-item">White Collar</span>
+                    </div>
+                    <p class="mb-2">Also called <strong>Service Sector</strong>. Mostly <strong>intangible</strong> (cannot be touched).</p>
+                    <p class="font-semibold text-olive mb-2"><strong>Examples:</strong> Healthcare, Trade &amp; logistics, Communications, Banking, Transportation, Teaching, Advertising, Retail, Hospitality.</p>
+                    <div class="p-2.5 rounded-lg bg-dark text-cream border border-gold text-xs">
+                        <strong class="text-gold">★ Exam Fact:</strong> <strong>Transport</strong> is called a <strong class="quiz-item text-gold">Derived Service</strong>.
+                    </div>
+                </div>
+            </div>
+            <!-- Subdivisions of Tertiary Sector -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                    <div class="flex items-center justify-between mb-1">
+                        <strong class="text-dark text-sm">4. Quaternary Sector</strong>
+                        <span class="px-2 py-0.5 rounded bg-olive text-cream text-[10px] font-bold uppercase">Knowledge Sector</span>
+                    </div>
+                    <p>Focuses on <strong>knowledge-based activities and intellectual services</strong> (subdivision of Tertiary by expertise).</p>
+                    <p class="text-olive font-semibold mt-1"><strong>Examples:</strong> Senior business executives, teachers, managers, banking, chartered accountants, lawyers, scientists.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/20">
+                    <div class="flex items-center justify-between mb-1">
+                        <strong class="text-dark text-sm">5. Quinary Sector</strong>
+                        <span class="px-2 py-0.5 rounded bg-dark text-gold text-[10px] font-bold uppercase quiz-item">Gold Collar</span>
+                    </div>
+                    <p>Includes <strong>top-level decision-making and policy-making</strong> processes requiring advanced skills and high expertise.</p>
+                    <p class="text-olive font-semibold mt-1"><strong>Examples:</strong> Media, financial services, education executives, research scientists, IT leaders, policymakers, politicians.</p>
+                </div>
+            </div>
+            <!-- Census 2011 Table + Comparison Bars -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+                <div class="lg:col-span-6 overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead class="bg-dark text-gold">
+                            <tr>
+                                <th class="p-3">Sector (Census 2011)</th>
+                                <th class="p-3 border-l border-olive/40">LFPR (Labour Share)</th>
+                                <th class="p-3 border-l border-olive/40">% in GDP</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-olive/40">
+                            <tr class="bg-cream">
+                                <td class="p-3 font-extrabold text-dark">Primary Sector</td>
+                                <td class="p-3 border-l border-olive/30 font-extrabold text-dark"><span class="quiz-item">54.6% (Highest)</span></td>
+                                <td class="p-3 border-l border-olive/30 font-bold"><span class="quiz-item">14.39%</span></td>
+                            </tr>
+                            <tr class="bg-gold/15">
+                                <td class="p-3 font-extrabold text-dark">Secondary Sector</td>
+                                <td class="p-3 border-l border-olive/30 font-bold">24.30%</td>
+                                <td class="p-3 border-l border-olive/30 font-bold">31.46%</td>
+                            </tr>
+                            <tr class="bg-cream">
+                                <td class="p-3 font-extrabold text-dark">Tertiary Sector</td>
+                                <td class="p-3 border-l border-olive/30 font-bold">21.10%</td>
+                                <td class="p-3 border-l border-olive/30 font-extrabold text-dark"><span class="quiz-item">54.15% (Highest)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lg:col-span-6 bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-3 text-xs">
+                    <div class="flex items-center justify-between">
+                        <span class="font-extrabold uppercase text-gold">LFPR vs GDP Share (Census 2011)</span>
+                        <span class="flex items-center gap-3"><span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-gold inline-block"></span>LFPR</span><span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-cream inline-block"></span>GDP %</span></span>
+                    </div>
+                    <div>
+                        <div class="flex justify-between font-bold mb-1"><span>Primary</span><span>54.6% LFPR / 14.39% GDP</span></div>
+                        <div class="space-y-1"><div class="h-2.5 bg-olive/30 rounded overflow-hidden"><div class="h-full bg-gold" style="width:54.6%"></div></div><div class="h-2.5 bg-olive/30 rounded overflow-hidden"><div class="h-full bg-cream" style="width:14.39%"></div></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between font-bold mb-1"><span>Secondary</span><span>24.30% LFPR / 31.46% GDP</span></div>
+                        <div class="space-y-1"><div class="h-2.5 bg-olive/30 rounded overflow-hidden"><div class="h-full bg-gold" style="width:24.3%"></div></div><div class="h-2.5 bg-olive/30 rounded overflow-hidden"><div class="h-full bg-cream" style="width:31.46%"></div></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between font-bold mb-1"><span>Tertiary</span><span>21.10% LFPR / 54.15% GDP</span></div>
+                        <div class="space-y-1"><div class="h-2.5 bg-olive/30 rounded overflow-hidden"><div class="h-full bg-gold" style="width:21.1%"></div></div><div class="h-2.5 bg-olive/30 rounded overflow-hidden"><div class="h-full bg-cream" style="width:54.15%"></div></div></div>
+                    </div>
+                    <p class="pt-2 border-t border-olive/50 text-gold font-semibold">• Female participation in Primary sector (2011–12): <strong>62.8%</strong> vs only <strong>43.6%</strong> of men!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: EMPLOYMENT BASIS & REAL VS FINANCIAL -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Employment &amp; Asset Classification</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Organized vs Unorganized &amp; Real vs Financial</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark mb-5">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead class="bg-dark text-gold">
+                        <tr>
+                            <th class="p-3 w-1/2">Organized Sector</th>
+                            <th class="p-3 border-l border-olive/40 w-1/2">Unorganized Sector</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40">
+                        <tr class="bg-cream">
+                            <td class="p-3">Enterprises where <strong>terms of employment are regular</strong>.</td>
+                            <td class="p-3 border-l border-olive/30"><strong>Small and scattered units</strong> largely outside government control.</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3"><strong>Registered by government</strong>; follows laws: <em>Factories Act, Minimum Wages Act, Payment of Gratuity Act, Shops &amp; Establishment Act</em>.</td>
+                            <td class="p-3 border-l border-olive/30">Does <strong>not</strong> follow government rules and regulations.</td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <td class="p-3">Workers paid on <strong>fixed scale</strong> with regular, timely payment.</td>
+                            <td class="p-3 border-l border-olive/30">Jobs are <strong>low-paid and often irregular</strong>.</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3">Entitled to <strong>annual increments, PF, paid leave, gratuity, medical benefits</strong>, and safe working conditions.</td>
+                            <td class="p-3 border-l border-olive/30"><strong>No provision</strong> for overtime, paid holidays, sick leave, etc.</td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold text-dark">✅ Can form trade unions.</td>
+                            <td class="p-3 border-l border-olive/30 font-extrabold text-dark">❌ Cannot form trade unions.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <strong class="block text-dark text-sm mb-1"><i class="fa-solid fa-industry text-olive mr-1.5"></i>Real Sector</strong>
+                    <p>Involves the <strong>actual physical production</strong> of goods and services using <strong>tangible inputs</strong> like <strong>land and labour</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                    <strong class="block text-dark text-sm mb-1"><i class="fa-solid fa-coins text-olive mr-1.5"></i>Financial Sector</strong>
+                    <p>Deals with <strong>monetary assets and instruments</strong> such as <strong>mutual funds, stocks, and banking services</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: OWNERSHIP, NORMATIVE VS POSITIVE & PARALLEL ECONOMY -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Ownership, Approaches &amp; Underground Sector</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Public vs Private, Normative vs Positive &amp; Parallel Economy</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- Public vs Private -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl border-2 border-olive">
+                    <span class="inline-block px-2 py-0.5 rounded bg-dark text-gold font-extrabold text-[11px] uppercase mb-2">Public Sector (For Society)</span>
+                    <p><strong>Definition:</strong> Government-owned organizations and services.</p>
+                    <p class="mt-1"><strong>Examples:</strong> <strong class="quiz-item">BHEL, SAIL, ONGC</strong>.</p>
+                    <p class="mt-2 font-bold text-dark">Key Work:</p>
+                    <ul class="space-y-0.5 mt-0.5">
+                        <li>• Funded by taxes</li>
+                        <li>• Focus on public welfare</li>
+                        <li>• Non-profit oriented</li>
+                    </ul>
+                    <p class="mt-2"><strong>Benefit:</strong> Equal access &amp; stability.</p>
+                    <p class="mt-1 text-olive font-semibold"><strong>Challenge:</strong> <strong class="quiz-item">Free-rider problem</strong> (people benefit without paying taxes).</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-2 border-gold bg-gold/15">
+                    <span class="inline-block px-2 py-0.5 rounded bg-olive text-cream font-extrabold text-[11px] uppercase mb-2">Private Sector (For Profit)</span>
+                    <p><strong>Definition:</strong> Businesses owned by individuals or companies.</p>
+                    <p class="mt-1"><strong>Examples:</strong> <strong class="quiz-item">Reliance, Wipro, ITC</strong>.</p>
+                    <p class="mt-2 font-bold text-dark">Key Work:</p>
+                    <ul class="space-y-0.5 mt-0.5">
+                        <li>• Profit driven</li>
+                        <li>• Competitive &amp; market oriented</li>
+                        <li>• Profit over welfare</li>
+                    </ul>
+                    <p class="mt-2"><strong>Benefit:</strong> Innovation &amp; efficiency.</p>
+                    <p class="mt-1 text-olive font-semibold"><strong>Challenge:</strong> <strong class="quiz-item">Job insecurity</strong>.</p>
+                </div>
+            </div>
+            <!-- Normative vs Positive -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <h3 class="font-extrabold text-dark text-sm mb-1.5">Normative Economics <span class="text-xs font-bold text-olive">("What ought to be")</span></h3>
+                    <ul class="space-y-1">
+                        <li>• Based on <strong>opinions, value judgments</strong>, and theoretical prescriptions.</li>
+                        <li>• <strong>Cannot</strong> be tested or scientifically verified.</li>
+                        <li>• Deals with idealistic conditions (<strong class="quiz-item">"what ought to be"</strong>).</li>
+                        <li class="text-olive font-semibold">• <strong>Example:</strong> "Unemployment level should ideally not exceed 5%."</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                    <h3 class="font-extrabold text-dark text-sm mb-1.5">Positive Economics <span class="text-xs font-bold text-olive">("What is")</span></h3>
+                    <ul class="space-y-1">
+                        <li>• Based on <strong>actual verifiable data, facts</strong>, and quantitative measurements.</li>
+                        <li>• Statements <strong>can be tested, proved</strong>, and scientifically validated.</li>
+                        <li>• Deals with objective, practical reality (<strong class="quiz-item">"what is"</strong>).</li>
+                        <li class="text-olive font-semibold">• <strong>Example:</strong> "The measured unemployment rate is currently 20%."</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Parallel Economy -->
+            <div class="trick-box p-5 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm">
+                <h3 class="font-serif font-extrabold text-lg text-gold mb-1.5"><i class="fa-solid fa-user-secret mr-1.5"></i>Parallel Economy (Underground / Black Money Sector)</h3>
+                <p class="leading-relaxed">• Refers to the <strong>illicit functioning of an underground sector</strong> that generates unaccounted <strong class="quiz-item text-gold">black money</strong> through <strong>tax evasion, contraband trafficking, and clandestine operations</strong>.</p>
+                <p class="mt-2 leading-relaxed">• <strong>Impact:</strong> Poses an impediment to government fiscal machinery, <strong>reduces national tax revenue</strong>, and <strong>distorts monetary stability</strong>.</p>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • Basics of Economy Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">100% Zero-Omission Study Guide • Crafted for Fast Revision</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. Who gave the 'Scarcity Definition' of Economics (limited resources vs unlimited wants)?", options: ["Adam Smith", "Lionel Robbins", "Alfred Marshall", "J. M. Keynes"], answer: 1, exp: "Lionel Robbins ne Scarcity definition di — limited resources aur unlimited wants ka relation." },
+            { q: "2. Who said: 'Most of the decisions are taken as a result of animal spirits'?", options: ["Robert J. Shiller", "John Maynard Keynes", "Manmohan Singh", "Karl Marx"], answer: 1, exp: "Keynes ne 'animal spirits' term diya. Shiller ne active govt role bola, Manmohan Singh ne revive karne ki baat ki." },
+            { q: "3. Which approach does Macroeconomics follow?", options: ["Bottom up", "Top down", "Random", "Individualistic"], answer: 1, exp: "Macroeconomics = Top-down (entire economy). Microeconomics = Bottom-up (individuals/firms)." },
+            { q: "4. Who wrote 'The Wealth of Nations' (1776)?", options: ["Alfred Marshall", "Karl Marx", "Adam Smith", "J. M. Keynes"], answer: 2, exp: "Adam Smith (Father of Modern Economy / Microeconomics) ne 1776 mein 'The Wealth of Nations' likhi." },
+            { q: "5. Who wrote 'Principles of Economics' (1890) and introduced elasticity of demand?", options: ["Adam Smith", "Alfred Marshall", "Lionel Robbins", "J. M. Keynes"], answer: 1, exp: "Alfred Marshall ne 1890 mein Principles of Economics likhi — elasticity, consumer surplus, partial equilibrium." },
+            { q: "6. 'The General Theory of Employment, Interest and Money' (1936) was authored by:", options: ["J. M. Keynes", "Adam Smith", "Karl Marx", "Robert J. Shiller"], answer: 0, exp: "J. M. Keynes (Father of Macroeconomics, England) ne 1936 mein ye book likhi." },
+            { q: "7. Which policy advocates minimal government interference in economic activities?", options: ["Socialism", "Laissez-faire Policy", "Central Planning", "Fiscal Deficit"], answer: 1, exp: "Adam Smith ka Laissez-faire policy minimal govt interference advocate karta hai." },
+            { q: "8. India follows which type of economic system?", options: ["Pure Capitalist", "Socialist", "Mixed Economy", "Command Economy"], answer: 2, exp: "India = Mixed Economy (Public + Private ownership, Profit + Social welfare). USA = Capitalist, USSR/North Korea = Socialist." },
+            { q: "9. Who wrote 'Das Kapital' and 'The Communist Manifesto'?", options: ["Adam Smith", "Karl Marx", "Alfred Marshall", "J. M. Keynes"], answer: 1, exp: "Karl Marx ne Socialism (radical form) ka concept diya — books: Das Kapital & The Communist Manifesto." },
+            { q: "10. A Netflix subscription or cinema ticket is an example of which type of good?", options: ["Private Good", "Public Good", "Club Good", "Common Pool Resource"], answer: 2, exp: "Club Goods = Excludable (pay karna padta hai) + Non-Rivalrous (ek saath shared bina supply ghate)." },
+            { q: "11. Fish stocks in the ocean, forest timber, and coal belong to:", options: ["Public Goods", "Club Goods", "Common Pool Resources", "Private Goods"], answer: 2, exp: "Common Pool Resources = Non-Excludable (free access) + Rivalrous (finite supply, prone to depletion)." },
+            { q: "12. National defense, street lights, and air are examples of:", options: ["Private Goods", "Public Goods", "Club Goods", "Inferior Goods"], answer: 1, exp: "Public Goods = Non-Excludable & Non-Rivalrous; inse Free Rider problem judi hoti hai." },
+            { q: "13. Which natural resource often has zero opportunity cost for the consumer?", options: ["Coal", "Petroleum", "Sunlight", "Gold"], answer: 2, exp: "Opportunity Cost = next best alternative given up. Sunlight jaise free natural resource ka zero opportunity cost hota hai." },
+            { q: "14. Jobs in the Quinary sector (top policymakers, executives, scientists) are called:", options: ["Red Collar", "Blue Collar", "White Collar", "Gold Collar"], answer: 3, exp: "Primary = Red, Secondary = Blue, Tertiary = White, Quaternary = Knowledge, Quinary = Gold Collar." },
+            { q: "15. Transport is also referred to as what type of service?", options: ["Primary Service", "Derived Service", "Financial Service", "Underground Service"], answer: 1, exp: "PDF Exam Note: Transport ko Derived Service kaha jaata hai." },
+            { q: "16. According to Census 2011, which sector had the HIGHEST share in GDP (54.15%)?", options: ["Primary Sector", "Secondary Sector", "Tertiary Sector", "Quinary Sector"], answer: 2, exp: "Census 2011: Tertiary = 54.15% GDP (Highest), Primary = 54.6% LFPR (Highest) par GDP sirf 14.39%." },
+            { q: "17. What was female participation in the Primary Sector in India (2011–12)?", options: ["43.6%", "54.6%", "62.8%", "70.5%"], answer: 2, exp: "Primary sector mein female participation 62.8% tha, jabki men ka sirf 43.6% tha." },
+            { q: "18. Which sector deals with mutual funds, stocks, and banking services?", options: ["Real Sector", "Primary Sector", "Financial Sector", "Unorganized Sector"], answer: 2, exp: "Real Sector = physical production (land, labour). Financial Sector = monetary assets (mutual funds, stocks, banking)." },
+            { q: "19. 'The unemployment level should ideally not exceed 5%' is an example of:", options: ["Positive Economics", "Normative Economics", "Parallel Economy", "Real Sector"], answer: 1, exp: "Normative = opinions / 'what ought to be' (cannot be tested). Positive = verifiable facts / 'what is'." },
+            { q: "20. The underground sector generating unaccounted black money via tax evasion is called:", options: ["Mixed Economy", "Parallel Economy", "Real Sector", "Derived Economy"], answer: 1, exp: "Parallel Economy illicit black money generate karti hai, tax revenue ghatati hai aur monetary stability distort karti hai." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_basics_of_economy_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Basics_of_Economy_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>
