@@ -429,6 +429,7 @@ interface GaTopic {
   isInteractiveMasterChapter?: boolean;
   coverImage?: string;
   quizAnchor?: string;
+  practiceHtmlFile?: string;
 }
 
 const renderGaPosterFallback = (topicId: string) => {
@@ -993,6 +994,7 @@ const GA_TOPICS: GaTopic[] = [
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/stone-age.jpg',
     quizAnchor: '#quick-quiz',
+    practiceHtmlFile: '/study-tools-ga/history/stone-age-mock/index.html',
     keyPoints: [
       { label: '01. Timeline & History Division', detail: 'BC/BCE decreases ahead in time, AD/CE increases (8th C BC = 700–800 BC; 3rd C AD = 200–300 AD). Earth is 4.5 billion yrs old. James Mill (1817, "The History of British India") split history into Hindu, Muslim & British.' },
       { label: '02. Pre, Proto & Three-Age System', detail: 'Archaeology (no written proof): Pre-history (Stone & Copper), Proto-history (Bronze). History: deciphered writing. C.J. Thomsen Three-Age System: Stone (Pre-history), Bronze (Proto-history), Iron (History).' },
@@ -1668,6 +1670,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
     url: string;
     title: string;
     quizAnchor?: string;
+    practiceHtmlFile?: string;
     mode: 'notes' | 'practice';
   } | null>(null);
   const [iframeLoading, setIframeLoading] = useState(true);
@@ -4583,6 +4586,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 url: topic.htmlFile,
                 title: topic.title,
                 quizAnchor: topic.quizAnchor,
+                practiceHtmlFile: topic.practiceHtmlFile,
                 mode,
               });
             };
@@ -4970,13 +4974,15 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   {interactiveGaModal.title}
                 </h3>
                 <span className="text-[11px] text-amber-300/90 font-medium hidden sm:inline">
-                  {interactiveGaModal.mode === 'practice' ? 'Practice Quiz • SSC PYQs' : 'Interactive Study Capsule • Hinglish Notes'}
+                  {interactiveGaModal.mode === 'practice'
+                    ? (interactiveGaModal.practiceHtmlFile ? 'TCS iON CBT Mock Test • Bilingual PYQs' : 'Practice Quiz • SSC PYQs')
+                    : 'Interactive Study Capsule • Hinglish Notes'}
                 </span>
               </div>
             </div>
 
             <div className="flex items-center gap-2 shrink-0">
-              {interactiveGaModal.quizAnchor && (
+              {(interactiveGaModal.quizAnchor || interactiveGaModal.practiceHtmlFile) && (
                 <div className="inline-flex items-center p-0.5 rounded-full bg-white/[0.08] border border-white/10">
                   <button
                     type="button"
@@ -5013,9 +5019,11 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
               )}
               <a
-                href={interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor
-                  ? `${interactiveGaModal.url}${interactiveGaModal.quizAnchor}`
-                  : interactiveGaModal.url}
+                href={interactiveGaModal.mode === 'practice' && interactiveGaModal.practiceHtmlFile
+                  ? interactiveGaModal.practiceHtmlFile
+                  : (interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor
+                    ? `${interactiveGaModal.url}${interactiveGaModal.quizAnchor}`
+                    : interactiveGaModal.url)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 text-slate-200 text-xs font-medium transition-colors"
@@ -5053,9 +5061,11 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             )}
             <iframe
               key={`${interactiveGaModal.url}:${interactiveGaModal.mode}`}
-              src={interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor
-                ? `${interactiveGaModal.url}${interactiveGaModal.quizAnchor}`
-                : interactiveGaModal.url}
+              src={interactiveGaModal.mode === 'practice' && interactiveGaModal.practiceHtmlFile
+                ? `${interactiveGaModal.practiceHtmlFile}?theme=${document.documentElement.classList.contains('dark') ? 'dark' : 'light'}`
+                : (interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor
+                  ? `${interactiveGaModal.url}${interactiveGaModal.quizAnchor}`
+                  : interactiveGaModal.url)}
               title={interactiveGaModal.title}
               onLoad={() => setIframeLoading(false)}
               className="w-full h-full border-none"
