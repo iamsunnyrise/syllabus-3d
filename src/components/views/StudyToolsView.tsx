@@ -1198,16 +1198,16 @@ const GA_TOPICS: GaTopic[] = [
     coverImage: '/ga-covers/preamble.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
-      { label: '01. Official Text & Adoption Date', detail: 'Adopted 26 Nov 1949 (Miti Margashirsha Shukla Saptami, Samvat 2006). Enacted AFTER the entire Constitution was compiled.' },
-      { label: '02. Origins & Philosophy', detail: 'Concept from USA, Language from Australia. Modified version of Jawaharlal Nehru\'s Objective Resolution (13 Dec 1946 / 22 Jan 1947). Decorated by Beohar Rammanohar Sinha.' },
-      { label: '03. 42nd Amendment Act 1976', detail: 'Amended ONLY ONCE. 3 words added: Socialist, Secular, Integrity (Trick: "SIS") during Emergency by PM Indira Gandhi.' },
-      { label: '04. Famous Scholar Comments', detail: 'N.A. Palkhivala: "ID Card of Constitution". Pt. Thakur Das Bhargava: "Jewel Set / Soul". K.M. Munshi: "Political Horoscope".' },
-      { label: '05. 5 Nature Keywords (S³DR)', detail: 'Sovereign (Supreme power), Socialist (Democratic socialism, Mixed economy), Secular (Positive concept, no state religion), Democratic (Of/By/For people), Republic (Elected head of state, not hereditary monarch).' },
-      { label: '06. 4 Objectives (J-L-E-F)', detail: '3 Justice (Social, Economic, Political - Russia). 5 Liberty (Thought, Expression, Belief, Faith, Worship - France). 2 Equality (Status & Opportunity - France). Fraternity (Dignity & Unity/Integrity - France).' },
-      { label: '07. Supreme Court Judgments', detail: 'Berubari Union (1960): Not a part, cannot be amended. Kesavananda Bharati (1973, 13 Judges): IS a part, CAN be amended without destroying Basic Structure. LIC of India (1995): Reaffirmed.' },
-      { label: '08. Legal Enforceability', detail: 'Non-justiciable (not enforceable in court of law). Neither a source of power nor a restriction, but an essential aid to legal interpretation.' }
+      { label: '01. Official Text & w.e.f. 3 Jan 1977', detail: 'Adopted 26 Nov 1949 (Miti Margashirsha Shukla Saptami, Samvat 2006). 42nd CAA 1976 Sec. 2 took effect w.e.f. 3.1.1977. "We the People of India" = source of power.' },
+      { label: '02. Origins & 5 Scholar Quotes', detail: 'Concept: USA; Language: Australia; Decorated by Beohar Rammanohar Sinha & Nand Lal Bose. Palkhivala ("ID Card"), Munshi ("Horoscope"), Barker ("Keynote"), Thakur Das ("Jewel Set/Yardstick"), Hidayatullah ("more than a Declaration").' },
+      { label: '03. Socialism Types & Karl Marx', detail: 'Socialist (Russia), Capitalistic (USA), Mixed (India). Radical (classless), Gandhian (decentralised/village), Nehruvian (centralised/mixed). Marx & Engels: Bourgeoisie vs Proletariat; Communist Manifesto (1848), Das Kapital (1867).' },
+      { label: '04. Secular, Democratic & Republic', detail: 'Positive Secularism (India) vs Negative (USA). John Locke ("Govt by consent", Two Treatises 1689). Direct Democracy (Switzerland, Uruguay, Latvia, Lithuania). Non-Republics: UK (Const. Monarchy), Saudi Arabia, UAE.' },
+      { label: '05. 4 Objectives (J-L-E-F)', detail: '3 Justice (Social, Economic, Political — USSR/Russia). 5 Liberty (Thought, Expression, Belief, Faith, Worship), 2 Equality (Status, Opportunity), Fraternity & Republic (France).' },
+      { label: '06. SC Cases & Nov 2024 Judgment', detail: 'Berubari (1960: NOT a part). Kesavananda Bharati (1973: IS a part, Art 368, Basic Structure). LIC (1995). Ashwini Kumar Upadhyay v. UOI (Nov 2024): SC rejected challenge to "Socialist" & "Secular".' },
+      { label: '07. Cheat Sheet & Enforceability', detail: 'Non-justiciable (neither source of power nor restriction; aid to interpretation). 42nd CAA added Integrity, Socialist, Secular (ISS / SIS) only once.' },
+      { label: '08. All 25 Parts & Articles Table', detail: 'Parts 1–22 (incl. 4A, 9A [243P–ZG], 9B [243ZH–ZT], 14A [323A–B]; Part 7 repealed by 7th CAA 1956). Articles 1 to 395.' }
     ],
-    summaryNote: 'Trick for 42nd CAA words: "SIS" (Socialist, Integrity, Secular). Borrowed: Justice from Russia (USSR); Liberty, Equality, Fraternity, Republic from France.'
+    summaryNote: 'Latest Edition (Pages 2–7): 5 Scholar Quotes, 3 Types of Socialism & Marx, John Locke (1689), Direct Democracy (4 nations), Ashwini Kumar Upadhyay (Nov 2024), w.e.f. 3 Jan 1977 & All 25 Parts Table.'
   },
   {
     id: 'ga-polity-part1-part2-citizenship',
