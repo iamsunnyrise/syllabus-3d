@@ -567,6 +567,28 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-history-maurya-empire') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="maurya-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#171420" />
+            <stop offset="48%" stopColor="#5D2B14" />
+            <stop offset="100%" stopColor="#D68726" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#maurya-bg)" />
+        <circle cx="320" cy="145" r="96" fill="#FEF3C7" fillOpacity="0.2" />
+        <circle cx="320" cy="145" r="56" fill="none" stroke="#FDE68A" strokeWidth="2.5" strokeOpacity="0.55" />
+        {[0, 30, 60, 90, 120, 150].map((deg) => (
+          <line key={deg} x1="320" y1="89" x2="320" y2="201" stroke="#FDE68A" strokeWidth="1.4" strokeOpacity="0.4" transform={`rotate(${deg} 320 145)`} />
+        ))}
+        <path d="M276 206 Q320 180 364 206 L348 228 H292 Z" fill="#E5B662" stroke="#3B1D14" strokeWidth="1.5" />
+        <rect x="292" y="228" width="56" height="118" fill="#D49A43" stroke="#3B1D14" strokeWidth="1.5" />
+        <rect x="108" y="294" width="424" height="106" fill="#18110D" fillOpacity="0.82" />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -964,6 +986,26 @@ const GA_TOPICS: GaTopic[] = [
       { label: '07. Posts, Taxes & 18 PYQs', detail: 'Bhojaka (village head), Bhaga (1/6th tax), Gahapatis (landowners), Bali (voluntary offering), Shaulkika/Shulkadhyaksha (toll collector) + 18 SSC PYQ MCQs.' }
     ],
     summaryNote: 'Magadha Dynasties: H-S-N (Haryanka → Shishunaga → Nanda). Bhaga = 1/6th compulsory tax vs Bali = voluntary offering. Hydaspes (326 BC) on Jhelum.'
+  },
+  {
+    id: 'ga-history-maurya-empire',
+    subject: 'History',
+    title: 'Maurya Empire',
+    badge: 'Chapter 06 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/maurya_empire.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. 5 Sources', detail: 'Arthashastra (15 Adhikaranas: 5 Tantra, 8 Avapa, 2 misc; Machiavelli comparison), Mudrarakshasa (Gupta era — NOT contemporary), Indica, Buddhist texts, Kumrahar/Bulandibagh (L.A. Waddell).' },
+      { label: '02. Chandragupta (322–298 BC)', detail: 'Defeated Dhanananda with Kautilya. Koshthagara (Sohgaura plate). Seleucus Nicator defeated → married Helena. Jainism via Bhadrabahu → Sallekhana at Shravanabelagola.' },
+      { label: '03. Bindusara & Ashoka', detail: 'Bindusara: Amitrochates/Amitraghata, Deimachus, Antiochus I. Ashoka (268–232 BC): Kalinga War 261 BC (Daya River, Bherighosha→Dhammaghosha), Mahendra/Sanghamitra, Karuvaki (only queen named).' },
+      { label: '04. Barabar & Nagarjuni Caves', detail: 'Ajivika caves in Bihar: Barabar (Ashoka — Karna Chaupar, Sudama, Lomas Rishi, Vishva Jhopri) & Nagarjuni (Dasharatha — Gopika, Vahiyaka, Vadathika).' },
+      { label: '05–07. Edicts (MRE vs MiRE)', detail: 'William Jones (1784), James Prinsep (1837). 14 MREs (3 lang, 4 scripts; Edict 13 = Kalinga, Edict 4 = Dhammaghosha). 4 Name Edicts: Maski, Nettur, Brahmagiri, Gujjara.' },
+      { label: '08. Pillars & Nepal Edicts', detail: 'Delhi Topra (7 edicts, Firoz Shah Tughlaq), Sarnath (Emblem 26 Jan 1950; Lion/Elephant/Horse/Bull), Rampurva Bull (President House), Nigali Sagar, Rummindei (tax cut).' },
+      { label: '09–11. Admin, Provinces & Megasthenes', detail: 'Saptanga (7 elements), 2 courts (Vyavaharika/Pradeshta), 5 taxes (Hiranya/Pranaya/Pindakara/Senabhaktam/Parsvam), 5 provinces, 11 officers, 7 classes (PCS TWO C), ports (Bharuch, Sopara, Tamralipti) + 25 PYQs.' }
+    ],
+    summaryNote: '4 Ashoka-name edicts: M-N-B-G (Maski, Nettur, Brahmagiri, Gujjara). Megasthenes 7 classes: PCS TWO C. Kalinga = Edict 13; Deciphered = James Prinsep (1837).'
   },
   {
     id: 'ga2',

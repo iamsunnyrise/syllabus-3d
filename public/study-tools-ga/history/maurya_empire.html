@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maurya Empire (Ancient History) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-landmark-dome"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Ancient History • Complete Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Maurya Empire</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search edict, officer, tax..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya table row par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% Complete 10-Page PDF Coverage • Hinglish Notes
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Ancient History: <span class="text-gold underline decoration-olive">Maurya Empire</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Chandragupta Maurya (322 BC)</strong>, Bindusara aur <strong class="text-gold">Ashoka the Great</strong> — Arthashastra, Indica, Mudrarakshasa, <strong class="text-gold">14 Major Rock Edicts</strong>, Pillar Edicts, Barabar/Nagarjuni caves, Saptanga Theory, <strong class="text-gold">5 Provinces</strong>, Taxes, Officers aur Megasthenes ke 7 classes!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Founded: <strong>322 BC</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Kalinga War: <strong>261 BC</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Deciphered: <strong>1837 (Prinsep)</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>14</strong> Major Edicts</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-monument"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 06 • MAURYAS</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Devanami Piyadassi • Dhamma</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Chandragupta</span><span class="text-sm font-extrabold">322–298 BC</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Bindusara</span><span class="text-sm font-extrabold">297–273 BC</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Ashoka</span><span class="text-sm font-extrabold">268–232 BC</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Provinces</span><span class="text-sm font-extrabold">5 Divisions</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2></div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">11 Modules + 25 SSC PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">5 Literary &amp; Arch. Sources</h3><p class="text-xs text-olive mt-1">Arthashastra, Mudrarakshasa, Indica, Kumrahar</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">Chandragupta &amp; Seleucus</h3><p class="text-xs text-olive mt-1">322–298 BC, Koshthagara, Helena, Sallekhana</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">Bindusara &amp; Ashoka Rise</h3><p class="text-xs text-olive mt-1">Amitraghata, Deimachus, Kalinga 261 BC, Karuvaki</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">Barabar &amp; Nagarjuni Caves</h3><p class="text-xs text-olive mt-1">7 Ajivika caves in Jehanabad, Bihar</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">Edicts, Scripts &amp; 10 Sites</h3><p class="text-xs text-olive mt-1">Jones 1784, Prinsep 1837, 3 lang / 4 scripts</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">All 14 Major Rock Edicts</h3><p class="text-xs text-olive mt-1">Edict 1 to 14 + Minor Edicts (4 Ashoka names)</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">MRE vs MiRE Table</h3><p class="text-xs text-olive mt-1">9-point side-by-side exam comparison</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">Pillar Edicts &amp; Nepal</h3><p class="text-xs text-olive mt-1">Topra, Sarnath Emblem, Rampurva, Nigali, Rummindei</p></div></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">09</span><h3 class="font-bold text-sm">Saptanga, Courts &amp; Taxes</h3><p class="text-xs text-olive mt-1">7 elements, Dharmasthiya, Hiranya to Parsvam</p></div></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">10</span><h3 class="font-bold text-sm">5 Provinces &amp; 11 Officers</h3><p class="text-xs text-olive mt-1">Tosali to Pataliputra + Sannidhata to Mahamatta</p></div></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">11</span><h3 class="font-bold text-sm">Megasthenes, Forests &amp; Ports</h3><p class="text-xs text-olive mt-1">PCS TWO C, 6×5 committees, Bharuch/Tamralipti</p></div></button>
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold text-xs inline-flex items-center justify-center mb-2">★</span><h3 class="font-bold text-sm">25 SSC PYQ Quiz</h3><p class="text-xs text-cream/80 mt-1">Live score &amp; Hinglish explanations</p></div></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: SOURCES -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 2 • Evidence Base</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">5 Sources of the Mauryan Empire</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold"><strong class="text-dark block mb-1">1. Kautilya's Arthashastra</strong><strong>15 books</strong> (<em>Adhikaranas</em>): first <strong>5 = Tantra</strong> (internal admin), next <strong>8 = Avapa</strong> (interstate relations), last <strong>2 = misc.</strong> Compared to <strong>Niccolò Machiavelli</strong> (<em>The Prince</em>).</div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">2. Vishakhadatta's Mudrarakshasa</strong>Sanskrit play on Chandragupta's rise; describes him as lower caste. <strong>NOT contemporary</strong> — composed in <strong class="quiz-item">Gupta period</strong>!</div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block mb-1">3. Megasthenes' Indica</strong>Detailed account of Mauryan administration &amp; society.</div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block mb-1">4. Buddhist Literature</strong><em>Jataka Tales</em>; <em>Dipavamsa/Mahavamsa</em> (<strong>Pali</strong>, Sri Lanka); <em>Divyavadana</em> (<strong>Sanskrit</strong>, India).</div>
+                <div class="sub-card p-4 rounded-xl md:col-span-2 bg-gold/15"><strong class="text-dark block mb-1">5. Archaeological Evidence</strong>Pillar inscriptions, rock edicts &amp; <strong>wooden architecture</strong> at <strong>Bulandibagh &amp; Kumrahar</strong> discovered by <strong class="quiz-item">L. A. Waddell</strong>.</div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: CHANDRAGUPTA -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 2–3 • Founder</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Chandragupta Maurya (322–298 BC) &amp; Seleucus Nicator</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-xs sm:text-sm">
+                <div class="lg:col-span-8 sub-card p-5 rounded-xl space-y-2">
+                    <p>• Per <em>Dhundhiraja</em> &amp; <em>Vishnu Purana</em>: son of Shudra maidservant/concubine <strong>'Mura'</strong> → <em>Maurya</em> / called <strong class="quiz-item">'Vrishala'</strong>.</p>
+                    <p>• Trained by <strong>Chanakya / Kautilya / Vishnugupta</strong> → defeated last Nanda king <strong>Dhanananda (322 BC)</strong>. Son: <strong>Bindusara</strong>.</p>
+                    <p>• Established <strong class="quiz-item">"Koshthagara"</strong> (grain storage dept) — mentioned in <strong class="quiz-item">Sohgaura copper plate inscription</strong> (Gorakhpur, UP).</p>
+                    <p>• 12-yr famine (<em>Bhadrabahucharita</em> &amp; Hemachandra's <em>Parishishtaparvan</em>) → initiated into Jainism by <strong>Bhadrabahu</strong> → died via <strong class="quiz-item">Sallekhana (298 BCE)</strong> on <strong>Chandragiri Hill, Shravanabelagola (KA)</strong>.</p>
+                </div>
+                <div class="lg:col-span-4 bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-2">
+                    <span class="text-xs font-extrabold uppercase text-gold">Seleucus Nicator</span>
+                    <p>• Founded <strong>Seleucid dynasty</strong> (NW India).</p>
+                    <p>• <strong>Megasthenes</strong> was in his court.</p>
+                    <p>• Defeated by Chandragupta → married daughter <strong class="text-gold quiz-item">Helena</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: BINDUSARA & ASHOKA -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 3–4 • Expansion &amp; Transformation</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Bindusara (297–273 BC) &amp; Ashoka (268–232 BC)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl space-y-1.5 border-l-8 border-l-olive">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Bindusara (297–273 BC)</span>
+                    <p>• Greek: <strong class="quiz-item">Amitrochates</strong> | Sanskrit: <strong class="quiz-item">Amitraghata (Slayer of Foes)</strong>.</p>
+                    <p>• Requested <strong>Antiochus I (Syria)</strong> for <strong>sweet wine, dried figs &amp; a philosopher</strong>.</p>
+                    <p>• Conquered land between two seas. Patronized <strong>Ajivikas</strong>.</p>
+                    <p>• Greek ambassador: <strong class="quiz-item">Deimachus</strong> | Mother: <strong>Durdhara</strong> | Son: <strong>Ashoka</strong>.</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl space-y-1.5 border-l-8 border-l-gold bg-gold/15">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">Ashoka (268–232 BC)</span>
+                    <p>• 4-yr succession war (273 → coronation <strong>269/268 BC</strong>); helped by PM <strong class="quiz-item">Radhagupta</strong> against <strong>Susima</strong> (chronicles claim 99 brothers killed; spared <em>Tishya/Vitashoka</em>).</p>
+                    <p>• Earlier governor of <strong>Avanti (Ujjain)</strong> &amp; suppressed <strong>Taxila</strong> revolt.</p>
+                    <p>• <strong>Kalinga War (261 BC):</strong> vs <strong>Ananta Padmanabha</strong> on <strong class="quiz-item">Daya River (Odisha)</strong> → <em>Bherighosha</em> → <strong class="quiz-item">Dhammaghosha</strong>.</p>
+                    <p>• Sent <strong>Mahendra &amp; Sanghamitra</strong> to <strong>Ceylon (Sri Lanka)</strong>.</p>
+                    <p>• Only queen named in edict: <strong class="quiz-item">Karuvaki</strong> | Grandson: <strong>Dasharatha Maurya</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: CAVES -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 4–5 &amp; 8 • Oldest Rock-Cut Caves</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Barabar &amp; Nagarjuni Hill Caves (Bihar)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl bg-gold/15"><strong class="text-dark text-base block">Barabar Hills (Built by Ashoka)</strong>Jehanabad (formerly Gaya), Bihar — donated to <strong>Ajivika sect</strong>:<br>1. <strong class="quiz-item">Karna Chaupar</strong> &nbsp;2. <strong class="quiz-item">Sudama</strong><br>3. <strong class="quiz-item">Lomas Rishi</strong> &nbsp;4. <strong class="quiz-item">Vishva Jhopri (Viswakarma)</strong></div>
+                <div class="sub-card p-5 rounded-xl"><strong class="text-dark text-base block">Nagarjuni Hills (Built by Dasharatha Maurya)</strong>Near Barabar, Jehanabad, Bihar — donated to <strong>Ajivika sect</strong>:<br>1. <strong class="quiz-item">Gopika</strong> &nbsp;2. <strong class="quiz-item">Vahiyaka (Vapiyaka)</strong> &nbsp;3. <strong class="quiz-item">Vadathika</strong></div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: EDICTS OVERVIEW & 10 PLACES -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 5 • Decipherment &amp; Geography</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Ashokan Edicts Overview, Scripts &amp; 10 Major Sites</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl bg-gold/20"><strong>Asiatic Society (1784)</strong><br><span class="quiz-item font-bold">William Jones</span></div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/20"><strong>1st Deciphered (1837)</strong><br><span class="quiz-item font-bold">James Prinsep</span></div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>3 Languages / 4 Scripts</strong><br>Prakrit, Greek, Aramaic | Brahmi, Kharosthi, Greek, Aramaic</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>Edict Title</strong><br><strong class="quiz-item">Devanami Piyadassi</strong> (Beloved of God)</div>
+            </div>
+            <div class="sub-card p-5 rounded-xl text-xs sm:text-sm mb-4">
+                <strong>Script Split:</strong> Most = <strong>Prakrit in Brahmi</strong> | Afghanistan = <strong>Greek &amp; Aramaic</strong> (no Buddha reference) | NW India = <strong>Kharosthi</strong>. Dhamma inspired by Buddhist <em>"Upashaka Dhamma"</em>.
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs">
+                <div class="sub-card p-3 rounded-xl"><strong>1. Kandahar</strong><br>Afghanistan (Bilingual)</div>
+                <div class="sub-card p-3 rounded-xl"><strong>2. Shahbazgarhi</strong><br>PK (Kharosthi)</div>
+                <div class="sub-card p-3 rounded-xl"><strong>3. Mansehra</strong><br>PK (Khyber Pakhtunkhwa)</div>
+                <div class="sub-card p-3 rounded-xl"><strong>4. Kalsi</strong><br>Dehradun, Uttarakhand</div>
+                <div class="sub-card p-3 rounded-xl bg-gold/20"><strong>5. Girnar</strong><br>Gujarat (14 lines)</div>
+                <div class="sub-card p-3 rounded-xl"><strong>6. Sopara</strong><br>Maharashtra</div>
+                <div class="sub-card p-3 rounded-xl"><strong>7. Dhauli</strong><br>Bhubaneswar, Odisha</div>
+                <div class="sub-card p-3 rounded-xl"><strong>8. Jaugada</strong><br>Odisha</div>
+                <div class="sub-card p-3 rounded-xl"><strong>9. Sannati</strong><br>Karnataka</div>
+                <div class="sub-card p-3 rounded-xl"><strong>10. Yerragudi</strong><br>Kurnool, AP</div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: 14 MAJOR + MINOR ROCK EDICTS -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 6 • Complete Edict Index</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">All 14 Major Rock Edicts &amp; 4 Name Edicts</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs sm:text-sm mb-5">
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 1:</strong> Bans animal slaughter (2 peacocks, 1 deer in kitchen).</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 2:</strong> Care for man/animals; mentions <strong>Chola, Pandya</strong>.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 3:</strong> Generosity to Brahmans.</div>
+                <div class="sub-card p-3 rounded-xl bg-gold/20"><strong>Edict 4:</strong> <strong class="quiz-item">Dhammaghosha over Bherighosha</strong>.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 5:</strong> Policy towards slaves.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 6:</strong> Welfare measures.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 7:</strong> Tolerance for all religions.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 8:</strong> 1st <strong>Dhammayatra</strong> to Bodh Gaya &amp; Bodhi tree.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 9:</strong> Condemns popular ceremonies; stresses Dhamma.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 10:</strong> Condemns fame/glory; stresses Dhamma.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 11:</strong> Elaborates Dhamma.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 12:</strong> Tolerance among religious sects.</div>
+                <div class="sub-card p-3 rounded-xl bg-dark text-cream border-gold"><strong class="text-gold">Edict 13 ★:</strong> <strong class="quiz-item text-gold">Ashoka's victory over Kalinga</strong>.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Edict 14:</strong> Engraving of inscriptions across country.</div>
+            </div>
+            <div class="trick-box p-4 rounded-xl text-xs sm:text-sm">
+                <strong class="text-gold">4 Minor Rock Edicts Naming "Ashoka" (M-N-B-G):</strong>
+                <strong>1. Maski</strong> (disc. <strong>C. Beadon</strong>) | <strong>2. Nettur (AP)</strong> | <strong>3. Brahmagiri (KA)</strong> | <strong>4. Gujjara (MP)</strong>.
+                <br><em>Mahamatta</em> = associated with women welfare. Minor Rock Edict 1 = gradual transformation to Buddhism.
+            </div>
+        </section>
+
+        <!-- MODULE 07: MRE vs MiRE -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 7 • Comparison Chart</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Major Rock Edicts (MRE) vs Minor Rock Edicts (MiRE)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead><tr class="bg-dark text-gold uppercase text-xs"><th class="p-3 border-b-2 border-gold">Aspect</th><th class="p-3 border-b-2 border-gold">Major (MREs)</th><th class="p-3 border-b-2 border-gold">Minor (MiREs)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Number</td><td class="p-2.5">14</td><td class="p-2.5">15–16</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Date</td><td class="p-2.5">Middle phase (257 BCE)</td><td class="p-2.5">Later phase</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Length / Tone</td><td class="p-2.5">Long, detailed / Imperial &amp; Admin</td><td class="p-2.5">Short, brief / Personal &amp; Confessional</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Focus / Importance</td><td class="p-2.5">Dhamma, welfare, tolerance / Full philosophy</td><td class="p-2.5">Buddhism / Ashoka's conversion</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Script / Spread</td><td class="p-2.5">Brahmi (+NW Kharosthi) / Entire empire</td><td class="p-2.5">Prakrit (Brahmi) / Central &amp; South India</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Examples</td><td class="p-2.5">Girnar, Kalsi, Shahbazgarhi, Mansehra</td><td class="p-2.5">Maski, Bairat, Gujjara, Siddhpura</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 08: PILLAR EDICTS & NEPAL -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 7–8 • Imperial Pillars</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Pillar Edicts, Sarnath Emblem &amp; Nepal Inscriptions</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block mb-1">1. Delhi Topra Pillar</strong>All <strong>7 Pillar Edicts</strong> (7th = longest). Only Prakrit + Brahmi. Moved Haryana → Delhi by <strong class="quiz-item">Firoz Shah Tughlaq</strong> (painting in <em>Sirat-i-Firuz Shahi</em>).</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark"><strong class="text-dark block mb-1">2. Sarnath Ashoka Pillar</strong>Adopted as <strong>National Emblem (26 Jan 1950)</strong>. Commemorates 1st Sermon. 4 animals: <strong class="quiz-item">Lion, Elephant, Horse, Bull</strong>. Top: 4 Lions → Wheel → Abacus → Inverted Lotus → Shaft.</div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block mb-1">3. Rampurva Bull</strong>Found in <strong>Bihar</strong>; placed in <strong class="quiz-item">President House</strong>.</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark"><strong>Nigali Sagar Inscription (Nepal):</strong> Confirms Ashoka enlarged the stupa of <strong class="quiz-item">Konagamana / Kanakamuni Buddha</strong>.</div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold"><strong>Rummindei / Lumbini Pillar (Nepal):</strong> Ashoka visited Buddha's birthplace &amp; <strong class="quiz-item">reduced taxes</strong> of the locals.</div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: SAPTANGA, COURTS & TAXES -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 8 • Kautilya's Statecraft</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Saptanga Theory, 2 Courts &amp; 5 Taxes</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl space-y-1">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Saptanga Theory (7 Elements)</span>
+                    <p class="mt-2">1. King → <strong>Raja</strong> | 2. Secretary → <strong>Amatya</strong></p>
+                    <p>3. Territory → <strong>Janapada</strong> | 4. Fort → <strong>Durga</strong></p>
+                    <p>5. Treasury → <strong>Kosha</strong> | 6. Army → <strong>Danda</strong></p>
+                    <p>7. Friend / Ally → <strong>Mitra</strong></p>
+                </div>
+                <div class="sub-card p-5 rounded-xl space-y-2 border-l-4 border-l-dark">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">Two Types of Courts</span>
+                    <p>• <strong>Dharmasthiya Nyayalaya:</strong> Presided by <strong class="quiz-item">Vyavaharika</strong> (personal disputes).</p>
+                    <p>• <strong>Kantakasodhana Nyayalaya:</strong> Presided by <strong class="quiz-item">Pradeshta</strong> (state vs people disputes).</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl space-y-1.5 bg-gold/15">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Tax System</span>
+                    <p>• Gold tax: <strong class="quiz-item">Hiranya</strong></p>
+                    <p>• Emergency tax: <strong class="quiz-item">Pranaya</strong></p>
+                    <p>• Village in-kind tax: <strong class="quiz-item">Pindakara</strong></p>
+                    <p>• Army maintenance: <strong class="quiz-item">Senabhaktam</strong></p>
+                    <p>• Extra surcharge: <strong class="quiz-item">Parsvam</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 10: 5 PROVINCES & 11 OFFICERS -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 9 • Administrative Machinery</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">5 Provinces &amp; 11 Key Mauryan Officers</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 text-xs sm:text-sm">
+                <div class="lg:col-span-5 overflow-x-auto rounded-xl border-2 border-dark self-start">
+                    <table class="w-full text-left border-collapse">
+                        <thead><tr class="bg-dark text-gold uppercase text-xs"><th class="p-3 border-b-2 border-gold">Province</th><th class="p-3 border-b-2 border-gold">Capital</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">Prachyapatha (East)</td><td class="p-2.5 quiz-item font-extrabold">Tosali</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">Avantipatha (West)</td><td class="p-2.5 quiz-item font-extrabold">Ujjain</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">Uttarapatha (North)</td><td class="p-2.5 quiz-item font-extrabold">Taxila</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">Dakshinapatha (South)</td><td class="p-2.5 quiz-item font-extrabold">Suvarnagiri</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">Prachi (UP + Bihar)</td><td class="p-2.5 quiz-item font-extrabold">Pataliputra</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="sub-card p-3 rounded-xl"><strong>Sannidhata:</strong> <span class="quiz-item">Chief Treasury Officer (CTO)</span></div>
+                    <div class="sub-card p-3 rounded-xl"><strong>Samaharta:</strong> <span class="quiz-item">Collector General of Revenue</span></div>
+                    <div class="sub-card p-3 rounded-xl"><strong>Gopa:</strong> Accounts | <strong>Akshapatalik:</strong> Audit/AG</div>
+                    <div class="sub-card p-3 rounded-xl"><strong>Nagaraka:</strong> City administration</div>
+                    <div class="sub-card p-3 rounded-xl bg-gold/20"><strong>Sitadhyaksha:</strong> <span class="quiz-item">Agriculture</span></div>
+                    <div class="sub-card p-3 rounded-xl"><strong>Samsthadhyaksha:</strong> Market</div>
+                    <div class="sub-card p-3 rounded-xl"><strong>Navadhyaksha:</strong> Ships</div>
+                    <div class="sub-card p-3 rounded-xl"><strong>Ashwadhyaksha:</strong> Cavalry</div>
+                    <div class="sub-card p-3 rounded-xl"><strong>Shutkadhyaksha:</strong> Toll Tax</div>
+                    <div class="sub-card p-3 rounded-xl bg-dark text-cream border-gold"><strong class="text-gold">Dhamma Mahamatta:</strong> New Ashoka post for Dhamma</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: MEGASTHENES, SOCIETY, FORESTS & PORTS -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 9–10 • Society &amp; Trade</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Megasthenes (7 Classes), Provincial Units, Forests &amp; Ports</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-1.5">
+                    <span class="text-xs font-extrabold uppercase text-gold">Megasthenes — Trick: PCS TWO C</span>
+                    <p>• Municipal: <strong>6 committees × 5 members</strong> | Army: <strong>6 × 5</strong></p>
+                    <p>• <strong>P</strong>hilosophers • <strong>C</strong>ultivators • <strong>S</strong>hepherds/Hunters</p>
+                    <p>• <strong>T</strong>raders • <strong>W</strong>arriors • <strong>O</strong>verseers (spies) • <strong>C</strong>ouncillors</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl space-y-1.5">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Arthashastra &amp; Provincial Units</span>
+                    <p>• Women in army &amp; high posts; 4 varnas; <em>Antyaja</em> (no caste); 8 marriages &amp; divorce allowed.</p>
+                    <p>• <strong>Centre → Province → District (Vishaya / Ahara)</strong>. Silver coinage extensively used.</p>
+                    <p>• <strong>Sthanika</strong> (several villages) | <strong>Gramika</strong> (village head).</p>
+                    <p>• <em>Pradeshika/Kumar</em> (head), <em>Mahamatya</em>, <em>Amatya</em>, <em>Yukta</em> (revenue), <em>Rajjuka</em> (judicial).</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl space-y-1.5 bg-gold/15">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">Forests &amp; Key Ports</span>
+                    <p>• <strong>Forest Policy:</strong> Integration, Regulation, Conservation (no burning; protect timber/elephants), Recruitment (troops/spies).</p>
+                    <p>• <strong>West Ports:</strong> <strong class="quiz-item">Bharuch (GJ), Sopara (MH)</strong></p>
+                    <p>• <strong>East Port:</strong> <strong class="quiz-item">Tamralipti (Bengal)</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 25 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (25 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 25</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Ancient History • Maurya Empire Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">100% Zero-Omission Study Guide • Crafted for Fast Revision</span>
+        </div>
+    </footer>
+
+    <script>
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. How many Adhikaranas (books) does Kautilya's Arthashastra contain?", options: ["10", "12", "15", "18"], answer: 2, exp: "Arthashastra mein 15 Adhikaranas hain (5 Tantra, 8 Avapa, 2 miscellaneous)." },
+            { q: "2. Why is Vishakhadatta's 'Mudrarakshasa' NOT considered a contemporary source?", options: ["Written in Prakrit", "Composed during Gupta period", "Lost manuscript", "Greek translation"], answer: 1, exp: "Mudrarakshasa Gupta kaal mein likha gaya Sanskrit naatak hai." },
+            { q: "3. Who discovered the wooden architecture of Chandragupta Maurya at Kumrahar & Bulandibagh?", options: ["James Prinsep", "L. A. Waddell", "C. Beadon", "William Jones"], answer: 1, exp: "L. A. Waddell ne Bulandibagh aur Kumrahar ki wooden architecture khoji." },
+            { q: "4. Which inscription mentions Chandragupta's grain storage dept 'Koshthagara'?", options: ["Maski", "Sohgaura copper plate", "Rummindei", "Girnar"], answer: 1, exp: "Sohgaura copper plate inscription (Gorakhpur, UP) Koshthagara ka zikr karta hai." },
+            { q: "5. Chandragupta Maurya married Helena, daughter of which Greek ruler?", options: ["Antiochus I", "Seleucus Nicator", "Alexander", "Demetrius"], answer: 1, exp: "Seleucus Nicator ko hara kar Chandragupta ne uski beti Helena se vivah kiya." },
+            { q: "6. By what Greek name was Bindusara known?", options: ["Sandrocottus", "Amitrochates", "Devanami", "Vrishala"], answer: 1, exp: "Bindusara ko Greek mein Amitrochates aur Sanskrit mein Amitraghata (Slayer of Foes) kehte hain." },
+            { q: "7. Which ambassador visited Bindusara's court?", options: ["Megasthenes", "Deimachus", "Fa-Hien", "Hiuen Tsang"], answer: 1, exp: "Deimachus Bindusara ke court mein aaya (Megasthenes Chandragupta ke court mein)." },
+            { q: "8. The Kalinga War (261 BC) was fought on the banks of which river?", options: ["Mahanadi", "Daya River", "Son River", "Godavari"], answer: 1, exp: "King Ananta Padmanabha ke khilaf Daya River (Odisha) ke kinare Kalinga War hua." },
+            { q: "9. Who is the ONLY queen of Ashoka whose name appears in an edict?", options: ["Devi", "Karuvaki", "Helena", "Durdhara"], answer: 1, exp: "Karuvaki ekmatra rani hain jinka naam Ashoka ke edict mein mila hai." },
+            { q: "10. Barabar & Nagarjuni caves were donated to monks of which sect?", options: ["Buddhism", "Jainism", "Ajivika sect", "Shaivism"], answer: 2, exp: "Ashoka (Barabar) aur Dasharatha (Nagarjuni) ne yeh caves Ajivika sect ko daan di." },
+            { q: "11. Who first deciphered Ashokan inscriptions in 1837?", options: ["William Jones", "James Prinsep", "Alexander Cunningham", "Henry Taylor"], answer: 1, exp: "James Prinsep (1837) ne decipher kiya; William Jones ne Asiatic Society (1784) banayi." },
+            { q: "12. How many languages and scripts are used across Ashoka's Major Rock Edicts?", options: ["2 lang, 2 scripts", "3 lang, 4 scripts", "4 lang, 3 scripts", "1 lang, 2 scripts"], answer: 1, exp: "3 languages (Prakrit, Greek, Aramaic) aur 4 scripts (Brahmi, Kharosthi, Greek, Aramaic)." },
+            { q: "13. Which Major Rock Edict describes Ashoka's victory over Kalinga?", options: ["Edict 2", "Edict 4", "Edict 12", "Edict 13"], answer: 3, exp: "Edict 13 = Kalinga victory; Edict 4 = Dhammaghosha over Bherighosha." },
+            { q: "14. Which set of 4 Minor Rock Edicts explicitly mentions the name 'Ashoka'?", options: ["Girnar, Kalsi, Sopara, Dhauli", "Maski, Nettur, Brahmagiri, Gujjara", "Sanchi, Topra, Rampurva, Lumbini", "Bairat, Kandahar, Mansehra, Jaugada"], answer: 1, exp: "M-N-B-G: Maski (C. Beadon), Nettur (AP), Brahmagiri (KA), Gujjara (MP)." },
+            { q: "15. Who shifted the Delhi Topra Pillar Edict from Haryana to Delhi?", options: ["Alauddin Khilji", "Firoz Shah Tughlaq", "Akbar", "Balban"], answer: 1, exp: "Firoz Shah Tughlaq (painting Sirat-i-Firuz Shahi mein milti hai)." },
+            { q: "16. When was the Sarnath Ashoka Pillar adopted as India's National Emblem?", options: ["15 Aug 1947", "26 Nov 1949", "26 Jan 1950", "2 Oct 1950"], answer: 2, exp: "26 Jan 1950. 4 animals: Lion, Elephant, Horse, Bull." },
+            { q: "17. Which Nepal inscription records that Ashoka reduced taxes at Buddha's birthplace?", options: ["Nigali Sagar", "Rummindei (Lumbini)", "Sohgaura", "Maski"], answer: 1, exp: "Rummindei = tax reduction at birthplace. Nigali Sagar = Kanakamuni stupa enlarged." },
+            { q: "18. In Kautilya's Saptanga theory, what does 'Kosha' represent?", options: ["Fort", "Army", "Treasury", "Ally"], answer: 2, exp: "Raja, Amatya, Janapada, Durga (Fort), Kosha (Treasury), Danda (Army), Mitra (Ally)." },
+            { q: "19. Who presided over 'Kantakasodhana Nyayalaya' (state vs people disputes)?", options: ["Vyavaharika", "Pradeshta", "Samaharta", "Sannidhata"], answer: 1, exp: "Dharmasthiya = Vyavaharika; Kantakasodhana = Pradeshta." },
+            { q: "20. What was the Mauryan tax paid in GOLD called?", options: ["Pranaya", "Hiranya", "Pindakara", "Senabhaktam"], answer: 1, exp: "Hiranya = gold tax; Pranaya = emergency tax; Pindakara = in kind; Parsvam = surcharge." },
+            { q: "21. What was the capital of the Southern province 'Dakshinapatha'?", options: ["Tosali", "Ujjain", "Taxila", "Suvarnagiri"], answer: 3, exp: "East=Tosali, West=Ujjain, North=Taxila, South=Suvarnagiri, Prachi=Pataliputra." },
+            { q: "22. Which Mauryan officer was the Superintendent of Agriculture?", options: ["Sannidhata", "Sitadhyaksha", "Navadhyaksha", "Samsthadhyaksha"], answer: 1, exp: "Sitadhyaksha = Agriculture; Navadhyaksha = Ships; Sannidhata = Treasury (CTO)." },
+            { q: "23. According to Megasthenes, Mauryan society was divided into how many classes?", options: ["4", "5", "6", "7"], answer: 3, exp: "7 classes (Trick: PCS TWO C) — Philosophers, Cultivators, Shepherds, Traders, Warriors, Overseers, Councillors." },
+            { q: "24. Who was the judicial officer at the provincial/district level?", options: ["Yukta", "Rajjuka", "Gramika", "Sthanika"], answer: 1, exp: "Rajjuka = judicial officer; Yukta = revenue assessment; Sthanika = several villages." },
+            { q: "25. Which was the major EASTERN port during the Mauryan Empire?", options: ["Bharuch", "Sopara", "Tamralipti (Bengal)", "Lothal"], answer: 2, exp: "East = Tamralipti (Bengal); West = Bharuch (GJ) & Sopara (MH)." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_maurya_empire_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Maurya_Empire_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>
