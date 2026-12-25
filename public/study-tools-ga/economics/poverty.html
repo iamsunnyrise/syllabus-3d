@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poverty &amp; Development Indices (Committees, MPI, EPI, MVI, HDI, SDGs, MPC, SEZ &amp; Gini) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.84rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.25;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.4rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.4rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-hands-holding-circle"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Illustrated Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Poverty &amp; Indices</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search Tendulkar, MPI, HDI, SEZ..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% PDF Coverage • Poverty Lines, Global Indices, SDGs &amp; SEZ
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Poverty &amp; <span class="text-gold underline decoration-olive">Inequality</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        Absolute/Relative/Subjective Poverty, <strong class="text-gold">Naoroji, Alagh, Lakdawala, Tendulkar (₹816/₹1000) &amp; Rangarajan (₹972/₹1407)</strong>, Usually/Churning/Occasionally Poor, <strong class="text-gold">MPI (Global 10 / National 12), EPI (4 Pillars), MVI, HDI (1990)</strong>, 17 SDGs, <strong class="text-gold">MPC &amp; Keynesian Multiplier</strong>, SEZ (2005), NIP (₹111L Cr) aur <strong class="text-gold">Lorenz Curve &amp; Gini Coefficient</strong> tak!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">SDGs: <strong>17 Goals</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">NIP: <strong>₹111L Cr</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-scale-unbalanced"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 12 • POVERTY</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Estimation &amp; Welfare</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">2011–12 BPL</span><span class="text-sm font-extrabold">21.9%</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">MPI Exit</span><span class="text-sm font-extrabold">24.82 Cr</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">HDI Origin</span><span class="text-sm font-extrabold">1990</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Gini Range</span><span class="text-sm font-extrabold">0 to 1</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 Modules • 5 Diagrams + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">Types &amp; Estimation Agency</h3><p class="text-xs text-olive mt-1">Absolute/Relative/Subjective, NITI + NSSO</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">Poverty Committees</h3><p class="text-xs text-olive mt-1">Naoroji to Rangarajan full table</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">Trends &amp; Churning Wave</h3><p class="text-xs text-olive mt-1">State ranks + Poverty Line Wave SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">MPI, EPI &amp; MVI Indices</h3><p class="text-xs text-olive mt-1">Global/National MPI + EPI 4-Pillar SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">HDI, HCR &amp; 17 SDGs</h3><p class="text-xs text-olive mt-1">Amartya Sen, HDI SVG &amp; SDG 1–17 grid</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">MPC &amp; Multiplier</h3><p class="text-xs text-olive mt-1">C = A + cY, Savings &amp; 1/(1−c)</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">SEZ &amp; NIP (₹111L Cr)</h3><p class="text-xs text-olive mt-1">Kandla 1965, MAT, Sec 10AA Sunset</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">Lorenz Curve &amp; Gini</h3><p class="text-xs text-olive mt-1">45° Equality Line &amp; A/(A+B) SVG</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Interactive SSC PYQ Practice Quiz (20 MCQs)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">Live score counter, committees, MPI/EPI/HDI, SDGs, SEZ &amp; Gini traps</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: FUNDAMENTALS & TYPES OF POVERTY -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Core Definitions</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Fundamentals &amp; Types of Poverty</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700"><strong class="text-dark block mb-1">1. Absolute Poverty</strong><p>Lack of basic necessities: food, clean water, shelter, clothing, healthcare &amp; education.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block mb-1">2. Relative Poverty</strong><p>Significantly lower income/resources compared to the <strong>average income level of society</strong>.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15"><strong class="text-dark block mb-1">3. Subjective Poverty</strong><p>Personal perception of well-being — individuals <em>feel poor</em> due to societal comparisons &amp; expectations.</p></div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark text-xs sm:text-sm">
+                <strong>Poverty Estimation in India:</strong> Measured by income or consumption vs <strong>Below the Poverty Line (BPL)</strong>. Carried out by <strong class="quiz-item">NITI Aayog's task force</strong> using data captured by <strong>NSSO</strong> under <strong>MoSPI</strong>.
+            </div>
+        </section>
+
+        <!-- MODULE 02: POVERTY ESTIMATION COMMITTEES -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pre &amp; Post-Independence</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Historical Poverty Line Committees</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">Committee / Plan (Year)</th><th class="p-2 text-left">Method / Basis</th><th class="p-2 text-left">Threshold / Key Fact</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2 font-extrabold">Dadabhai Naoroji</td><td class="p-2">"Prisoner's Menu" (jail subsistence cost)</td><td class="p-2"><strong>₹16–₹35 /capita/yr</strong>; book <em>Poverty &amp; Unbritish Rule in India</em> (1st NI estimate)</td></tr>
+                        <tr><td class="p-2 font-extrabold">NPC (1938)</td><td class="p-2">Set up by SC Bose, chair JL Nehru</td><td class="p-2"><strong>₹15–₹20 /capita/month</strong></td></tr>
+                        <tr><td class="p-2 font-extrabold">Bombay Plan (1944)</td><td class="p-2">Influential business leaders</td><td class="p-2"><strong>₹75 /capita/year</strong></td></tr>
+                        <tr><td class="p-2 font-extrabold">Dandekar &amp; Rath (1971)</td><td class="p-2">1st systematic NSSO expenditure-based</td><td class="p-2"><strong>2,250 cal/day</strong> (rural &amp; urban)</td></tr>
+                        <tr><td class="p-2 font-extrabold">Alagh Comm. (1979)</td><td class="p-2">YK Alagh; nutritional &amp; consumption</td><td class="p-2">Rural: <strong>2,400 cal (₹49.09/m)</strong> | Urban: <strong>2,100 cal (₹56.64/m)</strong></td></tr>
+                        <tr><td class="p-2 font-extrabold">Lakdawala Comm. (1993)</td><td class="p-2">CPI-IW &amp; CPI-AL; state-specific lines</td><td class="p-2">Consumption exp. based on earlier calorie norms</td></tr>
+                        <tr class="bg-gold/25"><td class="p-2 font-extrabold">Tendulkar (2005 / Rep 2009)</td><td class="p-2">Shift away from calories; private health+edu; <strong>URP → MRP</strong> (30d food, 365d non-food)</td><td class="p-2"><strong>₹33/day (PPP)</strong>; 2011–12: Rural <strong>₹816/m</strong> (25.7%), Urban <strong>₹1,000/m</strong> (13.7%), Overall <strong>21.9%</strong></td></tr>
+                        <tr class="bg-gold/20"><td class="p-2 font-extrabold">Rangarajan (2012 / Rep 2014)</td><td class="p-2">Food + essential + behavioral non-food; protein &amp; fat; <strong>MMRP</strong> (weekly/monthly/yearly)</td><td class="p-2">Rural: <strong>₹972/m</strong> | Urban: <strong>₹1,407/m</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 03: TRENDS, STATES & POVERTY WAVE SVG -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Dynamic Classification</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Poverty Trends, State-Wise Rates &amp; Churning Wave</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1">
+                    <strong class="text-dark block">Trends in Poverty Reduction</strong>
+                    <p>• <strong>2004–05:</strong> <strong>407M</strong> poor (<strong>37.2%</strong> BPL — Rural 41.8%, Urban 25.7%).<br>• <strong>2011–12:</strong> <strong>270M</strong> poor.<br>• Decline rate: <strong>0.74%/yr</strong> (1993–94 to 2004–05) → <strong>2.4%/yr</strong> (2004–05 to 2011–12).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1">
+                    <strong class="text-dark block">State-Wise Poverty (2011–12)</strong>
+                    <p>• <strong>Highest:</strong> 1. <span class="quiz-item">Chhattisgarh (39.9%)</span>, 2. Jharkhand (37%), 3. Bihar (33.7%).<br>• <strong>Lowest:</strong> 1. <span class="quiz-item">Goa (5.09%)</span>, 2. Kerala (7.1%).</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 01: USUALLY / CHURNING / OCCASIONALLY POOR WAVE -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-wave-square text-gold"></i> Diagram 01 • Chronic, Churning &amp; Occasionally Poor vs Poverty Line</span>
+                <svg viewBox="0 0 680 154" class="eco-diagram-svg" role="img" aria-label="Wave diagram comparing Usually Poor staying normally below poverty line, Churning Poor moving in and out of poverty line, and Occasionally Poor staying normally above poverty line">
+                    <rect x="0" y="0" width="680" height="154" rx="8" fill="#FFFDF8"/>
+                    <rect x="14" y="14" width="212" height="126" rx="8" fill="#FEE2E2" fill-opacity="0.45"/>
+                    <rect x="234" y="14" width="212" height="126" rx="8" fill="#FEF3C7" fill-opacity="0.45"/>
+                    <rect x="454" y="14" width="212" height="126" rx="8" fill="#DCFCE7" fill-opacity="0.45"/>
+                    <!-- Poverty line -->
+                    <line x1="14" y1="68" x2="666" y2="68" stroke="#38370D" stroke-width="2.2" stroke-dasharray="6 4"/>
+                    <text x="20" y="61" font-size="8.2" font-weight="800" fill="#38370D">POVERTY LINE</text>
+                    <!-- Wave -->
+                    <path d="M24,78 C54,116 96,112 132,76 C168,42 198,94 244,72 C290,46 318,108 358,72 C394,40 434,82 478,52 C518,24 556,64 596,44 C626,28 648,48 662,38" fill="none" stroke="#1D4ED8" stroke-width="3.2"/>
+                    <circle cx="88" cy="103" r="6" fill="#B91C1C"/>
+                    <circle cx="300" cy="68" r="6" fill="#B45309"/>
+                    <circle cx="518" cy="39" r="6" fill="#047857"/>
+                    <g font-size="9.5" font-weight="800" text-anchor="middle">
+                        <text x="120" y="122" fill="#B91C1C">USUALLY POOR</text>
+                        <text x="120" y="134" font-size="7.4" font-weight="600" fill="#38370D">Normally below poverty line</text>
+                        <text x="340" y="122" fill="#92400E">CHURNING POOR</text>
+                        <text x="340" y="134" font-size="7.4" font-weight="600" fill="#38370D">Move in &amp; out regularly</text>
+                        <text x="560" y="122" fill="#047857">OCCASIONALLY POOR</text>
+                        <text x="560" y="134" font-size="7.4" font-weight="600" fill="#38370D">Normally above poverty line</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 04: MPI, EPI & MVI -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Multidimensional Frameworks</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">MPI, Export Preparedness Index (EPI) &amp; MVI</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 02: GLOBAL MPI STRUCTURE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-diagram-project text-gold"></i> Diagram 02 • Global MPI Structure (UNDP &amp; OPHI, 2010 — 10 Indicators)</span>
+                <svg viewBox="0 0 680 148" class="eco-diagram-svg" role="img" aria-label="Global MPI structure combining 3 dimensions: Health (Nutrition, Child mortality), Education (Years in schooling, School attendance), and Standard of living (Cooking fuel, Sanitation, Drinking water, Electricity, Housing, Assets) totaling 10 indicators">
+                    <rect x="0" y="0" width="680" height="148" rx="8" fill="#FFFDF8"/>
+                    <rect x="18" y="12" width="440" height="36" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                    <text x="34" y="34" font-size="10.2" font-weight="800" fill="#B91C1C">HEALTH (2):</text>
+                    <text x="128" y="34" font-size="8.8" font-weight="700" fill="#38370D">Nutrition • Child Mortality</text>
+
+                    <rect x="18" y="56" width="440" height="36" rx="8" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.5"/>
+                    <text x="34" y="78" font-size="10.2" font-weight="800" fill="#C2410C">EDUCATION (2):</text>
+                    <text x="140" y="78" font-size="8.8" font-weight="700" fill="#38370D">Years in Schooling • School Attendance</text>
+
+                    <rect x="18" y="100" width="440" height="36" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <text x="34" y="116" font-size="9.5" font-weight="800" fill="#047857">STANDARD OF LIVING (6):</text>
+                    <text x="34" y="129" font-size="8.2" font-weight="700" fill="#38370D">Cooking Fuel • Sanitation • Drinking Water • Electricity • Housing • Assets</text>
+
+                    <path d="M458,30 L516,74 M458,74 H516 M458,118 L516,74" stroke="#8D7A02" stroke-width="2.4"/>
+                    <rect x="516" y="40" width="146" height="68" rx="12" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                    <text x="589" y="66" text-anchor="middle" font-size="16" font-weight="800" fill="#FDE68A">MPI</text>
+                    <text x="589" y="83" text-anchor="middle" font-size="7.6" font-weight="700" fill="#FAEED9">Incidence (HCR) &amp;</text>
+                    <text x="589" y="95" text-anchor="middle" font-size="7.6" font-weight="700" fill="#E1A837">Intensity of Poverty</text>
+                </svg>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 mb-5 text-xs sm:text-sm space-y-1">
+                <strong class="text-dark">National MPI (NITI Aayog, Nov 2021 — NFHS Data, 12 Indicators):</strong>
+                <p>• <strong class="quiz-item">24.82 crore</strong> people escaped multidimensional poverty in last 9 years.<br>• <strong>Largest number lifted:</strong> <strong>Uttar Pradesh</strong> | <strong>Highest MPI (most poverty):</strong> <span class="quiz-item">Bihar</span> | <strong>Lowest MPI:</strong> <span class="quiz-item">Kerala</span>.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
+                <!-- DIAGRAM 03: EPI 4 PILLARS -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-ship text-gold"></i> Diagram 03 • Export Preparedness Index (EPI) — NITI Aayog</span>
+                    <svg viewBox="0 0 420 144" class="eco-diagram-svg" role="img" aria-label="Export Preparedness Index 4 pillars: Policy 20 percent, Business Ecosystem 40 percent, Export Ecosystem 20 percent, Export Performance 20 percent with sub-indicator percentages">
+                        <rect x="0" y="0" width="420" height="144" rx="8" fill="#FFFDF8"/>
+                        <rect x="10" y="14" width="94" height="116" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="57" y="32" text-anchor="middle" font-size="9" font-weight="800" fill="#047857">POLICY</text>
+                        <text x="57" y="52" text-anchor="middle" font-size="14" font-weight="800" fill="#38370D">20%</text>
+                        <text x="57" y="76" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">Export promo 10%</text>
+                        <text x="57" y="92" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">Institutional 10%</text>
+
+                        <rect x="112" y="14" width="96" height="116" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="160" y="30" text-anchor="middle" font-size="7.6" font-weight="800" fill="#92400E">BUSINESS ECO.</text>
+                        <text x="160" y="52" text-anchor="middle" font-size="14" font-weight="800" fill="#38370D">40%</text>
+                        <text x="160" y="74" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">Business env 15%</text>
+                        <text x="160" y="88" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">Infra 10%</text>
+                        <text x="160" y="102" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">Transport 15%</text>
+
+                        <rect x="216" y="14" width="96" height="116" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="264" y="30" text-anchor="middle" font-size="7.6" font-weight="800" fill="#0369A1">EXPORT ECO.</text>
+                        <text x="264" y="52" text-anchor="middle" font-size="14" font-weight="800" fill="#38370D">20%</text>
+                        <text x="264" y="74" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">Export infra 5%</text>
+                        <text x="264" y="88" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">Trade support 10%</text>
+                        <text x="264" y="102" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">R&amp;D infra 5%</text>
+
+                        <rect x="320" y="14" width="90" height="116" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.5"/>
+                        <text x="365" y="30" text-anchor="middle" font-size="7.2" font-weight="800" fill="#5B21B6">PERFORMANCE</text>
+                        <text x="365" y="52" text-anchor="middle" font-size="14" font-weight="800" fill="#38370D">20%</text>
+                        <text x="365" y="76" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">Growth/Orient 10%</text>
+                        <text x="365" y="92" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">Diversification 10%</text>
+                    </svg>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-olive text-xs sm:text-sm space-y-1.5">
+                    <strong class="text-dark block text-sm">Multidimensional Vulnerability Index (MVI)</strong>
+                    <p>• Publisher: <strong class="quiz-item">UNGA (United Nations General Assembly)</strong>.<br>• Focus: Structural <strong>vulnerability &amp; resilience</strong> across <strong>3 dimensions:</strong> <em>Economic, Environmental &amp; Social</em>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: HDI, HCR & 17 SDGs -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Human Development &amp; UN Agenda</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">HDI, Head Count Ratio (HCR) &amp; 17 SDGs</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 04: HDI 3 DIMENSIONS -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-heart-pulse text-gold"></i> Diagram 04 • Human Development Index (HDI — 1990)</span>
+                <svg viewBox="0 0 680 128" class="eco-diagram-svg" role="img" aria-label="HDI structure with 3 dimensions: Long and healthy life (Life expectancy at birth), Knowledge (Expected and Mean years of schooling), and Decent standard of living (GNI per capita PPP USD)">
+                    <rect x="0" y="0" width="680" height="128" rx="8" fill="#FFFDF8"/>
+                    <rect x="18" y="10" width="446" height="32" rx="7" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                    <text x="32" y="30" font-size="9.2" font-weight="800" fill="#0369A1">Long &amp; Healthy Life</text>
+                    <text x="172" y="30" font-size="8.4" font-weight="700" fill="#38370D">→ Life expectancy at birth → Life Expectancy Index</text>
+
+                    <rect x="18" y="48" width="446" height="32" rx="7" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.4"/>
+                    <text x="32" y="68" font-size="9.2" font-weight="800" fill="#1D4ED8">Knowledge</text>
+                    <text x="128" y="68" font-size="8.2" font-weight="700" fill="#38370D">→ Expected &amp; Mean years of schooling → Education Index</text>
+
+                    <rect x="18" y="86" width="446" height="32" rx="7" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                    <text x="32" y="106" font-size="9.2" font-weight="800" fill="#047857">Decent Living Std.</text>
+                    <text x="166" y="106" font-size="8.4" font-weight="700" fill="#38370D">→ GNI per capita (PPP $) → GNI Index</text>
+
+                    <path d="M464,26 L516,64 M464,64 H516 M464,102 L516,64" stroke="#0369A1" stroke-width="2.4"/>
+                    <rect x="516" y="30" width="146" height="68" rx="12" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                    <text x="589" y="59" text-anchor="middle" font-size="16" font-weight="800" fill="#FDE68A">HDI</text>
+                    <text x="589" y="76" text-anchor="middle" font-size="7.6" font-weight="700" fill="#FAEED9">Mahbub ul Haq &amp;</text>
+                    <text x="589" y="88" text-anchor="middle" font-size="7.6" font-weight="700" fill="#E1A837">Amartya Sen (Nobel '98)</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 items-center text-xs sm:text-sm">
+                <div class="eco-formula">HCR = <span class="eco-frac"><span class="eco-frac-num">No. of multidimensionally poor / BPL</span><span class="eco-frac-den">Total Population</span></span></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong>UN SDGs (post-MDGs 2015):</strong> Adopted <strong>2015</strong> (New York) | Effective <strong>1 Jan 2016</strong> | Target <strong>2030</strong> | <strong class="quiz-item">17 Goals &amp; 169 Targets</strong>.</div>
+            </div>
+            <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5 text-[10px] font-bold text-white text-center">
+                <div class="p-2 rounded bg-red-600">1. No Poverty</div><div class="p-2 rounded bg-amber-600">2. Zero Hunger</div><div class="p-2 rounded bg-emerald-600">3. Good Health</div><div class="p-2 rounded bg-red-700">4. Quality Edu</div><div class="p-2 rounded bg-orange-600">5. Gender Eq.</div><div class="p-2 rounded bg-cyan-600">6. Clean Water</div>
+                <div class="p-2 rounded bg-yellow-600">7. Clean Energy</div><div class="p-2 rounded bg-rose-800">8. Decent Work</div><div class="p-2 rounded bg-orange-700">9. Industry/Infra</div><div class="p-2 rounded bg-pink-600">10. Reduced Ineq.</div><div class="p-2 rounded bg-amber-700">11. Sustain. Cities</div><div class="p-2 rounded bg-yellow-700">12. Resp. Consump.</div>
+                <div class="p-2 rounded bg-green-800">13. Climate Act.</div><div class="p-2 rounded bg-blue-600">14. Below Water</div><div class="p-2 rounded bg-lime-700">15. Life on Land</div><div class="p-2 rounded bg-sky-700">16. Peace &amp; Just.</div><div class="p-2 rounded bg-indigo-900 col-span-2">17. Partnerships for the Goals</div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: MPC & AUTONOMOUS EXPENDITURE -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Keynesian Consumption</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">MPC, Autonomous Expenditure &amp; Multiplier</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-2">
+                    <strong class="text-dark block text-sm">Marginal Propensity to Consume (MPC: 0 to 1)</strong>
+                    <div class="eco-formula">MPC = <span class="eco-frac"><span class="eco-frac-num">ΔC (Change in Consumption)</span><span class="eco-frac-den">ΔY (Change in Income)</span></span></div>
+                    <p>• Lower at higher income levels.<br>• Example: ΔY = ₹10,000, ΔC = ₹1,000 ⇒ <strong>MPC = 0.1</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 space-y-2">
+                    <strong class="text-dark block text-sm">Autonomous Expenditure (C = A + cY)</strong>
+                    <p>• <strong>A:</strong> Income-independent consumption | <strong>cY:</strong> Income-dependent (c = MPC, Y = income).</p>
+                    <div class="flex flex-wrap gap-2">
+                        <div class="eco-formula">Savings = 1 − c</div>
+                        <div class="eco-formula">Multiplier = <span class="eco-frac"><span class="eco-frac-num">1</span><span class="eco-frac-den">1 − c</span></span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: SEZ & NIP -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Export &amp; Infrastructure</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Special Economic Zones (SEZ) &amp; NIP</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">Special Economic Zones (SEZ)</strong>
+                    <p>• Goals: Boost exports, attract investment, generate jobs, earn forex &amp; build infra.</p>
+                    <p>• Policy: <strong>2000</strong> | <strong>SEZ Act:</strong> <span class="quiz-item">2005</span> | Asia's 1st EPZ: <span class="quiz-item">Kandla, Gujarat (1965)</span>.</p>
+                    <p>• <strong>Challenges:</strong> <strong>MAT</strong> (Minimum Alternate Tax) &amp; <strong>Sunset Clause</strong> (Sec 10AA tax holidays only for units operational before <strong>1 April 2020</strong>).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">National Infrastructure Pipeline (NIP)</strong>
+                    <p>• World-class infrastructure initiative.<br>• Duration: <strong>2020–2025</strong> (5 years).<br>• Total Investment: <strong class="quiz-item">₹111 Lakh Crore</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: LORENZ CURVE & GINI COEFFICIENT -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Inequality Measurement</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Lorenz Curve &amp; Gini Coefficient</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-center text-xs sm:text-sm">
+                <div class="space-y-3">
+                    <p class="font-semibold">• <strong>Lorenz Curve:</strong> Graphical representation of income inequality / wealth distribution. Farther from the 45° Line of Equality ⇒ higher inequality.</p>
+                    <div class="eco-formula">Gini Coefficient = <span class="eco-frac"><span class="eco-frac-num">A</span><span class="eco-frac-den">A + B</span></span></div>
+                    <p class="font-semibold">• <strong>Range (0–1):</strong> <strong class="quiz-item">0 = Perfect Equality</strong> (all earn same) | <strong class="quiz-item">1 = Perfect Inequality</strong> (1 person holds all income).</p>
+                </div>
+                <!-- DIAGRAM 05: LORENZ CURVE SVG -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-chart-area text-gold"></i> Diagram 05 • Lorenz Curve &amp; Gini Coefficient (A / [A+B])</span>
+                    <svg viewBox="0 0 380 222" class="eco-diagram-svg" role="img" aria-label="Lorenz Curve and Gini Coefficient diagram showing 45 degree Line of Perfect Equality, curved Lorenz Curve below it, area A between them, and area B below the curve">
+                        <rect x="0" y="0" width="380" height="222" rx="8" fill="#FFFDF8"/>
+                        <polygon points="62,182 322,22 322,182" fill="#FEE2E2" fill-opacity="0.5"/>
+                        <path d="M62,182 C164,174 268,144 322,22 L322,182 Z" fill="#DCFCE7" fill-opacity="0.8"/>
+                        <line x1="62" y1="182" x2="322" y2="22" stroke="#38370D" stroke-width="2.2" stroke-dasharray="5 3"/>
+                        <path d="M62,182 C164,174 268,144 322,22" fill="none" stroke="#B91C1C" stroke-width="3.2"/>
+                        <line x1="62" y1="182" x2="322" y2="182" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="62" y1="182" x2="62" y2="22" stroke="#38370D" stroke-width="2.2"/>
+                        <text x="166" y="102" font-size="8.6" font-weight="800" fill="#38370D" transform="rotate(-31 166 102)">Line of Perfect Equality (45°)</text>
+                        <text x="234" y="114" font-size="18" font-weight="800" fill="#B91C1C">A</text>
+                        <text x="282" y="158" font-size="18" font-weight="800" fill="#047857">B</text>
+                        <text x="236" y="140" font-size="8.2" font-weight="800" fill="#B91C1C" transform="rotate(-24 236 140)">Lorenz Curve</text>
+                        <text x="192" y="206" text-anchor="middle" font-size="8.8" font-weight="800" fill="#38370D">Cumulative Share of People (0% → 100%)</text>
+                        <text x="18" y="104" text-anchor="middle" font-size="8.8" font-weight="800" fill="#38370D" transform="rotate(-90 18 104)">Cumulative Income (%)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • Poverty &amp; Indices Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">5 Vector Diagrams • Zero-Omission Study Guide</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. Poverty estimation in India is carried out by ___ using NSSO data:", options: ["RBI", "NITI Aayog's task force", "SEBI", "Finance Commission"], answer: 1, exp: "NITI Aayog task force NSSO (MoSPI) data ke basis par poverty line estimate karta hai." },
+            { q: "2. Who used the 'Prisoner's Menu' concept (₹16–₹35/capita/yr) for the earliest poverty estimate?", options: ["R. C. Dutt", "Dadabhai Naoroji", "J. L. Nehru", "Y. K. Alagh"], answer: 1, exp: "Dadabhai Naoroji ne 'Poverty & Unbritish Rule in India' mein Prisoner's Menu use kiya." },
+            { q: "3. Which committee fixed 2,400 cal (Rural) & 2,100 cal (Urban) per day?", options: ["Dandekar & Rath (1971)", "Alagh Committee (1979)", "Tendulkar Committee (2005)", "Rangarajan Committee (2012)"], answer: 1, exp: "Alagh (1979): Rural 2400 cal (₹49.09), Urban 2100 cal (₹56.64). Dandekar-Rath = 2250 cal both." },
+            { q: "4. Which committee shifted poverty estimation from URP to MRP (30d/365d) & set ₹816/₹1,000?", options: ["Lakdawala", "Tendulkar Committee (2005/2009)", "Alagh", "Sivaraman"], answer: 1, exp: "Tendulkar (2011–12): Rural ₹816 (25.7%), Urban ₹1,000 (13.7%), Overall 21.9%." },
+            { q: "5. Rangarajan Committee (2012/2014) recommended poverty lines of:", options: ["₹816 / ₹1,000", "₹972 (Rural) / ₹1,407 (Urban)", "₹500 / ₹750", "₹1,200 / ₹2,000"], answer: 1, exp: "Rangarajan ne MMRP introduce kiya: Rural ₹972/month, Urban ₹1,407/month." },
+            { q: "6. According to 2011–12 state-wise data, which state had the HIGHEST & LOWEST poverty rates?", options: ["Bihar & Punjab", "Chhattisgarh (39.9%) & Goa (5.09%)", "UP & Kerala", "Jharkhand & Sikkim"], answer: 1, exp: "Highest: Chhattisgarh (39.9%), Jharkhand (37%), Bihar (33.7%). Lowest: Goa (5.09%), Kerala (7.1%)." },
+            { q: "7. People who regularly move IN and OUT of the poverty line are called:", options: ["Usually Poor", "Churning Poor", "Occasionally Poor", "Absolute Poor"], answer: 1, exp: "Churning Poor = move in & out; Usually Poor = normally below; Occasionally Poor = normally above." },
+            { q: "8. Global MPI (2010) was launched by UNDP & OPHI with how many indicators?", options: ["6", "8", "10", "12"], answer: 2, exp: "Global MPI = 10 indicators across 3 dimensions. National MPI (NITI Aayog, Nov 2021) = 12 indicators." },
+            { q: "9. According to NITI Aayog, how many people escaped multidimensional poverty in last 9 yrs?", options: ["10 crore", "24.82 crore", "40 crore", "5 crore"], answer: 1, exp: "24.82 crore; UP lifted the largest number; Highest MPI = Bihar; Lowest MPI = Kerala." },
+            { q: "10. In NITI Aayog's EPI, which pillar holds the HIGHEST weight (40%)?", options: ["Policy", "Business Ecosystem", "Export Ecosystem", "Export Performance"], answer: 1, exp: "EPI: Policy 20%, Business Ecosystem 40%, Export Ecosystem 20%, Export Performance 20%." },
+            { q: "11. Who publishes the Multidimensional Vulnerability Index (MVI)?", options: ["IMF", "UNGA", "NITI Aayog", "RBI"], answer: 1, exp: "UNGA publishes MVI across Economic, Environmental & Social vulnerability/resilience." },
+            { q: "12. HDI was created in 1990 by Mahbub ul Haq and:", options: ["J. M. Keynes", "Amartya Sen (1998 Nobel)", "Irving Fisher", "P. C. Mahalanobis"], answer: 1, exp: "Mahbub ul Haq (Pak) & Amartya Sen (India — 1st Indian Economics Nobel, 1998)." },
+            { q: "13. How many Goals and Targets are in the UN SDGs (2016–2030)?", options: ["8 Goals & 21 Targets", "15 Goals & 100 Targets", "17 Goals & 169 Targets", "20 Goals & 200 Targets"], answer: 2, exp: "Adopted 2015, effective 1 Jan 2016, target 2030: 17 Goals & 169 Targets." },
+            { q: "14. If income rises by ₹10,000 and consumption rises by ₹1,000, MPC equals:", options: ["0.01", "0.1", "0.9", "10"], answer: 1, exp: "MPC = ΔC / ΔY = 1,000 / 10,000 = 0.1. Range: 0 to 1." },
+            { q: "15. With MPC (c) = 0.5, the Keynesian Multiplier [1 / (1 − c)] is:", options: ["0.5", "1", "2", "5"], answer: 2, exp: "Multiplier = 1 / (1 − 0.5) = 2." },
+            { q: "16. Where was Asia's FIRST Export Processing Zone (EPZ) set up in 1965?", options: ["Noida", "Kandla, Gujarat", "Mumbai", "Chennai"], answer: 1, exp: "Kandla, Gujarat (1965). SEZ Policy: 2000; SEZ Act: 2005." },
+            { q: "17. Tax holidays under Sec 10AA (Sunset Clause) apply to SEZ units operational before:", options: ["1 Jan 2015", "1 April 2020", "1 July 2017", "1 April 2025"], answer: 1, exp: "Units starting before 1 April 2020 qualify under Section 10AA." },
+            { q: "18. What is the estimated total investment under NIP (2020–2025)?", options: ["₹11 Lakh Crore", "₹50 Lakh Crore", "₹111 Lakh Crore", "₹250 Lakh Crore"], answer: 2, exp: "National Infrastructure Pipeline (2020–2025): ₹111 Lakh Crore." },
+            { q: "19. On a Lorenz Curve, the 45° diagonal line represents:", options: ["Perfect Inequality", "Line of Perfect Equality", "Hyperinflation", "Liquidity Trap"], answer: 1, exp: "45° line = Perfect Equality; farther curve = greater inequality." },
+            { q: "20. A Gini Coefficient of '0' indicates:", options: ["Perfect Inequality", "Perfect Equality", "50% BPL", "Negative GDP"], answer: 1, exp: "Gini = A / (A + B). Range: 0 (Perfect Equality) to 1 (Perfect Inequality)." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_poverty_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Poverty_and_Indices_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

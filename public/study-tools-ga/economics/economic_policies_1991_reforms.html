@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Economic Policies &amp; 1991 Reforms (Basel Norms, IPRs, CPSEs, LPG &amp; LERMS) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.84rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.25;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.4rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.4rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-industry"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Illustrated Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Policies &amp; 1991 Reforms</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search Basel, IPR, Maharatna, LPG..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% PDF Coverage • Basel I–III, Industrial Policies &amp; LPG Reforms
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Economic Policies &amp; <span class="text-gold underline decoration-olive">1991 Reforms</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Basel I, II, III (CRAR, CCB, CCyB, Leverage, LCR/NSFR)</strong>, <strong class="text-gold">IPRs 1948, 1956, 1977, 1980 &amp; 1991</strong>, Karve Committee (1955), <strong class="text-gold">Maharatna (14) / Navratna (26) / Miniratna (~58)</strong>, 1991 BoP Crisis (67t gold pledge, 2-phase devaluation), <strong class="text-gold">LPG Model, DIPAM &amp; Disinvestment</strong>, 1966 Devaluation (36.5%), LERMS &amp; Joint Sector (Dutta Comm.) tak!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Basel III RBI: <strong>11.5%</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">New Policy: <strong>24 Jul 1991</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-landmark-flag"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 13 • REFORMS</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Basel, IPRs &amp; LPG</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">1991 Forex</span><span class="text-sm font-extrabold">~$1.1 Bn</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Gold Pledge</span><span class="text-sm font-extrabold">~67 Tonnes</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Maharatna</span><span class="text-sm font-extrabold">14 CPSEs</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">1966 Deval.</span><span class="text-sm font-extrabold">36.5%</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 Modules • 3 Diagrams + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">Basel I, II &amp; III Norms</h3><p class="text-xs text-olive mt-1">CRAR, Tier 1/2, RWA &amp; Evolution table</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">Basel III Buffers &amp; Ratios</h3><p class="text-xs text-olive mt-1">RBI vs BCBS SVG, Leverage, LCR/NSFR</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">IPR 1948, Karve &amp; IPR 1956</h3><p class="text-xs text-olive mt-1">Mixed economy, 3 schedules &amp; Lenin</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">CPSEs: Maharatna–Miniratna</h3><p class="text-xs text-olive mt-1">14 / 26 / ~58 Pyramid SVG &amp; Criteria</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">IPR 1977 &amp; 1980</h3><p class="text-xs text-olive mt-1">Tiny unit ₹1L→₹2L, MRTP → Comp. Act</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">1991 Crisis &amp; Emergency</h3><p class="text-xs text-olive mt-1">4 causes, 67t gold &amp; 2-phase deval SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">LPG, DIPAM &amp; Disinvestment</h3><p class="text-xs text-olive mt-1">4 types, Globalisation &amp; 1966 Deval.</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">LERMS, Structure &amp; Joint</h3><p class="text-xs text-olive mt-1">Services boom, HDFC Bank &amp; Dutta Comm</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Interactive SSC PYQ Practice Quiz (20 MCQs)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">Live score counter, Basel norms, IPRs, Maharatna, 1991 gold pledge &amp; LERMS</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: BASEL NORMS EVOLUTION -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Global Banking Supervision</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Basel Norms (Basel I, II &amp; III Accords)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-4">Issued by <strong>BCBS</strong> (Basel Committee on Banking Supervision), HQ at <strong>BIS (Bank for International Settlements), Basel, Switzerland</strong> — to ensure banks hold enough capital &amp; liquidity to absorb shocks.</p>
+            <div class="flex justify-center mb-4">
+                <div class="eco-formula">CRAR (CAR) = <span class="eco-frac"><span class="eco-frac-num">Tier 1 Capital + Tier 2 Capital</span><span class="eco-frac-den">Risk-Weighted Assets (RWA)</span></span> × 100</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">Tier 1 (Core Capital)</strong><p><em>Going-concern</em> capital absorbing losses while bank operates (paid-up equity, statutory reserves).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block mb-1">Tier 2 (Supplementary)</strong><p><em>Gone-concern</em> capital absorbing losses during liquidation (subordinated debt, general provisions, revaluation reserves).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15"><strong class="text-dark block mb-1">Risk-Weighted Assets (RWA)</strong><p>Assets weighted by credit risk: <strong>0%</strong> for cash/Central G-secs; <strong>100%+</strong> for risky corporate/unsecured loans.</p></div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">Feature</th><th class="p-2 text-left">Basel I (1988)</th><th class="p-2 text-left">Basel II (2004)</th><th class="p-2 text-left">Basel III (2010, post-2008)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2 font-bold">Core Focus</td><td class="p-2">Credit risk only</td><td class="p-2">Credit, Market &amp; Operational risks (3 Pillars)</td><td class="p-2">Capital quality, Leverage &amp; Liquidity</td></tr>
+                        <tr><td class="p-2 font-bold">Min. CAR (BCBS)</td><td class="p-2">8%</td><td class="p-2">8%</td><td class="p-2">8% (+ 2.5% CCB = <strong>10.5%</strong>)</td></tr>
+                        <tr class="bg-gold/25"><td class="p-2 font-bold">Min. CAR (RBI)</td><td class="p-2">9% (adopted 1999)</td><td class="p-2">9%</td><td class="p-2">9% (+ 2.5% CCB = <strong>11.5%</strong>)</td></tr>
+                        <tr><td class="p-2 font-bold">Key Additions</td><td class="p-2">Risk weights (0%, 20%, 50%, 100%)</td><td class="p-2">3 Pillars: Min Capital, Supervisory Review, Market Discipline</td><td class="p-2">CCB, CCyB, Leverage Ratio, LCR &amp; NSFR</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 02: BASEL III RATIOS, BUFFERS & LIQUIDITY -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">RBI Stricter Standards</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Basel III: Buffers, Leverage, LCR &amp; NSFR</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 01: RBI VS BCBS GROUPED BAR CHART -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-chart-column text-gold"></i> Diagram 01 • Basel III Minimum Capital Ratios (% of RWA): RBI vs BCBS</span>
+                <svg viewBox="0 0 640 182" class="eco-diagram-svg" role="img" aria-label="Grouped bar chart comparing RBI standards versus BCBS baseline: CET1 5.5 vs 4.5, Tier 1 7.0 vs 6.0, CRAR 9.0 vs 8.0, CRAR plus CCB 11.5 vs 10.5">
+                    <rect x="0" y="0" width="640" height="182" rx="8" fill="#FFFDF8"/>
+                    <line x1="60" y1="142" x2="600" y2="142" stroke="#38370D" stroke-width="2"/>
+                    <!-- 12% = 108px (1% = 9px) -->
+                    <g font-size="8.6" font-weight="800" text-anchor="middle">
+                        <!-- CET1 -->
+                        <rect x="96" y="92.5" width="38" height="49.5" rx="4" fill="#38370D"/><text x="115" y="86" fill="#38370D">5.5%</text>
+                        <rect x="138" y="101.5" width="38" height="40.5" rx="4" fill="#E1A837"/><text x="157" y="95" fill="#92400E">4.5%</text>
+                        <text x="136" y="158" fill="#38370D">CET1</text>
+                        <!-- Tier 1 -->
+                        <rect x="220" y="79" width="38" height="63" rx="4" fill="#38370D"/><text x="239" y="72" fill="#38370D">7.0%</text>
+                        <rect x="262" y="88" width="38" height="54" rx="4" fill="#E1A837"/><text x="281" y="81" fill="#92400E">6.0%</text>
+                        <text x="260" y="158" fill="#38370D">Total Tier 1</text>
+                        <!-- Total CRAR -->
+                        <rect x="344" y="61" width="38" height="81" rx="4" fill="#38370D"/><text x="363" y="54" fill="#38370D">9.0%</text>
+                        <rect x="386" y="70" width="38" height="72" rx="4" fill="#E1A837"/><text x="405" y="63" fill="#92400E">8.0%</text>
+                        <text x="384" y="158" fill="#38370D">Total CRAR</text>
+                        <!-- CRAR + CCB -->
+                        <rect x="468" y="38.5" width="38" height="103.5" rx="4" fill="#047857"/><text x="487" y="32" fill="#047857">11.5%</text>
+                        <rect x="510" y="47.5" width="38" height="94.5" rx="4" fill="#E1A837"/><text x="529" y="41" fill="#92400E">10.5%</text>
+                        <text x="508" y="158" fill="#047857">CRAR + 2.5% CCB</text>
+                    </g>
+                    <g font-size="8.4" font-weight="700" fill="#38370D">
+                        <rect x="210" y="10" width="12" height="12" rx="2" fill="#38370D"/><text x="228" y="20">RBI Standard (India)</text>
+                        <rect x="358" y="10" width="12" height="12" rx="2" fill="#E1A837"/><text x="376" y="20">BCBS Baseline (Global)</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1">
+                    <strong class="text-dark block">2. Capital Buffers</strong>
+                    <p>• <strong>CCB (Capital Conservation Buffer):</strong> <strong>2.5%</strong> of RWA in CET1 (normal times).<br>• <strong>CCyB (Countercyclical):</strong> <strong>0%–2.5%</strong> of RWA (activated during excessive credit growth).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block">3. Leverage Ratio (Non-Risk-Based)</strong>
+                    <p class="font-bold">Tier 1 Capital / Total Exposure (On+Off BS)</p>
+                    <p>RBI: <strong class="quiz-item">4% for D-SIBs</strong> (<em>SBI, HDFC Bank, ICICI Bank</em>) | <strong>3.5%</strong> others | BCBS: <strong>3%</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1">
+                    <strong class="text-dark block">4. Liquidity Ratios</strong>
+                    <p>• <strong>LCR (≥100%):</strong> High-Quality Liquid Assets (HQLA) for acute <strong class="quiz-item">30-day</strong> stress.<br>• <strong>NSFR (≥100%):</strong> Stable long-term funding over <strong class="quiz-item">1-year</strong> horizon.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: IPR 1948, KARVE COMMITTEE & IPR 1956 -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Early Industrial Blueprints</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">1st IPR (1948), Karve Committee (1955) &amp; 2nd IPR (1956)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">1st IPR, 1948 (Start of License Raj)</strong>
+                    <p>• Led by: <strong class="quiz-item">Dr. Shyama Prasad Mukherjee</strong> (Industry &amp; Commerce Min.). Declared <strong>Mixed Economy</strong> (socialism + capitalism).</p>
+                    <p>• <strong>4 Categories:</strong> (1) <em>Strategic (Public):</em> Railways, defense, atomic energy; (2) <em>Basic/Key (Public+Pvt):</em> Coal, steel, aircraft, telecom; (3) <em>Controlled Pvt:</em> Sugar, cement, textiles; (4) <em>Other (Pvt &amp; Co-op):</em> Consumer goods, SSI.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">2nd IPR, 1956 ("Economic Constitution of India")</strong>
+                    <p>• Objective: <strong>Growth with Equity</strong>; socialist framework. Adopted <strong class="quiz-item">Commanding Heights Doctrine</strong> (coined by <strong>Vladimir Lenin, 1922</strong>).</p>
+                    <p>• <strong>3 Schedules:</strong> <strong>A</strong> (17 — Public monopoly: aviation, atomic, railways, arms, steel), <strong>B</strong> (12 — Public+Pvt: aluminium, machine tools, chemicals), <strong>C</strong> (Rest — Private: consumer goods, textiles, autos).</p>
+                    <p>• Led to <strong>Maharatna scheme (2010)</strong>.</p>
+                </div>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl border-2 border-olive text-xs sm:text-sm">
+                <strong>Karve Committee (1955 — Village &amp; Small-Scale Industries Committee):</strong> Chair <strong>Dattatreya Gopal Karve</strong>; promoted rural industrialization &amp; labour-intensive SSI during 2nd FYP (1956–61).
+            </div>
+        </section>
+
+        <!-- MODULE 04: CPSEs (MAHARATNA, NAVRATNA, MINIRATNA) -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Public Sector Classification</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">CPSEs: Maharatna (14), Navratna (26) &amp; Miniratna (~58)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 02: CPSE TIERS -->
+            <div class="eco-diagram-card mb-4">
+                <span class="eco-diagram-title"><i class="fa-solid fa-ranking-star text-gold"></i> Diagram 02 • CPSE Hierarchy &amp; Investment Autonomy</span>
+                <svg viewBox="0 0 680 120" class="eco-diagram-svg" role="img" aria-label="Three CPSE tiers: Maharatna 14 companies up to Rs 5000 crore, Navratna 26 companies up to Rs 1000 crore, and Miniratna approx 58 companies">
+                    <rect x="0" y="0" width="680" height="120" rx="8" fill="#FFFDF8"/>
+                    <rect x="16" y="14" width="206" height="92" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                    <text x="119" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">MAHARATNA (14)</text>
+                    <text x="119" y="56" text-anchor="middle" font-size="8" font-weight="700" fill="#FAEED9">3-yr avg: ₹25k cr turnover</text>
+                    <text x="119" y="70" text-anchor="middle" font-size="8" font-weight="700" fill="#FAEED9">₹15k cr NW | ₹5k cr Profit</text>
+                    <text x="119" y="88" text-anchor="middle" font-size="8.2" font-weight="800" fill="#86EFAC">Invest: ₹5,000 cr / 15% NW</text>
+
+                    <rect x="237" y="14" width="206" height="92" rx="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.8"/>
+                    <text x="340" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#0369A1">NAVRATNA (26)</text>
+                    <text x="340" y="56" text-anchor="middle" font-size="8" font-weight="700" fill="#38370D">Miniratna Cat-I / Sch. A</text>
+                    <text x="340" y="70" text-anchor="middle" font-size="8" font-weight="700" fill="#38370D">Score ≥ 60 / 100</text>
+                    <text x="340" y="88" text-anchor="middle" font-size="8.2" font-weight="800" fill="#0369A1">Invest: ₹1,000 cr / 15% NW</text>
+
+                    <rect x="458" y="14" width="206" height="92" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+                    <text x="561" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">MINIRATNA (~58)</text>
+                    <text x="561" y="56" text-anchor="middle" font-size="7.8" font-weight="700" fill="#38370D">Cat-I: 3-yr profit + ≥₹30 cr</text>
+                    <text x="561" y="70" text-anchor="middle" font-size="7.8" font-weight="700" fill="#38370D">Cat-II: 3-yr profit + +ve NW</text>
+                    <text x="561" y="88" text-anchor="middle" font-size="7.8" font-weight="800" fill="#92400E">AAI, Bharat Dynamics Ltd.</text>
+                </svg>
+            </div>
+            <p class="text-xs font-semibold text-olive"><strong>Examples:</strong> Maharatna: <em>NTPC, BHEL, HAL</em> (must be Navratna &amp; stock-listed) &nbsp;|&nbsp; Navratna: <em>BEL, Engineers India Ltd (EIL)</em> &nbsp;|&nbsp; Miniratna: <em>AAI, Bharat Dynamics Ltd</em>.</p>
+        </section>
+
+        <!-- MODULE 05: 3RD IPR (1977) & 4TH IPR (1980) -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pre-1991 Transitions</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">3rd IPR (1977) &amp; 4th IPR (1980)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1">
+                    <strong class="text-dark block">3rd IPR, 1977 (Morarji Desai — Janata Party)</strong>
+                    <p>• Emphasised <strong>SSI</strong> growth &amp; restrictions on MNCs (self-reliance).<br>• Introduced <strong class="quiz-item">"Tiny Unit"</strong> concept: investment below <strong>₹1 lakh</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark bg-gold/15 space-y-1">
+                    <strong class="text-dark block">4th IPR, 1980 (Indira Gandhi)</strong>
+                    <p>• Refocused on heavy industries, foreign tech (FERA 1973).<br>• Amended <strong>MRTP Act, 1969</strong> (later replaced by <strong>Competition Act 2002</strong>).<br>• Tiny Unit limit raised to <strong class="quiz-item">₹2 lakh</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: 1991 CRISIS & EMERGENCY ACTION -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Crisis &amp; Rescue</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">1991 Economic Crisis &amp; Emergency Stabilization</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 03: 1991 TWO-PRONGED STRATEGY -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-shield-halved text-gold"></i> Diagram 03 • 1991 Crisis: 4 Causes → Stabilization → LPG Reforms</span>
+                <svg viewBox="0 0 680 132" class="eco-diagram-svg" role="img" aria-label="Flowchart showing 4 causes of 1991 crisis (Twin Deficit, Gulf War, USSR Collapse, Political Instability) leading to Short-term Stabilization (67t gold pledge and 2-phase rupee devaluation) and Long-term LPG reforms (24 July 1991)">
+                    <rect x="0" y="0" width="680" height="132" rx="8" fill="#FFFDF8"/>
+                    <rect x="14" y="14" width="206" height="104" rx="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+                    <text x="117" y="31" text-anchor="middle" font-size="8.8" font-weight="800" fill="#B91C1C">4 MAJOR CAUSES</text>
+                    <g font-size="7.8" font-weight="700" fill="#38370D">
+                        <text x="26" y="49">1. Twin Deficit (CAD + FD ~10%)</text>
+                        <text x="26" y="66">2. Gulf War Shock (1990–91 oil)</text>
+                        <text x="26" y="83">3. USSR Collapse (Rupee-Rouble)</text>
+                        <text x="26" y="100">4. Political Instability (1989–91)</text>
+                    </g>
+                    <path d="M222,66 H244" stroke="#38370D" stroke-width="2.5"/>
+                    <rect x="244" y="14" width="212" height="104" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                    <text x="350" y="31" text-anchor="middle" font-size="8.8" font-weight="800" fill="#92400E">SHORT-TERM STABILIZATION</text>
+                    <g font-size="7.6" font-weight="700" fill="#38370D">
+                        <text x="256" y="49">• Gold Pledge (~67t → ~$605M)</text>
+                        <text x="262" y="63">May: 20t UBS | Jul: 46.91t BoE/BoJ</text>
+                        <text x="256" y="82">• 2-Phase Devaluation (Jul 1991):</text>
+                        <text x="262" y="96">~9% (Jul 1) + ~11% (Jul 3) ≈ 18–19%</text>
+                        <text x="262" y="109">₹21 → ₹26 per USD</text>
+                    </g>
+                    <path d="M458,66 H480" stroke="#38370D" stroke-width="2.5"/>
+                    <rect x="480" y="14" width="186" height="104" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="1.8"/>
+                    <text x="573" y="31" text-anchor="middle" font-size="8.8" font-weight="800" fill="#047857">LONG-TERM LPG REFORMS</text>
+                    <text x="573" y="51" text-anchor="middle" font-size="8.2" font-weight="800" fill="#38370D">New Industrial Policy</text>
+                    <text x="573" y="66" text-anchor="middle" font-size="9.2" font-weight="800" fill="#047857">24 July 1991</text>
+                    <text x="573" y="86" text-anchor="middle" font-size="7.6" font-weight="700" fill="#38370D">End License Raj • Cut PSU</text>
+                    <text x="573" y="100" text-anchor="middle" font-size="7.6" font-weight="700" fill="#38370D">monopoly • Open to FDI</text>
+                </svg>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold"><strong>Forex Crunch Contrast:</strong> 1991 crisis level = <strong>&lt;$2 Bn (~$1.1 Bn, ~2 weeks imports)</strong> → 2024+ crossed <strong>$700 Bn (~1 year import cover)</strong>. Leadership: <strong>PM P. V. Narasimha Rao &amp; FM Dr. Manmohan Singh</strong>. RBI redeemed its $405M gold loan between <strong>Sept–Nov 1991</strong>.</p>
+        </section>
+
+        <!-- MODULE 07: LPG, DIPAM, DISINVESTMENT & 1966 PRECEDENT -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Open Economy Shift</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">LPG Pillars, DIPAM, Disinvestment &amp; 1966 Devaluation</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block">L — Liberalisation</strong><p>Ending License Raj, easing regulations &amp; freeing markets (moved away from pre-1991 <em>Import Substitution / ISI</em>).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block">P — Privatisation &amp; DIPAM</strong><p>Managed by <strong>DIPAM</strong> (<em>Dept. of Investment &amp; Public Asset Management</em>, Min. of Finance).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15"><strong class="text-dark block">G — Globalisation</strong><p>FDI/FPI, lower tariffs &amp; non-tariff barriers, global <strong>BPO / ITeS services boom</strong>.</p></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-4 text-xs">
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong>Minority Disinv.:</strong> Govt retains <strong>&gt;51%</strong> &amp; control.</div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong>Majority Disinv.:</strong> Govt drops <strong>&lt;51%</strong> (control transferred).</div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong>Strategic Disinv.:</strong> Often <strong>50%+</strong> sale + management transfer.</div>
+                <div class="sub-card p-3 rounded-xl border-2 border-dark bg-gold/15"><strong>Complete (Full Exit):</strong> Govt sells <strong>100%</strong> equity.</div>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-red-700 text-xs sm:text-sm">
+                <strong>Earlier Precedent — 1965–66 BoP Crisis:</strong> 1965 war + droughts + aid suspension → On <strong>6 June 1966</strong> (PM Indira Gandhi), Rupee devalued by <strong class="quiz-item">36.5% (₹4.76 → ₹7.50 per USD)</strong>.
+            </div>
+        </section>
+
+        <!-- MODULE 08: LERMS, STRUCTURAL CHANGES & JOINT SECTOR -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Post-1991 Transformation</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">LERMS, Structural GDP Shifts &amp; Joint Sector</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1">
+                    <strong class="text-dark block">LERMS &amp; Key Firsts</strong>
+                    <p>• <strong>LERMS:</strong> Dual exchange rate introduced <strong>March 1992</strong> (unified <strong>March 1993</strong>).<br>• <strong>1st Private Bank post-1991:</strong> <span class="quiz-item">HDFC Bank</span>.<br>• <strong>Anti-Dumping Duty:</strong> Protects domestic industries.<br>• Washington Consensus (1989, John Williamson).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1">
+                    <strong class="text-dark block">Structural Changes in GDP</strong>
+                    <p>• <strong>Services:</strong> ~<strong>39%</strong> (1991–92) → <strong>55–60%</strong>.<br>• <strong>Agriculture:</strong> ~<strong>30%</strong> (1990–91) → <strong>15–18%</strong>.<br>• <strong>Manufacturing:</strong> Largely stagnant.<br>• Shift: <em>ISI → EOI</em> (Export-Oriented Industrialization).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1">
+                    <strong class="text-dark block">Joint Sector</strong>
+                    <p>Partnership between Public (Govt) &amp; Private sector. Recommended by <strong class="quiz-item">Dutta Committee (1973)</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • Economic Policies &amp; 1991 Reforms Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">3 Vector Diagrams • Zero-Omission Study Guide</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. Where is the Basel Committee on Banking Supervision (BCBS / BIS) headquartered?", options: ["Geneva", "Basel, Switzerland", "Paris", "Washington D.C."], answer: 1, exp: "BIS (Bank for International Settlements) HQ = Basel, Switzerland." },
+            { q: "2. Under Basel III (RBI standards), total effective CRAR INCLUDING 2.5% CCB is:", options: ["8.0%", "9.0%", "10.5%", "11.5%"], answer: 3, exp: "RBI: 9% CRAR + 2.5% CCB = 11.5% (BCBS global baseline: 8% + 2.5% = 10.5%)." },
+            { q: "3. RBI's minimum Leverage Ratio for D-SIBs (SBI, HDFC, ICICI) is:", options: ["2%", "3%", "3.5%", "4%"], answer: 3, exp: "D-SIBs = 4%; other banks = 3.5%; BCBS baseline = 3%." },
+            { q: "4. LCR (≥100%) ensures banks survive an acute ___ stress scenario:", options: ["7-day", "30-day", "90-day", "1-year"], answer: 1, exp: "LCR = 30-day stress (HQLA); NSFR = 1-year stable funding horizon." },
+            { q: "5. Who led the 1st Industrial Policy Resolution (1948)?", options: ["J. L. Nehru", "Dr. Shyama Prasad Mukherjee", "P. C. Mahalanobis", "Morarji Desai"], answer: 1, exp: "Dr. Shyama Prasad Mukherjee — declared India a Mixed Economy & began License Raj." },
+            { q: "6. Which IPR is called the 'Economic Constitution of India'?", options: ["IPR 1948", "IPR 1956", "IPR 1977", "IPR 1991"], answer: 1, exp: "2nd IPR (1956) — 3 schedules (A:17, B:12, C:rest); objective: growth with equity." },
+            { q: "7. The 'Commanding Heights Doctrine' adopted in 1956 was coined by:", options: ["Karl Marx", "Vladimir Lenin (1922)", "Adam Smith", "J. M. Keynes"], answer: 1, exp: "Vladimir Lenin (1922) — state control over vital heavy industries/infra." },
+            { q: "8. The Karve Committee (1955) focused on:", options: ["Heavy steel plants", "Village & Small-Scale Industries", "Banking mergers", "Direct taxes"], answer: 1, exp: "D. G. Karve Committee (1955) supported SSI & rural industrialization." },
+            { q: "9. How many Maharatna CPSEs are listed, and what is their single-project limit?", options: ["10; ₹1,000 cr", "14; ₹5,000 cr (or 15% NW)", "26; ₹1,000 cr", "58; ₹500 cr"], answer: 1, exp: "Maharatna (14): ₹5,000 cr / 15% NW. Navratna (26): ₹1,000 cr / 15% NW." },
+            { q: "10. Which IPR introduced the 'Tiny Unit' concept (below ₹1 lakh investment)?", options: ["IPR 1948", "IPR 1956", "3rd IPR 1977", "4th IPR 1980"], answer: 2, exp: "3rd IPR 1977 (Morarji Desai) = ₹1 lakh; 4th IPR 1980 raised it to ₹2 lakh." },
+            { q: "11. MRTP Act (1969) was later replaced by which Act?", options: ["FEMA 1999", "Competition Act 2002", "IBC 2016", "FRBM 2003"], answer: 1, exp: "Competition Act, 2002 replaced MRTP Act, 1969." },
+            { q: "12. During the 1991 crisis, India pledged roughly how much gold to raise ~$605 million?", options: ["10 tonnes", "25 tonnes", "67 tonnes (20t UBS + 46.91t BoE/BoJ)", "150 tonnes"], answer: 2, exp: "May 1991: 20t UBS (~$200M); Jul 1991: 46.91t BoE/BoJ ($405M)." },
+            { q: "13. On which date was the New Industrial Policy (LPG Reforms) launched?", options: ["1 Jan 1991", "1 Jul 1991", "24 Jul 1991", "15 Aug 1991"], answer: 2, exp: "24 July 1991 (PM P.V. Narasimha Rao & FM Dr. Manmohan Singh)." },
+            { q: "14. In July 1991, the Indian Rupee was devalued in 2 phases by roughly:", options: ["5%", "18%–19% (₹21 → ₹26/USD)", "36.5%", "50%"], answer: 1, exp: "Jul 1 (~9%) + Jul 3 (~11%) ≈ 18–19%. (1966 devaluation was 36.5%!)" },
+            { q: "15. On 6 June 1966, India devalued the rupee by:", options: ["10%", "18.5%", "36.5% (₹4.76 → ₹7.50/USD)", "45%"], answer: 2, exp: "Under PM Indira Gandhi following 1965 war, droughts & aid suspension." },
+            { q: "16. Which department under Ministry of Finance manages PSU disinvestment?", options: ["NITI Aayog", "DIPAM", "NABARD", "SEBI"], answer: 1, exp: "DIPAM (Dept. of Investment and Public Asset Management)." },
+            { q: "17. When the govt retains >51% stake & management control, it is called:", options: ["Majority Disinvestment", "Minority Disinvestment", "Complete Privatization", "Strategic Sale"], answer: 1, exp: "Minority = >51% retained; Majority = <51%; Complete = 100% sold." },
+            { q: "18. LERMS (dual exchange rate) was introduced in India in:", options: ["March 1991", "March 1992 (unified Mar 1993)", "July 1994", "April 1999"], answer: 1, exp: "LERMS transitioned Rupee from fixed to market-determined floating rate." },
+            { q: "19. Which was the FIRST private sector bank established after 1991 liberalisation?", options: ["ICICI Bank", "HDFC Bank", "Kotak Mahindra", "Axis Bank"], answer: 1, exp: "HDFC Bank was the first private sector bank after 1991 liberalisation." },
+            { q: "20. Which committee (1973) recommended establishing the 'Joint Sector' in Indian industry?", options: ["Karve Committee", "Dutta Committee", "Tarapore Committee", "Narsimham Committee"], answer: 1, exp: "Dutta Committee (1973) recommended the Joint Venture / Joint Sector." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_policies_1991_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Policies_1991_Reforms_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

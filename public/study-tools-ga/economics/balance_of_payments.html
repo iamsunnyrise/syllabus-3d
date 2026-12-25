@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balance of Payments (BoP, FDI/FPI, Forex, IMF, Exchange Rate &amp; FATF) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.84rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Illustrated Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Balance of Payments</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search BoP, FDI, SDR, IMF, FATF..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% PDF Coverage • External Sector, Forex, IMF &amp; Global Finance
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Balance of <span class="text-gold underline decoration-olive">Payments</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Current &amp; Capital Account</strong>, Remittances (India #1), <strong class="text-gold">FDI (≥10%) vs FPI (&lt;10%, Hot Money)</strong>, Defence/Insurance caps &amp; prohibited sectors, Twin Deficit &amp; 1991 BoP Crisis, Forex Reserves (FCA/Gold/SDR/RTP), <strong class="text-gold">IMF &amp; Bretton Woods (1944)</strong>, Fixed vs Floating, <strong class="text-gold">FERA→FEMA, Tarapore &amp; LERMS</strong>, NEER/REER, BEPS, Round Tripping &amp; <strong class="text-gold">FATF / Money Laundering</strong> tak!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Remittances: <strong>India #1</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">IMF Vote: <strong>Rank #8</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-right-left"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 11 • BoP</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">External Sector &amp; FX</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">FDI Rule</span><span class="text-sm font-extrabold">≥ 10% Equity</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">CA Conv.</span><span class="text-sm font-extrabold">1994 (Art VIII)</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">FEMA Act</span><span class="text-sm font-extrabold">1999 (Civil)</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">FATF HQ</span><span class="text-sm font-extrabold">Paris (1989)</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 Modules • 4 Diagrams + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">BoP Tree &amp; Current Account</h3><p class="text-xs text-olive mt-1">Structure SVG, Remittances #1 &amp; Top 5 sources</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">Capital Account: FDI vs FPI</h3><p class="text-xs text-olive mt-1">Caps, DPIIT bans &amp; FDI Advantages SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">Deficits &amp; 1991 BoP Crisis</h3><p class="text-xs text-olive mt-1">CAD, BoT, Twin Deficit &amp; LPG Reforms</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">Forex Reserves &amp; SDR</h3><p class="text-xs text-olive mt-1">FCA, Gold, Paper Gold &amp; 5-Currency Basket</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">IMF, World Bank &amp; Nostro</h3><p class="text-xs text-olive mt-1">Bretton Woods, Reports &amp; Washington Consensus</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">Exchange Rates &amp; FEMA</h3><p class="text-xs text-olive mt-1">Fixed vs Floating, Tarapore &amp; Timeline SVG</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">NEER, REER &amp; 6 Currencies</h3><p class="text-xs text-olive mt-1">Hard, Soft, Hot, Heated, Cheap, Dear</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">BEPS, FATF &amp; Laundering</h3><p class="text-xs text-olive mt-1">Round Tripping, Blacklist &amp; 3-Stage SVG</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Interactive SSC PYQ Practice Quiz (20 MCQs)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">Live score counter, Current/Capital, FDI/FPI, SDR, IMF, FERA/FEMA &amp; FATF</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: BoP TREE, CURRENT ACCOUNT & REMITTANCES -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Cross-Border Accounts</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Balance of Payments, Current Account &amp; Remittances</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-4"><strong>BoP:</strong> Record of ALL financial transactions (imports, exports, investments) between a country and the rest of the world over a specific period.</p>
+            <!-- DIAGRAM 01: BALANCE OF PAYMENTS TREE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> Diagram 01 • Balance of Payments Structure (Current vs Capital)</span>
+                <svg viewBox="0 0 680 162" class="eco-diagram-svg" role="img" aria-label="Balance of Payments tree splitting into Current Account (Trade in Goods, Trade in Services, Transfer Payments) and Capital Account (Foreign Investments FDI FPI, External Assistance Deposits Borrowings, Other Flows)">
+                    <rect x="0" y="0" width="680" height="162" rx="8" fill="#FFFDF8"/>
+                    <rect x="230" y="10" width="220" height="28" rx="8" fill="#38370D"/>
+                    <text x="340" y="28" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">BALANCE OF PAYMENTS (BoP)</text>
+                    <path d="M340,38 V50 H176 V60 M340,50 H504 V60" stroke="#8D7A02" stroke-width="2.2" fill="none"/>
+
+                    <rect x="40" y="60" width="272" height="26" rx="6" fill="#B91C1C"/>
+                    <text x="176" y="77" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">CURRENT ACCOUNT (Income &amp; Exp)</text>
+                    <rect x="368" y="60" width="272" height="26" rx="6" fill="#0F766E"/>
+                    <text x="504" y="77" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">CAPITAL ACCOUNT (Assets &amp; Debt)</text>
+
+                    <rect x="40" y="92" width="272" height="58" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/>
+                    <g font-size="8.8" font-weight="700" fill="#38370D">
+                        <text x="56" y="110">1. Trade in Goods (Visible / Tangible)</text>
+                        <text x="56" y="126">2. Trade in Services (Invisible / Intangible)</text>
+                        <text x="56" y="142">3. Transfer Payments (Unilateral / One-way)</text>
+                    </g>
+
+                    <rect x="368" y="92" width="272" height="58" rx="8" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.4"/>
+                    <g font-size="8.8" font-weight="700" fill="#38370D">
+                        <text x="384" y="110">1. Foreign Investments (FDI, FPI, etc.)</text>
+                        <text x="384" y="126">2. External Assistance, Deposits, Borrowings</text>
+                        <text x="384" y="142">3. Other Capital Flows</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start text-xs sm:text-sm">
+                <div class="space-y-3">
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark"><strong class="text-dark block">1. Visible Items (Goods) &amp; 2. Invisible Items (Services)</strong><p>• <strong>Visible (tangible):</strong> Tea, coffee, machinery.<br>• <strong>Invisible (intangible):</strong> Shipping, banking, IT services, tele-calling.</p></div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-gold bg-gold/15"><strong class="text-dark block">3. Transfer Payments (Unilateral) &amp; Remittances</strong><p>One-way transfers with no return good/service (remittances, grants, gifts, pensions, scholarships).<br>• <strong>Inward (NRIs → India):</strong> FX inflow, strengthens reserves.<br>• <strong>Outward (India → abroad):</strong> FX outflow.</p></div>
+                    <div class="p-2.5 rounded-lg bg-dark text-gold font-bold text-xs">Global Remittances Rank: <span class="quiz-item">#1 India</span> &nbsp;|&nbsp; #2 Mexico</div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                        <thead><tr class="bg-dark text-gold"><th class="p-2 text-center">Rank</th><th class="p-2 text-left">Source Country</th><th class="p-2 text-center">Share (%)</th></tr></thead>
+                        <tbody class="divide-y divide-olive/30 font-semibold">
+                            <tr class="bg-gold/25"><td class="p-2 text-center font-extrabold">1</td><td class="p-2 font-extrabold">United States (USA)</td><td class="p-2 text-center font-extrabold">27.70%</td></tr>
+                            <tr><td class="p-2 text-center">2</td><td class="p-2">United Arab Emirates (UAE)</td><td class="p-2 text-center">19.20%</td></tr>
+                            <tr><td class="p-2 text-center">3</td><td class="p-2">United Kingdom (UK)</td><td class="p-2 text-center">10.80%</td></tr>
+                            <tr><td class="p-2 text-center">4</td><td class="p-2">Saudi Arabia</td><td class="p-2 text-center">6.70%</td></tr>
+                            <tr><td class="p-2 text-center">5</td><td class="p-2">Singapore</td><td class="p-2 text-center">6.60%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: CAPITAL ACCOUNT: FDI VS FPI/FII -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Foreign Investment Rules</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Capital Account: FDI vs FPI/FII &amp; Sectoral Caps</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-emerald-700 space-y-1.5">
+                    <strong class="text-dark block text-sm">1. FDI (Foreign Direct Investment)</strong>
+                    <p>• Long-term investment in <strong>physical assets</strong>; usually <strong class="quiz-item">≥ 10% equity</strong>. More stable &amp; better for development.</p>
+                    <p>• <strong>Example:</strong> Walmart acquiring Flipkart.</p>
+                    <p class="p-2 rounded bg-gold/25 border border-olive/50 text-xs"><strong>OFDI (Outward FDI):</strong> 2008 — Tata Motors acquired <strong>Jaguar Land Rover (JLR)</strong> from Ford for ~$2.3 billion USD.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700 space-y-1.5">
+                    <strong class="text-dark block text-sm">2. FPI / FII (Portfolio / Institutional)</strong>
+                    <p>• Short-term investment in <strong>financial assets</strong>; usually <strong class="quiz-item">&lt; 10% equity</strong> (stocks, bonds, mutual funds, NRI deposits).</p>
+                    <p>• Called <strong class="quiz-item">"Hot Money"</strong> — highly volatile, investors can quickly sell &amp; exit during instability.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">FDI Routes, Caps &amp; Prohibitions (DPIIT)</strong>
+                    <p>• <strong>2 Routes:</strong> <em>Automatic</em> (no govt approval) vs <em>Government</em> (mandatory approval).</p>
+                    <p>• <strong>Defence Sector:</strong> Up to <strong class="quiz-item">74% Automatic</strong> (&gt;74% to 100% Govt route).</p>
+                    <p>• <strong>Insurance Sector:</strong> Up to <strong class="quiz-item">100% Automatic</strong>.</p>
+                    <p>• <strong>Strictly Prohibited Sectors:</strong> Lottery, gambling &amp; betting, chit funds, Nidhi Company, trading in <strong>TDR (Transferable Development Rights)</strong>, etc.</p>
+                </div>
+                <!-- DIAGRAM 02: ADVANTAGES OF FDI -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-star text-gold"></i> Diagram 02 • Advantages of Foreign Direct Investment (FDI)</span>
+                    <svg viewBox="0 0 420 176" class="eco-diagram-svg" role="img" aria-label="Seven advantages of FDI: Improved Capital Flow, Increase in Exports, Exchange Rate Stability, Human Resource Development, Development of Backward Areas, Increase in Employment and Economic Growth, and Stimulation of Economic Development">
+                        <rect x="0" y="0" width="420" height="176" rx="8" fill="#FFFDF8"/>
+                        <rect x="135" y="10" width="150" height="28" rx="14" fill="#38370D"/>
+                        <text x="210" y="28" text-anchor="middle" font-size="9.5" font-weight="800" fill="#FDE68A">1. Improved Capital Flow</text>
+
+                        <rect x="18" y="48" width="178" height="28" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                        <text x="107" y="66" text-anchor="middle" font-size="8.6" font-weight="800" fill="#047857">2. Increase in Exports</text>
+                        <rect x="224" y="48" width="178" height="28" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="313" y="66" text-anchor="middle" font-size="8.6" font-weight="800" fill="#0369A1">3. Exchange Rate Stability</text>
+
+                        <rect x="18" y="88" width="178" height="28" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                        <text x="107" y="106" text-anchor="middle" font-size="8.3" font-weight="800" fill="#92400E">4. Human Resource Dev.</text>
+                        <rect x="224" y="88" width="178" height="28" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.4"/>
+                        <text x="313" y="106" text-anchor="middle" font-size="8.1" font-weight="800" fill="#5B21B6">5. Dev. of Backward Areas</text>
+
+                        <rect x="18" y="128" width="178" height="36" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.4"/>
+                        <text x="107" y="144" text-anchor="middle" font-size="8.2" font-weight="800" fill="#38370D">6. Increase in Employment</text>
+                        <text x="107" y="156" text-anchor="middle" font-size="7.8" font-weight="700" fill="#655602">&amp; Economic Growth</text>
+
+                        <rect x="224" y="128" width="178" height="36" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/>
+                        <text x="313" y="144" text-anchor="middle" font-size="8.2" font-weight="800" fill="#B91C1C">7. Stimulation of</text>
+                        <text x="313" y="156" text-anchor="middle" font-size="7.8" font-weight="700" fill="#38370D">Economic Development</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: DEFICITS & 1991 BoP CRISIS -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">External Imbalances</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">CAD, Trade Deficit, Twin Deficit &amp; 1991 BoP Crisis</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700"><strong class="text-dark block mb-1">Current Account Deficit (CAD)</strong><p>Imports &gt; Exports (FX outflow &gt; inflow). Includes BoT, foreign income, aid &amp; current transfers.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block mb-1">Trade Deficit (Unfavourable BoT)</strong><p>Monetary value of Imports &gt; Exports.<br><strong>BoT = Exports − Imports</strong></p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark bg-gold/15"><strong class="text-dark block mb-1">Twin Deficit</strong><p>Simultaneous <strong class="quiz-item">CAD + Fiscal Deficit</strong> (FD = Total Exp − Receipts excl. borrowings).</p></div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark text-xs sm:text-sm">
+                <strong class="text-dark block text-sm mb-1">1991 BoP Crisis (Currency Crisis) &amp; LPG Reforms</strong>
+                <p>By 1990–91, India had only <strong class="quiz-item">two weeks (15 days)</strong> of forex left for essential imports &amp; could not repay foreign loans. <strong>PM: P. V. Narasimha Rao</strong> | <strong>FM: Dr. Manmohan Singh</strong> launched comprehensive <strong>LPG Model</strong> economic reforms.</p>
+            </div>
+        </section>
+
+        <!-- MODULE 04: FOREX RESERVES & SDR BASKET -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">External Shock Buffer</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Currency (Forex) Reserves &amp; SDR Basket</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-700"><strong class="text-dark block mb-1">1. Foreign Currency Assets</strong><p>FCA accumulated via exports &amp; FDI (Dollar, Euro, Yen).</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600"><strong class="text-dark block mb-1">2. Gold Reserves</strong><p>Global acceptability &amp; financial security.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive bg-gold/15"><strong class="text-dark block mb-1">3. SDR</strong><p>Special Drawing Rights — also called <strong class="quiz-item">"Paper Gold"</strong>.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">4. RTP in IMF</strong><p>Reserve Tranche Position — higher quota = higher voting power.</p></div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-dark text-gold font-bold text-xs sm:text-sm text-center">
+                5-Currency SDR Basket: US Dollar &nbsp;•&nbsp; Euro &nbsp;•&nbsp; Yen (Japan) &nbsp;•&nbsp; Yuan (China) &nbsp;•&nbsp; Pound (Britain)
+            </div>
+        </section>
+
+        <!-- MODULE 05: IMF, WORLD BANK, BRETTON WOODS & NOSTRO -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Global Financial Architecture</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">IMF, World Bank, Bretton Woods &amp; Nostro Accounts</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">Bretton Woods Conference (1944)</strong>
+                    <p>• HQ of IMF &amp; World Bank: <strong class="quiz-item">Washington D.C.</strong></p>
+                    <p>• <strong>44 nations, 730 delegates</strong> (UN Monetary &amp; Financial Conf.) → created <strong>IMF + World Bank ("Twin Organisations")</strong> &amp; <strong>IBRD</strong>.</p>
+                    <p>• Collapsed in <strong>1971</strong> when U.S. suspended gold convertibility.</p>
+                    <p>• <strong>India's IMF voting rank:</strong> <strong class="quiz-item">8th</strong>.</p>
+                    <p>• <strong>Top 5 Borrowers:</strong> 1. Argentina, 2. Egypt, 3. Ukraine, 4. Pakistan, 5. Ecuador.</p>
+                </div>
+                <div class="space-y-3">
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark"><strong class="text-dark block">4 Major IMF Reports</strong><p><em>World Economic Outlook</em> • <em>Global Financial Stability Report</em> • <em>Fiscal Monitor</em> • <em>External Sector Report</em></p></div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-gold bg-gold/15"><strong class="text-dark block">Washington Consensus (1989)</strong><p><strong>10 free-market policy prescriptions</strong> by <strong>John Williamson</strong> (Latin America): privatization, deregulation, trade liberalization &amp; fiscal discipline.</p></div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive"><strong class="text-dark block">NOSTRO Account</strong><p><strong>"Our account/money in your bank"</strong> — domestic bank account held in a foreign bank in foreign currency for international trade.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: EXCHANGE RATES, CONVERTIBILITY, FERA/FEMA & TIMELINE -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Currency Valuation &amp; Laws</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Exchange Rate Regimes, Convertibility &amp; FERA→FEMA</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto mb-4">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">Parameter</th><th class="p-2 text-left">Fixed Exchange Rate</th><th class="p-2 text-left">Floating Exchange Rate</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2 font-bold">Controlled By</td><td class="p-2">Central Govt / Central Bank</td><td class="p-2">Market Demand &amp; Supply</td></tr>
+                        <tr><td class="p-2 font-bold">Value Increase / Decrease</td><td class="p-2"><strong>Revaluation</strong> (↑) / <strong>Devaluation</strong> (↓)</td><td class="p-2"><strong>Appreciation</strong> (↑) / <strong>Depreciation</strong> (↓)*</td></tr>
+                        <tr><td class="p-2 font-bold">Speculation</td><td class="p-2">When policy changes expected</td><td class="p-2">Integral part, occurs normally</td></tr>
+                    </tbody>
+                </table>
+                <p class="text-[11px] font-semibold text-olive mt-1">*<strong>Exporters BENEFIT</strong> during Depreciation (and Devaluation if export prices rise proportionately).</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">Convertibility of Rupee</strong><p>• <strong>Current Account:</strong> <strong>Full</strong> since <span class="quiz-item">1994 (IMF Art. VIII)</span>.<br>• <strong>Capital Account:</strong> <strong>Partial</strong>, regulated by RBI.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block mb-1">Tarapore Committee (CAC)</strong><p><strong>1997</strong> (reviewed <strong>2006</strong>), chaired by <strong>S. S. Tarapore</strong>: phased CAC roadmap (low FD, low inflation, low NPAs, stable system).</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15"><strong class="text-dark block mb-1">FERA (1973) → FEMA (1999)</strong><p>• <strong>FERA 1973:</strong> Rigid; <span class="quiz-item">Criminal Offence</span>.<br>• <strong>FEMA 1999:</strong> Trade-friendly; <span class="quiz-item">Civil Offence</span>.</p></div>
+            </div>
+            <!-- DIAGRAM 03: EVOLUTION OF EXCHANGE RATE REGIME IN INDIA -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-timeline text-gold"></i> Diagram 03 • Evolution of Exchange Rate Regime in India (1928–1993)</span>
+                <svg viewBox="0 0 680 124" class="eco-diagram-svg" role="img" aria-label="Evolution of exchange rate regime in India: 1928-1948 pegged to Pound Sterling, Post-1948 pegged to US Dollar IMF system, 1975 delinked from Pound, 1992 LERMS dual rate, 1993 market determined floating exchange rate">
+                    <rect x="0" y="0" width="680" height="124" rx="8" fill="#FFFDF8"/>
+                    <line x1="70" y1="62" x2="610" y2="62" stroke="#8D7A02" stroke-width="3"/>
+                    <rect x="14" y="16" width="120" height="92" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                    <text x="74" y="34" text-anchor="middle" font-size="9.4" font-weight="800" fill="#B91C1C">1928–1948</text>
+                    <text x="74" y="55" text-anchor="middle" font-size="7.8" font-weight="700" fill="#38370D">Pegged to British</text>
+                    <text x="74" y="69" text-anchor="middle" font-size="7.8" font-weight="800" fill="#38370D">Pound Sterling (£)</text>
+
+                    <rect x="147" y="16" width="120" height="92" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                    <text x="207" y="34" text-anchor="middle" font-size="9" font-weight="800" fill="#B45309">Post-1948</text>
+                    <text x="207" y="52" text-anchor="middle" font-size="7.6" font-weight="700" fill="#38370D">IMF System:</text>
+                    <text x="207" y="66" text-anchor="middle" font-size="7.6" font-weight="800" fill="#38370D">Pegged to US $</text>
+                    <text x="207" y="80" text-anchor="middle" font-size="7.2" font-weight="600" fill="#92400E">(Fixed Rate)</text>
+
+                    <rect x="280" y="16" width="120" height="92" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <text x="340" y="34" text-anchor="middle" font-size="10" font-weight="800" fill="#047857">1975</text>
+                    <text x="340" y="55" text-anchor="middle" font-size="7.8" font-weight="700" fill="#38370D">India delinked</text>
+                    <text x="340" y="69" text-anchor="middle" font-size="7.8" font-weight="700" fill="#38370D">Rupee from</text>
+                    <text x="340" y="83" text-anchor="middle" font-size="7.8" font-weight="800" fill="#047857">Pound Sterling</text>
+
+                    <rect x="413" y="16" width="120" height="92" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                    <text x="473" y="34" text-anchor="middle" font-size="10" font-weight="800" fill="#0369A1">1992</text>
+                    <text x="473" y="53" text-anchor="middle" font-size="8.2" font-weight="800" fill="#0369A1">LERMS</text>
+                    <text x="473" y="67" text-anchor="middle" font-size="7.4" font-weight="700" fill="#38370D">Dual Exchange Rate</text>
+                    <text x="473" y="81" text-anchor="middle" font-size="7.1" font-weight="600" fill="#655602">(Govt + Market)</text>
+
+                    <rect x="546" y="16" width="120" height="92" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                    <text x="606" y="34" text-anchor="middle" font-size="10" font-weight="800" fill="#FDE68A">1993</text>
+                    <text x="606" y="54" text-anchor="middle" font-size="7.8" font-weight="800" fill="#FAEED9">Market-Determined</text>
+                    <text x="606" y="68" text-anchor="middle" font-size="7.8" font-weight="800" fill="#FDE68A">Floating Rate</text>
+                    <text x="606" y="83" text-anchor="middle" font-size="7" font-weight="600" fill="#E1A837">(Demand &amp; Supply)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 07: NEER, REER & 6 TYPES OF CURRENCY -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Competitiveness &amp; Terms</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">NEER, REER &amp; 6 Types of Currency</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark"><strong class="text-dark block">NEER (Nominal Effective Exchange Rate)</strong><p>Trade-weighted average vs basket of foreign currencies; <strong>does NOT adjust for inflation</strong>.</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15"><strong class="text-dark block">REER (Real Effective Exchange Rate)</strong><p>NEER <strong class="quiz-item">adjusted for inflation</strong> (price differential) → shows real external competitiveness.</p></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">Hard Currency</strong><p>Stable &amp; globally accepted (USD, Euro).</p></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">Soft Currency</strong><p>Weak, unstable, limited acceptance.</p></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">Hot Currency</strong><p>Moves rapidly for short-term profit.</p></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">Heated Currency</strong><p>Under heavy demand / FX speculation.</p></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">Cheap Currency</strong><p>Depreciated (low exchange value).</p></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">Dear Currency</strong><p>Appreciated (high exchange value).</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: BEPS, ROUND TRIPPING, FATF & MONEY LAUNDERING -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Tax Havens &amp; Anti-Money Laundering</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">BEPS, Round Tripping, FATF &amp; Money Laundering</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block">BEPS, Round Tripping &amp; Shell Company</strong>
+                    <p>• <strong>Base Erosion:</strong> Shell companies break audit trail &amp; cut taxable profits in high-tax countries.<br>• <strong>Profit Shifting:</strong> Moving eroded profits to low/no-tax havens (<em>Cayman Islands, Bahamas</em>).<br>• <strong>Round Tripping:</strong> Domestic black money sent abroad &amp; returned as FDI via shell cos.<br>• <strong>Shell Company:</strong> Exists only on paper; little/no real business operations.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block">FATF (Financial Action Task Force)</strong>
+                    <p>• HQ: <strong class="quiz-item">Paris, France</strong> | Founded: <strong>July 1989</strong>.<br>• Combats <strong>money laundering &amp; terrorist financing</strong>.<br>• <strong>Blacklisted (Call for Action):</strong> <strong class="quiz-item">North Korea, Iran &amp; Myanmar</strong> (severe countermeasures).<br>• <strong>Grey-Listed (Increased Monitoring):</strong> Jurisdictions actively resolving strategic deficiencies.</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 04: 3 STAGES OF MONEY LAUNDERING -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-arrows-rotate text-gold"></i> Diagram 04 • Three Stages of Money Laundering</span>
+                <svg viewBox="0 0 680 128" class="eco-diagram-svg" role="img" aria-label="Three stages of money laundering: 1 Placement introduces illegal funds into financial system, 2 Layering conceals origin and separates from source, 3 Integration completely integrates funds into the economy">
+                    <rect x="0" y="0" width="680" height="128" rx="8" fill="#FFFDF8"/>
+                    <rect x="24" y="18" width="186" height="92" rx="12" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2"/>
+                    <circle cx="50" cy="40" r="12" fill="#B91C1C"/><text x="50" y="44" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">1</text>
+                    <text x="128" y="44" text-anchor="middle" font-size="11" font-weight="800" fill="#B91C1C">PLACEMENT</text>
+                    <text x="117" y="70" text-anchor="middle" font-size="8.4" font-weight="700" fill="#38370D">Introduces illegal funds</text>
+                    <text x="117" y="84" text-anchor="middle" font-size="8.4" font-weight="700" fill="#38370D">into financial system</text>
+
+                    <path d="M214,64 H242 M234,56 L244,64 L234,72" stroke="#38370D" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+
+                    <rect x="247" y="18" width="186" height="92" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+                    <circle cx="273" cy="40" r="12" fill="#475569"/><text x="273" y="44" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">2</text>
+                    <text x="351" y="44" text-anchor="middle" font-size="11" font-weight="800" fill="#334155">LAYERING</text>
+                    <text x="340" y="70" text-anchor="middle" font-size="8.4" font-weight="700" fill="#38370D">Concealing origin of funds;</text>
+                    <text x="340" y="84" text-anchor="middle" font-size="8.4" font-weight="700" fill="#38370D">separation from source</text>
+
+                    <path d="M437,64 H465 M457,56 L467,64 L457,72" stroke="#38370D" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+
+                    <rect x="470" y="18" width="186" height="92" rx="12" fill="#E0F2FE" stroke="#0369A1" stroke-width="2"/>
+                    <circle cx="496" cy="40" r="12" fill="#0369A1"/><text x="496" y="44" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">3</text>
+                    <text x="574" y="44" text-anchor="middle" font-size="11" font-weight="800" fill="#0369A1">INTEGRATION</text>
+                    <text x="563" y="70" text-anchor="middle" font-size="8.2" font-weight="700" fill="#38370D">Completely integrated into</text>
+                    <text x="563" y="84" text-anchor="middle" font-size="8.2" font-weight="700" fill="#38370D">economy (legit appearance)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • Balance of Payments Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">4 Vector Diagrams • Zero-Omission Study Guide</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. Which account of BoP records Trade in Goods, Services & Transfer Payments?", options: ["Capital Account", "Current Account", "Fiscal Account", "Reserve Account"], answer: 1, exp: "Current Account = Visible (Goods) + Invisible (Services) + Unilateral Transfer Payments (Remittances/Grants)." },
+            { q: "2. Which country is the #1 source of India's inward remittances (27.70%)?", options: ["UAE", "USA", "UK", "Saudi Arabia"], answer: 1, exp: "1. USA (27.70%), 2. UAE (19.20%), 3. UK (10.80%), 4. Saudi Arabia (6.70%), 5. Singapore (6.60%)." },
+            { q: "3. Foreign Direct Investment (FDI) typically involves equity ownership of at least:", options: ["1%", "5%", "10%", "51%"], answer: 2, exp: "FDI = long-term physical assets, ≥10% equity. FPI/FII = short-term financial assets, <10% equity." },
+            { q: "4. Tata Motors acquiring Jaguar Land Rover (JLR) in 2008 is an example of:", options: ["FPI", "Outward FDI (OFDI)", "Hot Money", "Round Tripping"], answer: 1, exp: "Indian company investing abroad in physical assets ($2.3B) = Outward Foreign Direct Investment (OFDI)." },
+            { q: "5. What is the FDI automatic-route cap in India's Defence and Insurance sectors?", options: ["49% & 74%", "74% & 100%", "100% & 49%", "26% & 74%"], answer: 1, exp: "Defence: up to 74% Automatic (>74–100% Govt). Insurance: up to 100% Automatic." },
+            { q: "6. Which of the following is STRICTLY PROHIBITED for FDI under DPIIT policy?", options: ["Insurance", "IT Services", "Lottery, Gambling & Chit Funds", "Manufacturing"], answer: 2, exp: "Prohibited: Lottery, gambling/betting, chit funds, Nidhi Company, trading in TDR." },
+            { q: "7. Simultaneous occurrence of Current Account Deficit (CAD) and Fiscal Deficit is called:", options: ["Trade Surplus", "Twin Deficit", "Double Counting", "Stagflation"], answer: 1, exp: "Twin Deficit = CAD + Fiscal Deficit." },
+            { q: "8. During the 1991 BoP Crisis, India had only how much forex cover left?", options: ["2 days", "2 weeks (15 days)", "6 months", "2 years"], answer: 1, exp: "1990–91: only 2 weeks (15 days) left; PM P.V. Narasimha Rao & FM Dr. Manmohan Singh started LPG reforms." },
+            { q: "9. Which component of Forex Reserves is nicknamed 'Paper Gold'?", options: ["FCA", "Gold Reserves", "SDR (Special Drawing Rights)", "RTP"], answer: 2, exp: "SDR = Paper Gold. 5 currencies: USD, Euro, Yen, Yuan, Pound." },
+            { q: "10. Which currency is NOT in the IMF's SDR Basket?", options: ["Chinese Yuan", "Japanese Yen", "Indian Rupee", "British Pound"], answer: 2, exp: "SDR Basket: USD, Euro, Yen (Japan), Yuan (China), Pound (Britain)." },
+            { q: "11. IMF and World Bank ('Twin Organisations') were created by which 1944 conference?", options: ["Geneva Summit", "Bretton Woods Conference", "Paris Accord", "Doha Round"], answer: 1, exp: "Bretton Woods (1944): 44 nations, 730 delegates; HQ Washington D.C.; collapsed 1971." },
+            { q: "12. What is India's voting power rank in the IMF?", options: ["3rd", "5th", "8th", "12th"], answer: 2, exp: "India ranks 8th in IMF voting power." },
+            { q: "13. Who coined the 10-point 'Washington Consensus' in 1989?", options: ["J. M. Keynes", "John Williamson", "Adam Smith", "Simon Kuznets"], answer: 1, exp: "John Williamson (1989) — privatization, deregulation, trade liberalization, fiscal discipline." },
+            { q: "14. A bank account held by a domestic bank in a foreign bank in foreign currency is:", options: ["Capital Account", "NOSTRO Account ('our account in your bank')", "Demand Deposit", "SDR Account"], answer: 1, exp: "NOSTRO = 'our account/money in your bank' for international transactions." },
+            { q: "15. Under a FLOATING exchange rate, a market-driven fall in currency value is:", options: ["Devaluation", "Depreciation (benefits exporters)", "Revaluation", "Appreciation"], answer: 1, exp: "Floating: Appreciation/Depreciation (market). Fixed: Revaluation/Devaluation (govt)." },
+            { q: "16. In which year did India adopt FULL Current Account Convertibility under IMF Art. VIII?", options: ["1991", "1994", "1999", "2006"], answer: 1, exp: "Full Current Account Convertibility = 1994 (IMF Art VIII). Capital Account = Partial." },
+            { q: "17. Which act decriminalised foreign exchange violations into CIVIL offences?", options: ["FERA 1973", "FEMA 1999", "SARFAESI 2002", "IBC 2016"], answer: 1, exp: "FERA (1973) = Criminal offence; replaced by FEMA (1999) = Civil offence." },
+            { q: "18. Which measure adjusts NEER for inflation (price differential)?", options: ["CDR", "REER", "BoT", "SLR"], answer: 1, exp: "REER (Real Effective Exchange Rate) = NEER adjusted for inflation." },
+            { q: "19. Where is FATF headquartered and which countries are Blacklisted?", options: ["Geneva; China & USA", "Paris (1989); North Korea, Iran & Myanmar", "Washington; Japan & UK", "London; India & Brazil"], answer: 1, exp: "FATF HQ: Paris, France (July 1989). Blacklisted: North Korea, Iran, Myanmar." },
+            { q: "20. What is the CORRECT sequence of the 3 stages of Money Laundering?", options: ["Layering → Placement → Integration", "Placement → Layering → Integration", "Integration → Layering → Placement", "Placement → Integration → Layering"], answer: 1, exp: "1. Placement (intro illegal funds) → 2. Layering (hide origin) → 3. Integration (re-enter economy)." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_balance_of_payments_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Balance_of_Payments_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

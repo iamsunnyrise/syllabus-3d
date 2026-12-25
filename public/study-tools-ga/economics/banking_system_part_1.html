@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking System Part-1 (RBI, Money, Banks, NABARD, SEBI, MUDRA &amp; PSL) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.84rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Illustrated Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Banking System (Part-1)</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search RBI, mint, SEBI, MUDRA, PSL..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% PDF Coverage • RBI, Money Evolution, Apex Bodies &amp; PSL
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Banking System <span class="text-gold underline decoration-olive">Part-1</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">RBI History &amp; Central Board (21 members)</strong>, Banking Ombudsman (1995 / RB-IOS 2021), Printing Presses &amp; Coin Mints, 4 Functions of Money, Paper Currency &amp; 17 Languages, <strong class="text-gold">Demonetization (1978 vs 2016)</strong>, Fiat/Fiduciary/Plastic/Hot Money, Bank Classification &amp; Nationalisation (1969/1980), <strong class="text-gold">RRBs, NABARD, SEBI, SIDBI, IRDAI, NHB</strong>, MFI/SHG/JLG, <strong class="text-gold">PMMY MUDRA (incl. Tarun Plus)</strong> aur <strong class="text-gold">PSL &amp; UCBs</strong> tak!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>8</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">RBI Act: <strong>1934</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">MUDRA: <strong>Up to ₹20L</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-landmark-dome"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 08 • BANKING-1</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Central Bank &amp; Institutions</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">RBI Started</span><span class="text-sm font-extrabold">1 Apr 1935</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Nationalised</span><span class="text-sm font-extrabold">1 Jan 1949</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Board Size</span><span class="text-sm font-extrabold">21 Members</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">PSL (Comm.)</span><span class="text-sm font-extrabold">40% ANBC</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 Modules • 8 Diagrams + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">RBI History &amp; Board</h3><p class="text-xs text-olive mt-1">1926–1949 timeline, 21-member Board &amp; Ombudsman</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">Functions, Presses &amp; Mints</h3><p class="text-xs text-olive mt-1">4 RBI roles, coin mint marks &amp; Barter limits</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">Money Functions &amp; History</h3><p class="text-xs text-olive mt-1">4 Functions SVG, Full-bodied vs Token, 17 lang</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">Demonetization &amp; Money Types</h3><p class="text-xs text-olive mt-1">1978 vs 2016 table, Fiat/Fiduciary/Hot, Clean Note</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">Classification &amp; History</h3><p class="text-xs text-olive mt-1">Scheduled/Non-scheduled SVG, 1969/80 &amp; Timeline</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">Commercial, RRBs &amp; NABARD</h3><p class="text-xs text-olive mt-1">50/35/15 split, committees, SHG-Linkage &amp; E-Shakti</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">Apex Financial Institutions</h3><p class="text-xs text-olive mt-1">NHB, SIDBI, SEBI, IRDAI, NAFED, IDBI table</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">MFI, MUDRA, PSL &amp; UCBs</h3><p class="text-xs text-olive mt-1">SEWA, SHG/JLG, 4 MUDRA tiers &amp; RIDF/PSL SVGs</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Interactive SSC PYQ Practice Quiz (20 MCQs)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">Live score counter, RBI acts, mint marks, demonetization, NABARD, MUDRA &amp; PSL</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: RBI HISTORY, CENTRAL BOARD & OMBUDSMAN -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Central Bank of India</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">RBI History, Central Board &amp; Ombudsman</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark mb-5 text-xs sm:text-sm">
+                <strong class="text-dark">Banking System Core Activities:</strong> Managing money &amp; providing financial services to individuals, businesses &amp; governments — <strong>(1) Accept deposits</strong>, <strong>(2) Lend money</strong>, <strong>(3) Facilitate transactions</strong>. RBI is called the <strong>"Father of all Banks"</strong>.
+            </div>
+            <!-- DIAGRAM 01: RBI TIMELINE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-clock-rotate-left text-gold"></i> Diagram 01 • Reserve Bank of India Historical Timeline (1926–1949)</span>
+                <svg viewBox="0 0 680 124" class="eco-diagram-svg" role="img" aria-label="RBI timeline from 1926 Hilton Young Commission to 1934 RBI Act Passed, 1935 Operations started 1 April, 1937 HQ shifted to Mumbai, and 1949 Nationalisation 1 January">
+                    <rect x="0" y="0" width="680" height="124" rx="8" fill="#FFFDF8"/>
+                    <line x1="80" y1="62" x2="600" y2="62" stroke="#8D7A02" stroke-width="3"/>
+                    <g>
+                        <rect x="14" y="18" width="118" height="88" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.6"/>
+                        <text x="73" y="38" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1D4ED8">1926</text>
+                        <text x="73" y="57" text-anchor="middle" font-size="9" font-weight="700" fill="#38370D">Hilton Young</text>
+                        <text x="73" y="70" text-anchor="middle" font-size="9" font-weight="700" fill="#38370D">Commission</text>
+                        <text x="73" y="88" text-anchor="middle" font-size="7.4" font-weight="600" fill="#655602">Royal Commission</text>
+                    </g>
+                    <g>
+                        <rect x="148" y="18" width="118" height="88" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                        <text x="207" y="38" text-anchor="middle" font-size="11.5" font-weight="800" fill="#B45309">1934</text>
+                        <text x="207" y="59" text-anchor="middle" font-size="9" font-weight="700" fill="#38370D">RBI Act</text>
+                        <text x="207" y="72" text-anchor="middle" font-size="9" font-weight="700" fill="#38370D">Passed</text>
+                        <text x="207" y="89" text-anchor="middle" font-size="7.4" font-weight="600" fill="#655602">Statutory Basis</text>
+                    </g>
+                    <g>
+                        <rect x="282" y="18" width="118" height="88" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                        <text x="341" y="38" text-anchor="middle" font-size="11.5" font-weight="800" fill="#047857">1935</text>
+                        <text x="341" y="56" text-anchor="middle" font-size="8.6" font-weight="700" fill="#38370D">Operations Start</text>
+                        <text x="341" y="70" text-anchor="middle" font-size="8.8" font-weight="800" fill="#047857">1 April 1935</text>
+                        <text x="341" y="88" text-anchor="middle" font-size="7.4" font-weight="600" fill="#655602">Calcutta</text>
+                    </g>
+                    <g>
+                        <rect x="416" y="18" width="118" height="88" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                        <text x="475" y="38" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0369A1">1937</text>
+                        <text x="475" y="56" text-anchor="middle" font-size="8.6" font-weight="700" fill="#38370D">HQ Permanently</text>
+                        <text x="475" y="70" text-anchor="middle" font-size="8.8" font-weight="700" fill="#38370D">Shifted</text>
+                        <text x="475" y="88" text-anchor="middle" font-size="7.6" font-weight="800" fill="#0369A1">Mumbai</text>
+                    </g>
+                    <g>
+                        <rect x="550" y="18" width="118" height="88" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                        <text x="609" y="38" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FDE68A">1949</text>
+                        <text x="609" y="56" text-anchor="middle" font-size="8.6" font-weight="700" fill="#FAEED9">Nationalisation</text>
+                        <text x="609" y="70" text-anchor="middle" font-size="8.8" font-weight="800" fill="#FDE68A">1 Jan 1949</text>
+                        <text x="609" y="88" text-anchor="middle" font-size="7.2" font-weight="600" fill="#E1A837">Act of 1948</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">Key Facts, Governors &amp; Emblem</strong>
+                    <p>• <strong>Nationalization Act:</strong> RBI (Transfer to Public Ownership) Act, <strong>1948</strong> — govt acquired 100% ownership from private shareholders.</p>
+                    <p>• <strong>1st Governor:</strong> <span class="quiz-item">Sir Osborne Smith</span></p>
+                    <p>• <strong>1st Indian Governor:</strong> <span class="quiz-item">Sir C. D. Deshmukh</span></p>
+                    <p>• <strong>Current Governor (PDF):</strong> <span class="quiz-item">Sanjay Malhotra</span></p>
+                    <p>• <strong>Emblem:</strong> <span class="quiz-item">Tiger and a Palm Tree</span></p>
+                    <p class="p-2 rounded bg-gold/25 border border-olive/50 text-xs font-bold">• Banking Ombudsman Scheme: <strong>1995</strong> &nbsp;|&nbsp; Fixed Rate Repo announced: <strong>1997</strong></p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">Governor Appointment, Tenure &amp; Autonomy</strong>
+                    <p>• <strong>Appointment:</strong> Central Govt with approval of <strong>ACC</strong> (Appointments Committee of the Cabinet, headed by PM).</p>
+                    <p>• <strong>Tenure (RBI Act 1934):</strong> Max <strong class="quiz-item">5 years</strong> at one time; generally initial <strong>3 years</strong> (extendable by 2+ yrs or re-appointed).</p>
+                    <p>• <strong>Central Board:</strong> Apex body appointed by GOI for <strong>4 years</strong>; total <strong>21 members</strong>.</p>
+                    <p>• <strong>RBI vs Govt:</strong> RBI is an <strong>Autonomous Statutory Body</strong> (handles <em>Monetary Policy &amp; inflation</em>); Govt handles <em>Fiscal Policy</em> (budget, taxes, exp).</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 02: CENTRAL BOARD OF DIRECTORS (21 MEMBERS) -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-users-gear text-gold"></i> Diagram 02 • RBI Central Board of Directors (Total = 21 Members)</span>
+                <svg viewBox="0 0 680 128" class="eco-diagram-svg" role="img" aria-label="RBI Central Board of Directors composition totaling 21 members: 1 Governor Chairperson, 4 Deputy Governors full-time, 10 Non-official directors from various fields, 2 Government officials from Ministry of Finance, and 4 directors representing Local Boards">
+                    <rect x="0" y="0" width="680" height="128" rx="8" fill="#FFFDF8"/>
+                    <rect x="210" y="8" width="260" height="26" rx="13" fill="#38370D"/>
+                    <text x="340" y="25" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FDE68A">THE BOARD COMPRISES: 1 + 4 + 10 + 2 + 4 = 21</text>
+                    <rect x="14" y="46" width="122" height="72" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                    <text x="75" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#FDE68A">1</text>
+                    <text x="75" y="88" text-anchor="middle" font-size="8.6" font-weight="800" fill="#FAEED9">The Governor</text>
+                    <text x="75" y="102" text-anchor="middle" font-size="7.6" font-weight="600" fill="#E1A837">(Chairperson)</text>
+
+                    <rect x="146" y="46" width="122" height="72" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                    <text x="207" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#0369A1">4</text>
+                    <text x="207" y="88" text-anchor="middle" font-size="8.4" font-weight="800" fill="#38370D">Deputy Governors</text>
+                    <text x="207" y="102" text-anchor="middle" font-size="7.6" font-weight="600" fill="#0369A1">(Full-time)</text>
+
+                    <rect x="278" y="46" width="124" height="72" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                    <text x="340" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#B45309">10</text>
+                    <text x="340" y="88" text-anchor="middle" font-size="8.2" font-weight="800" fill="#38370D">Non-official Directors</text>
+                    <text x="340" y="102" text-anchor="middle" font-size="7.4" font-weight="600" fill="#92400E">(Various fields)</text>
+
+                    <rect x="412" y="46" width="122" height="72" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+                    <text x="473" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#B91C1C">2</text>
+                    <text x="473" y="88" text-anchor="middle" font-size="8.3" font-weight="800" fill="#38370D">Govt. Officials</text>
+                    <text x="473" y="102" text-anchor="middle" font-size="7.4" font-weight="600" fill="#B91C1C">(Min. of Finance)</text>
+
+                    <rect x="544" y="46" width="122" height="72" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                    <text x="605" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#047857">4</text>
+                    <text x="605" y="88" text-anchor="middle" font-size="8.3" font-weight="800" fill="#38370D">Local Board</text>
+                    <text x="605" y="102" text-anchor="middle" font-size="7.6" font-weight="600" fill="#047857">Directors</text>
+                </svg>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-olive text-xs sm:text-sm">
+                <strong class="text-dark block mb-1">Banking Ombudsman Scheme (1995) &amp; RB-IOS (2021)</strong>
+                <p>• Agar kisi bank ki service deficiency ki complaint <strong>30 days</strong> ke andar resolve na ho, to customer Banking Ombudsman ke paas file kar sakta hai.<br>• <strong>Integrated Ombudsman Scheme (RB-IOS, 2021):</strong> Banking, NBFCs aur digital transactions ke alag-alag ombudsman ko merge karke <strong>'One Nation, One Ombudsman'</strong> banaya gaya.</p>
+            </div>
+        </section>
+
+        <!-- MODULE 02: FUNCTIONS OF RBI, PRINTING PRESSES & COIN MINTS -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Mandates &amp; Currency Production</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Functions of RBI, Printing Presses &amp; Coin Mints</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark"><strong class="text-dark block">1. Regulator of Banks ("Bank of Banks")</strong><p>Under <strong>Banking Regulation Act, 1949</strong>: grants licenses, regulates <strong>CRR, SLR</strong> &amp; influences interest rates via <strong>repo rate</strong> (rate at which banks borrow from RBI).</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive"><strong class="text-dark block">2. Monetary Authority</strong><p>Formulates &amp; implements monetary policy to control inflation, manage money supply &amp; ensure credit flow using tools like repo rate.</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15"><strong class="text-dark block">3. Lender of Last Resort</strong><p>Final source of funding for commercial banks during financial crises when they cannot secure loans elsewhere.</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark"><strong class="text-dark block">4. Currency Printing &amp; Material</strong><p>Prints &amp; manages all banknotes <strong class="quiz-item">EXCEPT ₹1 note &amp; coins</strong> (issued by <strong>Ministry of Finance, GOI</strong>). Banknotes are made of <strong class="quiz-item">100% cotton</strong>.</p></div>
+            </div>
+            <!-- DIAGRAM 03: CURRENCY PRINTING PRESSES & COIN MINTS -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-coins text-gold"></i> Diagram 03 • Currency Printing Presses (4) &amp; Coin Mints (4) with Marks</span>
+                <svg viewBox="0 0 680 154" class="eco-diagram-svg" role="img" aria-label="Four Currency Printing Presses at Nasik, Dewas, Mysore, Salboni and four Coin Mints at Mumbai Diamond mark, Hyderabad Star mark, Kolkata No mark, Noida Dot mark">
+                    <rect x="0" y="0" width="680" height="154" rx="8" fill="#FFFDF8"/>
+                    <!-- Left: Printing Presses -->
+                    <rect x="14" y="14" width="318" height="126" rx="10" fill="#FAEED9" stroke="#B45309" stroke-width="1.8"/>
+                    <rect x="70" y="24" width="206" height="24" rx="12" fill="#B45309"/>
+                    <text x="173" y="40" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">CURRENCY PRINTING PRESSES (4)</text>
+                    <g font-size="9.5" font-weight="800" fill="#38370D">
+                        <rect x="28" y="62" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#8D7A02" stroke-width="1.4"/><text x="96" y="81" text-anchor="middle">1. Nasik (MH)</text>
+                        <rect x="180" y="62" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#8D7A02" stroke-width="1.4"/><text x="248" y="81" text-anchor="middle">2. Dewas (MP)</text>
+                        <rect x="28" y="100" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#8D7A02" stroke-width="1.4"/><text x="96" y="119" text-anchor="middle">3. Mysore (KA)</text>
+                        <rect x="180" y="100" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#8D7A02" stroke-width="1.4"/><text x="248" y="119" text-anchor="middle">4. Salboni (WB)</text>
+                    </g>
+                    <!-- Right: Coin Mints -->
+                    <rect x="348" y="14" width="318" height="126" rx="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.8"/>
+                    <rect x="404" y="24" width="206" height="24" rx="12" fill="#0369A1"/>
+                    <text x="507" y="40" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">COIN MINTS &amp; YEAR MARKS (4)</text>
+                    <g font-size="9.2" font-weight="800" fill="#38370D">
+                        <rect x="362" y="62" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="430" y="81" text-anchor="middle">Mumbai: ◆ Diamond</text>
+                        <rect x="514" y="62" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="582" y="81" text-anchor="middle">Hyderabad: ★ Star</text>
+                        <rect x="362" y="100" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="430" y="119" text-anchor="middle">Kolkata: (No mark)</text>
+                        <rect x="514" y="100" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="582" y="119" text-anchor="middle">Noida: ● Dot</text>
+                    </g>
+                </svg>
+                <p class="text-[11px] font-semibold text-olive mt-2"><strong>Coin Tip:</strong> Coin par stamped year ke theek neeche tiny mint mark dekhein — Diamond (Mumbai), Star (Hyderabad), Blank (Kolkata), Dot (Noida).</p>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15 text-xs sm:text-sm">
+                <strong class="text-dark">Barter System Limitation:</strong> Sabse badi problem thi <strong class="quiz-item">Double Coincidence of Wants</strong> (dono parties ke paas ek-dusre ki zaroorat ki cheez honi chahiye). Ise khatam karne ke liye <strong>Money</strong> evolve hua!
+            </div>
+        </section>
+
+        <!-- MODULE 03: FUNCTIONS OF MONEY, EVOLUTION & PAPER CURRENCY -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">From Barter to Banknotes</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Functions of Money, Evolution &amp; Paper Currency History</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 04: 4 FUNCTIONS OF MONEY -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-indian-rupee-sign text-gold"></i> Diagram 04 • 4 Main Functions of Money</span>
+                <svg viewBox="0 0 680 156" class="eco-diagram-svg" role="img" aria-label="Four main functions of money radiating from the Rupee hub: Medium of Exchange, Store of Value, Unit of Account, and Standard of Deferred Payments">
+                    <rect x="0" y="0" width="680" height="156" rx="8" fill="#FFFDF8"/>
+                    <rect x="18" y="14" width="220" height="58" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                    <text x="128" y="34" text-anchor="middle" font-size="9.8" font-weight="800" fill="#047857">1. MEDIUM OF EXCHANGE</text>
+                    <text x="128" y="50" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">Eliminates double coincidence</text>
+                    <text x="128" y="62" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">of wants in trade</text>
+
+                    <rect x="442" y="14" width="220" height="58" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                    <text x="552" y="34" text-anchor="middle" font-size="9.8" font-weight="800" fill="#0369A1">2. STORE OF VALUE</text>
+                    <text x="552" y="50" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">Non-perishable; saves purchasing</text>
+                    <text x="552" y="62" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">power for future use</text>
+
+                    <rect x="18" y="84" width="220" height="58" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                    <text x="128" y="104" text-anchor="middle" font-size="9.8" font-weight="800" fill="#92400E">3. UNIT OF ACCOUNT</text>
+                    <text x="128" y="120" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">Common yardstick (Measure of Value)</text>
+                    <text x="128" y="132" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">for pricing &amp; accounting</text>
+
+                    <rect x="442" y="84" width="220" height="58" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+                    <text x="552" y="104" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B91C1C">4. DEFERRED PAYMENTS</text>
+                    <text x="552" y="120" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">Future loans, interest &amp; EMIs</text>
+                    <text x="552" y="132" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">settled easily (stable value)</text>
+
+                    <!-- Connectors -->
+                    <path d="M238,44 L292,66 M442,44 L388,66 M238,112 L292,90 M442,112 L388,90" stroke="#8D7A02" stroke-width="2.2"/>
+                    <circle cx="340" cy="78" r="46" fill="#38370D" stroke="#E1A837" stroke-width="3"/>
+                    <text x="340" y="75" text-anchor="middle" font-size="22" font-weight="800" fill="#FDE68A">₹</text>
+                    <text x="340" y="96" text-anchor="middle" font-size="8.2" font-weight="800" fill="#FAEED9">MONEY</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">Evolution of Money (4 Stages)</strong>
+                    <p><strong>1. Punch-Marked Coins:</strong> ~<strong>6th c. BCE</strong>, silver &amp; copper coins stamped with symbols.</p>
+                    <p><strong>2. Sher Shah Suri's 'Rupiya':</strong> <strong>16th c.</strong> standard silver coin — modern Rupee derives from this word.</p>
+                    <p><strong>3. Full-Bodied Coins:</strong> <strong>Face Value = Intrinsic Value</strong>. Limit: jab metal price badha, log coins melt/hoard karne lage.</p>
+                    <p><strong>4. Token Coins:</strong> <strong>Face Value &gt; Intrinsic Value</strong> (e.g., current ₹1, ₹2, ₹5, ₹10 coins).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">Paper Currency Timeline in India</strong>
+                    <p>• <strong>Paper Currency Act, 1861:</strong> British govt started paper notes (Queen Victoria → George V &amp; VI; <strong>1st RBI note 1938 = George VI</strong>).</p>
+                    <p>• <strong>Ashoka Pillar:</strong> Replaced monarch on <strong>₹1 note (1949)</strong> &amp; all notes (<strong>1950</strong>).</p>
+                    <p>• <strong>Mahatma Gandhi Series:</strong> <strong>1969</strong> (100th birth anniv. + Sevagram Ashram, commemorative) | <strong>1987</strong> (regular ₹500 note) | <strong>1996</strong> (permanently replaced Ashoka Pillar on all notes).</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 text-xs sm:text-sm">
+                <strong class="text-dark block mb-1">Languages on Indian Rupee Note (Total = <span class="quiz-item">17 Languages</span>) &amp; Numismatics</strong>
+                <p>• <strong>Front (2 languages):</strong> Hindi &amp; English.<br>• <strong>Back Language Panel (15 regional):</strong> Assamese, Bengali, Gujarati, Kannada, Kashmiri, Konkani, Malayalam, Marathi, Nepali, Odia, Punjabi, Sanskrit, Tamil, Telugu &amp; Urdu.<br>• <strong>Study of coins:</strong> <strong class="quiz-item">Numismatics</strong>.</p>
+            </div>
+        </section>
+
+        <!-- MODULE 04: DEMONETIZATION, TYPES OF MONEY & CLEAN NOTE POLICY -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Currency Actions &amp; Forms</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Demonetization, Types of Money &amp; Clean Note Policy</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto mb-5">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">Detail</th><th class="p-2.5 text-left">1978 (1st in Independent India)</th><th class="p-2.5 text-left">2016 (2nd in Independent India)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2 font-bold">Date</td><td class="p-2">16 January 1978</td><td class="p-2">8 November 2016</td></tr>
+                        <tr><td class="p-2 font-bold">Demonetized Notes</td><td class="p-2">₹1,000, ₹5,000 &amp; ₹10,000</td><td class="p-2">₹500 &amp; ₹1,000</td></tr>
+                        <tr><td class="p-2 font-bold">Prime Minister</td><td class="p-2">Morarji Desai</td><td class="p-2">Narendra Modi</td></tr>
+                        <tr><td class="p-2 font-bold">President</td><td class="p-2">Neelam Sanjiva Reddy</td><td class="p-2">Pranab Mukherjee</td></tr>
+                        <tr><td class="p-2 font-bold">Finance Minister</td><td class="p-2">H. M. Patel</td><td class="p-2">Arun Jaitley</td></tr>
+                        <tr><td class="p-2 font-bold">RBI Governor</td><td class="p-2 font-extrabold">I. G. Patel</td><td class="p-2 font-extrabold">Urjit Patel</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">1. Fiat Money (Legal Tender)</strong>
+                    <p>• Govt-authorized legal tender, issued by RBI, <strong>not backed by gold/silver</strong>.</p>
+                    <p>• <strong>Rule:</strong> <strong>Face Value &gt; Intrinsic Value</strong>. (Old thick <strong>₹5 coins</strong> were discontinued because they were smuggled to <strong>Bangladesh</strong> &amp; melted for razor blades — intrinsic &gt; face value!)</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">2. Fiduciary Money (Trust-Based)</strong>
+                    <p>• Accepted by <strong>mutual trust</strong> between payer &amp; payee; <strong class="quiz-item">NOT legal tender</strong>; no intrinsic value; claim on underlying account.</p>
+                    <p>• <strong>Examples:</strong> Cheques, bank drafts, promissory notes, bills of exchange, tokens/bitcoins.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">3. Plastic Money (Electronic Money)</strong>
+                    <p>• <strong>Debit, Credit, Prepaid &amp; Smart Cards</strong>; cashless convenience, PINs/EMV chips/contactless, global networks (<strong>Visa, Mastercard, RuPay</strong>), auto-logged records.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700 space-y-1.5">
+                    <strong class="text-dark block text-sm">4. Hot Money (Volatile Capital)</strong>
+                    <p>• High-mobility, short-term, interest-rate sensitive, speculative flows (unlike long-term FDI). Sudden outflows can trigger crashes.</p>
+                    <p>• <strong>Examples:</strong> <span class="quiz-item">FII / Portfolio flows</span>, currency carry trades, short-term T-bills, speculative crypto.</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-olive bg-cream text-xs sm:text-sm">
+                <strong class="text-dark">Clean Note Policy (1999):</strong> Introduced under <strong class="quiz-item">Section 35A of Banking Regulation Act, 1949</strong> — banks must NOT pass soiled, torn, or scribbled notes to customers and deposit them with RBI.
+            </div>
+        </section>
+
+        <!-- MODULE 05: BANKING CLASSIFICATION, NATIONALISATION & HISTORY -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">RBI Act 1934 Hierarchy</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Banking Classification, Nationalisation &amp; History</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 05: BANKING CLASSIFICATION TREE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> Diagram 05 • Banking System Classification (RBI Act, 1934)</span>
+                <svg viewBox="0 0 680 232" class="eco-diagram-svg" role="img" aria-label="Classification of Indian banking system under RBI Act 1934 into Scheduled Banks (Commercial Banks, Profit, Public Sector 12 Nationalised Banks and Private Sector Indian HDFC Kotak and Foreign Citigroup HSBC) and Non-scheduled Banks (Cooperative Banks, Non-Profit, Depositors are owners)">
+                    <rect x="0" y="0" width="680" height="232" rx="8" fill="#FFFDF8"/>
+                    <rect x="190" y="8" width="300" height="26" rx="8" fill="#38370D"/>
+                    <text x="340" y="25" text-anchor="middle" font-size="10.2" font-weight="800" fill="#FDE68A">BANKING SYSTEM (RBI ACT, 1934)</text>
+                    <path d="M340,34 V46 H220 V56 M340,46 H538 V56" stroke="#8D7A02" stroke-width="2" fill="none"/>
+
+                    <rect x="125" y="56" width="190" height="26" rx="6" fill="#E1A837" stroke="#38370D" stroke-width="1.5"/>
+                    <text x="220" y="73" text-anchor="middle" font-size="9.8" font-weight="800" fill="#38370D">Scheduled Banks</text>
+                    <rect x="443" y="56" width="190" height="26" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                    <text x="538" y="73" text-anchor="middle" font-size="9.8" font-weight="800" fill="#0369A1">Non-scheduled Banks</text>
+
+                    <path d="M220,82 V94 M538,82 V94" stroke="#8D7A02" stroke-width="1.8"/>
+                    <rect x="135" y="94" width="170" height="24" rx="6" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.4"/>
+                    <text x="220" y="110" text-anchor="middle" font-size="9.2" font-weight="800" fill="#38370D">Commercial Banks</text>
+                    <rect x="453" y="94" width="170" height="24" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                    <text x="538" y="110" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0369A1">Cooperative Banks</text>
+
+                    <path d="M220,118 V130 M538,118 V130" stroke="#8D7A02" stroke-width="1.8"/>
+                    <rect x="155" y="130" width="130" height="22" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                    <text x="220" y="145" text-anchor="middle" font-size="9" font-weight="800" fill="#047857">Profit Motive</text>
+                    <rect x="473" y="130" width="130" height="22" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                    <text x="538" y="145" text-anchor="middle" font-size="9" font-weight="800" fill="#92400E">Non-Profit</text>
+                    <path d="M538,152 V166" stroke="#B45309" stroke-width="1.6"/>
+                    <rect x="456" y="166" width="164" height="26" rx="6" fill="#F1F5F9" stroke="#475569" stroke-width="1.3"/>
+                    <text x="538" y="183" text-anchor="middle" font-size="8.6" font-weight="700" fill="#38370D">Depositors are owners</text>
+
+                    <path d="M220,152 V162 H96 V170 M220,162 H296 V170" stroke="#047857" stroke-width="1.6" fill="none"/>
+                    <rect x="18" y="170" width="156" height="50" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                    <text x="96" y="188" text-anchor="middle" font-size="8.8" font-weight="800" fill="#047857">Public Sector Banks</text>
+                    <text x="96" y="206" text-anchor="middle" font-size="8.2" font-weight="700" fill="#38370D">12 Nationalised Banks</text>
+
+                    <rect x="190" y="170" width="232" height="50" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/>
+                    <text x="306" y="186" text-anchor="middle" font-size="8.8" font-weight="800" fill="#B91C1C">Private Sector Banks</text>
+                    <text x="248" y="204" text-anchor="middle" font-size="7.6" font-weight="700" fill="#38370D">Indian: HDFC, Kotak</text>
+                    <line x1="308" y1="193" x2="308" y2="213" stroke="#B91C1C" stroke-width="1"/>
+                    <text x="364" y="204" text-anchor="middle" font-size="7.6" font-weight="700" fill="#38370D">Foreign: Citi, HSBC</text>
+                </svg>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 mb-5 text-xs sm:text-sm space-y-1">
+                <strong class="text-dark block text-sm">Nationalisation of Banks (1969 &amp; 1980)</strong>
+                <p>• Pehle sirf <strong>SBI</strong> nationalised bank tha. <strong>14 banks</strong> nationalised via <strong>Banking Companies (Acquisition &amp; Transfer of Undertaking) Act, 1969</strong> (deposits <strong class="quiz-item">&gt; ₹50 crore</strong>).</p>
+                <p>• Baad mein <strong>6 banks</strong> (<em>Andhra Bank, Corporation Bank, New Bank of India, Oriental Bank of Commerce, Punjab &amp; Sind Bank, Vijaya Bank</em>) via <strong>Act of 1980</strong> (deposits <strong class="quiz-item">&gt; ₹200 crore</strong>).</p>
+            </div>
+            <!-- DIAGRAM 06: HISTORY OF BANKING TIMELINE -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-timeline text-gold"></i> Diagram 06 • History of Banking System in India (1770–1976)</span>
+                <svg viewBox="0 0 680 186" class="eco-diagram-svg" role="img" aria-label="History of Banking in India from 1770 Bank of Hindustan Calcutta, Presidency Banks 1806 1840 1843 merged into Imperial Bank 1921, SBI 1955, Allahabad Bank 1865 first Indian owned, Pratham Grameen Bank 2 Oct 1975 first RRB, and RRB Act 1976">
+                    <rect x="0" y="0" width="680" height="186" rx="8" fill="#FFFDF8"/>
+                    <!-- Row 1 -->
+                    <rect x="16" y="14" width="142" height="68" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                    <text x="87" y="32" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0369A1">1770</text>
+                    <text x="87" y="48" text-anchor="middle" font-size="8.6" font-weight="800" fill="#38370D">Bank of Hindustan</text>
+                    <text x="87" y="64" text-anchor="middle" font-size="7.4" font-weight="600" fill="#655602">1st bank (Calcutta)</text>
+
+                    <path d="M158,48 H176" stroke="#8D7A02" stroke-width="2.2"/>
+                    <rect x="176" y="14" width="320" height="68" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                    <text x="260" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#B45309">1806, 1840, 1843</text>
+                    <text x="260" y="45" text-anchor="middle" font-size="7.7" font-weight="700" fill="#38370D">Calcutta (1806) • Bombay (1840)</text>
+                    <text x="260" y="59" text-anchor="middle" font-size="7.7" font-weight="700" fill="#38370D">Madras (1843)</text>
+                    <path d="M352,48 H374" stroke="#B45309" stroke-width="2"/>
+                    <text x="434" y="32" text-anchor="middle" font-size="10.2" font-weight="800" fill="#B45309">1921</text>
+                    <text x="434" y="49" text-anchor="middle" font-size="8.4" font-weight="800" fill="#38370D">Imperial Bank</text>
+                    <text x="434" y="63" text-anchor="middle" font-size="7.6" font-weight="600" fill="#92400E">of India (Merged)</text>
+
+                    <path d="M496,48 H514" stroke="#8D7A02" stroke-width="2.2"/>
+                    <rect x="514" y="14" width="150" height="68" rx="8" fill="#0F766E" stroke="#38370D" stroke-width="1.6"/>
+                    <text x="589" y="32" text-anchor="middle" font-size="10.2" font-weight="800" fill="#FDE68A">1955</text>
+                    <text x="589" y="49" text-anchor="middle" font-size="8.8" font-weight="800" fill="#FFFFFF">State Bank of India</text>
+                    <text x="589" y="65" text-anchor="middle" font-size="7.2" font-weight="600" fill="#CCFBF1">Nationalised &amp; Renamed</text>
+
+                    <!-- Row 2 -->
+                    <rect x="16" y="102" width="194" height="68" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.5"/>
+                    <text x="113" y="120" text-anchor="middle" font-size="10.2" font-weight="800" fill="#7C3AED">1865</text>
+                    <text x="113" y="137" text-anchor="middle" font-size="8.8" font-weight="800" fill="#38370D">Allahabad Bank</text>
+                    <text x="113" y="153" text-anchor="middle" font-size="7.6" font-weight="600" fill="#5B21B6">1st Indian-owned bank</text>
+
+                    <path d="M210,136 H232" stroke="#8D7A02" stroke-width="2.2"/>
+                    <rect x="232" y="102" width="212" height="68" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                    <text x="338" y="120" text-anchor="middle" font-size="9.8" font-weight="800" fill="#0369A1">1975 (2nd October)</text>
+                    <text x="338" y="137" text-anchor="middle" font-size="8.8" font-weight="800" fill="#38370D">Pratham Grameen Bank</text>
+                    <text x="338" y="153" text-anchor="middle" font-size="7.4" font-weight="600" fill="#0369A1">Moradabad, UP (1st RRB)</text>
+
+                    <path d="M444,136 H466" stroke="#8D7A02" stroke-width="2.2"/>
+                    <rect x="466" y="102" width="198" height="68" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <text x="565" y="120" text-anchor="middle" font-size="10.2" font-weight="800" fill="#047857">1976</text>
+                    <text x="565" y="137" text-anchor="middle" font-size="8.8" font-weight="800" fill="#38370D">RRB Act, 1976</text>
+                    <text x="565" y="153" text-anchor="middle" font-size="7.4" font-weight="600" fill="#047857">Rural banking expansion</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 06: COMMERCIAL BANKS, RRBs & NABARD -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Rural &amp; Retail Credit</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Commercial Banks, RRBs &amp; NABARD</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">Commercial: Primary Functions</strong>
+                    <p>Accepting deposits (<strong>saving, current, fixed</strong>) &amp; providing loans/advances (<strong>cash credit, overdraft, bill discounting</strong>).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block mb-1">Secondary: Agency Services</strong>
+                    <p>• Collection of cheques<br>• Payment of bills<br>• Acting as agent</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block mb-1">Secondary: General Utility</strong>
+                    <p>• Locker facility, Demand drafts<br>• Foreign exchange<br>• Cards &amp; Online banking</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">Regional Rural Banks (RRBs)</strong>
+                    <p>• <strong>Ownership Split:</strong> Central Govt <strong class="quiz-item">50%</strong> | Sponsor Bank <strong class="quiz-item">35%</strong> | State Govt <strong class="quiz-item">15%</strong>.</p>
+                    <p>• <strong>Supervised by:</strong> <strong>NABARD</strong> &nbsp;|&nbsp; <strong>Regulated by:</strong> <strong>RBI</strong>.</p>
+                    <p>• Set up on <strong>Narsimham Committee on Rural Credit</strong>.</p>
+                    <p>• <strong>Consolidation (began 2005):</strong> <strong>Dr. Vyas Committee (2001)</strong>.</p>
+                    <p>• <strong>Kelkar Committee (1986):</strong> Auth. capital <strong>₹5 crore</strong>, paid-up <strong>₹1 crore</strong>; strengthen weak RRBs.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">NABARD (Agriculture &amp; Rural Dev.)</strong>
+                    <p>• Est.: <strong class="quiz-item">12 July 1982</strong> | HQ: <strong>Mumbai</strong>.</p>
+                    <p>• Recommended by: <strong>B. Sivaraman Committee (1979)</strong> via <strong>NABARD Act 1981</strong>.</p>
+                    <p>• <strong>Key Schemes:</strong> <strong>SHG–Bank Linkage (1992)</strong> &amp; <strong>E-Shakti project (2015)</strong>; PMAY-G, KCC, RuPay Kisan Cards.</p>
+                    <p>• Supervises <strong>cooperative banks &amp; RRBs</strong>; does <strong class="quiz-item">NOT deal directly with individuals/public</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: OTHER APEX FINANCIAL INSTITUTIONS -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Regulators &amp; Development Banks</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">NHB, SIDBI, SEBI, IRDAI, NAFED &amp; IDBI</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">Institution</th><th class="p-2.5 text-left">Established / Act</th><th class="p-2.5 text-left">HQ</th><th class="p-2.5 text-left">Key Exam Note</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-extrabold">NHB</td><td class="p-2.5">1988 (Act of 1987)</td><td class="p-2.5">New Delhi</td><td class="p-2.5">National Housing Bank</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">SIDBI</td><td class="p-2.5">2 April 1990</td><td class="p-2.5 font-extrabold">Lucknow</td><td class="p-2.5">Small Industries Dev. Bank (100% funds MUDRA)</td></tr>
+                        <tr class="bg-gold/20"><td class="p-2.5 font-extrabold">SEBI</td><td class="p-2.5">12 Apr 1988 (non-stat.)<br>30 Jan 1992 (SEBI Act 1992)</td><td class="p-2.5">Mumbai</td><td class="p-2.5">Chairman (PDF): <strong>Tuhin Kanta Pandey</strong>; safeguards securities investors</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">IRDAI</td><td class="p-2.5">April 2000 (Act of 1999)</td><td class="p-2.5 font-extrabold">Hyderabad</td><td class="p-2.5">Statutory insurance regulator</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">NAFED</td><td class="p-2.5">2 October 1958</td><td class="p-2.5">New Delhi</td><td class="p-2.5">Apex agricultural produce marketing cooperative</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">IDBI</td><td class="p-2.5">1964 (as RBI subsidiary)</td><td class="p-2.5">Mumbai</td><td class="p-2.5"><strong>LIC</strong> later acquired <strong>51% stake</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 08: MFI, PMMY MUDRA, LEAD BANK, PSL & UCBs -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Financial Inclusion &amp; Mandates</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Microfinance (MFI), MUDRA, Lead Bank, PSL &amp; UCBs</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1">
+                    <strong class="text-dark block">Microfinance Institutions (MFIs)</strong>
+                    <p>• Collateral-free loan to households with income up to <strong class="quiz-item">₹3 lakh/annum</strong>.</p>
+                    <p>• Father: <strong>Muhammad Yunus</strong> (<strong>2006 Nobel Peace Prize</strong>, Grameen Bank).</p>
+                    <p>• 1st MFI in India: <span class="quiz-item">SEWA Bank (Ahmedabad, 1974)</span>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1">
+                    <strong class="text-dark block">SHG vs JLG</strong>
+                    <p>• <strong>SHG (Self Help Group):</strong> <strong class="quiz-item">10–20 BPL</strong> people; collateral-free, women empowerment.</p>
+                    <p>• <strong>JLG (Joint Liability Group):</strong> <strong class="quiz-item">4–10</strong> individuals, tenant farmers, sharecroppers, small/marginal farmers.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1">
+                    <strong class="text-dark block">Lead Bank Scheme &amp; PMMY</strong>
+                    <p>• <strong>Lead Bank Scheme:</strong> Launched <strong>Dec 1969</strong> by RBI; district <strong>"Area Approach"</strong>.</p>
+                    <p>• <strong>PMMY (MUDRA):</strong> Micro Units Dev. &amp; Refinance Agency Ltd.; launched <strong>8 April 2015</strong>; <strong class="quiz-item">100% funded by SIDBI</strong>.</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 07: PMMY MUDRA 4 TIERS -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sack-dollar text-gold"></i> Diagram 07 • PMMY MUDRA Loan Categories (Shishu to Tarun Plus)</span>
+                <svg viewBox="0 0 680 112" class="eco-diagram-svg" role="img" aria-label="Four PMMY MUDRA loan tiers: Shishu up to Rs 50,000, Kishor above Rs 50,000 to Rs 5 lakh, Tarun above Rs 5 lakh to Rs 10 lakh, and Tarun Plus above Rs 10 lakh to Rs 20 lakh">
+                    <rect x="0" y="0" width="680" height="112" rx="8" fill="#FFFDF8"/>
+                    <rect x="16" y="14" width="152" height="84" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                    <rect x="16" y="14" width="152" height="24" rx="10" fill="#B45309"/>
+                    <text x="92" y="30" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">SHISHU</text>
+                    <text x="92" y="60" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">Up to ₹50,000</text>
+                    <text x="92" y="80" text-anchor="middle" font-size="8" font-weight="600" fill="#92400E">Micro Starters</text>
+
+                    <rect x="181" y="14" width="152" height="84" rx="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                    <rect x="181" y="14" width="152" height="24" rx="10" fill="#0369A1"/>
+                    <text x="257" y="30" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">KISHOR</text>
+                    <text x="257" y="60" text-anchor="middle" font-size="10.4" font-weight="800" fill="#38370D">₹50,000 – ₹5 Lakh</text>
+                    <text x="257" y="80" text-anchor="middle" font-size="8" font-weight="600" fill="#0369A1">Growing Units</text>
+
+                    <rect x="346" y="14" width="152" height="84" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                    <rect x="346" y="14" width="152" height="24" rx="10" fill="#047857"/>
+                    <text x="422" y="30" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">TARUN</text>
+                    <text x="422" y="60" text-anchor="middle" font-size="10.4" font-weight="800" fill="#38370D">₹5 Lakh – ₹10 Lakh</text>
+                    <text x="422" y="80" text-anchor="middle" font-size="8" font-weight="600" fill="#047857">Expanding Business</text>
+
+                    <rect x="511" y="14" width="152" height="84" rx="10" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6"/>
+                    <rect x="511" y="14" width="152" height="24" rx="10" fill="#7C3AED"/>
+                    <text x="587" y="30" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">TARUN PLUS</text>
+                    <text x="587" y="60" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">₹10 Lakh – ₹20 Lakh</text>
+                    <text x="587" y="80" text-anchor="middle" font-size="8" font-weight="600" fill="#5B21B6">Top Tier Micro-Credit</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive text-xs sm:text-sm space-y-1.5">
+                    <strong class="text-dark block text-sm">Priority Sector Lending (PSL) Targets (% of ANBC)</strong>
+                    <p>• <strong>Commercial Banks (Domestic &amp; Foreign):</strong> <strong class="quiz-item">40%</strong> of ANBC (Adjusted Net Bank Credit).</p>
+                    <p>• <strong>Regional Rural Banks (RRBs):</strong> <strong class="quiz-item">75%</strong> of ANBC.</p>
+                    <p>• <strong>Small Finance Banks (SFBs):</strong> <strong class="quiz-item">60%</strong> of ANBC.</p>
+                    <p>• <strong>NBFCs:</strong> Generally NO specific PSL targets like commercial banks.</p>
+                </div>
+                <!-- DIAGRAM 08: PSL SUB-TARGETS, RIDF & UCB DUAL REGULATION -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-bullseye text-gold"></i> Diagram 08 • PSL Sub-Targets, RIDF &amp; UCB Dual Control</span>
+                    <svg viewBox="0 0 420 156" class="eco-diagram-svg" role="img" aria-label="PSL sub-targets showing Agriculture 18%, Weaker Sections SC ST Women 12%, shortfall goes to RIDF managed by NABARD, and Urban Cooperative Banks dual regulation by RBI and Registrar of Cooperative Societies RCS">
+                        <rect x="0" y="0" width="420" height="156" rx="8" fill="#FFFDF8"/>
+                        <rect x="12" y="10" width="124" height="62" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="74" y="29" text-anchor="middle" font-size="8.4" font-weight="800" fill="#047857">AGRICULTURE</text>
+                        <text x="74" y="54" text-anchor="middle" font-size="18" font-weight="800" fill="#047857">18%</text>
+
+                        <rect x="148" y="10" width="124" height="62" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="210" y="27" text-anchor="middle" font-size="7.8" font-weight="800" fill="#92400E">WEAKER SECTIONS</text>
+                        <text x="210" y="37" text-anchor="middle" font-size="6.8" font-weight="600" fill="#655602">(SC, ST &amp; Women)</text>
+                        <text x="210" y="60" text-anchor="middle" font-size="18" font-weight="800" fill="#B45309">12%</text>
+
+                        <rect x="284" y="10" width="124" height="62" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="346" y="26" text-anchor="middle" font-size="7.6" font-weight="800" fill="#B91C1C">NON-ACHIEVEMENT</text>
+                        <text x="346" y="42" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Shortfall → RIDF</text>
+                        <text x="346" y="56" text-anchor="middle" font-size="7.1" font-weight="600" fill="#B91C1C">Rural Infra Dev. Fund</text>
+                        <text x="346" y="66" text-anchor="middle" font-size="7" font-weight="700" fill="#38370D">(Managed by NABARD)</text>
+
+                        <!-- UCB Dual Regulation -->
+                        <rect x="12" y="84" width="396" height="62" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="210" y="100" text-anchor="middle" font-size="8.6" font-weight="800" fill="#0369A1">URBAN COOPERATIVE BANKS (UCBs) — DUAL REGULATION</text>
+                        <rect x="34" y="109" width="150" height="28" rx="6" fill="#38370D"/>
+                        <text x="109" y="127" text-anchor="middle" font-size="8.8" font-weight="800" fill="#FDE68A">1. RBI (Banking)</text>
+                        <rect x="236" y="109" width="150" height="28" rx="6" fill="#0369A1"/>
+                        <text x="311" y="127" text-anchor="middle" font-size="8.2" font-weight="800" fill="#FFFFFF">2. RCS (Co-op Societies)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • Banking System Part-1 Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">8 Vector Diagrams • Zero-Omission Study Guide</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. RBI was established on the recommendation of which commission (1926)?", options: ["Acworth Commission", "Hilton Young Commission", "Narsimham Committee", "Sivaraman Committee"], answer: 1, exp: "Royal Commission on Indian Currency & Finance (Hilton Young, 1926) ki sifarish par RBI Act 1934 bana." },
+            { q: "2. When did RBI commence operations and when was it nationalised?", options: ["1934 & 1947", "1 April 1935 & 1 January 1949", "1 July 1935 & 15 Aug 1947", "1 Jan 1937 & 26 Jan 1950"], answer: 1, exp: "Started: 1 Apr 1935 (Calcutta); HQ Mumbai: 1937; Nationalised: 1 Jan 1949 (Transfer to Public Ownership Act, 1948)." },
+            { q: "3. Who was the FIRST Indian Governor of RBI?", options: ["Sir Osborne Smith", "Sir C. D. Deshmukh", "I. G. Patel", "Sanjay Malhotra"], answer: 1, exp: "1st Governor = Sir Osborne Smith; 1st Indian Governor = Sir C. D. Deshmukh." },
+            { q: "4. How many total members comprise the RBI Central Board of Directors?", options: ["12 members", "15 members", "21 members", "25 members"], answer: 2, exp: "1 Governor + 4 Deputy Governors + 10 Non-official + 2 Govt officials (MoF) + 4 Local Board directors = 21 members." },
+            { q: "5. Under RB-IOS (2021), after how many days of unresolved complaint can a customer approach the Ombudsman?", options: ["7 days", "15 days", "30 days", "90 days"], answer: 2, exp: "Agar bank 30 din mein complaint solve na kare to customer Ombudsman ja sakta hai (scheme launched 1995)." },
+            { q: "6. Which note & coins are issued by the Ministry of Finance (NOT RBI)?", options: ["₹10 note", "₹1 note and coins", "₹500 note", "₹200 note"], answer: 1, exp: "RBI saare notes print karta hai EXCEPT ₹1 note & coins (Min. of Finance, GOI). Banknotes 100% cotton se bante hain." },
+            { q: "7. A 'Star (★)' mint mark below the year on an Indian coin indicates it was minted in:", options: ["Mumbai", "Hyderabad", "Kolkata", "Noida"], answer: 1, exp: "Diamond = Mumbai, Star = Hyderabad, No mark = Kolkata, Dot = Noida." },
+            { q: "8. The four currency printing presses in India are located at:", options: ["Mumbai, Delhi, Chennai, Pune", "Nasik, Dewas, Mysore, Salboni", "Hyderabad, Noida, Lucknow, Patna", "Jaipur, Indore, Surat, Kochi"], answer: 1, exp: "Printing presses: Nasik, Dewas, Mysore, Salboni." },
+            { q: "9. In total, how many languages appear for the denomination on an Indian Rupee note?", options: ["12", "15", "17 (2 front + 15 back)", "22"], answer: 2, exp: "Front: 2 (Hindi & English) + Back panel: 15 regional = Total 17 languages." },
+            { q: "10. Who was the RBI Governor during the FIRST demonetization (16 Jan 1978)?", options: ["Urjit Patel", "I. G. Patel", "C. D. Deshmukh", "Raghuram Rajan"], answer: 1, exp: "1978: PM Morarji Desai, Pres Neelam Sanjiva Reddy, FM H.M. Patel, RBI Gov I.G. Patel. (2016: Urjit Patel)." },
+            { q: "11. Which of the following is an example of 'Fiduciary Money' (NOT legal tender)?", options: ["₹500 note", "₹10 coin", "Cheques & Bank drafts", "₹200 note"], answer: 2, exp: "Fiduciary money mutual trust par chalta hai (legal tender nahi hota): cheques, drafts, promissory notes." },
+            { q: "12. Clean Note Policy (1999) was introduced under which section of Banking Regulation Act, 1949?", options: ["Section 10", "Section 22", "Section 35A", "Section 45"], answer: 2, exp: "Clean Note Policy (1999) — Section 35A of Banking Regulation Act, 1949." },
+            { q: "13. In 1969, 14 banks were nationalised with total deposits exceeding:", options: ["₹25 crore", "₹50 crore", "₹100 crore", "₹200 crore"], answer: 1, exp: "1969: 14 banks (>₹50 crore). 1980: 6 banks (>₹200 crore)." },
+            { q: "14. Which was the FIRST bank established in India (1770, Calcutta)?", options: ["Allahabad Bank", "Bank of Hindustan", "Imperial Bank", "Bank of Madras"], answer: 1, exp: "Bank of Hindustan (1770, Calcutta). Allahabad Bank (1865) = 1st Indian-owned bank." },
+            { q: "15. What is the ownership split of Regional Rural Banks (RRBs)?", options: ["50% Centre, 35% Sponsor Bank, 15% State", "51% Centre, 49% State", "40% Centre, 40% Sponsor, 20% State", "60% Centre, 25% RBI, 15% State"], answer: 0, exp: "Centre 50% | Sponsor Commercial Bank 35% | State Govt 15%." },
+            { q: "16. NABARD (12 July 1982) was established on the recommendation of which committee?", options: ["Narsimham Committee", "B. Sivaraman Committee (1979)", "Kelkar Committee", "Vyas Committee"], answer: 1, exp: "NABARD (Act 1981, est. 12 Jul 1982, HQ Mumbai) — B. Sivaraman Committee (1979)." },
+            { q: "17. Where are the headquarters of SIDBI and IRDAI located respectively?", options: ["Mumbai & New Delhi", "Lucknow & Hyderabad", "Kolkata & Pune", "Ahmedabad & Chennai"], answer: 1, exp: "SIDBI (1990) = Lucknow; IRDAI (2000) = Hyderabad; NHB & NAFED = New Delhi." },
+            { q: "18. Which was the FIRST Microfinance Institution in India (Ahmedabad, 1974)?", options: ["Grameen Bank", "SEWA Bank", "MUDRA Ltd.", "Bandhan Bank"], answer: 1, exp: "SEWA Bank (Self Employed Women Association), Ahmedabad, 1974." },
+            { q: "19. What is the loan limit under the 'Tarun Plus' tier of PMMY (MUDRA)?", options: ["Up to ₹50,000", "₹50,000 to ₹5 lakh", "₹5 lakh to ₹10 lakh", "₹10 lakh to ₹20 lakh"], answer: 3, exp: "Shishu ≤₹50k | Kishor ₹50k–₹5L | Tarun ₹5L–₹10L | Tarun Plus ₹10L–₹20L (100% funded by SIDBI)." },
+            { q: "20. If banks fail to meet PSL targets, the shortfall is deposited into RIDF, which is managed by:", options: ["SEBI", "NABARD", "SIDBI", "NHB"], answer: 1, exp: "Shortfall → Rural Infrastructure Development Fund (RIDF), managed by NABARD. PSL: Comm. 40%, SFB 60%, RRB 75%." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_banking_part_1_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Banking_System_Part1_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

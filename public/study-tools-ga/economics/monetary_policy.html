@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monetary Policy (CRR, SLR, MPC, Repo, OMO, MSF, Money Multiplier &amp; Fiscal Policy) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.84rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.25;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.4rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.4rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-sliders"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Illustrated Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Monetary Policy</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search CRR, SLR, MPC, MSF, OMO..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% PDF Coverage • RBI Quantitative, Qualitative &amp; Fiscal Controls
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Monetary <span class="text-gold underline decoration-olive">Policy</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        Bank Balance Sheet &amp; NDTL, <strong class="text-gold">CRR (3%) &amp; SLR (18%) ₹100 Breakdown</strong>, <strong class="text-gold">MPC (Sec 45ZB, 6 members)</strong>, Bank Rate, OMO &amp; Sterilization, 4 G-Secs (T-Bills, CMBs, Dated, SDLs), <strong class="text-gold">LAF Corridor (MSF / Repo / SDF)</strong>, Call/Notice/Term Money, Hawkish vs Dovish Policy, MCLR, <strong class="text-gold">Money Multiplier (1/CRR)</strong>, Qualitative Tools &amp; <strong class="text-gold">Fiscal Policy Anti-Inflation Steps</strong> tak!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">MPC: <strong>6 Members</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">MSF: <strong>2% NDTL</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-percent"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 10 • POLICY</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Liquidity &amp; Credit Control</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">MPC Law</span><span class="text-sm font-extrabold">Sec. 45ZB</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">MCLR Start</span><span class="text-sm font-extrabold">Apr 2016</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">SDF Floor</span><span class="text-sm font-extrabold">Since 2022</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Multiplier</span><span class="text-sm font-extrabold">1 / CRR</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 Modules • 4 Diagrams + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">Balance Sheet &amp; NDTL</h3><p class="text-xs text-olive mt-1">Structure SVG, Demand/Time &amp; CRR/SLR</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">₹100 Split &amp; MPC (2016)</h3><p class="text-xs text-olive mt-1">CRR/SLR/Loans bar SVG &amp; Sec 45ZB body</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">Bank Rate, OMO &amp; G-Secs</h3><p class="text-xs text-olive mt-1">Sterilization, Repo, T-Bills, CMBs, SDLs</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">MSF, Call Money &amp; LAF</h3><p class="text-xs text-olive mt-1">Penal interest, LAF Corridor SVG &amp; Base Rate</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">Hawkish vs Dovish &amp; MCLR</h3><p class="text-xs text-olive mt-1">Inflation vs Deflation table &amp; Apr 2016</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">Money Multiplier &amp; NBFC</h3><p class="text-xs text-olive mt-1">1/CRR bar SVG &amp; 3 NBFC restrictions</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">Qualitative Tools (4)</h3><p class="text-xs text-olive mt-1">Margin, Consumer Credit, Moral Suasion, Ration</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">Fiscal Policy &amp; Inflation</h3><p class="text-xs text-olive mt-1">Taxes, Subsidies, MSP logic &amp; RBI vs Govt</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Interactive SSC PYQ Practice Quiz (20 MCQs)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">Live score counter, CRR/SLR, MPC, G-Secs, LAF, Money Multiplier &amp; MSP</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: BALANCE SHEET, NDTL & RESERVES -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Core Liquidity Framework</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Balance Sheet, NDTL &amp; Bank Reserves</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-4"><strong>Monetary Policy:</strong> Process by which RBI controls money supply using <strong>Quantitative</strong> (Assets &amp; Liabilities of banks) and <strong>Qualitative</strong> tools. <strong>Balance Sheet:</strong> Financial snapshot of bank's health at a given point of time.</p>
+            <!-- DIAGRAM 01: STRUCTURE OF BALANCE SHEET -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> Diagram 01 • Structure of a Commercial Bank Balance Sheet</span>
+                <svg viewBox="0 0 680 182" class="eco-diagram-svg" role="img" aria-label="Structure of bank Balance Sheet splitting into Liabilities (Deposits: Demand deposits Saving and Current accounts, Time deposits FDs and RDs) and Assets (Loans granted by bank)">
+                    <rect x="0" y="0" width="680" height="182" rx="8" fill="#FFFDF8"/>
+                    <rect x="215" y="10" width="250" height="28" rx="8" fill="#38370D"/>
+                    <text x="340" y="28" text-anchor="middle" font-size="10.8" font-weight="800" fill="#FDE68A">STRUCTURE OF BALANCE SHEET</text>
+                    <path d="M340,38 V52 H210 V64 M340,52 H520 V64" stroke="#8D7A02" stroke-width="2.2" fill="none"/>
+
+                    <rect x="115" y="64" width="190" height="28" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+                    <text x="210" y="82" text-anchor="middle" font-size="9.6" font-weight="800" fill="#B91C1C">LIABILITIES (Deposits)</text>
+                    <rect x="425" y="64" width="190" height="28" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                    <text x="520" y="82" text-anchor="middle" font-size="9.6" font-weight="800" fill="#047857">ASSETS (Loans Granted)</text>
+
+                    <path d="M210,92 V106 H112 V118 M210,106 H308 V118 M520,92 V118" stroke="#8D7A02" stroke-width="1.8" fill="none"/>
+
+                    <rect x="22" y="118" width="180" height="52" rx="7" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                    <text x="112" y="136" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D">Demand Deposits</text>
+                    <text x="112" y="150" text-anchor="middle" font-size="8" font-weight="600" fill="#655602">• Saving Accounts</text>
+                    <text x="112" y="162" text-anchor="middle" font-size="8" font-weight="600" fill="#655602">• Current Accounts</text>
+
+                    <rect x="218" y="118" width="180" height="52" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                    <text x="308" y="136" text-anchor="middle" font-size="9" font-weight="800" fill="#92400E">Time / Term Deposits</text>
+                    <text x="308" y="150" text-anchor="middle" font-size="8" font-weight="600" fill="#38370D">• Fixed Deposits (FDs)</text>
+                    <text x="308" y="162" text-anchor="middle" font-size="8" font-weight="600" fill="#38370D">• Recurring Deposits (RDs)</text>
+
+                    <rect x="425" y="118" width="190" height="52" rx="7" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                    <text x="520" y="140" text-anchor="middle" font-size="9" font-weight="800" fill="#047857">Earning Assets</text>
+                    <text x="520" y="156" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">Home, Car, Business &amp; Personal Loans</text>
+                </svg>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark mb-4 text-xs sm:text-sm">
+                <strong class="text-dark">NDTL (Net Demand and Time Liabilities):</strong> Total demand + time deposits held by a bank with the public &amp; other banks, <strong>AFTER deducting deposits it holds with other banks</strong>.
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="text-dark block text-sm mb-1">Cash Reserve Ratio (CRR)</strong>
+                    <p>• Portion of NDTL kept <strong class="quiz-item">WITH RBI</strong>.<br>• Kept <strong class="quiz-item">ONLY in CASH form</strong>.<br>• Earns <strong>₹0 interest</strong>; backs banking stability &amp; regulates money flow.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15">
+                    <strong class="text-dark block text-sm mb-1">Statutory Liquidity Ratio (SLR)</strong>
+                    <p>• Portion of NDTL kept <strong class="quiz-item">WITH BANK ITSELF</strong>.<br>• Kept in <strong>cash, gold, or Govt. Securities (G-Secs)</strong>.<br>• Statutory (required by banking law); G-Secs earn modest interest.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: ₹100 DEPOSIT BREAKDOWN & MPC -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Reserve Ratio Example &amp; Governance</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">₹100 Deposit Breakdown &amp; Monetary Policy Committee</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 02: ₹100 DEPOSIT BREAKDOWN BAR -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-chart-bar text-gold"></i> Diagram 02 • How a Bank Splits Your ₹100 Deposit (3% CRR &amp; 18% SLR)</span>
+                <svg viewBox="0 0 680 116" class="eco-diagram-svg" role="img" aria-label="Horizontal stacked bar dividing a Rs 100 deposit into Rs 3 CRR cash with RBI earning 0 interest, Rs 18 SLR gold or bonds with bank earning modest return, and Rs 79 available for loans">
+                    <rect x="0" y="0" width="680" height="116" rx="8" fill="#FFFDF8"/>
+                    <!-- Total width = 620px starting at x=30 (1 rupee = 6.2px) -->
+                    <rect x="30" y="26" width="18.6" height="44" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1"/>
+                    <rect x="48.6" y="26" width="111.6" height="44" fill="#B45309" stroke="#FFFDF8" stroke-width="1"/>
+                    <rect x="160.2" y="26" width="489.8" height="44" fill="#047857" stroke="#FFFDF8" stroke-width="1"/>
+                    <text x="104.4" y="52" text-anchor="middle" font-size="10.2" font-weight="800" fill="#FFFFFF">SLR: ₹18 (18%)</text>
+                    <text x="405.1" y="52" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FFFFFF">AVAILABLE FOR LOANS: ₹79 (79%)</text>
+                    <text x="39" y="18" text-anchor="middle" font-size="8.6" font-weight="800" fill="#B91C1C">CRR ₹3</text>
+                    <line x1="39.3" y1="21" x2="39.3" y2="26" stroke="#B91C1C" stroke-width="1.5"/>
+                    <!-- Bottom explanations -->
+                    <text x="30" y="88" font-size="8.1" font-weight="700" fill="#B91C1C">● CRR (₹3): Pure cash with RBI → ₹0 interest</text>
+                    <text x="242" y="88" font-size="8.1" font-weight="700" fill="#92400E">● SLR (₹18): Gold/G-Secs with bank → Modest return</text>
+                    <text x="492" y="88" font-size="8.1" font-weight="700" fill="#047857">● Loans (₹79): Home, car &amp; personal</text>
+                    <text x="340" y="106" text-anchor="middle" font-size="8.2" font-weight="800" fill="#38370D">Total Mandatory Reserves = ₹3 + ₹18 = ₹21 (21% of Deposit)</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">Monetary Policy Committee (MPC)</strong>
+                    <p>• Suggested in <strong>2014</strong> by <span class="quiz-item">Urjit Patel Committee</span> (originally proposed <strong>5 members</strong>).</p>
+                    <p>• Formally constituted in <strong>2016</strong> as a statutory body under <strong>RBI Act, 1934 (<span class="quiz-item">Section 45ZB</span>)</strong>.</p>
+                    <p>• Total strength: <strong class="quiz-item">6 Members</strong> (3 RBI + 3 External).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">MPC Composition (3 + 3)</strong>
+                    <p>• <strong>3 from RBI:</strong> (1) Governor (<em>ex-officio Chairperson</em>), (2) Deputy Governor (monetary policy), (3) 1 RBI officer nominated by Central Board.</p>
+                    <p>• <strong>3 External Members:</strong> Appointed by Central Govt for <strong>4 years</strong> (<strong class="quiz-item">NOT eligible for re-appointment</strong>).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: BANK RATE, OMO, STERILIZATION & 4 G-SECS -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Quantitative Tools (Part A)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Bank Rate, OMO, Sterilization &amp; Government Securities</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">3. Bank Rate (BR)</strong>
+                    <p>• Long-term loan rate from RBI to commercial banks <strong class="quiz-item">WITHOUT collateral/securities</strong>.</p>
+                    <p>• ↑BR = costlier borrowing, ↓money supply | ↓BR = cheaper loans, ↑liquidity.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">4. Open Market Operations (OMO) &amp; Sterilization</strong>
+                    <p>• Buying &amp; selling G-secs in open market to regulate liquidity.</p>
+                    <p>• <strong>Sterilization:</strong> OMOs used to neutralize forex inflows/outflows on domestic money supply.</p>
+                    <p>• <strong>Outright:</strong> Permanent buy/sell (no repurchase). | <strong>Repo / Reverse Repo (LAF):</strong> Short-term with repurchase agreement.</p>
+                </div>
+            </div>
+            <div class="overflow-x-auto mb-4">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">G-Sec Category</th><th class="p-2.5 text-left">Issuer</th><th class="p-2.5 text-left">Maturity &amp; Key Features</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-extrabold">Treasury Bills (T-Bills)</td><td class="p-2.5">Central Govt</td><td class="p-2.5">&lt; 1 year: commonly <strong class="quiz-item">91, 182, and 364 days</strong></td></tr>
+                        <tr><td class="p-2.5 font-extrabold">Cash Mgmt Bills (CMBs)</td><td class="p-2.5">Central Govt</td><td class="p-2.5">Temporary cash mismatches; <strong class="quiz-item">&lt; 91 days</strong></td></tr>
+                        <tr><td class="p-2.5 font-extrabold">Dated Govt Securities</td><td class="p-2.5">Central Govt</td><td class="p-2.5">Long-term: <strong>1 yr to 40 yrs</strong> (fixed, floating, zero-coupon, inflation-indexed, STRIPS, call/put, SGBs)</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">SDLs (State Dev. Loans)</td><td class="p-2.5">State Govts</td><td class="p-2.5">Long-term dated securities for state borrowing needs</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl border-2 border-dark bg-gold/15 text-xs sm:text-sm">
+                <strong>LAF (Liquidity Adjustment Facility) = Repo + SDF:</strong> <strong>Special Depository Facility* (SDF)</strong> lets banks deposit excess cash with RBI <strong class="quiz-item">WITHOUT giving any collateral</strong>. <span class="text-olive">(*Also called Standing Deposit Facility.)</span>
+            </div>
+        </section>
+
+        <!-- MODULE 04: MSF, PENAL INTEREST, CALL MONEY & LAF CORRIDOR -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Overnight Facilities &amp; Corridor</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">MSF, Call Money Market &amp; LAF Corridor</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 03: LAF CORRIDOR & INTERBANK MONEY -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-layer-group text-gold"></i> Diagram 03 • RBI's LAF Corridor &amp; Interbank Money Tenures</span>
+                <svg viewBox="0 0 680 156" class="eco-diagram-svg" role="img" aria-label="RBI LAF Corridor showing MSF Rate as ceiling with 2 percent NDTL limit, Repo Rate as operating target in middle, and SDF Rate as floor replacing Reverse Repo in 2022, beside Call Money 1 day, Notice Money 2-14 days, and Term Money over 14 days">
+                    <rect x="0" y="0" width="680" height="156" rx="8" fill="#FFFDF8"/>
+                    <!-- Left: LAF Corridor -->
+                    <rect x="16" y="14" width="360" height="128" rx="10" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.6"/>
+                    <text x="196" y="30" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">LAF CORRIDOR (GUIDES CALL MONEY RATE)</text>
+
+                    <rect x="34" y="38" width="324" height="28" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                    <text x="196" y="56" text-anchor="middle" font-size="9" font-weight="800" fill="#B91C1C">CEILING: MSF Rate (Overnight • Limit 2% NDTL)</text>
+
+                    <rect x="34" y="72" width="324" height="28" rx="6" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                    <text x="196" y="90" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FDE68A">OPERATING TARGET: Repo Rate</text>
+
+                    <rect x="34" y="106" width="324" height="28" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <text x="196" y="124" text-anchor="middle" font-size="8.6" font-weight="800" fill="#047857">FLOOR: SDF Rate (Replaced Reverse Repo, 2022)</text>
+
+                    <!-- Right: Interbank Money -->
+                    <rect x="394" y="14" width="270" height="128" rx="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                    <text x="529" y="30" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0369A1">INTERBANK (NO COLLATERAL)</text>
+
+                    <rect x="412" y="38" width="234" height="28" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                    <text x="529" y="56" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D">Call Money: <tspan fill="#0369A1">1 Day (Overnight)</tspan></text>
+
+                    <rect x="412" y="72" width="234" height="28" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                    <text x="529" y="90" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D">Notice Money: <tspan fill="#0369A1">2 – 14 Days</tspan></text>
+
+                    <rect x="412" y="106" width="234" height="28" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                    <text x="529" y="124" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D">Term Money: <tspan fill="#0369A1">&gt; 14 Days</tspan></text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block">5. Marginal Standing Facility (MSF) &amp; Collateral</strong>
+                    <p>• <strong>Collateral:</strong> Valuable asset pledged as loan guarantee.<br>• <strong>MSF:</strong> Emergency <strong>overnight loans</strong> at rate <em>higher than Repo</em>; uses G-secs <strong>within SLR quota</strong>; <strong>only Scheduled Commercial Banks</strong>; limit <strong class="quiz-item">2% of NDTL</strong> (does NOT apply to interbank call money).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block">CRR/SLR Shortfall Penal Interest &amp; Base Rate</strong>
+                    <p>• <strong>1st day of default:</strong> <strong class="quiz-item">3% p.a. above Bank Rate</strong> on shortfall.<br>• <strong>Subsequent days:</strong> <strong class="quiz-item">5% p.a. above Bank Rate</strong>.<br>• <strong>Base Rate:</strong> Minimum interest rate below which banks cannot lend.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: HAWKISH VS DOVISH & MCLR -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Policy Stances &amp; Transmission</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Contractionary vs Expansionary Policy &amp; MCLR</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto mb-4">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">Situation</th><th class="p-2.5 text-left">RBI Action</th><th class="p-2.5 text-left">Effect on Money Supply</th><th class="p-2.5 text-left">Policy Name</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr class="bg-red-50/40"><td class="p-2.5 font-extrabold text-red-700">During Inflation</td><td class="p-2.5"><strong>↑ Increase</strong> CRR, SLR, BR, RRR, RR</td><td class="p-2.5"><strong>↓ Decrease</strong></td><td class="p-2.5 font-extrabold">Contractionary / Tight / Dear / Hawkish</td></tr>
+                        <tr class="bg-emerald-50/40"><td class="p-2.5 font-extrabold text-emerald-700">During Deflation</td><td class="p-2.5"><strong>↓ Decrease</strong> CRR, SLR, BR, RRR, RR</td><td class="p-2.5"><strong>↑ Increase</strong></td><td class="p-2.5 font-extrabold">Expansionary / Easy / Dovish</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 text-xs sm:text-sm">
+                <strong class="text-dark">MCLR (Marginal Cost of Funds Based Lending Rate):</strong> Minimum lending rate introduced by RBI in <strong class="quiz-item">April 2016</strong> to make loan interest rates more transparent &amp; responsive to policy rate changes.
+            </div>
+        </section>
+
+        <!-- MODULE 06: MONEY MULTIPLIER & NBFC RESTRICTIONS -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Credit Creation &amp; NBFC Rules</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Money Multiplier (1/CRR) &amp; NBFC Exceptions</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-center">
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="eco-formula">Money Multiplier (MM) = <span class="eco-frac"><span class="eco-frac-num">1</span><span class="eco-frac-den">CRR</span></span></div>
+                    <p class="font-semibold">Highest possible extent to which money supply can expand from new bank deposits. <strong>Higher CRR → less lending → lower MM</strong> (and vice versa).</p>
+                    <div class="sub-card p-4 rounded-xl border-2 border-red-700 bg-red-50/30 space-y-1">
+                        <strong class="text-red-700 block">NBFC &amp; NBFC-MFI — 3 Key Differences</strong>
+                        <p>1. Need <strong class="quiz-item">NOT</strong> maintain CRR and SLR.<br>2. Cannot accept <strong class="quiz-item">Demand Deposits</strong>.<br>3. Cannot issue <strong>cheques drawn on themselves</strong>.</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 04: MONEY MULTIPLIER INVERSE BAR -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-arrows-up-down text-gold"></i> Diagram 04 • Inverse Effect of CRR on Money Multiplier</span>
+                    <svg viewBox="0 0 380 184" class="eco-diagram-svg" role="img" aria-label="Bar chart showing Money Multiplier equals 1 divided by CRR: 3% CRR gives 33.3x, 4% CRR gives 25x, 5% CRR gives 20x, and 10% CRR gives 10x">
+                        <rect x="0" y="0" width="380" height="184" rx="8" fill="#FFFDF8"/>
+                        <line x1="46" y1="146" x2="352" y2="146" stroke="#38370D" stroke-width="2"/>
+                        <line x1="46" y1="146" x2="46" y2="20" stroke="#38370D" stroke-width="2"/>
+                        <!-- 35x = 110px -->
+                        <rect x="68" y="41" width="46" height="105" rx="5" fill="#047857"/>
+                        <text x="91" y="34" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">33.3×</text>
+                        <text x="91" y="161" text-anchor="middle" font-size="8.6" font-weight="700" fill="#38370D">CRR 3%</text>
+
+                        <rect x="142" y="67" width="46" height="79" rx="5" fill="#0F766E"/>
+                        <text x="165" y="60" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0F766E">25.0×</text>
+                        <text x="165" y="161" text-anchor="middle" font-size="8.6" font-weight="700" fill="#38370D">CRR 4%</text>
+
+                        <rect x="216" y="83" width="46" height="63" rx="5" fill="#B45309"/>
+                        <text x="239" y="76" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B45309">20.0×</text>
+                        <text x="239" y="161" text-anchor="middle" font-size="8.6" font-weight="700" fill="#38370D">CRR 5%</text>
+
+                        <rect x="290" y="114" width="46" height="32" rx="5" fill="#B91C1C"/>
+                        <text x="313" y="107" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B91C1C">10.0×</text>
+                        <text x="313" y="161" text-anchor="middle" font-size="8.6" font-weight="700" fill="#38370D">CRR 10%</text>
+
+                        <text x="198" y="177" text-anchor="middle" font-size="8.4" font-weight="800" fill="#38370D">CRR ↑ ⇒ Less Credit Creation ⇒ Multiplier ↓</text>
+                        <text x="16" y="84" text-anchor="middle" font-size="8.6" font-weight="800" fill="#38370D" transform="rotate(-90 16 84)">Multiplier (×)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: QUALITATIVE (SELECTIVE) TOOLS -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Selective Credit Direction</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">4 Qualitative Instruments of RBI</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-4">Control the <strong>use and direction</strong> of credit in specific sectors of the economy.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">1. Changing Margin Requirements</strong><p>Upfront borrower contribution: <strong>↑ margin</strong> for non-essential sectors; <strong>↓ margin</strong> for priority sectors like agriculture.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block mb-1">2. Consumer Credit Regulation</strong><p>Rules on loan <strong>installments, down payments &amp; repayment periods</strong> to manage demand-led inflation.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15"><strong class="text-dark block mb-1">3. Moral Suasion</strong><p>RBI advises/persuades banks via <strong>persuasion &amp; implicit threats</strong> to follow monetary policy.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">4. Credit Rationing</strong><p>Caps total credit per bank &amp; per sector to prevent excessive lending and ensure balanced flow.</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: FISCAL POLICY & INFLATION CONTROL -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Government Side Action</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Fiscal Policy &amp; Anti-Inflation Steps</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark mb-4 text-xs sm:text-sm">
+                <strong>Monetary Policy</strong> is used by <strong class="quiz-item">RBI</strong> &nbsp;|&nbsp; <strong>Fiscal Policy</strong> (taxes, govt spending &amp; borrowing) is used by <strong class="quiz-item">Government</strong> to control inflation/deflation, unemployment &amp; growth.
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700"><strong class="text-dark block mb-1">1. Increased Taxes</strong><p>Higher taxes → ↓ disposable income → lower spending &amp; demand.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600"><strong class="text-dark block mb-1">2. Lower Subsidies</strong><p>Makes goods/services costlier → discourages excessive consumption.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive bg-gold/15"><strong class="text-dark block mb-1">3. Lower (Restrained) MSP</strong><p><strong>MSP (Minimum Support Price):</strong> Govt floor price for agri products. Restraining MSP lowers benchmark price &amp; procurement cost — <strong>NOT by restricting supply!</strong></p></div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-dark text-gold text-xs font-semibold">
+                <strong>Key Clarification:</strong> Lowering supply actually pushes food prices <strong>UP</strong>. Discouraging excessive output of paddy/wheat mainly prevents <strong>buffer-stock gluts</strong> and encourages <strong>crop diversification</strong>.
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • Monetary Policy Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">4 Vector Diagrams • Zero-Omission Study Guide</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. In a bank's Balance Sheet, Savings/Current deposits & FDs are recorded as:", options: ["Assets", "Liabilities", "Profits", "Subsidies"], answer: 1, exp: "Saare customer deposits (Demand + Time) bank ke liye Liabilities hote hain; Loans Assets hote hain." },
+            { q: "2. Cash Reserve Ratio (CRR) is kept:", options: ["With bank itself in gold", "With RBI ONLY in cash form", "With SEBI in shares", "With State Govts"], answer: 1, exp: "CRR sirf pure cash mein RBI ke paas rakha jaata hai aur is par ₹0 interest milta hai." },
+            { q: "3. If you deposit ₹100 at 3% CRR and 18% SLR, how much can the bank lend out?", options: ["₹100", "₹97", "₹82", "₹79"], answer: 3, exp: "₹3 (CRR) + ₹18 (SLR) = ₹21 reserves; ₹100 − ₹21 = ₹79 loans." },
+            { q: "4. Under which section of RBI Act, 1934 was the 6-member MPC constituted in 2016?", options: ["Section 10", "Section 35A", "Section 45ZB", "Section 112"], answer: 2, exp: "Urjit Patel Committee (2014) ne suggest kiya; 2016 mein Sec 45ZB ke under 6-member MPC bana (3 RBI + 3 External)." },
+            { q: "5. External members of the MPC are appointed for how many years?", options: ["2 years (renewable)", "3 years (renewable)", "4 years (NOT eligible for re-appointment)", "5 years"], answer: 2, exp: "Central Govt 3 external members ko 4 years ke liye appoint karti hai (no re-appointment)." },
+            { q: "6. Which rate is for LONG-TERM loans from RBI to banks WITHOUT collateral?", options: ["Repo Rate", "Bank Rate", "MSF Rate", "Call Money Rate"], answer: 1, exp: "Bank Rate = long-term without collateral. Repo = short-term with G-sec collateral." },
+            { q: "7. Using OMOs to neutralize the impact of forex inflows/outflows on money supply is called:", options: ["Disinflation", "Sterilization", "Operation Twist", "Crowding Out"], answer: 1, exp: "Sterilization = forex intervention ke domestic money supply impact ko OMO se neutralize karna." },
+            { q: "8. Cash Management Bills (CMBs) typically have maturities of:", options: ["Less than 91 days", "182 days", "364 days", "1 to 40 years"], answer: 0, exp: "CMBs = <91 days; T-Bills = 91, 182, 364 days; Dated G-secs = 1 to 40 years." },
+            { q: "9. Which facility lets banks park excess cash with RBI WITHOUT giving any collateral?", options: ["Repo", "MSF", "SDF (replaced Reverse Repo in 2022)", "Bank Rate"], answer: 2, exp: "SDF (LAF floor) mein bina collateral excess cash RBI ke paas park hota hai." },
+            { q: "10. What is the borrowing limit under Marginal Standing Facility (MSF)?", options: ["1% of NDTL", "2% of NDTL", "5% of NDTL", "10% of NDTL"], answer: 1, exp: "MSF limit = 2% of NDTL (only Scheduled Commercial Banks; uses SLR quota G-secs)." },
+            { q: "11. Penal interest for CRR/SLR shortfall on the 1st day and subsequent days is:", options: ["1% & 2%", "3% & 5% p.a. above Bank Rate", "5% & 10% flat", "0%"], answer: 1, exp: "1st day = Bank Rate + 3% p.a.; subsequent days = Bank Rate + 5% p.a." },
+            { q: "12. Interbank borrowing for 2 to 14 days without collateral is known as:", options: ["Call Money", "Notice Money", "Term Money", "Repo"], answer: 1, exp: "Call Money = 1 day | Notice Money = 2–14 days | Term Money = >14 days." },
+            { q: "13. In RBI's LAF Corridor, the CEILING and FLOOR respectively are:", options: ["Repo & Bank Rate", "MSF Rate & SDF Rate", "CRR & SLR", "Base Rate & MCLR"], answer: 1, exp: "Ceiling = MSF Rate | Operating Target = Repo Rate | Floor = SDF Rate." },
+            { q: "14. Raising CRR, SLR, BR, Repo & RRR during inflation is known as:", options: ["Expansionary / Dovish Policy", "Contractionary / Tight / Hawkish Policy", "Fiscal Surplus", "Deflationary Policy"], answer: 1, exp: "Hawkish / Tight / Dear / Contractionary = ↑ rates to shrink money supply during inflation." },
+            { q: "15. When was MCLR introduced by the RBI?", options: ["February 2015", "April 2016", "July 2017", "March 2020"], answer: 1, exp: "MCLR (Marginal Cost of Funds Based Lending Rate) — April 2016." },
+            { q: "16. If CRR is 4%, what is the theoretical Money Multiplier (MM = 1/CRR)?", options: ["4×", "10×", "25×", "40×"], answer: 2, exp: "MM = 1 / 0.04 = 25×. CRR badhega to MM ghatega." },
+            { q: "17. Which statement is TRUE about NBFCs and NBFC-MFIs?", options: ["Must maintain CRR & SLR", "Can accept Demand Deposits", "Can issue cheques on themselves", "Need NOT maintain CRR/SLR & cannot accept Demand Deposits"], answer: 3, exp: "NBFCs/NBFC-MFIs ko CRR/SLR nahi rakhna hota, demand deposits accept nahi kar sakti, self-drawn cheques nahi nikaal sakti." },
+            { q: "18. Persuading banks via advice and implicit threats to follow monetary policy is:", options: ["Credit Rationing", "Moral Suasion", "Sterilization", "Margin Requirement"], answer: 1, exp: "Moral Suasion = RBI ki persuasion aur implicit threats." },
+            { q: "19. Which is a QUALITATIVE (selective) instrument of RBI?", options: ["CRR", "OMO", "Changing Margin Requirements", "Bank Rate"], answer: 2, exp: "Qualitative: Margin Requirements, Consumer Credit Reg, Moral Suasion, Credit Rationing." },
+            { q: "20. Which policy tool belongs to the GOVERNMENT (Fiscal Policy) rather than RBI?", options: ["Repo Rate", "Increased Taxes & Lower Subsidies", "SLR", "MSF"], answer: 1, exp: "Monetary Policy = RBI; Fiscal Policy (Taxes, Subsidies, MSP, Spending) = Government." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_monetary_policy_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Monetary_Policy_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

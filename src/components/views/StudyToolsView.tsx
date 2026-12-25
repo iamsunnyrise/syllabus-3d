@@ -686,6 +686,223 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-economics-banking-system-part-1') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="bank1-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#101D2D" />
+            <stop offset="52%" stopColor="#18364A" />
+            <stop offset="100%" stopColor="#7C5221" />
+          </linearGradient>
+          <radialGradient id="bank1-glow" cx="50%" cy="42%" r="54%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.44" />
+            <stop offset="58%" stopColor="#60A5FA" stopOpacity="0.14" />
+            <stop offset="100%" stopColor="#101D2D" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#bank1-bg)" />
+        <rect width="640" height="400" fill="url(#bank1-glow)" />
+        {/* Classical Central Bank Facade */}
+        <polygon points="150,148 320,66 490,148" fill="#1E293B" stroke="#FDE68A" strokeWidth="3.5" strokeLinejoin="round" />
+        <circle cx="320" cy="118" r="14" fill="#FDE68A" fillOpacity="0.88" />
+        <rect x="166" y="148" width="308" height="16" rx="3" fill="#E1A837" />
+        <g fill="#FEF3C7" fillOpacity="0.88">
+          <rect x="188" y="164" width="26" height="96" rx="3" />
+          <rect x="242" y="164" width="26" height="96" rx="3" />
+          <rect x="372" y="164" width="26" height="96" rx="3" />
+          <rect x="426" y="164" width="26" height="96" rx="3" />
+        </g>
+        <rect x="288" y="176" width="64" height="84" rx="8" fill="#0F172A" stroke="#FDE68A" strokeWidth="2.5" />
+        <path d="M308 198 H332 M308 210 H332 M310 198 C328 198 328 218 310 218 L328 238" fill="none" stroke="#FDE68A" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" />
+        <rect x="150" y="260" width="340" height="16" rx="3" fill="#E1A837" />
+        <rect x="132" y="276" width="376" height="14" rx="3" fill="#FDE68A" fillOpacity="0.72" />
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#0A121C" fillOpacity="0.74" />
+      </svg>
+    );
+  }
+  if (topicId === 'ga-economics-banking-system-part-2') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="bank2-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#121B28" />
+            <stop offset="52%" stopColor="#262F44" />
+            <stop offset="100%" stopColor="#6D2E2E" />
+          </linearGradient>
+          <radialGradient id="bank2-glow" cx="52%" cy="44%" r="55%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.38" />
+            <stop offset="58%" stopColor="#5EEAD4" stopOpacity="0.14" />
+            <stop offset="100%" stopColor="#121B28" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#bank2-bg)" />
+        <rect width="640" height="400" fill="url(#bank2-glow)" />
+        <g stroke="#FDE68A" strokeOpacity="0.12" strokeWidth="1.2">
+          <line x1="90" y1="80" x2="550" y2="80" /><line x1="90" y1="145" x2="550" y2="145" />
+          <line x1="90" y1="210" x2="550" y2="210" /><line x1="90" y1="275" x2="550" y2="275" />
+        </g>
+        {/* Liquidity Trap Curve */}
+        <path d="M128 74 C148 182 222 238 352 246 L516 246" fill="none" stroke="#5EEAD4" strokeWidth="5.5" strokeLinecap="round" />
+        <rect x="352" y="218" width="164" height="44" rx="10" fill="#F87171" fillOpacity="0.22" stroke="#FCA5A5" strokeWidth="2" />
+        {/* Vault Shield */}
+        <g transform="translate(362,74)">
+          <circle cx="56" cy="56" r="46" fill="#0F172A" fillOpacity="0.72" stroke="#FDE68A" strokeWidth="3.5" />
+          <circle cx="56" cy="56" r="24" fill="none" stroke="#E1A837" strokeWidth="3" />
+          <line x1="56" y1="24" x2="56" y2="88" stroke="#FDE68A" strokeWidth="2.5" />
+          <line x1="24" y1="56" x2="88" y2="56" stroke="#FDE68A" strokeWidth="2.5" />
+        </g>
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#0B111A" fillOpacity="0.74" />
+      </svg>
+    );
+  }
+  if (topicId === 'ga-economics-monetary-policy') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="mp-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#13221F" />
+            <stop offset="52%" stopColor="#1E3A3D" />
+            <stop offset="100%" stopColor="#855C1F" />
+          </linearGradient>
+          <radialGradient id="mp-glow" cx="50%" cy="44%" r="54%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.42" />
+            <stop offset="58%" stopColor="#34D399" stopOpacity="0.14" />
+            <stop offset="100%" stopColor="#13221F" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#mp-bg)" />
+        <rect width="640" height="400" fill="url(#mp-glow)" />
+        {/* LAF Corridor Bars */}
+        <rect x="112" y="88" width="416" height="44" rx="10" fill="#FCA5A5" fillOpacity="0.28" stroke="#FCA5A5" strokeWidth="2.5" />
+        <rect x="112" y="150" width="416" height="44" rx="10" fill="#FDE68A" fillOpacity="0.34" stroke="#FDE68A" strokeWidth="3" />
+        <rect x="112" y="212" width="416" height="44" rx="10" fill="#5EEAD4" fillOpacity="0.28" stroke="#5EEAD4" strokeWidth="2.5" />
+        {/* Slider Nodes */}
+        <circle cx="432" cy="110" r="14" fill="#FCA5A5" stroke="#13221F" strokeWidth="3" />
+        <circle cx="316" cy="172" r="16" fill="#FDE68A" stroke="#13221F" strokeWidth="3" />
+        <circle cx="212" cy="234" r="14" fill="#5EEAD4" stroke="#13221F" strokeWidth="3" />
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#0B1514" fillOpacity="0.74" />
+      </svg>
+    );
+  }
+  if (topicId === 'ga-economics-balance-of-payments') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="bop-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#101B2E" />
+            <stop offset="52%" stopColor="#1B3654" />
+            <stop offset="100%" stopColor="#0F5156" />
+          </linearGradient>
+          <radialGradient id="bop-glow" cx="50%" cy="44%" r="54%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.40" />
+            <stop offset="58%" stopColor="#38BDF8" stopOpacity="0.16" />
+            <stop offset="100%" stopColor="#101B2E" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#bop-bg)" />
+        <rect width="640" height="400" fill="url(#bop-glow)" />
+        {/* Globe & Exchange Arrows */}
+        <circle cx="320" cy="172" r="96" fill="none" stroke="#FDE68A" strokeOpacity="0.72" strokeWidth="3.5" />
+        <ellipse cx="320" cy="172" rx="44" ry="96" fill="none" stroke="#5EEAD4" strokeOpacity="0.58" strokeWidth="2.5" />
+        <ellipse cx="320" cy="172" rx="96" ry="30" fill="none" stroke="#60A5FA" strokeOpacity="0.58" strokeWidth="2.5" />
+        <path d="M136 142 H242 M226 128 L244 142 L226 156" fill="none" stroke="#34D399" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M504 202 H398 M414 188 L396 202 L414 216" fill="none" stroke="#FBBF24" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#0B1320" fillOpacity="0.74" />
+      </svg>
+    );
+  }
+  if (topicId === 'ga-economics-poverty') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="pov-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1E1826" />
+            <stop offset="52%" stopColor="#3B253A" />
+            <stop offset="100%" stopColor="#804B2C" />
+          </linearGradient>
+          <radialGradient id="pov-glow" cx="54%" cy="44%" r="54%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.38" />
+            <stop offset="58%" stopColor="#F472B6" stopOpacity="0.14" />
+            <stop offset="100%" stopColor="#1E1826" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#pov-bg)" />
+        <rect width="640" height="400" fill="url(#pov-glow)" />
+        {/* Lorenz Curve & Gini Area */}
+        <polygon points="156,268 484,74 484,268" fill="#FDE68A" fillOpacity="0.16" />
+        <path d="M156,268 C294,258 416,222 484,74 L484,268 Z" fill="#34D399" fillOpacity="0.28" />
+        <line x1="156" y1="268" x2="484" y2="74" stroke="#FDE68A" strokeWidth="3.5" strokeDasharray="10 7" />
+        <path d="M156,268 C294,258 416,222 484,74" fill="none" stroke="#FCA5A5" strokeWidth="5.5" />
+        <line x1="156" y1="268" x2="484" y2="268" stroke="#FEF3C7" strokeWidth="2.5" strokeOpacity="0.7" />
+        <line x1="156" y1="268" x2="156" y2="74" stroke="#FEF3C7" strokeWidth="2.5" strokeOpacity="0.7" />
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#140F1A" fillOpacity="0.74" />
+      </svg>
+    );
+  }
+  if (topicId === 'ga-economics-policies-1991-reforms') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="ref91-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#141C2B" />
+            <stop offset="52%" stopColor="#1F3B3A" />
+            <stop offset="100%" stopColor="#8B5A1E" />
+          </linearGradient>
+          <radialGradient id="ref91-glow" cx="50%" cy="44%" r="54%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.44" />
+            <stop offset="58%" stopColor="#34D399" stopOpacity="0.14" />
+            <stop offset="100%" stopColor="#141C2B" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#ref91-bg)" />
+        <rect width="640" height="400" fill="url(#ref91-glow)" />
+        {/* 3 LPG Pillars */}
+        <rect x="136" y="156" width="96" height="114" rx="12" fill="#60A5FA" fillOpacity="0.4" stroke="#93C5FD" strokeWidth="2.5" />
+        <rect x="272" y="114" width="96" height="156" rx="12" fill="#FDE68A" fillOpacity="0.45" stroke="#FEF3C7" strokeWidth="3" />
+        <rect x="408" y="76" width="96" height="194" rx="12" fill="#34D399" fillOpacity="0.45" stroke="#6EE7B7" strokeWidth="2.5" />
+        <path d="M122 142 L320 96 L496 58" fill="none" stroke="#FDE68A" strokeWidth="4.5" strokeLinecap="round" strokeDasharray="8 6" />
+        <circle cx="496" cy="58" r="10" fill="#FDE68A" stroke="#141C2B" strokeWidth="3" />
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#0C121C" fillOpacity="0.74" />
+      </svg>
+    );
+  }
+  if (topicId === 'ga-economics-five-year-plans') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="fyp-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#122320" />
+            <stop offset="52%" stopColor="#26402B" />
+            <stop offset="100%" stopColor="#7C5E1F" />
+          </linearGradient>
+          <radialGradient id="fyp-glow" cx="55%" cy="42%" r="54%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.44" />
+            <stop offset="58%" stopColor="#86EFAC" stopOpacity="0.14" />
+            <stop offset="100%" stopColor="#122320" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#fyp-bg)" />
+        <rect width="640" height="400" fill="url(#fyp-glow)" />
+        {/* 12 Plan Stepping Bars */}
+        <g>
+          <rect x="92" y="220" width="28" height="52" rx="4" fill="#86EFAC" fillOpacity="0.55" />
+          <rect x="132" y="206" width="28" height="66" rx="4" fill="#FDE68A" fillOpacity="0.55" />
+          <rect x="172" y="232" width="28" height="40" rx="4" fill="#FCA5A5" fillOpacity="0.55" />
+          <rect x="212" y="218" width="28" height="54" rx="4" fill="#FCA5A5" fillOpacity="0.6" />
+          <rect x="252" y="186" width="28" height="86" rx="4" fill="#86EFAC" fillOpacity="0.65" />
+          <rect x="292" y="164" width="28" height="108" rx="4" fill="#86EFAC" fillOpacity="0.72" />
+          <rect x="332" y="152" width="28" height="120" rx="4" fill="#86EFAC" fillOpacity="0.78" />
+          <rect x="372" y="130" width="28" height="142" rx="4" fill="#FDE68A" fillOpacity="0.86" />
+          <rect x="412" y="156" width="28" height="116" rx="4" fill="#FBBF24" fillOpacity="0.7" />
+          <rect x="452" y="114" width="28" height="158" rx="4" fill="#6EE7B7" fillOpacity="0.82" />
+          <rect x="492" y="96" width="28" height="176" rx="4" fill="#FDE68A" fillOpacity="0.92" />
+        </g>
+        <path d="M98 206 L186 218 L306 150 L386 116 L506 78" fill="none" stroke="#FEF3C7" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#0B1614" fillOpacity="0.74" />
+      </svg>
+    );
+  }
   if (topicId === 'ga-history-vedic-age') {
     return (
       <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -1594,6 +1811,153 @@ const GA_TOPICS: GaTopic[] = [
       { label: '08. Unemployment & 8 Types', detail: 'NSO: Usual Status (PS+SS, ≥30d), CWS (≥1hr in 7d), CDS (>4h=100%, 1–4h=50%). 8 Types incl. Disguised (MP=0). Marginal (<183d) vs Main Worker (>183d).' }
     ],
     summaryNote: 'SSC Traps: Borrowers benefit in inflation. WPI excludes services (Base 2022–23). MPFA target = CPI 4 ± 2%. Stagflation defies Phillips Curve. Disguised MP = 0. Main Worker > 183 days.'
+  },
+  {
+    id: 'ga-economics-banking-system-part-1',
+    subject: 'Economics',
+    title: 'Banking System Part-1 (RBI, Money, Banks, NABARD, SEBI, MUDRA & PSL)',
+    badge: 'Chapter 08 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/banking_system_part_1.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. RBI History & Central Board', detail: 'Hilton Young (1926), RBI Act 1934, operations 1 Apr 1935 (Calcutta), HQ Mumbai 1937, Nationalised 1 Jan 1949 (Act 1948). 1st Gov: Osborne Smith; 1st Indian: C.D. Deshmukh; Current (PDF): Sanjay Malhotra. Board = 21 members (1+4+10+2+4). Ombudsman (1995) & RB-IOS (2021).' },
+      { label: '02. Functions, Presses & Mints', detail: 'Bank of Banks (Banking Reg. Act 1949), Monetary Authority, Lender of Last Resort, Currency Printing (excl. ₹1 note & coins by MoF; 100% cotton). Presses: Nasik, Dewas, Mysore, Salboni. Mints: Mumbai (◆), Hyderabad (★), Kolkata (blank), Noida (●).' },
+      { label: '03. Money Functions & History', detail: '4 functions: Medium of Exchange, Store of Value, Unit of Account, Deferred Payments. Punch-marked (6th c. BCE), Sher Shah Rupiya, Full-bodied vs Token. Paper Currency Act 1861; Ashoka Pillar 1949–50; Gandhi series 1969/1987/1996. 17 languages (2+15). Numismatics.' },
+      { label: '04. Demonetization & Money Types', detail: '1978 (16 Jan; ₹1k/5k/10k; Morarji/I.G. Patel) vs 2016 (8 Nov; ₹500/1k; Modi/Urjit Patel). Fiat (legal tender), Fiduciary (trust, cheques), Plastic (cards), Hot Money (FII/speculative). Clean Note Policy 1999 (Sec 35A).' },
+      { label: '05. Classification & Nationalisation', detail: 'RBI Act 1934: Scheduled (Commercial → Profit → 12 PSBs & Private) vs Non-scheduled (Co-op → Non-profit). Nationalised: 14 in 1969 (>₹50cr), 6 in 1980 (>₹200cr). 1770 Hindustan, 1921 Imperial, 1955 SBI, 1865 Allahabad, 1975 Pratham Grameen (1st RRB).' },
+      { label: '06. Commercial, RRBs & NABARD', detail: 'RRB split: 50% Centre / 35% Sponsor / 15% State; Narsimham, Vyas (2001), Kelkar (1986). NABARD (12 Jul 1982, B. Sivaraman 1979, Mumbai): SHG-Bank Linkage 1992, E-Shakti 2015, no direct public lending.' },
+      { label: '07. Apex Financial Institutions', detail: 'NHB (1988, New Delhi), SIDBI (2 Apr 1990, Lucknow), SEBI (1988/Act 1992, Mumbai, Tuhin Kanta Pandey), IRDAI (2000, Hyderabad), NAFED (1958, New Delhi), IDBI (1964, Mumbai, LIC 51%).' },
+      { label: '08. MFI, MUDRA, PSL & UCBs', detail: 'MFI (income ≤₹3L/yr; Muhammad Yunus 2006 Nobel; SEWA Bank 1974). SHG (10–20 BPL), JLG (4–10). PMMY MUDRA (8 Apr 2015, 100% SIDBI): Shishu ≤₹50k, Kishor ₹50k–5L, Tarun ₹5L–10L, Tarun Plus ₹10L–20L. PSL: Comm. 40%, SFB 60%, RRB 75% (Agri 18%, Weaker 12%; shortfall → RIDF/NABARD). UCBs: RBI + RCS.' }
+    ],
+    summaryNote: 'SSC Traps: RBI HQ Mumbai (1937), Nationalised 1 Jan 1949. ₹1 note & coins = Min. of Finance. Star mark = Hyderabad mint. 17 languages on notes. 1st RRB = Pratham Grameen Bank (2 Oct 1975). PSL shortfall → RIDF (NABARD).'
+  },
+  {
+    id: 'ga-economics-banking-system-part-2',
+    subject: 'Economics',
+    title: 'Banking System Part-2 (Liquidity, Money Supply M0–M4, NPAs, Bad Banks & IBC)',
+    badge: 'Chapter 09 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/banking_system_part_2.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Liquidity, Banks & Spread', detail: 'Liquidity order: Cash > Gold > Cheque > Bond; Demand Deposit > Term Deposit. Deposit = Bank Liability (Saving 3–4%, FD 6–7%); Loan = Bank Asset. Spread = Lending Rate − Deposit Rate (9% − 4% = 5%).' },
+      { label: '02. Preference Theory & 3 Motives', detail: 'Keynes Liquidity Preference Theory; Cambridge Cash Balance (Marshall, Pigou, Keynes). 3 motives: Transaction, Precautionary, Speculative (Keynes). Speculative Demand ∝ 1 / Interest Rate.' },
+      { label: '03. Liquidity Trap & Thrift', detail: 'Very low r → horizontal curve, infinitely/perfectly elastic, Monetary Policy ineffective (people hoard cash). Paradox of Thrift (Keynes): more saving in downturn → lower AD & less total savings.' },
+      { label: '04. Recession & Money Types', detail: 'Technical recession = negative GDP growth for 2 consecutive quarters (6 months). Currency in circulation, Bank Deposits, RBI Deposits (CRR on NDTL), Postal Deposits (POSB). CDR = Currency / Deposits.' },
+      { label: '05. Money Aggregates (M0–M4)', detail: 'M0 = High-Powered/Base/Reserve Money (printed by RBI). M1 = Narrow Money (C + OD + DD). M2 = M1 + PO saving. M3 = Broad Money / Aggregate Monetary Resource (M1 + net time deposits). M4 = M3 + total PO deposits.' },
+      { label: '06. Bank Assets & NPAs', detail: 'Regular (on time), Stressed (<90 days overdue), NPA (>90 days overdue): Substandard (>90d to <12m), Doubtful (>12m), Loss Assets (uncollectible).' },
+      { label: '07. Bad Banks & Haircut', detail: 'Budget 2021 announced NARCL & IDRCL. Haircut = accepted loss on defaulted loan (₹100 cr settled for ₹40 cr ⇒ 60% haircut).' },
+      { label: '08. SARFAESI 2002 & IBC 2016', detail: 'SARFAESI 2002: seize secured properties without court permission. IBC 2016: resolves Twin Balance Sheet Problem via CIRP; 180-day moratorium (ext. 270/330d); NCLT (initial) & NCLAT (appeals).' }
+    ],
+    summaryNote: 'SSC Traps: Deposit = Bank Liability; Loan = Bank Asset. Liquidity Trap = horizontal & perfectly elastic (monetary policy fails). M0 = Base Money; M1 = Narrow; M3 = Broad. NPA > 90 days. SARFAESI = no court needed. IBC moratorium = 180 days.'
+  },
+  {
+    id: 'ga-economics-monetary-policy',
+    subject: 'Economics',
+    title: 'Monetary Policy (CRR, SLR, MPC, Repo, OMO, MSF, Money Multiplier & Fiscal Policy)',
+    badge: 'Chapter 10 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/monetary_policy.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Balance Sheet, NDTL & Reserves', detail: 'Deposits = Liabilities (Demand: Saving/Current; Time: FD/RD); Loans = Assets. NDTL = deposits excl. interbank holdings. CRR = cash ONLY with RBI (₹0 int.). SLR = cash/gold/G-Secs with bank itself.' },
+      { label: '02. ₹100 Split & MPC (2016)', detail: 'At 3% CRR & 18% SLR: ₹3 CRR (RBI), ₹18 SLR (bank), ₹79 Loans. MPC: Urjit Patel Comm (2014, 5 proposed); RBI Act 1934 Sec 45ZB (2016, 6 members: 3 RBI + 3 External for 4 yrs, no re-appointment).' },
+      { label: '03. Bank Rate, OMO & 4 G-Secs', detail: 'BR = long-term, no collateral. OMO = buy/sell G-secs; Sterilization neutralizes forex flows. T-Bills (91/182/364d), CMBs (<91d), Dated G-Secs (1–40y), SDLs (States). LAF = Repo + SDF (no collateral).' },
+      { label: '04. MSF, Call Money & LAF Corridor', detail: 'MSF: emergency overnight, uses SLR quota, only SCBs, limit 2% NDTL. Penal int: +3% (1st day), +5% (subsequent) over BR. Call (1d), Notice (2–14d), Term (>14d). Corridor: MSF (ceiling) — Repo (target) — SDF (floor, since 2022).' },
+      { label: '05. Hawkish vs Dovish & MCLR', detail: 'Inflation → ↑rates → Contractionary/Tight/Dear/Hawkish. Deflation → ↓rates → Expansionary/Easy/Dovish. MCLR introduced April 2016.' },
+      { label: '06. Money Multiplier & NBFCs', detail: 'MM = 1 / CRR (↑CRR ⇒ ↓MM). NBFC & NBFC-MFI: NO CRR/SLR, NO demand deposits, NO self-drawn cheques.' },
+      { label: '07. 4 Qualitative Tools', detail: 'Changing Margin Requirements, Consumer Credit Regulation, Moral Suasion (persuasion/implicit threats), Credit Rationing.' },
+      { label: '08. Fiscal Policy & Inflation', detail: 'Monetary = RBI; Fiscal = Govt. Anti-inflation: ↑Taxes, ↓Subsidies, Restrained MSP (lowers benchmark/procurement cost, not supply).' }
+    ],
+    summaryNote: 'SSC Traps: CRR = cash only with RBI. MPC = Sec 45ZB (6 members, external 4 yrs no re-appt). CMBs < 91 days. SDF floor replaced Reverse Repo (2022). MSF limit = 2% NDTL. MM = 1/CRR. NBFCs cannot accept demand deposits.'
+  },
+  {
+    id: 'ga-economics-balance-of-payments',
+    subject: 'Economics',
+    title: 'Balance of Payments (BoP, FDI/FPI, Forex, IMF, Exchange Rate & FATF)',
+    badge: 'Chapter 11 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/balance_of_payments.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. BoP Tree & Current Account', detail: 'Visible (Goods) + Invisible (Services) + Unilateral Transfers (Remittances/Aid). India #1 remittances (#2 Mexico). Top 5: USA 27.7%, UAE 19.2%, UK 10.8%, Saudi 6.7%, Singapore 6.6%.' },
+      { label: '02. Capital Account: FDI vs FPI', detail: 'FDI (long-term, ≥10% equity; Walmart-Flipkart; Tata-JLR OFDI). FPI/FII (short-term, <10%, Hot Money). Defence 74% auto, Insurance 100% auto. Prohibited: Lottery, gambling, chit funds, Nidhi, TDR.' },
+      { label: '03. Deficits & 1991 BoP Crisis', detail: 'BoT = Exports − Imports. Twin Deficit = CAD + Fiscal Deficit. 1991: 2 weeks forex left; PM Rao & FM Manmohan Singh → LPG reforms.' },
+      { label: '04. Forex Reserves & SDR', detail: 'FCA + Gold + SDR (Paper Gold) + RTP in IMF. 5-currency SDR basket: USD, Euro, Yen, Yuan, Pound.' },
+      { label: '05. IMF, World Bank & Nostro', detail: 'Bretton Woods (1944; 44 nations, 730 delegates; HQ Washington D.C.; collapsed 1971). India voting rank #8. Washington Consensus (1989, John Williamson). Nostro = our account in your bank.' },
+      { label: '06. Exchange Rates & FEMA', detail: 'Fixed (Reval/Deval) vs Floating (Apprec/Deprec — helps exporters). Full CA Conv. 1994 (IMF Art VIII). Tarapore (1997/2006). FERA 1973 (criminal) → FEMA 1999 (civil). LERMS 1992 → Floating 1993.' },
+      { label: '07. NEER, REER & 6 Currencies', detail: 'NEER (no inflation adj.) vs REER (inflation adj.). Hard, Soft, Hot, Heated, Cheap, Dear.' },
+      { label: '08. BEPS, FATF & Laundering', detail: 'Base Erosion & Profit Shifting, Round Tripping, Shell Co. FATF (Paris, July 1989): Blacklist = North Korea, Iran, Myanmar. Laundering: Placement → Layering → Integration.' }
+    ],
+    summaryNote: 'SSC Traps: FDI ≥10%, FPI <10% (Hot Money). India #1 remittances (USA 27.7%). SDR = Paper Gold (5 currencies). IMF voting #8. Full CA Conv = 1994. FEMA 1999 = civil offence. FATF Blacklist = N. Korea, Iran, Myanmar.'
+  },
+  {
+    id: 'ga-economics-poverty',
+    subject: 'Economics',
+    title: 'Poverty & Development Indices (Committees, MPI, EPI, MVI, HDI, SDGs, SEZ & Gini)',
+    badge: 'Chapter 12 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/poverty.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Types & Agency', detail: 'Absolute, Relative & Subjective poverty. Estimated by NITI Aayog task force using NSSO (MoSPI) data.' },
+      { label: '02. Poverty Committees', detail: 'Naoroji (Prisoner Menu, ₹16–35/yr), NPC 1938 (₹15–20/m), Bombay 1944 (₹75/yr), Dandekar-Rath 1971 (2250 cal), Alagh 1979 (2400/2100), Lakdawala 1993 (CPI-IW/AL), Tendulkar 2005 (URP→MRP, ₹816/₹1000, 21.9%), Rangarajan 2012 (MMRP, ₹972/₹1407).' },
+      { label: '03. Trends & Churning Wave', detail: '2004–05: 407M (37.2%) → 2011–12: 270M. Highest: Chhattisgarh 39.9%; Lowest: Goa 5.09%. Usually/Churning/Occasionally Poor.' },
+      { label: '04. MPI, EPI & MVI', detail: 'Global MPI (2010, UNDP/OPHI, 10 ind.). National MPI (NITI, Nov 2021, 12 ind.; 24.82 cr escaped; Bihar highest, Kerala lowest). EPI (4 pillars, Business Eco 40%). MVI (UNGA).' },
+      { label: '05. HDI, HCR & 17 SDGs', detail: 'HDI 1990 (Mahbub ul Haq & Amartya Sen, 1998 Nobel). UN SDGs (2016–2030): 17 Goals & 169 Targets.' },
+      { label: '06. MPC & Multiplier', detail: 'MPC = ΔC/ΔY (0–1). C = A + cY; Savings = 1 − c; Multiplier = 1/(1 − c).' },
+      { label: '07. SEZ & NIP', detail: 'SEZ Policy 2000, Act 2005, Asia 1st EPZ Kandla 1965. MAT & Sec 10AA Sunset (1 Apr 2020). NIP 2020–25: ₹111 Lakh Cr.' },
+      { label: '08. Lorenz Curve & Gini', detail: '45° Line of Equality; Gini = A/(A+B), range 0 (perfect equality) to 1 (perfect inequality).' }
+    ],
+    summaryNote: 'SSC Traps: Tendulkar = URP→MRP, ₹816/₹1000 (21.9%). Rangarajan = ₹972/₹1407. Highest 2011–12 poverty = Chhattisgarh; Lowest = Goa. Global MPI = 10 ind., National MPI = 12 ind. SDGs = 17 Goals, 169 Targets. Gini 0 = equal.'
+  },
+  {
+    id: 'ga-economics-policies-1991-reforms',
+    subject: 'Economics',
+    title: 'Economic Policies & 1991 Reforms (Basel Norms, IPRs, CPSEs, LPG & LERMS)',
+    badge: 'Chapter 13 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/economic_policies_1991_reforms.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Basel I, II & III', detail: 'BCBS/BIS (Basel, Switzerland). CRAR = (Tier 1+2)/RWA × 100. Basel I (1988), II (2004, 3 pillars), III (2010).' },
+      { label: '02. RBI Basel III Norms', detail: 'CET1 5.5% (BCBS 4.5%), Tier 1 7% (6%), CRAR 9% (8%), +CCB 2.5% = 11.5% (10.5%). Leverage: 4% D-SIBs, 3.5% others. LCR 30d, NSFR 1yr.' },
+      { label: '03. IPR 1948, Karve & 1956', detail: '1948 (Shyama Prasad Mukherjee, Mixed Eco, License Raj). Karve 1955 (SSI). 1956 ("Economic Constitution", Lenin Commanding Heights, Sch A 17 / B 12 / C rest).' },
+      { label: '04. CPSE Tiers', detail: 'Maharatna (14; ₹5,000 cr), Navratna (26; ₹1,000 cr), Miniratna (~58; Cat I & II).' },
+      { label: '05. IPR 1977 & 1980', detail: '1977 (Morarji; Tiny Unit ₹1L). 1980 (Indira; Tiny ₹2L; MRTP 1969 → Competition Act 2002).' },
+      { label: '06. 1991 Crisis & Rescue', detail: '4 causes (Twin Deficit, Gulf War, USSR collapse, Instability). Forex ~$1.1 Bn. Gold pledge ~67t (~$605M). 2-phase deval ~18–19% (₹21→₹26). NIP: 24 Jul 1991.' },
+      { label: '07. LPG, DIPAM & 1966 Deval.', detail: 'Minority (>51%), Majority (<51%), Strategic (50%+ mgmt), Complete (100%). 6 Jun 1966 devaluation: 36.5% (₹4.76→₹7.50).' },
+      { label: '08. LERMS & Joint Sector', detail: 'LERMS Mar 1992 → unified Mar 1993. 1st pvt bank post-91: HDFC Bank. Services 39%→55–60%; Agri 30%→15–18%. Dutta Comm. (1973).' }
+    ],
+    summaryNote: 'SSC Traps: RBI Basel III effective CRAR = 11.5% (BCBS 10.5%). IPR 1956 = Economic Constitution. 1991 gold pledge ~67t; 2-phase deval ~18–19%. 1966 deval = 36.5%. MRTP → Competition Act 2002. 1st post-91 pvt bank = HDFC.'
+  },
+  {
+    id: 'ga-economics-five-year-plans',
+    subject: 'Economics',
+    title: 'Five-Year Plans, National MPI, HDR 2025, FI Index & Gini',
+    badge: 'Chapter 14 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/five_year_plans.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Pre-1950 Plans & PC/NDC', detail: 'Visvesvaraya (1934), NPC (1938), Bombay (1944), Gandhian (1944), People Plan (1945, M.N. Roy), Sarvodaya (1950, JP). PC (Mar 1950), NDC (6 Aug 1952).' },
+      { label: '02. 12 FYP Targets vs Actual', detail: '1st (2.1/3.6), 2nd (4.5/4.3), 3rd (5.6/2.8), 4th (5.6/3.3), 5th (4.4/4.8), 6th (5.2/5.7), 7th (5/6), 8th (5.6/6.8), 9th (6.5/5.4), 10th (8/7.6), 11th (9/8), 12th (8/—).' },
+      { label: '03. 1st–3rd FYPs', detail: '1st Harrod-Domar (Dams, IIT KGP 1951); 2nd Mahalanobis (Rourkela/GER, Durgapur/UK, Bhilai/USSR; 29 June Stats Day); 3rd Gadgil (1962/65 wars, PL-480). UTI/IDBI/CACP/FCI.' },
+      { label: '04. Holiday, 4th, 5th & Rolling', detail: 'Plan Holiday 1966–69 (Green Rev). 4th (14 banks, Smiling Buddha 1974). 5th D.P. Dhar (Garibi Hatao, Prathama Bank 2 Oct 1975). Rolling 1978–80.' },
+      { label: '05. 6th–7th & RLEGP/MGNREGA', detail: 'Hindu Rate of Growth (Prof. Raj Krishna). NABARD 1982. RLEGP (15 Aug 1983) vs MGNREGA (2 Feb 2006; 100d right, 75:25 material). JRY 1989.' },
+      { label: '06. 8th–12th & Pokhran-II', detail: 'Annual Plans 1990–92. 8th Indicative Policy (6.8%). 9th Pokhran-II (May 1998, NPT/CTBT). 11th inclusive, 12th sustainable.' },
+      { label: '07. National MPI (12 Ind.)', detail: 'India MPI 0.069. Health 1/3 (Nutr 1/6, Child 1/12, Maternal 1/12), Edu 1/3 (2×1/6), Living 1/3 (7×1/21 incl. Bank Account).' },
+      { label: '08. HDR 2025 & FI Index', detail: 'HDR 2025 (2023 data): India #130/193, HDI 0.685 (Iceland 0.972, S. Sudan 0.388). RBI FI-Index (July, no base yr): Access 35%, Usage 45%, Quality 20%.' }
+    ],
+    summaryNote: 'SSC Traps: 1st FYP = Harrod-Domar; 2nd = Mahalanobis (Rourkela=GER); 5th = D.P. Dhar (Garibi Hatao). Plan Holiday 1966–69; Rolling 1978–80. HDR 2025 India = #130 (0.685). FI-Index Usage = 45%.'
   },
   {
     id: 'ga3',
