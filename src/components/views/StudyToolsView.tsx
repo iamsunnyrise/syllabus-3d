@@ -684,6 +684,25 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-history-tripartite-and-cholas') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="tc-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#141824" />
+            <stop offset="48%" stopColor="#5E2914" />
+            <stop offset="100%" stopColor="#D99426" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#tc-bg)" />
+        <circle cx="320" cy="178" r="98" fill="none" stroke="#FDE68A" strokeWidth="3.5" strokeDasharray="10 6" strokeOpacity="0.72" />
+        <circle cx="320" cy="178" r="68" fill="#B45309" fillOpacity="0.24" stroke="#FEF3C7" strokeWidth="1.6" strokeOpacity="0.58" />
+        <polygon points="320,86 402,226 238,226" fill="none" stroke="#FEF3C7" strokeWidth="2.2" strokeOpacity="0.62" />
+        <path d="M90 278 Q205 246 320 278 T550 278" fill="none" stroke="#FDE68A" strokeWidth="1.8" strokeOpacity="0.4" />
+        <rect x="0" y="318" width="640" height="82" fill="#0F0E12" fillOpacity="0.88" />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -1195,6 +1214,24 @@ const GA_TOPICS: GaTopic[] = [
       { label: '09–11. Ellora, Elephanta & UNESCO', detail: 'Ellora (34 caves, 1983, ₹20, Cave 10 Chaitya, Cave 16 Kailasa/Krishna I). Elephanta (7 caves, 1987, 20-ft Trimurti).' }
     ],
     summaryNote: 'UNESCO: Ellora 1983 (₹20) | Mahabalipuram 1984 | Khajuraho & Hampi 1986 | Brihadisvara, Pattadakal & Elephanta 1987 | Rani ki Vav 2014 (₹100).'
+  },
+  {
+    id: 'ga-history-tripartite-and-cholas',
+    subject: 'History',
+    title: 'Tripartite Struggle & Cholas',
+    badge: 'Chapter 12 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/tripartite_and_cholas.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01–02. Tripartite, Palas & Senas', detail: '8th–10th c. CE for Kannauj (Palas, Pratiharas, Rashtrakutas). Gopala (Odantapuri), Dharmapala (Vikramshila, Somapura, Uttarapath Swami), Devapala (5 villages/Balaputradeva). Senas: Vijayasena, Ballala Sena (Kulinism), Jayadeva (Gita Govinda), Bakhtiyar Khilji (1204).' },
+      { label: '03–04. Gurjara-Pratiharas & Rajashekhara', detail: 'Nagabhatta I (Bhinmal/Kannauj, Agnikul), Mihira Bhoja (Adivaraha, Suleiman), Mahendrapala → Rajashekhara ("Kalidasa of Pratiharas": Karpuramanjari, Kavyamimamsa, Bhuvanakosha & 4 more). Rajyapala (Ghazni 1018).' },
+      { label: '05–07. Imperial Cholas & Successors', detail: 'Vijayalaya (Thanjavur, Narkesari), Aditya I (Maduraikonda), Parantaka I (Takkolam, Uttiramerur), Rajaraja I (Maldives, Chudamani Vihara, PWD), Rajendra I ("Napoleon of South India", Gangaikondachola, Srivijaya). Later: Yadavas, Hoysalas, Kakatiyas.' },
+      { label: '08–09. Local Self-Govt, Taxes & Land Grants', detail: 'Mandalam→Valandu→Nadu→Kurram→Ur. 30 wards (Kudumbus), Variyam, Kudavolai lottery (3-yr tenure). 4 committees (Eri, Totta, Pon, Nyaya). Taxes: Vetti, Kadamai. 5 grants: Brahmadeya, Vellanvagi, Devadana, Pallichchhadam, Shalabhoga.' },
+      { label: '10. Chola Bronze Nataraja', detail: 'Ananda Tandava in Prabhamandala. Damaru (creation), Agni (destruction), Abhaya (preservation), Gajahasta (grace), Apasmara (ego), Kunchita Pada (moksha).' }
+    ],
+    summaryNote: 'Universities: Gopala=Odantapuri, Dharmapala=Vikramshila & Somapura. Chola Taxes: Vetti (forced labour), Kadamai (land revenue). Kudavolai = lottery election.'
   },
   {
     id: 'ga2',

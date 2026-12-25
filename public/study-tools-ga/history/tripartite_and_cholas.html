@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripartite Struggle &amp; Cholas (Ancient History) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-anchor"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Ancient History • Complete Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Tripartite Struggle &amp; Cholas</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search Pala, Chola, Variyam..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya table row par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% Complete 10-Page PDF Coverage • Hinglish Notes
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Ancient History: <span class="text-gold underline decoration-olive">Tripartite Struggle &amp; Cholas</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        Kannauj ke liye <strong class="text-gold">Palas, Gurjara-Pratiharas &amp; Rashtrakutas</strong> ka sangharsh, <strong class="text-gold">Senas</strong>, <strong class="text-gold">Rajashekhara ke 7 works</strong>, aur <strong class="text-gold">Imperial Cholas</strong> — Rajaraja I, Rajendra I, <strong class="text-gold">Uttiramerur / Kudavolai</strong> local self-government, taxes, land grants aur <strong class="text-gold">Bronze Nataraja</strong> iconography!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Kannauj: <strong>8th–10th c. CE</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Pala Founder: <strong>Gopala (750)</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Chola Wards: <strong>30 Kudumbus</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> Land Grants</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-crown"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 12 • TRIPARTITE</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Kannauj • Naval Chola Empire</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Vikramshila</span><span class="text-sm font-extrabold">Dharmapala</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Adivaraha</span><span class="text-sm font-extrabold">Mihira Bhoja</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Chola Founder</span><span class="text-sm font-extrabold">Vijayalaya</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Lottery Vote</span><span class="text-sm font-extrabold">Kudavolai</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2></div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">11 Modules + 25 SSC PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">01</span><h3 class="font-bold text-xs sm:text-sm">Tripartite &amp; Palas</h3><p class="text-[11px] text-olive mt-0.5">Kannauj, Gopala, Dharmapala, Devapala</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">02</span><h3 class="font-bold text-xs sm:text-sm">Sena Dynasty (Bengal)</h3><p class="text-[11px] text-olive mt-0.5">Vijayasena, Kulinism, Gita Govinda</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">03</span><h3 class="font-bold text-xs sm:text-sm">Gurjara-Pratiharas</h3><p class="text-[11px] text-olive mt-0.5">Nagabhatta I, Mihira Bhoja, Ghazni</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">04</span><h3 class="font-bold text-xs sm:text-sm">Rajashekhara's 7 Works</h3><p class="text-[11px] text-olive mt-0.5">Karpuramanjari, Kavyamimamsa</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">05</span><h3 class="font-bold text-xs sm:text-sm">Early Cholas</h3><p class="text-[11px] text-olive mt-0.5">Vijayalaya, Aditya I, Parantaka I</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">06</span><h3 class="font-bold text-xs sm:text-sm">Rajaraja I &amp; Rajendra I</h3><p class="text-[11px] text-olive mt-0.5">Maldives, Gangaikondachola, Srivijaya</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">07</span><h3 class="font-bold text-xs sm:text-sm">Later Cholas &amp; Aftermath</h3><p class="text-[11px] text-olive mt-0.5">Kulottunga I, Yadavas, Hoysalas, Kakatiyas</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">08</span><h3 class="font-bold text-xs sm:text-sm">Chola Admin &amp; Kudavolai</h3><p class="text-[11px] text-olive mt-0.5">5 tiers, Uttiramerur, 30 wards</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">09</span><h3 class="font-bold text-xs sm:text-sm">Variyams, Taxes &amp; Grants</h3><p class="text-[11px] text-olive mt-0.5">4 committees, Vetti, 5 land terms</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">10</span><h3 class="font-bold text-xs sm:text-sm">Bronze Nataraja Symbolism</h3><p class="text-[11px] text-olive mt-0.5">Photo + 8-point posture meanings</p></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">11</span><h3 class="font-bold text-xs sm:text-sm">Rapid Cheat-Sheet</h3><p class="text-[11px] text-olive mt-0.5">Universities, titles, SSC traps</p></button>
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">★</span><h3 class="font-bold text-xs sm:text-sm">25 SSC PYQ Quiz</h3><p class="text-[11px] text-cream/80 mt-0.5">Score &amp; Hinglish explanations</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: TRIPARTITE & PALAS -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">8th–10th c. CE • Battle for Kannauj</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Tripartite Struggle &amp; Pala Dynasty (Bengal)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="trick-box mb-4 p-4 rounded-xl bg-gold/25 border-2 border-dark text-xs sm:text-sm">
+                <strong>Tripartite Struggle (Kannauj = symbol of imperial legitimacy):</strong> (1) <strong>Palas</strong> — East India (Bengal) &nbsp;|&nbsp; (2) <strong>Gurjara-Pratiharas</strong> — West &amp; Central India (RJ, MP, GJ) &nbsp;|&nbsp; (3) <strong>Rashtrakutas</strong> — Deccan (MH, KA).
+            </div>
+            <p class="text-xs sm:text-sm mb-3 font-medium"><strong>Palas (Mahayana Buddhists):</strong> Sequence: <em>Gopala → Dharmapala → Devapala → Mahipala I → Ramapala</em>.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-base">Gopala (750–770 AD)</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Founder; <strong>elected by local leaders</strong> to end anarchy in Bengal.</li>
+                        <li>Mahayana Buddhist; founded <span class="quiz-item font-extrabold">Odantapuri University</span>.</li>
+                    </ul>
+                    <h3 class="font-extrabold text-base pt-2">Dharmapala (770–810 AD)</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Son of Gopala; most expansionist Pala ruler. Titles: <span class="quiz-item font-bold">Paramsaugat</span> &amp; <span class="quiz-item font-bold">Uttarapath Swami</span> (Lord of the North).</li>
+                        <li>Founded <span class="quiz-item font-extrabold">Vikramshila University</span> (<em>Vajrayana / Tantric Buddhism</em>, Bhagalpur, Bihar) &amp; <strong>Somapura University</strong>.</li>
+                        <li>Defeated <strong>Indrayudh</strong> → placed <strong>Chakrayudh</strong> as puppet at Kannauj. Defeated by <strong>Dhruva</strong> (Rashtrakuta) near <strong>Munger (Bihar)</strong>; fought <strong>Vatsaraja</strong> &amp; <strong>Govinda III</strong>.</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1.5">
+                    <h3 class="font-extrabold text-base">Devapala (810–850 AD)</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Greatest Pala extent: Assam, Odisha, parts of Deccan; Buddhist missions to <strong>Sri Lanka, Burma, Java</strong>; strengthened <strong>Pala navy</strong>.</li>
+                        <li>Granted revenue of <span class="quiz-item font-bold">5 villages</span> to Shailendra king <strong>Balaputradeva</strong> (<em>Srivijaya</em>) for a monastery at <strong>Nalanda</strong>.</li>
+                        <li>Monks: <strong>Dipankar Atisha</strong> (from Tibet; Vikramshila &amp; Nalanda) &amp; <strong>Dharmasvami</strong>.</li>
+                    </ul>
+                    <h3 class="font-extrabold text-base pt-2">Mahipala I, Successors &amp; End</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Mahipala I (988–1038 AD):</strong> Revived Pala power; mentioned in <strong>Kalhana's <em>Rajatarangini</em></strong> (12th c. Sanskrit).</li>
+                        <li>Successors: <em>Nayapala → Vigrahapala III → Mahipala II → Ramapala</em> (last notable reviver).</li>
+                        <li><strong>Madana Pala:</strong> Defeated by <strong>Vijayasena</strong> (Sena) → ended Pala rule.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: SENA DYNASTY -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">11th–12th c. AD • Bengal</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Sena Dynasty (Post-Pala Bengal)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <p><strong>• Founder:</strong> <span class="quiz-item font-bold">Hemanta Sena</span> (c. 1095 AD) | <strong>Real Founder:</strong> <strong>Vijayasena</strong> (60+ yr reign) | <strong>Capital:</strong> <strong>Vijayapura</strong>.</p>
+                    <p><strong>• Polity &amp; Faith:</strong> Highly centralised monarchy; revived <strong>Brahmanism</strong> (orthodox Hinduism) in Bengal.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1">
+                    <p><strong>• Literature:</strong> <strong>Jayadeva</strong> wrote <span class="quiz-item font-extrabold">Gita Govinda</span> during Sena rule.</p>
+                    <p><strong>• Ballala Sena:</strong> Introduced <span class="quiz-item font-bold">'Kulinism'</span>; built <strong>Dhakeshwari Temple</strong> (Dhaka, 12th c. CE).</p>
+                    <p><strong>• Lakshman Sena:</strong> In <span class="quiz-item font-bold">1204</span>, <strong>Bakhtiyar Khilji</strong> attacked &amp; ended the Sena dynasty.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: GURJARA-PRATIHARAS -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">West &amp; Central India</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Gurjara-Pratihara Dynasty</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Nagabhatta I (730–760 AD):</strong> Founder; capital <strong>Kannauj / Bhinmal</strong>; defeated Arab forces (<em>Battle near Broach</em>, 8th c.). <strong>Agnikul Theory</strong> in <em>Prithviraj Raso</em>.</li>
+                        <li><strong>Vatsaraja:</strong> 1st Pratihara king in Tripartite Struggle; defeated by <strong>Dharmapala</strong>.</li>
+                        <li><strong>Nagabhatta II:</strong> Recaptured Kannauj; defeated Dharmapala, lost to <strong>Govinda III</strong>.</li>
+                        <li><strong>Rama Bhadra:</strong> Weak son of Nagabhatta II, short reign.</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1.5">
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Mihira Bhoja / Bhoja I (836–885 AD):</strong> Most powerful (Gujarat to Bengal). Title: <span class="quiz-item font-extrabold">Adivaraha</span> (boar coins). Arab traveler <strong>Suleiman</strong> called him <em>"Enemy of Islam"</em> &amp; among 4 greatest kings.</li>
+                        <li><strong>Gwalior Note:</strong> PDF pairs Sagar Tal / Bhoja's victory over Devapala (<strong>9th c. Gwalior Prashasti</strong>) under a <em>6th c. Mihirkula (Hunas)</em> header — keep both distinct for exams!</li>
+                        <li><strong>Mahendrapala (885–910 AD):</strong> Punjab to Bengal; lost Kashmir campaign to <strong>Sankaravarman</strong> (Karkota). Patronized <strong>Rajashekhara</strong>.</li>
+                        <li><strong>Decline:</strong> <strong>Mahipala I</strong> (lost Kannauj to <strong>Indra III</strong> ~915 CE) → Bhoja II → Vijayapala → <strong>Rajyapala</strong> (<strong>Mahmud of Ghazni, 1018 CE</strong>; killed by Chandela <strong>Vidyadhara</strong>) → <strong>Trilochanapala</strong>.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: RAJASHEKHARA'S 7 WORKS -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">"Kalidasa of the Pratiharas"</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Rajashekhara's 7 Literary Works (Mahendrapala's Court)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-dark"><strong>1. Karpuramanjari</strong><br><span class="quiz-item font-semibold">Only known pure Prakrit drama of that era</span></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-olive bg-gold/15"><strong>2. Viddhashalabhanjika</strong><br>Sanskrit drama</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-gold"><strong>3. Bala Ramayana</strong><br>Condensed Ramayana</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-dark bg-gold/15"><strong>4. Bala Mahabharata</strong><br>Condensed Mahabharata</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-olive"><strong>5. Harivilasa</strong><br>Epic based on Lord Krishna</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-gold bg-gold/15"><strong>6. Bhuvanakosha</strong><br><span class="quiz-item font-semibold">Descriptive geography of known world</span></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-dark sm:col-span-2"><strong>7. Kavyamimamsa</strong><br><span class="quiz-item font-semibold">Comprehensive treatise on literary criticism &amp; poetics</span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: EARLY CHOLAS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pallava Vassals → South Power</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Chola Overview &amp; Early Imperial Rulers</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-3 font-medium"><strong>Founder:</strong> Vijayalaya Chola • <strong>Early Capital:</strong> Uraiyur • <strong>Religion:</strong> Predominantly <strong>Shaivism</strong> (tolerant) • <strong>Fame:</strong> Formidable navy, Dravidian temples, village self-govt • <strong>Most Powerful:</strong> Rajendra Chola I.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <h3 class="font-extrabold text-base">Vijayalaya (850–871 AD)</h3>
+                    <p>Seized <strong>Thanjavur</strong> from <strong>Muttaraiyars</strong>. Built <strong>Nishumbhasudini</strong> (Durga) temple. Title: <span class="quiz-item font-bold">Narkesari</span> (Lion among men).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1">
+                    <h3 class="font-extrabold text-base">Aditya I (871–907 AD)</h3>
+                    <p>Defeated Pallava king <strong>Aparajita</strong>. Conquered Madurai &amp; Tirunelveli → title <span class="quiz-item font-bold">"Maduraikonda"</span>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <h3 class="font-extrabold text-base">Parantaka I (907–955 AD)</h3>
+                    <p>Lost <strong>Battle of Takkolam</strong> to Rashtrakuta <strong>Krishna III</strong> (Rameswaram Krishneshwara temple). Mentioned in <strong>Uttiramerur Inscription</strong>. Title: <span class="quiz-item font-bold">"Maduraiyum Elamum Konda"</span>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: RAJARAJA I & RAJENDRA I -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Golden Imperial Peak</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Rajaraja I &amp; Rajendra Chola I</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-base">Rajaraja I (985–1014 AD)</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Real founder of Chola imperialism</strong> (contemporary of <strong>Mahmud of Ghazni</strong>).</li>
+                        <li>Defeated Cheras at <strong>Trivandrum</strong>; captured <strong>Madurai</strong>; conquered <strong>Maldives</strong> &amp; invaded Sri Lanka.</li>
+                        <li>Allowed Shailendra ruler (Srivijaya) to build <span class="quiz-item font-bold">Chudamani Vihara</span> at <strong>Nagapattinam</strong>.</li>
+                        <li>Introduced systematic <strong>land revenue survey</strong> &amp; civil departments like <strong>PWD</strong>.</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold space-y-1.5">
+                    <h3 class="font-extrabold text-base text-gold">Rajendra Chola I (Son of Rajaraja I)</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Hailed as <span class="quiz-item font-extrabold text-gold">"Napoleon of South India"</span> (contemporary of <strong>Mahmud of Ghazni</strong>).</li>
+                        <li>Naval expeditions to <strong>Sri Lanka, Burma, Andaman Islands &amp; Srivijaya (SE Asia)</strong>; controlled <strong>Anuradhapura</strong> (Ceylon).</li>
+                        <li>Crossed Ganges, routed 2 Bengal kings → title <span class="quiz-item font-bold text-gold">'Gangaikondachola'</span> &amp; new capital <strong>Gangaikondacholapuram</strong>.</li>
+                        <li>Built <strong>Chola Gangam Lake (Ponneri Lake)</strong>; brought Ganges water in golden vessels.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: LATER CHOLAS & AFTERMATH -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Consolidation &amp; Successors</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Kulottunga I, Later Cholas &amp; Post-Chola Kingdoms</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-3 font-medium"><strong>Successors:</strong> <em>Rajadhiraja I → Rajendra II → Virarajendra</em>. <strong>Kulottunga I</strong> united <strong>Chola &amp; Eastern Chalukya</strong> lineages &amp; boosted trade with <strong>SE Asia &amp; China</strong>. <strong>Later Cholas (Kulottunga II – Rajendra III)</strong> fell to rising <strong>Pandyas (13th c.)</strong>.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm font-bold text-center">
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dark">Yadava Dynasty<br><span class="text-olive font-medium">Capital: Devagiri (Deccan)</span></div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15 border-2 border-olive">Hoysala Dynasty<br><span class="text-olive font-medium">Capital: Halebidu (Star-shaped temples)</span></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dark">Kakatiyas<br><span class="text-olive font-medium">Capital: Warangal (Deccan)</span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: CHOLA ADMIN & KUDAVOLAI -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Local Self-Government</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Chola Hierarchy, Uttiramerur &amp; Kudavolai System</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-2 text-xs sm:text-sm font-extrabold mb-4">
+                <span class="px-3 py-2 rounded-lg bg-dark text-gold">Mandalams (Province)</span><span>→</span>
+                <span class="px-3 py-2 rounded-lg bg-gold text-dark border border-dark">Valandu (Districts)</span><span>→</span>
+                <span class="px-3 py-2 rounded-lg bg-cream text-dark border-2 border-olive">Nadus (Sub-districts)</span><span>→</span>
+                <span class="px-3 py-2 rounded-lg bg-gold/40 text-dark border border-dark">Kurram (Group of villages)</span><span>→</span>
+                <span class="px-3 py-2 rounded-lg bg-olive text-cream">Ur (Village)</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <p><strong>• Uttiramerur Inscriptions (Chingleput, TN):</strong> Autonomous rural administration.</p>
+                    <p><strong>• Wards:</strong> Each village split into <span class="quiz-item font-bold">30 wards (Kudumbus)</span>; executive committee = <span class="quiz-item font-bold">"Variyam"</span>.</p>
+                    <p><strong>• Election:</strong> <span class="quiz-item font-extrabold">Kudavolai system</span> (lottery method) • Mandatory <strong>property/land ownership</strong> • Tenure: <span class="quiz-item font-bold">3 years</span>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1">
+                    <p><strong>• Ur:</strong> General village assembly.</p>
+                    <p><strong>• Sabha:</strong> Assembly of scholarly Brahmins (<span class="quiz-item font-bold">Agrahara</span> = Brahmin tax-free lands).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: VARIYAMS, TAXES & LAND GRANTS -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Revenue &amp; Committees</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">4 Variyam Committees, 2 Taxes &amp; 5 Land Grants</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3 rounded-xl"><strong>Eri Variyam</strong><br><span class="quiz-item">Tank &amp; irrigation mgmt</span></div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15"><strong>Tottavariyam</strong><br><span class="quiz-item">Gardens</span></div>
+                <div class="sub-card p-3 rounded-xl"><strong>Pon Variyam</strong><br><span class="quiz-item">Gold &amp; finance</span></div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15"><strong>Nyaya Variyam</strong><br><span class="quiz-item">Justice</span></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold space-y-1.5">
+                    <h3 class="font-extrabold text-gold text-base">2 Chola Taxes</h3>
+                    <p>• <span class="quiz-item font-extrabold text-gold">Vetti:</span> Forced labour</p>
+                    <p>• <span class="quiz-item font-extrabold text-gold">Kadamai:</span> Land revenue tax</p>
+                </div>
+                <div class="md:col-span-2 overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse">
+                        <thead><tr class="bg-dark text-gold uppercase text-xs"><th class="p-2.5 border-b-2 border-gold">Land Grant Term</th><th class="p-2.5 border-b-2 border-gold">Meaning / Recipient</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-2 font-bold">Brahmadeya</td><td class="p-2 quiz-item">Land donated to Brahmans</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2 font-bold">Vellanvagi</td><td class="p-2 quiz-item">Land donated to non-Brahmans / Peasants</td></tr>
+                            <tr class="bg-cream"><td class="p-2 font-bold">Devadana</td><td class="p-2 quiz-item">Land donated to temples</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2 font-bold">Pallichchhadam</td><td class="p-2 quiz-item">Land donated to Jain community</td></tr>
+                            <tr class="bg-cream"><td class="p-2 font-bold">Shalabhoga</td><td class="p-2 quiz-item">Land donated for maintenance of school</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 10: BRONZE NATARAJA -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Chola Masterpiece</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">The Nataraja: Ananda Tandava Symbolism</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 items-start text-xs sm:text-sm">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/chapter-images/nataraja_chola.jpg','Chola Bronze Nataraja — Ananda Tandava inside Prabhamandala')">
+                    <img src="/study-tools-ga/history/chapter-images/nataraja_chola.jpg" alt="Chola Bronze Nataraja sculpture" loading="lazy" class="w-full h-72 object-contain bg-dark p-2 group-hover:scale-105 transition duration-300">
+                    <figcaption class="px-3 py-2 text-[11px] font-bold text-gold flex justify-between items-center border-t border-gold/30"><span>Nataraja Bronze (Click to Zoom)</span><i class="fa-solid fa-magnifying-glass-plus"></i></figcaption>
+                </figure>
+                <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div class="sub-card p-3 rounded-xl"><strong>Upper Right Hand (Damaru):</strong> Primordial sound &amp; rhythm of <span class="quiz-item font-bold">creation</span>.</div>
+                    <div class="sub-card p-3 rounded-xl bg-gold/15"><strong>Upper Left Hand (Agni):</strong> Fire symbolizing <span class="quiz-item font-bold">destruction &amp; transformation</span>.</div>
+                    <div class="sub-card p-3 rounded-xl"><strong>Lower Right (Abhaya Mudra):</strong> Outward palm — protection (<em>"do not fear"</em>), <span class="quiz-item font-bold">preservation</span>.</div>
+                    <div class="sub-card p-3 rounded-xl bg-gold/15"><strong>Lower Left (Gajahasta / Dola):</strong> Spiritual grace &amp; path to <strong>liberation</strong>.</div>
+                    <div class="sub-card p-3 rounded-xl"><strong>Right Foot (Apasmara / Muyalaka):</strong> Suppresses dwarf demon of <span class="quiz-item font-bold">ignorance &amp; ego</span>.</div>
+                    <div class="sub-card p-3 rounded-xl bg-gold/15"><strong>Left Foot (Kunchita Pada):</strong> Raised foot — refuge &amp; <strong>moksha</strong>.</div>
+                    <div class="sub-card p-3 rounded-xl"><strong>Ring of Fire (Prabhamandala):</strong> Eternal cycle of <strong>time, mass &amp; space</strong>.</div>
+                    <div class="sub-card p-3 rounded-xl bg-gold/15"><strong>Flying Jata &amp; Serene Face:</strong> Speed of cosmic dance vs inner stillness.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: CHEAT SHEET -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Quick Revision</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Universities, Titles &amp; Exam Traps</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>Buddhist Universities &amp; Shailendra Links:</strong><br>• <strong>Odantapuri:</strong> Gopala (Pala founder)<br>• <strong>Vikramshila &amp; Somapura:</strong> Dharmapala<br>• <strong>Nalanda 5-village grant:</strong> Devapala (for Balaputradeva)<br>• <strong>Chudamani Vihara (Nagapattinam):</strong> Rajaraja I (for Srivijaya)</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>Classic Look-Alikes:</strong><br>• <strong>Napoleon of India:</strong> Samudragupta | <strong>Napoleon of South India:</strong> Rajendra I<br>• <strong>Maduraikonda:</strong> Aditya I | <strong>Maduraiyum Elamum Konda:</strong> Parantaka I<br>• <strong>Vetti</strong> = forced labour (Cholas) | <strong>Vishti</strong> = forced labour (Guptas)<br>• <strong>Karpuramanjari</strong> = only known pure Prakrit drama of era (Rajashekhara)</div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 25 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (25 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 25</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="imgLightboxModal" onclick="closeImgModal()" class="fixed inset-0 bg-dark/90 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="max-w-2xl w-full bg-cream rounded-2xl border-4 border-gold overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <div class="bg-dark text-gold px-4 py-2.5 flex items-center justify-between gap-2 text-xs sm:text-sm font-bold">
+                <span id="imgLightboxCaption">Preview</span>
+                <button onclick="closeImgModal()" class="w-8 h-8 rounded-lg bg-olive/40 text-cream hover:bg-gold hover:text-dark transition" aria-label="Close preview"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <img id="imgLightboxSrc" src="" alt="Enlarged view" class="w-full max-h-[75vh] object-contain bg-dark">
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Ancient History • Tripartite Struggle &amp; Cholas Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">100% Zero-Omission Study Guide • Crafted for Fast Revision</span>
+        </div>
+    </footer>
+
+    <script>
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. The Tripartite Struggle (8th–10th c. CE) was fought for control of which city?", options: ["Pataliputra", "Kannauj", "Manyakheta", "Ujjain"], answer: 1, exp: "Palas (East), Gurjara-Pratiharas (West/Central) aur Rashtrakutas (Deccan) ke beech Kannauj ke liye." },
+            { q: "2. Who founded the Pala dynasty and Odantapuri University?", options: ["Dharmapala", "Gopala", "Devapala", "Mahipala I"], answer: 1, exp: "Gopala (750–770 AD) local leaders dwara elect huye aur Odantapuri University sthapit ki." },
+            { q: "3. Vikramashila University (Bhagalpur, Bihar) & Somapura University were founded by:", options: ["Gopala", "Dharmapala", "Devapala", "Ramapala"], answer: 1, exp: "Dharmapala ('Paramsaugat' & 'Uttarapath Swami') — Vajrayana / Tantric Buddhism." },
+            { q: "4. Which Pala king granted revenue of 5 villages to Shailendra king Balaputradeva for Nalanda?", options: ["Gopala", "Dharmapala", "Devapala", "Mahipala I"], answer: 2, exp: "Devapala (810–850 AD); Tibet se monk Dipankar Atisha bhi aaye the." },
+            { q: "5. Who wrote 'Gita Govinda' during the rule of the Sena dynasty in Bengal?", options: ["Kalhana", "Jayadeva", "Rajashekhara", "Banabhatta"], answer: 1, exp: "Jayadeva (Sena period); Kalhana ne Rajatarangini likhi (Mahipala I ka zikr)." },
+            { q: "6. Which Sena ruler introduced 'Kulinism' and built Dhakeshwari Temple (Dhaka)?", options: ["Hemanta Sena", "Vijayasena", "Ballala Sena", "Lakshman Sena"], answer: 2, exp: "Ballala Sena ne Kulinism & Dhakeshwari; 1204 mein Bakhtiyar Khilji ne Lakshman Sena ko haraya." },
+            { q: "7. Which Gurjara-Pratihara king assumed the title 'Adivaraha' and issued boar-emblem coins?", options: ["Nagabhatta I", "Vatsaraja", "Mihira Bhoja", "Mahendrapala"], answer: 2, exp: "Mihira Bhoja / Bhoja I (836–885 AD); Arab traveler Suleiman ne 'Enemy of Islam' kaha." },
+            { q: "8. Which scholar in Mahendrapala's court was hailed as 'Kalidasa of the Pratiharas'?", options: ["Jayadeva", "Rajashekhara", "Ravikirti", "Harishena"], answer: 1, exp: "Rajashekhara ne 7 works likhe including Karpuramanjari & Kavyamimamsa." },
+            { q: "9. Which work by Rajashekhara is noted as the only pure Prakrit drama of that era?", options: ["Viddhashalabhanjika", "Karpuramanjari", "Bhuvanakosha", "Harivilasa"], answer: 1, exp: "Karpuramanjari = Prakrit play; Bhuvanakosha = geography; Kavyamimamsa = poetics." },
+            { q: "10. Which Pratihara ruler was killed by Chandela Vidyadhara after failing to resist Mahmud of Ghazni (1018)?", options: ["Mahipala I", "Bhoja II", "Rajyapala", "Trilochanapala"], answer: 2, exp: "Rajyapala ne 1018 mein bina virodh kiye surrender kiya tha." },
+            { q: "11. Who founded the Imperial Chola dynasty by seizing Thanjavur from the Muttaraiyars?", options: ["Aditya I", "Vijayalaya Chola", "Parantaka I", "Rajaraja I"], answer: 1, exp: "Vijayalaya Chola (850–871 AD, 'Narkesari', Nishumbhasudini temple)." },
+            { q: "12. Which Chola king defeated Pallava Aparajita and took the title 'Maduraikonda'?", options: ["Vijayalaya", "Aditya I", "Parantaka I", "Rajaraja I"], answer: 1, exp: "Aditya I (871–907 AD). Parantaka I = 'Maduraiyum Elamum Konda'." },
+            { q: "13. Which inscription records Parantaka I and the Chola village election system?", options: ["Aihole", "Uttiramerur Inscription", "Banskhera", "Rabatak"], answer: 1, exp: "Uttiramerur (Chingleput, TN) — Kudavolai lottery system." },
+            { q: "14. Rajaraja I allowed the Srivijaya Shailendra ruler to build which Buddhist shrine at Nagapattinam?", options: ["Somapura", "Chudamani Vihara", "Mahabodhi", "Odantapuri"], answer: 1, exp: "Chudamani Vihara (diplomacy & religious tolerance)." },
+            { q: "15. Who was hailed as the 'Napoleon of South India' and founded Gangaikondacholapuram?", options: ["Rajaraja I", "Rajendra Chola I", "Kulottunga I", "Aditya I"], answer: 1, exp: "Rajendra I ('Gangaikondachola'), Chola Gangam (Ponneri) Lake & Srivijaya naval expedition." },
+            { q: "16. Which Chola ruler united the Chola and Eastern Chalukya lineages?", options: ["Rajadhiraja I", "Virarajendra", "Kulottunga I", "Rajendra III"], answer: 2, exp: "Kulottunga I ne SE Asia & China trade ko bhi badhava diya." },
+            { q: "17. What is the correct top-to-bottom Chola administrative hierarchy?", options: ["Mandalam → Valandu → Nadu → Kurram → Ur", "Nadu → Mandalam → Kurram → Ur", "Bhukti → Vishaya → Vithi → Ur", "Mandalam → Nadu → Valandu → Ur"], answer: 0, exp: "Mandalam (province) → Valandu (districts) → Nadu (sub-districts) → Kurram → Ur (village)." },
+            { q: "18. How many wards (Kudumbus) was each Chola village divided into?", options: ["12", "20", "30", "40"], answer: 2, exp: "30 wards (Kudumbus), managed by 'Variyam' executive committees (3-yr tenure)." },
+            { q: "19. What was the lottery election method for Chola village committees called?", options: ["Agrahara", "Kudavolai", "Shatapatha", "Vellanvagi"], answer: 1, exp: "Kudavolai system (property/land ownership mandatory)." },
+            { q: "20. Which Chola committee managed tanks and irrigation?", options: ["Pon Variyam", "Eri Variyam", "Tottavariyam", "Nyaya Variyam"], answer: 1, exp: "Eri = tanks/irrigation; Totta = gardens; Pon = gold/finance; Nyaya = justice." },
+            { q: "21. In the Chola Empire, what was the tax 'Vetti'?", options: ["Land revenue tax", "Forced labour", "Water tax", "Gold tax"], answer: 1, exp: "Vetti = forced labour; Kadamai = land revenue tax." },
+            { q: "22. Which Chola land-grant term meant land donated for the maintenance of a school?", options: ["Devadana", "Shalabhoga", "Pallichchhadam", "Vellanvagi"], answer: 1, exp: "Shalabhoga = school; Pallichchhadam = Jain; Devadana = temple; Brahmadeya = Brahmans." },
+            { q: "23. In Chola Bronze Nataraja iconography, the Damaru in the upper right hand symbolizes:", options: ["Destruction", "Creation (primordial sound)", "Moksha", "Suppression of ego"], answer: 1, exp: "Damaru = creation; Agni = destruction; Abhaya = preservation." },
+            { q: "24. Under Nataraja's right foot lies which dwarf demon symbolizing ignorance and ego?", options: ["Mahishasura", "Apasmara (Muyalaka)", "Hiranyaksha", "Ravana"], answer: 1, exp: "Apasmara (Muyalaka) = ignorance & ego; raised left foot = Kunchita Pada (moksha)." },
+            { q: "25. What is the ring of flames encircling Nataraja called?", options: ["Makara Torana", "Prabhamandala", "Padma-shila", "Amalaka"], answer: 1, exp: "Prabhamandala = eternal cosmic cycle of time, mass & space." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_tripartite_cholas_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Tripartite_And_Cholas_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        function openImgModal(src, caption) {
+            const m = document.getElementById('imgLightboxModal');
+            document.getElementById('imgLightboxSrc').src = src;
+            document.getElementById('imgLightboxCaption').textContent = caption;
+            m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function closeImgModal() {
+            const m = document.getElementById('imgLightboxModal');
+            m.classList.add('hidden'); m.classList.remove('flex');
+            document.getElementById('imgLightboxSrc').src = '';
+        }
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeImgModal(); });
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>
