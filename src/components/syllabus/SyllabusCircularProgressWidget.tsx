@@ -62,7 +62,7 @@ const getThemeConfig = (theme: CircularMetricItem['colorTheme']): ThemeVisualCon
         accentBg: 'bg-amber-500/12 dark:bg-amber-500/15',
         accentBorder: 'border-amber-500/35 dark:border-amber-400/30',
         badge: 'bg-amber-500/12 text-amber-800 dark:text-amber-300 border-amber-500/30',
-        cardSurface: 'from-amber-50/60 via-white to-white dark:from-amber-950/15 dark:via-[#16192C] dark:to-[#131626]',
+        cardSurface: 'from-amber-50/60 via-white to-white dark:from-[#1B1B1B] dark:via-[#1B1B1B] dark:to-[#1B1B1B]',
         cardHover: 'hover:border-amber-500/50 hover:shadow-lg hover:shadow-amber-500/10',
         defaultIcon: <Layers className="w-4 h-4 text-amber-500" />
       };
@@ -77,7 +77,7 @@ const getThemeConfig = (theme: CircularMetricItem['colorTheme']): ThemeVisualCon
         accentBg: 'bg-rose-500/12 dark:bg-rose-500/15',
         accentBorder: 'border-rose-500/35 dark:border-rose-400/30',
         badge: 'bg-rose-500/12 text-rose-800 dark:text-rose-300 border-rose-500/30',
-        cardSurface: 'from-rose-50/60 via-white to-white dark:from-rose-950/15 dark:via-[#16192C] dark:to-[#131626]',
+        cardSurface: 'from-rose-50/60 via-white to-white dark:from-[#1B1B1B] dark:via-[#1B1B1B] dark:to-[#1B1B1B]',
         cardHover: 'hover:border-rose-500/50 hover:shadow-lg hover:shadow-rose-500/10',
         defaultIcon: <Award className="w-4 h-4 text-rose-500" />
       };
@@ -92,7 +92,7 @@ const getThemeConfig = (theme: CircularMetricItem['colorTheme']): ThemeVisualCon
         accentBg: 'bg-sky-500/12 dark:bg-sky-500/15',
         accentBorder: 'border-sky-500/35 dark:border-sky-400/30',
         badge: 'bg-sky-500/12 text-sky-800 dark:text-sky-300 border-sky-500/30',
-        cardSurface: 'from-sky-50/60 via-white to-white dark:from-sky-950/15 dark:via-[#16192C] dark:to-[#131626]',
+        cardSurface: 'from-sky-50/60 via-white to-white dark:from-[#1B1B1B] dark:via-[#1B1B1B] dark:to-[#1B1B1B]',
         cardHover: 'hover:border-sky-500/50 hover:shadow-lg hover:shadow-sky-500/10',
         defaultIcon: <Timer className="w-4 h-4 text-sky-500" />
       };
@@ -107,7 +107,7 @@ const getThemeConfig = (theme: CircularMetricItem['colorTheme']): ThemeVisualCon
         accentBg: 'bg-emerald-500/12 dark:bg-emerald-500/15',
         accentBorder: 'border-emerald-500/35 dark:border-emerald-400/30',
         badge: 'bg-emerald-500/12 text-emerald-800 dark:text-emerald-300 border-emerald-500/30',
-        cardSurface: 'from-emerald-50/60 via-white to-white dark:from-emerald-950/15 dark:via-[#16192C] dark:to-[#131626]',
+        cardSurface: 'from-emerald-50/60 via-white to-white dark:from-[#1B1B1B] dark:via-[#1B1B1B] dark:to-[#1B1B1B]',
         cardHover: 'hover:border-emerald-500/50 hover:shadow-lg hover:shadow-emerald-500/10',
         defaultIcon: <Target className="w-4 h-4 text-emerald-500" />
       };
@@ -122,7 +122,7 @@ const getThemeConfig = (theme: CircularMetricItem['colorTheme']): ThemeVisualCon
         accentBg: 'bg-indigo-500/12 dark:bg-indigo-500/15',
         accentBorder: 'border-indigo-500/35 dark:border-indigo-400/30',
         badge: 'bg-indigo-500/12 text-indigo-800 dark:text-indigo-300 border-indigo-500/30',
-        cardSurface: 'from-indigo-50/60 via-white to-white dark:from-indigo-950/15 dark:via-[#16192C] dark:to-[#131626]',
+        cardSurface: 'from-indigo-50/60 via-white to-white dark:from-[#1B1B1B] dark:via-[#1B1B1B] dark:to-[#1B1B1B]',
         cardHover: 'hover:border-indigo-500/50 hover:shadow-lg hover:shadow-indigo-500/10',
         defaultIcon: <TrendingUp className="w-4 h-4 text-indigo-500" />
       };
@@ -138,7 +138,7 @@ const getThemeConfig = (theme: CircularMetricItem['colorTheme']): ThemeVisualCon
         accentBg: 'bg-slate-500/10 dark:bg-slate-500/15',
         accentBorder: 'border-slate-500/30',
         badge: 'bg-slate-500/10 text-slate-700 dark:text-slate-300 border-slate-500/25',
-        cardSurface: 'from-slate-50/80 via-white to-white dark:from-slate-900/40 dark:via-[#16192C] dark:to-[#131626]',
+        cardSurface: 'from-slate-50/80 via-white to-white dark:from-[#1B1B1B] dark:via-[#1B1B1B] dark:to-[#1B1B1B]',
         cardHover: 'hover:border-slate-400 dark:hover:border-slate-500 hover:shadow-lg',
         defaultIcon: <Sparkles className="w-4 h-4 text-slate-500" />
       };
@@ -199,7 +199,7 @@ export const SyllabusCircularProgressWidget: React.FC<SyllabusCircularProgressWi
   return (
     <section
       aria-label={title}
-      className={`relative overflow-hidden rounded-3xl p-4 sm:p-6 bg-white/95 dark:bg-[#0D101E]/95 warm-cream:bg-[#FFFDF8] border border-slate-200/90 dark:border-white/10 shadow-md dark:shadow-[0_24px_60px_-15px_rgba(0,0,0,0.65),inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur-xl transition-all duration-300 print:hidden ${className}`}
+      className={`relative overflow-hidden rounded-3xl p-4 sm:p-6 bg-white/95 dark:bg-[#242424] warm-cream:bg-[#FFFDF8] border border-slate-200/90 dark:border-[#3F3F3F] shadow-md dark:shadow-none backdrop-blur-xl transition-all duration-300 print:hidden ${className}`}
     >
       {/* Top Aurora Accent Hairline */}
       <div className="absolute top-0 inset-x-0 h-[3px] bg-gradient-to-r from-amber-400 via-rose-500 via-sky-400 to-emerald-400 opacity-95" />

@@ -95,10 +95,10 @@ export const HeroSection: React.FC = () => {
                 audioFX.playClickSound();
                 setActiveView('full-length');
               }}
-              className="btn-3d-mocks flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-indigo-500 to-indigo-600 hover:from-indigo-600 hover:to-indigo-700 !text-white font-black text-xs sm:text-sm shadow-lg shadow-indigo-500/40 ring-1 ring-white/30 hover:scale-[1.02] active:scale-95 transition-all cursor-pointer"
+              className="btn-3d-mocks flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-indigo-500 to-indigo-600 hover:from-indigo-600 hover:to-indigo-700 dark:bg-none dark:bg-[#FCEB3A] dark:hover:bg-[#FFF370] !text-white dark:!text-[#141414] font-black text-xs sm:text-sm shadow-lg shadow-indigo-500/40 dark:shadow-none ring-1 ring-white/30 dark:ring-[#FCEB3A] hover:scale-[1.02] active:scale-95 transition-all cursor-pointer"
             >
               <Target className="w-4 h-4 shrink-0" />
-              <span className="!text-white">Full Length Mocks</span>
+              <span className="!text-white dark:!text-[#141414]">Full Length Mocks</span>
             </button>
 
             <button
@@ -106,10 +106,10 @@ export const HeroSection: React.FC = () => {
                 audioFX.playClickSound();
                 setActiveView('sectional');
               }}
-              className="btn-glass-sub flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl border border-white/15 bg-slate-900/70 hover:bg-slate-800/80 hover:border-cyan-400/50 !text-slate-100 font-bold text-xs sm:text-sm transition-all active:scale-95 shadow-md cursor-pointer"
+              className="btn-glass-sub flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl border border-white/15 bg-slate-900/70 hover:bg-slate-800/80 dark:bg-[#1B1B1B] dark:border-[#3F3F3F] dark:hover:bg-[#2E2E2E] dark:hover:border-[#FCEB3A] hover:border-cyan-400/50 !text-slate-100 dark:!text-white font-bold text-xs sm:text-sm transition-all active:scale-95 shadow-md dark:shadow-none cursor-pointer"
             >
-              <Zap className="w-4 h-4 text-cyan-400 shrink-0" />
-              <span className="!text-slate-100">Sectionals</span>
+              <Zap className="w-4 h-4 text-cyan-400 dark:text-[#FCEB3A] shrink-0" />
+              <span className="!text-slate-100 dark:!text-white">Sectionals</span>
             </button>
 
             <button
@@ -117,10 +117,10 @@ export const HeroSection: React.FC = () => {
                 audioFX.playClickSound();
                 setActiveView('chapter-wise');
               }}
-              className="btn-glass-sub flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl border border-white/15 bg-slate-900/70 hover:bg-slate-800/80 hover:border-pink-400/50 !text-slate-100 font-bold text-xs sm:text-sm transition-all active:scale-95 shadow-md cursor-pointer"
+              className="btn-glass-sub flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl border border-white/15 bg-slate-900/70 hover:bg-slate-800/80 dark:bg-[#1B1B1B] dark:border-[#3F3F3F] dark:hover:bg-[#2E2E2E] dark:hover:border-[#FCEB3A] hover:border-pink-400/50 !text-slate-100 dark:!text-white font-bold text-xs sm:text-sm transition-all active:scale-95 shadow-md dark:shadow-none cursor-pointer"
             >
-              <BookOpen className="w-4 h-4 text-pink-400 shrink-0" />
-              <span className="!text-slate-100">Chapter Hub</span>
+              <BookOpen className="w-4 h-4 text-pink-400 dark:text-[#FCEB3A] shrink-0" />
+              <span className="!text-slate-100 dark:!text-white">Chapter Hub</span>
             </button>
 
             <button

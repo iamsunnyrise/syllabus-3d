@@ -111,7 +111,7 @@ const MockTrackerContent: React.FC = () => {
           <div className="flex items-center gap-2 shrink-0">
             <button
               onClick={handleOpenAddMock}
-              className="px-3.5 sm:px-4 py-2 rounded-xl bg-gradient-to-r from-indigo-600 via-indigo-600 to-indigo-700 hover:from-indigo-500 hover:to-indigo-600 text-white text-xs sm:text-[13px] font-extrabold shadow-sm hover:shadow-md hover:shadow-indigo-500/25 active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer shrink-0"
+              className="px-3.5 sm:px-4 py-2 rounded-xl bg-gradient-to-r from-indigo-600 via-indigo-600 to-indigo-700 hover:from-indigo-500 hover:to-indigo-600 dark:bg-none dark:bg-[#FCEB3A] dark:hover:bg-[#FFF370] text-white dark:text-[#141414] text-xs sm:text-[13px] font-extrabold shadow-sm hover:shadow-md hover:shadow-indigo-500/25 dark:shadow-none active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer shrink-0"
             >
               <Plus className="w-4 h-4 stroke-[3]" />
               <span>Log Mock</span>
@@ -129,7 +129,7 @@ const MockTrackerContent: React.FC = () => {
                 onClick={() => handleTabClick(tab.id)}
                 className={`px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs font-bold transition-all shrink-0 flex items-center gap-1.5 sm:gap-2 select-none cursor-pointer active:scale-95 ${
                   isActive
-                    ? 'bg-indigo-600 text-white shadow-xs shadow-indigo-500/25 font-black'
+                    ? 'bg-indigo-600 dark:bg-[#FCEB3A] text-white dark:text-[#141414] shadow-xs shadow-indigo-500/25 dark:shadow-none font-black'
                     : 'bg-slate-100/90 dark:bg-white/[0.05] text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/80 dark:hover:bg-white/10 border border-slate-200/60 dark:border-white/[0.06]'
                 }`}
               >
@@ -137,7 +137,7 @@ const MockTrackerContent: React.FC = () => {
                 <span>{tab.label}</span>
                 {tab.badge && (
                   <span className={`px-1.5 py-0.2 rounded-full text-[9px] font-black ${
-                    isActive ? 'bg-white/25 text-white' : 'bg-rose-500 text-white'
+                    isActive ? 'bg-white/25 dark:bg-black/15 text-white dark:text-[#141414]' : 'bg-rose-500 text-white'
                   }`}>
                     {tab.badge}
                   </span>

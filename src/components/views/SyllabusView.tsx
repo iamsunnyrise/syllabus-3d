@@ -1359,7 +1359,7 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
               soundManager.playClick();
               setIsAddSubjectOpen(true);
             }}
-            className="group relative inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-2.5 rounded-xl sm:rounded-full bg-gradient-to-r from-[#F59E0B] via-[#E5A83B] to-[#D97706] hover:from-[#FBBF24] hover:via-[#F59E0B] hover:to-[#D97706] text-slate-950 text-xs sm:text-sm font-black shadow-md shadow-amber-500/20 hover:shadow-lg hover:shadow-amber-500/35 border border-amber-300/60 dark:border-amber-400/40 transition-all duration-200 active:scale-95 cursor-pointer select-none w-full md:w-auto"
+            className="group relative inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-2.5 rounded-xl sm:rounded-full bg-gradient-to-r from-[#F59E0B] via-[#E5A83B] to-[#D97706] hover:from-[#FBBF24] hover:via-[#F59E0B] hover:to-[#D97706] dark:bg-none dark:bg-[#FCEB3A] dark:hover:bg-[#FFF370] text-slate-950 dark:text-[#141414] text-xs sm:text-sm font-black shadow-md shadow-amber-500/20 hover:shadow-lg hover:shadow-amber-500/35 dark:shadow-none border border-amber-300/60 dark:border-[#FCEB3A] transition-all duration-200 active:scale-95 cursor-pointer select-none w-full md:w-auto"
             title="Add New Subject to Syllabus"
           >
             <span className="w-4 h-4 rounded-full bg-black/15 flex items-center justify-center text-slate-950 group-hover:rotate-90 transition-transform duration-300">

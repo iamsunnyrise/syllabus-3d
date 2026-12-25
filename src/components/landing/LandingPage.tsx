@@ -315,31 +315,31 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onGetStarted, onLogin 
 
   // Surface helper classes tuned cleanly for all 3 real website themes
   const pageBg = isDark
-    ? 'bg-[#080A10] text-slate-100'
+    ? 'bg-[#141414] text-white'
     : isWarmCream
     ? 'bg-[#F8EED8] text-[#2A2608]'
     : 'bg-[#F8FAFC] text-slate-900';
 
   const cardSurface = isDark
-    ? 'bg-[#111420]/95 border-white/10'
+    ? 'bg-[#242424] border-[#3F3F3F]'
     : isWarmCream
     ? 'bg-[#FFFDF8] border-[#E2D1B3]'
     : 'bg-white border-slate-200/90';
 
   const subtleSurface = isDark
-    ? 'bg-[#171B2B] border-white/10'
+    ? 'bg-[#1B1B1B] border-[#3A3A3A]'
     : isWarmCream
     ? 'bg-[#FBF3E2] border-[#E5D5B8]'
     : 'bg-slate-50 border-slate-200/80';
 
   const mutedText = isDark
-    ? 'text-slate-400'
+    ? 'text-[#B5B5B5]'
     : isWarmCream
     ? 'text-[#6D5B14]'
     : 'text-slate-600';
 
   const sectionBandBg = isDark
-    ? 'bg-[#0D101B]/90 border-white/10'
+    ? 'bg-[#1A1A1A] border-[#3A3A3A]'
     : isWarmCream
     ? 'bg-[#F3E5CA]/65 border-[#DFCCA8]'
     : 'bg-slate-100/70 border-slate-200/80';
@@ -490,7 +490,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onGetStarted, onLogin 
             <button
               type="button"
               onClick={() => handleCtaClick('signup')}
-              className="h-9 sm:h-10 px-4 sm:px-5 rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 font-black text-xs uppercase tracking-wider shadow-lg shadow-amber-500/25 hover:shadow-amber-500/40 active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer"
+              className="h-9 sm:h-10 px-4 sm:px-5 rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 hover:from-amber-500 hover:to-orange-600 dark:bg-none dark:bg-[#FCEB3A] dark:hover:bg-[#FFF370] text-slate-950 dark:text-[#141414] font-black text-xs uppercase tracking-wider shadow-lg shadow-amber-500/25 hover:shadow-amber-500/40 dark:shadow-none active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer"
             >
               <span>Launch App Free</span>
               <ArrowRight className="w-3.5 h-3.5 stroke-[2.75]" />
@@ -538,7 +538,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onGetStarted, onLogin 
               <button
                 type="button"
                 onClick={() => handleCtaClick('signup')}
-                className="w-full sm:w-auto h-13 px-8 rounded-2xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 font-black text-sm uppercase tracking-wider shadow-xl shadow-amber-500/25 hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2.5 cursor-pointer"
+                className="w-full sm:w-auto h-13 px-8 rounded-2xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 hover:from-amber-500 hover:to-orange-600 dark:bg-none dark:bg-[#FCEB3A] dark:hover:bg-[#FFF370] text-slate-950 dark:text-[#141414] font-black text-sm uppercase tracking-wider shadow-xl shadow-amber-500/25 dark:shadow-none hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2.5 cursor-pointer"
               >
                 <span>Start Tracking Free</span>
                 <ArrowRight className="w-4 h-4 stroke-[3]" />
@@ -1389,7 +1389,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onGetStarted, onLogin 
               <button
                 type="button"
                 onClick={() => handleCtaClick('signup')}
-                className="w-full sm:w-auto h-13 px-8 rounded-2xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 font-black text-sm uppercase tracking-wider shadow-xl shadow-amber-500/25 hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full sm:w-auto h-13 px-8 rounded-2xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 hover:from-amber-500 hover:to-orange-600 dark:bg-none dark:bg-[#FCEB3A] dark:hover:bg-[#FFF370] text-slate-950 dark:text-[#141414] font-black text-sm uppercase tracking-wider shadow-xl shadow-amber-500/25 dark:shadow-none hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
                 <span>Launch App Free</span>
                 <ArrowRight className="w-4 h-4 stroke-[3]" />

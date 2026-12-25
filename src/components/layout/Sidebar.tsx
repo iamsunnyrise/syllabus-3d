@@ -357,7 +357,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     }}
                     className={`flex items-center justify-center transition-all duration-150 cursor-pointer select-none active:scale-95 ${
                       isActive
-                        ? 'w-11 h-11 rounded-2xl bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] shadow-xs font-bold dark:bg-gradient-to-tr dark:from-indigo-600/25 dark:to-blue-600/20 dark:text-blue-400 dark:border-blue-500/35 dark:shadow-[0_0_16px_rgba(59,130,246,0.22)]'
+                        ? 'w-11 h-11 rounded-2xl bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] shadow-xs font-bold dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A] dark:shadow-none'
                         : 'w-10 h-10 rounded-xl text-[#7D6C02] hover:text-[#1C1B05] hover:bg-[#FAF0DC] dark:text-zinc-400 dark:hover:text-white'
                     }`}
                     title={item.label}
@@ -395,7 +395,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     }}
                     className={`relative flex items-center justify-center transition-all duration-150 cursor-pointer select-none active:scale-95 ${
                       isActive
-                        ? 'w-11 h-11 rounded-2xl bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] shadow-xs font-bold dark:bg-gradient-to-tr dark:from-indigo-600/25 dark:to-blue-600/20 dark:text-blue-400 dark:border-blue-500/35 dark:shadow-[0_0_16px_rgba(59,130,246,0.22)]'
+                        ? 'w-11 h-11 rounded-2xl bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] shadow-xs font-bold dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A] dark:shadow-none'
                         : 'w-10 h-10 rounded-xl text-[#7D6C02] hover:text-[#1C1B05] hover:bg-[#FAF0DC] dark:text-zinc-400 dark:hover:text-white'
                     }`}
                     title={item.label}
@@ -441,7 +441,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     }}
                     className={`flex items-center justify-center transition-all duration-150 cursor-pointer select-none active:scale-95 ${
                       isActive
-                        ? 'w-11 h-11 rounded-2xl bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] shadow-xs font-bold dark:bg-gradient-to-tr dark:from-indigo-600/25 dark:to-blue-600/20 dark:text-blue-400 dark:border-blue-500/35 dark:shadow-[0_0_16px_rgba(59,130,246,0.22)]'
+                        ? 'w-11 h-11 rounded-2xl bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] shadow-xs font-bold dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A] dark:shadow-none'
                         : 'w-10 h-10 rounded-xl text-[#7D6C02] hover:text-[#1C1B05] hover:bg-[#FAF0DC] dark:text-zinc-400 dark:hover:text-white'
                     }`}
                     title={item.subItems ? `${item.label} (Vocabulary, Maths, GA)` : item.label}
@@ -650,9 +650,9 @@ export const Sidebar: React.FC<SidebarProps> = ({
                                     }}
                                     className={`flex-1 flex items-center justify-between px-3.5 py-2.5 rounded-2xl text-sm transition-all duration-150 cursor-pointer select-none active:scale-[0.98] ${
                                       isDirectActive
-                                        ? 'bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] font-bold shadow-xs dark:bg-gradient-to-r dark:from-indigo-600/20 dark:to-blue-600/20 dark:text-blue-400 dark:border-blue-500/35 dark:shadow-[0_0_14px_rgba(59,130,246,0.15)]'
+                                        ? 'bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] font-bold shadow-xs dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A] dark:shadow-none'
                                         : isChildActive
-                                        ? 'bg-[#FAF0DC] text-[#38370D] font-semibold dark:bg-blue-600/10 dark:text-blue-300'
+                                        ? 'bg-[#FAF0DC] text-[#38370D] font-semibold dark:bg-[#2E2E2E] dark:text-[#FCEB3A]'
                                         : 'bg-transparent text-[#38370D] hover:text-[#1C1B05] hover:bg-[#FAF0DC] dark:text-zinc-300 dark:hover:text-white font-medium border-0'
                                     }`}
                                   >
@@ -717,7 +717,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                                           }}
                                           className={`group w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs transition-all duration-150 cursor-pointer select-none active:scale-[0.98] ${
                                             isSubActive
-                                              ? 'bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] font-bold shadow-xs dark:bg-blue-600/20 dark:text-blue-300 dark:border-blue-500/30 dark:shadow-[0_0_10px_rgba(59,130,246,0.15)]'
+                                              ? 'bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] font-bold shadow-xs dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A] dark:shadow-none'
                                               : 'bg-transparent text-[#5A4E03] hover:text-[#1C1B05] hover:bg-[#FAF0DC] dark:text-zinc-400 dark:hover:text-white font-medium border-0'
                                           }`}
                                         >
@@ -772,7 +772,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     }}
                     className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-2xl text-sm transition-all cursor-pointer select-none active:scale-[0.98] ${
                       activeView === 'settings'
-                        ? 'bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] font-bold shadow-xs dark:bg-gradient-to-r dark:from-indigo-600/20 dark:to-blue-600/20 dark:text-blue-400 dark:border-blue-500/35 dark:shadow-[0_0_14px_rgba(59,130,246,0.15)]'
+                        ? 'bg-[#F5E8CF] text-[#38370D] border border-[#D8C6A5] font-bold shadow-xs dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A] dark:shadow-none'
                         : 'bg-transparent text-[#38370D] hover:text-[#1C1B05] hover:bg-[#FAF0DC] dark:text-zinc-300 dark:hover:text-white font-medium border-0'
                     }`}
                   >

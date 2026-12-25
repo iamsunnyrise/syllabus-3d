@@ -4483,7 +4483,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             </div>
 
             {/* Subject Filter Pills with Live Counts */}
-            <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
+            <div className="flex flex-wrap items-center gap-1.5 py-0.5">
               {(['All', 'Polity', 'History', 'Geography', 'Science', 'Static GK'] as const).map(subj => {
                 const count = subj === 'All'
                   ? GA_TOPICS.length
@@ -4771,8 +4771,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                               <div className="flex items-center gap-1.5 flex-wrap">
                                 <span className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-black uppercase tracking-wider backdrop-blur-md border shadow-xs ${
                                   isPolity
-                                    ? 'bg-[#EA580C]/90 text-white border-orange-200/40'
-                                    : 'bg-amber-600/90 text-white border-amber-200/40'
+                                    ? 'bg-[#EA580C]/90 text-white border-orange-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
+                                    : 'bg-amber-600/90 text-white border-amber-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
                                 }`}>
                                   {topic.subject}
                                 </span>

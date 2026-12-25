@@ -3477,7 +3477,6 @@ html.warm-cream .mock-hero-banner .metric-plate .val-peak-pct {
 
 /* 5. Primary 3D Tactile Button (Full Length Mocks) */
 .mock-hero-banner button.btn-3d-mocks,
-html.dark .mock-hero-banner button.btn-3d-mocks,
 html.warm-cream .mock-hero-banner button.btn-3d-mocks {
   background: linear-gradient(135deg, #6366F1 0%, #4F46E5 100%) !important;
   background-color: #4F46E5 !important;
@@ -3488,7 +3487,6 @@ html.warm-cream .mock-hero-banner button.btn-3d-mocks {
 }
 
 .mock-hero-banner button.btn-3d-mocks:hover,
-html.dark .mock-hero-banner button.btn-3d-mocks:hover,
 html.warm-cream .mock-hero-banner button.btn-3d-mocks:hover {
   background: linear-gradient(135deg, #6B70F8 0%, #4338CA 100%) !important;
   background-color: #4338CA !important;
@@ -3497,14 +3495,32 @@ html.warm-cream .mock-hero-banner button.btn-3d-mocks:hover {
 }
 
 .mock-hero-banner button.btn-3d-mocks *,
-html.dark .mock-hero-banner button.btn-3d-mocks *,
 html.warm-cream .mock-hero-banner button.btn-3d-mocks * {
   color: #FFFFFF !important;
 }
 
+/* Dark Mode Matte Charcoal & #FCEB3A Override for Full Length Mocks */
+html.dark .mock-hero-banner button.btn-3d-mocks {
+  background: #FCEB3A !important;
+  background-color: #FCEB3A !important;
+  background-image: none !important;
+  border: 1px solid #FCEB3A !important;
+  color: #141414 !important;
+  box-shadow: none !important;
+}
+html.dark .mock-hero-banner button.btn-3d-mocks:hover {
+  background: #FFF370 !important;
+  background-color: #FFF370 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+html.dark .mock-hero-banner button.btn-3d-mocks * {
+  color: #141414 !important;
+  stroke: #141414 !important;
+}
+
 /* 6. Secondary Frosted Glass Buttons (Sectionals & Chapter Hub) */
 .mock-hero-banner button.btn-glass-sub,
-html.dark .mock-hero-banner button.btn-glass-sub,
 html.warm-cream .mock-hero-banner button.btn-glass-sub {
   background: rgba(15, 23, 42, 0.7) !important;
   backdrop-filter: blur(12px) !important;
@@ -3515,16 +3531,36 @@ html.warm-cream .mock-hero-banner button.btn-glass-sub {
 }
 
 .mock-hero-banner button.btn-glass-sub:hover,
-html.dark .mock-hero-banner button.btn-glass-sub:hover,
 html.warm-cream .mock-hero-banner button.btn-glass-sub:hover {
   background: rgba(30, 41, 59, 0.85) !important;
   border-color: rgba(6, 182, 212, 0.45) !important;
 }
 
 .mock-hero-banner button.btn-glass-sub *,
-html.dark .mock-hero-banner button.btn-glass-sub *,
 html.warm-cream .mock-hero-banner button.btn-glass-sub * {
   color: #F8FAFC !important;
+}
+
+/* Dark Mode Matte Charcoal Secondary Buttons (Sectionals & Chapter Hub) */
+html.dark .mock-hero-banner button.btn-glass-sub {
+  background: #1B1B1B !important;
+  background-color: #1B1B1B !important;
+  backdrop-filter: none !important;
+  border: 1px solid #4A4A4A !important;
+  color: #FFFFFF !important;
+  box-shadow: none !important;
+}
+html.dark .mock-hero-banner button.btn-glass-sub:hover {
+  background: #2E2E2E !important;
+  background-color: #2E2E2E !important;
+  border-color: #FCEB3A !important;
+}
+html.dark .mock-hero-banner button.btn-glass-sub * {
+  color: #FFFFFF !important;
+}
+html.dark .mock-hero-banner button.btn-glass-sub svg {
+  color: #FCEB3A !important;
+  stroke: #FCEB3A !important;
 }
 
 .mock-hero-banner .link-analytics,
@@ -4132,55 +4168,101 @@ input, textarea, [contenteditable="true"], .selectable-text {
 }
 
 /* ═══════════════════════════════════════════════════════════════
-   🌌 ADVANCED DARK MODE 2.0 (Obsidian Aura & Specular Elevation)
-   - Deep Cosmic Obsidian canvas with radial illumination
-   - Frosted specular cards with diamond rim highlights
-   - WCAG AAA high-contrast crisp typography
-   - Ambient luminous badges & interactive tactile glows
-   - Custom ultra-sleek translucent scrollbars
+   🌑 UNIFIED MATTE CHARCOAL & YELLOW DARK MODE
+   - Canvas: #141414 | Cards: #242424 | Inner Wells: #1B1B1B | Hover: #2E2E2E
+   - Crisp Hairline Borders: #3F3F3F / #4A4A4A (flat, zero neon/glow shadows)
+   - Typography: #FFFFFF primary | #D4D4D4 secondary | #B5B5B5 muted
+   - Signature Accent: #FCEB3A (Lemon-Gold Yellow with #141414 ink)
    ═══════════════════════════════════════════════════════════════ */
 
-/* 1. Neutral Matte Obsidian Cards & Primary Containers (Clean Specular Elevation) */
-.dark .bg-white,
-.dark [class*="dark:bg-[#18181D]"],
-.dark [class*="dark:bg-[#16161E]"],
-.dark [class*="dark:bg-[#1E1F2A]"],
-.dark [class*="dark:bg-[#11120F]"],
-.dark [class*="dark:bg-[#0B0B0D]"],
-.dark [class*="dark:bg-[#1A1B26]"],
-.dark [class*="dark:bg-[#0A0D14]"],
-.dark [class*="dark:bg-[#0A0B12]"],
-.dark [class*="dark:bg-[#0E101B]"],
-.dark [class*="dark:bg-[#11131F]"],
-.dark [class*="dark:bg-[#12131F]"],
-.dark [class*="dark:bg-[#141624]"],
-.dark [class*="dark:bg-[#151622]"],
-.dark [class*="dark:bg-[#181926]"],
-.dark [class*="dark:bg-[#161720]"],
-.dark [class*="dark:bg-[#1F2335]"],
-.dark [class*="dark:bg-slate-900"],
-.dark [class*="dark:bg-slate-800"],
-.dark [class*="dark:bg-[#12141A]"],
-.dark [class*="dark:bg-[#13192B]"],
-.dark [class*="dark:bg-[#0E0F17]"],
-.dark [class*="dark:bg-[#090C15]"],
-.dark [class*="dark:bg-[#0A0D16]"],
+/* 1. Matte Charcoal Cards & Primary Containers (Global Unifier) */
+.dark .bg-white:not(.pdf-reader-isolated *),
 .dark [class*="dark:bg-[#07090E]"],
 .dark [class*="dark:bg-[#070911]"],
+.dark [class*="dark:bg-[#080A12]"],
+.dark [class*="dark:bg-[#090A12]"],
+.dark [class*="dark:bg-[#090C15]"],
+.dark [class*="dark:bg-[#0A0B12]"],
+.dark [class*="dark:bg-[#0A0D14]"],
+.dark [class*="dark:bg-[#0A0D16]"],
+.dark [class*="dark:bg-[#0B0B0D]"],
+.dark [class*="dark:bg-[#0B0D14]"],
 .dark [class*="dark:bg-[#0B0D17]"],
 .dark [class*="dark:bg-[#0D0E15]"],
+.dark [class*="dark:bg-[#0E0F17]"],
+.dark [class*="dark:bg-[#0E101B]"],
+.dark [class*="dark:bg-[#0F172A]"],
+.dark [class*="dark:bg-[#101117]"],
+.dark [class*="dark:bg-[#11120F]"],
+.dark [class*="dark:bg-[#111319]"],
+.dark [class*="dark:bg-[#11131F]"],
+.dark [class*="dark:bg-[#12131C]"],
+.dark [class*="dark:bg-[#12131D]"],
+.dark [class*="dark:bg-[#12131F]"],
+.dark [class*="dark:bg-[#12141A]"],
+.dark [class*="dark:bg-[#12141F]"],
+.dark [class*="dark:bg-[#121422]"],
+.dark [class*="dark:bg-[#121424]"],
+.dark [class*="dark:bg-[#13141F]"],
+.dark [class*="dark:bg-[#131522]"],
+.dark [class*="dark:bg-[#13192B]"],
 .dark [class*="dark:bg-[#141418]"],
+.dark [class*="dark:bg-[#141624]"],
+.dark [class*="dark:bg-[#151620]"],
+.dark [class*="dark:bg-[#151622]"],
+.dark [class*="dark:bg-[#151624]"],
 .dark [class*="dark:bg-[#151726]"],
+.dark [class*="dark:bg-[#16161E]"],
+.dark [class*="dark:bg-[#161720]"],
+.dark [class*="dark:bg-[#161726]"],
+.dark [class*="dark:bg-[#161826]"],
+.dark [class*="dark:bg-[#161828]"],
+.dark [class*="dark:bg-[#171A22]"],
+.dark [class*="dark:bg-[#18181D]"],
+.dark [class*="dark:bg-[#181822]"],
+.dark [class*="dark:bg-[#181926]"],
+.dark [class*="dark:bg-[#181A28]"],
+.dark [class*="dark:bg-[#181A2A]"],
+.dark [class*="dark:bg-[#1A1B26]"],
+.dark [class*="dark:bg-[#1A1D2D]"],
 .dark [class*="dark:bg-[#1C1C22]"],
+.dark [class*="dark:bg-[#1C1D26]"],
 .dark [class*="dark:bg-[#1E1E24]"],
+.dark [class*="dark:bg-[#1E1F2A]"],
+.dark [class*="dark:bg-[#1E2032]"],
+.dark [class*="dark:bg-[#1E222D]"],
+.dark [class*="dark:bg-[#1E293B]"],
+.dark [class*="dark:bg-[#1F2335]"],
 .dark [class*="dark:bg-[#202020]"],
-.dark [class*="dark:bg-[#2B2B2B]"] {
-  background-color: #0F1322 !important;
-  border-color: rgba(255, 255, 255, 0.08) !important;
-  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5), inset 0 1px 0 0 rgba(255, 255, 255, 0.06) !important;
+.dark [class*="dark:bg-[#2B2B2B]"],
+.dark [class*="dark:bg-[#0D1022]"],
+.dark [class*="dark:bg-[#16192C]"],
+.dark [class*="dark:bg-[#131626]"],
+.dark [class*="dark:bg-[#080A10]"],
+.dark [class*="dark:bg-[#111420]"],
+.dark [class*="dark:bg-[#171B2B]"],
+.dark [class*="dark:bg-[#0D101B]"],
+.dark [class*="dark:bg-[#10131E]"],
+.dark [class*="dark:bg-[#0C1228]"],
+.dark [class*="dark:bg-amber-950"],
+.dark [class*="dark:bg-rose-950"],
+.dark [class*="dark:bg-sky-950"],
+.dark [class*="dark:bg-emerald-950"],
+.dark [class*="dark:bg-indigo-950"],
+.dark [class*="dark:bg-purple-950"],
+.dark [class*="dark:bg-blue-950"],
+.dark [class*="dark:bg-slate-900"],
+.dark [class*="dark:bg-slate-950"],
+.dark [class*="dark:bg-slate-800"],
+.dark [class*="dark:bg-zinc-900"],
+.dark [class*="dark:bg-gray-900"],
+.dark [class*="dark:bg-gray-800"] {
+  background-color: #242424 !important;
+  border-color: #3F3F3F !important;
+  box-shadow: none !important;
 }
 
-/* 2. Secondary Sub-cards, Nested Containers, Elevated Badges & Wells */
+/* 2. Secondary Sub-cards, Nested Containers, Elevated Wells */
 .dark [class*="dark:bg-[#20212E]"],
 .dark [class*="dark:bg-[#1A1C2C]"],
 .dark [class*="dark:bg-[#1B1C28]"],
@@ -4196,18 +4278,22 @@ input, textarea, [contenteditable="true"], .selectable-text {
 .dark [class*="dark:bg-[#25283D]"],
 .dark [class*="dark:bg-[#252838]"],
 .dark [class*="dark:bg-[#23232A]"],
-.dark [class*="dark:bg-[#12131D]"],
 .dark [class*="dark:bg-[#141A2E]"],
-.dark [class*="dark:bg-slate-800/50"],
+.dark [class*="dark:bg-[#1B1B1B]"],
+.dark [class*="dark:bg-slate-800/"],
+.dark [class*="dark:bg-slate-900/"],
+.dark [class*="dark:bg-white/[0.02]"],
 .dark [class*="dark:bg-white/[0.03]"],
+.dark [class*="dark:bg-white/[0.04]"],
+.dark [class*="dark:bg-white/[0.05]"],
 .dark [class*="dark:bg-white/[0.06]"],
 .dark [class*="dark:bg-[#383838]"] {
-  background-color: #141828 !important;
-  border-color: rgba(255, 255, 255, 0.07) !important;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35) !important;
+  background-color: #1B1B1B !important;
+  border-color: #3A3A3A !important;
+  box-shadow: none !important;
 }
 
-/* 3. Micro-Borders in Dark Mode (Clean Hairline Borders) */
+/* 3. Micro-Borders in Dark Mode (Crisp Hairline Neutral Charcoal) */
 .dark [class*="dark:border-[#272730]"],
 .dark [class*="dark:border-[#272738]"],
 .dark [class*="dark:border-[#333446]"],
@@ -4222,13 +4308,24 @@ input, textarea, [contenteditable="true"], .selectable-text {
 .dark [class*="dark:border-[#26283D]"],
 .dark [class*="dark:border-slate-800"],
 .dark [class*="dark:border-slate-700"],
-.dark [class*="dark:border-white/[0.08]"],
+.dark [class*="dark:border-slate-600"],
+.dark [class*="dark:border-zinc-700"],
+.dark [class*="dark:border-zinc-800"],
 .dark [class*="dark:border-white/[0.06]"],
+.dark [class*="dark:border-white/[0.08]"],
+.dark [class*="dark:border-white/[0.09]"],
+.dark [class*="dark:border-white/[0.1]"],
 .dark [class*="dark:border-white/10"],
+.dark [class*="dark:border-white/15"],
 .dark [class*="dark:border-white/20"],
+.dark [class*="dark:border-indigo-"],
+.dark [class*="dark:border-purple-"],
+.dark [class*="dark:border-blue-"],
+.dark [class*="dark:border-orange-"],
+.dark [class*="dark:border-amber-"],
 .dark [class*="border-slate-200"],
 .dark [class*="border-slate-300"] {
-  border-color: rgba(255, 255, 255, 0.08) !important;
+  border-color: #3F3F3F !important;
 }
 
 /* 4. Razor-Sharp High-Contrast Typography in Dark Mode */
@@ -4240,33 +4337,34 @@ input, textarea, [contenteditable="true"], .selectable-text {
 .dark h6,
 .dark .font-heading,
 .dark .app-title {
-  color: #F8FAFC !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  color: #FFFFFF !important;
+  text-shadow: none !important;
 }
 
 /* Primary High-Contrast Text in Dark Mode */
-.dark [class*="text-[#11120F]"]:not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]),
-.dark [class*="text-[#191A17]"]:not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]),
-.dark [class*="text-[#0F172A]"]:not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]),
-.dark [class*="text-slate-900"]:not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]),
-.dark [class*="text-slate-800"]:not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]),
-.dark .text-black:not(.dark\:text-black):not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]),
+.dark [class*="text-[#11120F]"]:not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]):not([class*="dark:text-[#141414]"]),
+.dark [class*="text-[#191A17]"]:not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]):not([class*="dark:text-[#141414]"]),
+.dark [class*="text-[#0F172A]"]:not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]):not([class*="dark:text-[#141414]"]),
+.dark [class*="text-slate-900"]:not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]):not([class*="dark:text-[#141414]"]),
+.dark [class*="text-slate-800"]:not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]):not([class*="dark:text-[#141414]"]),
+.dark .text-black:not(.dark\:text-black):not([class*="dark:text-black"]):not([class*="dark:text-slate-9"]):not([class*="dark:text-slate-8"]):not([class*="dark:text-[#141414]"]),
 .dark .dark\:text-white,
 .dark [class*="dark:text-white"],
 .dark [class*="dark:text-[#F5F5F7]"],
 .dark [class*="dark:text-[#C0CAF5]"] {
-  color: #F8FAFC !important;
+  color: #FFFFFF !important;
 }
 
-/* Explicit Dark Text Preserved in Dark Mode (e.g. for light pills/badges) */
+/* Explicit Dark Text Preserved in Dark Mode (e.g. on #FCEB3A yellow buttons/pills) */
 .dark .dark\:text-black,
 .dark [class*="dark:text-black"],
 .dark [class*="dark:text-slate-900"],
-.dark [class*="dark:text-slate-950"] {
-  color: #0F172A !important;
+.dark [class*="dark:text-slate-950"],
+.dark [class*="dark:text-[#141414]"] {
+  color: #141414 !important;
 }
 
-/* Secondary & Muted Text in Dark Mode (Refined Slate Neutral) */
+/* Secondary & Muted Text in Dark Mode (Pure Neutral Gray — Zero Blue Cast) */
 .dark [class*="text-[#65675F]"],
 .dark [class*="text-[#85877E]"],
 .dark [class*="text-[#454740]"],
@@ -4284,27 +4382,32 @@ input, textarea, [contenteditable="true"], .selectable-text {
 .dark [class*="dark:text-slate-400"],
 .dark [class*="dark:text-[#A1A1AA]"],
 .dark [class*="dark:text-[#A1A1B2]"] {
-  color: #94A3B8 !important;
+  color: #D4D4D4 !important;
 }
 
-/* 5. Luminous Interactive Accents & Status Glows */
+/* 5. Signature #FCEB3A Yellow Accent & Semantic Status Colors */
 .dark [class*="text-[#2563EB]"],
 .dark [class*="dark:text-[#7AA2F7]"],
+.dark [class*="dark:text-blue-300"],
 .dark [class*="dark:text-blue-400"],
+.dark [class*="dark:text-indigo-300"],
+.dark [class*="dark:text-indigo-400"],
+.dark [class*="dark:text-purple-300"],
+.dark [class*="dark:text-purple-400"],
+.dark [class*="dark:text-orange-300"],
+.dark [class*="dark:text-orange-400"],
+.dark [class*="dark:text-amber-300"],
+.dark [class*="dark:text-amber-400"],
+.dark [class*="text-amber-400"],
+.dark [class*="text-amber-500"],
 .dark [class*="text-[#4A53FA]"],
 .dark [class*="text-[#138EFF]"] {
-  color: #60A5FA !important;
-}
-
-.dark [class*="text-amber-400"],
-.dark [class*="dark:text-amber-400"],
-.dark [class*="text-amber-500"] {
-  color: #FBBF24 !important;
+  color: #FCEB3A !important;
 }
 
 .dark [class*="text-emerald-400"],
 .dark [class*="dark:text-emerald-400"] {
-  color: #34D399 !important;
+  color: #4ADE80 !important;
 }
 
 .dark [class*="text-rose-400"],
@@ -4312,40 +4415,52 @@ input, textarea, [contenteditable="true"], .selectable-text {
   color: #FB7185 !important;
 }
 
-/* High-Visibility Header and Sidebar Buttons in Dark Mode */
-.dark header button,
+/* High-Visibility Header Buttons in Dark Mode (keep explicit yellow CTA buttons untouched) */
+.dark header button:not([class*="dark:bg-[#FCEB3A]"]):not([class*="bg-[#FCEB3A]"]),
 .dark header [class*="dark:bg-[#18181D]"],
 .dark header [class*="dark:bg-[#151624]"],
 .dark header [class*="dark:bg-[#131522]"] {
-  background-color: rgba(255, 255, 255, 0.05) !important;
-  border-color: rgba(255, 255, 255, 0.09) !important;
-  color: #E2E8F0 !important;
+  background-color: #2E2E2E !important;
+  border-color: #4A4A4A !important;
+  color: #FFFFFF !important;
 }
-.dark header button:hover,
+.dark header button:not([class*="dark:bg-[#FCEB3A]"]):not([class*="bg-[#FCEB3A]"]):hover,
 .dark header [class*="dark:bg-[#18181D]"]:hover,
 .dark header [class*="dark:bg-[#151624]"]:hover,
 .dark header [class*="dark:bg-[#131522]"]:hover {
-  background-color: rgba(255, 255, 255, 0.1) !important;
-  border-color: rgba(255, 255, 255, 0.18) !important;
-  color: #FFFFFF !important;
+  background-color: #3A3A3A !important;
+  border-color: #FCEB3A !important;
+  color: #FCEB3A !important;
 }
-
+html.dark header button[class*="dark:bg-[#FCEB3A]"],
+html.dark header button[class*="bg-[#FCEB3A]"] {
+  background-image: none !important;
+  background-color: #FCEB3A !important;
+  border-color: #FCEB3A !important;
+  color: #141414 !important;
+  box-shadow: none !important;
+}
+html.dark header button[class*="dark:bg-[#FCEB3A]"] *,
+html.dark header button[class*="bg-[#FCEB3A]"] * {
+  color: #141414 !important;
+  stroke: #141414 !important;
+}
 
 /* 6. Form Inputs, Search Bars & Textareas */
 .dark input:not([type="checkbox"]):not([type="radio"]):not(.bg-transparent):not([class*="bg-transparent"]),
 .dark textarea:not(.bg-transparent):not([class*="bg-transparent"]),
 .dark select {
-  background-color: #0F1322 !important;
-  color: #F8FAFC !important;
-  border: 1px solid rgba(255, 255, 255, 0.1) !important;
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.4) !important;
+  background-color: #1B1B1B !important;
+  color: #FFFFFF !important;
+  border: 1px solid #424242 !important;
+  box-shadow: none !important;
 }
 
 .dark input:not(.bg-transparent):not([class*="bg-transparent"]):focus,
 .dark textarea:not(.bg-transparent):not([class*="bg-transparent"]):focus,
 .dark select:focus {
-  border-color: rgba(59, 130, 246, 0.6) !important;
-  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25), inset 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+  border-color: #FCEB3A !important;
+  box-shadow: 0 0 0 2px rgba(252, 235, 58, 0.22) !important;
 }
 
 .dark input.bg-transparent,
@@ -4358,33 +4473,33 @@ input, textarea, [contenteditable="true"], .selectable-text {
 
 .dark input::placeholder,
 .dark textarea::placeholder {
-  color: #64748B !important;
+  color: #8F8F8F !important;
 }
 
-/* 7. Modals & Drawers Backdrop & Sheet */
+/* 7. Modals & Drawers Backdrop */
 .dark .fixed.inset-0.bg-black\/50,
 .dark .fixed.inset-0.bg-black\/60,
 .dark .fixed.inset-0.bg-slate-900\/50,
 .dark .topic-drawer-backdrop {
-  background-color: rgba(15, 15, 15, 0.8) !important;
-  backdrop-filter: blur(20px) !important;
-  -webkit-backdrop-filter: blur(20px) !important;
+  background-color: rgba(0, 0, 0, 0.78) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
 }
 
-/* 8. Header & Sidebar Translucent Frost */
+/* 8. Header & Sidebar Matte Charcoal */
 .dark header {
-  background-color: rgba(9, 10, 18, 0.95) !important;
-  backdrop-filter: blur(24px) !important;
-  -webkit-backdrop-filter: blur(24px) !important;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+  background-color: #1A1A1A !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-bottom: 1px solid #3A3A3A !important;
+  box-shadow: none !important;
 }
 
 .dark aside {
-  background-color: rgba(8, 10, 16, 0.96) !important;
-  backdrop-filter: blur(28px) !important;
-  -webkit-backdrop-filter: blur(28px) !important;
-  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  background-color: #1A1A1A !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-right: 1px solid #3A3A3A !important;
 }
 
 aside nav,
@@ -4399,19 +4514,19 @@ aside [role="navigation"] div {
   border-color: transparent !important;
   box-shadow: none !important;
 }
-.dark aside nav button:hover,
-.dark aside [role="navigation"] button:hover {
-  background-color: rgba(255, 255, 255, 0.06) !important;
+.dark aside nav button:hover:not([data-sidebar-active="true"]),
+.dark aside [role="navigation"] button:hover:not([data-sidebar-active="true"]) {
+  background-color: #2E2E2E !important;
 }
 
 /* 9. Floating Mobile Nav */
 .dark nav[aria-label*="Mobile"] > div,
 .dark nav[aria-label*="Floating"] > div {
-  background-color: rgba(15, 19, 34, 0.92) !important;
-  backdrop-filter: blur(28px) !important;
-  -webkit-backdrop-filter: blur(28px) !important;
-  border: 1px solid rgba(255, 255, 255, 0.1) !important;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.12) !important;
+  background-color: #242424 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid #4A4A4A !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65) !important;
 }
 
 /* 10. Ultra-Sleek Scrollbars in Dark Mode */
@@ -4420,14 +4535,205 @@ aside [role="navigation"] div {
   height: 6px;
 }
 .dark ::-webkit-scrollbar-track {
-  background: transparent;
+  background: #141414;
 }
 .dark ::-webkit-scrollbar-thumb {
-  background: #444444;
+  background: #525252;
   border-radius: 9999px;
 }
 .dark ::-webkit-scrollbar-thumb:hover {
-  background: #555555;
+  background: #FCEB3A;
+}
+
+/* 11. Flatten Dark-Mode Rainbow Tints & Gradients Across All Views/Cards (preserve active sidebar & reader) */
+html.dark [class*="dark:from-"]:not(button):not(aside *):not([data-sidebar-active="true"]):not(.pdf-reader-isolated *),
+html.dark [class*="dark:via-"]:not(button):not(aside *):not([data-sidebar-active="true"]):not(.pdf-reader-isolated *),
+html.dark [class*="dark:bg-gradient-"]:not(button):not(aside *):not([data-sidebar-active="true"]):not(.pdf-reader-isolated *) {
+  background-image: none !important;
+  background-color: #242424 !important;
+  border-color: #3F3F3F !important;
+  box-shadow: none !important;
+}
+
+html.dark [class*="dark:bg-indigo-"]:not(button):not(aside *):not([data-sidebar-active="true"]),
+html.dark [class*="dark:bg-purple-"]:not(button):not(aside *):not([data-sidebar-active="true"]),
+html.dark [class*="dark:bg-violet-"]:not(button):not(aside *):not([data-sidebar-active="true"]),
+html.dark [class*="dark:bg-blue-"]:not(button):not(aside *):not([data-sidebar-active="true"]),
+html.dark [class*="dark:bg-sky-"]:not(button):not(aside *):not([data-sidebar-active="true"]),
+html.dark [class*="dark:bg-orange-"]:not(button):not(aside *):not([data-sidebar-active="true"]),
+html.dark [class*="dark:bg-amber-"]:not(button):not(aside *):not([data-sidebar-active="true"]) {
+  background-image: none !important;
+  background-color: #1B1B1B !important;
+  border-color: #4A4A4A !important;
+  box-shadow: none !important;
+}
+
+/* Mock Tracker & Study Hub Hero Banners -> Matte Charcoal #242424 */
+html.dark .mock-hero-banner,
+html.dark .study-hub-hero-banner {
+  background-image: none !important;
+  background-color: #242424 !important;
+  border-color: #4A4A4A !important;
+  box-shadow: none !important;
+}
+html.dark .mock-hero-banner > div[class*="rounded-2xl"],
+html.dark .mock-hero-banner [class*="bg-white/"],
+html.dark .mock-hero-banner [class*="bg-slate-"],
+html.dark .mock-hero-banner [class*="bg-indigo-"],
+html.dark .mock-hero-banner [class*="bg-[#0"],
+html.dark .mock-hero-banner [class*="bg-[#1"] {
+  background-image: none !important;
+  background-color: #1B1B1B !important;
+  border-color: #3F3F3F !important;
+  box-shadow: none !important;
+}
+
+/* Active Sidebar Pill -> Always Solid #FCEB3A with Crisp #141414 Ink */
+html.dark aside [data-sidebar-active="true"],
+html.dark aside button[data-sidebar-active="true"],
+html.dark aside [data-sidebar-active="true"]:hover,
+html.dark aside button[data-sidebar-active="true"]:hover {
+  background-image: none !important;
+  background-color: #FCEB3A !important;
+  border: 1px solid #FCEB3A !important;
+  color: #141414 !important;
+  box-shadow: none !important;
+}
+html.dark aside [data-sidebar-active="true"] *,
+html.dark aside button[data-sidebar-active="true"] * {
+  color: #141414 !important;
+  stroke: #141414 !important;
+}
+
+/* Header Install App Button -> Crisp High-Contrast #FCEB3A Outline */
+html.dark header button[aria-label="Install App"] {
+  background-color: #2E2E2E !important;
+  border: 1px solid #FCEB3A !important;
+  color: #FCEB3A !important;
+}
+html.dark header button[aria-label="Install App"] * {
+  color: #FCEB3A !important;
+  stroke: #FCEB3A !important;
+}
+html.dark header button[aria-label="Install App"]:hover {
+  background-color: #FCEB3A !important;
+  color: #141414 !important;
+}
+html.dark header button[aria-label="Install App"]:hover * {
+  color: #141414 !important;
+  stroke: #141414 !important;
+}
+
+/* 12. Solid Primary Accent CTAs, Active Tabs & Pills -> #FCEB3A Yellow with #141414 Ink */
+html.dark .wc-active-pill,
+html.dark .wc-tool-tab-active,
+html.dark button[class*="bg-[#7AA2F7]"],
+html.dark button[class*="dark:bg-[#7AA2F7]"],
+html.dark button[class*="bg-orange-500"]:not([class*="/"]),
+html.dark button[class*="bg-orange-600"]:not([class*="/"]),
+html.dark button[class*="bg-[#EA580C]"]:not([class*="/"]),
+html.dark button[class*="bg-[#F97316]"]:not([class*="/"]),
+html.dark button[class*="bg-indigo-600"]:not([class*="/"]),
+html.dark button[class*="bg-indigo-500"]:not([class*="/"]),
+html.dark button[class*="bg-purple-600"]:not([class*="/"]),
+html.dark button[class*="bg-blue-600"]:not([class*="/"]),
+html.dark button[class*="from-[#F97316]"]:not([class*="/"]),
+html.dark button[class*="from-orange-500"]:not([class*="/"]),
+html.dark button[class*="from-amber-500"]:not([class*="/"]),
+html.dark button[class*="from-indigo-600"]:not([class*="/"]),
+html.dark button[class*="from-purple-600"]:not([class*="/"]),
+html.dark button[class*="from-blue-600"]:not([class*="/"]),
+html.dark button[class*="from-violet-600"]:not([class*="/"]),
+html.dark a[class*="from-[#F97316]"]:not([class*="/"]),
+html.dark a[class*="from-orange-500"]:not([class*="/"]),
+html.dark a[class*="bg-orange-500"]:not([class*="/"]),
+html.dark a[class*="bg-orange-600"]:not([class*="/"]),
+html.dark span[class*="bg-[#EA580C]"]:not([class*="/"]),
+html.dark span[class*="bg-orange-500"]:not([class*="/"]),
+html.dark span[class*="bg-orange-600"]:not([class*="/"]),
+html.dark span[class*="bg-indigo-600"]:not([class*="/"]) {
+  background-image: none !important;
+  background-color: #FCEB3A !important;
+  border-color: #FCEB3A !important;
+  color: #141414 !important;
+  font-weight: 800 !important;
+  box-shadow: none !important;
+}
+
+html.dark .wc-active-pill *,
+html.dark .wc-tool-tab-active *,
+html.dark button[class*="from-[#F97316]"]:not([class*="/"]) *,
+html.dark button[class*="from-orange-500"]:not([class*="/"]) *,
+html.dark button[class*="from-amber-500"]:not([class*="/"]) *,
+html.dark button[class*="from-indigo-600"]:not([class*="/"]) *,
+html.dark button[class*="from-purple-600"]:not([class*="/"]) *,
+html.dark button[class*="from-blue-600"]:not([class*="/"]) *,
+html.dark button[class*="from-violet-600"]:not([class*="/"]) *,
+html.dark button[class*="bg-orange-500"]:not([class*="/"]) *,
+html.dark button[class*="bg-orange-600"]:not([class*="/"]) *,
+html.dark button[class*="bg-[#EA580C]"]:not([class*="/"]) *,
+html.dark button[class*="bg-[#F97316]"]:not([class*="/"]) *,
+html.dark button[class*="bg-indigo-600"]:not([class*="/"]) *,
+html.dark button[class*="bg-indigo-500"]:not([class*="/"]) *,
+html.dark button[class*="bg-purple-600"]:not([class*="/"]) *,
+html.dark button[class*="bg-blue-600"]:not([class*="/"]) *,
+html.dark button[class*="dark:bg-[#7AA2F7]"] *,
+html.dark button[class*="bg-[#FCEB3A]"] *,
+html.dark button[class*="dark:bg-[#FCEB3A]"] *,
+html.dark a[class*="from-[#F97316]"]:not([class*="/"]) *,
+html.dark a[class*="from-orange-500"]:not([class*="/"]) * {
+  color: #141414 !important;
+  stroke: #141414;
+}
+
+html.dark .dark\:bg-\[\#0D101E\]\/95,
+html.dark [class*="dark:bg-[#0D101E]"] {
+  background-color: #242424 !important;
+  border-color: #3F3F3F !important;
+  box-shadow: none !important;
+}
+html.dark .wc-active-count {
+  background-color: rgba(20, 20, 20, 0.16) !important;
+  color: #141414 !important;
+}
+
+/* Active Pill/Tab with #FCEB3A Yellow -> Ensure nested text never stays white */
+html.dark span[class*="bg-[#EA580C]"],
+html.dark span[class*="bg-amber-600"] {
+  background-image: none !important;
+}
+html.dark .bg-\[\#EA580C\]\/90,
+html.dark .bg-amber-600\/90 {
+  background-color: #FCEB3A !important;
+  color: #141414 !important;
+  border-color: #FCEB3A !important;
+}
+html.dark [class*="h-full"][class*="from-orange-"],
+html.dark [class*="h-full"][class*="from-amber-"],
+html.dark [class*="h-full"][class*="from-indigo-"],
+html.dark [class*="h-full"][class*="from-purple-"],
+html.dark [class*="h-full"][class*="from-violet-"] {
+  background-image: none !important;
+  background-color: #FCEB3A !important;
+}
+
+html.dark button[class*="from-[#F97316]"]:not([class*="/"]):hover,
+html.dark button[class*="from-orange-500"]:not([class*="/"]):hover,
+html.dark button[class*="bg-indigo-600"]:not([class*="/"]):hover,
+html.dark button[class*="bg-purple-600"]:not([class*="/"]):hover,
+html.dark button[class*="bg-blue-600"]:not([class*="/"]):hover,
+html.dark button[class*="dark:bg-[#7AA2F7]"]:hover {
+  background-color: #FFF370 !important;
+  border-color: #FFF370 !important;
+}
+
+/* Keep hover border crisp yellow on interactive dark cards */
+html.dark [class*="dark:hover:border-orange-"]:hover,
+html.dark [class*="dark:hover:border-amber-"]:hover,
+html.dark [class*="dark:hover:border-indigo-"]:hover,
+html.dark [class*="dark:hover:border-purple-"]:hover,
+html.dark [class*="dark:hover:border-blue-"]:hover {
+  border-color: #FCEB3A !important;
 }
 
 /* ═══════════════════════════════════════════════════════════════
@@ -6188,28 +6494,28 @@ html.dark .fixed-prepositions-root .fixed-prep-english-text {
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-example-box {
-  background-color: rgba(14, 165, 233, 0.10) !important;
-  border-color: rgba(14, 165, 233, 0.25) !important;
+  background-color: #1B1B1B !important;
+  border-color: #3F3F3F !important;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-example-box .fixed-prep-example-label {
-  color: #38BDF8 !important;
+  color: #FCEB3A !important;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-example-text {
-  color: #F1F5F9 !important;
+  color: #FFFFFF !important;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-highlight {
-  background-color: rgba(251, 191, 36, 0.25) !important;
-  color: #FDE68A !important;
-  border: 1px solid rgba(251, 191, 36, 0.5) !important;
+  background-color: rgba(252, 235, 58, 0.18) !important;
+  color: #FCEB3A !important;
+  border: 1px solid rgba(252, 235, 58, 0.5) !important;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-context-box {
-  background-color: rgba(99, 102, 241, 0.15) !important;
-  border-color: rgba(99, 102, 241, 0.3) !important;
-  color: #C7D2FE !important;
+  background-color: #2A2A2A !important;
+  border-color: #4A4A4A !important;
+  color: #D4D4D4 !important;
 }
 
 html.dark .fixed-prepositions-root .fixed-prep-trap-box {
