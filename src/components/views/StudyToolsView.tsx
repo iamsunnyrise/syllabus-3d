@@ -1176,18 +1176,16 @@ const GA_TOPICS: GaTopic[] = [
     coverImage: '/ga-covers/salient-features.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
-      { label: '01. Lengthiest Written Constitution', detail: '395 Articles, 22 Parts, 8 Schedules (1950) -> 448 Articles, 25 Parts, 12 Schedules. Part VII deleted (7th CAA); 4 Parts added: IV-A (Duties), IX-A (Municipalities), IX-B (Co-operatives), XIV-A (Tribunals).' },
-      { label: '02. Parliamentary System & Amendment', detail: 'Party winning majority forms government (borrowed from UK). Formal change to law/document = Amendment. Written (India/USA, rigid) vs Unwritten (UK, flexible).' },
-      { label: '03. Federation with Strong Centre', detail: '3 Tiers (Union, State, Local Bodies). States derive authority directly from Constitution, not merely agents of Centre.' },
-      { label: '04. Federal vs Unitary Features', detail: 'Federal: Written/Supreme/Rigid Constitution, Independent Judiciary, Bicameralism, Dual Govt. Unitary: Single Constitution/Citizenship, Integrated Judiciary, All India Services, Emergency, Governor appointment.' },
-      { label: '05. Scholar Quotes on Federalism', detail: 'K.C. Wheare: "Quasi Federal". Ivor Jennings: "Federalism with centralising tendency". Granville Austin: "Cooperative Federalism". Morris Jones: "Bargaining Federalism".' },
-      { label: '06. Separation of Powers', detail: 'Legislative (Makes Laws - Parliament & Assemblies), Executive (Carries Out Laws - President/PM/Ministers/Bureaucracy), Judiciary (Evaluates Laws - Supreme Court & High Courts).' },
-      { label: '07. Master Trick: "TEARS OF OLD PM"', detail: 'T-Territory (1), E-Emoluments (2), A-Affirmation/Oath (3), R-Rajya Sabha seats (4), S-Scheduled Areas 10 States (5), O-Other Tribal 4 States (6), F-Federal 3 Lists (7), O-Official Languages (8), L-Land (9), D-Defection (10), P-Panchayat (11), M-Municipality (12).' },
-      { label: '08. Schedule 5 & 6 (Ladakh Demands)', detail: 'Sch 5: 10 States. Sch 6: 4 NE States (ATM² - Assam, Tripura, Meghalaya, Mizoram) with Autonomous District Councils (ADCs). Ladakh protests demanding 6th Schedule extension & statehood.' },
-      { label: '09. Schedule 7: Three Lists & 42nd CAA', detail: 'Union List (97->100), State List (66->61), Concurrent List (47->52). 42nd CAA 1976 transferred 5 subjects: Education, Forests, Weights/Measures, Wild Animals/Birds, Admin of Justice. Residuary powers with Parliament (Canada).' },
-      { label: '10. Schedule 8 & 11 Classical Languages', detail: '14->22 Languages (21st Sindhi, 71st NAMAK, 92nd BDSM, 96th Odia). 11 Classical Languages: 6 earlier (Tamil, Sanskrit, Telugu, Kannada, Malayalam, Odia) + 5 added in 2024 (Marathi, Pali, Prakrit, Assamese, Bengali).' }
+      { label: '01. Lengthiest, 4 Added Parts & Written', detail: '395 Articles, 22 Parts, 8 Schedules (1950) → >448 Articles, 25 Parts, 12 Schedules. Added Parts: IV-A (42nd), IX-A (74th), IX-B (97th), XIV-A (42nd); Part VII repealed (7th CAA 1956). Written (India) vs Unwritten (UK, Israel — Knesset).' },
+      { label: '02. Federalism & 4 Scholar Quotes', detail: '3-Tier Govt (Union, States, Local Bodies); borrowed from Canada. K.C. Wheare: "Quasi Federal"; Morris Jones: "Bargaining"; Granville Austin: "Cooperative"; Ivor Jennings: "Centralising tendency".' },
+      { label: '03. Federal vs Unitary & 3 Organs', detail: '7 Federal vs 7 Unitary features. Parliamentary form (UK: no strict separation) vs USA (strict separation). 3 Organs: Legislative (makes laws), Executive (carries out), Judiciary (evaluates).' },
+      { label: '04. Schedules 1–6 & Bodo Council', detail: 'Sch 1–4 (States/UTs, Emoluments, Oaths, RS seats). Sch 5: TAC 20 (3/4th ST MLAs), Art 244(1), 10 States. Sch 6: "ATM without Money" (no Manipur) — ADC 30 (26+4); Bodo Territorial Council 46 (40+6).' },
+      { label: '05. Schedule 7: Union, State & 5 Scenarios', detail: 'Union List (97→100), State List (66→61). Parliament legislates on State List: Art 250 (Emergency), Art 356 (President\'s Rule), Art 252 (2+ States), Art 253 (Treaty), Art 249 (RS Nat\'l Interest).' },
+      { label: '06. Concurrent, Repugnancy & 42nd CAA', detail: 'Concurrent List (47→52) + Doctrine of Repugnancy [Art 254(1)] + Residuary Powers (Parliament). 42nd CAA 1976 moved 5 subjects: Education, Forests, Weights/Measures, Wild Animals/Birds, Admin of Justice.' },
+      { label: '07. Schedules 8–12 & I. R. Coelho (2007)', detail: 'Sch 8 (14→22: 21st, 71st KMN, 92nd BDSM, 96th Odia). Sch 9 (1st CAA 1951; I. R. Coelho 2007 — review post-24 Apr 1973). Sch 10 (52nd Defection), Sch 11 (73rd, 29 matters), Sch 12 (74th, 18 matters).' },
+      { label: '08. Master Trick: "TEARS OF OLD PM"', detail: 'T-Territory (1), E-Emoluments (2), A-Affirmation (3), R-Rajya Sabha (4), S-Scheduled Areas (5), O-Other Tribal (6), F-Federal Lists (7), O-Official Langs (8), L-Land (9), D-Defection (10), P-Panchayats (11), M-Municipalities (12).' }
     ],
-    summaryNote: 'Trick for 12 Schedules: "TEARS OF OLD PM". 42nd CAA 1976 transferred 5 subjects from State to Concurrent List. Classical Languages updated to 11 in 2024.'
+    summaryNote: 'Latest Edition (Pages 2–8): 4 Added Parts + Part VII repealed; Israel Knesset; Bodo Council 46 (40+6); 5 State-List Scenarios (Art 249/250/252/253/356); Art 254(1) Repugnancy; I. R. Coelho (2007); TEARS OF OLD PM.'
   },
   {
     id: 'ga-polity-preamble',
