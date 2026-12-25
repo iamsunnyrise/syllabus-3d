@@ -1718,38 +1718,11 @@ html.is-fullscreen .icon-compress { display: block; }
   color: #ffffff;
 }
 
-/* Option Elimination */
+/* Option Elimination (right-click toggle) */
 .option-row.is-eliminated .option-label {
   opacity: 0.48;
   text-decoration: line-through;
   background: var(--surface);
-}
-
-.elim-btn {
-  width: 34px;
-  border-radius: 9px;
-  border: 1px solid var(--border);
-  background: var(--surface-2);
-  color: var(--muted);
-  font-size: 1rem;
-  font-weight: 700;
-  cursor: pointer;
-  flex-shrink: 0;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.elim-btn:hover {
-  border-color: var(--red-border);
-  color: var(--red);
-  background: var(--red-soft);
-}
-
-.option-row.is-eliminated .elim-btn {
-  color: var(--accent);
-  border-color: var(--accent-border);
-  background: var(--accent-soft);
 }
 
 /* Practice Mode Feedback */

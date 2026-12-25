@@ -745,18 +745,9 @@
         textWrap
       ]);
 
-      var elimBtn = el('button', {
-        type: 'button',
-        className: 'elim-btn',
-        'data-elim-index': String(i),
-        'aria-label': (isElim ? 'Restore option ' : 'Eliminate option ') + LETTERS[i],
-        title: isElim ? 'Restore option' : 'Eliminate option (or right-click)',
-        text: isElim ? '↺' : '×'
-      });
-
       listHost.appendChild(el('div', {
         className: 'option-row' + (isElim ? ' is-eliminated' : '')
-      }, [label, elimBtn]));
+      }, [label]));
     }
 
     // Practice Mode check answer UI
@@ -1724,16 +1715,10 @@
     $('seam-handle').addEventListener('click', togglePaletteHidden);
     $('btn-show-palette-pill').addEventListener('click', togglePaletteHidden);
 
-    // Options change & eliminate
+    // Options change & right-click eliminate
     $('q-options-list').addEventListener('change', function (e) {
       if (e.target.classList.contains('option-radio')) {
         selectOption(parseInt(e.target.value, 10));
-      }
-    });
-    $('q-options-list').addEventListener('click', function (e) {
-      var elim = e.target.closest('button[data-elim-index]');
-      if (elim) {
-        toggleEliminate(parseInt(elim.getAttribute('data-elim-index'), 10));
       }
     });
     $('q-options-list').addEventListener('contextmenu', function (e) {
