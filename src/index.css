@@ -3671,6 +3671,60 @@ html:not(.warm-cream) .study-hub-hero-banner .study-hub-pill-badge {
   color: #F1F5F9 !important;
 }
 
+/* Unified Matte Charcoal & #FCEB3A Dark Mode for Study Station Hero & KPI Tiles */
+html.dark .study-hub-hero-banner .study-hub-bento-tile {
+  background: #1B1B1B !important;
+  background-color: #1B1B1B !important;
+  background-image: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid #3F3F3F !important;
+  box-shadow: none !important;
+}
+html.dark .study-hub-hero-banner .study-hub-bento-tile:hover,
+html.dark .study-hub-hero-banner .study-hub-bento-tile.tile-active-course,
+html.dark .study-hub-hero-banner .study-hub-bento-tile.tile-active-test_series,
+html.dark .study-hub-hero-banner .study-hub-bento-tile.tile-active-pinned,
+html.dark .study-hub-hero-banner .study-hub-bento-tile.tile-active-custom {
+  background: #2E2E2E !important;
+  background-color: #2E2E2E !important;
+  background-image: none !important;
+  border-color: #FCEB3A !important;
+  box-shadow: none !important;
+}
+html.dark .study-hub-hero-banner .study-hub-tile-count {
+  color: #FFFFFF !important;
+  text-shadow: none !important;
+}
+html.dark .study-hub-hero-banner .study-hub-tile-label,
+html.dark .study-hub-hero-banner .tile-label-course,
+html.dark .study-hub-hero-banner .tile-label-test_series,
+html.dark .study-hub-hero-banner .tile-label-pinned,
+html.dark .study-hub-hero-banner .tile-label-custom {
+  color: #FCEB3A !important;
+  text-shadow: none !important;
+}
+html.dark .study-hub-hero-banner .study-hub-tile-sublabel {
+  color: #B5B5B5 !important;
+  text-shadow: none !important;
+}
+html.dark .study-hub-hero-banner .study-hub-add-btn {
+  background: #FCEB3A !important;
+  background-color: #FCEB3A !important;
+  background-image: none !important;
+  border-color: #FCEB3A !important;
+  color: #141414 !important;
+  box-shadow: none !important;
+}
+html.dark .study-hub-hero-banner .study-hub-add-btn:hover {
+  background: #FFF370 !important;
+  background-color: #FFF370 !important;
+}
+html.dark .study-hub-hero-banner .study-hub-add-btn * {
+  color: #141414 !important;
+  stroke: #141414 !important;
+}
+
 @keyframes pin-shake {
   0%, 100% { transform: translateX(0); }
   20%, 60% { transform: translateX(-9px); }

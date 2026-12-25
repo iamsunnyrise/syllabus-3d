@@ -15,6 +15,7 @@ import {
   Edit2,
   KeyRound,
   ArrowUpRight,
+  Layers,
   PenTool,
   Filter,
   X
@@ -37,9 +38,9 @@ export const getTrackBadgeClass = (track: ExamTrackCategory): string => {
     case 'coding':
       return 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/25';
     case 'ssc':
-      return 'bg-orange-500/10 dark:bg-sky-500/10 text-orange-800 dark:text-sky-300 border-orange-500/25 dark:border-sky-500/25';
+      return 'bg-orange-500/10 dark:bg-[#1B1B1B] text-orange-800 dark:text-[#FCEB3A] border-orange-500/25 dark:border-[#3F3F3F]';
     case 'banking':
-      return 'bg-amber-500/10 dark:bg-purple-500/10 text-amber-800 dark:text-purple-300 border-amber-500/25 dark:border-purple-500/25';
+      return 'bg-amber-500/10 dark:bg-[#1B1B1B] text-amber-800 dark:text-[#D4D4D4] border-amber-500/25 dark:border-[#3F3F3F]';
     case 'upsc':
       return 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/25';
     case 'railway':
@@ -511,7 +512,7 @@ export const PlatformLogo: React.FC<PlatformLogoProps> = ({
 
   return (
     <div
-      className={`relative rounded-xl sm:rounded-2xl flex items-center justify-center shrink-0 border transition-all duration-300 group-hover:scale-105 shadow-2xs overflow-hidden ${className || 'w-11 h-11'}`}
+      className={`relative rounded-xl sm:rounded-2xl flex items-center justify-center shrink-0 border transition-all duration-300 group-hover:scale-105 shadow-2xs overflow-hidden dark:!bg-white/95 dark:!border-[#4A4A4A] ${className || 'w-11 h-11'}`}
       style={{
         backgroundColor: `${accentColor}12`,
         borderColor: `${accentColor}30`
@@ -549,19 +550,19 @@ export const getCategoryMeta = (category: string, customName?: string) => {
       return {
         label: 'Course Batch',
         icon: <GraduationCap className="w-3 h-3 stroke-[2.2]" />,
-        badgeClass: 'bg-amber-500/12 dark:bg-purple-500/15 text-amber-900 dark:text-purple-200 border-amber-500/30 dark:border-purple-500/35'
+        badgeClass: 'bg-amber-500/12 dark:!bg-[#1B1B1B] text-amber-900 dark:!text-[#FCEB3A] border-amber-500/30 dark:!border-[#3F3F3F]'
       };
     case 'test_series':
       return {
         label: 'Mock Series',
         icon: <FileCheck2 className="w-3 h-3 stroke-[2.2]" />,
-        badgeClass: 'bg-orange-500/12 dark:bg-sky-500/15 text-orange-900 dark:text-sky-200 border-orange-500/30 dark:border-sky-500/35'
+        badgeClass: 'bg-orange-500/12 dark:!bg-[#1B1B1B] text-orange-900 dark:!text-[#FCEB3A] border-orange-500/30 dark:!border-[#3F3F3F]'
       };
     case 'reference':
       return {
         label: 'Reference Tool',
         icon: <BookOpen className="w-3 h-3 stroke-[2.2]" />,
-        badgeClass: 'bg-emerald-500/10 dark:bg-emerald-500/15 text-emerald-800 dark:text-emerald-200 border-emerald-500/30 dark:border-emerald-500/35'
+        badgeClass: 'bg-emerald-500/10 dark:bg-[#1B1B1B] text-emerald-800 dark:text-[#D4D4D4] border-emerald-500/30 dark:border-[#3F3F3F]'
       };
     default:
       return {
@@ -769,47 +770,60 @@ export const PlatformsView: React.FC = () => {
       {/* 1. HERO BENTO BANNER WITH 3D AMBIENT NODES (Sleek Executive Cockpit) */}
       <div className={`study-hub-hero-banner p-4 sm:p-6 rounded-3xl relative overflow-hidden transition-all duration-500 border ${
         isDark
-          ? 'bg-gradient-to-br from-[#0E111E] via-[#090B15] to-[#060810] border-white/[0.10] shadow-[0_20px_50px_rgba(0,0,0,0.7)] text-white'
+          ? 'bg-[#242424] border-[#4A4A4A] shadow-none text-white'
           : isWarmCream
             ? 'bg-gradient-to-br from-[#0E111E] via-[#090B15] to-[#060810] border-amber-400/35 shadow-[0_20px_50px_rgba(30,25,8,0.35)] text-white'
             : 'bg-gradient-to-br from-[#0F172A] via-[#131C31] to-[#080C17] border-slate-700/60 shadow-[0_16px_40px_rgba(15,23,42,0.22)] text-white'
       }`}>
+        {isDark && <div className="absolute top-0 inset-x-0 h-[2px] bg-[#FCEB3A] pointer-events-none z-10" />}
         
-        {/* Full High-Fidelity 3D Portal Artwork (Feathered left edge — zero vertical seam) */}
-        <div
-          className="absolute right-0 top-0 bottom-0 w-full sm:w-4/5 md:w-3/5 lg:w-[52%] pointer-events-none overflow-hidden flex items-center justify-end z-0"
-          style={{
-            WebkitMaskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.45) 32%, black 75%)',
-            maskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.45) 32%, black 75%)'
-          }}
-        >
-          <img
-            src="/study_hub_banner.png"
-            alt="Connected Study Portals"
-            className="h-[110%] sm:h-[122%] w-auto max-w-none object-contain object-right-bottom sm:object-right translate-y-1 sm:translate-y-0 opacity-25 sm:opacity-80 select-none transition-opacity duration-700"
-            loading="eager"
-            decoding="async"
-            width={600}
-            height={320}
-          />
-        </div>
+        {/* Full High-Fidelity 3D Portal Artwork (Hidden in matte charcoal dark mode) */}
+        {!isDark && (
+          <>
+            <div
+              className="absolute right-0 top-0 bottom-0 w-full sm:w-4/5 md:w-3/5 lg:w-[52%] pointer-events-none overflow-hidden flex items-center justify-end z-0"
+              style={{
+                WebkitMaskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.45) 32%, black 75%)',
+                maskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.45) 32%, black 75%)'
+              }}
+            >
+              <img
+                src="/study_hub_banner.png"
+                alt="Connected Study Portals"
+                className="h-[110%] sm:h-[122%] w-auto max-w-none object-contain object-right-bottom sm:object-right translate-y-1 sm:translate-y-0 opacity-25 sm:opacity-80 select-none transition-opacity duration-700"
+                loading="eager"
+                decoding="async"
+                width={600}
+                height={320}
+              />
+            </div>
 
-        {/* Multi-layered Smooth Vignette & Legibility Gradients */}
-        <div className="absolute inset-0 pointer-events-none z-0 bg-gradient-to-r from-[#090B15] via-[#090B15]/75 md:via-[#090B15]/45 to-transparent" />
-        <div className="absolute inset-0 pointer-events-none z-0 bg-gradient-to-t from-[#060810]/70 via-transparent to-transparent" />
-        
-        {/* Atmospheric Ambient Glow Accents */}
-        <div className="absolute -top-24 left-1/4 w-96 h-96 bg-amber-500/[0.12] rounded-full blur-[110px] pointer-events-none" />
-        <div className="absolute -bottom-24 right-16 w-80 h-80 bg-indigo-500/[0.12] rounded-full blur-[100px] pointer-events-none" />
+            {/* Multi-layered Smooth Vignette & Legibility Gradients */}
+            <div className="absolute inset-0 pointer-events-none z-0 bg-gradient-to-r from-[#090B15] via-[#090B15]/75 md:via-[#090B15]/45 to-transparent" />
+            <div className="absolute inset-0 pointer-events-none z-0 bg-gradient-to-t from-[#060810]/70 via-transparent to-transparent" />
+            
+            {/* Atmospheric Ambient Glow Accents */}
+            <div className="absolute -top-24 left-1/4 w-96 h-96 bg-amber-500/[0.12] rounded-full blur-[110px] pointer-events-none" />
+            <div className="absolute -bottom-24 right-16 w-80 h-80 bg-indigo-500/[0.12] rounded-full blur-[100px] pointer-events-none" />
+          </>
+        )}
 
         <div className="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-4 sm:gap-5">
           <div className="space-y-2.5 max-w-xl">
-            {/* Single Clean Target Exam Pill (2nd redundant pill removed) */}
+            {/* Single Clean Target Exam Pill */}
             <div className="flex items-center gap-2 flex-wrap">
-              <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/15 border border-amber-400/30 text-amber-100 backdrop-blur-md shadow-xs select-none">
+              <span className={`inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold backdrop-blur-md shadow-xs select-none border ${
+                isDark
+                  ? 'bg-[#1B1B1B] border-[#4A4A4A] text-[#FCEB3A]'
+                  : 'bg-amber-500/15 border-amber-400/30 text-amber-100'
+              }`}>
                 <span className="text-sm">{activeTrackMeta.icon}</span>
                 <span>Target: <strong className="text-white font-black">{currentExam?.name || 'SSC CGL 2026'}</strong></span>
-                <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded-md bg-amber-400/20 text-amber-300 font-black">
+                <span className={`text-[10px] uppercase font-mono px-1.5 py-0.5 rounded-md font-black ${
+                  isDark
+                    ? 'bg-[#FCEB3A] text-[#141414]'
+                    : 'bg-amber-400/20 text-amber-300'
+                }`}>
                   {activeTrackMeta.shortLabel}
                 </span>
               </span>
@@ -818,22 +832,34 @@ export const PlatformsView: React.FC = () => {
             {/* Title with Badge Icon and Hub Chip */}
             <div className="flex items-center gap-3.5">
               <div className="relative shrink-0">
-                <SectionBadgeIcon section="platforms" size="md" />
-                <div className="absolute -inset-1 rounded-2xl bg-gradient-to-r from-amber-500/25 to-orange-500/20 blur-sm pointer-events-none -z-10" />
+                {isDark ? (
+                  <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-[#1B1B1B] border border-[#4A4A4A] flex items-center justify-center text-[#FCEB3A]">
+                    <Layers className="w-5 h-5 sm:w-6 sm:h-6 stroke-[2.2]" />
+                  </div>
+                ) : (
+                  <>
+                    <SectionBadgeIcon section="platforms" size="md" />
+                    <div className="absolute -inset-1 rounded-2xl bg-gradient-to-r from-amber-500/25 to-orange-500/20 blur-sm pointer-events-none -z-10" />
+                  </>
+                )}
               </div>
               <div>
                 <h1 className="study-hub-banner-title text-xl sm:text-2xl md:text-3xl font-black text-white font-sans tracking-tight leading-tight flex items-center gap-2.5">
-                  <span style={{ color: '#FFFFFF', textShadow: '0 2px 8px rgba(0,0,0,0.7)' }}>Study Station</span>
+                  <span style={{ color: '#FFFFFF', textShadow: isDark ? 'none' : '0 2px 8px rgba(0,0,0,0.7)' }}>Study Station</span>
                   <span
-                    className="text-[10px] sm:text-xs font-bold font-mono px-2 py-0.5 rounded-md bg-amber-500/15 border border-amber-400/30 uppercase tracking-wider hidden xs:inline-block"
-                    style={{ color: '#FCD34D' }}
+                    className={`text-[10px] sm:text-xs font-bold font-mono px-2 py-0.5 rounded-md uppercase tracking-wider hidden xs:inline-block border ${
+                      isDark
+                        ? 'bg-[#1B1B1B] border-[#4A4A4A] text-[#FCEB3A]'
+                        : 'bg-amber-500/15 border-amber-400/30'
+                    }`}
+                    style={{ color: isDark ? '#FCEB3A' : '#FCD34D' }}
                   >
                     HUB
                   </span>
                 </h1>
                 <p
                   className="study-hub-banner-subtitle text-xs sm:text-[13px] font-medium leading-snug mt-1 max-w-md"
-                  style={{ color: '#CBD5E1', textShadow: '0 1px 4px rgba(0,0,0,0.85)' }}
+                  style={{ color: isDark ? '#B5B5B5' : '#CBD5E1', textShadow: isDark ? 'none' : '0 1px 4px rgba(0,0,0,0.85)' }}
                 >
                   Target-tailored study tools &amp; portals for {currentExam?.name || 'your preparation'}.
                 </p>
@@ -841,11 +867,15 @@ export const PlatformsView: React.FC = () => {
             </div>
           </div>
 
-          {/* CTA: Signature Amber-Gold Add Platform Button */}
+          {/* CTA: Add Platform Button */}
           <div className="flex items-center gap-2 shrink-0">
             <button
               onClick={handleOpenAdd}
-              className="study-hub-add-btn group flex items-center gap-2 py-2.5 px-4 sm:px-5 text-xs sm:text-[13px] rounded-xl font-black cursor-pointer active:scale-95 transition-all duration-200 border bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 text-slate-950 border-amber-300/50 shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.5),0_8px_24px_-4px_rgba(245,158,11,0.45)] hover:shadow-[inset_0_1px_2px_rgba(255,255,255,0.7),0_12px_28px_-4px_rgba(245,158,11,0.6)] hover:brightness-105"
+              className={`study-hub-add-btn group flex items-center gap-2 py-2.5 px-4 sm:px-5 text-xs sm:text-[13px] rounded-xl font-black cursor-pointer active:scale-95 transition-all duration-200 border ${
+                isDark
+                  ? 'bg-[#FCEB3A] hover:bg-[#FFF370] text-[#141414] border-[#FCEB3A] shadow-none'
+                  : 'bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 text-slate-950 border-amber-300/50 shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.5),0_8px_24px_-4px_rgba(245,158,11,0.45)] hover:shadow-[inset_0_1px_2px_rgba(255,255,255,0.7),0_12px_28px_-4px_rgba(245,158,11,0.6)] hover:brightness-105'
+              }`}
             >
               <Plus className="w-4 h-4 stroke-[2.8] transition-transform duration-200 group-hover:rotate-90" />
               <span>Add Platform</span>
@@ -853,16 +883,16 @@ export const PlatformsView: React.FC = () => {
           </div>
         </div>
 
-        {/* Interactive KPI Filter Tiles (Sleek Cockpit Glass) */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3.5 mt-5 pt-4 border-t border-white/[0.08] relative z-10">
+        {/* Interactive KPI Filter Tiles */}
+        <div className={`grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3.5 mt-5 pt-4 border-t relative z-10 ${isDark ? 'border-[#3A3A3A]' : 'border-white/[0.08]'}`}>
           
           {/* 1. Courses Tile */}
           <div
             onClick={() => handleKpiFilter('course')}
             title="Filter by Courses (Video Batches & Lectures)"
-            className={`study-hub-bento-tile ${selectedCategory === 'course' ? 'tile-active-course ring-1 ring-purple-400/60 -translate-y-0.5' : 'hover:-translate-y-0.5'} p-3 sm:p-3.5 rounded-2xl transition-all duration-200 flex items-center gap-3 cursor-pointer group active:scale-95 select-none border border-white/[0.08] hover:border-purple-400/45 shadow-md backdrop-blur-xl`}
+            className={`study-hub-bento-tile ${selectedCategory === 'course' ? (isDark ? 'tile-active-course ring-1 ring-[#FCEB3A]' : 'tile-active-course ring-1 ring-purple-400/60 -translate-y-0.5') : 'hover:-translate-y-0.5'} p-3 sm:p-3.5 rounded-2xl transition-all duration-200 flex items-center gap-3 cursor-pointer group active:scale-95 select-none border ${isDark ? 'border-[#3F3F3F] hover:border-[#FCEB3A]' : 'border-white/[0.08] hover:border-purple-400/45 shadow-md backdrop-blur-xl'}`}
           >
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-purple-500/20 text-purple-300 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform border border-purple-400/30">
+            <div className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform border ${isDark ? 'bg-[#2E2E2E] text-[#FCEB3A] border-[#4A4A4A]' : 'bg-purple-500/20 text-purple-300 border-purple-400/30'}`}>
               <GraduationCap className="w-5 h-5 stroke-[2.2]" />
             </div>
             <div className="min-w-0 flex-1">
@@ -901,9 +931,9 @@ export const PlatformsView: React.FC = () => {
           <div
             onClick={() => handleKpiFilter('test_series')}
             title="Filter by Mock Series & Test Portals"
-            className={`study-hub-bento-tile ${selectedCategory === 'test_series' ? 'tile-active-test_series ring-1 ring-sky-400/60 -translate-y-0.5' : 'hover:-translate-y-0.5'} p-3 sm:p-3.5 rounded-2xl transition-all duration-200 flex items-center gap-3 cursor-pointer group active:scale-95 select-none border border-white/[0.08] hover:border-sky-400/45 shadow-md backdrop-blur-xl`}
+            className={`study-hub-bento-tile ${selectedCategory === 'test_series' ? (isDark ? 'tile-active-test_series ring-1 ring-[#FCEB3A]' : 'tile-active-test_series ring-1 ring-sky-400/60 -translate-y-0.5') : 'hover:-translate-y-0.5'} p-3 sm:p-3.5 rounded-2xl transition-all duration-200 flex items-center gap-3 cursor-pointer group active:scale-95 select-none border ${isDark ? 'border-[#3F3F3F] hover:border-[#FCEB3A]' : 'border-white/[0.08] hover:border-sky-400/45 shadow-md backdrop-blur-xl'}`}
           >
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-sky-500/20 text-sky-300 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform border border-sky-400/30">
+            <div className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform border ${isDark ? 'bg-[#2E2E2E] text-[#FCEB3A] border-[#4A4A4A]' : 'bg-sky-500/20 text-sky-300 border-sky-400/30'}`}>
               <FileCheck2 className="w-5 h-5 stroke-[2.2]" />
             </div>
             <div className="min-w-0 flex-1">
@@ -942,9 +972,9 @@ export const PlatformsView: React.FC = () => {
           <div
             onClick={() => handleKpiFilter('pinned')}
             title="Filter by Pinned Platforms (Priority Access)"
-            className={`study-hub-bento-tile ${selectedCategory === 'pinned' ? 'tile-active-pinned ring-1 ring-amber-400/60 -translate-y-0.5' : 'hover:-translate-y-0.5'} p-3 sm:p-3.5 rounded-2xl transition-all duration-200 flex items-center gap-3 cursor-pointer group active:scale-95 select-none border border-white/[0.08] hover:border-amber-400/45 shadow-md backdrop-blur-xl`}
+            className={`study-hub-bento-tile ${selectedCategory === 'pinned' ? (isDark ? 'tile-active-pinned ring-1 ring-[#FCEB3A]' : 'tile-active-pinned ring-1 ring-amber-400/60 -translate-y-0.5') : 'hover:-translate-y-0.5'} p-3 sm:p-3.5 rounded-2xl transition-all duration-200 flex items-center gap-3 cursor-pointer group active:scale-95 select-none border ${isDark ? 'border-[#3F3F3F] hover:border-[#FCEB3A]' : 'border-white/[0.08] hover:border-amber-400/45 shadow-md backdrop-blur-xl'}`}
           >
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform border border-amber-400/30">
+            <div className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform border ${isDark ? 'bg-[#2E2E2E] text-[#FCEB3A] border-[#4A4A4A]' : 'bg-amber-500/20 text-amber-300 border-amber-400/30'}`}>
               <Bookmark className="w-5 h-5 stroke-[2.2]" />
             </div>
             <div className="min-w-0 flex-1">
@@ -983,9 +1013,9 @@ export const PlatformsView: React.FC = () => {
           <div
             onClick={() => handleKpiFilter('custom')}
             title="Filter by Custom Added Portals"
-            className={`study-hub-bento-tile ${selectedCategory === 'custom' ? 'tile-active-custom ring-1 ring-emerald-400/60 -translate-y-0.5' : 'hover:-translate-y-0.5'} p-3 sm:p-3.5 rounded-2xl transition-all duration-200 flex items-center gap-3 cursor-pointer group active:scale-95 select-none border border-white/[0.08] hover:border-emerald-400/45 shadow-md backdrop-blur-xl`}
+            className={`study-hub-bento-tile ${selectedCategory === 'custom' ? (isDark ? 'tile-active-custom ring-1 ring-[#FCEB3A]' : 'tile-active-custom ring-1 ring-emerald-400/60 -translate-y-0.5') : 'hover:-translate-y-0.5'} p-3 sm:p-3.5 rounded-2xl transition-all duration-200 flex items-center gap-3 cursor-pointer group active:scale-95 select-none border ${isDark ? 'border-[#3F3F3F] hover:border-[#FCEB3A]' : 'border-white/[0.08] hover:border-emerald-400/45 shadow-md backdrop-blur-xl'}`}
           >
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform border border-emerald-400/30">
+            <div className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform border ${isDark ? 'bg-[#2E2E2E] text-[#FCEB3A] border-[#4A4A4A]' : 'bg-emerald-500/20 text-emerald-300 border-emerald-400/30'}`}>
               <PenTool className="w-5 h-5 stroke-[2.2]" />
             </div>
             <div className="min-w-0 flex-1">
@@ -1026,17 +1056,17 @@ export const PlatformsView: React.FC = () => {
         className="p-3.5 sm:p-4 rounded-2xl border shadow-lg space-y-3 backdrop-blur-xl transition-all"
         style={{
           background: isDark
-            ? 'linear-gradient(135deg, rgba(15, 19, 36, 0.95) 0%, rgba(10, 13, 26, 0.95) 100%)'
+            ? '#242424'
             : isWarmCream
               ? '#FFFDF8'
               : 'linear-gradient(135deg, #FFFFFF 0%, #FFFDF9 58%, #FFF4E8 100%)',
           borderColor: isDark
-            ? 'rgba(255, 255, 255, 0.1)'
+            ? '#3F3F3F'
             : isWarmCream
               ? '#EAD9BC'
               : 'rgba(251, 146, 60, 0.35)',
           boxShadow: isDark
-            ? '0 8px 30px rgba(0, 0, 0, 0.4)'
+            ? 'none'
             : isWarmCream
               ? '0 8px 24px -4px rgba(56, 55, 13, 0.08)'
               : '0 10px 28px -6px rgba(234, 88, 12, 0.10), 0 2px 6px rgba(15, 23, 42, 0.03)'
@@ -1044,7 +1074,7 @@ export const PlatformsView: React.FC = () => {
       >
         {/* Row 0: Target Exam Track Scope */}
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 pb-2.5 border-b border-orange-200/70 dark:border-white/10 warm-cream:border-[#EAD9BC]">
-          <div className="flex items-center gap-1.5 overflow-x-auto w-full sm:w-auto py-0.5 scrollbar-thin">
+          <div className="flex flex-wrap items-center gap-1.5 w-full sm:w-auto py-0.5">
             <span className="text-[11px] font-mono font-bold text-stone-600 dark:text-slate-400 uppercase tracking-wider shrink-0 mr-1 flex items-center gap-1">
               <span>🎯 Exam Track:</span>
             </span>
@@ -1246,12 +1276,12 @@ export const PlatformsView: React.FC = () => {
               placeholder="Search platforms or URLs..."
               style={{
                 background: isDark
-                  ? 'rgba(255, 255, 255, 0.05)'
+                  ? '#1B1B1B'
                   : isWarmCream
                     ? '#F8FAFC'
                     : 'linear-gradient(180deg, #FFFFFF 0%, #FFF9F2 100%)',
                 borderColor: isDark
-                  ? 'rgba(255, 255, 255, 0.12)'
+                  ? '#424242'
                   : isWarmCream
                     ? '#CBD5E1'
                     : '#FED7AA',
@@ -1336,9 +1366,11 @@ export const PlatformsView: React.FC = () => {
                     isSelected
                       ? isLight
                         ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] text-white shadow-[0_6px_16px_rgba(194,65,12,0.28)] border-[#C2410C]'
-                        : 'bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-md shadow-blue-500/25 border-blue-400/40'
+                        : isDark
+                          ? 'bg-[#FCEB3A] text-[#141414] border-[#FCEB3A] font-black shadow-none'
+                          : 'bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-md shadow-blue-500/25 border-blue-400/40'
                       : isDark
-                        ? 'bg-white/[0.05] hover:bg-white/[0.1] text-slate-300 hover:text-white border-white/10 hover:border-white/20'
+                        ? 'bg-[#1B1B1B] hover:bg-[#2E2E2E] text-[#D4D4D4] hover:text-white border-[#3F3F3F] hover:border-[#FCEB3A]'
                         : isLight
                           ? 'bg-gradient-to-b from-white to-[#FFF7ED] hover:from-[#FFF7ED] hover:to-[#FFEDD5] text-stone-700 hover:text-orange-900 border-orange-200/85 hover:border-orange-300'
                           : 'bg-slate-100 hover:bg-slate-200/80 text-slate-700 hover:text-slate-900 border-slate-200'
@@ -1346,7 +1378,7 @@ export const PlatformsView: React.FC = () => {
                   style={
                     isSelected
                       ? {
-                          color: isWarmCream ? '#121104' : (isDark ? '#020617' : '#FFFFFF')
+                          color: isWarmCream ? '#121104' : (isDark ? '#141414' : '#FFFFFF')
                         }
                       : undefined
                   }
@@ -1356,7 +1388,7 @@ export const PlatformsView: React.FC = () => {
                     style={
                       isSelected
                         ? {
-                            color: isWarmCream ? '#121104' : (isDark ? '#020617' : '#FFFFFF')
+                            color: isWarmCream ? '#121104' : (isDark ? '#141414' : '#FFFFFF')
                           }
                         : undefined
                     }
@@ -1370,18 +1402,18 @@ export const PlatformsView: React.FC = () => {
                           ? isWarmCream
                             ? 'bg-[#121104]/15 text-[#121104]'
                             : isDark
-                              ? 'bg-slate-900/15 text-slate-950'
+                              ? 'bg-black/15 text-[#141414]'
                               : 'bg-white/25 text-white'
                           : isWarmCream
                             ? 'bg-[#EAD9BC] text-[#38370D]'
                             : isLight
                               ? 'bg-orange-100/85 text-orange-800'
-                              : 'bg-slate-200 dark:bg-slate-700/80 text-slate-700 dark:text-slate-200'
+                              : 'bg-[#2E2E2E] text-[#D4D4D4]'
                       }`}
                       style={
                         isSelected
                           ? {
-                              color: isWarmCream ? '#121104' : (isDark ? '#020617' : '#FFFFFF')
+                              color: isWarmCream ? '#121104' : (isDark ? '#141414' : '#FFFFFF')
                             }
                           : undefined
                       }
@@ -1488,9 +1520,9 @@ export const PlatformsView: React.FC = () => {
                     handleDirectLaunch(platform.url);
                   }
                 }}
-                className={`group relative rounded-2xl transition-all duration-200 select-none flex flex-col justify-between p-4 sm:p-4.5 border cursor-pointer active:scale-[0.99] shadow-md hover:shadow-xl hover:-translate-y-0.5 ${
+                className={`group relative rounded-2xl transition-all duration-200 select-none flex flex-col justify-between p-4 sm:p-4.5 border cursor-pointer active:scale-[0.99] hover:-translate-y-0.5 ${
                   isDark
-                    ? 'bg-gradient-to-b from-[#101426] to-[#0A0D18] border-white/10 hover:border-blue-400/50 shadow-[0_4px_20px_rgba(0,0,0,0.4)] hover:shadow-[0_16px_40px_rgba(0,0,0,0.65)]'
+                    ? 'bg-[#242424] border-[#3F3F3F] hover:border-[#FCEB3A] shadow-none'
                     : isWarmCream
                       ? 'bg-[#FFFDF8] hover:bg-white border-[#EAD9BC] hover:border-[#D49B28] shadow-[0_2px_12px_rgba(28,27,5,0.04)] hover:shadow-[0_10px_24px_rgba(212,155,40,0.12)]'
                       : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF4E8] hover:from-white hover:to-[#FFEDD5]/75 border-orange-200/85 hover:border-orange-400/85 shadow-[0_4px_18px_-4px_rgba(234,88,12,0.09),0_2px_6px_rgba(15,23,42,0.03)] hover:shadow-[0_14px_30px_-6px_rgba(234,88,12,0.18)]'
@@ -1515,13 +1547,13 @@ export const PlatformsView: React.FC = () => {
                         {/* Title */}
                         <div className="flex items-center gap-2">
                           <h2
-                            className="text-base sm:text-[17px] font-bold text-stone-900 dark:text-white truncate font-sans tracking-tight group-hover:text-orange-700 dark:group-hover:text-primary-400 transition-colors"
+                            className="text-base sm:text-[17px] font-bold text-stone-900 dark:text-white truncate font-sans tracking-tight group-hover:text-orange-700 dark:group-hover:text-[#FCEB3A] transition-colors"
                             title={platform.name}
                           >
                             {formatTitleCase(platform.name)}
                           </h2>
                           {platform.pinned && (
-                            <span className="w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_6px_#FBBF24] shrink-0" title="Pinned Platform" />
+                            <span className="w-2 h-2 rounded-full bg-amber-400 dark:bg-[#FCEB3A] shadow-[0_0_6px_#FBBF24] dark:shadow-none shrink-0" title="Pinned Platform" />
                           )}
                         </div>
 
@@ -1558,7 +1590,7 @@ export const PlatformsView: React.FC = () => {
                         onClick={(e) => handleTogglePin(e, platform.id)}
                         className={`w-7 h-7 sm:w-8 sm:h-8 rounded-lg flex items-center justify-center transition-all cursor-pointer active:scale-90 border ${
                           platform.pinned
-                            ? 'bg-amber-400 text-slate-950 font-bold border-amber-500 shadow-xs'
+                            ? 'bg-amber-400 dark:!bg-[#FCEB3A] text-slate-950 dark:!text-[#141414] font-bold border-amber-500 dark:!border-[#FCEB3A] shadow-xs dark:shadow-none'
                             : isLight
                               ? 'bg-orange-50/80 hover:bg-orange-100 text-stone-600 hover:text-orange-800 border-orange-200/80'
                               : 'bg-slate-100/80 hover:bg-amber-50 dark:bg-white/[0.04] dark:hover:bg-amber-950/30 text-slate-500 hover:text-amber-600 dark:text-slate-400 dark:hover:text-amber-300 border-slate-200/70 dark:border-white/[0.08]'
@@ -1626,11 +1658,11 @@ export const PlatformsView: React.FC = () => {
                       <button
                         type="button"
                         onClick={(e) => handleCopyHint(e, platform.id, platform.loginHint!)}
-                        className="hidden xs:inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/25 text-[10px] font-mono font-bold text-amber-700 dark:text-amber-300 transition-all cursor-pointer shadow-2xs shrink-0"
+                        className="hidden xs:inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-500/10 hover:bg-amber-500/20 dark:!bg-[#1B1B1B] dark:hover:!bg-[#2E2E2E] border border-amber-500/25 dark:!border-[#3F3F3F] text-[10px] font-mono font-bold text-amber-700 dark:!text-[#D4D4D4] transition-all cursor-pointer shadow-2xs dark:shadow-none shrink-0"
                         title={`Click to copy login: ${platform.loginHint}`}
                         aria-label={`Copy credentials: ${platform.loginHint}`}
                       >
-                        <KeyRound className="w-3 h-3 text-amber-600 dark:text-amber-400" />
+                        <KeyRound className="w-3 h-3 text-amber-600 dark:text-[#FCEB3A]" />
                         <span className="truncate max-w-[90px]">{isCopied ? 'Copied!' : platform.loginHint}</span>
                       </button>
                     )}
@@ -1643,19 +1675,21 @@ export const PlatformsView: React.FC = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => soundManager.playClick()}
-                      className={`py-1.5 px-3.5 rounded-xl text-xs font-bold inline-flex items-center gap-1.5 active:scale-95 cursor-pointer transition-all duration-200 text-white border ${
+                      className={`py-1.5 px-3.5 rounded-xl text-xs font-bold inline-flex items-center gap-1.5 active:scale-95 cursor-pointer transition-all duration-200 border ${
                         isLight
-                          ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] hover:from-[#DC4C0E] hover:to-[#C2410C] shadow-[inset_0_1px_1px_rgba(255,255,255,0.4),0_6px_16px_rgba(194,65,12,0.32)] hover:shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.55),0_10px_22px_rgba(194,65,12,0.45)] border-orange-400/35'
-                          : 'bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-500 hover:from-blue-500 hover:to-indigo-400 shadow-[inset_0_1px_1px_rgba(255,255,255,0.45),0_6px_18px_rgba(37,99,235,0.38)] hover:shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.65),0_10px_24px_rgba(37,99,235,0.55)] border-blue-400/30'
+                          ? 'bg-gradient-to-r from-[#CC4309] via-[#C2410C] to-[#B83908] hover:from-[#DC4C0E] hover:to-[#C2410C] text-white shadow-[inset_0_1px_1px_rgba(255,255,255,0.4),0_6px_16px_rgba(194,65,12,0.32)] hover:shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.55),0_10px_22px_rgba(194,65,12,0.45)] border-orange-400/35'
+                          : isDark
+                            ? 'bg-[#FCEB3A] hover:bg-[#FFF370] text-[#141414] font-black border-[#FCEB3A] shadow-none'
+                            : 'bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-500 hover:from-blue-500 hover:to-indigo-400 text-white shadow-[inset_0_1px_1px_rgba(255,255,255,0.45),0_6px_18px_rgba(37,99,235,0.38)] hover:shadow-[inset_0_1px_1.5px_rgba(255,255,255,0.65),0_10px_24px_rgba(37,99,235,0.55)] border-blue-400/30'
                       }`}
-                      style={{ color: '#FFFFFF' }}
+                      style={{ color: isDark ? '#141414' : '#FFFFFF' }}
                       aria-label={`Open ${platform.name}`}
                     >
-                      <span className="font-bold text-white">
+                      <span className={isDark ? 'font-black text-[#141414]' : 'font-bold text-white'}>
                         Open
                       </span>
                       <ArrowUpRight
-                        className="w-3.5 h-3.5 stroke-[2.4] text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+                        className={`w-3.5 h-3.5 stroke-[2.4] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform ${isDark ? 'text-[#141414]' : 'text-white'}`}
                       />
                     </a>
                   </div>
