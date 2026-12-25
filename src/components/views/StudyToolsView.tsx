@@ -490,6 +490,33 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-history-vedic-age') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="vedic-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1E1410" />
+            <stop offset="48%" stopColor="#692B14" />
+            <stop offset="100%" stopColor="#D97706" />
+          </linearGradient>
+          <radialGradient id="vedic-fire" cx="50%" cy="62%" r="42%">
+            <stop offset="0%" stopColor="#FEF08A" stopOpacity="0.92" />
+            <stop offset="40%" stopColor="#F97316" stopOpacity="0.45" />
+            <stop offset="100%" stopColor="#1E1410" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#vedic-bg)" />
+        <rect width="640" height="400" fill="url(#vedic-fire)" />
+        <circle cx="320" cy="155" r="95" fill="none" stroke="#FDE68A" strokeWidth="1.5" strokeOpacity="0.28" strokeDasharray="6 6" />
+        <circle cx="320" cy="155" r="68" fill="none" stroke="#FDE68A" strokeWidth="1.5" strokeOpacity="0.2" />
+        <path d="M320 112 C348 168 386 196 368 250 C354 274 286 274 272 250 C254 196 292 168 320 112 Z" fill="#F97316" fillOpacity="0.92" />
+        <path d="M320 148 C340 186 356 208 344 246 C334 260 306 260 296 246 C284 208 300 186 320 148 Z" fill="#FEF08A" />
+        <rect x="206" y="256" width="228" height="26" rx="4" fill="#3B1D14" stroke="#F6C86E" strokeWidth="1.5" />
+        <rect x="176" y="282" width="288" height="32" rx="4" fill="#2A140E" stroke="#E5B662" strokeWidth="1.5" />
+        <rect x="148" y="314" width="344" height="36" rx="4" fill="#1C0D09" stroke="#C28238" strokeWidth="1.2" />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -819,6 +846,30 @@ const GA_TOPICS: GaTopic[] = [
       { label: '11. Master 11-Sites Table & 20 PYQs', detail: 'Interactive India/Pakistan filter table covering Harappa, Mohenjodaro, Chanhudaro, Lothal, Kalibangan, Rakhigarhi (largest), Dholavira, Banawali, Bhirrana (oldest), Ropar, Sonauli + 20 SSC PYQ MCQs.' }
     ],
     summaryNote: 'SSC Traps: Lion & generally Horse/Cow absent (exception: Surkotada horse bone). Largest IVC = Rakhigarhi, Oldest = Bhirrana, No Citadel = Chanhudaro, 3 Parts & 40th UNESCO = Dholavira.'
+  },
+  {
+    id: 'ga-history-vedic-age',
+    subject: 'History',
+    title: 'Vedic Age (Early & Later Vedic)',
+    badge: 'Chapter 03 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/vedic_age.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Origin, Boghazkoi & Vedas', detail: '1500–500 BCE (Iron Age). Early Vedic (1500–1000 BCE, pastoral); Later Vedic (1000–600 BCE). Boghazkoi Inscription (Türkiye) mentions Indra & Varun. Tilak: "The Arctic Home in the Vedas". Veda = "Vid" (to know); Shruti & Apaurusheya; 4 parts: Samhita, Brahmanas, Aranyakas, Upanishads.' },
+      { label: '02. Rigveda & 10 Mandalas', detail: '1028 hymns, 10,600 verses, recited by Hotri. 10 Mandalas (2–7 oldest). 3rd: Gayatri Mantra (Vishwamitra → Savitri). 7th: Battle of 10 Kings. 9th: Lord Soma. 10th: Purusha Sukta (4 Varnas). 4 branches: Shakakala, Baskala, Mandukeya, Ashvalayana/Shankhayana.' },
+      { label: '03. Sama Veda & Vedanta', detail: 'Book of Music; recited by Udgatri; Upaveda = Gandharvaveda. Upanishads = Chandogya & Kena (108 total, called Vedanta). 3 shakhas: Kauthuma, Ranayaniya, Jaiminiya.' },
+      { label: '04. Yajur, Atharva & 4 Ashramas', detail: 'Yajur Veda (Adhvaryu): Shukla & Krishna; Shatapatha (largest) & Taittiriya Brahmanas; Brihadaranyaka (oldest), Katha (Nachiketa–Yama), Jabala. Atharva Veda (20 khandas, Brahman priest, Gopatha): Mundaka (Satyameva Jayate), Maha Upanishad (Vasudhaiva Kutumbakam). 4 Ashramas.' },
+      { label: '05. 6 Darshanas & 6 Vedangas', detail: 'Samkhya (Kapila), Nyaya (Gautam), Vaisheshika (Kanada), Yoga (Patanjali), Uttar Mimansa (Badrayana), Purva Mimansa (Jaimini). Vedangas: Siksha, Kalpa, Vyakarana, Nirukta, Jyotisha, Chhanda.' },
+      { label: '06. Rivers & Battle of 10 Kings', detail: 'Indus=Sindhu, Jhelum=Vitasta, Chenab=Askini, Ravi=Purushini, Beas=Bipasha, Sutlej=Shutudri. Ganga=1, Yamuna=3, Saraswati=>50 mentions. Dasarajna Yuddha (7th Mandala): Bharata (Sudas) beat 10 kings on Purushini (Ravi).' },
+      { label: '07. Early Society, Polity & Officials', detail: 'Rashtra→Jana→Visa→Grama→Kula. Cow=Aghanya, wealthy=Gomat, cattle war=Gavisthi. Women joined BOTH Sabha & Samiti. Officials: Rajana, Purohit, Senani, Sangrihitri, Shresthin, Gramani, Yajamana.' },
+      { label: '08. Deities & 3 Political Yajnas', detail: 'No idol/animal worship. Indra (Purandara), Agni, Soma, Rudra, Aditi, Savitri, Sinivali, Raka. Yajnas: Rajsuya (coronation), Vajpeya (Drink of Strength), Ashwamedha (expansion).' },
+      { label: '09. Later Vedic Expansion & Crops', detail: 'Kuru–Panchal, Iron 1st time (Krishna/Shyam Ayas) + horses. Crops: Vrihi (rice), Godhuma (wheat), Yava (barley), Dhanya (grains). Pottery: PGW (Painted Grey Ware).' },
+      { label: '10. Later Polity, 8 Marriages & Gods', detail: 'Vidhata disappeared; women barred from Sabha; hereditary Varna & Gotra emerged. Anuloma/Pratiloma + 8 Vivaha types. Rudra, Pushan (God of Shudras), Prajapati gained prominence.' },
+      { label: '11. Early vs Later Contrast & 20 PYQs', detail: 'Side-by-side 6-point revision table + 20 interactive SSC PYQ MCQs with live scoring and Hinglish explanations.' }
+    ],
+    summaryNote: 'Priests Trick: R-H, S-U, Y-A, A-B (Rig=Hotri, Sama=Udgatri, Yajur=Adhvaryu, Atharva=Brahman). Rivers: Vitasta=Jhelum, Askini=Chenab, Purushini=Ravi, Bipasha=Beas, Shutudri=Sutlej.'
   },
   {
     id: 'ga2',

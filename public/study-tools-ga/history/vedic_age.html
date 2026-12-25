@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vedic Age (Ancient History) - Complete Hinglish Master Notes</title>
+    <!-- DNS Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+    <!-- Pre-compiled Shared Notes CSS -->
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 Free -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <!-- FLOATING CURSOR BADGE -->
+    <div id="noteModeCursorBadge">
+        <i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note
+    </div>
+
+    <!-- STICKY TOP BAR -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark">
+            <div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-fire-flame-curved"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Ancient History • Complete Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Vedic Age (Iron Age)</h1>
+                </div>
+            </a>
+
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search veda, mandala, river..."
+                        class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold"
+                    >
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search">
+                        <i class="fa-solid fa-circle-xmark"></i>
+                    </button>
+                </div>
+
+                <button
+                    id="clickNoteModeBtn"
+                    onclick="toggleClickNoteMode()"
+                    class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow"
+                    title="Turn ON and click anywhere to add extra study points!"
+                >
+                    <i class="fa-solid fa-pen-to-square text-olive" id="clickNoteModeIcon"></i>
+                    <span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+
+                <button
+                    onclick="toggleNotesDrawer(true)"
+                    class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow"
+                >
+                    <i class="fa-solid fa-book-bookmark"></i>
+                    <span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+
+                <button
+                    id="revisionModeBtn"
+                    onclick="toggleRevisionMode()"
+                    class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow"
+                    title="Hide key facts to test your memory!"
+                >
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i>
+                    <span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+
+                <button
+                    onclick="window.print()"
+                    class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0"
+                    title="Print Notes"
+                >
+                    <i class="fa-solid fa-print"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-0.5 rounded bg-dark text-gold text-[11px] uppercase tracking-wider animate-pulse">Active</span>
+                    <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point, table row ya heading par click karke apna Extra Note jod sakte hain!</span>
+                </div>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold hover:opacity-90">
+                    Exit Mode ✕
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12 relative z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% Complete PDF Coverage • Hinglish Notes
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Ancient History: <span class="text-gold underline decoration-olive">Vedic Age</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Boghazkoi Inscription</strong> se lekar charon Vedas (<strong class="text-gold">Rig, Sama, Yajur, Atharva</strong>), Upanishads, 6 Darshanas, Vedangas, <strong class="text-gold">Dasarajna Yuddha</strong>, Early Vedic vs Later Vedic society, 8 types of marriage aur PGW pottery tak ka complete Hinglish revision hub!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold text-xs sm:text-sm">
+                            <i class="fa-solid fa-clock text-gold mr-1"></i> Span: <strong>1500 – 500 BCE</strong>
+                        </div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold text-xs sm:text-sm">
+                            <i class="fa-solid fa-hammer text-gold mr-1"></i> Metal: <strong>Iron Age (Shyam Ayas)</strong>
+                        </div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold text-xs sm:text-sm">
+                            <i class="fa-solid fa-book text-gold mr-1"></i> Language: <strong>Sanskrit (Shruti)</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Card -->
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-scroll"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 03 • VEDIC ERA</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">4 Vedas • 6 Schools • 6 Vedangas</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">Early Vedic</span>
+                            <span class="text-sm font-extrabold text-dark">1500–1000 BCE</span>
+                        </div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">Later Vedic</span>
+                            <span class="text-sm font-extrabold text-dark">1000–600 BCE</span>
+                        </div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">Rigveda</span>
+                            <span class="text-sm font-extrabold text-dark">1028 Hymns</span>
+                        </div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">Upanishads</span>
+                            <span class="text-sm font-extrabold text-dark">108 Total</span>
+                        </div>
+                    </div>
+                    <p class="text-[10px] text-olive font-bold mt-2">Root "Vid" = To Know • Apaurusheya</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2">
+                        <i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance (Click to Jump)
+                    </h2>
+                    <p class="text-sm text-olive font-medium mt-1">
+                        Kisi bhi module card par click karein aur seedhe us topic par pahunch jayein!
+                    </p>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">
+                    <i class="fa-solid fa-hand-pointer text-olive mr-1"></i> 11 Modules + 20 SSC PYQs
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">01</span><i class="fa-solid fa-compass text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">Origin, Aryans &amp; Vedas</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Boghazkoi, Tilak, Avesta, 4 sub-divisions</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">02</span><i class="fa-solid fa-book-open text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">Rigveda &amp; 10 Mandalas</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">1028 hymns, Hotri, Gayatri, Soma, Purusha Sukta</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">03</span><i class="fa-solid fa-music text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">Sama Veda &amp; Upanishads</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Udgatri, Gandharvaveda, 3 shakhas, Vedanta</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">04</span><i class="fa-solid fa-wand-sparkles text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">Yajur &amp; Atharva Veda</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Adhvaryu, 4 Ashramas, Mundaka, Maha Upanishad</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">05</span><i class="fa-solid fa-brain text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">6 Darshanas &amp; 6 Vedangas</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Samkhya to Purva Mimansa + Siksha to Chhanda</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">06</span><i class="fa-solid fa-water text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">Rivers &amp; Battle of 10 Kings</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Sapta Sindhu names, Sudas vs 10 kings (7th)</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">07</span><i class="fa-solid fa-users text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">Early Vedic Society &amp; Polity</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Hierarchy pyramid, Aghanya, Sabha/Samiti, Officials</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">08</span><i class="fa-solid fa-sun text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">Deities &amp; 3 Political Yajnas</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Indra to Raka + Rajsuya, Vajpeya, Ashwamedha</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">09</span><i class="fa-solid fa-wheat-awn text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">Later Vedic Expansion &amp; Crops</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Kuru–Panchal, Iron, Vrihi/Godhuma/Yava, PGW</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">10</span><i class="fa-solid fa-ring text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">Later Polity, 8 Marriages &amp; Gods</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Gotra, Anuloma/Pratiloma, Brahma–Paishacha, Pushan</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">11</span><i class="fa-solid fa-scale-balanced text-olive group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm text-dark">Early vs Later Comparison</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Quick 6-point exam contrast table</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1">Compare <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2"><span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold text-xs flex items-center justify-center group-hover:bg-dark group-hover:text-gold">★</span><i class="fa-solid fa-bolt-lightning text-gold group-hover:text-dark"></i></div>
+                        <h3 class="font-bold text-sm">20 SSC PYQ Practice Quiz</h3>
+                        <p class="text-xs text-cream/80 group-hover:text-dark/90 mt-1">Live score tracker &amp; Hinglish explanations</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-gold group-hover:text-dark mt-3 inline-flex items-center gap-1">Start Quiz <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01 -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 2 • Foundations &amp; Origin</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Vedic Period, Boghazkoi Inscription &amp; Sub-Divisions of Vedas</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-gold bg-gold/15">
+                    <span class="gold-badge text-xs px-2.5 py-0.5 rounded">1. Early Vedic (Rigvedic)</span>
+                    <h3 class="text-lg font-extrabold text-dark mt-2 quiz-item">1500 – 1000 BCE</h3>
+                    <p class="text-xs sm:text-sm mt-1">They were a <strong>pastoral community</strong> (pashupalak). Only <strong>Rig Veda</strong> was compiled here.</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-dark">
+                    <span class="dark-badge text-xs px-2.5 py-0.5 rounded">2. Later Vedic Period</span>
+                    <h3 class="text-lg font-extrabold text-dark mt-2 quiz-item">1000 – 600 BCE</h3>
+                    <p class="text-xs sm:text-sm mt-1"><strong>Sama, Yajur &amp; Atharva Veda</strong> were compiled in this period (Iron Age transition).</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-6">
+                <div class="lg:col-span-7 sub-card p-5 rounded-xl space-y-2 text-xs sm:text-sm">
+                    <h3 class="font-bold text-base text-dark mb-1"><i class="fa-solid fa-monument text-olive mr-1"></i> Boghazkoi Inscription (Türkiye) &amp; Vedas</h3>
+                    <p>• Mentions Vedic deities like <strong class="quiz-item">Indra, Varun</strong>, etc.</p>
+                    <p>• Aryans arrived from <strong>Central Asia</strong> (one group Turkey → Europe, another → India). Language: <strong class="quiz-item">Sanskrit</strong>. Credited with codifying the Vedas.</p>
+                    <p>• Word <strong>"Veda"</strong> comes from Sanskrit root <strong class="quiz-item">"Vid"</strong> (<em>"to know"</em>).</p>
+                    <p>• Oldest text of Aryans: <strong class="quiz-item">Avesta / Zend-Avesta (Iran)</strong>.</p>
+                    <p>• <strong>Apaurusheya:</strong> Not created by man, gifted by God. Orally passed (<strong class="quiz-item">Shruti</strong>) across generations.</p>
+                </div>
+
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold flex flex-col justify-center">
+                    <span class="text-xs font-extrabold uppercase text-gold">⭐ Direct SSC Question</span>
+                    <h3 class="text-xl font-serif font-bold text-gold mt-1">Bal Gangadhar Tilak</h3>
+                    <p class="text-sm text-cream/90 mt-2">
+                        Book: <strong class="text-gold quiz-item">"The Arctic Home in the Vedas"</strong>
+                    </p>
+                    <p class="text-xs sm:text-sm text-cream/85 mt-2">
+                        Unhone kaha tha ki <em>"all Indians were Aryans"</em>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 4 Sub-divisions of Vedas -->
+            <h3 class="font-extrabold text-base text-dark mb-3">4 Sub-Divisions of the Vedas</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl"><span class="gold-badge px-2 py-0.5 rounded text-xs">1. Samhita</span><p class="mt-2 font-semibold">Collection of <strong>Hymns (sukta)</strong>.</p></div>
+                <div class="sub-card p-4 rounded-xl"><span class="gold-badge px-2 py-0.5 rounded text-xs">2. Brahmanas</span><p class="mt-2 font-semibold"><strong>Sacrifices and rituals</strong> (prose commentary).</p></div>
+                <div class="sub-card p-4 rounded-xl"><span class="gold-badge px-2 py-0.5 rounded text-xs">3. Aranyakas</span><p class="mt-2 font-semibold"><strong>Hermits</strong> (those who lived in jungles).</p></div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark"><span class="dark-badge px-2 py-0.5 rounded text-xs">4. Upanishads</span><p class="mt-2 font-semibold">Talk about <strong>Bhakti / Bhakti Marg</strong> &amp; philosophy.</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: RIGVEDA -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • The Book of Hymns</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Rigveda: Mandalas, Purusha Sukta &amp; Branches</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6 text-center text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl bg-gold/20"><span class="text-[11px] text-olive font-bold block">Total Hymns</span><strong class="text-lg font-extrabold text-dark quiz-item">1028</strong></div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/20"><span class="text-[11px] text-olive font-bold block">Total Verses</span><strong class="text-lg font-extrabold text-dark quiz-item">10,600</strong></div>
+                <div class="sub-card p-3.5 rounded-xl"><span class="text-[11px] text-olive font-bold block">Reciter Priest</span><strong class="text-lg font-extrabold text-dark quiz-item">Hotri</strong></div>
+                <div class="sub-card p-3.5 rounded-xl"><span class="text-[11px] text-olive font-bold block">Mandalas (Oldest)</span><strong class="text-lg font-extrabold text-dark quiz-item">10 (2–7 first)</strong></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-6">
+                <div class="lg:col-span-7 space-y-4 text-xs sm:text-sm">
+                    <div class="sub-card p-5 rounded-xl space-y-2">
+                        <p>• First Veda compiled; oldest &amp; largest collection of Sanskrit hymns (<strong>Sukta</strong>).</p>
+                        <p>• <strong>Male Deities:</strong> <strong>Indra</strong> (<em>Purandar</em>), <strong>Agni</strong> (God of Fire), <strong>Vishnu</strong>, <strong>Soma</strong>, <strong>Varuna</strong> (God of Rita).</p>
+                        <p>• <strong>Female Deities:</strong> <strong>Aditi</strong> (Mother of Gods), <strong>Raka</strong> (prosperity), <strong>Sinivali</strong> (fertility), <strong>Usha</strong> (dawn).</p>
+                        <p>• <strong>Gayatri Mantra (3rd Mandala):</strong> Written by <strong class="quiz-item">Sage Vishwamitra</strong> for <strong class="quiz-item">Goddess Savitri</strong>.</p>
+                        <p>• <strong>9th Mandala:</strong> Dedicated to <strong class="quiz-item">Lord Soma (Lord of Plants)</strong>; <em>Somras</em> = energy drink.</p>
+                        <p>• <strong>Arrow Makers:</strong> Terms <strong class="quiz-item">Ishukrit &amp; Isukara</strong> referred to maker of arrows (<em>Ishu</em>).</p>
+                    </div>
+                </div>
+
+                <!-- 10th Mandala Purusha Sukta -->
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold flex flex-col justify-center">
+                    <span class="px-2.5 py-0.5 rounded bg-gold text-dark font-extrabold text-xs uppercase self-start">10th Mandala</span>
+                    <h3 class="text-xl font-serif font-bold text-gold mt-2">Purusha Sukta (4 Varnas)</h3>
+                    <p class="text-xs text-cream/85 mt-1 mb-3">Believed to emerge from different parts of cosmic <em>Purusha</em>:</p>
+                    <div class="space-y-2 text-xs sm:text-sm font-extrabold">
+                        <div class="p-2.5 rounded bg-cream text-dark flex justify-between"><span>1. Mouth</span><span class="text-olive quiz-item">Brahmans</span></div>
+                        <div class="p-2.5 rounded bg-cream text-dark flex justify-between"><span>2. Arms</span><span class="text-olive quiz-item">Kshatriya</span></div>
+                        <div class="p-2.5 rounded bg-cream text-dark flex justify-between"><span>3. Thighs</span><span class="text-olive quiz-item">Vaishya</span></div>
+                        <div class="p-2.5 rounded bg-gold text-dark flex justify-between"><span>4. Feet</span><span class="quiz-item">Shudra</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sub-card p-5 rounded-xl text-xs sm:text-sm">
+                <h3 class="font-bold text-base text-dark mb-2">Branches (Shakhas) of Rigveda</h3>
+                <ul class="space-y-1.5">
+                    <li>• <strong class="quiz-item">Shakakala:</strong> Sole surviving complete samhita recension (organized into 10 mandalas).</li>
+                    <li>• <strong class="quiz-item">Baskala:</strong> Early branch known from textual references &amp; limited manuscript traditions.</li>
+                    <li>• <strong class="quiz-item">Mandukeya:</strong> Traditional branch with specific recitational variations &amp; mantras.</li>
+                    <li>• <strong class="quiz-item">Ashvalayana &amp; Shankhayana:</strong> Closely linked with Rigvedic ritual texts (shrauta &amp; grihya sutras).</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- MODULE 03: SAMA VEDA -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • The Book of Music</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Sama Veda, Shakhas &amp; Upanishads (Vedanta)</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl space-y-2">
+                    <p>• Oldest book on <strong>music</strong> (chanting melodies).</p>
+                    <p>• Reciter / Singer: <strong class="quiz-item">Udgatri (Udgatr)</strong> sings <em>saman</em> (melodies) to invoke gods.</p>
+                    <p>• Paired Upaveda: <strong class="quiz-item">Gandharvaveda</strong>.</p>
+                    <p>• Composed of 2 Upanishads: <strong class="quiz-item">Chandogya &amp; Kena</strong>.</p>
+                </div>
+                <div class="trick-box p-5 rounded-xl flex flex-col justify-center">
+                    <span class="text-xs font-extrabold uppercase text-gold">Upanishads Quick Fact</span>
+                    <p class="text-sm sm:text-base font-bold text-cream mt-1">
+                        Upanishads are also known as <strong class="text-gold quiz-item">"Vedanta"</strong> (end of the Vedas).
+                    </p>
+                    <p class="text-xs text-cream/85 mt-2">Total Traditional Upanishads: <strong class="text-gold quiz-item">108</strong></p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block">Kauthuma Shakha</strong><p class="mt-1">Most widely practiced today — North India (<strong>Gujarat, UP, Bihar</strong>).</p></div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block">Ranayaniya Shakha</strong><p class="mt-1">Primarily preserved in <strong>Maharashtra, Karnataka &amp; Andhra Pradesh</strong>.</p></div>
+                <div class="sub-card p-4 rounded-xl"><strong class="text-dark block">Jaiminiya (Talavakara)</strong><p class="mt-1">Mainly followed in South India (<strong>Tamil Nadu, Kerala &amp; Karnataka</strong>).</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: YAJUR & ATHARVA VEDA + ASHRAMAS -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 4–5 • Rituals, Ashramas &amp; Healing</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Yajur Veda, Four Ashramas &amp; Atharva Veda</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6 text-xs sm:text-sm">
+                <!-- Yajur Veda -->
+                <div class="sub-card p-5 rounded-xl space-y-2.5 border-t-4 border-t-gold">
+                    <span class="gold-badge text-xs px-2.5 py-0.5 rounded">Yajur Veda (Rituals &amp; Sacrifices)</span>
+                    <p>• <strong>2 Sections:</strong> <strong>Shukla</strong> (White/Pure; contains <em>Shatapatha Brahmana</em>) &amp; <strong>Krishna</strong> (Black/Mixed = Mantra + Explanation).</p>
+                    <p>• Reciter Priest: <strong class="quiz-item">Adhvaryu</strong> (performs action-oriented rituals).</p>
+                    <p>• Brahmanas: <strong class="quiz-item">Taittiriya (Black)</strong> &amp; <strong class="quiz-item">Shatapatha Brahmana (largest)</strong>.</p>
+                    <p>• <strong>Important Upanishads:</strong></p>
+                    <ul class="space-y-1 pl-3">
+                        <li>1. <strong class="quiz-item">Brihadaranyaka Upanishad</strong> — <em>oldest Upanishad</em> (Shukla Yajurveda).</li>
+                        <li>2. <strong class="quiz-item">Katha Upanishad</strong> — story of <strong>Nachiketa &amp; Yama</strong> (God of Death).</li>
+                        <li>3. <strong class="quiz-item">Jabala Upanishad</strong> — Shukla Yajurveda.</li>
+                    </ul>
+                    <div class="p-3 rounded-lg bg-gold/20 border border-olive/60 text-xs mt-2">
+                        <strong>Current Fact:</strong> <em>Vedamurti Devavrat Mahesh Rekhe</em> (19, Maharashtra) completed <strong>Dandakrama Parayanam</strong> (~2,000 mantras, <strong>Shukla Yajurveda Madhyandina branch</strong>) over <strong>50 consecutive days</strong> in <strong>Varanasi</strong>.
+                    </div>
+                </div>
+
+                <!-- Atharva Veda -->
+                <div class="sub-card p-5 rounded-xl space-y-2.5 border-t-4 border-t-dark">
+                    <span class="dark-badge text-xs px-2.5 py-0.5 rounded">Atharva Veda (Spells &amp; Healing)</span>
+                    <p>• Divided into <strong class="quiz-item">20 khandas</strong>.</p>
+                    <p>• Magic formulas to ward off evil spirits &amp; diseases (black magic).</p>
+                    <p>• Performed by <strong class="quiz-item">Brahman priest</strong>.</p>
+                    <p>• Only surviving Brahmana: <strong class="quiz-item">Gopatha Brahmana</strong>.</p>
+                    <p>• <strong>Important Upanishads:</strong></p>
+                    <ul class="space-y-1.5 pl-3">
+                        <li>• <strong class="quiz-item">Mundaka Upanishad:</strong> <strong>"Satyameva Jayate"</strong> taken from here.</li>
+                        <li>• <strong class="quiz-item">Maha Upanishad (Ch 6):</strong> <strong>"Vasudhaiva Kutumbakam"</strong> (<em>whole world is one family</em>).</li>
+                        <li>• <strong class="quiz-item">Mandukya Upanishad:</strong> (Note: <em>Mundaka is longer than Mandukya</em>).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 4 Ashramas -->
+            <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold">
+                <h3 class="font-serif font-bold text-lg text-gold mb-3">The Four Ashramas — Sanatan Dharma's Blueprint for Life</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm font-bold">
+                    <div class="p-3 rounded-lg bg-cream text-dark">1. Brahmacharya<span class="block text-olive font-semibold text-xs">Student Life</span></div>
+                    <div class="p-3 rounded-lg bg-cream text-dark">2. Grihastha<span class="block text-olive font-semibold text-xs">Householder Life</span></div>
+                    <div class="p-3 rounded-lg bg-cream text-dark">3. Vanaprastha<span class="block text-olive font-semibold text-xs">Gradual Withdrawal</span></div>
+                    <div class="p-3 rounded-lg bg-gold text-dark">4. Sannyasa<span class="block font-semibold text-xs">Renunciation</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: 6 DARSHANAS & 6 VEDANGAS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 5 • Philosophy &amp; Study Tools</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">6 Orthodox Schools of Philosophy &amp; 6 Vedangas</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-dark text-gold uppercase text-xs">
+                                <th class="p-3 border-b-2 border-gold">School (Darshana)</th>
+                                <th class="p-3 border-b-2 border-gold">Propounded By</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-3"><strong>Samkhya</strong> (oldest; Purusha &amp; Prakriti)</td><td class="p-3 font-extrabold quiz-item">Kapila</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3"><strong>Nyaya</strong> (Logic &amp; Reasoning; scientific)</td><td class="p-3 font-extrabold quiz-item">Gautam</td></tr>
+                            <tr class="bg-cream"><td class="p-3"><strong>Vaisheshika</strong> (Physics / Atom)</td><td class="p-3 font-extrabold quiz-item">Kanada</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3"><strong>Yoga</strong> (Body &amp; Mind sync)</td><td class="p-3 font-extrabold quiz-item">Patanjali</td></tr>
+                            <tr class="bg-cream"><td class="p-3"><strong>Uttar Mimansa</strong> (Vedanta)</td><td class="p-3 font-extrabold quiz-item">Badrayana</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3"><strong>Purva Mimansa</strong> (Karm-Kanda)</td><td class="p-3 font-extrabold quiz-item">Jaimini</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="lg:col-span-5 sub-card p-5 rounded-xl text-xs sm:text-sm">
+                    <span class="gold-badge text-xs px-2.5 py-0.5 rounded">Tools to Understand Vedas</span>
+                    <h3 class="font-bold text-lg text-dark mt-2 mb-3">6 Vedangas</h3>
+                    <div class="grid grid-cols-1 gap-2 font-semibold">
+                        <div class="p-2.5 rounded bg-gold/20 border border-olive/50">1. <strong>Shiksha:</strong> <span class="quiz-item">Phonetics</span></div>
+                        <div class="p-2.5 rounded bg-cream border border-olive/50">2. <strong>Kalpa:</strong> <span class="quiz-item">Practices / Rituals</span></div>
+                        <div class="p-2.5 rounded bg-gold/20 border border-olive/50">3. <strong>Vyakarana:</strong> <span class="quiz-item">Grammar</span></div>
+                        <div class="p-2.5 rounded bg-cream border border-olive/50">4. <strong>Nirukta:</strong> <span class="quiz-item">Etymology</span></div>
+                        <div class="p-2.5 rounded bg-gold/20 border border-olive/50">5. <strong>Jyotisha:</strong> <span class="quiz-item">Light / Astronomy</span></div>
+                        <div class="p-2.5 rounded bg-cream border border-olive/50">6. <strong>Chhanda:</strong> <span class="quiz-item">Poetic metres</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: RIVERS & BATTLE OF 10 KINGS -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 5–7 • Rigvedic Geography</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Rigvedic Rivers &amp; Battle of 10 Kings (Dasarajna Yuddha)</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-6 overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-dark text-gold uppercase text-xs">
+                                <th class="p-3 border-b-2 border-gold">Modern River</th>
+                                <th class="p-3 border-b-2 border-gold">Rigvedic / Old Name</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-3 font-bold">Indus</td><td class="p-3 font-extrabold quiz-item">Sindhu</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3 font-bold">Jhelum</td><td class="p-3 font-extrabold quiz-item">Vitasta</td></tr>
+                            <tr class="bg-cream"><td class="p-3 font-bold">Chenab</td><td class="p-3 font-extrabold quiz-item">Askini</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3 font-bold">Ravi</td><td class="p-3 font-extrabold quiz-item">Purushini</td></tr>
+                            <tr class="bg-cream"><td class="p-3 font-bold">Beas</td><td class="p-3 font-extrabold quiz-item">Bipasha</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3 font-bold">Sutlej</td><td class="p-3 font-extrabold quiz-item">Shutudri</td></tr>
+                            <tr class="bg-cream"><td class="p-3 font-bold">Saraswati</td><td class="p-3 font-extrabold quiz-item">Mythical River (&gt;50 mentions)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-2 text-xs sm:text-sm">
+                        <span class="px-2.5 py-0.5 rounded bg-gold text-dark font-extrabold text-xs uppercase">7th Mandala • Direct PYQ</span>
+                        <h3 class="text-xl font-serif font-bold text-gold">Battle of 10 Kings (Dasarajna Yuddha)</h3>
+                        <p>• Between: <strong class="text-gold quiz-item">Bharata tribe (leader: Sudas)</strong> vs <strong>10 kings</strong>.</p>
+                        <p>• Winner: <strong class="text-gold quiz-item">Bharata tribe</strong>.</p>
+                        <p>• Location: Banks of <strong class="text-gold quiz-item">Purushini (Ravi river)</strong>.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl text-xs sm:text-sm space-y-1.5">
+                        <p>• Mentions in Rig Veda: <strong>Himvanta</strong> (Himalaya), <strong>Hindu Kush</strong>, <strong>Sapta Sindhu</strong>.</p>
+                        <p>• River Mention Count: <strong class="quiz-item">Ganga = 1</strong> | <strong class="quiz-item">Yamuna = 3</strong> | <strong class="quiz-item">Saraswati = &gt;50 times</strong>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: EARLY VEDIC SOCIETY, POLITY & OFFICIALS -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 6 • Rigvedic Life</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Early Vedic Society, Economy, Assemblies &amp; Officials</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-6">
+                <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">
+                    <div class="sub-card p-4 rounded-xl space-y-1.5">
+                        <span class="gold-badge text-xs px-2 py-0.5 rounded">Social Structure</span>
+                        <p>• Tribal &amp; largely <strong>egalitarian</strong>. <strong>Jana</strong> = tribe / related families.</p>
+                        <p>• 4 Varnas based on <strong>profession (NOT hereditary)</strong>.</p>
+                        <p>• No child marriage; monogamy general; <strong>Niyoga</strong> (widow remarriage) allowed.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl space-y-1.5">
+                        <span class="gold-badge text-xs px-2 py-0.5 rounded">Economy &amp; Wealth</span>
+                        <p>• Cow (<strong class="quiz-item">Aghanya</strong> — sacred) = chief measure of wealth.</p>
+                        <p>• Wealthy person = <strong class="quiz-item">Gomat</strong>.</p>
+                        <p>• Battles for cattle = <strong class="quiz-item">Gavisthi</strong>.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl sm:col-span-2 bg-gold/20 border-dark">
+                        <span class="dark-badge text-xs px-2 py-0.5 rounded">Elective Monarchy • 3 Assemblies</span>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mt-2">
+                            <div class="p-2.5 rounded bg-cream border border-olive"><strong>1. Sabha:</strong> Privileged community</div>
+                            <div class="p-2.5 rounded bg-cream border border-olive"><strong>2. Samiti:</strong> Common people</div>
+                            <div class="p-2.5 rounded bg-cream border border-olive"><strong>3. Vidhata:</strong> Secular, military, economic, social</div>
+                        </div>
+                        <p class="font-bold text-dark mt-2">⭐ Note: Women could participate in <span class="quiz-item">BOTH Sabha and Samiti</span>!</p>
+                    </div>
+                </div>
+
+                <!-- Inverted Hierarchy Pyramid SVG -->
+                <div class="lg:col-span-4 bg-dark text-cream p-5 rounded-xl border-2 border-gold flex flex-col justify-center items-center">
+                    <span class="text-xs font-extrabold uppercase text-gold mb-2">Administrative Hierarchy</span>
+                    <svg viewBox="0 0 280 210" class="w-full max-w-[260px] h-auto" role="img" aria-label="Inverted pyramid Rashtra to Kula">
+                        <polygon points="10,12 270,12 246,48 34,48" fill="#E1A837" stroke="#38370D" stroke-width="2" />
+                        <text x="140" y="36" text-anchor="middle" fill="#38370D" font-size="14" font-weight="800">RASHTRA (State)</text>
+                        <polygon points="34,50 246,50 222,86 58,86" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                        <text x="140" y="74" text-anchor="middle" fill="#38370D" font-size="13.5" font-weight="800">JANA (Tribe)</text>
+                        <polygon points="58,88 222,88 198,124 82,124" fill="#E1A837" stroke="#38370D" stroke-width="2" />
+                        <text x="140" y="112" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">VISA (Clan)</text>
+                        <polygon points="82,126 198,126 174,162 106,162" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                        <text x="140" y="150" text-anchor="middle" fill="#38370D" font-size="12.5" font-weight="800">GRAMA (Village)</text>
+                        <polygon points="106,164 174,164 140,202" fill="#8D7A02" stroke="#FAEED9" stroke-width="2" />
+                        <text x="140" y="182" text-anchor="middle" fill="#FAEED9" font-size="11" font-weight="800">KULA</text>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Ranking of Officials -->
+            <h3 class="font-extrabold text-base text-dark mb-3">Key Rigvedic Officials</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-2.5 text-xs">
+                <div class="sub-card p-3 rounded-xl"><strong class="block text-dark">Rajana</strong><span class="text-olive quiz-item">Tribal Chief</span></div>
+                <div class="sub-card p-3 rounded-xl"><strong class="block text-dark">Purohit</strong><span class="text-olive quiz-item">Priest</span></div>
+                <div class="sub-card p-3 rounded-xl"><strong class="block text-dark">Senani</strong><span class="text-olive quiz-item">Army Chief</span></div>
+                <div class="sub-card p-3 rounded-xl"><strong class="block text-dark">Sangrihitri</strong><span class="text-olive quiz-item">Tax Collector</span></div>
+                <div class="sub-card p-3 rounded-xl"><strong class="block text-dark">Shresthin</strong><span class="text-olive quiz-item">Merchants</span></div>
+                <div class="sub-card p-3 rounded-xl"><strong class="block text-dark">Gramani</strong><span class="text-olive quiz-item">Village Head</span></div>
+                <div class="sub-card p-3 rounded-xl bg-gold/25"><strong class="block text-dark">Yajamana</strong><span class="text-olive quiz-item">Householder</span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: DEITIES & 3 POLITICAL YAJNAS -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 7 • Religion &amp; Rituals</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Early Vedic Deities &amp; 3 Political Yajnas</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-dark text-gold uppercase text-xs">
+                                <th class="p-3 border-b-2 border-gold">Deity</th>
+                                <th class="p-3 border-b-2 border-gold">Associated With / Role</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-2.5 font-extrabold">Indra</td><td class="p-2.5 quiz-item">Purandara; destroyer of forts (lord of plough)</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">Agni</td><td class="p-2.5 quiz-item">Intermediary between human &amp; God</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-extrabold">Soma</td><td class="p-2.5 quiz-item">Lord of Plants</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">Rudra</td><td class="p-2.5 quiz-item">Protector of cattle</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-extrabold">Aditi</td><td class="p-2.5 quiz-item">Mother of Indra / Gods</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">Savitri</td><td class="p-2.5 quiz-item">Gayatri Mantra dedicated to her</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-extrabold">Sinivali</td><td class="p-2.5 quiz-item">Goddess of Fertility</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">Raka</td><td class="p-2.5 quiz-item">Goddess of Prosperity (full moon)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-extrabold">Prithvi / Vayu</td><td class="p-2.5">Earth &amp; Wind (nature worship — no idols/animals!)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="lg:col-span-5 space-y-3 text-xs sm:text-sm">
+                    <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-2.5">
+                        <h3 class="font-serif font-bold text-lg text-gold">3 Types of Political Yajna</h3>
+                        <div class="p-3 rounded-lg bg-cream text-dark"><strong>1. Rajsuya Yajna:</strong> <span class="quiz-item font-bold text-olive">Coronation</span></div>
+                        <div class="p-3 rounded-lg bg-cream text-dark"><strong>2. Vajpeya Yajna:</strong> Performed after Rajsuya — <span class="quiz-item font-bold text-olive">"Drink of Strength"</span></div>
+                        <div class="p-3 rounded-lg bg-gold text-dark"><strong>3. Ashwamedha Yajna:</strong> <span class="quiz-item font-bold">Territorial Expansion</span></div>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong>Early Vedic Religion:</strong> Naturalistic polytheism; <strong>NO animals worshipped</strong>, <strong>NO idol worship</strong>. Pottery: <strong>Ochre / Black &amp; Red Ware</strong>.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: LATER VEDIC EXPANSION & AGRICULTURE -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 7–8 • 1000–600 BCE</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Later Vedic Expansion, Iron &amp; Agriculture Terms</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl space-y-2">
+                    <span class="gold-badge text-xs px-2.5 py-0.5 rounded">Aryan Expansion</span>
+                    <p>• Expanded from <strong>Punjab → Western UP</strong> (Upper: <strong>Kuru</strong>, Middle: <strong>Panchal</strong>) → later Doab to Eastern UP.</p>
+                    <p>• Expansion possible due to: <strong class="quiz-item">Iron weapons + Horses</strong>.</p>
+                    <p>• <strong>Iron used for 1st time:</strong> Called <strong class="quiz-item">Krishna Ayas / Shyam Ayas</strong> (black metal); <em>Ayas</em> = Metals.</p>
+                    <p>• Pottery: <strong class="quiz-item">PGW (Painted Grey Ware)</strong>.</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl space-y-2 border-l-8 border-l-gold">
+                    <span class="dark-badge text-xs px-2.5 py-0.5 rounded">Agriculture Vocabulary (Direct PYQs)</span>
+                    <p>• Chief means of livelihood; <em>even kings did manual labour in the field</em>.</p>
+                    <div class="grid grid-cols-2 gap-2 mt-2 font-bold">
+                        <div class="p-2.5 rounded bg-gold/25 border border-olive">Vrihi = <span class="quiz-item">Rice</span></div>
+                        <div class="p-2.5 rounded bg-gold/25 border border-olive">Godhuma = <span class="quiz-item">Wheat</span></div>
+                        <div class="p-2.5 rounded bg-gold/25 border border-olive">Yava = <span class="quiz-item">Barley</span></div>
+                        <div class="p-2.5 rounded bg-gold/25 border border-olive">Dhanya = <span class="quiz-item">Grains/Cereals</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 10: LATER VEDIC POLITY, 8 MARRIAGES & RELIGION -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 8 • Later Vedic Society &amp; Faith</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Later Polity, Gotra, 8 Types of Marriage &amp; Gods</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block mb-1">Centralised Polity</strong>
+                    • <strong>Sabha:</strong> Brahmin-dominated; <strong>women NOT allowed</strong>.<br>
+                    • <strong>Samiti:</strong> Same as before.<br>
+                    • <strong>Vidhata:</strong> <strong class="quiz-item">Disappeared!</strong>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block mb-1">Varna &amp; Gotra</strong>
+                    • <strong>Hereditary &amp; rigid</strong> (Brahmans rituals, Kshatriya protect, Vaishya trade, Sudra manual work).<br>
+                    • Women's condition deteriorated; <strong>Gotra (clan)</strong> system emerged.
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20">
+                    <strong class="text-dark block mb-1">Inter-Varna Marriage</strong>
+                    • <strong class="quiz-item">Anuloma:</strong> Higher-caste boy + lower-caste girl.<br>
+                    • <strong class="quiz-item">Pratiloma:</strong> Higher-caste girl + lower-caste boy.
+                </div>
+            </div>
+
+            <!-- 8 Types of Marriage -->
+            <h3 class="font-extrabold text-base text-dark mb-3">Eight Types of Marriage (Vivaha)</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl"><strong>1. Brahma:</strong> Same Varna, Vedic rituals</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>2. Gandharva:</strong> <span class="quiz-item font-bold">Love marriage</span></div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>3. Daiva:</strong> Daughter given to priest as Dakshina</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>4. Arsha:</strong> Token cow &amp; bull given</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>5. Prajapati:</strong> <span class="quiz-item font-bold">Without dowry</span></div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>6. Asur:</strong> By purchase</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>7. Rakshasa:</strong> <span class="quiz-item font-bold">By abduction</span></div>
+                <div class="sub-card p-3.5 rounded-xl bg-dark text-cream border-gold"><strong class="text-gold">8. Paishacha:</strong> Girl not in senses, forcibly married</div>
+            </div>
+
+            <div class="trick-box p-4 rounded-xl text-xs sm:text-sm">
+                <strong class="text-gold">Later Vedic Religion Shift:</strong>
+                <strong>Rudra</strong> gained importance while Indra &amp; Agni lost importance.
+                <strong class="text-gold quiz-item">Pushan</strong> (god of cattle) → God of Shudras.
+                <strong class="text-gold quiz-item">Prajapati</strong> → Creator of Universe.
+                Idol worship &amp; animal sacrifice increased; Ashwamedha, Rajsuya &amp; Vajpeya performed.
+            </div>
+        </section>
+
+        <!-- MODULE 11: EARLY VS LATER COMPARISON TABLE -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 9 • Final Contrast Table</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Difference Between Early &amp; Later Vedic Period</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance</a>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border-2 border-dark shadow-md">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase tracking-wider text-xs">
+                            <th class="p-3.5 border-b-2 border-gold">Early Vedic Period (1500–1000 BCE)</th>
+                            <th class="p-3.5 border-b-2 border-gold">Later Vedic Period (1000–600 BCE)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-3.5 font-bold">Tribal kinship</td><td class="p-3.5 font-bold">Territorial Polity</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3.5 font-bold">Pastoral community</td><td class="p-3.5 font-bold">Agriculturists</td></tr>
+                        <tr class="bg-cream"><td class="p-3.5 font-bold">Better women condition (Sabha &amp; Samiti)</td><td class="p-3.5 font-bold">Condition of women deteriorated</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3.5 font-bold">Varna based on profession (NOT rigid)</td><td class="p-3.5 font-bold">Varna hereditary &amp; rigid</td></tr>
+                        <tr class="bg-cream"><td class="p-3.5 font-bold">No idol worship</td><td class="p-3.5 font-bold">Idol worship started</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3.5 font-bold">Only <strong>Rigveda</strong> compiled</td><td class="p-3.5 font-bold"><strong>Samaveda, Yajurveda &amp; Atharvaveda</strong> compiled</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE 20 SSC PYQ QUIZ -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span>
+                    <h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1">
+                        <i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)
+                    </h2>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition">
+                        <i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz
+                    </button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+
+    </main>
+
+    <!-- FLOATING ACTION PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl hover:bg-dark hover:text-gold transition-all flex items-center gap-2">
+            <i class="fa-solid fa-plus-circle text-base"></i>
+            <span id="floatingNoteBtnText">Add Extra Note</span>
+        </button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl hover:bg-gold hover:text-dark transition-all flex items-center gap-2">
+            <i class="fa-solid fa-compass text-base"></i>
+            <span>Topics at a Glance</span>
+        </a>
+    </div>
+
+    <!-- MY NOTES DRAWER -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 backdrop-blur-xs z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-lg"><i class="fa-solid fa-book-bookmark"></i></div>
+                <div>
+                    <h3 class="font-serif font-extrabold text-lg text-gold leading-none">My Extra Study Notes</h3>
+                    <span class="text-xs text-cream/80">Saved automatically in your browser</span>
+                </div>
+            </div>
+            <button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream hover:bg-gold hover:text-dark font-bold transition"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold border border-dark hover:bg-olive hover:text-cream transition flex items-center gap-1"><i class="fa-solid fa-plus"></i> Add General Note</button>
+            <div class="flex items-center gap-1.5">
+                <button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold transition"><i class="fa-solid fa-download mr-1"></i> Export (.txt)</button>
+                <button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-dark hover:text-gold transition"><i class="fa-solid fa-trash-can"></i></button>
+            </div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+        <div class="p-3 bg-dark text-cream text-xs text-center border-t border-olive">💡 Turn on <strong>"📝 Click-to-Note"</strong> and click any card or row to attach a note!</div>
+    </aside>
+
+    <!-- NOTE EDITOR MODAL -->
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 backdrop-blur-xs z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden animate-[fadeInNote_0.2s_ease-out]">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex items-center justify-between">
+                <div class="flex items-center gap-2"><i class="fa-solid fa-thumbtack text-gold text-lg"></i><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3></div>
+                <button onclick="closeNoteEditorModal()" class="text-cream hover:text-gold text-lg"><i class="fa-solid fa-circle-xmark"></i></button>
+            </div>
+            <div class="p-5 space-y-4">
+                <div class="p-3 rounded-xl bg-gold/20 border border-olive text-xs">
+                    <span class="font-extrabold text-olive uppercase block mb-0.5">📍 Attaching Note Below:</span>
+                    <p id="noteTargetPreviewText" class="font-semibold text-dark line-clamp-2 italic">"Selected Section"</p>
+                </div>
+                <div>
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-olive mb-1">Note Title / Tag (Optional):</label>
+                    <input type="text" id="noteTagInput" placeholder="e.g., ⭐ Exam Point, 🧠 Memory Trick" class="w-full px-3 py-2 rounded-lg bg-cream text-dark border-2 border-olive font-bold text-xs sm:text-sm focus:outline-none focus:border-dark">
+                    <div class="flex flex-wrap gap-1.5 mt-2">
+                        <button type="button" onclick="setQuickTag('⭐ Important Exam Point')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">⭐ Exam Point</button>
+                        <button type="button" onclick="setQuickTag('🧠 My Memory Trick')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">🧠 Memory Trick</button>
+                        <button type="button" onclick="setQuickTag('🔥 SSC PYQ Fact')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">🔥 PYQ Fact</button>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-olive mb-1">Your Note: <span class="text-dark">*</span></label>
+                    <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream text-dark border-2 border-dark font-medium text-sm focus:outline-none focus:ring-2 focus:ring-gold"></textarea>
+                    <p id="noteValidationError" class="hidden text-xs font-extrabold text-dark bg-gold px-2 py-1 rounded mt-1">⚠️ Kripya note box mein kuch text zaroor likhein!</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2.5 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2.5 rounded-lg bg-gold text-dark border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2.5 rounded-lg bg-dark text-cream border-2 border-olive opacity-70">Dark Royal</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2.5 rounded-lg bg-cream text-dark border-2 border-olive opacity-70">Warm Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex items-center justify-end gap-2.5">
+                <button type="button" onclick="closeNoteEditorModal()" class="px-4 py-2 rounded-lg bg-cream text-dark font-bold text-xs border border-olive">Cancel</button>
+                <button type="button" onclick="saveStudentNote()" class="px-5 py-2 rounded-lg bg-dark text-gold font-extrabold text-xs border-2 border-dark hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-check mr-1"></i>Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-cream border border-gold inline-block"></span>
+                <span class="w-3 h-3 rounded-full bg-gold inline-block"></span>
+                <span class="w-3 h-3 rounded-full bg-olive inline-block"></span>
+                <span class="font-bold text-gold ml-1">Ancient History • Vedic Age Complete Hinglish Master Notes</span>
+            </div>
+            <div class="text-cream/70">100% Zero-Omission Study Guide • Crafted for Fast Revision</div>
+        </div>
+    </footer>
+
+    <script>
+        function jumpToTopic(sectionId) {
+            const target = document.getElementById(sectionId);
+            if (!target) return;
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            target.classList.remove('section-active-pulse');
+            void target.offsetWidth;
+            target.classList.add('section-active-pulse');
+        }
+
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (docHeight > 0 ? (scrollTop / docHeight) * 100 : 0) + '%';
+        });
+
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            const items = document.querySelectorAll('.quiz-item');
+            const btnText = document.getElementById('revisionText');
+            const btnIcon = document.getElementById('revisionIcon');
+            items.forEach(item => {
+                if (revisionMode) {
+                    item.classList.add('quiz-blur');
+                    item.classList.remove('revealed');
+                    item.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); };
+                } else {
+                    item.classList.remove('quiz-blur', 'revealed');
+                    item.onclick = null;
+                }
+            });
+            btnText.textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            btnIcon.className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+
+        const searchInput = document.getElementById('searchInput');
+        const clearSearch = document.getElementById('clearSearch');
+        searchInput.addEventListener('input', function() {
+            const query = this.value.trim().toLowerCase();
+            clearSearch.classList.toggle('hidden', query.length === 0);
+            document.querySelectorAll('.searchable-section').forEach(sec => {
+                sec.style.display = (query === '' || sec.innerText.toLowerCase().includes(query)) ? '' : 'none';
+            });
+        });
+        clearSearch.addEventListener('click', () => {
+            searchInput.value = '';
+            clearSearch.classList.add('hidden');
+            document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = '');
+        });
+
+        const quizData = [
+            { q: "1. Which inscription in Türkiye mentions Vedic gods like Indra and Varuna?", options: ["Junagarh", "Boghazkoi", "Behistun", "Hathigumpha"], answer: 1, exp: "Boghazkoi Inscription (Türkiye) mein Indra, Varun jaise Vedic devtaon ka ullekh hai." },
+            { q: "2. Who wrote 'The Arctic Home in the Vedas'?", options: ["Dayananda Saraswati", "Max Müller", "Bal Gangadhar Tilak", "Aurobindo Ghosh"], answer: 2, exp: "Bal Gangadhar Tilak ne 'The Arctic Home in the Vedas' likhi thi." },
+            { q: "3. Which Veda was the ONLY one compiled during the Early Vedic Age?", options: ["Sama Veda", "Rig Veda", "Yajur Veda", "Atharva Veda"], answer: 1, exp: "Sirf Rig Veda Early Vedic (1500–1000 BCE) mein compile hua; baaki 3 Later Vedic mein." },
+            { q: "4. How many hymns (suktas) are in the Rigveda?", options: ["1028", "1008", "108", "10,600"], answer: 0, exp: "Rigveda mein total 1028 hymns (suktas) aur 10,600 verses hain." },
+            { q: "5. Who is the priest who recites hymns of the Rigveda?", options: ["Udgatri", "Adhvaryu", "Hotri", "Brahman"], answer: 2, exp: "Rigveda = Hotri, Sama Veda = Udgatri, Yajur Veda = Adhvaryu, Atharva Veda = Brahman." },
+            { q: "6. Gayatri Mantra (3rd Mandala) was composed by Vishwamitra for which deity?", options: ["Usha", "Aditi", "Savitri", "Raka"], answer: 2, exp: "Gayatri Mantra (3rd Mandala) Sage Vishwamitra dwara Goddess Savitri ko samarpit hai." },
+            { q: "7. Which Mandala of Rigveda contains the Purusha Sukta mentioning the four Varnas?", options: ["3rd Mandala", "7th Mandala", "9th Mandala", "10th Mandala"], answer: 3, exp: "10th Mandala mein Purusha Sukta hai (Mouth-Brahmans, Arms-Kshatriya, Thighs-Vaishya, Feet-Shudra)." },
+            { q: "8. Which Upaveda is traditionally paired with Sama Veda?", options: ["Ayurveda", "Dhanurveda", "Gandharvaveda", "Shilpaveda"], answer: 2, exp: "Sama Veda (Book of Music) ka Upaveda Gandharvaveda hai." },
+            { q: "9. Which Upanishad contains the dialogue/story of Nachiketa and Yama?", options: ["Mundaka", "Katha Upanishad", "Brihadaranyaka", "Chandogya"], answer: 1, exp: "Katha Upanishad (Yajur Veda) mein Nachiketa aur Yama ki katha hai." },
+            { q: "10. 'Satyameva Jayate' is taken from which Upanishad?", options: ["Maha Upanishad", "Mandukya", "Mundaka Upanishad", "Jabala"], answer: 2, exp: "Mundaka Upanishad se Satyameva Jayate aur Maha Upanishad (Ch 6) se Vasudhaiva Kutumbakam liya gaya." },
+            { q: "11. Which is the ONLY surviving Brahmana text of the Atharvaveda?", options: ["Shatapatha", "Taittiriya", "Gopatha Brahmana", "Aitareya"], answer: 2, exp: "Gopatha Brahmana Atharvaveda ka ekmatra bacha hua Brahmana hai." },
+            { q: "12. Who propounded the oldest orthodox school of philosophy — Samkhya?", options: ["Patanjali", "Kapila", "Kanada", "Jaimini"], answer: 1, exp: "Samkhya = Kapila (oldest), Nyaya = Gautam, Vaisheshika = Kanada, Yoga = Patanjali, Uttar Mimansa = Badrayana, Purva = Jaimini." },
+            { q: "13. Which Vedanga deals with the study of Etymology?", options: ["Shiksha", "Kalpa", "Nirukta", "Chhanda"], answer: 2, exp: "Nirukta = Etymology; Siksha = Phonetics; Kalpa = Rituals; Vyakarana = Grammar; Jyotisha = Astronomy; Chhanda = Metres." },
+            { q: "14. What was the Rigvedic name of the Chenab river?", options: ["Vitasta", "Askini", "Purushini", "Shutudri"], answer: 1, exp: "Jhelum = Vitasta, Chenab = Askini, Ravi = Purushini, Beas = Bipasha, Sutlej = Shutudri." },
+            { q: "15. On the banks of which river was the Battle of 10 Kings (7th Mandala) fought?", options: ["Sindhu", "Saraswati", "Purushini (Ravi)", "Yamuna"], answer: 2, exp: "Dasarajna Yuddha Purushini (Ravi) nadi ke kinare Bharata tribe (Sudas) ne jeeta tha." },
+            { q: "16. In Early Vedic terminology, what was 'Gavisthi'?", options: ["Tax collector", "Wealthy man", "Battle for cattle", "Householder"], answer: 2, exp: "Cow = Aghanya (sacred), Wealthy person = Gomat, Cattle battle = Gavisthi." },
+            { q: "17. Which Political Yajna was known as the 'Drink of Strength'?", options: ["Rajsuya", "Vajpeya", "Ashwamedha", "Gomedha"], answer: 1, exp: "Rajsuya = Coronation, Vajpeya = Drink of Strength, Ashwamedha = Territorial Expansion." },
+            { q: "18. In Later Vedic period, which terms meant Rice and Wheat respectively?", options: ["Yava & Vrihi", "Vrihi & Godhuma", "Godhuma & Yava", "Dhanya & Ayas"], answer: 1, exp: "Vrihi = Rice, Godhuma = Wheat, Yava = Barley, Dhanya = Grains/Cereals." },
+            { q: "19. Which assembly completely disappeared during the Later Vedic Period?", options: ["Sabha", "Samiti", "Vidhata", "Parishad"], answer: 2, exp: "Later Vedic mein Vidhata gayab ho gaya; Sabha mein women entry band ho gayi." },
+            { q: "20. Which marriage type involved a girl's marriage to a priest as Dakshina?", options: ["Arsha", "Daiva Vivah", "Prajapati", "Rakshasa"], answer: 1, exp: "Daiva Vivah = Father donates daughter to priest as Dakshina. Prajapati = without dowry, Rakshasa = abduction." }
+        ];
+
+        let quizScore = 0;
+        let answeredQuestions = new Set();
+        function updateScoreBadge() { document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+        function renderQuiz() {
+            quizScore = 0;
+            answeredQuestions.clear();
+            updateScoreBadge();
+            document.getElementById('quizContainer').innerHTML = quizData.map((item, idx) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div>
+                        <p class="font-extrabold text-sm mb-3">${item.q}</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            ${item.options.map((opt, oIdx) => `
+                                <button onclick="checkAnswer(${idx}, ${oIdx})" id="q-${idx}-opt-${oIdx}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40 transition">${String.fromCharCode(65 + oIdx)}. ${opt}</button>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <div id="q-exp-${idx}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${item.exp}</div>
+                </div>
+            `).join('');
+        }
+        function checkAnswer(qIdx, selectedIdx) {
+            if (answeredQuestions.has(qIdx)) return;
+            answeredQuestions.add(qIdx);
+            const correctIdx = quizData[qIdx].answer;
+            if (selectedIdx === correctIdx) { quizScore++; updateScoreBadge(); }
+            quizData[qIdx].options.forEach((_, oIdx) => {
+                const btn = document.getElementById(`q-${qIdx}-opt-${oIdx}`);
+                btn.disabled = true;
+                if (oIdx === correctIdx) {
+                    btn.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark";
+                    btn.innerHTML += " ✅";
+                } else if (oIdx === selectedIdx) {
+                    btn.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through";
+                    btn.innerHTML += " ❌";
+                }
+            });
+            document.getElementById(`q-exp-${qIdx}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_vedic_age_custom_notes_v1';
+        let studentNotes = [];
+        let clickNoteMode = false;
+        let currentTargetAnchorId = null;
+        let editingNoteId = null;
+        let selectedTheme = 'gold';
+        let confirmClearTimeout = null;
+
+        function initializeAnnotatableTargets() {
+            const selectors = ['main .sub-card', 'main .trick-box', 'main table tbody tr', 'main section > div.bg-dark', 'main section ul > li', 'main section h2'];
+            document.querySelectorAll(selectors.join(', ')).forEach((el, index) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const anchorId = 'note-anchor-' + index;
+                el.setAttribute('data-note-anchor', anchorId);
+                el.classList.add('note-target-element');
+                if (el.tagName !== 'TR' && el.tagName !== 'H2') {
+                    const quickBtn = document.createElement('button');
+                    quickBtn.type = 'button';
+                    quickBtn.className = 'quick-add-note-btn no-print';
+                    quickBtn.innerHTML = '<i class="fa-solid fa-plus"></i> Note';
+                    quickBtn.addEventListener('click', (e) => { e.stopPropagation(); openNoteEditorForTarget(anchorId); });
+                    el.appendChild(quickBtn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode) return;
+                    if (e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation();
+                    openNoteEditorForTarget(anchorId);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Click Any Point Now (Exit)' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', (e) => {
+            if (!clickNoteMode) return;
+            const badge = document.getElementById('noteModeCursorBadge');
+            badge.style.left = (e.clientX + 14) + 'px';
+            badge.style.top = (e.clientY + 14) + 'px';
+        });
+        function openNoteEditorForTarget(anchorId, noteIdToEdit = null) {
+            currentTargetAnchorId = anchorId; editingNoteId = noteIdToEdit;
+            const targetEl = document.querySelector(`[data-note-anchor="${anchorId}"]`);
+            let snippet = 'General Study Note';
+            if (targetEl) {
+                const clone = targetEl.cloneNode(true);
+                clone.querySelectorAll('.student-custom-note, .quick-add-note-btn').forEach(n => n.remove());
+                snippet = clone.innerText.replace(/\s+/g, ' ').trim().slice(0, 110) + '...';
+            }
+            document.getElementById('noteTargetPreviewText').textContent = `"${snippet}"`;
+            document.getElementById('noteValidationError').classList.add('hidden');
+            if (noteIdToEdit) {
+                const existing = studentNotes.find(n => n.id === noteIdToEdit);
+                if (existing) {
+                    document.getElementById('noteModalTitle').textContent = 'Edit Your Custom Note';
+                    document.getElementById('noteTagInput').value = existing.tag || '';
+                    document.getElementById('noteContentInput').value = existing.content || '';
+                    selectNoteTheme(existing.theme || 'gold');
+                }
+            } else {
+                document.getElementById('noteModalTitle').textContent = 'Add Your Extra Note';
+                document.getElementById('noteTagInput').value = '⭐ Important Exam Point';
+                document.getElementById('noteContentInput').value = '';
+                selectNoteTheme('gold');
+            }
+            const modal = document.getElementById('noteEditorModal');
+            modal.classList.remove('hidden'); modal.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() {
+            const modal = document.getElementById('noteEditorModal');
+            modal.classList.add('hidden'); modal.classList.remove('flex');
+            currentTargetAnchorId = null; editingNoteId = null;
+        }
+        function setQuickTag(tagText) { document.getElementById('noteTagInput').value = tagText; }
+        function selectNoteTheme(theme) {
+            selectedTheme = theme;
+            ['gold', 'dark', 'cream'].forEach(t => {
+                const btn = document.getElementById('themeBtn-' + t);
+                btn.classList.toggle('opacity-70', t !== theme);
+                btn.classList.toggle('ring-2', t === theme);
+            });
+        }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Extra Study Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const targetEl = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = targetEl ? targetEl.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General Note';
+            const nowStr = new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+            if (editingNoteId) {
+                const idx = studentNotes.findIndex(n => n.id === editingNoteId);
+                if (idx !== -1) Object.assign(studentNotes[idx], { tag, content, theme: selectedTheme, timestamp: nowStr + ' (Edited)' });
+            } else {
+                studentNotes.push({ id: 'snote-' + Date.now(), anchorId: currentTargetAnchorId || 'note-anchor-0', sectionTitle, tag, content, theme: selectedTheme, timestamp: nowStr });
+            }
+            persistAndRenderStudentNotes(); closeNoteEditorModal();
+            if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(noteId) { studentNotes = studentNotes.filter(n => n.id !== noteId); persistAndRenderStudentNotes(); }
+        function loadStudentNotes() { try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); } catch { studentNotes = []; } renderAllStudentNotes(); }
+        function persistAndRenderStudentNotes() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function escapeHtml(str) { return String(str).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m]); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(note => {
+                const targetEl = document.querySelector(`[data-note-anchor="${note.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!targetEl) return;
+                const themeClass = note.theme === 'dark' ? 'student-note-dark' : (note.theme === 'cream' ? 'student-note-cream' : 'student-note-gold');
+                const badgeClass = note.theme === 'dark' ? 'bg-gold text-dark' : 'bg-dark text-gold';
+                const noteHtml = `<div id="${note.id}" class="student-custom-note ${themeClass}" onclick="event.stopPropagation()"><div class="flex flex-wrap items-center justify-between gap-2 border-b border-current/20 pb-1.5 mb-2"><div class="flex items-center gap-1.5"><span class="px-2 py-0.5 rounded text-[11px] font-extrabold uppercase ${badgeClass}">${escapeHtml(note.tag)}</span><span class="text-[10px] opacity-75 font-semibold">${escapeHtml(note.timestamp)}</span></div><div class="flex gap-1.5 no-print"><button type="button" onclick="openNoteEditorForTarget('${note.anchorId}', '${note.id}')" class="px-2 py-0.5 rounded text-xs font-bold bg-cream text-dark border border-dark">Edit</button><button type="button" onclick="deleteStudentNote('${note.id}')" class="px-2 py-0.5 rounded text-xs font-bold bg-dark text-cream">Del</button></div></div><div class="text-xs sm:text-sm font-semibold whitespace-pre-line leading-relaxed">${escapeHtml(note.content)}</div></div>`;
+                if (targetEl.tagName === 'TR') {
+                    const tr = document.createElement('tr'); tr.className = 'student-custom-note-wrapper bg-gold/10';
+                    const td = document.createElement('td'); td.colSpan = targetEl.children.length || 4; td.className = 'px-4 py-1'; td.innerHTML = noteHtml;
+                    tr.appendChild(td); targetEl.insertAdjacentElement('afterend', tr);
+                } else {
+                    const div = document.createElement('div'); div.className = 'student-custom-note-wrapper'; div.innerHTML = noteHtml; targetEl.appendChild(div);
+                }
+            });
+            const listEl = document.getElementById('drawerNotesList');
+            listEl.innerHTML = studentNotes.length === 0
+                ? `<div class="text-center py-10 sub-card rounded-xl"><h4 class="font-extrabold text-dark">Abhi Koi Extra Note Nahi Hai!</h4><p class="text-xs text-olive mt-1">Click-to-Note ON karke apna point add karein.</p></div>`
+                : studentNotes.map(n => `<div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark space-y-1.5"><div class="flex justify-between gap-2"><span class="gold-badge text-[11px] px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span class="text-[10px] font-bold text-olive">${escapeHtml(n.timestamp)}</span></div><p class="text-[11px] font-bold text-olive truncate">${escapeHtml(n.sectionTitle)}</p><p class="text-xs font-semibold text-dark whitespace-pre-line">${escapeHtml(n.content)}</p><div class="flex justify-between pt-2 border-t border-olive/30 text-xs font-bold"><button onclick="jumpToSavedNote('${n.id}')">Jump</button><div class="flex gap-2"><button onclick="toggleNotesDrawer(false); openNoteEditorForTarget('${n.anchorId}', '${n.id}')">Edit</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div></div>`).join('');
+        }
+        function toggleNotesDrawer(open) {
+            document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !open);
+            document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !open);
+        }
+        function jumpToSavedNote(noteId) {
+            toggleNotesDrawer(false);
+            const el = document.getElementById(noteId);
+            if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.add('section-active-pulse'); }
+        }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            let text = "MY EXTRA NOTES - VEDIC AGE\n=========================\n\n";
+            studentNotes.forEach((n, i) => { text += `${i + 1}. [${n.tag}] (${n.sectionTitle}) - ${n.timestamp}\n${n.content}\n---\n\n`; });
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' })); a.download = 'Vedic_Age_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const btn = document.getElementById('clearAllNotesBtn');
+            if (btn.getAttribute('data-confirming') === 'true') {
+                studentNotes = []; persistAndRenderStudentNotes(); btn.removeAttribute('data-confirming'); btn.innerHTML = '<i class="fa-solid fa-trash-can"></i>';
+            } else {
+                btn.setAttribute('data-confirming', 'true'); btn.textContent = 'Confirm?';
+                clearTimeout(confirmClearTimeout);
+                confirmClearTimeout = setTimeout(() => { btn.removeAttribute('data-confirming'); btn.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000);
+            }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); loadStudentNotes(); };
+    </script>
+</body>
+</html>
