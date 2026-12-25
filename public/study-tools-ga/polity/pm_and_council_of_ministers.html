@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Minister, Council of Ministers &amp; Attorney General (Art 74–78) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Polity • Part V (Art 74–78 &amp; 165)</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">PM, CoM &amp; Law Officers</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search Art 75, 91st, Setalvad, Tushar..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Prime Minister &amp; <span class="text-gold underline decoration-olive">Council of Ministers</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Articles 74–78 &amp; 165:</strong> Real/De facto Head, 42nd/44th CA &amp; <strong class="text-gold">"Cabinet" (Art 352(3))</strong>, <strong class="text-gold">91st CA (15% Cap &amp; Defection)</strong>, <em>U.N.R. Rao (1971)</em>, 3 Types of Ministers, <strong class="text-gold">Attorney General (R. Venkataramani)</strong>, <strong class="text-gold">Solicitor General (Tushar Mehta)</strong>, Advocate General, <strong class="text-gold">4 RS PMs</strong>, 9 Powers &amp; <strong class="text-gold">All PM Terms (1947–Present)</strong>!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>8</strong> Modules</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Articles: <strong>74–78 • 165</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>25</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">Law Officers (India)</span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-2 rounded bg-gold/25 border border-olive">1st Law Officer (Art 76):<br><strong>R. Venkataramani (Oct 2026)</strong></div>
+                        <div class="p-2 rounded bg-gold/25 border border-olive">2nd Law Officer (Non-Const.):<br><strong>Tushar Mehta (SG, 3 yrs)</strong></div>
+                    </div>
+                    <a href="#quiz-section" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> Attempt 25 MCQs
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">Quick Navigation Hub</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> Topics at a Glance</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">8 Modules • 3 Diagrams • 25 MCQs</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">PM Role &amp; Art 74</strong><p class="text-olive mt-1">3 Bodies, 42nd/44th &amp; Cabinet</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">Art 75 &amp; 91st CA</strong><p class="text-olive mt-1">15% Cap, Defection &amp; UNR Rao</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">3 Types of Ministers</strong><p class="text-olive mt-1">Cabinet, MoS &amp; Deputy SVG</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">Attorney General (76)</strong><p class="text-olive mt-1">Setalvad &amp; R. Venkataramani</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">SG &amp; Advocate Gen.</strong><p class="text-olive mt-1">ACC, Tushar Mehta &amp; Art 165</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">Dissolution &amp; Art 77</strong><p class="text-olive mt-1">4 RS PMs &amp; Morarji Desai</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">Art 78, Quotes &amp; Powers</strong><p class="text-olive mt-1">Ambedkar, Nehru &amp; 9 Duties</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-gold">PMs of India (1947–Now)</strong><p class="text-cream/80 mt-1">16 Terms &amp; Tenure Records</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: PM ROLE & ARTICLE 74 -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 2 • Executive Head</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">PM's Chairmanships &amp; Article 74 (Aid &amp; Advice)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">Prime Minister — Head of Council of Ministers</strong>
+                    <p>• PM is the <strong class="quiz-item">Real / De facto head of the government</strong> <em>(President = De jure / Nominal head)</em>.</p>
+                    <p>• <strong>PM is the Chairman of 3 Key Bodies:</strong></p>
+                    <p class="pl-3"><strong>1.</strong> <strong class="quiz-item">NITI Aayog</strong><br><strong>2.</strong> <strong class="quiz-item">Inter-State Council</strong><br><strong>3.</strong> <strong class="quiz-item">National Disaster Management Authority (NDMA)</strong></p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <strong class="text-dark block">Article 74 — Aid &amp; Advice to President</strong>
+                    <p>• <strong>74(1):</strong> Council of Ministers headed by PM to aid &amp; advise President, who acts in accordance with such advice.</p>
+                    <p>• <strong>74(2):</strong> Advice tendered by ministers to President <strong>cannot be inquired into by any court</strong>.</p>
+                    <p>• <strong class="quiz-item">42nd CA (1976):</strong> Made CoM advice <strong>binding</strong> on President.</p>
+                    <p>• <strong class="quiz-item">44th CA (1978):</strong> President may ask CoM to <strong>reconsider once</strong>; reconsidered advice is binding.</p>
+                    <p class="p-2 rounded bg-gold/20 border border-olive text-xs font-bold"><strong>44th CA (1978):</strong> Formally inserted <strong>"Cabinet"</strong> for the 1st time into the Constitution (in <strong>Art 352(3)</strong> — written recommendation required for Emergency).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: ARTICLE 75, UNR RAO & 91st AMENDMENT -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 2–3 • Provisions for Ministers</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Article 75(1–6), U.N.R. Rao (1971) &amp; 91st CA (2003)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl"><strong>Art 75(1):</strong> PM appointed by President; other ministers appointed on <strong>PM's advice</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>Art 75(2):</strong> Ministers hold office till the <strong>pleasure of President</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dark bg-gold/15"><strong>Art 75(3):</strong> CoM is <strong>collectively responsible to the <span class="quiz-item">Lok Sabha</span></strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>Art 75(4):</strong> Oaths of <strong>office &amp; secrecy</strong> administered by President.</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>Art 75(5):</strong> Non-member of Parliament for <strong class="quiz-item">6 consecutive months</strong> ceases to be Minister.</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>Art 75(6):</strong> Salaries &amp; allowances determined by <strong>Parliament</strong>.</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700"><strong>U.N.R. Rao v. Smt. Indira Gandhi (1971):</strong> SC ruled that the PM &amp; Council of Ministers <strong>do NOT lose their office</strong> when the <strong>Lok Sabha is dissolved</strong>.</div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1">
+                    <strong class="text-dark block">91st Amendment Act, 2003</strong>
+                    <p>• <strong>Art 75(1A):</strong> Total Ministers (incl. PM) ≤ <strong class="quiz-item">15%</strong> of total strength of Lok Sabha.<br>
+                    • <strong>Art 75(1B):</strong> Member disqualified on ground of <strong>defection</strong> (<strong>10th Schedule, 52nd CA 1985</strong>) cannot become a minister.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: TYPES OF MINISTERS (CONCENTRIC SVG) -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • Hierarchy of CoM</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Three Types of Ministers (Not Mentioned in Constitution)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 01: CONCENTRIC TYPES OF MINISTERS -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-circle-dot text-gold"></i> Diagram 01 • Concentric Hierarchy of Union Council of Ministers</span>
+                <svg viewBox="0 0 680 184" class="pol-diagram-svg" role="img" aria-label="Concentric circles diagram showing Deputy Ministers, Ministers of State, Cabinet Ministers, and Prime Minister at the center">
+                    <rect x="0" y="0" width="680" height="184" rx="8" fill="#FFFDF8"/>
+                    <!-- Concentric circles -->
+                    <circle cx="118" cy="92" r="78" fill="#E5E7EB" stroke="#4B5563" stroke-width="1.5"/>
+                    <circle cx="118" cy="92" r="57" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <circle cx="118" cy="92" r="37" fill="#BFDBFE" stroke="#1D4ED8" stroke-width="1.5"/>
+                    <circle cx="118" cy="92" r="17" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                    <text x="118" y="96" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FDE68A">PM</text>
+                    <text x="118" y="66" text-anchor="middle" font-size="7.2" font-weight="800" fill="#1E3A8A">Cabinet</text>
+                    <text x="118" y="45" text-anchor="middle" font-size="6.8" font-weight="800" fill="#065F46">Minister of State</text>
+                    <text x="118" y="25" text-anchor="middle" font-size="6.6" font-weight="800" fill="#374151">Deputy Minister</text>
+                    <!-- Connector lines -->
+                    <line x1="154" y1="84" x2="232" y2="42" stroke="#1D4ED8" stroke-width="1.6"/>
+                    <line x1="172" y1="98" x2="232" y2="98" stroke="#047857" stroke-width="1.6"/>
+                    <line x1="194" y1="116" x2="232" y2="148" stroke="#4B5563" stroke-width="1.6"/>
+                    <!-- Callout boxes -->
+                    <rect x="232" y="16" width="430" height="48" rx="8" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.4" stroke-dasharray="4 3"/>
+                    <text x="246" y="34" font-size="8.6" font-weight="800" fill="#1E3A8A">1. CABINET MINISTERS</text>
+                    <text x="246" y="49" font-size="7.2" font-weight="600" fill="#38370D">Defence, Home, Finance, Edu, Health • Attend Cabinet meetings • Art 352 (44th CA 1978)</text>
+
+                    <rect x="232" y="74" width="430" height="44" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4" stroke-dasharray="4 3"/>
+                    <text x="246" y="92" font-size="8.6" font-weight="800" fill="#065F46">2. MINISTER OF STATE (MoS)</text>
+                    <text x="246" y="106" font-size="7.2" font-weight="600" fill="#38370D">Smaller ministries / assist Cabinet Ministers • Do NOT attend Cabinet meetings</text>
+
+                    <rect x="232" y="128" width="430" height="42" rx="8" fill="#F3F4F6" stroke="#4B5563" stroke-width="1.4" stroke-dasharray="4 3"/>
+                    <text x="246" y="146" font-size="8.6" font-weight="800" fill="#374151">3. DEPUTY MINISTERS</text>
+                    <text x="246" y="160" font-size="7.2" font-weight="600" fill="#38370D">Assist Cabinet Ministers and Ministers of State (no independent charge)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 04: ARTICLE 76 — ATTORNEY GENERAL OF INDIA -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • Highest Law Officer</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Article 76: Attorney General of India</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>Art 76(1):</strong> President appoints person qualified to be a <strong>Supreme Court Judge</strong> (<strong>no age criteria required</strong>).</p>
+                    <p>• <strong>Art 76(2):</strong> Advises GoI on legal matters.</p>
+                    <p>• <strong>Art 76(3):</strong> <strong class="quiz-item">Right of audience in ALL courts</strong> within India.</p>
+                    <p>• <strong>Art 76(4):</strong> Holds office till <strong>pleasure of President</strong>; remuneration fixed by President.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 border-2 border-dark space-y-1.5">
+                    <p>• <strong>Highest Law Officer of the Country</strong> (NOT a full-time govt counsel).</p>
+                    <p>• NOT debarred from private legal practice after ceasing office (should not hold counsel against GoI).</p>
+                    <p>• <strong>1st Attorney General:</strong> <strong class="quiz-item">M. C. Setalvad</strong> (longest serving).</p>
+                    <p>• <strong>Current Attorney General:</strong> <strong class="quiz-item">R. Venkataramani</strong> (as of Oct 2026).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: SOLICITOR GENERAL & ADVOCATE GENERAL (ART 165) -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 4 • Law Officers Compare</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Solicitor General &amp; Advocate General of State (Art 165)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 02: 3 LAW OFFICERS COMPARE -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-gavel text-gold"></i> Diagram 02 • Comparison of India's Top 3 Law Officers</span>
+                <svg viewBox="0 0 680 106" class="pol-diagram-svg" role="img" aria-label="Comparison of Attorney General Article 76, Solicitor General non-constitutional, and Advocate General of State Article 165">
+                    <rect x="0" y="0" width="680" height="106" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="14" width="208" height="78" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                        <text x="118" y="34" font-size="8.6" font-weight="800" fill="#FDE68A">ATTORNEY GENERAL (ART 76)</text>
+                        <text x="118" y="51" font-size="7" font-weight="700" fill="#FAEED9">1st Law Officer of India</text>
+                        <text x="118" y="65" font-size="6.7" font-weight="600" fill="#86EFAC">Appt: President • SC Judge qual.</text>
+                        <text x="118" y="80" font-size="7" font-weight="800" fill="#FDE68A">R. Venkataramani</text>
+
+                        <rect x="236" y="14" width="208" height="78" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="340" y="34" font-size="8.6" font-weight="800" fill="#92400E">SOLICITOR GENERAL (NON-CONST.)</text>
+                        <text x="340" y="51" font-size="7" font-weight="700" fill="#38370D">2nd Law Officer (NOT in Art 76)</text>
+                        <text x="340" y="65" font-size="6.7" font-weight="600" fill="#655602">Appt: ACC (PM) • Term: 3 Years</text>
+                        <text x="340" y="80" font-size="7" font-weight="800" fill="#92400E">Tushar Mehta</text>
+
+                        <rect x="458" y="14" width="208" height="78" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="562" y="34" font-size="8.6" font-weight="800" fill="#0369A1">ADVOCATE GENERAL (ART 165)</text>
+                        <text x="562" y="51" font-size="7" font-weight="700" fill="#38370D">Highest Law Officer of State</text>
+                        <text x="562" y="65" font-size="6.7" font-weight="600" fill="#0369A1">Appt: Governor • HC Judge qual.</text>
+                        <text x="562" y="80" font-size="6.8" font-weight="700" fill="#38370D">Pleasure of Governor</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Solicitor General of India:</strong> NOT part of Art 76 / NOT constitutional. Appointed for <strong>3 yrs</strong> by <strong>Appointments Committee of the Cabinet (ACC)</strong> chaired by PM. Assisted by <strong>Additional Solicitor General</strong>. Current: <strong>Tushar Mehta</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Advocate General of State (Art 165):</strong> Appointed by Governor; qualified to be a <strong>High Court judge</strong>; advises State Govt; holds office during pleasure of Governor.</div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: DISSOLUTION OF CoM, RS PMs & ART 77 -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 4 • Continuity &amp; Business Conduct</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Dissolution of CoM, 4 RS PMs &amp; Article 77</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1">
+                    <strong class="text-dark block">Dissolution of Council of Ministers</strong>
+                    <p>• Individual minister resigns/dies/removed → <strong>only a vacancy created</strong>; CoM continues.<br>
+                    • <strong>PM resigns/dies/removed → entire CoM ceases to exist.</strong><br>
+                    • President appoints leader with LS majority as new PM; ministers appointed on PM's advice.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 border-2 border-dark space-y-1">
+                    <strong class="text-dark block">4 Rajya Sabha Members Who Became PM</strong>
+                    <p>1. <strong>Indira Gandhi</strong> • 2. <strong>Manmohan Singh</strong><br>
+                    3. <strong class="quiz-item">H. D. Deve Gowda</strong> <em>(became PM without becoming a Union Cabinet Minister)</em><br>
+                    4. <strong>Inder Kumar (I. K.) Gujral</strong></p>
+                    <p class="pt-1 text-xs font-bold">• <strong>First Indian PM to resign:</strong> <span class="quiz-item">Morarji Desai</span>.</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark text-xs sm:text-sm">
+                <strong>Article 77 — Conduct of Business of GoI:</strong>
+                <strong>77(1)</strong> All executive actions expressed in <strong>name of President</strong>. &nbsp;|&nbsp;
+                <strong>77(2)</strong> Orders &amp; instruments authenticated per rules made by President. &nbsp;|&nbsp;
+                <strong>77(3)</strong> President makes rules for convenient transaction of business &amp; allocates ministerial responsibilities.
+            </div>
+        </section>
+
+        <!-- MODULE 07: ARTICLE 78, QUOTES & 9 POWERS OF PM -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 5 • Duties &amp; Powers</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Article 78, Scholar Quotes &amp; 9 Powers of PM</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1">
+                    <strong class="text-dark block">Article 78 — Duties of Prime Minister</strong>
+                    <p>• <strong>78(a):</strong> Communicate all CoM decisions on Union admin &amp; legislative proposals to President.<br>
+                    • <strong>78(b):</strong> Furnish such info as President calls for.<br>
+                    • <strong>78(c):</strong> If President requires, submit to CoM a matter decided by a Minister alone.</p>
+                </div>
+                <div class="grid grid-cols-1 gap-2.5 text-xs">
+                    <div class="sub-card p-3 rounded-xl border border-dashed border-dark bg-gold/15"><strong>Dr. B. R. Ambedkar:</strong> <em>"Collective responsibility can be achieved only through the instrumentality of the Prime Minister."</em></div>
+                    <div class="sub-card p-3 rounded-xl border border-dashed border-olive"><strong>Pt. J. L. Nehru:</strong> Described PM as <strong class="quiz-item">"The Linchpin of Government"</strong> (link between CoM &amp; President).</div>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border border-olive text-xs sm:text-sm">
+                <strong class="text-dark block mb-2">9 Core Powers &amp; Functions of the PM</strong>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-2 font-semibold">
+                    <p>1. Advises summoning &amp; proroguing Parliament.</p>
+                    <p>2. Recommends dissolution of LS anytime.</p>
+                    <p>3. Announces govt policies on floor of House.</p>
+                    <p>4. Recommends ministerial appointments.</p>
+                    <p>5. Allocates &amp; reshuffles portfolios.</p>
+                    <p>6. Can ask minister to resign / recommend dismissal.</p>
+                    <p>7. Presides over CoM meetings.</p>
+                    <p>8. Guides, directs, controls &amp; coordinates ministers.</p>
+                    <p>9. Causes collapse of entire CoM by resigning.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: PRIME MINISTERS OF INDIA (1947–PRESENT) -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 6 • Complete Chronology</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Prime Ministers of India (1947–Present) &amp; Tenure Records</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 03: SHORTEST & LONGEST TENURES -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-stopwatch text-gold"></i> Diagram 03 • Notable PM Tenures Highlight</span>
+                <svg viewBox="0 0 680 96" class="pol-diagram-svg" role="img" aria-label="Notable PM tenure highlights from Nehru 16 years 286 days to Vajpayee 13 days, Charan Singh 170 days, Chandra Shekhar 7 months, Deve Gowda 10 months, V.P. Singh and Gujral 11 months">
+                    <rect x="0" y="0" width="680" height="96" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="16" width="122" height="64" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/><text x="73" y="38" font-size="7.6" font-weight="800" fill="#FDE68A">J. L. NEHRU</text><text x="73" y="55" font-size="8.2" font-weight="800" fill="#86EFAC">16y 286d</text><text x="73" y="70" font-size="6.4" font-weight="600" fill="#FAEED9">Longest serving</text>
+                        <rect x="145" y="16" width="122" height="64" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/><text x="206" y="38" font-size="7.6" font-weight="800" fill="#B91C1C">A. B. VAJPAYEE</text><text x="206" y="55" font-size="8.2" font-weight="800" fill="#38370D">13 Days</text><text x="206" y="70" font-size="6.4" font-weight="600" fill="#655602">Initial term (1996)</text>
+                        <rect x="278" y="16" width="122" height="64" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/><text x="339" y="38" font-size="7.6" font-weight="800" fill="#92400E">CHARAN SINGH</text><text x="339" y="55" font-size="8.2" font-weight="800" fill="#38370D">170 Days</text><text x="339" y="70" font-size="6.4" font-weight="600" fill="#655602">1979–1980</text>
+                        <rect x="411" y="16" width="126" height="64" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/><text x="474" y="38" font-size="7.4" font-weight="800" fill="#0369A1">CHANDRA SHEKHAR</text><text x="474" y="55" font-size="8.2" font-weight="800" fill="#38370D">7 Months</text><text x="474" y="70" font-size="6.1" font-weight="600" fill="#0369A1">Shortest full-term PM</text>
+                        <rect x="548" y="16" width="120" height="64" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/><text x="608" y="36" font-size="7.2" font-weight="800" fill="#047857">GOWDA • VP • GUJRAL</text><text x="608" y="54" font-size="7.8" font-weight="800" fill="#38370D">10m • 11m • 11m</text><text x="608" y="69" font-size="6.3" font-weight="600" fill="#655602">Short coalition terms</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 w-10">#</th><th class="p-2 text-left">Prime Minister of India</th><th class="p-2 text-left w-32">Term</th><th class="p-2 text-left">Key Exam Fact</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2 text-center">1</td><td class="p-2">Jawaharlal Nehru</td><td class="p-2">1947–1964</td><td class="p-2">Longest serving (16 years, 286 days)</td></tr>
+                        <tr><td class="p-2 text-center">2</td><td class="p-2">Lal Bahadur Shastri</td><td class="p-2">1964–1966</td><td class="p-2">—</td></tr>
+                        <tr><td class="p-2 text-center">3</td><td class="p-2">Indira Gandhi</td><td class="p-2">1966–1977</td><td class="p-2">RS member who became PM</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2 text-center">4</td><td class="p-2">Morarji Desai</td><td class="p-2">1977–1979</td><td class="p-2">First Indian PM to resign</td></tr>
+                        <tr><td class="p-2 text-center">5</td><td class="p-2">Chaudhary Charan Singh</td><td class="p-2">1979–1980</td><td class="p-2">170 days</td></tr>
+                        <tr><td class="p-2 text-center">6</td><td class="p-2">Indira Gandhi</td><td class="p-2">1980–1984</td><td class="p-2">2nd spell</td></tr>
+                        <tr><td class="p-2 text-center">7</td><td class="p-2">Rajiv Gandhi</td><td class="p-2">1984–1989</td><td class="p-2">—</td></tr>
+                        <tr><td class="p-2 text-center">8</td><td class="p-2">V. P. Singh</td><td class="p-2">1989–1990</td><td class="p-2">11 months</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2 text-center">9</td><td class="p-2">Chandra Shekhar</td><td class="p-2">1990–1991</td><td class="p-2">7 months (shortest full-term PM)</td></tr>
+                        <tr><td class="p-2 text-center">10</td><td class="p-2">P. V. Narasimha Rao</td><td class="p-2">1991–1996</td><td class="p-2">—</td></tr>
+                        <tr><td class="p-2 text-center">11</td><td class="p-2">Atal Bihari Vajpayee</td><td class="p-2">1996–1996</td><td class="p-2">Initial 13-day term</td></tr>
+                        <tr><td class="p-2 text-center">12</td><td class="p-2">H. D. Deve Gowda</td><td class="p-2">1996–1997</td><td class="p-2">10 months; RS; no prior Union Cabinet post</td></tr>
+                        <tr><td class="p-2 text-center">13</td><td class="p-2">Inder Kumar Gujral</td><td class="p-2">1997–1998</td><td class="p-2">11 months; RS member</td></tr>
+                        <tr><td class="p-2 text-center">14</td><td class="p-2">Atal Bihari Vajpayee</td><td class="p-2">1998–2004</td><td class="p-2">Full coalition term</td></tr>
+                        <tr><td class="p-2 text-center">15</td><td class="p-2">Manmohan Singh</td><td class="p-2">2004–2014</td><td class="p-2">RS member who became PM</td></tr>
+                        <tr class="bg-gold/25"><td class="p-2 text-center">16</td><td class="p-2 font-extrabold">Narendra Modi</td><td class="p-2">2014–Present</td><td class="p-2">Incumbent Prime Minister</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- QUIZ: 25 MCQs -->
+        <section id="quiz-section" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (25 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 25</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Polity • PM, CoM &amp; Law Officers (Art 74–78 &amp; 165) Complete Master Notes</span>
+            <span class="text-cream/70">8 Modules • 3 Vector Diagrams • 25 PYQ MCQs</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. The Prime Minister is the Chairman of which trio of bodies?", options: ["NITI Aayog, UPSC, RBI", "NITI Aayog, Inter-State Council & NDMA", "Finance Comm., CAG, NDMA", "Parliament, SC, NITI Aayog"], answer: 1, exp: "PM chairs NITI Aayog, Inter-State Council & NDMA." },
+            { q: "2. Which clause says courts CANNOT inquire into advice tendered by Ministers to the President?", options: ["Article 74(1)", "Article 74(2)", "Article 75(1)", "Article 75(3)"], answer: 1, exp: "Art 74(2) bars courts from inquiring into ministerial advice." },
+            { q: "3. Which Amendment formally introduced the term 'Cabinet' into the Constitution (Art 352(3))?", options: ["42nd CA 1976", "44th CA 1978", "52nd CA 1985", "91st CA 2003"], answer: 1, exp: "44th CA 1978 inserted 'Cabinet' in Art 352(3) & allowed one-time reconsideration of advice." },
+            { q: "4. Under Article 74, which Amendment first made CoM advice binding on the President?", options: ["24th CA 1971", "42nd CA 1976", "44th CA 1978", "91st CA 2003"], answer: 1, exp: "42nd CA 1976 made advice binding; 44th CA 1978 added one reconsideration." },
+            { q: "5. Under Article 75(3), the Council of Ministers is collectively responsible to:", options: ["President", "Rajya Sabha", "Lok Sabha", "Both Houses"], answer: 2, exp: "Collectively responsible to House of the People (Lok Sabha)." },
+            { q: "6. A Minister who is not a member of either House ceases to be a Minister after:", options: ["3 months", "6 consecutive months", "1 year", "14 days"], answer: 1, exp: "Art 75(5): 6 consecutive months." },
+            { q: "7. In which case did SC rule PM & CoM do NOT lose office when the Lok Sabha is dissolved?", options: ["Minerva Mills", "U.N.R. Rao v. Indira Gandhi (1971)", "Maru Ram", "Kehar Singh"], answer: 1, exp: "U.N.R. Rao v. Smt. Indira Gandhi (1971)." },
+            { q: "8. Article 75(1A) capping total Ministers (incl. PM) at 15% of Lok Sabha strength was added by:", options: ["44th CA 1978", "52nd CA 1985", "91st CA 2003", "97th CA 2011"], answer: 2, exp: "91st CA 2003 added 75(1A) (15% cap) & 75(1B) (defection bar)." },
+            { q: "9. Which ministers participate in Cabinet meetings?", options: ["Cabinet Ministers only", "Cabinet & MoS", "All 3 tiers", "Deputy Ministers only"], answer: 0, exp: "Only Cabinet Ministers attend Cabinet meetings (note: classification is NOT in Constitution)." },
+            { q: "10. Who is qualified to be appointed Attorney General of India (Article 76(1))?", options: ["High Court Judge qual.", "Supreme Court Judge qual.", "Retired CJI only", "Min 45 yrs advocate"], answer: 1, exp: "Qualified to be a SC Judge; NO age criteria required." },
+            { q: "11. Under Article 76(3), the Attorney General has the right of audience in:", options: ["Supreme Court only", "High Courts only", "All courts within India", "Tribunals only"], answer: 2, exp: "Right of audience in all courts within the territory of India." },
+            { q: "12. Who was the 1st and longest-serving Attorney General of India?", options: ["R. Venkataramani", "M. C. Setalvad", "Tushar Mehta", "B. N. Rau"], answer: 1, exp: "1st AG: M.C. Setalvad; Current (as of Oct 2026): R. Venkataramani." },
+            { q: "13. Which statement is TRUE about the Solicitor General of India?", options: ["Mentioned in Art 76", "Constitutional post", "Appointed for 3 yrs by ACC (PM)", "Highest law officer"], answer: 2, exp: "2nd-highest law officer; NOT in Art 76 / non-constitutional; 3-yr term via ACC. Current: Tushar Mehta." },
+            { q: "14. Who is the highest law officer of a State (Article 165)?", options: ["Attorney General", "Solicitor General", "Advocate General", "Law Secretary"], answer: 2, exp: "Advocate General (Art 165): appointed by Governor, qualified to be HC Judge." },
+            { q: "15. What happens when a single Cabinet Minister resigns vs when the PM resigns?", options: ["CoM ends in both", "Vacancy vs entire CoM ceases to exist", "CoM continues in both", "LS dissolves automatically"], answer: 1, exp: "Individual resignation = vacancy only; PM resignation = entire CoM ceases to exist." },
+            { q: "16. Which PM became Prime Minister from Rajya Sabha WITHOUT ever becoming a Union Cabinet Minister?", options: ["Indira Gandhi", "Manmohan Singh", "H. D. Deve Gowda", "I. K. Gujral"], answer: 2, exp: "4 RS PMs: Indira Gandhi, Manmohan Singh, H.D. Deve Gowda (no prior Union Cabinet post), I.K. Gujral." },
+            { q: "17. Who was the FIRST Indian Prime Minister to resign?", options: ["Charan Singh", "Morarji Desai", "V. P. Singh", "Atal Bihari Vajpayee"], answer: 1, exp: "Morarji Desai (1977–1979) was the first Indian PM to resign." },
+            { q: "18. Under Article 77(1), all executive actions of GoI are expressed in the name of:", options: ["Prime Minister", "President", "Cabinet", "Parliament"], answer: 1, exp: "Art 77(1): expressed to be taken in the name of the President." },
+            { q: "19. Which Article details the PM's duty to communicate CoM decisions to the President?", options: ["Article 74", "Article 75", "Article 77", "Article 78"], answer: 3, exp: "Art 78(a), (b), (c) list the duties of PM toward the President." },
+            { q: "20. Who called the Prime Minister 'The Linchpin of Government'?", options: ["Dr. B. R. Ambedkar", "Pt. J. L. Nehru", "K. C. Wheare", "Granville Austin"], answer: 1, exp: "Nehru = 'Linchpin of Government'; Ambedkar = 'instrumentality' for collective responsibility." },
+            { q: "21. How long was Jawaharlal Nehru's tenure as India's longest-serving PM?", options: ["14 yrs, 100 days", "16 yrs, 286 days", "17 yrs, 50 days", "15 yrs, 365 days"], answer: 1, exp: "16 years, 286 days (1947–1964)." },
+            { q: "22. How long was Atal Bihari Vajpayee's initial term as Prime Minister (1996)?", options: ["13 days", "170 days", "7 months", "10 months"], answer: 0, exp: "Vajpayee initial term = 13 days (1996)." },
+            { q: "23. Who was the shortest-serving amongst all full-term PMs (7 months, 1990–91)?", options: ["Charan Singh", "Chandra Shekhar", "H. D. Deve Gowda", "I. K. Gujral"], answer: 1, exp: "Chandra Shekhar = 7 months; Charan Singh = 170 days; Deve Gowda = 10 mos; V.P. Singh & Gujral = 11 mos." },
+            { q: "24. Match Charan Singh & H. D. Deve Gowda tenure lengths:", options: ["170 days & 10 months", "7 months & 11 months", "13 days & 10 months", "11 months & 7 months"], answer: 0, exp: "Charan Singh = 170 days; H.D. Deve Gowda = 10 months." },
+            { q: "25. Under Article 75(1B), a member disqualified for defection (52nd CA 1985, 10th Sch):", options: ["Can hold MoS only", "Cannot become a minister", "Needs President nod", "Can serve 6 months"], answer: 1, exp: "91st CA 2003 added 75(1B) barring defectors from becoming ministers." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_pm_com_ag_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#quiz-section') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'PM_CoM_AG_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

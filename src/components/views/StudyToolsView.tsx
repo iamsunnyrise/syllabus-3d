@@ -436,6 +436,39 @@ interface GaTopic {
 }
 
 const renderGaPosterFallback = (topicId: string) => {
+  if (topicId === 'ga-polity-pm-com') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="pm-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1A1812" />
+            <stop offset="52%" stopColor="#3B2E14" />
+            <stop offset="100%" stopColor="#8A6015" />
+          </linearGradient>
+          <radialGradient id="pm-glow" cx="50%" cy="44%" r="54%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.58" />
+            <stop offset="58%" stopColor="#E1A837" stopOpacity="0.14" />
+            <stop offset="100%" stopColor="#1A1812" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#pm-bg)" />
+        <rect width="640" height="400" fill="url(#pm-glow)" />
+        <circle cx="320" cy="186" r="118" fill="none" stroke="#F6C86E" strokeWidth="2.2" strokeOpacity="0.26" />
+        <circle cx="320" cy="186" r="84" fill="none" stroke="#FEF3C7" strokeWidth="2" strokeOpacity="0.34" />
+        <circle cx="320" cy="186" r="52" fill="#E1A837" fillOpacity="0.22" stroke="#FDE68A" strokeWidth="2.4" />
+        <circle cx="320" cy="186" r="24" fill="#FEF3C7" stroke="#38370D" strokeWidth="2.5" />
+        <circle cx="236" cy="186" r="9" fill="#FDE68A" fillOpacity="0.88" />
+        <circle cx="404" cy="186" r="9" fill="#FDE68A" fillOpacity="0.88" />
+        <circle cx="320" cy="102" r="9" fill="#FDE68A" fillOpacity="0.88" />
+        <circle cx="261" cy="127" r="7" fill="#5EEAD4" fillOpacity="0.82" />
+        <circle cx="379" cy="127" r="7" fill="#5EEAD4" fillOpacity="0.82" />
+        <circle cx="261" cy="245" r="7" fill="#5EEAD4" fillOpacity="0.82" />
+        <circle cx="379" cy="245" r="7" fill="#5EEAD4" fillOpacity="0.82" />
+        <path d="M120 318 H520 L548 344 H92 Z" fill="#1F190E" fillOpacity="0.72" />
+        <path d="M210 294 H430 L452 318 H188 Z" fill="#92400E" fillOpacity="0.55" stroke="#FDE68A" strokeOpacity="0.35" strokeWidth="1.5" />
+      </svg>
+    );
+  }
   if (topicId === 'ga-polity-fundamentals') {
     return (
       <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -1295,10 +1328,31 @@ const GA_TOPICS: GaTopic[] = [
     summaryNote: 'Lecture 11 Complete: 9 Modules, 4 Diagrams, 25 MCQs — PrEEM TReQing (Art 52–62), 1969 Chain, Maru Ram & Kehar Singh, 15 Presidents, 15 VPs (C.P. Radhakrishnan 2025–Present) & Art 73.'
   },
   {
+    id: 'ga-polity-pm-com',
+    subject: 'Polity',
+    title: 'PM, Council of Ministers & AG',
+    badge: 'Chapter 08 • Master Notes',
+    chapterTag: 'Polity Masterclass',
+    htmlFile: '/study-tools-ga/polity/pm_and_council_of_ministers.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quiz-section',
+    keyPoints: [
+      { label: '01. PM Chairmanships & Art 74', detail: 'Real/De facto head. Chairs NITI Aayog, Inter-State Council & NDMA. Art 74(1–2): no court inquiry. 42nd CA (1976): binding; 44th CA (1978): one reconsideration + inserted "Cabinet" in Art 352(3).' },
+      { label: '02. Art 75, UNR Rao & 91st CA (2003)', detail: '75(1–6): collective responsibility to LS; 6-month non-member rule. U.N.R. Rao (1971): CoM stays on LS dissolution. 91st CA: 75(1A) 15% cap; 75(1B) defection bar (52nd CA, 10th Sch).' },
+      { label: '03. 3 Types of Ministers', detail: 'Not mentioned in Constitution: Cabinet Ministers (attend meetings; Art 352), Ministers of State (no Cabinet meetings), Deputy Ministers (assist both).' },
+      { label: '04. Attorney General (Art 76)', detail: '1st Law Officer, SC judge qual. (no age criteria), right of audience in all courts, pleasure of Pres. 1st: M.C. Setalvad (longest); Current (Oct 2026): R. Venkataramani.' },
+      { label: '05. SG & Advocate General (Art 165)', detail: 'SG: 2nd Law Officer, non-constitutional, 3 yrs via ACC (PM), Tushar Mehta. Advocate General (Art 165): State highest law officer, Gov appt, HC judge qual.' },
+      { label: '06. Dissolution, 4 RS PMs & Art 77', detail: 'PM resign/death → entire CoM ends. 4 RS PMs: Indira Gandhi, Manmohan Singh, H.D. Deve Gowda (no prior Cabinet post), I.K. Gujral. 1st to resign: Morarji Desai. Art 77: President name.' },
+      { label: '07. Art 78, Quotes & 9 Powers', detail: '78(a–c): PM duties to President. Ambedkar ("instrumentality"), Nehru ("Linchpin of Government"). 9 core powers & functions.' },
+      { label: '08. All PMs & Tenure Records (1947–Now)', detail: 'Nehru (16y 286d longest), Vajpayee initial (13d), Charan Singh (170d), Chandra Shekhar (7m shortest full-term), Deve Gowda (10m), V.P. Singh & Gujral (11m), Modi (2014–Present).' }
+    ],
+    summaryNote: 'Lecture 12 Complete: 8 Modules, 3 Diagrams, 25 MCQs — Art 74–78 & 165, 91st CA (15% cap), U.N.R. Rao (1971), R. Venkataramani, Tushar Mehta, 4 RS PMs & all PM terms (1947–Present).'
+  },
+  {
     id: 'ga-polity-parliament-part1',
     subject: 'Polity',
     title: 'Parliament (Part-1)',
-    badge: 'Chapter 08 • Master Notes',
+    badge: 'Chapter 09 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/parliament_part_1.html',
     isInteractiveMasterChapter: true,
@@ -1318,7 +1372,7 @@ const GA_TOPICS: GaTopic[] = [
     id: 'ga-polity-parliament-part2',
     subject: 'Polity',
     title: 'Parliament Part 02',
-    badge: 'Chapter 09 • Master Notes',
+    badge: 'Chapter 10 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/parliament_part_2.html',
     isInteractiveMasterChapter: true,
@@ -1338,7 +1392,7 @@ const GA_TOPICS: GaTopic[] = [
     id: 'ga-polity-state-legislature',
     subject: 'Polity',
     title: 'State Legislature & Executive',
-    badge: 'Chapter 10 • Master Notes',
+    badge: 'Chapter 11 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/state_legislature.html',
     isInteractiveMasterChapter: true,
@@ -1358,7 +1412,7 @@ const GA_TOPICS: GaTopic[] = [
     id: 'ga-polity-courts-in-india',
     subject: 'Polity',
     title: 'Courts in India (Supreme Court, High Court & Lok Adalat)',
-    badge: 'Chapter 11 • Master Notes',
+    badge: 'Chapter 12 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/courts_in_india.html',
     isInteractiveMasterChapter: true,
