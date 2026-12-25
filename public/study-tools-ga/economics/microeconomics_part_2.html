@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microeconomics Part-2 (Costs, Returns, Markets &amp; MPC) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.84rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.25;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.4rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.4rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-chart-column"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Economics • Illustrated Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Microeconomics Part-2</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search AFC, oligopoly, MPC, snob..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% PDF Coverage • 9 Precision Vector Diagrams
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Microeconomics <span class="text-gold underline decoration-olive">Part-2</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        Cross-Price Elasticity (Substitute vs Complementary), <strong class="text-gold">MP / MC / MR</strong>, 6 Cost Concepts &amp; Break-Even Point, <strong class="text-gold">AFC &amp; AVC Curves</strong>, Law of Diminishing Returns &amp; <strong class="text-gold">Returns to Scale</strong>, Profit Concepts, Bandwagon vs Snob Effects, <strong class="text-gold">4 Market Structures</strong>, MPC/MPS, <strong class="text-gold">Autonomous Expenditure (C = A + cY)</strong>, Multiplier aur Total Revenue Maximization tak!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>9</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Market Types</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>6</strong> Cost Concepts</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-industry"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 03 • MICRO-2</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Costs, Returns &amp; Markets</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">ATC Formula</span><span class="text-sm font-extrabold">AVC + AFC</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Optimum Profit</span><span class="text-sm font-extrabold">MR = MC</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">TR Max</span><span class="text-sm font-extrabold">MR=0, |e|=1</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Multiplier</span><span class="text-sm font-extrabold">1 / (1 − c)</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 Modules • 9 Diagrams + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">Cross-Price &amp; Marginals</h3><p class="text-xs text-olive mt-1">Substitute vs Complementary + Cross, MP &amp; MC</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">Costs &amp; Break-Even Point</h3><p class="text-xs text-olive mt-1">Fixed, Variable, Explicit, Sunk, Production Fn</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">AFC, AVC &amp; ATC Curves</h3><p class="text-xs text-olive mt-1">Hyperbola AFC, U-shaped AVC &amp; exact points</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">Diminishing &amp; Scale Returns</h3><p class="text-xs text-olive mt-1">3-stage Total Output + Returns to Scale</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">Profits &amp; Market Influences</h3><p class="text-xs text-olive mt-1">Abnormal, Optimum, Regulated; Bandwagon/Snob</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">4 Types of Market</h3><p class="text-xs text-olive mt-1">Monopoly, Oligopoly, Monopolistic &amp; Perfect</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">MPC, MPS &amp; Multiplier</h3><p class="text-xs text-olive mt-1">C = A + cY diagram, Savings &amp; 1 / (1 − c)</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">Total Revenue Maximization</h3><p class="text-xs text-olive mt-1">MR = 0, |e| = 1 &amp; TR/MR Peak Diagram</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Interactive SSC PYQ Practice Quiz (20 MCQs)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">Live score counter, formula traps &amp; Hinglish explanations</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: CROSS-PRICE ELASTICITY, SUBSTITUTE vs COMPLEMENTARY & MP/MC/MR -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Related Goods &amp; Marginal Concepts</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Cross-Price Elasticity, MP, MC &amp; MR</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center mb-5 text-xs sm:text-sm">
+                <div class="lg:col-span-5 space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                        <strong class="block text-dark text-sm mb-1">Cross-Price Elasticity of Demand</strong>
+                        <p>Measures how a change in the <strong>price of one good (Y)</strong> affects the <strong>demand for another good (X)</strong>.</p>
+                        <p class="mt-1.5 font-semibold text-olive"><strong>Example:</strong> If price of <strong>Pepsi rises by 10%</strong> ⇒ demand for <strong>Coke increases by 5%</strong>.</p>
+                    </div>
+                    <div class="grid grid-cols-1 gap-3">
+                        <div class="sub-card p-3.5 rounded-xl border-2 border-dashed border-olive">
+                            <strong class="text-dark block mb-1">Substitute Goods <span class="text-xs font-bold text-olive">(Competitive Demand)</span></strong>
+                            <ul class="space-y-0.5 text-xs">
+                                <li>• Used <strong>in place of one another</strong> to satisfy a want.</li>
+                                <li>• <strong class="quiz-item">Positive relationship (+)</strong>: Price of one ↑ ⇒ Qty of another ↑.</li>
+                                <li>• <strong>E.g.</strong> Tea &amp; Coffee, Coke &amp; Pepsi.</li>
+                            </ul>
+                        </div>
+                        <div class="sub-card p-3.5 rounded-xl border-2 border-dashed border-dark bg-gold/15">
+                            <strong class="text-dark block mb-1">Complementary Goods <span class="text-xs font-bold text-olive">(Joint Demand)</span></strong>
+                            <ul class="space-y-0.5 text-xs">
+                                <li>• Used <strong>together</strong> to satisfy a particular want.</li>
+                                <li>• <strong class="quiz-item">Negative relationship (−)</strong>: Price of one ↑ ⇒ Qty of another ↓.</li>
+                                <li>• <strong>E.g.</strong> Tea &amp; Sugar, Car &amp; Petrol.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- DIAGRAM 1: CROSS-PRICE ELASTICITY -->
+                <div class="lg:col-span-7 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-shuffle text-gold"></i> Diagram 01 • Cross-Price Elasticity Curve</span>
+                    <svg viewBox="0 0 430 215" class="eco-diagram-svg" role="img" aria-label="Cross-price elasticity curve showing positive red line for substitutes and negative blue line for complementary goods">
+                        <rect x="0" y="0" width="430" height="215" rx="8" fill="#FFFDF8"/>
+                        <line x1="68" y1="170" x2="290" y2="170" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="290,170 281,165 281,175" fill="#38370D"/>
+                        <line x1="68" y1="170" x2="68" y2="20" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="68,20 63,29 73,29" fill="#38370D"/>
+                        <g stroke="#8D7A02" stroke-width="1.1" stroke-dasharray="3,3">
+                            <line x1="68" y1="56" x2="232" y2="56"/><line x1="68" y1="138" x2="232" y2="138"/>
+                            <line x1="118" y1="56" x2="118" y2="170"/><line x1="232" y1="56" x2="232" y2="170"/>
+                        </g>
+                        <line x1="94" y1="156" x2="256" y2="38" stroke="#B91C1C" stroke-width="3"/>
+                        <line x1="94" y1="38" x2="256" y2="156" stroke="#1D4ED8" stroke-width="3"/>
+                        <text x="61" y="59" text-anchor="end" font-size="10" font-weight="800" fill="#38370D">P<tspan dy="2" font-size="7.5">y2</tspan><tspan dy="-2"> = $3</tspan></text>
+                        <text x="61" y="141" text-anchor="end" font-size="10" font-weight="800" fill="#38370D">P<tspan dy="2" font-size="7.5">y1</tspan><tspan dy="-2"> = $1</tspan></text>
+                        <text x="118" y="185" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">Q<tspan dy="2" font-size="7.5">x1</tspan><tspan dy="-2"> = 1</tspan></text>
+                        <text x="232" y="185" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">Q<tspan dy="2" font-size="7.5">x2</tspan><tspan dy="-2"> = 4</tspan></text>
+                        <text x="180" y="203" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">Quantity of Good X →</text>
+                        <text x="18" y="96" transform="rotate(-90 18 96)" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">Price of Good Y →</text>
+                        <rect x="298" y="34" width="124" height="126" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.5"/>
+                        <line x1="308" y1="54" x2="332" y2="54" stroke="#B91C1C" stroke-width="3"/>
+                        <text x="337" y="57" font-size="10" font-weight="800" fill="#B91C1C">Positive (+)</text>
+                        <text x="308" y="72" font-size="9" font-weight="700" fill="#38370D">Substitutes</text>
+                        <text x="308" y="84" font-size="8.5" font-weight="600" fill="#655602">(Competitive demand)</text>
+                        <line x1="308" y1="100" x2="412" y2="100" stroke="#8D7A02" stroke-width="1"/>
+                        <line x1="308" y1="118" x2="332" y2="118" stroke="#1D4ED8" stroke-width="3"/>
+                        <text x="337" y="121" font-size="10" font-weight="800" fill="#1D4ED8">Negative (−)</text>
+                        <text x="308" y="136" font-size="9" font-weight="700" fill="#38370D">Complements</text>
+                        <text x="308" y="148" font-size="8.5" font-weight="600" fill="#655602">(P<tspan dy="1.8" font-size="6.8">Y</tspan><tspan dy="-1.8"> ↑ → Qty X ↓)</tspan></text>
+                    </svg>
+                </div>
+            </div>
+            <!-- MP, MC, MR + Graphs (a) & (b) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center text-xs sm:text-sm">
+                <div class="lg:col-span-5 space-y-2.5">
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark"><strong>Marginal Product (MP):</strong> Additional output from employing <strong>one more unit of input</strong> (usually labour). <em>Can turn negative beyond over-crowding!</em></div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive"><strong>Marginal Cost (MC):</strong> Change in <strong>total cost</strong> from producing one additional unit.</div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-gold"><strong>Marginal Revenue (MR):</strong> Additional income from selling one more unit.</div>
+                </div>
+                <div class="lg:col-span-7 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-wave-square text-gold"></i> Diagram 02 &amp; 03 • MP (Negative Zone) &amp; U-Shaped MC</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <svg viewBox="0 0 220 155" class="eco-diagram-svg" role="img" aria-label="Marginal Product rising, peaking, falling to zero and turning negative vs Labor">
+                            <line x1="34" y1="112" x2="208" y2="112" stroke="#38370D" stroke-width="2"/>
+                            <line x1="34" y1="142" x2="34" y2="14" stroke="#38370D" stroke-width="2"/>
+                            <path d="M40,86 C64,20 112,18 158,112 L176,138" fill="none" stroke="#B91C1C" stroke-width="2.8" stroke-linecap="round"/>
+                            <line x1="94" y1="34" x2="94" y2="112" stroke="#8D7A02" stroke-width="1.1" stroke-dasharray="3,3"/>
+                            <circle cx="94" cy="34" r="3.5" fill="#B91C1C"/>
+                            <text x="102" y="31" font-size="8.8" font-weight="800" fill="#B91C1C">Peak MP</text>
+                            <circle cx="158" cy="112" r="3.2" fill="#38370D"/>
+                            <text x="150" y="103" text-anchor="middle" font-size="8.2" font-weight="800" fill="#38370D">MP=0</text>
+                            <text x="180" y="138" font-size="9.5" font-weight="800" fill="#B91C1C">MP (−)</text>
+                            <text x="195" y="126" text-anchor="end" font-size="9.5" font-weight="800" fill="#38370D">Labor →</text>
+                            <text x="14" y="68" transform="rotate(-90 14 68)" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Marginal Product</text>
+                        </svg>
+                        <svg viewBox="0 0 220 155" class="eco-diagram-svg" role="img" aria-label="U-shaped Marginal Cost curve vs Quantity">
+                            <line x1="34" y1="125" x2="208" y2="125" stroke="#38370D" stroke-width="2"/>
+                            <line x1="34" y1="125" x2="34" y2="14" stroke="#38370D" stroke-width="2"/>
+                            <path d="M46,66 Q88,144 192,24" fill="none" stroke="#1D4ED8" stroke-width="2.8" stroke-linecap="round"/>
+                            <circle cx="95" cy="101" r="3.5" fill="#1D4ED8"/>
+                            <text x="72" y="117" font-size="8.8" font-weight="800" fill="#1D4ED8">Min MC</text>
+                            <text x="176" y="38" font-size="10.5" font-weight="800" fill="#1D4ED8">MC</text>
+                            <text x="120" y="143" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">Quantity →</text>
+                            <text x="14" y="72" transform="rotate(-90 14 72)" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Marginal Cost</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: 6 COST CONCEPTS & BREAK-EVEN POINT -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Firm Economics &amp; Production</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">6 Essential Cost Concepts &amp; Break-Even Point</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">1. Fixed Cost</h3>
+                    <p>Costs that <strong>remain constant regardless of production volume</strong>.</p>
+                    <p class="mt-1.5 text-olive font-semibold"><strong>E.g.</strong> Rent, license costs, registration costs.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">2. Variable Cost</h3>
+                    <p>Costs that <strong>fluctuate directly with output</strong> (0 output ⇒ 0 variable cost).</p>
+                    <p class="mt-1.5 text-olive font-semibold"><strong>E.g.</strong> Raw materials, shipping.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">3. Explicit Cost</h3>
+                    <p>A <strong>direct payment made to others</strong> in the course of running a business.</p>
+                    <p class="mt-1.5 text-olive font-semibold"><strong>E.g.</strong> Wages, rent, materials.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark bg-gold/15">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">4. Sunk Cost <span class="text-[10px] px-1.5 py-0.5 rounded bg-dark text-gold font-bold uppercase ml-1">Trap</span></h3>
+                    <p>Costs incurred in the past that <strong class="quiz-item">cannot be recovered in the future</strong>.</p>
+                    <p class="mt-1.5 text-olive font-semibold"><strong>E.g.</strong> Advertising expenses, legal fees, accounting fees.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-dark text-cream">
+                    <h3 class="font-extrabold text-gold text-sm mb-1">5. Break-Even Point of a Firm</h3>
+                    <p>Point where <strong class="quiz-item text-gold">Total Revenue = Total Expenditure (Total Cost)</strong>.</p>
+                    <p class="mt-1.5 text-gold font-extrabold">⇒ "No Profit, No Loss" state!</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">6. Production Function</h3>
+                    <p>The functional relationship between the <strong>inputs used</strong> (land, labour, capital) and the <strong>output produced</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: AFC, AVC & ATC -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Short-Run Cost Curves (Exact Data Plots)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Average Fixed Cost (AFC), AVC &amp; ATC</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 text-xs sm:text-sm mb-5">
+                <!-- DIAGRAM 4: AFC -->
+                <div class="eco-diagram-card space-y-3">
+                    <div class="space-y-1.5">
+                        <span class="eco-diagram-title"><i class="fa-solid fa-chart-line text-gold"></i> Diagram 04 • Average Fixed Cost (AFC)</span>
+                        <p>Total fixed costs (e.g., Rent) divided by output — <strong>continuously decreases</strong> as output increases because TFC stays constant. <strong>Shape:</strong> <strong class="quiz-item">Rectangular hyperbola asymptotic to both axes</strong> (never touches X or Y axis!).</p>
+                        <div class="eco-formula">
+                            <span>Avg. Fixed Cost =</span>
+                            <span class="eco-frac">
+                                <span class="eco-frac-num">Total Fixed Cost</span>
+                                <span class="eco-frac-den">No. of Units</span>
+                            </span>
+                        </div>
+                    </div>
+                    <svg viewBox="0 0 380 215" class="eco-diagram-svg" role="img" aria-label="Average Fixed Cost rectangular hyperbola decreasing from (1,10) to (5,2) asymptotic to both axes">
+                        <rect x="0" y="0" width="380" height="215" rx="8" fill="#FFFDF8"/>
+                        <g stroke="#E2D1B3" stroke-width="1" stroke-dasharray="3,3">
+                            <line x1="56" y1="36" x2="340" y2="36"/><line x1="56" y1="64" x2="340" y2="64"/>
+                            <line x1="56" y1="92" x2="340" y2="92"/><line x1="56" y1="120" x2="340" y2="120"/>
+                            <line x1="56" y1="148" x2="340" y2="148"/>
+                        </g>
+                        <line x1="56" y1="176" x2="352" y2="176" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="352,176 343,171 343,181" fill="#38370D"/>
+                        <line x1="56" y1="176" x2="56" y2="16" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="56,16 51,25 61,25" fill="#38370D"/>
+                        <!-- Y labels: 0..10 => y = 176 - v*14 -->
+                        <g font-size="10" font-weight="700" fill="#655602" text-anchor="end">
+                            <text x="48" y="39">10</text><text x="48" y="67">8</text><text x="48" y="95">6</text><text x="48" y="123">4</text><text x="48" y="151">2</text><text x="48" y="179">0</text>
+                        </g>
+                        <!-- X labels: 1..5 => x = 56 + u*52 -->
+                        <g font-size="10" font-weight="700" fill="#655602" text-anchor="middle">
+                            <text x="108" y="191">1</text><text x="160" y="191">2</text><text x="212" y="191">3</text><text x="264" y="191">4</text><text x="316" y="191">5</text>
+                        </g>
+                        <!-- Exact TFC=10 curve: (u, 10/u) => (108,36), (160,106), (212,129.3), (264,141), (316,148) -->
+                        <path d="M98,20 L108,36 L121,64 L134,82.7 L147,96 L160,106 L186,120 L212,129.3 L238,136 L264,141 L290,144.9 L316,148 L342,150.5" fill="none" stroke="#B91C1C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <g fill="#38370D" stroke="#FFFDF8" stroke-width="1.2">
+                            <circle cx="108" cy="36" r="4"/><circle cx="160" cy="106" r="4"/><circle cx="212" cy="129.3" r="4"/><circle cx="264" cy="141" r="4"/><circle cx="316" cy="148" r="4"/>
+                        </g>
+                        <text x="322" y="141" font-size="11" font-weight="800" fill="#B91C1C">AFC</text>
+                        <text x="180" y="62" font-size="10" font-weight="800" fill="#8D7A02">Rectangular Hyperbola</text>
+                        <text x="180" y="75" font-size="9" font-weight="700" fill="#655602">(Asymptotic to both axes)</text>
+                        <text x="205" y="207" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">Output (in units) →</text>
+                        <text x="18" y="98" transform="rotate(-90 18 98)" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">Avg. Fixed Cost (₹)</text>
+                    </svg>
+                </div>
+
+                <!-- DIAGRAM 5: AVC -->
+                <div class="eco-diagram-card space-y-3">
+                    <div class="space-y-1.5">
+                        <span class="eco-diagram-title"><i class="fa-solid fa-u text-gold"></i> Diagram 05 • Average Variable Cost (AVC)</span>
+                        <p>Relationship between a firm's <strong>variable costs</strong> (e.g., raw materials) and output level in the short run. Generally <strong class="quiz-item">U-shaped</strong> (falls first due to efficiency, then rises due to diminishing returns).</p>
+                        <div class="eco-formula">
+                            <span>Avg. Variable Cost =</span>
+                            <span class="eco-frac">
+                                <span class="eco-frac-num">Total Variable Cost</span>
+                                <span class="eco-frac-den">No. of Units</span>
+                            </span>
+                        </div>
+                    </div>
+                    <svg viewBox="0 0 380 215" class="eco-diagram-svg" role="img" aria-label="Average Variable Cost U-shaped curve falling from (1,5) to minimum near (3,3.3) then rising to (5,5.8)">
+                        <rect x="0" y="0" width="380" height="215" rx="8" fill="#FFFDF8"/>
+                        <g stroke="#E2D1B3" stroke-width="1" stroke-dasharray="3,3">
+                            <line x1="56" y1="36" x2="340" y2="36"/><line x1="56" y1="59" x2="340" y2="59"/>
+                            <line x1="56" y1="83" x2="340" y2="83"/><line x1="56" y1="106" x2="340" y2="106"/>
+                            <line x1="56" y1="129" x2="340" y2="129"/><line x1="56" y1="153" x2="340" y2="153"/>
+                        </g>
+                        <line x1="56" y1="176" x2="352" y2="176" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="352,176 343,171 343,181" fill="#38370D"/>
+                        <line x1="56" y1="176" x2="56" y2="16" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="56,16 51,25 61,25" fill="#38370D"/>
+                        <!-- Y labels: 0..6 => y = 176 - v*23.33 -->
+                        <g font-size="10" font-weight="700" fill="#655602" text-anchor="end">
+                            <text x="48" y="39">6</text><text x="48" y="63">5</text><text x="48" y="86">4</text><text x="48" y="109">3</text><text x="48" y="133">2</text><text x="48" y="156">1</text><text x="48" y="179">0</text>
+                        </g>
+                        <g font-size="10" font-weight="700" fill="#655602" text-anchor="middle">
+                            <text x="108" y="191">1</text><text x="160" y="191">2</text><text x="212" y="191">3</text><text x="264" y="191">4</text><text x="316" y="191">5</text>
+                        </g>
+                        <!-- U-shaped curve through (1,5)->(108,59.3), (2,3.5)->(160,94.3), (3,3.3)->(212,99), (4,4.0)->(264,82.7), (5,5.8)->(316,40.7) -->
+                        <path d="M108,59.3 C130,80 144,90 160,94.3 C182,100 198,101 212,99 C232,96 248,90 264,82.7 C286,70 302,56 316,40.7" fill="none" stroke="#B91C1C" stroke-width="3" stroke-linecap="round"/>
+                        <g fill="#38370D" stroke="#FFFDF8" stroke-width="1.2">
+                            <circle cx="108" cy="59.3" r="4"/><circle cx="160" cy="94.3" r="4"/><circle cx="212" cy="99" r="4"/><circle cx="264" cy="82.7" r="4"/><circle cx="316" cy="40.7" r="4"/>
+                        </g>
+                        <text x="322" y="39" font-size="11" font-weight="800" fill="#B91C1C">AVC</text>
+                        <text x="212" y="122" text-anchor="middle" font-size="10" font-weight="800" fill="#8D7A02">U-Shaped (Min near u=3)</text>
+                        <text x="205" y="207" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">Output (in units) →</text>
+                        <text x="18" y="98" transform="rotate(-90 18 98)" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">Avg. Variable Cost (₹)</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="trick-box p-4 rounded-xl bg-dark text-cream border-2 border-gold text-center text-sm sm:text-base font-extrabold">
+                <i class="fa-solid fa-equals text-gold mr-2"></i>
+                Average Total Cost (<span class="text-gold">ATC</span>) = Average Variable Cost (<span class="text-gold">AVC</span>) + Average Fixed Cost (<span class="text-gold">AFC</span>)
+            </div>
+        </section>
+
+        <!-- MODULE 04: LAW OF DIMINISHING RETURNS & RETURNS TO SCALE -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Short-Run vs Long-Run Production</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Law of Diminishing Returns &amp; Returns to Scale</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 text-xs sm:text-sm">
+                <!-- DIAGRAM 6: LAW OF DIMINISHING RETURNS -->
+                <div class="eco-diagram-card flex flex-col justify-between gap-3">
+                    <div>
+                        <span class="eco-diagram-title"><i class="fa-solid fa-stairs text-gold"></i> Diagram 06 • Law of Diminishing Returns (Short Run)</span>
+                        <p class="mt-1">After a certain level, additional inputs lead to <strong>smaller gains in output</strong>. Applicable in <strong>short-run production</strong> (at least <strong>one factor fixed</strong>, typically capital; labour &amp; raw materials variable).</p>
+                    </div>
+                    <svg viewBox="0 0 420 245" class="eco-diagram-svg" role="img" aria-label="Total Output vs Total Input curve showing 3 stages: Most Productive, Diminishing Returns, and Negative Returns">
+                        <rect x="0" y="0" width="420" height="245" rx="8" fill="#FFFDF8"/>
+                        <!-- Stage Shaded Zones -->
+                        <rect x="52" y="168" width="110" height="28" rx="4" fill="#DCFCE7" stroke="#047857" stroke-width="1.2"/>
+                        <text x="107" y="180" text-anchor="middle" font-size="9" font-weight="800" fill="#047857">Stage I: Most</text>
+                        <text x="107" y="191" text-anchor="middle" font-size="9" font-weight="800" fill="#047857">Productive</text>
+                        <rect x="166" y="168" width="112" height="28" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+                        <text x="222" y="180" text-anchor="middle" font-size="9" font-weight="800" fill="#B45309">Stage II: Diminishing</text>
+                        <text x="222" y="191" text-anchor="middle" font-size="9" font-weight="800" fill="#B45309">Returns</text>
+                        <rect x="282" y="168" width="108" height="28" rx="4" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.2"/>
+                        <text x="336" y="180" text-anchor="middle" font-size="9" font-weight="800" fill="#B91C1C">Stage III: Negative</text>
+                        <text x="336" y="191" text-anchor="middle" font-size="9" font-weight="800" fill="#B91C1C">Returns</text>
+                        <!-- Axes -->
+                        <line x1="50" y1="204" x2="398" y2="204" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="398,204 389,199 389,209" fill="#38370D"/>
+                        <line x1="50" y1="204" x2="50" y2="20" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="50,20 45,29 55,29" fill="#38370D"/>
+                        <!-- Divider lines -->
+                        <line x1="164" y1="90" x2="164" y2="204" stroke="#8D7A02" stroke-width="1.2" stroke-dasharray="4,3"/>
+                        <line x1="280" y1="74" x2="280" y2="204" stroke="#8D7A02" stroke-width="1.2" stroke-dasharray="4,3"/>
+                        <!-- Total Output Curve -->
+                        <path d="M50,204 C82,115 118,98 164,90 C208,82 242,74 280,74 C318,74 348,88 378,120" fill="none" stroke="#1D4ED8" stroke-width="3.2" stroke-linecap="round"/>
+                        <!-- Inflection & Max points -->
+                        <circle cx="164" cy="90" r="5" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/>
+                        <circle cx="280" cy="74" r="5" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/>
+                        <!-- Callout Badges -->
+                        <rect x="92" y="24" width="124" height="36" rx="6" fill="#FAEED9" stroke="#38370D" stroke-width="1.3"/>
+                        <text x="154" y="40" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D">Point of Diminishing</text>
+                        <text x="154" y="52" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D">Returns</text>
+                        <line x1="164" y1="60" x2="164" y2="85" stroke="#38370D" stroke-width="1.4"/>
+                        <rect x="234" y="24" width="118" height="36" rx="6" fill="#38370D"/>
+                        <text x="293" y="40" text-anchor="middle" font-size="9" font-weight="800" fill="#FDE68A">Point of Maximum</text>
+                        <text x="293" y="52" text-anchor="middle" font-size="9" font-weight="800" fill="#FDE68A">Yield (TP Max)</text>
+                        <line x1="280" y1="60" x2="280" y2="69" stroke="#38370D" stroke-width="1.4"/>
+                        <text x="225" y="229" text-anchor="middle" font-size="11.5" font-weight="800" fill="#38370D">Total Input →</text>
+                        <text x="18" y="114" transform="rotate(-90 18 114)" text-anchor="middle" font-size="11.5" font-weight="800" fill="#38370D">Total Output →</text>
+                        <text x="39" y="213" font-size="10" font-weight="700" fill="#655602">O</text>
+                    </svg>
+                </div>
+
+                <!-- DIAGRAM 7: RETURNS TO SCALE -->
+                <div class="eco-diagram-card flex flex-col justify-between gap-3">
+                    <div>
+                        <span class="eco-diagram-title"><i class="fa-solid fa-up-right-and-down-left-from-center text-gold"></i> Diagram 07 • Returns to Scale</span>
+                        <p class="mt-1">Shows how <strong>Marginal Products</strong> respond as the <strong>scale of all inputs</strong> expands across 3 phases: <strong>Increasing (0→3)</strong>, <strong>Constant (3→6)</strong>, and <strong>Diminishing (6→10)</strong>.</p>
+                    </div>
+                    <svg viewBox="0 0 420 245" class="eco-diagram-svg" role="img" aria-label="Returns to scale graph showing Increasing Returns 0-3, Constant Returns 3-6, and Diminishing Returns 6-10">
+                        <rect x="0" y="0" width="420" height="245" rx="8" fill="#FFFDF8"/>
+                        <!-- Subtle phase tint -->
+                        <polygon points="54,196 150,74 150,196" fill="#047857" opacity="0.10"/>
+                        <rect x="150" y="74" width="96" height="122" fill="#E1A837" opacity="0.14"/>
+                        <polygon points="246,74 374,196 246,196" fill="#B91C1C" opacity="0.09"/>
+                        <!-- Axes -->
+                        <line x1="54" y1="196" x2="395" y2="196" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="395,196 386,191 386,201" fill="#38370D"/>
+                        <line x1="54" y1="196" x2="54" y2="24" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="54,24 49,33 59,33" fill="#38370D"/>
+                        <!-- Vertical phase dividers at 3 and 6 -->
+                        <line x1="150" y1="74" x2="150" y2="196" stroke="#38370D" stroke-width="1.3" stroke-dasharray="4,3"/>
+                        <line x1="246" y1="74" x2="246" y2="196" stroke="#38370D" stroke-width="1.3" stroke-dasharray="4,3"/>
+                        <!-- Trapezoid Curve -->
+                        <polyline points="54,196 150,74 246,74 374,188" fill="none" stroke="#38370D" stroke-width="3.2" stroke-linejoin="round"/>
+                        <circle cx="150" cy="74" r="4.5" fill="#047857"/><circle cx="246" cy="74" r="4.5" fill="#B45309"/>
+                        <!-- Labels -->
+                        <text x="90" y="128" transform="rotate(-52 90 128)" text-anchor="middle" font-size="10.5" font-weight="800" fill="#047857">Increasing Returns</text>
+                        <text x="198" y="54" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">Constant</text>
+                        <text x="198" y="67" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">Returns</text>
+                        <text x="318" y="122" transform="rotate(42 318 122)" text-anchor="middle" font-size="10.5" font-weight="800" fill="#B91C1C">Diminishing Returns</text>
+                        <!-- X ticks 0..10 (step 32) -->
+                        <g font-size="10" font-weight="700" fill="#655602" text-anchor="middle">
+                            <text x="54" y="211">0</text><text x="86" y="211">1</text><text x="118" y="211">2</text><text x="150" y="211">3</text>
+                            <text x="182" y="211">4</text><text x="214" y="211">5</text><text x="246" y="211">6</text><text x="278" y="211">7</text>
+                            <text x="310" y="211">8</text><text x="342" y="211">9</text><text x="374" y="211">10</text>
+                        </g>
+                        <text x="224" y="232" text-anchor="middle" font-size="11.5" font-weight="800" fill="#38370D">Scale of Inputs →</text>
+                        <text x="18" y="114" transform="rotate(-90 18 114)" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">Marginal Products →</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: PROFIT CONCEPTS & SOCIAL / MARKET INFLUENCES -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Earnings &amp; Consumer Psychology</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Profit Concepts &amp; Bandwagon vs Snob Effect</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">Abnormal Profits</h3>
+                    <p>Profits earned by a business firm <strong>over and above the opportunity cost</strong> of the factor inputs.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/20">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">Optimum Profit <span class="text-[10px] px-1.5 py-0.5 rounded bg-dark text-gold font-bold uppercase ml-1">Max</span></h3>
+                    <p>The maximum achievable profit a business can attain, occurring when <strong class="quiz-item">MR = MC</strong> (Marginal Revenue = Marginal Cost).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">Regulated Profit</h3>
+                    <p>Maximum earnings, prices, or rate of return <strong>set by government authorities</strong> for specific industries to prevent monopoly abuses and ensure fair pricing.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl border-2 border-olive">
+                    <span class="inline-block px-2 py-0.5 rounded bg-dark text-gold font-extrabold text-[11px] uppercase mb-1.5">Bandwagon Effect (Demonstration Effect)</span>
+                    <p>An <strong class="quiz-item">increase in demand</strong> for a commodity <strong>because others are also consuming it</strong> (follow the crowd!).</p>
+                    <p class="mt-2 text-olive font-semibold"><strong>Examples:</strong> Fatman book or a new phone that everyone else is buying.</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-2 border-gold bg-gold/15">
+                    <span class="inline-block px-2 py-0.5 rounded bg-olive text-cream font-extrabold text-[11px] uppercase mb-1.5">Snob Effect (Opposite of Bandwagon)</span>
+                    <p>A <strong class="quiz-item">decrease in demand</strong> for a commodity <strong>because others are also consuming it</strong> (exclusivity desired!).</p>
+                    <p class="mt-2 text-olive font-semibold"><strong>Examples:</strong> Buying a KTM bike, limited-run luxury cars.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: 4 TYPES OF MARKET -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Market Structures (SSC Direct Questions)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">4 Types of Market Comparison</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead class="bg-dark text-gold">
+                        <tr>
+                            <th class="p-3">Feature</th>
+                            <th class="p-3 border-l border-olive/40">Monopoly</th>
+                            <th class="p-3 border-l border-olive/40">Oligopoly</th>
+                            <th class="p-3 border-l border-olive/40">Monopolistic Competition</th>
+                            <th class="p-3 border-l border-olive/40">Perfect Competition</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40">
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold text-dark">Sellers / Buyers</td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">One seller</strong> controls entire market</td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">A few large firms</strong>; many buyers</td>
+                            <td class="p-3 border-l border-olive/30"><strong>Many sellers &amp; many buyers</strong></td>
+                            <td class="p-3 border-l border-olive/30"><strong>Many buyers &amp; sellers</strong></td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3 font-extrabold text-dark">Product Type</td>
+                            <td class="p-3 border-l border-olive/30">No close substitutes</td>
+                            <td class="p-3 border-l border-olive/30">Similar or differentiated</td>
+                            <td class="p-3 border-l border-olive/30">Similar but <strong class="quiz-item">differentiated</strong></td>
+                            <td class="p-3 border-l border-olive/30"><strong class="quiz-item">Identical (Homogeneous)</strong></td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold text-dark">Entry / Exit</td>
+                            <td class="p-3 border-l border-olive/30">Blocked / restricted</td>
+                            <td class="p-3 border-l border-olive/30"><strong>No easy entry</strong></td>
+                            <td class="p-3 border-l border-olive/30">Easy entry &amp; exit</td>
+                            <td class="p-3 border-l border-olive/30"><strong>No barriers to entry</strong></td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3 font-extrabold text-dark">Price / Elasticity</td>
+                            <td class="p-3 border-l border-olive/30">Price maker (full control)</td>
+                            <td class="p-3 border-l border-olive/30">Interdependent pricing</td>
+                            <td class="p-3 border-l border-olive/30">Some price control; <strong>Highly Elastic</strong> (not perfectly)</td>
+                            <td class="p-3 border-l border-olive/30">By Supply &amp; Demand; <strong class="quiz-item">Perfectly Elastic</strong></td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold text-dark">Classic Example</td>
+                            <td class="p-3 border-l border-olive/30 font-bold text-olive">Indian Railways</td>
+                            <td class="p-3 border-l border-olive/30 font-bold text-olive">Telecom sector, Laptop market</td>
+                            <td class="p-3 border-l border-olive/30 font-bold text-olive">Toothpaste</td>
+                            <td class="p-3 border-l border-olive/30 font-bold text-olive">Agriculture products</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 07: MPC, MPS, AUTONOMOUS EXPENDITURE & MULTIPLIER -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Consumption Function &amp; Keynesian Multiplier</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">MPC, MPS, Autonomous Expenditure &amp; Multiplier</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start text-xs sm:text-sm">
+                <div class="lg:col-span-6 space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-2">
+                        <strong class="block text-dark text-sm">Marginal Propensity to Consume (MPC)</strong>
+                        <p>Portion of <strong>additional income</strong> a person spends on consumption rather than saving. Varies with income level (<strong>MPC is lower at higher income levels</strong>).</p>
+                        <div class="eco-formula">
+                            <span>MPC =</span>
+                            <span class="eco-frac">
+                                <span class="eco-frac-num">Change in Consumption (&Delta;C)</span>
+                                <span class="eco-frac-den">Change in Income (&Delta;Y)</span>
+                            </span>
+                        </div>
+                        <div class="p-2.5 rounded-lg bg-gold/20 border border-olive/40 font-semibold text-xs">
+                            • Range: <strong class="quiz-item">0 &lt; MPC &lt; 1</strong> &nbsp;|&nbsp; <strong>Saving + Consumption = Income</strong> &nbsp;|&nbsp; <strong>MPS = 1 − MPC</strong><br>
+                            • <strong>Worked Example:</strong> Income rises by <strong>₹10,000</strong> and spending rises by <strong>₹1,000</strong> ⇒ <code>MPC = 1000 / 10000 = 0.1</code>
+                        </div>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                        <strong class="block text-dark text-sm mb-1">Autonomous Expenditure</strong>
+                        <p>Spending that occurs <strong>regardless of the level of income</strong> in an economy (independent of income).</p>
+                        <div class="flex flex-wrap gap-2 mt-2 text-xs font-extrabold">
+                            <span class="px-2.5 py-1 rounded bg-dark text-gold">Savings (MPS) = 1 − c</span>
+                            <span class="px-2.5 py-1 rounded bg-gold text-dark border border-dark">MPC + MPS = 1</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- DIAGRAM 8: C = A + cY & MULTIPLIER BREAKDOWN SVG -->
+                <div class="lg:col-span-6 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-diagram-project text-gold"></i> Diagram 08 • Consumption Function &amp; Multiplier</span>
+                    <svg viewBox="0 0 430 220" class="eco-diagram-svg" role="img" aria-label="Consumption equation C = A + cY diagram breaking down autonomous consumption A, induced consumption cY, and multiplier formula 1 divided by 1 minus c">
+                        <rect x="0" y="0" width="430" height="220" rx="8" fill="#FFFDF8"/>
+                        <!-- Equation Box -->
+                        <rect x="20" y="18" width="230" height="46" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2.5"/>
+                        <text x="135" y="48" text-anchor="middle" font-size="21" font-weight="800" fill="#FDE68A">C = A + cY</text>
+                        <!-- Branches -->
+                        <path d="M80,64 V92 M148,64 V134 M192,64 V174" stroke="#8D7A02" stroke-width="2" fill="none"/>
+                        <path d="M80,92 H96 M148,134 H164 M192,174 H206" stroke="#8D7A02" stroke-width="2" fill="none"/>
+                        <!-- A box -->
+                        <rect x="96" y="76" width="160" height="32" rx="6" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                        <text x="106" y="96" font-size="10.5" font-weight="800" fill="#38370D">A: Autonomous (Indep.)</text>
+                        <!-- c box -->
+                        <rect x="164" y="118" width="128" height="32" rx="6" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                        <text x="174" y="138" font-size="10.5" font-weight="800" fill="#38370D">c: MPC (ΔC / ΔY)</text>
+                        <!-- Y box -->
+                        <rect x="206" y="158" width="120" height="32" rx="6" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                        <text x="216" y="178" font-size="10.5" font-weight="800" fill="#38370D">Y: Level of Income</text>
+                        <!-- Right summary box: Multiplier & Savings -->
+                        <rect x="274" y="18" width="142" height="86" rx="10" fill="#FAEED9" stroke="#E1A837" stroke-width="2"/>
+                        <text x="345" y="38" text-anchor="middle" font-size="10" font-weight="800" fill="#655602">KEYNESIAN MULTIPLIER</text>
+                        <text x="345" y="64" text-anchor="middle" font-size="16" font-weight="800" fill="#38370D">K = <tspan dx="4" dy="-6" font-size="12">1</tspan></text>
+                        <line x1="342" y1="67" x2="386" y2="67" stroke="#B91C1C" stroke-width="2.2"/>
+                        <text x="364" y="84" text-anchor="middle" font-size="12.5" font-weight="800" fill="#B91C1C">1 − c</text>
+                        <rect x="20" y="122" width="110" height="68" rx="8" fill="#38370D"/>
+                        <text x="75" y="143" text-anchor="middle" font-size="9.5" font-weight="800" fill="#FDE68A">C = Total</text>
+                        <text x="75" y="156" text-anchor="middle" font-size="9.5" font-weight="800" fill="#FDE68A">Consumption</text>
+                        <text x="75" y="176" text-anchor="middle" font-size="9" font-weight="700" fill="#FAEED9">MPS = 1 − c</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: WHEN IS TOTAL REVENUE MAXIMIZED? -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Revenue Peak Conditions (High Yield)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">When is Total Revenue (TR) Maximized?</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center text-xs sm:text-sm">
+                <div class="lg:col-span-6 space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                        <strong class="block text-dark text-sm mb-1">1. Marginal Revenue is Zero (<span class="quiz-item">MR = 0</span>)</strong>
+                        <p>• While selling an extra unit adds positive revenue (<strong>MR &gt; 0</strong>), Total Revenue (TR) <strong>keeps increasing</strong>.<br>
+                        • Once <strong>MR = 0</strong>, selling more stops raising TR (<strong>TR is Peak!</strong>).<br>
+                        • Past this point, <strong>MR becomes negative</strong> and TR starts to fall.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                        <strong class="block text-dark text-sm mb-1">2. Unitary Price Elasticity (<span class="quiz-item">|e| = 1</span>)</strong>
+                        <ul class="space-y-1 mt-1">
+                            <li>• If demand is <strong>Elastic (|e| &gt; 1)</strong> ⇒ <strong>lowering the price</strong> increases TR.</li>
+                            <li>• If demand is <strong>Inelastic (|e| &lt; 1)</strong> ⇒ <strong>raising the price</strong> increases TR.</li>
+                            <li>• At <strong>Unitary Elasticity (|e| = 1)</strong> ⇒ price change does NOT change TR, marking the <strong>MAXIMUM point</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- DIAGRAM 9: TR PEAK & MR = 0 VISUAL -->
+                <div class="lg:col-span-6 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-crown text-gold"></i> Diagram 09 • TR Peak at MR = 0 &amp; |e| = 1</span>
+                    <svg viewBox="0 0 400 220" class="eco-diagram-svg" role="img" aria-label="Total Revenue inverted-U curve peaking directly above Marginal Revenue crossing zero">
+                        <rect x="0" y="0" width="400" height="220" rx="8" fill="#FFFDF8"/>
+                        <!-- TR top panel -->
+                        <line x1="48" y1="108" x2="375" y2="108" stroke="#38370D" stroke-width="2"/>
+                        <line x1="48" y1="108" x2="48" y2="16" stroke="#38370D" stroke-width="2"/>
+                        <path d="M56,108 Q195,-30 334,108" fill="none" stroke="#047857" stroke-width="3.2"/>
+                        <circle cx="195" cy="39" r="5" fill="#E1A837" stroke="#38370D" stroke-width="2"/>
+                        <text x="195" y="25" text-anchor="middle" font-size="10.5" font-weight="800" fill="#047857">TR MAX (|e| = 1)</text>
+                        <text x="115" y="68" text-anchor="middle" font-size="9" font-weight="800" fill="#047857">|e| &gt; 1 (TR ↑)</text>
+                        <text x="275" y="68" text-anchor="middle" font-size="9" font-weight="800" fill="#B91C1C">|e| &lt; 1 (TR ↓)</text>
+                        <text x="18" y="64" transform="rotate(-90 18 64)" text-anchor="middle" font-size="10" font-weight="800" fill="#047857">TR</text>
+                        <!-- Dashed connector line -->
+                        <line x1="195" y1="39" x2="195" y2="176" stroke="#8D7A02" stroke-width="1.5" stroke-dasharray="4,3"/>
+                        <!-- MR bottom panel -->
+                        <line x1="48" y1="172" x2="375" y2="172" stroke="#38370D" stroke-width="2"/>
+                        <line x1="48" y1="206" x2="48" y2="128" stroke="#38370D" stroke-width="2"/>
+                        <line x1="56" y1="132" x2="310" y2="204" stroke="#1D4ED8" stroke-width="3"/>
+                        <circle cx="195" cy="172" r="5" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/>
+                        <text x="206" y="164" font-size="10" font-weight="800" fill="#B91C1C">MR = 0</text>
+                        <text x="118" y="160" font-size="9.5" font-weight="800" fill="#1D4ED8">MR &gt; 0</text>
+                        <text x="276" y="189" font-size="9.5" font-weight="800" fill="#B91C1C">MR &lt; 0</text>
+                        <text x="18" y="170" transform="rotate(-90 18 170)" text-anchor="middle" font-size="10" font-weight="800" fill="#1D4ED8">MR</text>
+                        <text x="215" y="214" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">Quantity Sold →</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Economics • Microeconomics Part-2 Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">9 Vector Diagrams • Zero-Omission Study Guide</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. Substitute goods (Tea & Coffee, Coke & Pepsi) have which type of demand?", options: ["Joint demand", "Competitive demand", "Derived demand", "Zero demand"], answer: 1, exp: "Substitutes ek doosre ki jagah use hote hain → Competitive demand (positive cross elasticity)." },
+            { q: "2. Complementary goods (Car & Petrol, Tea & Sugar) show:", options: ["Positive cross-price relation", "Negative cross-price relation", "Zero relation", "Perfect elasticity"], answer: 1, exp: "Complementary goods saath use hote hain (Joint demand) → Price of Y ↑ ⇒ Qty of X ↓." },
+            { q: "3. Which cost remains constant regardless of production volume (e.g., rent, license)?", options: ["Variable Cost", "Fixed Cost", "Sunk Cost", "Marginal Cost"], answer: 1, exp: "Fixed Cost output ke saath nahi badalta (rent, license, registration)." },
+            { q: "4. Past costs like advertising, legal, and accounting fees that cannot be recovered are:", options: ["Explicit Costs", "Sunk Costs", "Variable Costs", "Opportunity Costs"], answer: 1, exp: "Sunk Costs past mein spend ho chuke hain aur future mein recover nahi kiye ja sakte." },
+            { q: "5. At the Break-Even Point of a firm:", options: ["TR > TC (Abnormal Profit)", "TR = TC (No Profit, No Loss)", "MR = 0", "TC = 0"], answer: 1, exp: "Break-Even Point par Total Revenue = Total Expenditure (Total Cost) → 'no profit, no loss'." },
+            { q: "6. What is the geometric shape of the Average Fixed Cost (AFC) curve?", options: ["U-shaped curve", "Upward straight line", "Rectangular hyperbola asymptotic to both axes", "Vertical line"], answer: 2, exp: "AFC = TFC / Output lagatar ghatta hai par kabhi zero nahi hota — rectangular hyperbola!" },
+            { q: "7. The Average Variable Cost (AVC) curve in the short run is generally:", options: ["Horizontal", "U-shaped", "Vertical", "Downward straight line"], answer: 1, exp: "AVC pehle ghatta hai, minimum hit karta hai, phir rise hota hai → U-shaped." },
+            { q: "8. Which cost formula is CORRECT?", options: ["ATC = AVC − AFC", "ATC = AVC + AFC", "AFC = AVC × ATC", "ATC = TFC / AVC"], answer: 1, exp: "Average Total Cost (ATC) = Average Variable Cost (AVC) + Average Fixed Cost (AFC)." },
+            { q: "9. Law of Diminishing Returns applies in which production period?", options: ["Long run (all factors variable)", "Short run (at least one factor fixed)", "Very long run", "Zero input run"], answer: 1, exp: "Short run mein capital jaise kam se kam ek factor fixed hota hai; labour/raw materials variable." },
+            { q: "10. In Returns to Scale (0→10), inputs 3 to 6 represent:", options: ["Increasing Returns", "Constant Returns", "Diminishing Returns", "Negative Returns"], answer: 1, exp: "0–3 = Increasing, 3–6 = Constant (flat top), 6–10 = Diminishing Returns." },
+            { q: "11. Optimum (maximum achievable) profit occurs when:", options: ["MR = 0", "MR = MC", "TR = TC", "AFC = AVC"], answer: 1, exp: "Optimum Profit tab hota hai jab Marginal Revenue (MR) = Marginal Cost (MC)." },
+            { q: "12. Profit earned OVER AND ABOVE the opportunity cost of factor inputs is:", options: ["Regulated Profit", "Abnormal Profit", "Normal Profit", "Break-Even Profit"], answer: 1, exp: "Opportunity cost ke upar milne wala extra profit = Abnormal Profit." },
+            { q: "13. An increase in demand because EVERYONE else is buying the same item is:", options: ["Snob Effect", "Bandwagon (Demonstration) Effect", "Giffen Effect", "Free Rider Problem"], answer: 1, exp: "Bandwagon / Demonstration effect: sab le rahe hain isliye demand badhna. Snob effect iska ulta hai!" },
+            { q: "14. Which market has NO close substitutes and ONE seller (e.g., Indian Railways)?", options: ["Oligopoly", "Monopoly", "Perfect Competition", "Monopolistic Competition"], answer: 1, exp: "Monopoly mein sirf ek seller hota hai aur close substitutes nahi hote." },
+            { q: "15. Telecom sector and laptop market are examples of:", options: ["Perfect Competition", "Monopoly", "Oligopoly", "Monopolistic Competition"], answer: 2, exp: "Oligopoly mein kuch bade firms market dominate karte hain aur entry mushkil hoti hai." },
+            { q: "16. What is the price elasticity of demand under Perfect Competition?", options: ["Perfectly Inelastic", "Unitary Elastic", "Perfectly Elastic", "Relatively Inelastic"], answer: 2, exp: "Perfect Competition (homogeneous goods, agriculture): Price elasticity Perfectly Elastic hoti hai!" },
+            { q: "17. If income rises by ₹10,000 and spending increases by ₹1,000, MPC equals:", options: ["0.01", "0.10", "0.90", "1.00"], answer: 1, exp: "MPC = ΔC / ΔY = 1000 / 10000 = 0.10 (aur MPS = 1 − 0.10 = 0.90)." },
+            { q: "18. In C = A + cY, what is the Keynesian Multiplier formula?", options: ["1 / c", "1 / (1 − c)", "1 − c", "A / c"], answer: 1, exp: "Multiplier = 1 / (1 − c) jahan c = MPC aur (1 − c) = MPS/Savings." },
+            { q: "19. When Total Revenue (TR) is MAXIMUM, Marginal Revenue (MR) is:", options: ["Positive (+)", "Negative (−)", "Zero (MR = 0)", "Equal to ATC"], answer: 2, exp: "MR > 0 par TR badhta hai, MR = 0 par TR maximum (|e| = 1), MR < 0 par TR girta hai." },
+            { q: "20. If demand is inelastic (|e| < 1), how should a firm increase Total Revenue?", options: ["Lower the price", "Raise the price", "Stop production", "Make price zero"], answer: 1, exp: "Inelastic (|e| < 1) mein price badhane se TR badhta hai. Elastic (|e| > 1) mein price ghatane se TR badhta hai." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_microeconomics_p2_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Microeconomics_Part2_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

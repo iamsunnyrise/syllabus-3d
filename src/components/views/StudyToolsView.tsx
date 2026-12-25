@@ -528,6 +528,39 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-economics-microeconomics-part-2') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="micro2-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1A211F" />
+            <stop offset="50%" stopColor="#2E3B33" />
+            <stop offset="100%" stopColor="#8C5219" />
+          </linearGradient>
+          <radialGradient id="micro2-glow" cx="50%" cy="44%" r="55%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.42" />
+            <stop offset="60%" stopColor="#E1A837" stopOpacity="0.10" />
+            <stop offset="100%" stopColor="#1A211F" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#micro2-bg)" />
+        <rect width="640" height="400" fill="url(#micro2-glow)" />
+        <g fill="#E1A837" fillOpacity="0.16" stroke="#FDE68A" strokeOpacity="0.22" strokeWidth="1.5">
+          <rect x="400" y="210" width="38" height="72" rx="6" />
+          <rect x="448" y="160" width="38" height="122" rx="6" />
+          <rect x="496" y="112" width="38" height="170" rx="6" />
+          <rect x="544" y="148" width="38" height="134" rx="6" />
+        </g>
+        <line x1="92" y1="282" x2="365" y2="282" stroke="#FEF3C7" strokeWidth="3.2" strokeOpacity="0.72" strokeLinecap="round" />
+        <line x1="92" y1="282" x2="92" y2="54" stroke="#FEF3C7" strokeWidth="3.2" strokeOpacity="0.72" strokeLinecap="round" />
+        <path d="M112 72 Q154 222 350 256" fill="none" stroke="#FDE68A" strokeWidth="4.8" strokeLinecap="round" />
+        <path d="M118 148 Q210 286 346 92" fill="none" stroke="#5EEAD4" strokeWidth="4.8" strokeLinecap="round" />
+        <circle cx="212" cy="212" r="11" fill="#FDE68A" fillOpacity="0.28" />
+        <circle cx="212" cy="212" r="6" fill="#FEF3C7" stroke="#1A211F" strokeWidth="2.2" />
+        <path d="M0 306 Q320 278 640 306 V400 H0 Z" fill="#101715" fillOpacity="0.70" />
+      </svg>
+    );
+  }
   if (topicId === 'ga-history-vedic-age') {
     return (
       <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -1332,6 +1365,27 @@ const GA_TOPICS: GaTopic[] = [
       { label: '08. Income & Cross-Price Elasticity', detail: 'Luxury (YED>1) vs Inferior (YED<0). 3 Income graphs (elastic, inelastic, inverted-U). Cross-Price: Substitutes (+, Pepsi↑→Coke↑) vs Complements (−, P_Y↑→Qty X↓).' }
     ],
     summaryNote: 'SSC Traps: PPC = Concave (↑MRT); IC = Convex (↓MRS), never intersects; Isoquant slope = MRTS. Unitary e_d=1 = Rectangular Hyperbola (Max Total Revenue). Hicks & Allen = 1934. Giffen = essentials; Veblen = status luxury.'
+  },
+  {
+    id: 'ga-economics-microeconomics-part-2',
+    subject: 'Economics',
+    title: 'Microeconomics Part-2 (Costs, Returns, Markets & MPC)',
+    badge: 'Chapter 03 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/microeconomics_part_2.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Cross-Price, MP, MC & MR', detail: 'Substitutes (competitive demand, + slope: Tea/Coffee, Pepsi/Coke) vs Complements (joint demand, − slope: Tea/Sugar, Car/Petrol). Includes MP (negative zone), MC (U-shaped) & MR.' },
+      { label: '02. 6 Cost Concepts & Break-Even', detail: 'Fixed (rent, license), Variable (raw materials, shipping), Explicit (wages, rent), Sunk (past unrecoverable: ads, legal fees), Break-Even (TR = TC: no profit, no loss), Production Function.' },
+      { label: '03. AFC, AVC & ATC Curves', detail: 'AFC = TFC / Units (rectangular hyperbola asymptotic to both axes). AVC = TVC / Units (U-shaped). ATC = AVC + AFC.' },
+      { label: '04. Diminishing Returns & Scale', detail: 'Short-run Law of Diminishing Returns (3 stages: Most Productive → Diminishing → Negative). Returns to Scale (0–3 Increasing, 3–6 Constant, 6–10 Diminishing).' },
+      { label: '05. Profits & Bandwagon vs Snob', detail: 'Abnormal (above opportunity cost), Optimum (MR = MC), Regulated (govt caps). Bandwagon/Demonstration (buy because others buy) vs Snob Effect (avoid because others buy).' },
+      { label: '06. 4 Types of Market', detail: 'Monopoly (1 seller: Indian Railways), Oligopoly (few firms: Telecom, laptops), Monopolistic (differentiated, toothpaste, highly elastic), Perfect Competition (homogeneous, agriculture, perfectly elastic).' },
+      { label: '07. MPC, MPS & Multiplier', detail: 'MPC = ΔC/ΔY (0<MPC<1; lower at higher income; ₹10k→₹1k = 0.1). C = A + cY (autonomous A + induced cY). MPS = 1 − c, Multiplier = 1/(1−c), MPC + MPS = 1.' },
+      { label: '08. Total Revenue Maximization', detail: 'TR peak when MR = 0 & Unitary Elasticity |e| = 1. Elastic (|e|>1): lower price raises TR. Inelastic (|e|<1): raise price raises TR.' }
+    ],
+    summaryNote: 'SSC Traps: AFC = rectangular hyperbola asymptotic to axes. Optimum Profit = MR = MC. TR Max = MR = 0 (|e| = 1). Perfect Competition = Perfectly Elastic. Multiplier = 1 / (1 − c).'
   },
   {
     id: 'ga3',
