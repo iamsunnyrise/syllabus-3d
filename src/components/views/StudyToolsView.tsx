@@ -1314,6 +1314,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/president_and_vice_president.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/president-vice-president.jpg',
     quizAnchor: '#quiz-section',
     keyPoints: [
       { label: '01. Part V Chapters & Art 52-53', detail: 'Part V has 5 chapters (Executive, Parliament, Pres. Legislative Art 123, Judiciary, CAG). President is Head of Union Executive, First Citizen, De jure head & Supreme Commander.' },
