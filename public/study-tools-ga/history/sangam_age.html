@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sangam Age (Ancient History) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-scroll"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Ancient History • Complete Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Sangam Age</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search ruler, port, epic, thinai..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya table row par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% Complete 5-Page PDF Coverage • Hinglish Notes
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Ancient History: <span class="text-gold underline decoration-olive">Sangam Age</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        South India ke <strong class="text-gold">Megalithic (Iron Age)</strong> se lekar <strong class="text-gold">3 Sangams (Muchchangam)</strong>, Tamil Literature (<strong class="text-gold">Tolkappiyam, Silappathikaram, Manimekalai</strong>), <strong class="text-gold">5 Thinais</strong> aur <strong class="text-gold">Muvendar (Chera, Chola, Pandya)</strong> tak complete exam-ready revision!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Megalithic: <strong>2500–500 BC</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Sangam Era: <strong>3rd c. BCE–3rd c. CE</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> Assemblies</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> Thinais</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-crown"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 08 • SANGAM AGE</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Ancient Tamilakam • Muvendar</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Chera Emblem</span><span class="text-sm font-extrabold">Bow &amp; Arrow</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Chola Emblem</span><span class="text-sm font-extrabold">Tiger</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Pandya Emblem</span><span class="text-sm font-extrabold">Fish</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Patronage</span><span class="text-sm font-extrabold">Pandyas</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2></div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">9 Modules + 20 SSC PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">01</span><h3 class="font-bold text-xs sm:text-sm">Megalithic Age</h3><p class="text-[11px] text-olive mt-0.5">Dolmen, Menhir, BRW, Tamilakam</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">02</span><h3 class="font-bold text-xs sm:text-sm">3 Sangams</h3><p class="text-[11px] text-olive mt-0.5">Muchchangam, Chairmen, Places</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">03</span><h3 class="font-bold text-xs sm:text-sm">Literature &amp; Epics</h3><p class="text-[11px] text-olive mt-0.5">Melkannakku, Kilkanakku, Epics</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">04</span><h3 class="font-bold text-xs sm:text-sm">Five Thinais</h3><p class="text-[11px] text-olive mt-0.5">Kurinci to Neytal geography</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">05</span><h3 class="font-bold text-xs sm:text-sm">Chera, Chola, Pandya</h3><p class="text-[11px] text-olive mt-0.5">Rulers, capitals, ports, battles</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">06</span><h3 class="font-bold text-xs sm:text-sm">Society &amp; Classes</h3><p class="text-[11px] text-olive mt-0.5">Arasar to Uzhavur, Vattakirutal</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">07</span><h3 class="font-bold text-xs sm:text-sm">Polity &amp; Trade</h3><p class="text-[11px] text-olive mt-0.5">Aimperumkuzhu, Periplus, pearls</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">08</span><h3 class="font-bold text-xs sm:text-sm">Muvendar Compare</h3><p class="text-[11px] text-olive mt-0.5">Side-by-side matrix table</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">09</span><h3 class="font-bold text-xs sm:text-sm">Rapid Cheat-Sheet</h3><p class="text-[11px] text-olive mt-0.5">Memory tricks &amp; exam traps</p></button>
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">★</span><h3 class="font-bold text-xs sm:text-sm">20 SSC PYQ Quiz</h3><p class="text-[11px] text-cream/80 mt-0.5">Score &amp; Hinglish explanations</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: MEGALITHIC AGE / HISTORY OF SOUTH INDIA -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pre-Sangam Background</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">History of South India: Megalithic (Iron) Age</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-2">
+                    <h3 class="font-extrabold text-base text-dark flex items-center gap-2"><i class="fa-solid fa-landmark text-olive"></i> Key Timeline &amp; Transition</h3>
+                    <ul class="space-y-1.5 list-disc pl-5">
+                        <li><strong>Time Period:</strong> <span class="quiz-item font-bold">2500–500 BC</span></li>
+                        <li><strong>Unique Transition:</strong> Historical evidence ke anusaar South India ne alag se <strong>Bronze Age</strong> experience <strong>nahi</strong> kiya — woh seedha <span class="quiz-item font-bold">Megalithic Age</span> (South India ka <strong>Iron Age</strong>) mein transition hua.</li>
+                        <li><strong>Megalithic ka matlab:</strong> Bade pattharon (<em>large stones</em>) ka istemal, khaaskar burial/grave structures mein.</li>
+                        <li><strong>History Start:</strong> South India ka likhit itihaas <strong>Chera, Pandya aur Chola</strong> dynasties (<em>Muvendar — The Three Crowned Kings</em>) se shuru hota hai.</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-2">
+                    <h3 class="font-extrabold text-base text-dark flex items-center gap-2"><i class="fa-solid fa-monument text-olive"></i> Structures, Pottery &amp; Community</h3>
+                    <ul class="space-y-1.5 list-disc pl-5">
+                        <li><strong>Dolmen:</strong> <span class="quiz-item font-bold">Graves / kabron</span> mein paaye jaane wale table-like large stone burial structures.</li>
+                        <li><strong>Menhir:</strong> Zameen par khada ek lamba single stone (standing megalith monument).</li>
+                        <li><strong>Pottery:</strong> <span class="quiz-item font-extrabold">Black and Red Ware (BRW)</span> mitti ke bartan use hote the.</li>
+                        <li><strong>Community:</strong> Ye log <span class="quiz-item font-bold">pastoral community</span> (pashupalak samaj) se belong karte the. Inhe agriculture ke baare mein <strong>jaankari thi, par ye practice nahi karte the</strong>.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="trick-box mt-4 p-4 rounded-xl border-2 border-dark bg-dark text-cream text-xs sm:text-sm">
+                <strong class="text-gold"><i class="fa-solid fa-map-location-dot mr-1"></i> Ancient Tamilakam Map Highlights (Sangam Period):</strong>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mt-2 text-cream/90">
+                    <div class="p-2 rounded bg-olive/25 border border-gold/40"><strong class="text-gold block">West (Arabian Sea Side)</strong>Cheras: <strong>Vanchi</strong> (Capital), <strong>Muchiri</strong> (Famous port), <strong>Tondi</strong>, Kuttirakal, Kudanaad.</div>
+                    <div class="p-2 rounded bg-olive/25 border border-gold/40"><strong class="text-gold block">East (Bay of Bengal Side)</strong>Cholas: <strong>Uraiyur</strong>, <strong>Kaverippattinam</strong>, Nagapattinam, Karuvur, Kanchi (Tondainad).</div>
+                    <div class="p-2 rounded bg-olive/25 border border-gold/40"><strong class="text-gold block">South (Indian Ocean Tip)</strong>Pandyas: <strong>Madurai</strong> (Vaigai river), <strong>Korkai</strong> (Pearl Port), Ay Kingdom (Aykkudi, Venad), Kanyakumari &amp; <strong>Ilankai</strong> (Sri Lanka).</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: SANGAM AGE & THREE ASSEMBLIES -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Tamil Academies</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Sangam Age &amp; The Three Assemblies (Muchchangam)</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-5">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <p><strong>• Time Period:</strong> <span class="quiz-item font-bold">3rd century BCE – 3rd century CE</span></p>
+                    <p><strong>• Meaning of 'Sangam':</strong> <span class="quiz-item font-extrabold">Assemblies</span> (kavi / vidwanon ki sabhayein).</p>
+                    <p><strong>• Region:</strong> <span class="quiz-item font-bold">Krishna aur Tungabhadra</span> nadiyon ke dakshin (south) ka kshetra.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1.5">
+                    <p><strong>• Total Sangams:</strong> Kul <span class="quiz-item font-bold">3 Sangams</span> organize kiye gaye.</p>
+                    <p><strong>• Patronage:</strong> Teeno Sangams ko <span class="quiz-item font-extrabold">Pandyas</span> ne patronize (sanrakshan) diya.</p>
+                    <p><strong>• Tamil Nadu Assemblies Name:</strong> Inhe <span class="quiz-item font-bold">Muchchangam</span> kaha jaata tha.</p>
+                </div>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase text-xs">
+                            <th class="p-3 border-b-2 border-gold">Sangam</th>
+                            <th class="p-3 border-b-2 border-gold">Place</th>
+                            <th class="p-3 border-b-2 border-gold">Chairman</th>
+                            <th class="p-3 border-b-2 border-gold">Key Exam Note</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold">1st Sangam</td>
+                            <td class="p-3 quiz-item font-bold">Madurai</td>
+                            <td class="p-3 quiz-item font-bold">Rishi Agastya</td>
+                            <td class="p-3"><strong>Koi bhi text available nahi hai</strong> (No literary work survives).</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <td class="p-3 font-extrabold">2nd Sangam</td>
+                            <td class="p-3 quiz-item font-bold">Kapadapuram</td>
+                            <td class="p-3 quiz-item font-bold">Tolkappiyar</td>
+                            <td class="p-3"><strong>Tolkappiyam</strong> (earliest Tamil grammar text) yahan compose hui.</td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <td class="p-3 font-extrabold">3rd Sangam</td>
+                            <td class="p-3 quiz-item font-bold">Madurai</td>
+                            <td class="p-3 quiz-item font-bold">Nakkirar</td>
+                            <td class="p-3">Mostly preserved Sangam corpus isi phase se juda hai.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="trick-box mt-4 p-3 rounded-xl border border-dark bg-gold/30 text-xs sm:text-sm font-bold text-dark">
+                <i class="fa-solid fa-lightbulb mr-1"></i> Memory Trick — Places: <strong>M – K – M</strong> (Madurai → Kapadapuram → Madurai) | Chairmen: <strong>A – T – N</strong> (Agastya → Tolkappiyar → Nakkirar).
+            </div>
+        </section>
+
+        <!-- MODULE 03: SANGAM LITERATURE & EPICS -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Literary Heritage</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Sangam Literature &amp; Classical Tamil Epics</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl space-y-2">
+                    <span class="inline-block px-2 py-0.5 rounded bg-dark text-gold font-bold text-[11px] uppercase">Form 1 • Narrative (Story)</span>
+                    <h3 class="font-extrabold text-base text-dark">Melkannakku (18 Major Works)</h3>
+                    <ul class="space-y-1.5 list-disc pl-5">
+                        <li>Collectively called <span class="quiz-item font-extrabold">Melkannakku</span> → <strong>18 major works</strong>.</li>
+                        <li><strong>Examples:</strong> <span class="quiz-item font-bold">Ettuthokai</span>, <span class="quiz-item font-bold">Pattupattu</span>, Pathin etc.</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-2">
+                    <span class="inline-block px-2 py-0.5 rounded bg-olive text-cream font-bold text-[11px] uppercase">Form 2 • Didactic (Poetic)</span>
+                    <h3 class="font-extrabold text-base text-dark">Kilkanakku (18 Minor Works)</h3>
+                    <ul class="space-y-1.5 list-disc pl-5">
+                        <li>Collectively called <span class="quiz-item font-extrabold">Kilkanakku</span> → <strong>18 minor works</strong>.</li>
+                        <li><strong>Themes:</strong> <span class="quiz-item font-bold">Love (Akam)</span> aur <span class="quiz-item font-bold">War (Puram)</span>.</li>
+                        <li><strong>Examples:</strong> <span class="quiz-item font-bold">Tirukkural</span>, <strong>Naladiyar</strong>, <strong>Inna Narpathu</strong>.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-gold bg-dark text-cream text-xs sm:text-sm mb-4">
+                <strong class="text-gold"><i class="fa-solid fa-feather-pointed mr-1"></i> Earliest Tamil Grammar Text:</strong>
+                <span class="quiz-item font-extrabold text-gold">Tolkappiyam (Tolkapiyyam)</span> sabse purana Tamil grammatical text hai, jise <strong>Tolkappiyar</strong> ne <span class="quiz-item font-bold">2nd Sangam</span> mein likha tha.
+                <span class="block text-cream/80 mt-1">• Yaad rakhein: <strong>1st Sangam ka koi text available nahi hai.</strong></span>
+            </div>
+            <h3 class="font-serif font-extrabold text-lg text-dark mb-3 flex items-center gap-2"><i class="fa-solid fa-book-open text-olive"></i> Two Great Epics of the Sangam Age</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-dark space-y-1.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <h4 class="font-extrabold text-base">Silappathikaram (Silapathikaram)</h4>
+                        <span class="px-2 py-0.5 rounded bg-gold text-dark font-bold text-[11px]">Author</span>
+                    </div>
+                    <p><strong>Written by:</strong> <span class="quiz-item font-extrabold">Ilango Adigal</span></p>
+                    <p><strong>Story:</strong> Young merchant <strong>Kovalan</strong> ki shaadi virtuous <strong>Kannagi</strong> se hui thi, par woh courtesan <strong>Madhavi</strong> se prem kar baithta hai. (Kannagi ko baad mein Goddess of purity/chastity ke roop mein pooja gaya.)</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-olive bg-gold/15 space-y-1.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <h4 class="font-extrabold text-base">Manimekalai</h4>
+                        <span class="px-2 py-0.5 rounded bg-dark text-gold font-bold text-[11px]">Sequel Epic</span>
+                    </div>
+                    <p><strong>Written by:</strong> <span class="quiz-item font-extrabold">Chithalai Chathanar</span></p>
+                    <p><strong>Story:</strong> Kovalan aur Madhavi ki beti <strong>Manimekalai</strong> ki mahaan katha par aadharit epic.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: GEOGRAPHY & FIVE THINAIS -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Sangam Geography</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Thinais: The 5 Ecological / Landscape Divisions</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-4 font-medium">
+                <strong>Thinai</strong> ka matlab Tamil Nadu ke alag-alag <strong>landscape ya geographic divisions</strong>. Har Thinai ka ek chief hota tha jise <span class="quiz-item font-extrabold">Muvendar</span> kaha jaata tha (jo aage chalkar <strong>Cheras, Cholas aur Pandyas</strong> mein banta).
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-dark">
+                    <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">1</span>
+                    <h3 class="font-extrabold text-sm">Kurinci Thinai</h3>
+                    <p class="text-[11px] font-bold text-olive uppercase mb-1">Hills / Forest</p>
+                    <p class="quiz-item font-semibold">Hunting and gathering (shikaar aur sangrah).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-olive bg-gold/15">
+                    <span class="w-7 h-7 rounded-lg bg-olive text-cream font-extrabold text-xs inline-flex items-center justify-center mb-2">2</span>
+                    <h3 class="font-extrabold text-sm">Mullai Thinai</h3>
+                    <p class="text-[11px] font-bold text-olive uppercase mb-1">Pastoral Land</p>
+                    <p class="quiz-item font-semibold">Animal husbandry (pashupalan).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-gold">
+                    <span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold text-xs inline-flex items-center justify-center mb-2">3</span>
+                    <h3 class="font-extrabold text-sm">Palai Thinai</h3>
+                    <p class="text-[11px] font-bold text-olive uppercase mb-1">Arid / Dry Zone</p>
+                    <p class="quiz-item font-semibold">Cattle lifters and plunderers (pashu chori aur loot).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-dark bg-gold/15">
+                    <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">4</span>
+                    <h3 class="font-extrabold text-sm">Marutam Thinai</h3>
+                    <p class="text-[11px] font-bold text-olive uppercase mb-1">Fertile Plains</p>
+                    <p class="quiz-item font-semibold">Agriculture (kheti-baadi).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-olive">
+                    <span class="w-7 h-7 rounded-lg bg-olive text-cream font-extrabold text-xs inline-flex items-center justify-center mb-2">5</span>
+                    <h3 class="font-extrabold text-sm">Neytal Thinai</h3>
+                    <p class="text-[11px] font-bold text-olive uppercase mb-1">Coastal Belt</p>
+                    <p class="quiz-item font-semibold">Fishing and salt collection (machhli aur namak).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: CHERAS, CHOLAS, PANDYAS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">The Three Crowned Kings</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Muvendar: Cheras, Cholas &amp; Pandyas</h2>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 text-xs font-bold no-print">
+                    <button onclick="filterKingdom('all')" id="kbtn-all" class="px-2.5 py-1 rounded-lg bg-dark text-gold border border-dark">All</button>
+                    <button onclick="filterKingdom('chera')" id="kbtn-chera" class="px-2.5 py-1 rounded-lg bg-cream text-dark border border-olive">Cheras</button>
+                    <button onclick="filterKingdom('chola')" id="kbtn-chola" class="px-2.5 py-1 rounded-lg bg-cream text-dark border border-olive">Cholas</button>
+                    <button onclick="filterKingdom('pandya')" id="kbtn-pandya" class="px-2.5 py-1 rounded-lg bg-cream text-dark border border-olive">Pandyas</button>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <!-- CHERAS -->
+                <div class="sub-card p-5 rounded-xl border-t-4 border-dark kingdom-card space-y-2" data-kingdom="chera">
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-serif font-extrabold text-lg text-dark">Cheras</h3>
+                        <span class="px-2 py-0.5 rounded bg-gold text-dark font-extrabold text-[11px]">Bow &amp; Arrow</span>
+                    </div>
+                    <ul class="space-y-1.5 list-disc pl-4">
+                        <li><strong>Region:</strong> <strong>Kerala</strong> aur Tamil Nadu ke kuch hisse.</li>
+                        <li><strong>Capital:</strong> <span class="quiz-item font-bold">Vanji / Vanchi / Karur</span></li>
+                        <li><strong>Port Cities:</strong> <span class="quiz-item font-bold">Muziris (Muchiris)</span> aur <strong>Tondi</strong> (mainly trading).</li>
+                        <li><strong>Emblem:</strong> <span class="quiz-item font-extrabold">Bow and Arrow</span></li>
+                        <li><strong>Greatest Ruler:</strong> <span class="quiz-item font-bold">Senguttuvan</span> (also called <strong>'Red Chera'</strong>) — <strong>Pattini cult</strong> ki sthapna ki.</li>
+                        <li><strong>Worship:</strong> <strong>Kannagi</strong> (Goddess of purity &amp; chastity; Pattini cult isi se juda hai).</li>
+                        <li><strong>Inscription:</strong> <span class="quiz-item font-bold">Pugalar Inscription</span> (Karur, Tamil Nadu) Cheras ka zikr karta hai.</li>
+                    </ul>
+                </div>
+
+                <!-- CHOLAS -->
+                <div class="sub-card p-5 rounded-xl border-t-4 border-gold bg-gold/15 kingdom-card space-y-2" data-kingdom="chola">
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-serif font-extrabold text-lg text-dark">Cholas</h3>
+                        <span class="px-2 py-0.5 rounded bg-dark text-gold font-extrabold text-[11px]">Tiger</span>
+                    </div>
+                    <ul class="space-y-1.5 list-disc pl-4">
+                        <li><strong>Known as:</strong> <span class="quiz-item font-bold">'Cholamandalam' (Coromandel)</span>.</li>
+                        <li><strong>Capital:</strong> <span class="quiz-item font-bold">Puhar</span> (port city = <strong>Kaveripattinam</strong>) &amp; <strong>Uraiyur</strong> (alternate capital).</li>
+                        <li><strong>Emblem:</strong> <span class="quiz-item font-extrabold">Tiger</span></li>
+                        <li><strong>Earliest Ruler:</strong> <span class="quiz-item font-bold">Elara</span></li>
+                        <li><strong>Greatest Ruler:</strong> <span class="quiz-item font-bold">Karikala</span> — <strong>Battle of Venni</strong> (Kaveri nadi ke kinare) ladi aur <strong>Chera + Pandya</strong> ki combined sena ko haraya.</li>
+                        <li><strong>Trade:</strong> <span class="quiz-item font-bold">Cotton cloth</span> (Uraiyur se).</li>
+                        <li><strong>Military Strength:</strong> Efficient <strong>Naval power</strong> ke liye prasiddh.</li>
+                    </ul>
+                </div>
+
+                <!-- PANDYAS -->
+                <div class="sub-card p-5 rounded-xl border-t-4 border-olive kingdom-card space-y-2" data-kingdom="pandya">
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-serif font-extrabold text-lg text-dark">Pandyas</h3>
+                        <span class="px-2 py-0.5 rounded bg-olive text-cream font-extrabold text-[11px]"><i class="fa-solid fa-fish mr-1"></i> Fish</span>
+                    </div>
+                    <ul class="space-y-1.5 list-disc pl-4">
+                        <li><strong>Region:</strong> Southern <strong>Tamil Nadu</strong>.</li>
+                        <li><strong>Capital:</strong> <span class="quiz-item font-bold">Madurai</span> (<strong>Vaigai river</strong> ke kinare).</li>
+                        <li><strong>Emblem:</strong> <span class="quiz-item font-extrabold">Fish</span></li>
+                        <li><strong>Foreign Mention:</strong> <strong>Megasthenes</strong> ki kitab mein sabse pehle zikr — <em>"famous for their pearl trade"</em>.</li>
+                        <li><strong>Port City:</strong> <span class="quiz-item font-bold">Korkai</span> (famous Pearl Port).</li>
+                        <li><strong>Foreign Trade:</strong> <strong>Roman Empire</strong> ke saath vyapar.</li>
+                        <li><strong>Cultural Role:</strong> Teeno <strong>Sangams</strong> ko patronize kiya.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: SOCIETY & SOCIAL CLASSES -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Social Order &amp; Customs</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Social Classes, Titles &amp; Vattakirutal</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark mb-5">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase text-xs">
+                            <th class="p-3 border-b-2 border-gold">Social Class</th>
+                            <th class="p-3 border-b-2 border-gold">Sangam Term</th>
+                            <th class="p-3 border-b-2 border-gold">Role / Description</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-3 font-bold">Ruling Classes</td><td class="p-3 quiz-item font-extrabold">Arasar</td><td class="p-3">Shasak varg (Kings &amp; royal elite)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-bold">Traders</td><td class="p-3 quiz-item font-extrabold">Vaishiyar</td><td class="p-3">Vyapari varg (Merchant class)</td></tr>
+                        <tr class="bg-cream"><td class="p-3 font-bold">Rich Class</td><td class="p-3 quiz-item font-extrabold">Vellalar</td><td class="p-3">Rich landlords (bade zameendar)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-bold">Lower Class</td><td class="p-3 quiz-item font-extrabold">Kadaisiyar / Adimai</td><td class="p-3">Landless labourers / slaves (bhoomihin majdoor)</td></tr>
+                        <tr class="bg-cream"><td class="p-3 font-bold">Ordinary Ploughmen</td><td class="p-3 quiz-item font-extrabold">Uzhavur (Uzhavar)</td><td class="p-3">Aam kisan / hal chalane wale</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold space-y-1.5">
+                    <h3 class="font-extrabold text-gold text-base"><i class="fa-solid fa-users mr-1"></i> Vattakirutal (Unique Exam Term)</h3>
+                    <p>Yuddh mein haare hue raja dwara <strong>bhookha rehkar aatmahatya (ritual suicide by starving to death)</strong> karne ki pratha ko <span class="quiz-item font-extrabold text-gold">Vattakirutal</span> kehte the.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1.5">
+                    <h3 class="font-extrabold text-dark text-base">Women &amp; Rich Landowner Titles</h3>
+                    <ul class="space-y-1 list-disc pl-5">
+                        <li><strong>Women:</strong> Samaj mein <strong>respectable position</strong> (sammanjanak sthan) tha.</li>
+                        <li><strong>Titles of Rich Landowners:</strong> <span class="quiz-item font-bold">Muvendavelan</span> aur <span class="quiz-item font-bold">Araiyar</span>.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: POLITY, GOVERNANCE & FOREIGN SOURCES -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Administration &amp; Trade Texts</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Form of Government, Ministers &amp; Foreign Sources</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark"><i class="fa-solid fa-scale-balanced text-olive mr-1"></i> Form of Government</h3>
+                    <p><span class="quiz-item font-extrabold">Hereditary monarchy</span> (vanshanugat rajtantra) Sangam period ki governance system thi.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1.5">
+                    <h3 class="font-extrabold text-dark"><i class="fa-solid fa-people-group text-olive mr-1"></i> Council of Ministers</h3>
+                    <p>Raja ki sahayata ke liye mantriparishad hoti thi jise <span class="quiz-item font-extrabold">"Aimperumkuzhu"</span> kaha jaata tha.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark"><i class="fa-solid fa-anchor text-olive mr-1"></i> Periplus of the Erythraean Sea</h3>
+                    <p>Ek <span class="quiz-item font-bold">Greek text</span> jo <span class="quiz-item font-bold">1st Century AD</span> mein likha gaya (Indo-Roman maritime trade ka main source).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: MUVENDAR SIDE-BY-SIDE MATRIX -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Instant Comparison</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Cheras vs Cholas vs Pandyas Matrix</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase text-xs">
+                            <th class="p-3 border-b-2 border-gold">Feature</th>
+                            <th class="p-3 border-b-2 border-gold">Cheras</th>
+                            <th class="p-3 border-b-2 border-gold">Cholas</th>
+                            <th class="p-3 border-b-2 border-gold">Pandyas</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Region</td><td class="p-2.5">Kerala &amp; parts of TN</td><td class="p-2.5">Cholamandalam (Coromandel)</td><td class="p-2.5">Tamil Nadu (Far South)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Capital</td><td class="p-2.5">Vanji / Vanchi / Karur</td><td class="p-2.5">Puhar &amp; Uraiyur (alt.)</td><td class="p-2.5">Madurai (Vaigai river)</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Port City</td><td class="p-2.5">Muziris (Muchiris), Tondi</td><td class="p-2.5">Puhar (Kaveripattinam)</td><td class="p-2.5">Korkai (Pearl Port)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Emblem</td><td class="p-2.5 quiz-item font-extrabold">Bow and Arrow</td><td class="p-2.5 quiz-item font-extrabold">Tiger</td><td class="p-2.5 quiz-item font-extrabold">Fish</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Key Ruler(s)</td><td class="p-2.5">Senguttuvan (Red Chera)</td><td class="p-2.5">Elara (earliest), Karikala (greatest)</td><td class="p-2.5">Patronized all 3 Sangams</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Specialty / Proof</td><td class="p-2.5">Pattini cult (Kannagi), Pugalar Inscription</td><td class="p-2.5">Battle of Venni, Uraiyur cotton, Navy</td><td class="p-2.5">Pearl trade (Megasthenes), Roman trade</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 09: CHEAT SHEET -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Quick Revision</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">High-Yield Cheat-Sheet &amp; Exam Traps</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <strong>Literature &amp; Sangam Pairs:</strong><br>
+                    • <strong>1st Sangam:</strong> Madurai • Rishi Agastya • <em>No text</em><br>
+                    • <strong>2nd Sangam:</strong> Kapadapuram • Tolkappiyar • <em>Tolkappiyam</em><br>
+                    • <strong>3rd Sangam:</strong> Madurai • Nakkirar<br>
+                    • <strong>Melkannakku:</strong> 18 Major (Narrative) — Ettuthokai, Pattupattu<br>
+                    • <strong>Kilkanakku:</strong> 18 Minor (Didactic: Akam/Puram) — Tirukkural, Naladiyar<br>
+                    • <strong>Silappathikaram:</strong> Ilango Adigal (Kovalan–Kannagi–Madhavi)<br>
+                    • <strong>Manimekalai:</strong> Chithalai Chathanar (Kovalan &amp; Madhavi's daughter)
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1">
+                    <strong>Classic SSC Traps to Remember:</strong><br>
+                    • South India skipped distinct <strong>Bronze Age</strong> → went straight to <strong>Megalithic (Iron Age)</strong>.<br>
+                    • Megalithic people <strong>knew agriculture but did NOT practise it</strong>.<br>
+                    • <strong>Pugalar Inscription (Karur, TN)</strong> → Cheras (NOT Cholas!).<br>
+                    • <strong>Korkai</strong> = Pandya Pearl Port | <strong>Puhar</strong> = Chola | <strong>Muziris/Tondi</strong> = Chera.<br>
+                    • <strong>Vellalar</strong> = rich landlords (not traders; traders = <strong>Vaishiyar</strong>).<br>
+                    • <strong>Vattakirutal</strong> = defeated king starving to death.
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Ancient History • Sangam Age Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">100% Zero-Omission Study Guide • Crafted for Fast Revision</span>
+        </div>
+    </footer>
+
+    <script>
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        function filterKingdom(k) {
+            ['all', 'chera', 'chola', 'pandya'].forEach(key => {
+                const btn = document.getElementById('kbtn-' + key);
+                if (!btn) return;
+                btn.className = key === k
+                    ? 'px-2.5 py-1 rounded-lg bg-dark text-gold border border-dark'
+                    : 'px-2.5 py-1 rounded-lg bg-cream text-dark border border-olive';
+            });
+            document.querySelectorAll('.kingdom-card').forEach(card => {
+                card.style.display = (k === 'all' || card.dataset.kingdom === k) ? '' : 'none';
+            });
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. In South India, the Megalithic Age (2500–500 BC) is also known as:", options: ["Bronze Age", "Iron Age", "Chalcolithic Age", "Neolithic Age"], answer: 1, exp: "South India mein distinct Bronze Age nahi tha; woh seedha Megalithic Age (Iron Age) mein transition hua." },
+            { q: "2. Which megalithic structure is specifically found in graves?", options: ["Stupa", "Dolmen", "Vihara", "Chaitya"], answer: 1, exp: "Dolmen graves mein milne wale large stone structures hain; Menhir ek standing tall stone hai." },
+            { q: "3. Which pottery type was characteristically used by Megalithic people in South India?", options: ["Northern Black Polished Ware", "Black and Red Ware", "Ochre Coloured Pottery", "Painted Grey Ware"], answer: 1, exp: "Megalithic South India mein Black and Red Ware (BRW) potteries use hoti thin." },
+            { q: "4. All three Sangam assemblies (Muchchangam) were patronized by which dynasty?", options: ["Cheras", "Cholas", "Pandyas", "Pallavas"], answer: 2, exp: "Teeno Sangams ko Pandyas ne patronize kiya tha (Madurai, Kapadapuram, Madurai)." },
+            { q: "5. Who chaired the 1st Sangam held at Madurai?", options: ["Tolkappiyar", "Nakkirar", "Rishi Agastya", "Ilango Adigal"], answer: 2, exp: "1st Sangam = Madurai, Chairman: Rishi Agastya (no text available)." },
+            { q: "6. Where was the 2nd Sangam held, chaired by Tolkappiyar?", options: ["Madurai", "Kapadapuram", "Uraiyur", "Kanchi"], answer: 1, exp: "2nd Sangam Kapadapuram mein hui; yahin earliest Tamil grammar text Tolkappiyam likha gaya." },
+            { q: "7. Which is the earliest grammatical Tamil text?", options: ["Tirukkural", "Silappathikaram", "Tolkappiyam", "Manimekalai"], answer: 2, exp: "Tolkappiyam ko Tolkappiyar ne 2nd Sangam mein compose kiya." },
+            { q: "8. The 18 minor didactic works of Sangam literature about Love (Akam) and War (Puram) are collectively called:", options: ["Melkannakku", "Kilkanakku", "Ettuthokai", "Pattupattu"], answer: 1, exp: "Kilkanakku = 18 minor didactic works (Tirukkural, Naladiyar, Inna Narpathu). Melkannakku = 18 major narrative works." },
+            { q: "9. Who wrote the epic 'Silappathikaram' (story of Kovalan, Kannagi, and Madhavi)?", options: ["Chithalai Chathanar", "Ilango Adigal", "Nakkirar", "Tiruvalluvar"], answer: 1, exp: "Ilango Adigal ne Silappathikaram likha; Chithalai Chathanar ne Manimekalai." },
+            { q: "10. 'Manimekalai' tells the story of the daughter of:", options: ["Senguttuvan & Kannagi", "Kovalan & Madhavi", "Karikala & Madhavi", "Kovalan & Kannagi"], answer: 1, exp: "Chithalai Chathanar dwara likhit Manimekalai, Kovalan aur Madhavi ki beti ki katha hai." },
+            { q: "11. Under the five Thinais, which Thinai was associated with fishing and salt collection?", options: ["Kurinci", "Mullai", "Marutam", "Neytal"], answer: 3, exp: "Neytal = fishing & salt collection; Kurinci = hunting; Mullai = animal husbandry; Palai = cattle lifters; Marutam = agriculture." },
+            { q: "12. Which Sangam dynasty had the 'Bow and Arrow' as its royal emblem?", options: ["Cholas", "Pandyas", "Cheras", "Pallavas"], answer: 2, exp: "Chera = Bow & Arrow; Chola = Tiger; Pandya = Fish." },
+            { q: "13. Which Chera ruler was known as 'Red Chera' and founded the Pattini cult (Kannagi worship)?", options: ["Elara", "Karikala", "Senguttuvan", "Simuka"], answer: 2, exp: "Senguttuvan (Red Chera) ne Kannagi (Goddess of purity & chastity) ka Pattini cult shuru kiya." },
+            { q: "14. Which inscription in Karur, Tamil Nadu mentions the Chera dynasty?", options: ["Hathigumpha", "Pugalar Inscription", "Junagadh", "Rabatak"], answer: 1, exp: "Pugalar Inscription (Karur, TN) Chera rulers ka ullekh karta hai." },
+            { q: "15. Who defeated the combined armies of Cheras and Pandyas in the Battle of Venni along the Kaveri river?", options: ["Elara", "Karikala", "Senguttuvan", "Rajaraja"], answer: 1, exp: "Karikala (greatest Sangam Chola) ne Battle of Venni jeeti; earliest Chola ruler Elara tha." },
+            { q: "16. Uraiyur, the alternate capital of the Sangam Cholas, was famous for trading in:", options: ["Pearls", "Cotton cloth", "Gold coins", "Ivory"], answer: 1, exp: "Uraiyur cotton cloth ke vyapar ke liye prasiddh tha; Korkai (Pandyas) pearls ke liye." },
+            { q: "17. Which port city of the Pandyas was famous for its pearl trade mentioned by Megasthenes?", options: ["Muziris", "Tondi", "Puhar", "Korkai"], answer: 3, exp: "Korkai Pandya pearl port tha (capital: Madurai on Vaigai river)." },
+            { q: "18. In Sangam society, who were referred to as 'Vellalar'?", options: ["Ruling classes", "Rich landlords", "Traders", "Ordinary ploughmen"], answer: 1, exp: "Arasar = Ruling class, Vaishiyar = Traders, Vellalar = Rich landlords, Kadaisiyar/Adimai = Lower class, Uzhavur = Ordinary ploughmen." },
+            { q: "19. What was 'Vattakirutal' in Sangam tradition?", options: ["Coronation ceremony", "A defeated king starving himself to death", "Naval tax collection", "Temple land donation"], answer: 1, exp: "Yuddh mein haare hue raja dwara bhookhe rehkar aatmahatya karne ki pratha." },
+            { q: "20. The council of ministers that assisted the Sangam king was called:", options: ["Aimperumkuzhu", "Mantriparishad", "Ashtapradhan", "Ashtadiggaja"], answer: 0, exp: "Raja ko 'Aimperumkuzhu' assist karti thi. Governance form = Hereditary monarchy." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_sangam_age_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Sangam_Age_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

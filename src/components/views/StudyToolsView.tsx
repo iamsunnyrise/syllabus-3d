@@ -608,6 +608,26 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-history-sangam-age') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="sg-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#0E2733" />
+            <stop offset="52%" stopColor="#16505E" />
+            <stop offset="100%" stopColor="#D98A2B" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#sg-bg)" />
+        <circle cx="485" cy="110" r="56" fill="#FDE68A" fillOpacity="0.28" stroke="#FEF3C7" strokeWidth="2" strokeOpacity="0.55" />
+        <path d="M120 250 C175 180, 265 180, 320 250 C375 180, 465 180, 520 250" fill="none" stroke="#FEF3C7" strokeWidth="2.2" strokeOpacity="0.45" />
+        <path d="M70 285 Q195 250 320 285 T570 285" fill="none" stroke="#FDE68A" strokeWidth="2" strokeOpacity="0.35" />
+        <path d="M40 315 Q180 285 320 315 T600 315" fill="none" stroke="#E0F2FE" strokeWidth="1.6" strokeOpacity="0.3" />
+        <path d="M180 185 L220 120 L260 185 Z" fill="#F6C86E" fillOpacity="0.22" stroke="#FDE68A" strokeWidth="1.6" strokeOpacity="0.6" />
+        <rect x="0" y="318" width="640" height="82" fill="#0B1318" fillOpacity="0.88" />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -1044,6 +1064,25 @@ const GA_TOPICS: GaTopic[] = [
       { label: '07–09. Satrap, Science & Gandhara vs Mathura', detail: 'Strategos/Mahakshatrapa, Charaka Samhita, Sushruta, Kamasutra. Gandhara (Grey schist, half-closed, opaque) vs Mathura (Red sandstone, open, Abhaya, transparent) + 22 PYQs.' }
     ],
     summaryNote: 'Gold Coins: Indo-Greeks (1st), Kushans (largest no.), Kanishka (purest). Calendars: Vikram Samvat 57 BC vs Saka Era 78 AD.'
+  },
+  {
+    id: 'ga-history-sangam-age',
+    subject: 'History',
+    title: 'Sangam Age',
+    badge: 'Chapter 08 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/sangam_age.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Megalithic (Iron) Age', detail: '2500–500 BC; South India skipped Bronze Age → Iron/Megalithic Age. Dolmen (graves), Menhir, BRW pottery; pastoral community knew agriculture but did not practise it.' },
+      { label: '02. 3 Sangams (Muchchangam)', detail: '3rd c. BCE–3rd c. CE, south of Krishna–Tungabhadra; patronized by Pandyas. 1st: Madurai (Agastya, no text), 2nd: Kapadapuram (Tolkappiyar), 3rd: Madurai (Nakkirar).' },
+      { label: '03. Literature & Epics', detail: 'Melkannakku (18 major narrative: Ettuthokai, Pattupattu), Kilkanakku (18 minor didactic: Akam/Puram — Tirukkural, Naladiyar). Tolkappiyam (2nd Sangam). Silappathikaram (Ilango Adigal) & Manimekalai (Chithalai Chathanar).' },
+      { label: '04. Five Thinais', detail: 'Chief: Muvendar. Kurinci (hunting/gathering), Mullai (animal husbandry), Palai (cattle lifters/plunderers), Marutam (agriculture), Neytal (fishing & salt collection).' },
+      { label: '05. Cheras, Cholas & Pandyas', detail: 'Chera (Vanji, Muziris/Tondi, Bow & Arrow, Senguttuvan "Red Chera", Pattini/Kannagi, Pugalar). Chola (Puhar/Uraiyur, Tiger, Elara, Karikala Battle of Venni, cotton, Navy). Pandya (Madurai/Vaigai, Korkai pearls, Fish, Roman trade).' },
+      { label: '06–09. Society, Polity & 20 PYQs', detail: 'Arasar, Vaishiyar, Vellalar (rich landlords), Kadaisiyar/Adimai, Uzhavur. Vattakirutal ritual suicide, Aimperumkuzhu council, Hereditary monarchy, Periplus of the Erythraean Sea (1st c. AD Greek text).' }
+    ],
+    summaryNote: 'Emblems: Chera = Bow & Arrow, Chola = Tiger, Pandya = Fish. Sangams (M-K-M / A-T-N): Madurai (Agastya) → Kapadapuram (Tolkappiyar) → Madurai (Nakkirar).'
   },
   {
     id: 'ga2',
