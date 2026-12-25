@@ -628,6 +628,25 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-history-gupta-dynasty') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="gp-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1B120C" />
+            <stop offset="50%" stopColor="#6D3C12" />
+            <stop offset="100%" stopColor="#E6A93B" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#gp-bg)" />
+        <circle cx="320" cy="145" r="78" fill="#FDE68A" fillOpacity="0.2" stroke="#FEF3C7" strokeWidth="2.2" strokeOpacity="0.6" />
+        <rect x="298" y="88" width="44" height="230" rx="8" fill="#2A1D12" fillOpacity="0.72" stroke="#F6C86E" strokeWidth="1.8" strokeOpacity="0.68" />
+        <rect x="276" y="78" width="88" height="16" rx="4" fill="#B45309" fillOpacity="0.68" stroke="#FDE68A" strokeWidth="1.4" strokeOpacity="0.7" />
+        <path d="M120 265 Q320 205 520 265" fill="none" stroke="#FDE68A" strokeWidth="1.8" strokeOpacity="0.38" />
+        <rect x="0" y="318" width="640" height="82" fill="#120C08" fillOpacity="0.88" />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -1083,6 +1102,24 @@ const GA_TOPICS: GaTopic[] = [
       { label: '06–09. Society, Polity & 20 PYQs', detail: 'Arasar, Vaishiyar, Vellalar (rich landlords), Kadaisiyar/Adimai, Uzhavur. Vattakirutal ritual suicide, Aimperumkuzhu council, Hereditary monarchy, Periplus of the Erythraean Sea (1st c. AD Greek text).' }
     ],
     summaryNote: 'Emblems: Chera = Bow & Arrow, Chola = Tiger, Pandya = Fish. Sangams (M-K-M / A-T-N): Madurai (Agastya) → Kapadapuram (Tolkappiyar) → Madurai (Nakkirar).'
+  },
+  {
+    id: 'ga-history-gupta-dynasty',
+    subject: 'History',
+    title: 'Gupta Dynasty',
+    badge: 'Chapter 09 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/gupta_dynasty.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Origin & Chandragupta I', detail: '320–543 AD ("Golden Age"), Founder: Sri Gupta (son Ghatotkacha), Sanskrit official language. Chandragupta I (real founder, Maharajadhiraja, Kumaradevi, Gupta Era 319/320 AD, Dinar gold coins).' },
+      { label: '02. Samudragupta & Allahabad Pillar', detail: 'Lichchhavi Dauhitra, Napoleon of India (V.A. Smith), Veena coins, Anukampavan (Meghavarman). Prayag Prashasti by Harishena (Sanskrit Champu). 3 rulers: Ashoka, Samudragupta, Jahangir.' },
+      { label: '03–04. Chandragupta II, Navratnas & Books', detail: 'Vikramaditya / Shakari, 1st silver coins (Rudrasimha III), Fa-Hien, Mehrauli Iron Pillar (Anangpal Tomar II, 1052 CE). 9 Navratnas, Kalidasa, Aryabhata (Surya Siddhanta), Shudraka (Mrichchhakatik).' },
+      { label: '05–08. Later Rulers, Admin & 9 Taxes', detail: 'Kumaragupta I (Nalanda), Skandagupta (Bhitari Pillar, Sudarshana Lake). Bhukti→Vishaya→Vithi→Village, Chata-Bhata, Adhisthana Adhikarana (10 officers, Damodarpur plates), 9 taxes (Bhaga, Vishti, Udakabhaga, Chikara).' },
+      { label: '09–11. Culture, Vakatakas & Ajanta', detail: 'Varah (Udayagiri), Dasavatara (Deogarh), Bhitargaon Brick Temple, Bagh Caves, Eran Pillar (1st Sati, Bhanugupta), 18 Puranas (Vyasa). Vakatakas (Vindhyashakti, Pravarasena I "Samrat"), Ajanta (29 caves, UNESCO 1983, Padmapani Cave 1).' }
+    ],
+    summaryNote: 'Founder: Sri Gupta | Real: Chandragupta I (Dinar) | 1st Silver: Chandragupta II | Nalanda: Kumaragupta I | Huns resisted: Skandagupta | 1st Sati: Eran (Bhanugupta).'
   },
   {
     id: 'ga2',
