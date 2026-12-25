@@ -666,6 +666,29 @@ const GA_TOPICS: GaTopic[] = [
     summaryNote: 'Trick for 12 Schedules: "TEARS OF OLD PM" (Territories, Emoluments, Affirmations, Rajya Sabha, Scheduled areas, Other tribal areas, Federal lists, Official Languages, Land reforms, Defection, Panchayats, Municipalities).'
   },
   {
+    id: 'ga-history-stone-age',
+    subject: 'History',
+    title: 'Stone Age (Pre-History & Chalcolithic)',
+    badge: 'Chapter 01 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/stone_age.html',
+    isInteractiveMasterChapter: true,
+    keyPoints: [
+      { label: '01. Timeline & History Division', detail: 'BC/BCE decreases ahead in time, AD/CE increases (8th C BC = 700–800 BC; 3rd C AD = 200–300 AD). Earth is 4.5 billion yrs old. James Mill (1817, "The History of British India") split history into Hindu, Muslim & British.' },
+      { label: '02. Pre, Proto & Three-Age System', detail: 'Archaeology (no written proof): Pre-history (Stone & Copper), Proto-history (Bronze). History: deciphered writing. C.J. Thomsen Three-Age System: Stone (Pre-history), Bronze (Proto-history), Iron (History).' },
+      { label: '03. Stone Age Tool Overview', detail: 'Palaeolithic = large rough stone tools (5L–10k BC); Mesolithic = tiny sharp microliths (9k–7k BC / SSC: 12k–10k BC); Neolithic = polished stone tools (7k–1k BC); Chalcolithic = Copper + stone (3.5k–1k BC).' },
+      { label: '04. Lower / Early Palaeolithic', detail: '5 Lakh–50,000 BC (Pleistocene / Ice Age). Cleavers & hand axes. Key sites: Soan/Sohan Valley (PB), Belan Valley (UP), Bori (MH, earliest), Didwana (RJ), Hunasagi (KA), Pahalgam (JK), Patne (MH, 1st ostrich eggshell), Mangar Bani (HR), Chirki-Nevasa (H.D. Sankalia).' },
+      { label: '05. Middle Palaeolithic', detail: '50,000–40,000 BC. Flake technology (Levallois technique — striking a stone core to remove flakes). Hunting & food gathering. Sites: Attirampakkam (TN, animal footprints) & Sanghao Caves (Pakistan).' },
+      { label: '06. Upper Palaeolithic', detail: '40,000–10,000 BC (last phase of Pleistocene). Era of Homo Sapiens (modern man). Flint stone; blade & burins. Sites: Bhimbetka (MP), Inamgaon & Nevasa (MH), Didwana (RJ), Baghor (MP).' },
+      { label: '07. Evolution of Man & Bhimbetka', detail: 'Sequence: Australopithecus -> Homo Habilis -> Homo Erectus -> Homo Neanderthalensis -> Homo Sapiens Sapiens. Homo Erectus skull: Hathnora (Narmada, MP). Bhimbetka discovered 1957 by V.S. Wakankar (Raisen, Vindhyachal, 40 km SE of Bhopal).' },
+      { label: '08. Mesolithic (Microlithic) Period', detail: 'Transitional phase; warmer climate increased flora & fauna; hunters & herders. Earliest animal domestication: Bagor (RJ, largest microlithic site) & Adamgarh (MP). Also Langhnaj (GJ), Chopani Mando (UP), Sanganakallu (KA), Tuticorin (TN).' },
+      { label: '09. Neolithic Period (7000–1000 BC)', detail: 'Circular (communal) & rectangular (individual) houses; polished tools (celt, chisels, adzes); cord-impressed pottery invented. Mehrgarh (oldest; wheat, barley, cotton), Burzahom (dogs buried with masters), Gufkral, Chirand (bone tools), Hallur (millet), Utnur, Koldihwa/Mahagara (rice), Daojali Hading (Jadeite), Catal Huyuk.' },
+      { label: '10. Chalcolithic & Regional Cultures', detail: '1st metal: Copper (3500–1000 BC). Rural communities, BRW & OCP pottery, urn burial. TRAP: Did NOT know horses or burnt bricks. Cultures: Jorwe (MH — Daimabad largest), Ahar–Banas–Gilund (RJ; Ganeshwar copper), Kayatha/Malwa/Eran (MP), Prabhash & Rangpur (GJ).' },
+      { label: '11. All-Maps Sites Directory & 18 PYQs', detail: 'Includes filterable directory of all Palaeolithic, Mesolithic, Neolithic & Chalcolithic map sites plus 18 SSC PYQ practice MCQs with live scoring and Hinglish explanations.' }
+    ],
+    summaryNote: 'SSC Traps: Earliest animal domestication = Bagor & Adamgarh. Rice = Koldihwa (7000 BC). Ostrich eggshell = Patne. Dogs with masters = Burzahom. Chalcolithic people did NOT know Horses & Burnt Bricks.'
+  },
+  {
     id: 'ga2',
     subject: 'History',
     title: 'Modern Indian Freedom Struggle Milestones',

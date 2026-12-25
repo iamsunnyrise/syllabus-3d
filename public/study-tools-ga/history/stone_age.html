@@ -1,0 +1,2241 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stone Age (Ancient History) - Complete Hinglish Master Notes</title>
+    <!-- DNS Preconnect for Instant CDN connections -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+    <!-- Pre-compiled Instant Local CSS (Zero Runtime Overhead, 100% Offline Ready) -->
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+
+    <!-- Google Fonts with non-blocking swap -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <!-- FLOATING CURSOR BADGE FOR CLICK-TO-NOTE MODE -->
+    <div id="noteModeCursorBadge">
+        <i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note
+    </div>
+
+    <!-- STICKY TOP BAR WITH PROGRESS & SEARCH -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <!-- Scroll Progress Bar -->
+        <div class="w-full h-1.5 bg-dark">
+            <div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- Brand Title -->
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-mountain-sun"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Ancient History • Complete Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Stone Age &amp; Chalcolithic</h1>
+                </div>
+            </a>
+
+            <!-- Quick Search, Note Mode, My Notes Drawer & Self-Test Mode Toggle -->
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search site, date, tool, era..."
+                        class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold"
+                    >
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search">
+                        <i class="fa-solid fa-circle-xmark"></i>
+                    </button>
+                </div>
+
+                <!-- Click-to-Note Mode Toggle Button -->
+                <button
+                    id="clickNoteModeBtn"
+                    onclick="toggleClickNoteMode()"
+                    class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow"
+                    title="Turn ON and click anywhere on the notes to add your own extra study points!"
+                >
+                    <i class="fa-solid fa-pen-to-square text-olive" id="clickNoteModeIcon"></i>
+                    <span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+
+                <!-- My Saved Notes Drawer Button -->
+                <button
+                    onclick="toggleNotesDrawer(true)"
+                    class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow"
+                    title="View, jump to, or export all your custom notes"
+                >
+                    <i class="fa-solid fa-book-bookmark"></i>
+                    <span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+
+                <!-- Revision Blur Mode Button -->
+                <button
+                    id="revisionModeBtn"
+                    onclick="toggleRevisionMode()"
+                    class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow"
+                    title="Hide key dates, sites & names to test your memory!"
+                >
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i>
+                    <span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+
+                <!-- Print Button -->
+                <button
+                    onclick="window.print()"
+                    class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0"
+                    title="Print Notes with your custom notes"
+                >
+                    <i class="fa-solid fa-print"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Active Click-to-Note Instructional Banner -->
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-0.5 rounded bg-dark text-gold text-[11px] uppercase tracking-wider animate-pulse">Active</span>
+                    <span><strong>Click-to-Note Mode ON:</strong> Ab aap page ke kisi bhi box, point, table row ya heading par click karke apna Extra Note jod sakte hain!</span>
+                </div>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold hover:opacity-90">
+                    Exit Mode ✕
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12 relative z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% Complete PDF Coverage • Hinglish Notes
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Ancient History: <span class="text-gold underline decoration-olive">Stone Age</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        Pragaitihasik kaal se lekar <strong class="text-gold">Chalcolithic (Copper) cultures</strong> tak — BC/AD timeline math, <strong class="text-gold">C.J. Thomsen ka Three-Age System</strong>, Palaeolithic, Mesolithic, Neolithic sites, Bhimbetka caves aur exam ke sabhi map-based points bilkul aasan <strong>Hinglish</strong> bhasha mein!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold text-xs sm:text-sm">
+                            <i class="fa-solid fa-earth-asia text-gold mr-1"></i> Earth Age: <strong>4.5 Billion Yrs</strong>
+                        </div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold text-xs sm:text-sm">
+                            <i class="fa-solid fa-hourglass-half text-gold mr-1"></i> Span: <strong>5 Lakh BC – 1000 BC</strong>
+                        </div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold text-xs sm:text-sm">
+                            <i class="fa-solid fa-hammer text-gold mr-1"></i> 1st Metal: <strong>Copper</strong>
+                        </div>
+                    </div>
+
+                    <!-- Student Note Feature Callout Pill -->
+                    <div class="pt-2 no-print">
+                        <div class="inline-flex flex-wrap items-center gap-2 p-2.5 rounded-xl bg-cream/10 border border-gold/60 text-xs text-cream">
+                            <span class="px-2 py-0.5 rounded bg-gold text-dark font-extrabold">INTERACTIVE</span>
+                            <span>Kahin bhi apna extra point jodne ke liye <strong>"📝 Click-to-Note"</strong> ON karein ya kisi bhi card par hover karke <strong>"+ Note"</strong> par click karein!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stone Age Summary Graphic Box -->
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 01 • PRE-HISTORY</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">4 Eras • All SSC Map Sites Covered</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">Palaeolithic</span>
+                            <span class="text-sm font-extrabold text-dark">5L – 10k BC</span>
+                        </div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">Mesolithic</span>
+                            <span class="text-sm font-extrabold text-dark">9k – 7k BC*</span>
+                        </div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">Neolithic</span>
+                            <span class="text-sm font-extrabold text-dark">7k – 1k BC</span>
+                        </div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">Chalcolithic</span>
+                            <span class="text-sm font-extrabold text-dark">3.5k – 1k BC</span>
+                        </div>
+                    </div>
+                    <p class="text-[10px] text-olive font-bold mt-2">*SSC convention: 12,000 BC – 10,000 BC</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- ==========================================
+             INTERACTIVE TOPICS AT A GLANCE (TOC)
+             ========================================== -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2">
+                        <i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance (Click to Jump)
+                    </h2>
+                    <p class="text-sm text-olive font-medium mt-1">
+                        Kisi bhi module card par click karein aur seedhe us topic ke detailed explanation ya sites directory par pahunch jayein!
+                    </p>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">
+                    <i class="fa-solid fa-hand-pointer text-olive mr-1"></i> 11 Modules + Sites Directory + 18 PYQs
+                </div>
+            </div>
+
+            <!-- Interactive Grid of 11 Modules + Quiz -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <!-- Topic 1 -->
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">01</span>
+                            <i class="fa-solid fa-timeline text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Timeline &amp; History Division</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">BC/AD math, centuries, James Mill (1817), 3 eras</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Jump <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Topic 2 -->
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">02</span>
+                            <i class="fa-solid fa-sitemap text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Pre, Proto &amp; Three-Age System</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Archaeology vs History, C.J. Thomsen classification</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Jump <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Topic 3 -->
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">03</span>
+                            <i class="fa-solid fa-table-columns text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Stone Age Tool Overview</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Rough, Microlith &amp; Polished tool comparison</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Jump <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Topic 4 -->
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">04</span>
+                            <i class="fa-solid fa-snowflake text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Lower / Early Palaeolithic</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Ice Age, cleavers, Bori, Patne ostrich, 9 key sites</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Jump <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Topic 5 -->
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">05</span>
+                            <i class="fa-solid fa-layer-group text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Middle Palaeolithic</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Flake / Levallois tech, Attirampakkam, Sanghao</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Jump <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Topic 6 -->
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">06</span>
+                            <i class="fa-solid fa-gem text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Upper Palaeolithic</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Homo Sapiens, flint, blade &amp; burins, sites</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Jump <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Topic 7 -->
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">07</span>
+                            <i class="fa-solid fa-person-walking text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Evolution &amp; Bhimbetka</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">5-stage chain, Hathnora skull, V.S. Wakankar 1957</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Jump <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Topic 8 -->
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">08</span>
+                            <i class="fa-solid fa-paw text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Mesolithic (Microlithic)</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Bagor, Adamgarh domestication, Langhnaj, Chopani Mando</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Jump <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Topic 9 -->
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">09</span>
+                            <i class="fa-solid fa-wheat-awn text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Neolithic Period</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Pottery, Mehrgarh, Burzahom, Koldihwa, Daojali Hading</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Jump <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Topic 10 -->
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">10</span>
+                            <i class="fa-solid fa-fire text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Chalcolithic &amp; Cultures</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Copper, BRW/OCP, urn burial, Jorwe, Malwa, Ahar</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Jump <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Topic 11 -->
+                <button onclick="jumpToTopic('sites-directory')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">11</span>
+                            <i class="fa-solid fa-map-location-dot text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">All Map Sites Directory</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Filterable directory of every PDF map site</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Explore <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+
+                <!-- Quiz Shortcut -->
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold text-xs flex items-center justify-center group-hover:bg-dark group-hover:text-gold">★</span>
+                            <i class="fa-solid fa-bolt-lightning text-gold group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm leading-snug">18 SSC PYQ Practice Quiz</h3>
+                        <p class="text-xs text-cream/80 group-hover:text-dark/90 mt-1">Test dates, tools, sites &amp; traps with score</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-gold group-hover:text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Start Quiz <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 1: UNDERSTANDING TIMELINE & DIVISION
+             ========================================== -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 2 • Chronology Basics</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Understanding Timeline &amp; Division of History</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <!-- Inline SVG Visual BC/BCE vs AD/CE Timeline -->
+            <div class="bg-dark text-cream p-5 rounded-2xl border-2 border-gold mb-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-gold">
+                        <i class="fa-solid fa-arrows-left-right mr-1"></i> Visual Timeline: BC (Decreases) → Birth of Christ → AD (Increases)
+                    </span>
+                    <span class="text-xs text-cream/80 font-semibold">Earth Age: <strong class="text-gold quiz-item">4.5 Billion Years</strong></span>
+                </div>
+                <div class="overflow-x-auto">
+                    <svg viewBox="0 0 880 150" class="w-full min-w-[600px] h-auto" role="img" aria-label="BC and AD timeline diagram">
+                        <!-- Main line -->
+                        <line x1="30" y1="80" x2="850" y2="80" stroke="#E1A837" stroke-width="5" stroke-linecap="round" />
+                        <!-- Arrows -->
+                        <polygon points="850,80 832,70 832,90" fill="#E1A837" />
+                        <!-- Center marker -->
+                        <rect x="414" y="34" width="52" height="28" rx="6" fill="#E1A837" />
+                        <text x="440" y="52" text-anchor="middle" fill="#38370D" font-size="11" font-weight="800">0 • BIRTH</text>
+                        <line x1="440" y1="62" x2="440" y2="98" stroke="#FAEED9" stroke-width="3" />
+                        <text x="440" y="118" text-anchor="middle" fill="#FAEED9" font-size="11" font-weight="700">Jesus Christ</text>
+                        <!-- BC Labels -->
+                        <circle cx="95" cy="80" r="7" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="95" y="106" text-anchor="middle" fill="#E1A837" font-size="12" font-weight="800">1000 BC</text>
+                        <circle cx="195" cy="80" r="7" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="195" y="106" text-anchor="middle" fill="#FAEED9" font-size="12" font-weight="700">800 BC</text>
+                        <circle cx="290" cy="80" r="7" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="290" y="106" text-anchor="middle" fill="#FAEED9" font-size="12" font-weight="700">500 BC</text>
+                        <circle cx="370" cy="80" r="7" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="370" y="106" text-anchor="middle" fill="#FAEED9" font-size="12" font-weight="700">50 BC</text>
+                        <!-- AD Labels -->
+                        <circle cx="515" cy="80" r="7" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="515" y="106" text-anchor="middle" fill="#FAEED9" font-size="12" font-weight="700">100 AD</text>
+                        <circle cx="605" cy="80" r="7" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="605" y="106" text-anchor="middle" fill="#FAEED9" font-size="12" font-weight="700">300 AD</text>
+                        <circle cx="700" cy="80" r="7" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="700" y="106" text-anchor="middle" fill="#FAEED9" font-size="12" font-weight="700">1000 AD</text>
+                        <circle cx="790" cy="80" r="7" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="790" y="106" text-anchor="middle" fill="#E1A837" font-size="12" font-weight="800">2026 AD</text>
+                        <!-- Top descriptions -->
+                        <text x="235" y="25" text-anchor="middle" fill="#E1A837" font-size="13" font-weight="800">◀ BC / BCE — Number DECREASES ahead in time</text>
+                        <text x="650" y="25" text-anchor="middle" fill="#FAEED9" font-size="13" font-weight="800">AD / CE — Number INCREASES ahead in time ▶</text>
+                        <!-- Bottom note -->
+                        <text x="235" y="138" text-anchor="middle" fill="#FAEED9" font-size="11" opacity="0.85">Example: 8th Century BC = 700–800 BC</text>
+                        <text x="650" y="138" text-anchor="middle" fill="#FAEED9" font-size="11" opacity="0.85">Example: 3rd Century AD = 200–300 AD</text>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
+                <!-- Century Math -->
+                <div class="sub-card p-5 rounded-xl lg:col-span-2">
+                    <h3 class="font-bold text-lg text-dark flex items-center gap-2 mb-3">
+                        <i class="fa-solid fa-calculator text-olive"></i> Century Rule &amp; BC / AD Concept
+                    </h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li class="flex items-start gap-2">
+                            <span class="gold-badge px-2 py-0.5 rounded text-xs shrink-0 mt-0.5">BC</span>
+                            <span><strong>Before Christ / BCE (Before Common Era):</strong> Samay mein aage badhne par saal ka number <strong>ghatta (decreases)</strong> hai (e.g., 1000 BC → 500 BC → 50 BC).</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="dark-badge px-2 py-0.5 rounded text-xs shrink-0 mt-0.5">AD</span>
+                            <span><strong>Anno Domini / CE (Common Era):</strong> Jesus Christ ke janm ke baad saal ka number <strong>badhta (increases)</strong> hai.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="gold-badge px-2 py-0.5 rounded text-xs shrink-0 mt-0.5">100</span>
+                            <span><strong>Century = 100 Years:</strong>
+                                <strong class="quiz-item">8th Century BC = 700–800 BC</strong> &nbsp;|&nbsp;
+                                <strong class="quiz-item">3rd Century AD = 200–300 AD</strong>.
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- James Mill Box -->
+                <div class="trick-box p-5 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-gold">🔥 Direct SSC Question</span>
+                        <h3 class="font-serif font-bold text-lg text-cream mt-1">James Mill (1817)</h3>
+                        <p class="text-xs sm:text-sm text-cream/90 mt-2 leading-relaxed">
+                            Book: <strong class="text-gold quiz-item">"The History of British India" (1817)</strong>
+                        </p>
+                        <p class="text-xs sm:text-sm text-cream/90 mt-2">
+                            Unhone Indian History ko dharm/rule ke aadhar par 3 parts mein divide kiya tha:
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs quiz-item">1. Hindu</span>
+                        <span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs quiz-item">2. Muslim</span>
+                        <span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs quiz-item">3. British</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Broad Divisions of Indian History -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-gold">
+                    <span class="gold-badge text-xs px-2.5 py-1 rounded">Ancient History</span>
+                    <h4 class="font-extrabold text-base text-dark mt-2 quiz-item">Earliest times → 7th Century AD</h4>
+                    <p class="text-xs text-olive mt-1.5 font-medium">
+                        Stone Age se lekar early historic kingdoms (Harappa, Vedic, Maurya, Gupta, Harshavardhana) tak ka period.
+                    </p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-olive">
+                    <span class="dark-badge text-xs px-2.5 py-1 rounded">Medieval History</span>
+                    <h4 class="font-extrabold text-base text-dark mt-2 quiz-item">8th Century AD → 18th Century AD</h4>
+                    <p class="text-xs text-olive mt-1.5 font-medium">
+                        <strong>Start of Islamic invasion</strong> se lekar Mughal empire ke patan aur British rule ke aagaman tak.
+                    </p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-dark">
+                    <span class="gold-badge text-xs px-2.5 py-1 rounded">Modern History</span>
+                    <h4 class="font-extrabold text-base text-dark mt-2 quiz-item">18th Century AD → Till Now</h4>
+                    <p class="text-xs text-olive mt-1.5 font-medium">
+                        <strong>Start of British Rule</strong> se lekar aazadi (1947) aur present-day India tak ka itihaas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 2: CLASSIFICATION OF ANCIENT HISTORY
+             ========================================== -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 2 • Three-Age System</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Classification of Ancient History &amp; C.J. Thomsen</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <!-- Visual SVG Classification Tree -->
+            <div class="sub-card p-5 rounded-2xl mb-6 overflow-x-auto">
+                <svg viewBox="0 0 860 220" class="w-full min-w-[620px] h-auto" role="img" aria-label="Classification of ancient history tree">
+                    <!-- Root -->
+                    <rect x="305" y="10" width="250" height="40" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2.5" />
+                    <text x="430" y="35" text-anchor="middle" fill="#E1A837" font-size="14" font-weight="800">ANCIENT HISTORY SOURCES</text>
+                    <!-- Lines down -->
+                    <line x1="430" y1="50" x2="430" y2="75" stroke="#8D7A02" stroke-width="2.5" />
+                    <line x1="255" y1="75" x2="680" y2="75" stroke="#8D7A02" stroke-width="2.5" />
+                    <line x1="255" y1="75" x2="255" y2="95" stroke="#8D7A02" stroke-width="2.5" />
+                    <line x1="680" y1="75" x2="680" y2="95" stroke="#8D7A02" stroke-width="2.5" />
+                    <!-- Branch 1: Archaeology -->
+                    <rect x="115" y="95" width="280" height="42" rx="8" fill="#E1A837" stroke="#38370D" stroke-width="2" />
+                    <text x="255" y="114" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">ARCHAEOLOGY (No Written Proof)</text>
+                    <text x="255" y="129" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="600">Obtained via Excavation (Khudai)</text>
+                    <!-- Branch 2: History -->
+                    <rect x="540" y="95" width="280" height="42" rx="8" fill="#38370D" stroke="#8D7A02" stroke-width="2" />
+                    <text x="680" y="114" text-anchor="middle" fill="#FAEED9" font-size="13" font-weight="800">HISTORY (Written Evidence)</text>
+                    <text x="680" y="129" text-anchor="middle" fill="#E1A837" font-size="10.5" font-weight="600">Could be Deciphered (Padha ja saka)</text>
+                    <!-- Sub-branches under Archaeology -->
+                    <line x1="255" y1="137" x2="255" y2="155" stroke="#8D7A02" stroke-width="2" />
+                    <line x1="125" y1="155" x2="385" y2="155" stroke="#8D7A02" stroke-width="2" />
+                    <line x1="125" y1="155" x2="125" y2="170" stroke="#8D7A02" stroke-width="2" />
+                    <line x1="385" y1="155" x2="385" y2="170" stroke="#8D7A02" stroke-width="2" />
+                    <!-- Pre-history -->
+                    <rect x="20" y="170" width="210" height="42" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                    <text x="125" y="188" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">PRE-HISTORY</text>
+                    <text x="125" y="203" text-anchor="middle" fill="#8D7A02" font-size="10.5" font-weight="700">Stone Age &amp; Copper Age</text>
+                    <!-- Proto-history -->
+                    <rect x="280" y="170" width="210" height="42" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                    <text x="385" y="188" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">PROTO-HISTORY</text>
+                    <text x="385" y="203" text-anchor="middle" fill="#8D7A02" font-size="10.5" font-weight="700">Bronze Age (Tools &amp; Other Things)</text>
+                    <!-- History sub -->
+                    <line x1="680" y1="137" x2="680" y2="170" stroke="#8D7A02" stroke-width="2" />
+                    <rect x="575" y="170" width="210" height="42" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                    <text x="680" y="188" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">IRON AGE / HISTORIC</text>
+                    <text x="680" y="203" text-anchor="middle" fill="#8D7A02" font-size="10.5" font-weight="700">Deciphered Scripts Available</text>
+                </svg>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="sub-card p-5 rounded-xl space-y-3">
+                    <h3 class="font-bold text-base text-dark flex items-center gap-2">
+                        <i class="fa-solid fa-trowel text-olive"></i> Archaeology vs History (Simple Hinglish)
+                    </h3>
+                    <div class="p-3 rounded-lg bg-gold/20 border border-olive/60 text-sm">
+                        <strong>Pre-history:</strong> Koi likhit (written) saboot nahi. Sirf khudai (excavation) se mile patthar aur tambe ke tools. → <strong>Stone Age</strong> &amp; <strong>Copper Age</strong>.
+                    </div>
+                    <div class="p-3 rounded-lg bg-gold/20 border border-olive/60 text-sm">
+                        <strong>Proto-history:</strong> Script/records ho sakte hain par decipher (padhe) nahi gaye ya contemporary links hain. → <strong>Bronze Age</strong> (use of bronze tools &amp; other things).
+                    </div>
+                    <div class="p-3 rounded-lg bg-dark text-cream border border-gold text-sm">
+                        <strong class="text-gold">History:</strong> Written evidence mila aur use <strong>decipher (padha)</strong> bhi ja saka!
+                    </div>
+                </div>
+
+                <!-- C.J. Thomsen -->
+                <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold flex flex-col justify-between">
+                    <div>
+                        <span class="px-2.5 py-0.5 rounded bg-gold text-dark font-extrabold text-xs uppercase">Exam Favourite</span>
+                        <h3 class="text-xl font-serif font-bold text-gold mt-2">C. J. Thomsen — Three-Age System</h3>
+                        <p class="text-xs sm:text-sm text-cream/85 mt-1 mb-4">
+                            Unhone Ancient History ko materials/tools ke aadhar par <strong>3 parts</strong> mein baanta:
+                        </p>
+                        <div class="space-y-2.5 text-sm font-bold">
+                            <div class="flex items-center justify-between p-3 rounded-lg bg-cream text-dark border-l-4 border-gold">
+                                <span>1. Stone Age</span>
+                                <span class="px-2 py-0.5 rounded bg-dark text-gold text-xs quiz-item">Pre-history</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 rounded-lg bg-cream text-dark border-l-4 border-gold">
+                                <span>2. Bronze Age</span>
+                                <span class="px-2 py-0.5 rounded bg-dark text-gold text-xs quiz-item">Proto-history</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 rounded-lg bg-cream text-dark border-l-4 border-gold">
+                                <span>3. Iron Age</span>
+                                <span class="px-2 py-0.5 rounded bg-dark text-gold text-xs quiz-item">History</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 3: STONE AGE TOOL OVERVIEW
+             ========================================== -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • Master Comparison</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Overview: 3 Categories of Stone Age (By Tool Type)</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border-2 border-dark shadow-md">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase tracking-wider text-xs">
+                            <th class="p-3.5 border-b-2 border-gold">Period</th>
+                            <th class="p-3.5 border-b-2 border-gold">Meaning</th>
+                            <th class="p-3.5 border-b-2 border-gold">Time Period</th>
+                            <th class="p-3.5 border-b-2 border-gold">Key Stone Tools</th>
+                            <th class="p-3.5 border-b-2 border-gold">Main Lifestyle</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream hover:bg-gold/15">
+                            <td class="p-3.5 font-extrabold text-dark">Palaeolithic</td>
+                            <td class="p-3.5"><em>Palaeo</em> = Old, <em>Lithic</em> = Stone</td>
+                            <td class="p-3.5 font-bold quiz-item">5 Lakh BC – 10,000 BC</td>
+                            <td class="p-3.5"><strong class="quiz-item">Large, rough stone tools</strong> (Cleavers, Hand Axes, Blades, Burins)</td>
+                            <td class="p-3.5">Hunting &amp; Food Gathering (Ice Age)</td>
+                        </tr>
+                        <tr class="bg-gold/15 hover:bg-gold/25">
+                            <td class="p-3.5 font-extrabold text-dark">Mesolithic</td>
+                            <td class="p-3.5"><em>Micro</em> = Small, <em>Lith</em> = Stone</td>
+                            <td class="p-3.5 font-bold quiz-item">9000 BC – 7000 BC<br><span class="text-[11px] text-olive">(SSC: 12,000 – 10,000 BC)</span></td>
+                            <td class="p-3.5"><strong class="quiz-item">Microliths</strong> (tiny sharp stone tools)</td>
+                            <td class="p-3.5">Hunters &amp; Herders (1st Animal Domestication)</td>
+                        </tr>
+                        <tr class="bg-cream hover:bg-gold/15">
+                            <td class="p-3.5 font-extrabold text-dark">Neolithic</td>
+                            <td class="p-3.5"><em>Neo</em> = New, <em>Lithic</em> = Stone</td>
+                            <td class="p-3.5 font-bold quiz-item">7000 BC – 1000 BC</td>
+                            <td class="p-3.5"><strong class="quiz-item">Polished stone tools</strong> (Celt, Chisels, Adzes)</td>
+                            <td class="p-3.5">Agriculturists, Property, Houses, Pottery</td>
+                        </tr>
+                        <tr class="bg-gold/15 hover:bg-gold/25">
+                            <td class="p-3.5 font-extrabold text-dark">Chalcolithic</td>
+                            <td class="p-3.5"><em>Chalco</em> = Copper, <em>Lithic</em> = Stone</td>
+                            <td class="p-3.5 font-bold quiz-item">3500 BC – 1000 BC</td>
+                            <td class="p-3.5"><strong class="quiz-item">Copper + Stone tools</strong> (1st metal discovered)</td>
+                            <td class="p-3.5">Rural Communities, BRW/OCP, Urn Burial</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="trick-box p-4 rounded-xl mt-5 text-xs sm:text-sm">
+                <strong class="text-gold">🧠 Yaad Rakhne ki Trick (Evolution of Tools):</strong>
+                Pehle bade aur rough patthar (<strong>Palaeolithic</strong>) → phir chhote sharp <em>Microliths</em> (<strong>Mesolithic</strong>) → phir chamakdar polished patthar (<strong>Neolithic</strong>) → aur phir patthar ke saath pehli dhatu <strong>Copper</strong> (<strong>Chalcolithic</strong>)!
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 4: LOWER / EARLY PALAEOLITHIC
+             ========================================== -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • Palaeolithic Part 1</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Lower / Early Palaeolithic (5 Lakh BC – 50,000 BC)</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="text-xs text-olive font-bold uppercase block">Time Period</span>
+                    <strong class="text-lg font-extrabold text-dark quiz-item">5 Lakh BC – 50,000 BC</strong>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="text-xs text-olive font-bold uppercase block">Geological Era</span>
+                    <strong class="text-lg font-extrabold text-dark quiz-item">Pleistocene / Ice Age</strong>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="text-xs text-olive font-bold uppercase block">Main Tools</span>
+                    <strong class="text-lg font-extrabold text-dark quiz-item">Cleavers &amp; Hand Axes</strong>
+                </div>
+            </div>
+
+            <h3 class="font-extrabold text-base text-dark mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-location-dot text-olive"></i> All 9 Important Lower Palaeolithic Sites
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 text-sm">
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">1. Soan / Sohan Valley</strong>
+                    <span class="text-xs text-olive font-bold quiz-item">Punjab</span>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">2. Belan Valley (Mirzapur)</strong>
+                    <span class="text-xs text-olive font-bold">Uttar Pradesh</span>
+                    <p class="text-xs mt-1 text-dark/85">Caves / rock shelters discovered here.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                    <strong class="text-dark block">3. Bori</strong>
+                    <span class="text-xs text-olive font-bold">Maharashtra</span>
+                    <p class="text-xs mt-1 font-bold text-dark quiz-item">⭐ Earliest Palaeolithic site in India</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">4. Didwana</strong>
+                    <span class="text-xs text-olive font-bold quiz-item">Rajasthan</span>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">5. Hunasagi / Hungsi</strong>
+                    <span class="text-xs text-olive font-bold quiz-item">Karnataka</span>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">6. Pahalgam</strong>
+                    <span class="text-xs text-olive font-bold quiz-item">Kashmir</span>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                    <strong class="text-dark block">7. Patne</strong>
+                    <span class="text-xs text-olive font-bold">Maharashtra</span>
+                    <p class="text-xs mt-1 font-bold text-dark quiz-item">⭐ Ostrich evidence (eggshell) found for the FIRST time</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">8. Mangar Bani</strong>
+                    <span class="text-xs text-olive font-bold">Faridabad, Haryana</span>
+                    <p class="text-xs mt-1 text-dark/85">Located near Aravalli hills.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">9. Chirki-Nevasa</strong>
+                    <span class="text-xs text-olive font-bold">Pravara Valley, Maharashtra</span>
+                    <p class="text-xs mt-1 text-dark/85">Excavated by <strong class="quiz-item">H. D. Sankalia</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 5: MIDDLE PALAEOLITHIC
+             ========================================== -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • Palaeolithic Part 2</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Middle Palaeolithic (50,000 BC – 40,000 BC)</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 space-y-4">
+                    <div class="sub-card p-5 rounded-xl border-l-8 border-l-gold">
+                        <span class="gold-badge text-xs px-2.5 py-0.5 rounded">Core Technique</span>
+                        <h3 class="text-lg font-extrabold text-dark mt-2">
+                            Flake Technology (<span class="quiz-item">Levallois Technique</span>)
+                        </h3>
+                        <p class="text-sm text-dark mt-1.5 leading-relaxed">
+                            It is a stone tool-making technique that involves <strong>striking a stone core to remove flakes</strong> (ek bade patthar ke core par prahar karke chhote-chhote sharp flakes nikalna).
+                        </p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-dark text-gold flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <div class="text-sm">
+                            <span class="text-xs text-olive font-bold uppercase block">Main Occupation</span>
+                            <strong class="text-dark">Hunting and Food Gathering</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Key Sites -->
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-3">
+                    <h3 class="font-serif font-bold text-lg text-gold">Key Middle Palaeolithic Sites</h3>
+                    <div class="p-3.5 rounded-lg bg-cream text-dark border-l-4 border-gold">
+                        <strong class="block text-base quiz-item">Attirampakkam (Tamil Nadu)</strong>
+                        <span class="text-xs text-olive font-bold">🐾 Animal footprints were found here!</span>
+                    </div>
+                    <div class="p-3.5 rounded-lg bg-cream text-dark border-l-4 border-gold">
+                        <strong class="block text-base quiz-item">Sanghao Caves (Pakistan)</strong>
+                        <span class="text-xs text-olive font-bold">Important cave habitation site.</span>
+                    </div>
+                    <p class="text-xs text-cream/80 pt-1">
+                        <i class="fa-solid fa-circle-info text-gold mr-1"></i> Time period: <strong class="text-gold">50,000 BC – 40,000 BC</strong>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 6: UPPER PALAEOLITHIC
+             ========================================== -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 4 • Palaeolithic Part 3</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Upper Palaeolithic (40,000 BC – 10,000 BC)</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="text-xs text-olive font-bold uppercase block">Phase</span>
+                    <strong class="text-base font-extrabold text-dark">Last phase of Pleistocene</strong>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark">
+                    <span class="text-xs text-olive font-bold uppercase block">Human Species</span>
+                    <strong class="text-base font-extrabold text-dark quiz-item">Homo Sapiens (Modern Man)</strong>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="text-xs text-olive font-bold uppercase block">Material Used</span>
+                    <strong class="text-base font-extrabold text-dark quiz-item">Flint Stone</strong>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="text-xs text-olive font-bold uppercase block">Characteristic Tools</span>
+                    <strong class="text-base font-extrabold text-dark quiz-item">Blade &amp; Burins</strong>
+                </div>
+            </div>
+
+            <div class="sub-card p-5 rounded-xl">
+                <h3 class="font-bold text-base text-dark mb-3">
+                    <i class="fa-solid fa-map-pin text-olive mr-1"></i> Major Upper Palaeolithic Sites
+                </h3>
+                <div class="flex flex-wrap gap-2.5 text-xs sm:text-sm font-bold">
+                    <span class="px-3 py-1.5 rounded-lg bg-dark text-gold quiz-item">Bhimbetka (Madhya Pradesh)</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-gold/30 border border-olive text-dark quiz-item">Inamgaon (Maharashtra)</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-gold/30 border border-olive text-dark quiz-item">Nevasa (Maharashtra)</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-gold/30 border border-olive text-dark quiz-item">Didwana (Rajasthan)</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-gold/30 border border-olive text-dark quiz-item">Baghor (Madhya Pradesh)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 7: EVOLUTION OF MAN & BHIMBETKA CAVE
+             ========================================== -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 4 • Human Origin &amp; Rock Art</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Evolution of Man &amp; Bhimbetka Cave</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <!-- 5-Stage Evolution Sequence Chain -->
+            <div class="bg-dark text-cream p-5 rounded-2xl border-2 border-gold mb-6">
+                <h3 class="text-sm font-extrabold uppercase tracking-wider text-gold mb-4">
+                    <i class="fa-solid fa-dna mr-1"></i> Evolution Sequence (SSC Chronology Order)
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-5 gap-2.5 text-center text-xs sm:text-sm">
+                    <div class="p-3 rounded-xl bg-cream text-dark border-2 border-olive font-extrabold">
+                        <span class="block text-[10px] text-olive uppercase">Stage 1</span>
+                        <span class="quiz-item">Australopithecus</span>
+                    </div>
+                    <div class="p-3 rounded-xl bg-cream text-dark border-2 border-olive font-extrabold">
+                        <span class="block text-[10px] text-olive uppercase">Stage 2</span>
+                        <span class="quiz-item">Homo Habilis</span>
+                    </div>
+                    <div class="p-3 rounded-xl bg-gold text-dark border-2 border-cream font-extrabold">
+                        <span class="block text-[10px] text-dark/80 uppercase">Stage 3 ★</span>
+                        <span class="quiz-item">Homo Erectus</span>
+                    </div>
+                    <div class="p-3 rounded-xl bg-cream text-dark border-2 border-olive font-extrabold">
+                        <span class="block text-[10px] text-olive uppercase">Stage 4</span>
+                        <span class="quiz-item">Homo Neanderthalensis</span>
+                    </div>
+                    <div class="p-3 rounded-xl bg-gold text-dark border-2 border-cream font-extrabold">
+                        <span class="block text-[10px] text-dark/80 uppercase">Stage 5 (Modern)</span>
+                        <span class="quiz-item">Homo Sapiens Sapiens</span>
+                    </div>
+                </div>
+                <p class="text-xs text-cream/85 mt-3 text-center">
+                    Sequence trick: <strong class="text-gold">A → Ha → E → N → SS</strong> (Australopithecus → Habilis → Erectus → Neanderthalensis → Sapiens Sapiens)
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Hathnora Skull -->
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-gold">
+                    <span class="gold-badge text-xs px-2.5 py-0.5 rounded">Fossil Discovery</span>
+                    <h3 class="text-lg font-extrabold text-dark mt-2">Skull of Homo Erectus</h3>
+                    <p class="text-sm text-dark mt-2 leading-relaxed">
+                        Found at <strong class="quiz-item">Hathnora (Madhya Pradesh)</strong> near the <strong class="quiz-item">Narmada River</strong>.
+                    </p>
+                    <p class="text-xs text-olive mt-2 font-medium">
+                        💡 Hinglish Note: Bharat mein prachin manav (Homo Erectus) ki khopdi (skull) sabse pehli baar Narmada ghati ke <strong>Hathnora (MP)</strong> mein mili thi!
+                    </p>
+                </div>
+
+                <!-- Bhimbetka Cave -->
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-dark">
+                    <span class="dark-badge text-xs px-2.5 py-0.5 rounded">India's Oldest Rock Art</span>
+                    <h3 class="text-lg font-extrabold text-dark mt-2">Bhimbetka Rock Caves</h3>
+                    <ul class="space-y-1.5 text-sm mt-2">
+                        <li>• <strong>Discovered by:</strong> <strong class="quiz-item">V. S. Wakankar</strong> (<em>Father of Indian Rock Art</em>)</li>
+                        <li>• <strong>Discovery Year:</strong> <strong class="quiz-item">1957</strong></li>
+                        <li>• <strong>Location:</strong> <strong class="quiz-item">40 km South-East of Bhopal</strong>, <strong>Raisen District</strong>, within the <strong class="quiz-item">Vindhyachal ranges</strong>, Madhya Pradesh.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 8: MESOLITHIC PERIOD
+             ========================================== -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 5 • Microlithic Phase</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Mesolithic Period (9000 BC – 7000 BC)</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-6">
+                <div class="lg:col-span-7 space-y-3 text-sm">
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong class="text-dark">Also known as:</strong> <span class="gold-badge px-2 py-0.5 rounded text-xs ml-1 quiz-item">Microlithic Period</span>
+                        <p class="mt-2"><strong>Time Period:</strong> 9000 BC – 7000 BC (<strong>SSC Exam Convention:</strong> <span class="quiz-item font-bold">12,000 BC – 10,000 BC</span>)</p>
+                        <p class="mt-1"><strong>Transitional Phase:</strong> Bridge between <strong>Palaeolithic</strong> and <strong>Neolithic</strong>.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <p><strong>Climate Shift:</strong> <span class="quiz-item font-bold">Warmer climate</span> → increased <strong>flora and fauna</strong> (paudhe aur jaanwar badhe).</p>
+                        <p class="mt-1.5"><strong>Occupation:</strong> Mesolithic humans were <strong class="quiz-item">hunters and herders</strong> (shikari aur pashupalak).</p>
+                    </div>
+                </div>
+
+                <!-- Highlight: Animal Domestication -->
+                <div class="lg:col-span-5 trick-box p-5 rounded-xl flex flex-col justify-center">
+                    <span class="text-xs font-extrabold uppercase text-gold">🔥 Most Repeated SSC Fact</span>
+                    <h3 class="text-lg font-serif font-bold text-cream mt-1">Earliest Evidence of Animal Domestication</h3>
+                    <p class="text-xs sm:text-sm text-cream/90 mt-2">
+                        India mein pashupalan (animal domestication) ka sabse pehla Mesolithic saboot 2 jagah mila:
+                    </p>
+                    <div class="grid grid-cols-2 gap-2 mt-3">
+                        <div class="p-2.5 rounded-lg bg-gold text-dark font-extrabold text-center text-xs quiz-item">
+                            1. Bagor<br><span class="font-semibold">(Rajasthan)</span>
+                        </div>
+                        <div class="p-2.5 rounded-lg bg-gold text-dark font-extrabold text-center text-xs quiz-item">
+                            2. Adamgarh<br><span class="font-semibold">(Madhya Pradesh)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="font-extrabold text-base text-dark mb-3">Major Mesolithic Sites</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                    <strong class="text-dark block">Bagor (Rajasthan)</strong>
+                    <span class="text-xs font-bold text-olive quiz-item">⭐ Largest microlithic site in India</span>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">Langhnaj (Mehsana, Gujarat)</strong>
+                    <span class="text-xs text-olive font-semibold">Also: Devnimori, Akhaj, Tarsang</span>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">Bhimbetka &amp; Adamgarh</strong>
+                    <span class="text-xs text-olive font-semibold">Madhya Pradesh</span>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">Chopani Mando</strong>
+                    <span class="text-xs text-olive font-semibold">Uttar Pradesh (near Belan Valley)</span>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">Sanganakallu</strong>
+                    <span class="text-xs text-olive font-semibold">Karnataka</span>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">Tuticorin</strong>
+                    <span class="text-xs text-olive font-semibold">Southern Tamil Nadu</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 9: NEOLITHIC PERIOD
+             ========================================== -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 5–6 • Agricultural Revolution</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Neolithic Period (7000 BC – 1000 BC)</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <!-- Key Innovations -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="gold-badge text-xs px-2 py-0.5 rounded">Property &amp; Houses</span>
+                    <p class="text-xs sm:text-sm mt-2 leading-relaxed">
+                        Neolithic people owned property. Late Neolithic agriculturists lived in mud/pit houses:
+                        <br>• <strong class="quiz-item">Circular</strong> = Communal property
+                        <br>• <strong class="quiz-item">Rectangular</strong> = Individual property
+                    </p>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="gold-badge text-xs px-2 py-0.5 rounded">Polished Tools</span>
+                    <p class="text-xs sm:text-sm mt-2 leading-relaxed">
+                        Polished stone tools introduced for farming &amp; woodcraft:
+                        <br><strong class="text-base text-dark quiz-item">Celt, Chisels, Adzes</strong>
+                    </p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                    <span class="dark-badge text-xs px-2 py-0.5 rounded">First Invention</span>
+                    <p class="text-xs sm:text-sm mt-2 leading-relaxed">
+                        <strong>Pottery</strong> was <strong>first invented in the Neolithic period</strong> to store excess food grains!
+                        <br>Type: <strong class="quiz-item">Cord-impressed pottery</strong>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Important Neolithic Sites Grid -->
+            <h3 class="font-extrabold text-base text-dark mb-3">All Key Neolithic Sites (Exam Hotspots)</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark">
+                    <strong class="text-dark text-base block">Mehrgarh (7000 BC)</strong>
+                    <span class="text-olive font-bold block">Balochistan, Pakistan</span>
+                    <p class="mt-1">Oldest Neolithic site of Indian subcontinent. Early houses &amp; earliest traces of agriculture: <strong class="quiz-item">Wheat, Barley, Cotton</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark">
+                    <strong class="text-dark text-base block">Burzahom (Kashmir Valley)</strong>
+                    <span class="text-olive font-bold block">16 km west of Srinagar</span>
+                    <p class="mt-1"><strong class="quiz-item">Domestic dogs buried with masters</strong>, lake-side pit dwellings, <strong>coarse grey pottery</strong> &amp; <strong>bone tools</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark text-base block">Gufkral (Kashmir Valley)</strong>
+                    <span class="text-olive font-bold block">41 km southeast of Srinagar</span>
+                    <p class="mt-1">Meaning: <strong class="quiz-item">"Cave of potters"</strong>. Evidence of agriculture &amp; animal domestication.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark text-base block">Chirand (Bihar)</strong>
+                    <p class="mt-1">Famous for <strong class="quiz-item">tools made of bones</strong> (haddi ke aujaar).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark text-base block">Karnataka Sites</strong>
+                    <p class="mt-1">Sanganakallu, Brahmagiri, Maski, Piklihal, <strong class="quiz-item">Hallur (millet cultivation)</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark text-base block">Andhra &amp; Telangana</strong>
+                    <p class="mt-1">Near Bhima, Krishna &amp; Tungabhadra rivers: Budihal, Nagarjunakonda, <strong class="quiz-item">Utnur (earliest site in Telangana)</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                    <strong class="text-dark text-base block">Koldihwa &amp; Mahagara (UP)</strong>
+                    <span class="text-olive font-bold block">Belan Valley</span>
+                    <p class="mt-1"><strong>Koldihwa:</strong> <strong class="quiz-item">Earliest evidence of rice cultivation</strong>. Both show domestication of rice began in <strong>7000 BC</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark text-base block">East &amp; South India</strong>
+                    <p class="mt-1">• <strong>Tamil Nadu:</strong> Paiyampalli &amp; Kaveri<br>• <strong>Meghalaya:</strong> Garo Hills<br>• <strong>Assam:</strong> <strong class="quiz-item">Daojali Hading (Jadeite stone)</strong></p>
+                </div>
+                <div class="bg-dark text-cream p-4 rounded-xl border-2 border-gold">
+                    <span class="text-[11px] font-bold text-gold uppercase">World Comparison</span>
+                    <strong class="text-base block mt-0.5 quiz-item">Çatal Höyük (Türkiye)</strong>
+                    <p class="mt-1 text-cream/85 text-xs">One of the world's first human <strong>protocities</strong> (Neolithic era).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 10: CHALCOLITHIC PERIOD & CULTURES
+             ========================================== -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 6–7 • Copper-Stone Age</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Chalcolithic Period &amp; Major Regional Cultures</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+                <div class="sub-card p-4 rounded-xl bg-gold/25 border-dark">
+                    <span class="text-xs text-olive font-bold uppercase block">1st Metal Discovered</span>
+                    <strong class="text-xl font-extrabold text-dark quiz-item">Copper (Tamba)</strong>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="text-xs text-olive font-bold uppercase block">Time Period</span>
+                    <strong class="text-lg font-extrabold text-dark quiz-item">3500 BC – 1000 BC</strong>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="text-xs text-olive font-bold uppercase block">Pottery Styles</span>
+                    <strong class="text-sm font-extrabold text-dark quiz-item">BRW (Black &amp; Red Ware)<br>OCP (Ochre Coloured)</strong>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="text-xs text-olive font-bold uppercase block">Burial Habit</span>
+                    <strong class="text-lg font-extrabold text-dark quiz-item">"Urn" Burial</strong>
+                    <span class="text-[11px] text-olive block font-semibold">Lived in rural communities</span>
+                </div>
+            </div>
+
+            <!-- Golden Exam Trap Banner -->
+            <div class="trick-box p-4 rounded-xl mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                    <span class="text-xs font-extrabold uppercase text-gold">⚠️ GOLDEN SSC EXAM TRAP</span>
+                    <p class="text-sm font-bold text-cream mt-0.5">
+                        Chalcolithic people did <span class="underline text-gold">NOT</span> know about:
+                        <strong class="text-gold quiz-item">Horses</strong> and <strong class="text-gold quiz-item">Burnt Bricks</strong>!
+                    </p>
+                </div>
+                <span class="px-3 py-1 rounded bg-gold text-dark text-xs font-extrabold shrink-0">Rural Communities</span>
+            </div>
+
+            <!-- 4 Regional Zones + Jorwe Details -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm">
+                    <div class="sub-card p-4 rounded-xl">
+                        <span class="gold-badge text-xs px-2 py-0.5 rounded">SE Rajasthan</span>
+                        <h4 class="font-extrabold text-dark mt-2">Ahar–Banas–Gilund</h4>
+                        <p class="text-xs mt-1">Near Banas Valley. <strong>Ganeshwar:</strong> <span class="quiz-item font-bold">copper tools obtained here</span> (also Ganeshwar–Jodhpura Culture).</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <span class="gold-badge text-xs px-2 py-0.5 rounded">Western MP</span>
+                        <h4 class="font-extrabold text-dark mt-2">Kayatha, Malwa &amp; Eran</h4>
+                        <p class="text-xs mt-1">Malwa (Narmada), Kayatha (Kalisindh), Eran, Navdatoli (Narmada). Extended into part of Maharashtra.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <span class="gold-badge text-xs px-2 py-0.5 rounded">Eastern India</span>
+                        <h4 class="font-extrabold text-dark mt-2">Ganga &amp; Bengal Belt</h4>
+                        <p class="text-xs mt-1">Chirand (Ganga), Burdwan, Midnapore.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <span class="gold-badge text-xs px-2 py-0.5 rounded">Gujarat</span>
+                        <h4 class="font-extrabold text-dark mt-2">Prabhash &amp; Rangpur</h4>
+                        <p class="text-xs mt-1">Prabhas Patan &amp; Rangpur regional Chalcolithic cultures.</p>
+                    </div>
+                </div>
+
+                <!-- Jorwe Culture Spotlight -->
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold flex flex-col justify-between">
+                    <div>
+                        <span class="px-2.5 py-0.5 rounded bg-gold text-dark font-extrabold text-xs uppercase">Western Maharashtra</span>
+                        <h3 class="text-xl font-serif font-bold text-gold mt-2">Jorwe Culture (1st Culture)</h3>
+                        <p class="text-xs text-cream/85 mt-1 mb-3">Pravara Valley (Godavari basin) — Jorwe + 5 sites under Jorwe Culture:</p>
+                        <div class="flex flex-wrap gap-2 text-xs font-bold">
+                            <span class="px-2.5 py-1.5 rounded bg-cream text-dark">1. Jorwe (First)</span>
+                            <span class="px-2.5 py-1.5 rounded bg-cream text-dark">2. Nevasa</span>
+                            <span class="px-2.5 py-1.5 rounded bg-gold text-dark quiz-item">3. Daimabad (Largest!)</span>
+                            <span class="px-2.5 py-1.5 rounded bg-cream text-dark">4. Chandoli</span>
+                            <span class="px-2.5 py-1.5 rounded bg-cream text-dark">5. Inamgaon</span>
+                            <span class="px-2.5 py-1.5 rounded bg-cream text-dark">6. Nasik</span>
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-cream/75 mt-4 border-t border-olive/60 pt-2">
+                        Mnemonic for Regional Cultures: <strong>J-A-K-P</strong> → Jorwe (MH), Ahar (RJ), Kayatha/Malwa (MP), Prabhash/Rangpur (GJ).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 11: INTERACTIVE ALL-MAPS SITES DIRECTORY
+             ========================================== -->
+        <section id="sites-directory" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 7–9 • Complete Map Reference</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Interactive Archaeological Sites Directory</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <!-- Filter Buttons + Mini Site Search -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                <div class="flex flex-wrap gap-2 text-xs font-extrabold" id="siteFilterBtns">
+                    <button type="button" onclick="filterSites('ALL')" id="site-btn-ALL" class="px-3 py-1.5 rounded-lg bg-dark text-gold border border-dark">All Eras</button>
+                    <button type="button" onclick="filterSites('Palaeolithic')" id="site-btn-Palaeolithic" class="px-3 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold">Palaeolithic</button>
+                    <button type="button" onclick="filterSites('Mesolithic')" id="site-btn-Mesolithic" class="px-3 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold">Mesolithic</button>
+                    <button type="button" onclick="filterSites('Neolithic')" id="site-btn-Neolithic" class="px-3 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold">Neolithic</button>
+                    <button type="button" onclick="filterSites('Chalcolithic')" id="site-btn-Chalcolithic" class="px-3 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold">Chalcolithic</button>
+                </div>
+                <div class="relative w-full sm:w-56">
+                    <input
+                        type="text"
+                        id="siteSearchInput"
+                        oninput="renderSitesTable()"
+                        placeholder="Filter site or region..."
+                        class="w-full bg-cream text-dark placeholder-olive/80 text-xs font-semibold rounded-lg pl-8 pr-3 py-1.5 border-2 border-olive focus:outline-none focus:border-dark"
+                    >
+                    <i class="fa-solid fa-filter absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-[11px]"></i>
+                </div>
+            </div>
+
+            <div class="text-xs font-bold text-olive mb-2" id="siteCountLabel">Loading sites...</div>
+
+            <div class="overflow-x-auto rounded-xl border-2 border-dark max-h-[460px] overflow-y-auto">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead class="sticky top-0 bg-dark text-gold uppercase text-[11px] tracking-wider z-10">
+                        <tr>
+                            <th class="p-3 border-b-2 border-gold">Site Name</th>
+                            <th class="p-3 border-b-2 border-gold">Era / Period</th>
+                            <th class="p-3 border-b-2 border-gold">Region / Note</th>
+                        </tr>
+                    </thead>
+                    <tbody id="sitesTableBody" class="divide-y divide-olive/35 font-medium">
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             INTERACTIVE SSC PYQ PRACTICE QUIZ (18 MCQs)
+             ========================================== -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span>
+                    <h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1">
+                        <i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (18 Questions)
+                    </h2>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">
+                        Score: 0 / 18
+                    </span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition">
+                        <i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz
+                    </button>
+                </div>
+            </div>
+
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FLOATING ACTION PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button
+            onclick="toggleClickNoteMode()"
+            id="floatingNoteModeBtn"
+            class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl hover:bg-dark hover:text-gold transition-all flex items-center gap-2"
+            title="Click anywhere to add extra notes"
+        >
+            <i class="fa-solid fa-plus-circle text-base"></i>
+            <span id="floatingNoteBtnText">Add Extra Note</span>
+        </button>
+
+        <a
+            href="#topics-at-a-glance"
+            class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl hover:bg-gold hover:text-dark transition-all flex items-center gap-2"
+            title="Jump back to Topics at a Glance"
+        >
+            <i class="fa-solid fa-compass text-base"></i>
+            <span>Topics at a Glance</span>
+        </a>
+    </div>
+
+    <!-- ==========================================
+         SLIDE-OVER DRAWER: MY SAVED NOTES
+         ========================================== -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 backdrop-blur-xs z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-lg">
+                    <i class="fa-solid fa-book-bookmark"></i>
+                </div>
+                <div>
+                    <h3 class="font-serif font-extrabold text-lg text-gold leading-none">My Extra Study Notes</h3>
+                    <span class="text-xs text-cream/80">Saved automatically in your browser</span>
+                </div>
+            </div>
+            <button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream hover:bg-gold hover:text-dark font-bold transition">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="p-3 bg-gold/25 border-b border-olive flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold border border-dark hover:bg-olive hover:text-cream transition flex items-center gap-1">
+                <i class="fa-solid fa-plus"></i> Add General Note
+            </button>
+            <div class="flex items-center gap-1.5">
+                <button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold transition" title="Download all notes as .txt file">
+                    <i class="fa-solid fa-download mr-1"></i> Export (.txt)
+                </button>
+                <button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-dark hover:text-gold transition" title="Delete all saved notes">
+                    <i class="fa-solid fa-trash-can"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+
+        <div class="p-3 bg-dark text-cream text-xs text-center border-t border-olive">
+            💡 Tip: Turn on <strong>"📝 Click-to-Note"</strong> and click any card or heading to attach a note right there!
+        </div>
+    </aside>
+
+    <!-- ==========================================
+         MODAL: ADD / EDIT STUDENT NOTE
+         ========================================== -->
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 backdrop-blur-xs z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden animate-[fadeInNote_0.2s_ease-out]">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-thumbtack text-gold text-lg"></i>
+                    <h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3>
+                </div>
+                <button onclick="closeNoteEditorModal()" class="text-cream hover:text-gold text-lg">
+                    <i class="fa-solid fa-circle-xmark"></i>
+                </button>
+            </div>
+
+            <div class="p-5 space-y-4">
+                <div class="p-3 rounded-xl bg-gold/20 border border-olive text-xs">
+                    <span class="font-extrabold text-olive uppercase block mb-0.5">📍 Attaching Note Below:</span>
+                    <p id="noteTargetPreviewText" class="font-semibold text-dark line-clamp-2 italic">"Selected Section"</p>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-olive mb-1">Note Title / Tag (Optional):</label>
+                    <input
+                        type="text"
+                        id="noteTagInput"
+                        placeholder="e.g., ⭐ Exam Point, 🧠 Memory Trick, 🔥 PYQ Fact"
+                        class="w-full px-3 py-2 rounded-lg bg-cream text-dark border-2 border-olive font-bold text-xs sm:text-sm focus:outline-none focus:border-dark"
+                    >
+                    <div class="flex flex-wrap gap-1.5 mt-2">
+                        <button type="button" onclick="setQuickTag('⭐ Important Exam Point')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">⭐ Exam Point</button>
+                        <button type="button" onclick="setQuickTag('🧠 My Memory Trick')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">🧠 Memory Trick</button>
+                        <button type="button" onclick="setQuickTag('🔥 SSC PYQ Fact')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">🔥 PYQ Fact</button>
+                        <button type="button" onclick="setQuickTag('📌 Extra Detail')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">📌 Extra Detail</button>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-olive mb-1">Your Note (Hinglish / Hindi / English): <span class="text-dark">*</span></label>
+                    <textarea
+                        id="noteContentInput"
+                        rows="4"
+                        placeholder="Yahan apna extra note, trick, ya revision point likhein..."
+                        class="w-full p-3 rounded-lg bg-cream text-dark border-2 border-dark font-medium text-sm focus:outline-none focus:ring-2 focus:ring-gold"
+                    ></textarea>
+                    <p id="noteValidationError" class="hidden text-xs font-extrabold text-dark bg-gold px-2 py-1 rounded mt-1">
+                        ⚠️ Kripya note box mein kuch text zaroor likhein!
+                    </p>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-olive mb-1.5">Choose Note Highlight Style:</label>
+                    <div class="grid grid-cols-3 gap-2.5 text-xs font-bold">
+                        <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2.5 rounded-lg bg-gold text-dark border-2 border-dark flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-star"></i> Golden Card
+                        </button>
+                        <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2.5 rounded-lg bg-dark text-cream border-2 border-olive flex items-center justify-center gap-1.5 opacity-70">
+                            <i class="fa-solid fa-bolt text-gold"></i> Dark Royal
+                        </button>
+                        <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2.5 rounded-lg bg-cream text-dark border-2 border-olive flex items-center justify-center gap-1.5 opacity-70">
+                            <i class="fa-solid fa-note-sticky text-olive"></i> Warm Cream
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex items-center justify-end gap-2.5">
+                <button type="button" onclick="closeNoteEditorModal()" class="px-4 py-2 rounded-lg bg-cream text-dark font-bold text-xs sm:text-sm border border-olive hover:bg-olive hover:text-cream transition">Cancel</button>
+                <button type="button" onclick="saveStudentNote()" class="px-5 py-2 rounded-lg bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-dark hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shadow">
+                    <i class="fa-solid fa-check"></i> Save Note Here
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-cream border border-gold inline-block"></span>
+                <span class="w-3 h-3 rounded-full bg-gold inline-block"></span>
+                <span class="w-3 h-3 rounded-full bg-olive inline-block"></span>
+                <span class="font-bold text-gold ml-1">Ancient History • Stone Age Complete Hinglish Master Notes</span>
+            </div>
+            <div class="text-cream/70">
+                100% Zero-Omission Study Guide • Crafted for Fast Revision
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT FOR INTERACTIVITY -->
+    <script>
+        // 1. Jump to Topic with Smooth Scroll + Highlight Pulse
+        function jumpToTopic(sectionId) {
+            const target = document.getElementById(sectionId);
+            if (!target) return;
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            target.classList.remove('section-active-pulse');
+            void target.offsetWidth;
+            target.classList.add('section-active-pulse');
+        }
+
+        // 2. Scroll Progress Bar
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            document.getElementById('scrollProgress').style.width = progress + '%';
+        });
+
+        // 3. Self-Test / Revision Blur Mode Toggle
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            const items = document.querySelectorAll('.quiz-item');
+            const btnText = document.getElementById('revisionText');
+            const btnIcon = document.getElementById('revisionIcon');
+
+            items.forEach(item => {
+                if (revisionMode) {
+                    item.classList.add('quiz-blur');
+                    item.classList.remove('revealed');
+                    item.onclick = function(e) {
+                        e.stopPropagation();
+                        this.classList.toggle('revealed');
+                    };
+                } else {
+                    item.classList.remove('quiz-blur', 'revealed');
+                    item.onclick = null;
+                }
+            });
+
+            if (revisionMode) {
+                btnText.textContent = 'Self-Test: ON';
+                btnIcon.className = 'fa-solid fa-eye';
+            } else {
+                btnText.textContent = 'Self-Test: OFF';
+                btnIcon.className = 'fa-solid fa-eye-slash';
+            }
+        }
+
+        // 4. Live Search Filter Across Notes
+        const searchInput = document.getElementById('searchInput');
+        const clearSearch = document.getElementById('clearSearch');
+
+        searchInput.addEventListener('input', function() {
+            const query = this.value.trim().toLowerCase();
+            const sections = document.querySelectorAll('.searchable-section');
+
+            if (query.length > 0) {
+                clearSearch.classList.remove('hidden');
+            } else {
+                clearSearch.classList.add('hidden');
+            }
+
+            sections.forEach(sec => {
+                const text = sec.innerText.toLowerCase();
+                sec.style.display = (query === '' || text.includes(query)) ? '' : 'none';
+            });
+        });
+
+        clearSearch.addEventListener('click', () => {
+            searchInput.value = '';
+            clearSearch.classList.add('hidden');
+            document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = '');
+        });
+
+        // 5. All-Maps Archaeological Sites Directory (Pages 3–9)
+        const SITES_DATA = [
+            // Palaeolithic
+            { name: "Soan / Sohan Valley", era: "Palaeolithic", note: "Punjab (Lower Palaeolithic)" },
+            { name: "Belan Valley (Mirzapur)", era: "Palaeolithic", note: "Uttar Pradesh — Caves/rock shelters" },
+            { name: "Bori", era: "Palaeolithic", note: "Maharashtra — Earliest Palaeolithic site" },
+            { name: "Didwana", era: "Palaeolithic", note: "Rajasthan (Lower & Upper Palaeolithic)" },
+            { name: "Hunasagi / Hungsi", era: "Palaeolithic", note: "Karnataka" },
+            { name: "Pahalgam", era: "Palaeolithic", note: "Kashmir" },
+            { name: "Patne / Chalisgaon (Potne)", era: "Palaeolithic", note: "Maharashtra — 1st Ostrich eggshell evidence" },
+            { name: "Mangar Bani", era: "Palaeolithic", note: "Faridabad, Haryana — Near Aravalli hills" },
+            { name: "Chirki-Nevasa", era: "Palaeolithic", note: "Pravara Valley, Maharashtra — H.D. Sankalia" },
+            { name: "Attirampakkam", era: "Palaeolithic", note: "Tamil Nadu — Animal footprints found (Middle)" },
+            { name: "Sanghao Caves", era: "Palaeolithic", note: "Pakistan (Middle Palaeolithic)" },
+            { name: "Hathnora", era: "Palaeolithic", note: "Madhya Pradesh (Narmada) — Homo Erectus skull" },
+            { name: "Bhimbetka", era: "Palaeolithic", note: "Raisen, MP — V.S. Wakankar 1957 (also Upper & Meso)" },
+            { name: "Baghor", era: "Palaeolithic", note: "Madhya Pradesh (Upper Palaeolithic)" },
+            { name: "Inamgaon & Nevasa", era: "Palaeolithic", note: "Maharashtra (Upper Palaeolithic)" },
+            { name: "Pinjore", era: "Palaeolithic", note: "Haryana (Map Site)" },
+            { name: "Anangpur", era: "Palaeolithic", note: "Delhi–Haryana border (Map Site)" },
+            { name: "Las Bela", era: "Palaeolithic", note: "Balochistan (Map Site)" },
+            { name: "Buddha Pushkar, Luni Valley & Mogora Hills", era: "Palaeolithic", note: "Rajasthan (Map Sites)" },
+            { name: "Sabarmati Valley, Sanathav, Kaldi & Hiren Valley", era: "Palaeolithic", note: "Gujarat (Map Sites)" },
+            { name: "Kalpi & Lekhahia (Belan Valley)", era: "Palaeolithic", note: "Uttar Pradesh (Map Sites)" },
+            { name: "Paisra", era: "Palaeolithic", note: "Bihar (Map Site)" },
+            { name: "Heera & Khawai River Valley", era: "Palaeolithic", note: "Tripura / NE India (Map Site)" },
+            { name: "Bandh & Bankura", era: "Palaeolithic", note: "Eastern India / West Bengal (Map Sites)" },
+            { name: "Sundergarh, Sambalpur & Dari-i-Dungri", era: "Palaeolithic", note: "Odisha (Map Sites)" },
+            { name: "Malaprabha, Lingsugur & Kalashi Cave", era: "Palaeolithic", note: "Karnataka / West Coast (Map Sites)" },
+            { name: "Mandovi Valley", era: "Palaeolithic", note: "Goa (Map Site)" },
+            { name: "Betamcherla, Kurnool, Chittoor & Renigunta", era: "Palaeolithic", note: "Andhra Pradesh (Map Sites)" },
+            { name: "Gudiyam Cave, Pallavaram & Odai", era: "Palaeolithic", note: "Tamil Nadu (Map Sites)" },
+            { name: "Palghat / Palakkad", era: "Palaeolithic", note: "Kerala (Map Site)" },
+            { name: "Teri Sites", era: "Palaeolithic", note: "Southern Tamil Nadu (Sand dunes)" },
+            // Mesolithic
+            { name: "Bagor", era: "Mesolithic", note: "Rajasthan — Largest microlithic site + earliest domestication" },
+            { name: "Adamgarh", era: "Mesolithic", note: "Madhya Pradesh — Earliest animal domestication" },
+            { name: "Bhimbetka", era: "Mesolithic", note: "Madhya Pradesh — Rock paintings" },
+            { name: "Langhnaj (Devnimori, Akhaj, Tarsang)", era: "Mesolithic", note: "Mehsana, Gujarat" },
+            { name: "Chopani Mando", era: "Mesolithic", note: "Uttar Pradesh — Near Belan Valley" },
+            { name: "Sanganakallu", era: "Mesolithic", note: "Karnataka" },
+            { name: "Tuticorin / Teri Sites", era: "Mesolithic", note: "Southern Tamil Nadu" },
+            { name: "Tilwara", era: "Mesolithic", note: "Rajasthan (Map Site)" },
+            { name: "Loteehwar (Lotehwar) & Ratanpura", era: "Mesolithic", note: "Gujarat (Map Sites)" },
+            { name: "Damdama, Mahadaha & Sarai Nahar Rai", era: "Mesolithic", note: "Uttar Pradesh — Ganga Valley (Map Sites)" },
+            { name: "Lekhahia & Paisra", era: "Mesolithic", note: "UP / Bihar (Map Sites)" },
+            { name: "Birbhanpur & Gambharia", era: "Mesolithic", note: "West Bengal / Jharkhand (Map Sites)" },
+            { name: "Sundargarh, Dari-Dungri & Kuchai", era: "Mesolithic", note: "Odisha (Map Sites)" },
+            { name: "Renigunta", era: "Mesolithic", note: "Andhra Pradesh (Map Site)" },
+            { name: "Tenmalai", era: "Mesolithic", note: "Kerala (Map Site)" },
+            // Neolithic
+            { name: "Mehrgarh (7000 BC)", era: "Neolithic", note: "Balochistan, Pakistan — Oldest site; wheat, barley, cotton" },
+            { name: "Burzahom", era: "Neolithic", note: "Kashmir (16 km W of Srinagar) — Dogs buried with masters, pit dwellings" },
+            { name: "Gufkral", era: "Neolithic", note: "Kashmir (41 km SE of Srinagar) — 'Cave of potters'" },
+            { name: "Chirand", era: "Neolithic", note: "Bihar — Bone tools found" },
+            { name: "Koldihwa & Mahagara", era: "Neolithic", note: "Belan Valley, UP — Earliest rice cultivation (7000 BC)" },
+            { name: "Hallur", era: "Neolithic", note: "Karnataka — Millet cultivation" },
+            { name: "Sanganakallu, Brahmagiri, Maski, Piklihal", era: "Neolithic", note: "Karnataka" },
+            { name: "Utnur / Utnoor", era: "Neolithic", note: "Telangana — Earliest Neolithic site in Telangana" },
+            { name: "Budihal & Nagarjunakonda", era: "Neolithic", note: "Andhra Pradesh (Bhima, Krishna, Tungabhadra)" },
+            { name: "Paiyampalli & Kaveri", era: "Neolithic", note: "Tamil Nadu" },
+            { name: "Garo Hills", era: "Neolithic", note: "Meghalaya" },
+            { name: "Daojali Hading", era: "Neolithic", note: "Assam — Jadeite stone found" },
+            { name: "Çatal Höyük", era: "Neolithic", note: "Türkiye (World) — First human protocity" },
+            { name: "Ghaligai, Sarai Khola, Mundigak, Kili Gul Mohammad & Rana Gundai", era: "Neolithic", note: "NW Subcontinent / Pakistan–Afghanistan (Map Sites)" },
+            { name: "Sohagaura, Lahuradeva & Kunjhun", era: "Neolithic", note: "UP / MP Vindhya region (Map Sites)" },
+            { name: "Senuar / Senuwar", era: "Neolithic", note: "Bihar — Both Neolithic & Chalcolithic" },
+            { name: "Sarutaru & Wapchik (Napchik)", era: "Neolithic", note: "Assam / Manipur — NE India (Map Sites)" },
+            { name: "Barudih, Pandu Rajar Dhibi, Kuchai, Mahisdal, Erenda, Anjiro & Golbai Sasan", era: "Neolithic", note: "Jharkhand, Bengal & Odisha (Map Sites)" },
+            { name: "Tekkalakota, Watgal, Sangam Kallu (Kupgal), Palavoy & T. Narsipur", era: "Neolithic", note: "South India / Karnataka–AP (Map Sites)" },
+            // Chalcolithic
+            { name: "Ahar, Balathal & Gilund", era: "Chalcolithic", note: "SE Rajasthan (Banas Valley — Ahar–Banas culture)" },
+            { name: "Ganeshwar & Jodhpura", era: "Chalcolithic", note: "Rajasthan — Copper tools obtained" },
+            { name: "Jorwe", era: "Chalcolithic", note: "Western Maharashtra — 1st Jorwe site (Pravara/Godavari)" },
+            { name: "Daimabad", era: "Chalcolithic", note: "Maharashtra — Largest Jorwe / Chalcolithic site" },
+            { name: "Nevasa, Chandoli, Inamgaon & Nasik", era: "Chalcolithic", note: "Maharashtra — Under Jorwe Culture" },
+            { name: "Malwa, Kayatha, Eran & Navdatoli", era: "Chalcolithic", note: "Western MP (Narmada & Kalisindh rivers)" },
+            { name: "Prabhas Patan & Rangpur", era: "Chalcolithic", note: "Gujarat — Prabhash & Rangpur Cultures" },
+            { name: "Chirand, Burdwan & Midnapore", era: "Chalcolithic", note: "Eastern India (Ganga / Bengal)" },
+            { name: "Saipai, Lalqila, Atranjikhera, Imildih & Narhan", era: "Chalcolithic", note: "Uttar Pradesh (Map Sites)" },
+            { name: "Gungeria", era: "Chalcolithic", note: "Madhya Pradesh (Copper hoard Map Site)" },
+            { name: "Senwar/Senuwar, Bangarh, Pandu Rajar Dhibi, Mahisdal & Golbai Sasan", era: "Chalcolithic", note: "Bihar, Bengal & Odisha (Map Sites)" }
+        ];
+
+        let activeSiteEra = 'ALL';
+
+        function filterSites(era) {
+            activeSiteEra = era;
+            ['ALL', 'Palaeolithic', 'Mesolithic', 'Neolithic', 'Chalcolithic'].forEach(e => {
+                const btn = document.getElementById('site-btn-' + e);
+                if (!btn) return;
+                btn.className = (e === era)
+                    ? 'px-3 py-1.5 rounded-lg bg-dark text-gold border border-dark'
+                    : 'px-3 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold';
+            });
+            renderSitesTable();
+        }
+
+        function renderSitesTable() {
+            const q = (document.getElementById('siteSearchInput').value || '').trim().toLowerCase();
+            const filtered = SITES_DATA.filter(s => {
+                const eraOk = activeSiteEra === 'ALL' || s.era === activeSiteEra;
+                const qOk = !q || s.name.toLowerCase().includes(q) || s.note.toLowerCase().includes(q) || s.era.toLowerCase().includes(q);
+                return eraOk && qOk;
+            });
+
+            document.getElementById('siteCountLabel').textContent = `Showing ${filtered.length} of ${SITES_DATA.length} archaeological site entries`;
+            const tbody = document.getElementById('sitesTableBody');
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="3" class="p-6 text-center text-olive font-bold">No matching sites found.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map((s, idx) => `
+                <tr class="${idx % 2 === 0 ? 'bg-cream' : 'bg-gold/10'} hover:bg-gold/25">
+                    <td class="p-3 font-extrabold text-dark">${escapeHtml(s.name)}</td>
+                    <td class="p-3">
+                        <span class="px-2 py-0.5 rounded text-[11px] font-bold ${s.era === 'Chalcolithic' ? 'bg-dark text-gold' : 'bg-gold/50 text-dark border border-olive'}">
+                            ${escapeHtml(s.era)}
+                        </span>
+                    </td>
+                    <td class="p-3 text-dark/90">${escapeHtml(s.note)}</td>
+                </tr>
+            `).join('');
+        }
+
+        // 6. Interactive 18 SSC PYQ Practice Quiz with Live Score
+        const quizData = [
+            {
+                q: "1. Who divided Indian History into Hindu, Muslim, and British in 'The History of British India' (1817)?",
+                options: ["C.J. Thomsen", "James Mill", "H.D. Sankalia", "V.S. Wakankar"],
+                answer: 1,
+                exp: "James Mill ne apni book 'The History of British India' (1817) mein Indian History ko Hindu, Muslim aur British 3 parts mein divide kiya."
+            },
+            {
+                q: "2. Who proposed the Three-Age System (Stone, Bronze, Iron)?",
+                options: ["James Mill", "C.J. Thomsen", "V.S. Wakankar", "Robert Bruce Foote"],
+                answer: 1,
+                exp: "C.J. Thomsen ne Three-Age System diya: 1. Stone (Pre-history), 2. Bronze (Proto-history), 3. Iron (History)."
+            },
+            {
+                q: "3. Which period is correctly known as '3rd Century AD'?",
+                options: ["300–400 AD", "200–300 AD", "100–200 AD", "250–350 AD"],
+                answer: 1,
+                exp: "AD mein number aage badhta hai, isliye 3rd Century AD = 200–300 AD aur 8th Century BC = 700–800 BC."
+            },
+            {
+                q: "4. Which site in Maharashtra is regarded as the earliest Palaeolithic site in India?",
+                options: ["Patne", "Bori", "Inamgaon", "Daimabad"],
+                answer: 1,
+                exp: "Bori (Maharashtra) ko Bharat ka earliest Lower Palaeolithic site mana jata hai."
+            },
+            {
+                q: "5. At which Lower Palaeolithic site was ostrich eggshell evidence found for the FIRST time?",
+                options: ["Didwana", "Patne", "Pahalgam", "Mangar Bani"],
+                answer: 1,
+                exp: "Patne (Maharashtra) mein pehli baar Ostrich eggshell ke saboot mile."
+            },
+            {
+                q: "6. Who excavated the Lower Palaeolithic site Chirki-Nevasa in Pravara Valley, Maharashtra?",
+                options: ["H.D. Sankalia", "V.S. Wakankar", "James Mill", "C.J. Thomsen"],
+                answer: 0,
+                exp: "Chirki-Nevasa (Pravara Valley, Maharashtra) H.D. Sankalia ke dwara excavate kiya gaya tha."
+            },
+            {
+                q: "7. The Levallois technique (Flake technology) belongs to which period?",
+                options: ["Lower Palaeolithic", "Middle Palaeolithic", "Mesolithic", "Neolithic"],
+                answer: 1,
+                exp: "Middle Palaeolithic (50,000–40,000 BC) Flake technology ya Levallois technique par aadharit tha."
+            },
+            {
+                q: "8. At which Tamil Nadu site were animal footprints found from the Middle Palaeolithic era?",
+                options: ["Tuticorin", "Paiyampalli", "Attirampakkam", "Pallavaram"],
+                answer: 2,
+                exp: "Attirampakkam (Tamil Nadu) mein janwaro ke pairon ke nishan (animal footprints) mile hain."
+            },
+            {
+                q: "9. Flint stone, blades, and burins are characteristic of which phase coinciding with Homo Sapiens?",
+                options: ["Lower Palaeolithic", "Middle Palaeolithic", "Upper Palaeolithic", "Chalcolithic"],
+                answer: 2,
+                exp: "Upper Palaeolithic (40,000–10,000 BC) Homo Sapiens ka kaal hai jisme Flint stone ke blade & burins bane."
+            },
+            {
+                q: "10. Where was the skull of Homo Erectus discovered in India?",
+                options: ["Bhimbetka", "Hathnora (Narmada, MP)", "Burzahom", "Bagor"],
+                answer: 1,
+                exp: "Hathnora (Madhya Pradesh, Narmada nadi ke paas) mein Homo Erectus ka skull mila tha."
+            },
+            {
+                q: "11. Who discovered the Bhimbetka rock caves in 1957?",
+                options: ["H.D. Sankalia", "V.S. Wakankar", "C.J. Thomsen", "Mortimer Wheeler"],
+                answer: 1,
+                exp: "V.S. Wakankar (Father of Indian Rock Art) ne 1957 mein Raisen district, Vindhyachal ranges (MP) mein Bhimbetka khoja."
+            },
+            {
+                q: "12. Which pair of sites provides the earliest Mesolithic evidence of animal domestication in India?",
+                options: ["Mehrgarh & Burzahom", "Bagor & Adamgarh", "Koldihwa & Mahagara", "Ahar & Gilund"],
+                answer: 1,
+                exp: "Bagor (Rajasthan — largest microlithic site) aur Adamgarh (MP) mein pashupalan ke sabse purane saboot mile."
+            },
+            {
+                q: "13. Which is the oldest Neolithic site of the Indian subcontinent?",
+                options: ["Burzahom", "Chirand", "Mehrgarh (7000 BC)", "Daojali Hading"],
+                answer: 2,
+                exp: "Mehrgarh (7000 BC, Balochistan, Pakistan) mein wheat, barley aur cotton ki kheti ke sabse purane saboot mile."
+            },
+            {
+                q: "14. At which Neolithic site were domestic dogs buried with their masters?",
+                options: ["Gufkral", "Burzahom", "Koldihwa", "Utnur"],
+                answer: 1,
+                exp: "Burzahom (16 km west of Srinagar, Kashmir) mein pit dwellings, coarse grey pottery aur malik ke saath kutte dafnane ke saboot mile."
+            },
+            {
+                q: "15. Koldihwa and Mahagara (Belan Valley, UP) are famous for the earliest evidence of:",
+                options: ["Cotton cultivation", "Millet cultivation", "Rice cultivation (7000 BC)", "Copper tools"],
+                answer: 2,
+                exp: "Koldihwa mein rice cultivation ke earliest saboot mile (domestication of rice ~7000 BC). Millet = Hallur (Karnataka)."
+            },
+            {
+                q: "16. At which Assam Neolithic site was Jadeite stone discovered?",
+                options: ["Garo Hills", "Daojali Hading", "Chirand", "Paiyampalli"],
+                answer: 1,
+                exp: "Daojali Hading (Assam) mein Jadeite stone mila tha. Bone tools ke liye Chirand (Bihar) famous hai."
+            },
+            {
+                q: "17. Which of the following was NOT known to Chalcolithic people?",
+                options: ["Copper & Stone tools", "Black and Red Ware (BRW)", "Horses & Burnt Bricks", "Urn Burial"],
+                answer: 2,
+                exp: "Important SSC Trap: Chalcolithic log Horses aur Burnt Bricks ke baare mein NAHI jaante the!"
+            },
+            {
+                q: "18. Which is the largest site under the Jorwe Culture of Maharashtra?",
+                options: ["Nevasa", "Daimabad", "Chandoli", "Inamgaon"],
+                answer: 1,
+                exp: "Daimabad (Maharashtra) Jorwe Culture ka sabse bada (largest) site hai."
+            }
+        ];
+
+        let quizScore = 0;
+        let answeredQuestions = new Set();
+
+        function updateScoreBadge() {
+            document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`;
+        }
+
+        function renderQuiz() {
+            quizScore = 0;
+            answeredQuestions.clear();
+            updateScoreBadge();
+
+            const container = document.getElementById('quizContainer');
+            container.innerHTML = quizData.map((item, idx) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div>
+                        <p class="font-extrabold text-sm mb-3">${item.q}</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            ${item.options.map((opt, oIdx) => `
+                                <button
+                                    onclick="checkAnswer(${idx}, ${oIdx})"
+                                    id="q-${idx}-opt-${oIdx}"
+                                    class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40 transition"
+                                >
+                                    ${String.fromCharCode(65 + oIdx)}. ${opt}
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <div id="q-exp-${idx}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">
+                        💡 ${item.exp}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function checkAnswer(qIdx, selectedIdx) {
+            if (answeredQuestions.has(qIdx)) return;
+            answeredQuestions.add(qIdx);
+
+            const correctIdx = quizData[qIdx].answer;
+            if (selectedIdx === correctIdx) {
+                quizScore++;
+                updateScoreBadge();
+            }
+
+            quizData[qIdx].options.forEach((_, oIdx) => {
+                const btn = document.getElementById(`q-${qIdx}-opt-${oIdx}`);
+                btn.disabled = true;
+                if (oIdx === correctIdx) {
+                    btn.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark";
+                    btn.innerHTML += " ✅";
+                } else if (oIdx === selectedIdx) {
+                    btn.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through";
+                    btn.innerHTML += " ❌";
+                }
+            });
+            document.getElementById(`q-exp-${qIdx}`).classList.remove('hidden');
+        }
+
+        function resetQuiz() {
+            renderQuiz();
+        }
+
+        // ==========================================================
+        // 7. INTERACTIVE "CLICK ANYWHERE TO ADD NOTES" SYSTEM
+        // ==========================================================
+        const STORAGE_KEY = 'indian_history_stone_age_custom_notes_v1';
+        let studentNotes = [];
+        let clickNoteMode = false;
+        let currentTargetAnchorId = null;
+        let editingNoteId = null;
+        let selectedTheme = 'gold';
+        let confirmClearTimeout = null;
+
+        function initializeAnnotatableTargets() {
+            const selectors = [
+                'main .sub-card',
+                'main .trick-box',
+                'main table tbody tr',
+                'main section > div.bg-dark',
+                'main section ul > li',
+                'main section h2'
+            ];
+            const elements = document.querySelectorAll(selectors.join(', '));
+
+            elements.forEach((el, index) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance') || el.closest('#sites-directory tbody')) return;
+
+                const anchorId = 'note-anchor-' + index;
+                el.setAttribute('data-note-anchor', anchorId);
+                el.classList.add('note-target-element');
+
+                if (el.tagName !== 'TR' && el.tagName !== 'H2') {
+                    const quickBtn = document.createElement('button');
+                    quickBtn.type = 'button';
+                    quickBtn.className = 'quick-add-note-btn no-print';
+                    quickBtn.innerHTML = '<i class="fa-solid fa-plus"></i> Note';
+                    quickBtn.title = 'Add your own extra note right below this point';
+                    quickBtn.addEventListener('click', function(e) {
+                        e.stopPropagation();
+                        openNoteEditorForTarget(anchorId);
+                    });
+                    el.appendChild(quickBtn);
+                }
+
+                el.addEventListener('click', function(e) {
+                    if (!clickNoteMode) return;
+                    if (e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault();
+                    e.stopPropagation();
+                    openNoteEditorForTarget(anchorId);
+                });
+            });
+        }
+
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            const body = document.body;
+            const btn = document.getElementById('clickNoteModeBtn');
+            const btnText = document.getElementById('clickNoteModeText');
+            const banner = document.getElementById('clickNoteBanner');
+            const floatingBtn = document.getElementById('floatingNoteModeBtn');
+            const floatingText = document.getElementById('floatingNoteBtnText');
+            const cursorBadge = document.getElementById('noteModeCursorBadge');
+
+            if (clickNoteMode) {
+                body.classList.add('click-note-mode-active');
+                btn.className = 'px-3 py-2 rounded-lg bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-cream shadow-lg flex items-center gap-1.5 shrink-0 ring-2 ring-gold';
+                btnText.textContent = '📝 Click-to-Note: ON';
+                banner.classList.remove('hidden');
+                floatingBtn.className = 'px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2 ring-4 ring-gold/50';
+                floatingText.textContent = 'Click Any Point Now (Exit)';
+                cursorBadge.style.display = 'block';
+            } else {
+                body.classList.remove('click-note-mode-active');
+                btn.className = 'px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow';
+                btnText.textContent = '📝 Click-to-Note: OFF';
+                banner.classList.add('hidden');
+                floatingBtn.className = 'px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl hover:bg-dark hover:text-gold transition-all flex items-center gap-2';
+                floatingText.textContent = 'Add Extra Note';
+                cursorBadge.style.display = 'none';
+            }
+        }
+
+        document.addEventListener('mousemove', function(e) {
+            if (!clickNoteMode) return;
+            const badge = document.getElementById('noteModeCursorBadge');
+            badge.style.left = (e.clientX + 14) + 'px';
+            badge.style.top = (e.clientY + 14) + 'px';
+        });
+
+        function openNoteEditorForTarget(anchorId, noteIdToEdit = null) {
+            currentTargetAnchorId = anchorId;
+            editingNoteId = noteIdToEdit;
+
+            const targetEl = document.querySelector(`[data-note-anchor="${anchorId}"]`);
+            let contextSnippet = 'General Study Note (Top of Notes)';
+            if (targetEl) {
+                const clone = targetEl.cloneNode(true);
+                clone.querySelectorAll('.student-custom-note, .quick-add-note-btn').forEach(n => n.remove());
+                contextSnippet = clone.innerText.replace(/\s+/g, ' ').trim().slice(0, 110) + '...';
+            }
+
+            document.getElementById('noteTargetPreviewText').textContent = `"${contextSnippet}"`;
+            document.getElementById('noteValidationError').classList.add('hidden');
+
+            if (noteIdToEdit) {
+                const existing = studentNotes.find(n => n.id === noteIdToEdit);
+                if (existing) {
+                    document.getElementById('noteModalTitle').textContent = 'Edit Your Custom Note';
+                    document.getElementById('noteTagInput').value = existing.tag || '';
+                    document.getElementById('noteContentInput').value = existing.content || '';
+                    selectNoteTheme(existing.theme || 'gold');
+                }
+            } else {
+                document.getElementById('noteModalTitle').textContent = 'Add Your Extra Note';
+                document.getElementById('noteTagInput').value = '⭐ Important Exam Point';
+                document.getElementById('noteContentInput').value = '';
+                selectNoteTheme('gold');
+            }
+
+            const modal = document.getElementById('noteEditorModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => document.getElementById('noteContentInput').focus(), 60);
+        }
+
+        function openStandaloneNoteModal() {
+            toggleNotesDrawer(false);
+            openNoteEditorForTarget('note-anchor-0');
+        }
+
+        function closeNoteEditorModal() {
+            const modal = document.getElementById('noteEditorModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            currentTargetAnchorId = null;
+            editingNoteId = null;
+        }
+
+        function setQuickTag(tagText) {
+            document.getElementById('noteTagInput').value = tagText;
+        }
+
+        function selectNoteTheme(theme) {
+            selectedTheme = theme;
+            ['gold', 'dark', 'cream'].forEach(t => {
+                const btn = document.getElementById('themeBtn-' + t);
+                if (t === theme) {
+                    btn.classList.remove('opacity-70');
+                    btn.classList.add('ring-2', 'ring-dark', 'scale-105');
+                } else {
+                    btn.classList.add('opacity-70');
+                    btn.classList.remove('ring-2', 'ring-dark', 'scale-105');
+                }
+            });
+        }
+
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Extra Study Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+
+            if (!content) {
+                document.getElementById('noteValidationError').classList.remove('hidden');
+                return;
+            }
+
+            const targetEl = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            let sectionTitle = 'General Note';
+            if (targetEl) {
+                const sec = targetEl.closest('section');
+                if (sec && sec.querySelector('h2')) {
+                    sectionTitle = sec.querySelector('h2').innerText.trim();
+                }
+            }
+
+            const nowStr = new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+
+            if (editingNoteId) {
+                const idx = studentNotes.findIndex(n => n.id === editingNoteId);
+                if (idx !== -1) {
+                    studentNotes[idx].tag = tag;
+                    studentNotes[idx].content = content;
+                    studentNotes[idx].theme = selectedTheme;
+                    studentNotes[idx].timestamp = nowStr + ' (Edited)';
+                }
+            } else {
+                studentNotes.push({
+                    id: 'snote-' + Date.now(),
+                    anchorId: currentTargetAnchorId || 'note-anchor-0',
+                    sectionTitle: sectionTitle,
+                    tag: tag,
+                    content: content,
+                    theme: selectedTheme,
+                    timestamp: nowStr
+                });
+            }
+
+            persistAndRenderStudentNotes();
+            closeNoteEditorModal();
+
+            if (clickNoteMode) {
+                toggleClickNoteMode();
+            }
+        }
+
+        function deleteStudentNote(noteId) {
+            studentNotes = studentNotes.filter(n => n.id !== noteId);
+            persistAndRenderStudentNotes();
+        }
+
+        function loadStudentNotes() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                studentNotes = raw ? JSON.parse(raw) : [];
+            } catch (e) {
+                studentNotes = [];
+            }
+            renderAllStudentNotes();
+        }
+
+        function persistAndRenderStudentNotes() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes));
+            } catch (e) {}
+            renderAllStudentNotes();
+        }
+
+        function escapeHtml(str) {
+            return String(str).replace(/[&<>"']/g, function(m) {
+                return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m];
+            });
+        }
+
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+
+            studentNotes.forEach(note => {
+                const targetEl = document.querySelector(`[data-note-anchor="${note.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!targetEl) return;
+
+                const themeClass = note.theme === 'dark' ? 'student-note-dark' : (note.theme === 'cream' ? 'student-note-cream' : 'student-note-gold');
+                const badgeClass = note.theme === 'dark' ? 'bg-gold text-dark' : 'bg-dark text-gold';
+
+                const noteHtml = `
+                    <div id="${note.id}" class="student-custom-note ${themeClass}" onclick="event.stopPropagation()">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-current/20 pb-1.5 mb-2">
+                            <div class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-thumbtack text-xs"></i>
+                                <span class="px-2 py-0.5 rounded text-[11px] font-extrabold uppercase tracking-wide ${badgeClass}">
+                                    ${escapeHtml(note.tag)}
+                                </span>
+                                <span class="text-[10px] opacity-75 font-semibold ml-1">${escapeHtml(note.timestamp)}</span>
+                            </div>
+                            <div class="flex items-center gap-1.5 no-print">
+                                <button type="button" onclick="openNoteEditorForTarget('${note.anchorId}', '${note.id}')" class="px-2 py-0.5 rounded text-xs font-bold bg-cream text-dark border border-dark hover:bg-olive hover:text-cream transition" title="Edit Note">
+                                    <i class="fa-solid fa-pen"></i> Edit
+                                </button>
+                                <button type="button" onclick="deleteStudentNote('${note.id}')" class="px-2 py-0.5 rounded text-xs font-bold bg-dark text-cream border border-cream/40 hover:bg-olive transition" title="Delete Note">
+                                    <i class="fa-solid fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="text-xs sm:text-sm font-semibold whitespace-pre-line leading-relaxed">${escapeHtml(note.content)}</div>
+                    </div>
+                `;
+
+                if (targetEl.tagName === 'TR') {
+                    const trWrapper = document.createElement('tr');
+                    trWrapper.className = 'student-custom-note-wrapper bg-gold/10';
+                    const td = document.createElement('td');
+                    td.colSpan = targetEl.children.length || 5;
+                    td.className = 'px-4 py-1';
+                    td.innerHTML = noteHtml;
+                    trWrapper.appendChild(td);
+                    targetEl.insertAdjacentElement('afterend', trWrapper);
+                } else {
+                    const divWrapper = document.createElement('div');
+                    divWrapper.className = 'student-custom-note-wrapper';
+                    divWrapper.innerHTML = noteHtml;
+                    targetEl.appendChild(divWrapper);
+                }
+            });
+
+            renderDrawerNotesList();
+        }
+
+        function renderDrawerNotesList() {
+            const listEl = document.getElementById('drawerNotesList');
+            if (studentNotes.length === 0) {
+                listEl.innerHTML = `
+                    <div class="text-center py-12 px-4 sub-card rounded-xl">
+                        <div class="w-12 h-12 rounded-full bg-gold/40 text-dark flex items-center justify-center mx-auto mb-3 text-xl">
+                            <i class="fa-solid fa-note-sticky"></i>
+                        </div>
+                        <h4 class="font-extrabold text-base text-dark">Abhi Koi Extra Note Nahi Hai!</h4>
+                        <p class="text-xs text-olive mt-1 leading-relaxed">
+                            Upar <strong>"📝 Click-to-Note"</strong> button ON karein aur notes mein jahan bhi aapko kuch extra likhna ho wahan click karein!
+                        </p>
+                    </div>
+                `;
+                return;
+            }
+
+            listEl.innerHTML = studentNotes.map(n => `
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark flex flex-col justify-between gap-2">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-1">
+                            <span class="gold-badge text-[11px] px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span>
+                            <span class="text-[10px] font-bold text-olive">${escapeHtml(n.timestamp)}</span>
+                        </div>
+                        <p class="text-[11px] font-bold text-olive mb-1 truncate">
+                            <i class="fa-solid fa-folder-open mr-1"></i> ${escapeHtml(n.sectionTitle)}
+                        </p>
+                        <p class="text-xs sm:text-sm font-semibold text-dark whitespace-pre-line">${escapeHtml(n.content)}</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-2 border-t border-olive/30 text-xs font-bold">
+                        <button onclick="jumpToSavedNote('${n.id}')" class="text-dark hover:text-olive flex items-center gap-1">
+                            <i class="fa-solid fa-location-arrow"></i> Jump to Note
+                        </button>
+                        <div class="flex items-center gap-2">
+                            <button onclick="toggleNotesDrawer(false); openNoteEditorForTarget('${n.anchorId}', '${n.id}')" class="text-olive hover:text-dark">
+                                <i class="fa-solid fa-pen"></i> Edit
+                            </button>
+                            <button onclick="deleteStudentNote('${n.id}')" class="text-dark hover:text-olive">
+                                <i class="fa-solid fa-trash"></i> Delete
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleNotesDrawer(open) {
+            const drawer = document.getElementById('myNotesDrawer');
+            const backdrop = document.getElementById('myNotesDrawerBackdrop');
+            if (open) {
+                renderDrawerNotesList();
+                backdrop.classList.remove('hidden');
+                drawer.classList.remove('translate-x-full');
+            } else {
+                backdrop.classList.add('hidden');
+                drawer.classList.add('translate-x-full');
+            }
+        }
+
+        function jumpToSavedNote(noteId) {
+            toggleNotesDrawer(false);
+            const noteEl = document.getElementById(noteId);
+            if (noteEl) {
+                noteEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                noteEl.classList.remove('section-active-pulse');
+                void noteEl.offsetWidth;
+                noteEl.classList.add('section-active-pulse');
+            }
+        }
+
+        function exportStudentNotes() {
+            if (studentNotes.length === 0) return;
+            let textContent = "====================================================\n";
+            textContent += "MY EXTRA NOTES - ANCIENT HISTORY: STONE AGE\n";
+            textContent += "====================================================\n\n";
+
+            studentNotes.forEach((n, idx) => {
+                textContent += `${idx + 1}. [${n.tag}] (${n.sectionTitle}) - ${n.timestamp}\n`;
+                textContent += `${n.content}\n`;
+                textContent += "----------------------------------------------------\n\n";
+            });
+
+            const blob = new Blob([textContent], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Stone_Age_My_Extra_Notes.txt';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function clearAllStudentNotes() {
+            if (studentNotes.length === 0) return;
+            const btn = document.getElementById('clearAllNotesBtn');
+            if (btn.getAttribute('data-confirming') === 'true') {
+                studentNotes = [];
+                persistAndRenderStudentNotes();
+                btn.removeAttribute('data-confirming');
+                btn.innerHTML = '<i class="fa-solid fa-trash-can"></i>';
+            } else {
+                btn.setAttribute('data-confirming', 'true');
+                btn.innerHTML = 'Confirm Clear?';
+                clearTimeout(confirmClearTimeout);
+                confirmClearTimeout = setTimeout(() => {
+                    btn.removeAttribute('data-confirming');
+                    btn.innerHTML = '<i class="fa-solid fa-trash-can"></i>';
+                }, 3000);
+            }
+        }
+
+        window.onload = function() {
+            renderSitesTable();
+            renderQuiz();
+            initializeAnnotatableTargets();
+            loadStudentNotes();
+        };
+    </script>
+</body>
+</html>
