@@ -689,6 +689,29 @@ const GA_TOPICS: GaTopic[] = [
     summaryNote: 'SSC Traps: Earliest animal domestication = Bagor & Adamgarh. Rice = Koldihwa (7000 BC). Ostrich eggshell = Patne. Dogs with masters = Burzahom. Chalcolithic people did NOT know Horses & Burnt Bricks.'
   },
   {
+    id: 'ga-history-indus-valley-civilization',
+    subject: 'History',
+    title: 'Indus Valley Civilization (Harappan)',
+    badge: 'Chapter 02 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/indus_valley_civilization.html',
+    isInteractiveMasterChapter: true,
+    keyPoints: [
+      { label: '01. Phases, ASI & 4 Boundaries', detail: '2500–1750 BCE (Bronze Age). Named by John Marshall. Harappa (1921, Dayaram Sahni) & Mohenjodaro (1922, R.D. Banerjee — Oasis of Sindh). ASI 1st Chair: Alexander Cunningham; 1st Female Director: Debala Mitra. Boundaries: N-Manda, S-Daimabad, E-Alamgirpur, W-Sutkagendor.' },
+      { label: '02. Agriculture & Animal Trap', detail: 'Wheat, Barley, Cotton (Sindon), Rice, Millet, Sesame, Garlic. Ploughed field: Kalibangan (right-angle furrows). Terracotta plough: Cholistan & Banawali. Horse/Cow NOT found generally — exception: Horse bone at Surkotada (GJ).' },
+      { label: '03. Town Planning & Exceptions', detail: 'Standardised burnt bricks 1:2:4. Citadel (west, small/high) & Lower Town (large/low), both fortified. Exceptions: Dholavira (3 parts, 40th UNESCO 2021), Chanhudaro (NO Citadel), Lothal (raised mud-brick platform).' },
+      { label: '04. Great Bath, Granaries & Drains', detail: 'Great Bath (Mohenjodaro): 12×7×2.4 m, gypsum-based mortar. Great Granary = largest building in Mohenjodaro. Harappa: 12 brick granaries (6 per row) + circular platform. Drainage with sumps/cesspits & limestone covers.' },
+      { label: '05. Architecture & Canals', detail: '90° grid streets (Lothal), bathrooms & private wells, wooden doors, saddle querns, faience luxury pots (ground silica), stone foundations (Dholavira), canal traces at Shortugai.' },
+      { label: '06. Burials & Social Differences', detail: 'Dogs with masters: Ropar (PB). Double/joint burial: Lothal. Coffin burial: Harappa. Extended burial: Sanauli (UP). Urn burial & copper mirrors. No precious goods buried; male skull with 3 shell rings + Jasper bead at Harappa.' },
+      { label: '07. Crafts & Mesopotamian Trade', detail: 'Chanhudaro (bead/shell/seal/weight factory). Nageshwar & Balakot (shell work). Lapis Lazuli (Shortugai), Steatite (S-RJ/N-GJ), Carnelian (Ratnapur), Gold (Kolar), Copper (RJ & Magan/Oman). Trade: Dilmun, Magan, Meluhha (Tigris–Euphrates).' },
+      { label: '08. Seals, Script & Weights', detail: 'Steatite seals; ships portrayed; NOT aware of Lion. Boustrophedon pictographic script (~26 signs max, undeciphered). Uniform Chert weights in multiples of 16 (lower=Binary, higher=Decimal); Sukkur & Rohri hills blades.' },
+      { label: '09. Art, Religion & Pashupati Seal', detail: 'Dancing Girl: 10.5 cm bronze (Tribhanga Mudra). Priest-King: 17.5 cm steatite. Male Torso: red sandstone (Harappa). Mother Goddess terracotta. Fire altars: Kalibangan & Lothal. Pashupati 5 animals: Bull, Elephant, Tiger, Rhino, Deer.' },
+      { label: '10. Pottery & Decline Factors', detail: 'OCP, Black–Red Ware (BRW), Painted Grey Ware (PGW), Early Hakra pottery (Cholistan). Decline: Climate change, Deforestation, Floods, Shifting/Drying rivers (Hakra), Foreign invasion.' },
+      { label: '11. Master 11-Sites Table & 20 PYQs', detail: 'Interactive India/Pakistan filter table covering Harappa, Mohenjodaro, Chanhudaro, Lothal, Kalibangan, Rakhigarhi (largest), Dholavira, Banawali, Bhirrana (oldest), Ropar, Sonauli + 20 SSC PYQ MCQs.' }
+    ],
+    summaryNote: 'SSC Traps: Lion & generally Horse/Cow absent (exception: Surkotada horse bone). Largest IVC = Rakhigarhi, Oldest = Bhirrana, No Citadel = Chanhudaro, 3 Parts & 40th UNESCO = Dholavira.'
+  },
+  {
     id: 'ga2',
     subject: 'History',
     title: 'Modern Indian Freedom Struggle Milestones',

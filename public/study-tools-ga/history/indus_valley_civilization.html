@@ -1,0 +1,2007 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indus Valley Civilization (IVC) - Complete Hinglish Master Notes</title>
+    <!-- DNS Preconnect for Instant CDN connections -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+    <!-- Pre-compiled Instant Local CSS (Zero Runtime Overhead, 100% Offline Ready) -->
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+
+    <!-- Google Fonts with non-blocking swap -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <!-- FLOATING CURSOR BADGE FOR CLICK-TO-NOTE MODE -->
+    <div id="noteModeCursorBadge">
+        <i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note
+    </div>
+
+    <!-- STICKY TOP BAR WITH PROGRESS & SEARCH -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <!-- Scroll Progress Bar -->
+        <div class="w-full h-1.5 bg-dark">
+            <div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- Brand Title -->
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-chess-rook"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Ancient History • Complete Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Indus Valley Civilization</h1>
+                </div>
+            </a>
+
+            <!-- Quick Search, Note Mode, My Notes Drawer & Self-Test Mode Toggle -->
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search site, seal, river, trap..."
+                        class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold"
+                    >
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search">
+                        <i class="fa-solid fa-circle-xmark"></i>
+                    </button>
+                </div>
+
+                <!-- Click-to-Note Mode Toggle Button -->
+                <button
+                    id="clickNoteModeBtn"
+                    onclick="toggleClickNoteMode()"
+                    class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow"
+                    title="Turn ON and click anywhere on the notes to add your own extra study points!"
+                >
+                    <i class="fa-solid fa-pen-to-square text-olive" id="clickNoteModeIcon"></i>
+                    <span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+
+                <!-- My Saved Notes Drawer Button -->
+                <button
+                    onclick="toggleNotesDrawer(true)"
+                    class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow"
+                    title="View, jump to, or export all your custom notes"
+                >
+                    <i class="fa-solid fa-book-bookmark"></i>
+                    <span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+
+                <!-- Revision Blur Mode Button -->
+                <button
+                    id="revisionModeBtn"
+                    onclick="toggleRevisionMode()"
+                    class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow"
+                    title="Hide key facts, dates & names to test your memory!"
+                >
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i>
+                    <span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+
+                <!-- Print Button -->
+                <button
+                    onclick="window.print()"
+                    class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0"
+                    title="Print Notes with your custom notes"
+                >
+                    <i class="fa-solid fa-print"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Active Click-to-Note Instructional Banner -->
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-0.5 rounded bg-dark text-gold text-[11px] uppercase tracking-wider animate-pulse">Active</span>
+                    <span><strong>Click-to-Note Mode ON:</strong> Ab aap page ke kisi bhi box, point, table row ya heading par click karke apna Extra Note jod sakte hain!</span>
+                </div>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold hover:opacity-90">
+                    Exit Mode ✕
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12 relative z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% Complete PDF Coverage • Hinglish Notes
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Indus Valley <span class="text-gold underline decoration-olive">Civilization (IVC)</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Harappan Civilization (Bronze Age)</strong> ka poora safar — <strong class="text-gold">1921 Harappa</strong> &amp; <strong class="text-gold">1922 Mohenjodaro</strong> ki khoj, Citadel &amp; Great Bath, 1:2:4 bricks, Drainage, Burials, Mesopotamian trade, Boustrophedon script, Pashupati seal, pottery aur sabhi <strong class="text-gold">11 exam-critical sites</strong> bilkul aasan Hinglish mein!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold text-xs sm:text-sm">
+                            <i class="fa-solid fa-clock text-gold mr-1"></i> Span: <strong>2500 – 1750 BCE</strong>
+                        </div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold text-xs sm:text-sm">
+                            <i class="fa-solid fa-cubes text-gold mr-1"></i> Brick Ratio: <strong>1 : 2 : 4</strong>
+                        </div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold text-xs sm:text-sm">
+                            <i class="fa-solid fa-landmark text-gold mr-1"></i> Named by: <strong>John Marshall</strong>
+                        </div>
+                    </div>
+
+                    <!-- Student Note Callout -->
+                    <div class="pt-2 no-print">
+                        <div class="inline-flex flex-wrap items-center gap-2 p-2.5 rounded-xl bg-cream/10 border border-gold/60 text-xs text-cream">
+                            <span class="px-2 py-0.5 rounded bg-gold text-dark font-extrabold">INTERACTIVE</span>
+                            <span>Kahin bhi extra point jodne ke liye <strong>"📝 Click-to-Note"</strong> ON karein ya kisi bhi card par hover karke <strong>"+ Note"</strong> par click karein!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IVC Emblem Card -->
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 02 • BRONZE AGE</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Urban Centres • Undeciphered Script</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">1st Site (1921)</span>
+                            <span class="text-sm font-extrabold text-dark">Harappa</span>
+                        </div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">Largest Site</span>
+                            <span class="text-sm font-extrabold text-dark">Rakhigarhi</span>
+                        </div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">Oldest Site</span>
+                            <span class="text-sm font-extrabold text-dark">Bhirrana</span>
+                        </div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive">
+                            <span class="block text-olive">40th UNESCO</span>
+                            <span class="text-sm font-extrabold text-dark">Dholavira</span>
+                        </div>
+                    </div>
+                    <p class="text-[10px] text-olive font-bold mt-2">Weights: Chert Stone • Multiples of 16</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- ==========================================
+             INTERACTIVE TOPICS AT A GLANCE (TOC)
+             ========================================== -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2">
+                        <i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance (Click to Jump)
+                    </h2>
+                    <p class="text-sm text-olive font-medium mt-1">
+                        Kisi bhi topic card par click karein aur seedhe us section ya sites table par pahunch jayein!
+                    </p>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">
+                    <i class="fa-solid fa-hand-pointer text-olive mr-1"></i> 11 Comprehensive Modules + 20 PYQs
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <!-- 01 -->
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">01</span>
+                            <i class="fa-solid fa-compass text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Phases, ASI &amp; Extent</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Early/Mature/Late, Marshall, Cunningham, 4 boundaries</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- 02 -->
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">02</span>
+                            <i class="fa-solid fa-seedling text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Agriculture &amp; Animals</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Sindon, Kalibangan plough, horse/cow trap, Surkotada</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- 03 -->
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">03</span>
+                            <i class="fa-solid fa-city text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Town Planning &amp; Citadel</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">1:2:4 bricks, Dholavira (3 parts), Chanhudaro, Lothal</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- 04 -->
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">04</span>
+                            <i class="fa-solid fa-water text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Great Bath, Granaries &amp; Drains</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">12×7×2.4 m, gypsum, 12 granaries, cesspits</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- 05 -->
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">05</span>
+                            <i class="fa-solid fa-house-chimney text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Domestic Architecture</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">90° grid, faience, saddle querns, Shortugai canals</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- 06 -->
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">06</span>
+                            <i class="fa-solid fa-skull text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Burial Habits &amp; Society</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Ropar dog, Lothal double burial, Sanauli, Coffin</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- 07 -->
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">07</span>
+                            <i class="fa-solid fa-ship text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Crafts, Trade &amp; Mesopotamia</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Chanhudaro, Lapis Lazuli, Dilmun-Magan-Meluhha</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- 08 -->
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">08</span>
+                            <i class="fa-solid fa-scale-balanced text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Seals, Script &amp; Weights</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Steatite, no lion, boustrophedon, chert (×16)</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- 09 -->
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">09</span>
+                            <i class="fa-solid fa-monument text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Art, Sculptures &amp; Religion</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">Dancing Girl, Priest-King, Pashupati 5 animals</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- 10 -->
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">10</span>
+                            <i class="fa-solid fa-jar text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Pottery &amp; Reasons for Decline</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">OCP, BRW, PGW, Hakra pottery, 5 decline causes</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Jump <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- 11 -->
+                <button onclick="jumpToTopic('sites-master-table')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs flex items-center justify-center">11</span>
+                            <i class="fa-solid fa-table text-olive group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm text-dark leading-snug">Master Sites Summary Table</h3>
+                        <p class="text-xs text-olive group-hover:text-dark/90 mt-1">All 11 sites with rivers, discoverers &amp; features</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <!-- Quiz -->
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all group shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold text-xs flex items-center justify-center group-hover:bg-dark group-hover:text-gold">★</span>
+                            <i class="fa-solid fa-bolt-lightning text-gold group-hover:text-dark"></i>
+                        </div>
+                        <h3 class="font-bold text-sm leading-snug">20 SSC PYQ Practice Quiz</h3>
+                        <p class="text-xs text-cream/80 group-hover:text-dark/90 mt-1">High-yield MCQs with live score &amp; Hinglish hints</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold text-gold group-hover:text-dark mt-3 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Start Quiz <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 1: PHASES, DISCOVERIES, ASI & EXTENT
+             ========================================== -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 2 • Origin &amp; Geography</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Phases, Key Discoveries, ASI &amp; 4 Extreme Boundaries</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <!-- 3 Phases Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-olive">
+                    <span class="gold-badge text-xs px-2.5 py-0.5 rounded">1. Early Harappan</span>
+                    <h3 class="text-lg font-extrabold text-dark mt-2 quiz-item">3000 – 2600 BCE</h3>
+                    <p class="text-xs sm:text-sm text-dark/90 mt-2">
+                        <strong>Key Sites:</strong> <span class="quiz-item font-semibold">Damb Sadaat, Kot Diji, Siswal, Amri-Nal</span>.
+                    </p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-gold bg-gold/20">
+                    <span class="dark-badge text-xs px-2.5 py-0.5 rounded">2. Mature Harappan ★</span>
+                    <h3 class="text-lg font-extrabold text-dark mt-2 quiz-item">2600 – 1900 BCE</h3>
+                    <p class="text-xs sm:text-sm text-dark/90 mt-2">
+                        <strong>Key Sites:</strong> Mohenjodaro, Harappa, Dholavira, Lothal, Kalibangan, Rakhigarhi, Ganweriwala, Banawali.
+                    </p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-dark">
+                    <span class="gold-badge text-xs px-2.5 py-0.5 rounded">3. Late Harappan</span>
+                    <h3 class="text-lg font-extrabold text-dark mt-2 quiz-item">1900 – 1700 BCE</h3>
+                    <p class="text-xs sm:text-sm text-dark/90 mt-2">
+                        <strong>Key Sites:</strong> Mitathal, Rangpur, Lothal, Jhukar, Amri, Desalpur, Daimabad, Ahar.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Discoveries + ASI Facts + 4 Boundaries Compass SVG -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 space-y-4">
+                    <div class="sub-card p-5 rounded-xl">
+                        <h3 class="font-bold text-base text-dark mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-trowel text-olive"></i> Foundation &amp; Key Discoveries
+                        </h3>
+                        <ul class="space-y-2 text-xs sm:text-sm">
+                            <li>• <strong>Time Period of IVC:</strong> <strong class="quiz-item">2500 – 1750 BCE</strong> (also known as <strong>Bronze Age</strong>).</li>
+                            <li>• <strong>Named by:</strong> <strong class="quiz-item">John Marshall</strong> (Director of Archaeological Survey of India — ASI).</li>
+                            <li>• <strong>Harappa (1st site):</strong> Discovered in <strong class="quiz-item">1921</strong> by <strong class="quiz-item">Dayaram Sahni</strong>.</li>
+                            <li>• <strong>Mohenjodaro:</strong> Discovered in <strong class="quiz-item">1922</strong> by <strong class="quiz-item">Rakhal Das Banerjee</strong>; also known as <strong class="quiz-item">Garden of IVC / Oasis of Sindh</strong>.</li>
+                        </ul>
+                    </div>
+
+                    <div class="sub-card p-5 rounded-xl border-l-8 border-l-gold">
+                        <h3 class="font-bold text-base text-dark mb-2">ASI &amp; Hakra River System Facts</h3>
+                        <ul class="space-y-2 text-xs sm:text-sm">
+                            <li>• <strong>1st Chairman of ASI:</strong> <strong class="quiz-item">Alexander Cunningham</strong> (<em>Father of Indian Archaeology</em>) — also identified ancient <strong>Taxila</strong>.</li>
+                            <li>• <strong>1st Female Director of ASI:</strong> <strong class="quiz-item">Debala Mitra</strong>.</li>
+                            <li>• <strong>Transition Cause (Mature → Late):</strong> Shift in the course of the <strong class="quiz-item">Hakra river system</strong>.</li>
+                            <li>• <strong>Cholistan Region</strong> (present-day Pakistan, near Bahawalpur): Thriving IVC hub; most Mature sites abandoned around <strong class="quiz-item">1800 BCE</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 4 Extreme Boundaries Inline SVG Compass -->
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-2xl border-2 border-gold flex flex-col justify-center">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-gold text-center mb-2">
+                        <i class="fa-solid fa-compass mr-1"></i> 4 Extreme Boundaries of IVC
+                    </span>
+                    <svg viewBox="0 0 380 300" class="w-full h-auto" role="img" aria-label="IVC North South East West boundaries diagram">
+                        <!-- Axes -->
+                        <line x1="190" y1="55" x2="190" y2="245" stroke="#E1A837" stroke-width="5" stroke-linecap="round" />
+                        <line x1="75" y1="150" x2="305" y2="150" stroke="#E1A837" stroke-width="5" stroke-linecap="round" />
+                        <!-- Center Box -->
+                        <rect x="150" y="130" width="80" height="40" rx="8" fill="#E1A837" stroke="#FAEED9" stroke-width="2" />
+                        <text x="190" y="155" text-anchor="middle" fill="#38370D" font-size="16" font-weight="800">IVC</text>
+                        <!-- North -->
+                        <circle cx="190" cy="55" r="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="190" y="22" text-anchor="middle" fill="#E1A837" font-size="13" font-weight="800">Manda (Kashmir)</text>
+                        <text x="190" y="39" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="600">NORTHERNMOST</text>
+                        <!-- South -->
+                        <circle cx="190" cy="245" r="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="190" y="272" text-anchor="middle" fill="#E1A837" font-size="13" font-weight="800">Daimabad (MH)</text>
+                        <text x="190" y="289" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="600">SOUTHERNMOST</text>
+                        <!-- West -->
+                        <circle cx="75" cy="150" r="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="58" y="128" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">Sutkagendor</text>
+                        <text x="58" y="142" text-anchor="middle" fill="#FAEED9" font-size="10" font-weight="600">(PoK)</text>
+                        <text x="58" y="182" text-anchor="middle" fill="#FAEED9" font-size="9.5" font-weight="700">WESTERNMOST</text>
+                        <!-- East -->
+                        <circle cx="305" cy="150" r="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                        <text x="322" y="128" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">Alamgirpur</text>
+                        <text x="322" y="142" text-anchor="middle" fill="#FAEED9" font-size="10" font-weight="600">(UP)</text>
+                        <text x="322" y="182" text-anchor="middle" fill="#FAEED9" font-size="9.5" font-weight="700">EASTERNMOST</text>
+                    </svg>
+                    <p class="text-[11px] text-center text-cream/85 mt-1">
+                        Trick: <strong class="text-gold">MaDa-SuAl</strong> → North: Manda | South: Daimabad | West: Sutkagendor | East: Alamgirpur
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 2: AGRICULTURE & ANIMAL DOMESTICATION
+             ========================================== -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • Subsistence Economy</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Agriculture Technologies &amp; Animal Domestication</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Agriculture -->
+                <div class="space-y-4">
+                    <div class="sub-card p-5 rounded-xl">
+                        <span class="gold-badge text-xs px-2.5 py-0.5 rounded">Major Crops</span>
+                        <div class="flex flex-wrap gap-2 mt-3 text-xs font-extrabold">
+                            <span class="px-2.5 py-1 rounded bg-gold/30 border border-olive">Wheat</span>
+                            <span class="px-2.5 py-1 rounded bg-gold/30 border border-olive">Barley</span>
+                            <span class="px-2.5 py-1 rounded bg-dark text-gold quiz-item">Cotton (Sindon)</span>
+                            <span class="px-2.5 py-1 rounded bg-gold/30 border border-olive">Lentil</span>
+                            <span class="px-2.5 py-1 rounded bg-gold/30 border border-olive">Chickpea</span>
+                            <span class="px-2.5 py-1 rounded bg-gold/30 border border-olive">Sesame</span>
+                            <span class="px-2.5 py-1 rounded bg-gold/30 border border-olive">Millet</span>
+                            <span class="px-2.5 py-1 rounded bg-gold/30 border border-olive">Rice</span>
+                            <span class="px-2.5 py-1 rounded bg-gold/30 border border-olive">Garlic</span>
+                        </div>
+                    </div>
+
+                    <div class="sub-card p-5 rounded-xl">
+                        <h3 class="font-bold text-base text-dark mb-2">
+                            <i class="fa-solid fa-seedling text-olive mr-1"></i> Agricultural Technologies
+                        </h3>
+                        <ul class="space-y-2 text-xs sm:text-sm">
+                            <li>• <strong>Ploughed Field:</strong> Found at <strong class="quiz-item">Kalibangan (Rajasthan)</strong> — <strong>two sets of furrows at right angle</strong> (ek saath alag-alag faslein ugayi jaati thi).</li>
+                            <li>• <strong>Ploughing Power:</strong> <strong>Oxen / bulls</strong> were used for ploughing.</li>
+                            <li>• <strong>Terracotta Model of Plough:</strong> Found at <strong class="quiz-item">Cholistan</strong> and <strong class="quiz-item">Banawali</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Animal Domestication -->
+                <div class="space-y-4">
+                    <div class="sub-card p-5 rounded-xl">
+                        <h3 class="font-bold text-base text-dark mb-2">
+                            <i class="fa-solid fa-paw text-olive mr-1"></i> Animal Domestication
+                        </h3>
+                        <ul class="space-y-2 text-xs sm:text-sm">
+                            <li>• <strong>Domesticated Cattle:</strong> Sheep, goat, buffalo, pig, bull, ox.</li>
+                            <li>• <strong>Other Bones Found:</strong> Boar, gharial, deer, fish, and fowl (indicates their use/domestication).</li>
+                        </ul>
+                    </div>
+
+                    <div class="trick-box p-5 rounded-xl">
+                        <span class="text-xs font-extrabold uppercase text-gold">⚠️ Crucial SSC Nuance</span>
+                        <h3 class="text-base font-bold text-cream mt-1">Horse &amp; Cow Trap!</h3>
+                        <p class="text-xs sm:text-sm text-cream/90 mt-1.5 leading-relaxed">
+                            General rule: Evidence of <strong class="text-gold quiz-item">Horse and Cow</strong> are <strong>NOT found</strong> in IVC.<br>
+                            <strong>Exception (Direct PYQ):</strong> A <strong>bone of horse</strong> was discovered from <strong class="text-gold quiz-item">Surkotada (Gujarat)</strong>!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 3: TOWN PLANNING & CITADEL
+             ========================================== -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 3–4 • Urban Masterpiece</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Town Planning: Citadel, Lower Town &amp; Exceptions</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark">
+                    <span class="text-xs text-olive font-bold uppercase block">Unique Feature</span>
+                    <strong class="text-base font-extrabold text-dark">Development of Urban Centres</strong>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark">
+                    <span class="text-xs text-olive font-bold uppercase block">Burnt Brick Ratio</span>
+                    <strong class="text-xl font-extrabold text-dark quiz-item">1 : 2 : 4</strong>
+                    <span class="text-[11px] text-olive block font-semibold">Height : Breadth : Length</span>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="text-xs text-olive font-bold uppercase block">Water Reservoir</span>
+                    <strong class="text-lg font-extrabold text-dark quiz-item">Dholavira (Gujarat)</strong>
+                </div>
+            </div>
+
+            <!-- Citadel vs Lower Town -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-dark">
+                    <span class="dark-badge text-xs px-2.5 py-0.5 rounded">Citadel / Acropolis (West)</span>
+                    <ul class="space-y-1.5 text-xs sm:text-sm mt-3">
+                        <li>• <strong>Smaller but higher (elevated)</strong> town, fortified/walled &amp; physically separated.</li>
+                        <li>• Built typically to the <strong>west</strong> for administrative, religious &amp; ceremonial functions.</li>
+                        <li>• Hub for ruling class: <strong>granaries, assembly halls, public baths</strong>; protected from floods &amp; enemies.</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-gold">
+                    <span class="gold-badge text-xs px-2.5 py-0.5 rounded">Lower Town</span>
+                    <ul class="space-y-1.5 text-xs sm:text-sm mt-3">
+                        <li>• <strong>Larger but lower</strong> town, also walled (fortified) &amp; physically separated from Citadel.</li>
+                        <li>• Meant primarily for <strong>residential buildings</strong> (aam janta ke ghar).</li>
+                        <li>• Both Citadel and Lower Town were <strong>fortified &amp; physically separated</strong>.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 3 Exam Exceptions -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold">
+                    <span class="text-xs font-extrabold text-gold uppercase">⭐ Exception 1 • UNESCO 2021</span>
+                    <h4 class="font-serif font-bold text-lg text-cream mt-1">Dholavira (Gujarat)</h4>
+                    <p class="text-xs sm:text-sm text-cream/90 mt-1.5">
+                        Divided into <strong class="text-gold quiz-item">THREE parts</strong> (not 2!). India's <strong class="text-gold quiz-item">40th UNESCO site</strong> (added in <strong>2021</strong>).
+                    </p>
+                </div>
+                <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold">
+                    <span class="text-xs font-extrabold text-gold uppercase">⭐ Exception 2 • Direct PYQ</span>
+                    <h4 class="font-serif font-bold text-lg text-cream mt-1">Chanhudaro (Pakistan)</h4>
+                    <p class="text-xs sm:text-sm text-cream/90 mt-1.5">
+                        The ONLY major IVC city with <strong class="text-gold quiz-item">NO Citadel</strong>!
+                    </p>
+                </div>
+                <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold">
+                    <span class="text-xs font-extrabold text-gold uppercase">⭐ Exception 3 • Dockyard City</span>
+                    <h4 class="font-serif font-bold text-lg text-cream mt-1">Lothal (Gujarat)</h4>
+                    <p class="text-xs sm:text-sm text-cream/90 mt-1.5">
+                        Citadel was <strong>NOT surrounded by fortification</strong> — built on a <strong class="text-gold quiz-item">raised mud-brick platform</strong>.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 4: GREAT BATH, GRANARIES & DRAINAGE
+             ========================================== -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 4 • Iconic Structures</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Great Bath, Granaries &amp; Drainage System</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <!-- Great Bath Highlight -->
+            <div class="bg-dark text-cream p-6 rounded-2xl border-2 border-gold mb-6 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <span class="px-2.5 py-0.5 rounded bg-gold text-dark font-extrabold text-xs uppercase">Mohenjodaro</span>
+                    <h3 class="text-2xl font-serif font-bold text-gold">The Great Bath</h3>
+                    <p class="text-xs sm:text-sm text-cream/90 leading-relaxed">
+                        Rectangle-shaped tank structure likely used for <strong>ritual bathing</strong>. Waterproofed with <strong class="text-gold quiz-item">gypsum-based mortar</strong>!
+                    </p>
+                </div>
+                <div class="grid grid-cols-3 gap-2.5 shrink-0 text-center w-full md:w-auto">
+                    <div class="bg-cream text-dark p-3 rounded-xl border-2 border-gold">
+                        <span class="text-[10px] font-bold text-olive uppercase block">Length</span>
+                        <strong class="text-lg font-extrabold quiz-item">12 m</strong>
+                    </div>
+                    <div class="bg-cream text-dark p-3 rounded-xl border-2 border-gold">
+                        <span class="text-[10px] font-bold text-olive uppercase block">Breadth</span>
+                        <strong class="text-lg font-extrabold quiz-item">7 m</strong>
+                    </div>
+                    <div class="bg-cream text-dark p-3 rounded-xl border-2 border-gold">
+                        <span class="text-[10px] font-bold text-olive uppercase block">Depth</span>
+                        <strong class="text-lg font-extrabold quiz-item">2.4 m</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Columns: Great Granary, Brick Granary, Drainage -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-gold">
+                    <span class="gold-badge text-xs px-2 py-0.5 rounded">Mohenjodaro</span>
+                    <h4 class="font-extrabold text-base text-dark mt-2">Great Granary</h4>
+                    <p class="text-xs sm:text-sm mt-1.5">
+                        <strong class="quiz-item">Largest building in Mohenjodaro</strong>. Used for storage of grains.
+                    </p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-dark">
+                    <span class="dark-badge text-xs px-2 py-0.5 rounded">Harappa</span>
+                    <h4 class="font-extrabold text-base text-dark mt-2">Brick Granary</h4>
+                    <p class="text-xs sm:text-sm mt-1.5">
+                        Total <strong class="quiz-item">12 granaries (6 in each row)</strong>. A <strong>circular brick platform</strong> was also found in Harappa.
+                    </p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-olive">
+                    <span class="gold-badge text-xs px-2 py-0.5 rounded">Sanitation</span>
+                    <h4 class="font-extrabold text-base text-dark mt-2">Drainage System</h4>
+                    <p class="text-xs sm:text-sm mt-1.5">
+                        <strong>Most distinctive feature</strong> of Harappan Civilization! <strong class="quiz-item">Sumps / Cesspits</strong> were placed between drains to clean &amp; trap solid waste.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 5: DOMESTIC ARCHITECTURE
+             ========================================== -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 4–5 • Housing &amp; Materials</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Domestic Architecture &amp; Daily Utility Facts</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block mb-1">Grid Pattern Roads (90°)</strong>
+                    Streets &amp; houses laid out in grid pattern intersecting at right angle (<strong>90°</strong>), e.g. <strong class="quiz-item">Lothal</strong>.
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block mb-1">Baked Bricks &amp; Wooden Doors</strong>
+                    Houses built of <strong>burnt/baked bricks (1:2:4)</strong>. Doors made of <strong>wood</strong>.
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block mb-1">Bathrooms &amp; Private Wells</strong>
+                    Every house had its own <strong>bathroom</strong>; many also had their own <strong>private wells</strong>.
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 border-l-4 border-l-gold">
+                    <strong class="text-dark block mb-1">Faience (Luxury Pots)</strong>
+                    Rare glazed material made from <strong class="quiz-item">ground silica</strong> — little pots for perfume or oil.
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block mb-1">Saddle Querns</strong>
+                    Essential stone tools used for <strong>grinding cereals like wheat</strong>.
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block mb-1">Stone, Limestone &amp; Canals</strong>
+                    • <strong>Stone foundations:</strong> <strong class="quiz-item">Dholavira</strong><br>
+                    • <strong>Drain covers:</strong> <strong>Limestone slabs</strong><br>
+                    • <strong>Canal traces:</strong> <strong class="quiz-item">Shortugai</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 6: BURIAL HABITS & SOCIAL DIFFERENCES
+             ========================================== -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 5 • Tracking Social Differences</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Burial Habits &amp; Afterlife Beliefs</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs sm:text-sm">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                        <strong class="text-dark block">Dog Buried with Master</strong>
+                        <span class="quiz-item font-extrabold text-olive">Ropar (Punjab)</span>
+                        <p class="text-[11px] mt-1 text-dark/80">(Compare: Neolithic site <em>Burzahom</em>, Kashmir also had this!)</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                        <strong class="text-dark block">Double / Joint Burial</strong>
+                        <span class="quiz-item font-extrabold text-olive">Lothal (Gujarat)</span>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong class="text-dark block">Coffin Burial</strong>
+                        <span class="quiz-item font-extrabold text-olive">Harappa</span>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong class="text-dark block">Extended Burials</strong>
+                        <span class="quiz-item font-extrabold text-olive">Sanauli (UP)</span>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong class="text-dark block">Urn / Pot Burials &amp; Mirrors</strong>
+                        Practised <strong>Urn/Pot burials</strong>; dead buried with <strong>copper mirrors</strong>.
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong class="text-dark block">Jewellery &amp; Belief</strong>
+                        Potteries &amp; ornaments in graves (afterlife belief) for <strong>both men &amp; women</strong>; did <strong>NOT bury precious things</strong> with the dead.
+                    </div>
+                </div>
+
+                <!-- Special Harappa Male Burial Note -->
+                <div class="lg:col-span-4 trick-box p-5 rounded-xl flex flex-col justify-center">
+                    <span class="text-xs font-extrabold uppercase text-gold">📌 Direct PDF Note</span>
+                    <h3 class="font-serif font-bold text-lg text-cream mt-1">Harappa Male Skull Ornaments</h3>
+                    <p class="text-xs sm:text-sm text-cream/90 mt-2 leading-relaxed">
+                        Near the skull of a male at <strong class="text-gold">Harappa</strong>, archaeologists found:
+                    </p>
+                    <ul class="space-y-1.5 text-xs sm:text-sm text-gold font-bold mt-2">
+                        <li>• 3 Shell rings</li>
+                        <li>• 1 Jasper bead</li>
+                        <li>• Hundreds of micro beads</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 7: CRAFT PRODUCTION & MESOPOTAMIAN TRADE
+             ========================================== -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 6 • Economy &amp; External Trade</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Craft Production, Raw Materials &amp; Mesopotamian Trade</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <!-- Craft Hubs -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl">
+                    <span class="gold-badge text-xs px-2 py-0.5 rounded">Bead Shapes</span>
+                    <p class="mt-2 font-semibold">Cylindrical, circular (spherical), and barrel-shaped beads are hallmark artifacts of IVC.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark">
+                    <strong class="text-dark block">Chanhudaro (Craft Factory)</strong>
+                    <p class="mt-1">Major centre for <strong class="quiz-item">bead making, shell cutting, metal working, seal making &amp; weight making</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl">
+                    <strong class="text-dark block">Nageshwar (GJ) &amp; Balakot (PK)</strong>
+                    <p class="mt-1">Centres for <strong class="quiz-item">shell work</strong> (bangles, ladles, inlay).</p>
+                </div>
+            </div>
+
+            <!-- Raw Materials Table + Mesopotamia Box -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-dark text-gold uppercase text-xs">
+                                <th class="p-3 border-b-2 border-gold">Material / Stone / Metal</th>
+                                <th class="p-3 border-b-2 border-gold">Source Region</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream">
+                                <td class="p-3 font-extrabold text-dark">Lapis Lazuli</td>
+                                <td class="p-3 quiz-item">Shortugai (Badakhshan mines, Afghanistan)</td>
+                            </tr>
+                            <tr class="bg-gold/15">
+                                <td class="p-3 font-extrabold text-dark">Steatite (Soft Stone)</td>
+                                <td class="p-3 quiz-item">South Rajasthan &amp; North Gujarat</td>
+                            </tr>
+                            <tr class="bg-cream">
+                                <td class="p-3 font-extrabold text-dark">Carnelian Stone</td>
+                                <td class="p-3 quiz-item">Gujarat (Ratnapur)</td>
+                            </tr>
+                            <tr class="bg-gold/15">
+                                <td class="p-3 font-extrabold text-dark">Gold</td>
+                                <td class="p-3 quiz-item">Kolar (Karnataka)</td>
+                            </tr>
+                            <tr class="bg-cream">
+                                <td class="p-3 font-extrabold text-dark">Copper</td>
+                                <td class="p-3 quiz-item">Rajasthan &amp; Magan (modern-day Oman)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold flex flex-col justify-between">
+                    <div>
+                        <span class="px-2.5 py-0.5 rounded bg-gold text-dark font-extrabold text-xs uppercase">Maritime Trade</span>
+                        <h3 class="text-lg font-serif font-bold text-gold mt-2">Trade with Mesopotamia</h3>
+                        <ul class="space-y-2 text-xs sm:text-sm mt-2 text-cream/90">
+                            <li>• Mesopotamia thrived around <strong class="text-gold quiz-item">Tigris &amp; Euphrates rivers</strong>.</li>
+                            <li>• Harappan seals found in Mesopotamia prove active trade.</li>
+                            <li>• Harappans knew <strong>ship building</strong> (ships portrayed on seals).</li>
+                        </ul>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2 mt-4 text-center text-[11px] font-extrabold">
+                        <div class="p-2 rounded bg-cream text-dark">Dilmun<br><span class="text-olive">(Persian Gulf)</span></div>
+                        <div class="p-2 rounded bg-gold text-dark">Magan<br><span>(Oman)</span></div>
+                        <div class="p-2 rounded bg-cream text-dark">Meluhha<br><span class="text-olive">(IVC)</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 8: SEALS, INDUS SCRIPT & WEIGHTS
+             ========================================== -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 6–7 • Communication &amp; Exchange</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Harappan Seals, Indus Script &amp; Weight System</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-xs sm:text-sm">
+                <!-- Seals -->
+                <div class="sub-card p-5 rounded-xl space-y-2">
+                    <span class="gold-badge text-xs px-2.5 py-0.5 rounded">Harappan Seals</span>
+                    <ul class="space-y-2 mt-2">
+                        <li>• Made of <strong class="quiz-item">Steatite</strong> (a soft stone).</li>
+                        <li>• Contained animal motifs + short pictographic script (name/title of owner).</li>
+                        <li>• <strong>Ships portrayed</strong> on seals.</li>
+                        <li>• ⚠️ Harappans were <strong class="quiz-item">NOT aware of LION</strong>!</li>
+                        <li>• Famous seals: <strong>Unicorn</strong> (one-horned animal) &amp; <strong>Proto-Shiva (Pashupati)</strong>.</li>
+                    </ul>
+                </div>
+
+                <!-- Indus Script -->
+                <div class="sub-card p-5 rounded-xl space-y-2 border-l-4 border-l-gold">
+                    <span class="dark-badge text-xs px-2.5 py-0.5 rounded">Indus Script</span>
+                    <ul class="space-y-2 mt-2">
+                        <li>• Written in <strong class="quiz-item">Boustrophedon</strong> style (<em>Right to Left, then Left to Right</em>).</li>
+                        <li>• <strong>Pictographic</strong> (NOT alphabetical).</li>
+                        <li>• Longest inscription has about <strong class="quiz-item">26 signs</strong>.</li>
+                        <li>• Found on jewellery, bone rods, seals, copper tools, jars &amp; an <strong>ancient signboard</strong>.</li>
+                        <li>• Status: <strong class="quiz-item">Undeciphered till date</strong>.</li>
+                    </ul>
+                </div>
+
+                <!-- Weights -->
+                <div class="sub-card p-5 rounded-xl space-y-2">
+                    <span class="gold-badge text-xs px-2.5 py-0.5 rounded">Weights &amp; Barter</span>
+                    <ul class="space-y-2 mt-2">
+                        <li>• <strong>Barter system</strong> was prominent.</li>
+                        <li>• Uniform weights made of <strong class="quiz-item">"Chert"</strong> stone.</li>
+                        <li>• Weights were in <strong class="quiz-item">multiples of 16</strong>.</li>
+                        <li>• Lower denominations: <strong class="quiz-item">Binary system</strong>.</li>
+                        <li>• Higher denominations: <strong class="quiz-item">Decimal system</strong>.</li>
+                        <li>• <strong>Sukkur &amp; Rohri hills:</strong> Mass-produced limestone &amp; chert blades in Sindh.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 9: ART, SCULPTURES & RELIGIOUS PRACTICES
+             ========================================== -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 7 • Culture &amp; Faith</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Art, Sculptures, Religious Practices &amp; Pashupati Seal</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs sm:text-sm">
+                    <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark">
+                        <strong class="text-dark text-base block">Dancing Girl</strong>
+                        <p class="mt-1"><strong class="quiz-item">10.5 cm</strong> tall <strong class="quiz-item">bronze</strong> statue in <strong class="quiz-item">Tribhanga Mudra</strong> (Mohenjodaro).</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark">
+                        <strong class="text-dark text-base block">Priest-King (Bearded Man)</strong>
+                        <p class="mt-1"><strong class="quiz-item">Steatite</strong> statue (<strong class="quiz-item">17.5 cm / 6.9 in</strong>) from <strong>Mohenjodaro</strong>.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong class="text-dark text-base block">Mother Goddess</strong>
+                        <p class="mt-1"><strong>Terracotta figurine</strong> showing a <strong class="quiz-item">plant emerging from the womb/embryo</strong>.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong class="text-dark text-base block">Male Torso</strong>
+                        <p class="mt-1"><strong class="quiz-item">Red sandstone</strong> sculpture from <strong>Harappa</strong>.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong class="text-dark text-base block">Fire Altars (Fire Worship)</strong>
+                        <p class="mt-1">Discovered at <strong class="quiz-item">Kalibangan</strong> (7 altars) and <strong class="quiz-item">Lothal</strong>.</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong class="text-dark text-base block">Lingas</strong>
+                        <p class="mt-1"><strong>Conical-shaped stone objects</strong> worshipped as symbol of Shiva.</p>
+                    </div>
+                </div>
+
+                <!-- Pashupati Seal 5 Animals -->
+                <div class="lg:col-span-4 bg-dark text-cream p-5 rounded-xl border-2 border-gold flex flex-col justify-between">
+                    <div>
+                        <span class="px-2.5 py-0.5 rounded bg-gold text-dark font-extrabold text-xs uppercase">🔥 Most Repeated PYQ</span>
+                        <h3 class="text-xl font-serif font-bold text-gold mt-2">Proto-Shiva (Pashupati) Seal</h3>
+                        <p class="text-xs text-cream/85 mt-1 mb-3">5 Animals depicted around Pashupati:</p>
+                        <div class="grid grid-cols-1 gap-2 text-xs sm:text-sm font-extrabold">
+                            <div class="p-2 rounded bg-cream text-dark quiz-item">1. Bull (Buffalo/Bull)</div>
+                            <div class="p-2 rounded bg-cream text-dark quiz-item">2. Elephant</div>
+                            <div class="p-2 rounded bg-cream text-dark quiz-item">3. Tiger</div>
+                            <div class="p-2 rounded bg-cream text-dark quiz-item">4. Rhino</div>
+                            <div class="p-2 rounded bg-gold text-dark quiz-item">5. Deer (below seat)</div>
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-cream/80 mt-3 border-t border-olive/60 pt-2">
+                        Trick: <strong>BET-RD</strong> (Bull, Elephant, Tiger, Rhino, Deer). Note: <strong>NO Lion / NO Horse / NO Cow!</strong>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 10: POTTERY & REASONS FOR DECLINE
+             ========================================== -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Page 8 • Material Culture &amp; End of IVC</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Pottery Types &amp; Possible Reasons for Decline</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Pottery -->
+                <div class="sub-card p-5 rounded-xl space-y-3 text-xs sm:text-sm">
+                    <h3 class="font-bold text-base text-dark flex items-center gap-2">
+                        <i class="fa-solid fa-jar text-olive"></i> Pottery Used in IVC
+                    </h3>
+                    <div class="flex flex-wrap gap-2 font-extrabold">
+                        <span class="px-3 py-1.5 rounded-lg bg-gold/30 border border-olive quiz-item">Ochre Coloured Pottery (OCP)</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-gold/30 border border-olive quiz-item">Black–Red Ware (BRW)</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-gold/30 border border-olive quiz-item">Painted Grey Ware (PGW)</span>
+                    </div>
+                    <p class="pt-1">• <strong>Hakra Pottery:</strong> Seen in <strong>Early Harappan Phase</strong> from <strong class="quiz-item">Cholistan region</strong> of Pakistan (Hakra–Ghaggar region).</p>
+                    <div class="p-3 rounded-lg bg-dark text-cream border border-gold">
+                        <strong class="text-gold">Revision Contrast (Chapter 01):</strong> <strong>Cord-Impressed &amp; Coarse Grey Pottery</strong> → <span class="quiz-item font-bold text-gold">Burzahom (Kashmir, Neolithic)</span>.
+                    </div>
+                </div>
+
+                <!-- Decline -->
+                <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold">
+                    <span class="text-xs font-extrabold uppercase text-gold">End of Harappan Civilization</span>
+                    <h3 class="text-lg font-serif font-bold text-cream mt-1 mb-3">5 Possible Reasons for Decline</h3>
+                    <div class="space-y-2 text-xs sm:text-sm font-bold">
+                        <div class="p-2.5 rounded-lg bg-cream text-dark">1. Climate Change</div>
+                        <div class="p-2.5 rounded-lg bg-cream text-dark">2. Deforestation</div>
+                        <div class="p-2.5 rounded-lg bg-cream text-dark">3. Excessive Floods</div>
+                        <div class="p-2.5 rounded-lg bg-gold text-dark">4. Shifting or Drying up of Rivers (e.g., Hakra)</div>
+                        <div class="p-2.5 rounded-lg bg-cream text-dark">5. Foreign Invasion</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TOPIC 11: MASTER SITES, RIVERS & FEATURES TABLE
+             ========================================== -->
+        <section id="sites-master-table" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 8–9 • High-Yield Revision Sheet</span>
+                        <h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Master IVC Sites, Rivers &amp; Characteristic Features</h2>
+                    </div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">
+                    <i class="fa-solid fa-arrow-up mr-1"></i> Topics at a Glance
+                </a>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-4 text-xs font-extrabold">
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" onclick="filterSites('ALL')" id="site-btn-ALL" class="px-3 py-1.5 rounded-lg bg-dark text-gold border border-dark">All 11 Sites</button>
+                    <button type="button" onclick="filterSites('India')" id="site-btn-India" class="px-3 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold">India (8)</button>
+                    <button type="button" onclick="filterSites('Pakistan')" id="site-btn-Pakistan" class="px-3 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold">Pakistan (3)</button>
+                </div>
+                <span class="text-olive">Click column filter or search top bar to filter sites</span>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border-2 border-dark shadow-md">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase tracking-wider text-xs">
+                            <th class="p-3.5 border-b-2 border-gold">Site &amp; Location</th>
+                            <th class="p-3.5 border-b-2 border-gold">Year / Discoverer</th>
+                            <th class="p-3.5 border-b-2 border-gold">River</th>
+                            <th class="p-3.5 border-b-2 border-gold">Characteristic Features</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium" id="sitesTableBody">
+                        <tr class="site-row bg-cream hover:bg-gold/15" data-country="Pakistan">
+                            <td class="p-3.5 font-extrabold text-dark">Harappa<br><span class="text-[11px] text-olive">Punjab, Pakistan</span></td>
+                            <td class="p-3.5 quiz-item">1921 • Dayaram Sahni</td>
+                            <td class="p-3.5 font-bold quiz-item">Ravi</td>
+                            <td class="p-3.5">Six granaries in a row (12 total), circular brick platform, coffin burial, red sandstone male torso</td>
+                        </tr>
+                        <tr class="site-row bg-gold/15 hover:bg-gold/25" data-country="Pakistan">
+                            <td class="p-3.5 font-extrabold text-dark">Mohenjodaro<br><span class="text-[11px] text-olive">Sindh, Pakistan</span></td>
+                            <td class="p-3.5 quiz-item">1922 • R. D. Banerjee</td>
+                            <td class="p-3.5 font-bold quiz-item">Indus</td>
+                            <td class="p-3.5">Great Bath, Great Granary, Proto-Shiva seal, Dancing Girl statue, Mother Goddess, Bearded Man (Priest-King)</td>
+                        </tr>
+                        <tr class="site-row bg-cream hover:bg-gold/15" data-country="Pakistan">
+                            <td class="p-3.5 font-extrabold text-dark">Chanhudaro<br><span class="text-[11px] text-olive">Sindh, Pakistan</span></td>
+                            <td class="p-3.5">—</td>
+                            <td class="p-3.5 font-bold quiz-item">Indus</td>
+                            <td class="p-3.5"><strong class="quiz-item">City WITHOUT Citadel</strong>; bead making, shell cutting, metal/seal/weight centre</td>
+                        </tr>
+                        <tr class="site-row bg-gold/15 hover:bg-gold/25" data-country="India">
+                            <td class="p-3.5 font-extrabold text-dark">Lothal<br><span class="text-[11px] text-olive">Gujarat</span></td>
+                            <td class="p-3.5 quiz-item">S. R. Rao</td>
+                            <td class="p-3.5 font-bold quiz-item">Bhogava</td>
+                            <td class="p-3.5">Ancient Port / Dockyard, Fire altar, Double / Joint burial, raised mud-brick platform Citadel, 90° grid</td>
+                        </tr>
+                        <tr class="site-row bg-cream hover:bg-gold/15" data-country="India">
+                            <td class="p-3.5 font-extrabold text-dark">Kalibangan<br><span class="text-[11px] text-olive">Rajasthan</span></td>
+                            <td class="p-3.5">—</td>
+                            <td class="p-3.5 font-bold quiz-item">Ghaggar</td>
+                            <td class="p-3.5"><strong>7 Fire Altars</strong>, Black bangles, Ploughed fields (right-angle furrows)</td>
+                        </tr>
+                        <tr class="site-row bg-gold/15 hover:bg-gold/25" data-country="India">
+                            <td class="p-3.5 font-extrabold text-dark">Rakhigarhi<br><span class="text-[11px] text-olive">Haryana</span></td>
+                            <td class="p-3.5">—</td>
+                            <td class="p-3.5 font-bold quiz-item">Ghaggar</td>
+                            <td class="p-3.5"><strong class="quiz-item">Largest IVC Site</strong>, Terracotta wheel &amp; toys</td>
+                        </tr>
+                        <tr class="site-row bg-cream hover:bg-gold/15" data-country="India">
+                            <td class="p-3.5 font-extrabold text-dark">Dholavira<br><span class="text-[11px] text-olive">Kutch Area, Gujarat</span></td>
+                            <td class="p-3.5 quiz-item">J. P. Joshi</td>
+                            <td class="p-3.5">—</td>
+                            <td class="p-3.5">Giant water reservoir, <strong>3 parts</strong>, stone foundations, <strong>40th UNESCO site (2021)</strong></td>
+                        </tr>
+                        <tr class="site-row bg-gold/15 hover:bg-gold/25" data-country="India">
+                            <td class="p-3.5 font-extrabold text-dark">Banawali<br><span class="text-[11px] text-olive">Haryana</span></td>
+                            <td class="p-3.5 quiz-item">R. S. Bisht</td>
+                            <td class="p-3.5">—</td>
+                            <td class="p-3.5">Barley, terracotta plough model, <strong class="quiz-item">Lack of Grid Pattern</strong></td>
+                        </tr>
+                        <tr class="site-row bg-cream hover:bg-gold/15" data-country="India">
+                            <td class="p-3.5 font-extrabold text-dark">Bhirrana<br><span class="text-[11px] text-olive">Haryana</span></td>
+                            <td class="p-3.5">—</td>
+                            <td class="p-3.5">—</td>
+                            <td class="p-3.5"><strong class="quiz-item">Oldest IVC Site</strong></td>
+                        </tr>
+                        <tr class="site-row bg-gold/15 hover:bg-gold/25" data-country="India">
+                            <td class="p-3.5 font-extrabold text-dark">Ropar<br><span class="text-[11px] text-olive">Punjab</span></td>
+                            <td class="p-3.5">—</td>
+                            <td class="p-3.5 font-bold quiz-item">Sutlej</td>
+                            <td class="p-3.5"><strong class="quiz-item">Pit burial</strong> (dogs buried with masters)</td>
+                        </tr>
+                        <tr class="site-row bg-cream hover:bg-gold/15" data-country="India">
+                            <td class="p-3.5 font-extrabold text-dark">Sonauli (Sanauli)<br><span class="text-[11px] text-olive">Uttar Pradesh</span></td>
+                            <td class="p-3.5">—</td>
+                            <td class="p-3.5">—</td>
+                            <td class="p-3.5"><strong class="quiz-item">Extended Burial</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             INTERACTIVE SSC PYQ PRACTICE QUIZ (20 MCQs)
+             ========================================== -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span>
+                    <h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1">
+                        <i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (20 Questions)
+                    </h2>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">
+                        Score: 0 / 20
+                    </span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition">
+                        <i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz
+                    </button>
+                </div>
+            </div>
+
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+
+    </main>
+
+    <!-- FLOATING ACTION PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button
+            onclick="toggleClickNoteMode()"
+            id="floatingNoteModeBtn"
+            class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl hover:bg-dark hover:text-gold transition-all flex items-center gap-2"
+            title="Click anywhere to add extra notes"
+        >
+            <i class="fa-solid fa-plus-circle text-base"></i>
+            <span id="floatingNoteBtnText">Add Extra Note</span>
+        </button>
+
+        <a
+            href="#topics-at-a-glance"
+            class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl hover:bg-gold hover:text-dark transition-all flex items-center gap-2"
+            title="Jump back to Topics at a Glance"
+        >
+            <i class="fa-solid fa-compass text-base"></i>
+            <span>Topics at a Glance</span>
+        </a>
+    </div>
+
+    <!-- SLIDE-OVER DRAWER: MY SAVED NOTES -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 backdrop-blur-xs z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-lg">
+                    <i class="fa-solid fa-book-bookmark"></i>
+                </div>
+                <div>
+                    <h3 class="font-serif font-extrabold text-lg text-gold leading-none">My Extra Study Notes</h3>
+                    <span class="text-xs text-cream/80">Saved automatically in your browser</span>
+                </div>
+            </div>
+            <button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream hover:bg-gold hover:text-dark font-bold transition">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="p-3 bg-gold/25 border-b border-olive flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold border border-dark hover:bg-olive hover:text-cream transition flex items-center gap-1">
+                <i class="fa-solid fa-plus"></i> Add General Note
+            </button>
+            <div class="flex items-center gap-1.5">
+                <button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold transition" title="Download all notes as .txt file">
+                    <i class="fa-solid fa-download mr-1"></i> Export (.txt)
+                </button>
+                <button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-dark hover:text-gold transition" title="Delete all saved notes">
+                    <i class="fa-solid fa-trash-can"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+
+        <div class="p-3 bg-dark text-cream text-xs text-center border-t border-olive">
+            💡 Tip: Turn on <strong>"📝 Click-to-Note"</strong> and click any card or table row to attach a note right there!
+        </div>
+    </aside>
+
+    <!-- MODAL: ADD / EDIT STUDENT NOTE -->
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 backdrop-blur-xs z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden animate-[fadeInNote_0.2s_ease-out]">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-thumbtack text-gold text-lg"></i>
+                    <h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3>
+                </div>
+                <button onclick="closeNoteEditorModal()" class="text-cream hover:text-gold text-lg">
+                    <i class="fa-solid fa-circle-xmark"></i>
+                </button>
+            </div>
+
+            <div class="p-5 space-y-4">
+                <div class="p-3 rounded-xl bg-gold/20 border border-olive text-xs">
+                    <span class="font-extrabold text-olive uppercase block mb-0.5">📍 Attaching Note Below:</span>
+                    <p id="noteTargetPreviewText" class="font-semibold text-dark line-clamp-2 italic">"Selected Section"</p>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-olive mb-1">Note Title / Tag (Optional):</label>
+                    <input
+                        type="text"
+                        id="noteTagInput"
+                        placeholder="e.g., ⭐ Exam Point, 🧠 Memory Trick, 🔥 PYQ Fact"
+                        class="w-full px-3 py-2 rounded-lg bg-cream text-dark border-2 border-olive font-bold text-xs sm:text-sm focus:outline-none focus:border-dark"
+                    >
+                    <div class="flex flex-wrap gap-1.5 mt-2">
+                        <button type="button" onclick="setQuickTag('⭐ Important Exam Point')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">⭐ Exam Point</button>
+                        <button type="button" onclick="setQuickTag('🧠 My Memory Trick')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">🧠 Memory Trick</button>
+                        <button type="button" onclick="setQuickTag('🔥 SSC PYQ Fact')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">🔥 PYQ Fact</button>
+                        <button type="button" onclick="setQuickTag('📌 Extra Detail')" class="text-[11px] font-bold px-2 py-0.5 rounded bg-gold/40 border border-olive hover:bg-gold">📌 Extra Detail</button>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-olive mb-1">Your Note (Hinglish / Hindi / English): <span class="text-dark">*</span></label>
+                    <textarea
+                        id="noteContentInput"
+                        rows="4"
+                        placeholder="Yahan apna extra note, trick, ya revision point likhein..."
+                        class="w-full p-3 rounded-lg bg-cream text-dark border-2 border-dark font-medium text-sm focus:outline-none focus:ring-2 focus:ring-gold"
+                    ></textarea>
+                    <p id="noteValidationError" class="hidden text-xs font-extrabold text-dark bg-gold px-2 py-1 rounded mt-1">
+                        ⚠️ Kripya note box mein kuch text zaroor likhein!
+                    </p>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-olive mb-1.5">Choose Note Highlight Style:</label>
+                    <div class="grid grid-cols-3 gap-2.5 text-xs font-bold">
+                        <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2.5 rounded-lg bg-gold text-dark border-2 border-dark flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-star"></i> Golden Card
+                        </button>
+                        <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2.5 rounded-lg bg-dark text-cream border-2 border-olive flex items-center justify-center gap-1.5 opacity-70">
+                            <i class="fa-solid fa-bolt text-gold"></i> Dark Royal
+                        </button>
+                        <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2.5 rounded-lg bg-cream text-dark border-2 border-olive flex items-center justify-center gap-1.5 opacity-70">
+                            <i class="fa-solid fa-note-sticky text-olive"></i> Warm Cream
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex items-center justify-end gap-2.5">
+                <button type="button" onclick="closeNoteEditorModal()" class="px-4 py-2 rounded-lg bg-cream text-dark font-bold text-xs sm:text-sm border border-olive hover:bg-olive hover:text-cream transition">Cancel</button>
+                <button type="button" onclick="saveStudentNote()" class="px-5 py-2 rounded-lg bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-dark hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shadow">
+                    <i class="fa-solid fa-check"></i> Save Note Here
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-cream border border-gold inline-block"></span>
+                <span class="w-3 h-3 rounded-full bg-gold inline-block"></span>
+                <span class="w-3 h-3 rounded-full bg-olive inline-block"></span>
+                <span class="font-bold text-gold ml-1">Ancient History • Indus Valley Civilization Complete Hinglish Master Notes</span>
+            </div>
+            <div class="text-cream/70">
+                100% Zero-Omission Study Guide • Crafted for Fast Revision
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT FOR INTERACTIVITY -->
+    <script>
+        // 1. Jump to Topic
+        function jumpToTopic(sectionId) {
+            const target = document.getElementById(sectionId);
+            if (!target) return;
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            target.classList.remove('section-active-pulse');
+            void target.offsetWidth;
+            target.classList.add('section-active-pulse');
+        }
+
+        // 2. Scroll Progress Bar
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            document.getElementById('scrollProgress').style.width = progress + '%';
+        });
+
+        // 3. Self-Test / Revision Blur Mode Toggle
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            const items = document.querySelectorAll('.quiz-item');
+            const btnText = document.getElementById('revisionText');
+            const btnIcon = document.getElementById('revisionIcon');
+
+            items.forEach(item => {
+                if (revisionMode) {
+                    item.classList.add('quiz-blur');
+                    item.classList.remove('revealed');
+                    item.onclick = function(e) {
+                        e.stopPropagation();
+                        this.classList.toggle('revealed');
+                    };
+                } else {
+                    item.classList.remove('quiz-blur', 'revealed');
+                    item.onclick = null;
+                }
+            });
+
+            if (revisionMode) {
+                btnText.textContent = 'Self-Test: ON';
+                btnIcon.className = 'fa-solid fa-eye';
+            } else {
+                btnText.textContent = 'Self-Test: OFF';
+                btnIcon.className = 'fa-solid fa-eye-slash';
+            }
+        }
+
+        // 4. Filter Master Sites Table by Country
+        function filterSites(country) {
+            const rows = document.querySelectorAll('.site-row');
+            ['ALL', 'India', 'Pakistan'].forEach(c => {
+                const btn = document.getElementById('site-btn-' + c);
+                if (!btn) return;
+                btn.className = (c === country)
+                    ? 'px-3 py-1.5 rounded-lg bg-dark text-gold border border-dark'
+                    : 'px-3 py-1.5 rounded-lg bg-cream text-dark border border-olive hover:bg-gold';
+            });
+            rows.forEach(row => {
+                row.style.display = (country === 'ALL' || row.getAttribute('data-country') === country) ? '' : 'none';
+            });
+        }
+
+        // 5. Live Search Filter Across Notes
+        const searchInput = document.getElementById('searchInput');
+        const clearSearch = document.getElementById('clearSearch');
+
+        searchInput.addEventListener('input', function() {
+            const query = this.value.trim().toLowerCase();
+            const sections = document.querySelectorAll('.searchable-section');
+            clearSearch.classList.toggle('hidden', query.length === 0);
+            sections.forEach(sec => {
+                sec.style.display = (query === '' || sec.innerText.toLowerCase().includes(query)) ? '' : 'none';
+            });
+        });
+
+        clearSearch.addEventListener('click', () => {
+            searchInput.value = '';
+            clearSearch.classList.add('hidden');
+            document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = '');
+        });
+
+        // 6. Interactive 20 SSC PYQ Practice Quiz with Live Score
+        const quizData = [
+            {
+                q: "1. Who named the Harappan Civilisation as the 'Indus Valley Civilisation'?",
+                options: ["Alexander Cunningham", "John Marshall", "Dayaram Sahni", "R. D. Banerjee"],
+                answer: 1,
+                exp: "ASI Director John Marshall ne ise 'Indus Valley Civilisation' naam diya tha."
+            },
+            {
+                q: "2. Who was the First Chairman of ASI (Father of Indian Archaeology)?",
+                options: ["John Marshall", "Alexander Cunningham", "Debala Mitra", "Mortimer Wheeler"],
+                answer: 1,
+                exp: "Alexander Cunningham ASI ke pehle Chairman the aur unhone ancient Taxila ko identify kiya tha."
+            },
+            {
+                q: "3. Who was the First Female Director of the Archaeological Survey of India (ASI)?",
+                options: ["Debala Mitra", "Romila Thapar", "Sucheta Kripalani", "Upinder Singh"],
+                answer: 0,
+                exp: "Debala Mitra ASI ki pehli Female Director thi."
+            },
+            {
+                q: "4. Which site is known as the 'Garden of IVC' or 'Oasis of Sindh'?",
+                options: ["Harappa", "Mohenjodaro", "Lothal", "Chanhudaro"],
+                answer: 1,
+                exp: "Mohenjodaro (1922, R.D. Banerjee) ko Garden of IVC / Oasis of Sindh kaha jata hai."
+            },
+            {
+                q: "5. Which is the Westernmost site of the Indus Valley Civilization?",
+                options: ["Manda", "Alamgirpur", "Daimabad", "Sutkagendor"],
+                answer: 3,
+                exp: "Sutkagendor (PoK) Westernmost, Manda (Kashmir) North, Alamgirpur (UP) East, Daimabad (MH) South."
+            },
+            {
+                q: "6. At which site was a ploughed field with two sets of furrows at right angles found?",
+                options: ["Banawali", "Kalibangan", "Lothal", "Dholavira"],
+                answer: 1,
+                exp: "Kalibangan (Rajasthan, Ghaggar river) mein right-angle ploughed field aur 7 fire altars mile."
+            },
+            {
+                q: "7. Terracotta models of plough were discovered at which pair of sites?",
+                options: ["Lothal & Harappa", "Cholistan & Banawali", "Ropar & Rakhigarhi", "Manda & Dholavira"],
+                answer: 1,
+                exp: "Cholistan aur Banawali (Haryana) se terracotta plough models mile hain."
+            },
+            {
+                q: "8. From which Gujarat site was a bone of horse discovered?",
+                options: ["Dholavira", "Lothal", "Surkotada", "Rangpur"],
+                answer: 2,
+                exp: "Aam taur par horse & cow ke saboot IVC mein nahi milte, par Surkotada (Gujarat) se horse bone mili hai."
+            },
+            {
+                q: "9. What was the standardised ratio of burnt bricks used across IVC?",
+                options: ["1:2:3", "1:2:4", "1:3:6", "2:3:5"],
+                answer: 1,
+                exp: "IVC ke lagbhag sabhi urban centres mein 1:2:4 ratio ke burnt bricks use hue."
+            },
+            {
+                q: "10. Which IVC city was divided into THREE parts and added as India's 40th UNESCO site in 2021?",
+                options: ["Lothal", "Rakhigarhi", "Dholavira", "Kalibangan"],
+                answer: 2,
+                exp: "Dholavira (Kutch, Gujarat — J.P. Joshi) 3 parts mein divided tha aur 2021 mein 40th UNESCO site bana."
+            },
+            {
+                q: "11. Which Indus Valley site had NO Citadel?",
+                options: ["Harappa", "Chanhudaro", "Mohenjodaro", "Banawali"],
+                answer: 1,
+                exp: "Chanhudaro (Sindh, Pakistan) mein koi Citadel nahi tha; yeh bead/shell/seal craft centre tha."
+            },
+            {
+                q: "12. What material was used to waterproof the Great Bath at Mohenjodaro?",
+                options: ["Limestone slab", "Gypsum-based mortar", "Faience glaze", "Chert stone"],
+                answer: 1,
+                exp: "Great Bath (12m × 7m × 2.4m) ko waterproof karne ke liye gypsum-based mortar use hua tha."
+            },
+            {
+                q: "13. Canal traces of the Harappan era were discovered at which site?",
+                options: ["Shortugai", "Kalibangan", "Chanhudaro", "Ropar"],
+                answer: 0,
+                exp: "Shortugai (Afghanistan — Lapis Lazuli mines) se canal traces mile hain."
+            },
+            {
+                q: "14. Where was the double / joint burial excavated in IVC?",
+                options: ["Harappa", "Ropar", "Lothal", "Sanauli"],
+                answer: 2,
+                exp: "Double/Joint burial Lothal (Bhogava river, S.R. Rao) se mila. Ropar = dog burial, Harappa = coffin, Sanauli = extended."
+            },
+            {
+                q: "15. From where did Harappans procure Lapis Lazuli stone?",
+                options: ["Kolar (Karnataka)", "Ratnapur (Gujarat)", "Shortugai (Afghanistan)", "Magan (Oman)"],
+                answer: 2,
+                exp: "Lapis Lazuli = Badakhshan mines, Shortugai (Afghanistan). Gold = Kolar, Carnelian = Ratnapur, Copper = RJ & Oman."
+            },
+            {
+                q: "16. The Indus Script was written in which style?",
+                options: ["Devanagari", "Kharosthi", "Boustrophedon", "Brahmi"],
+                answer: 2,
+                exp: "Indus Script Boustrophedon style (Right-to-Left, phir Left-to-Right) mein likhi pictographic script thi (undeciphered)."
+            },
+            {
+                q: "17. Uniform Harappan weights were made of which stone and in multiples of what?",
+                options: ["Steatite, ×10", "Chert, ×16", "Sandstone, ×12", "Jasper, ×8"],
+                answer: 1,
+                exp: "Weights 'Chert' stone se bane the aur 16 ke multiples mein (lower = Binary, higher = Decimal)."
+            },
+            {
+                q: "18. Which animal was NOT known to the Harappans?",
+                options: ["Bull", "Rhino", "Lion", "Elephant"],
+                answer: 2,
+                exp: "Harappans ko Lion ke baare mein jaankari nahi thi. Pashupati seal par Bull, Elephant, Tiger, Rhino aur Deer hain."
+            },
+            {
+                q: "19. The Priest-King (17.5 cm) statue from Mohenjodaro is made of which material?",
+                options: ["Bronze", "Red sandstone", "Steatite", "Terracotta"],
+                answer: 2,
+                exp: "Priest-King = Steatite (17.5 cm). Dancing Girl = Bronze (10.5 cm, Tribhanga Mudra). Male Torso = Red sandstone (Harappa)."
+            },
+            {
+                q: "20. Which pair represents the LARGEST and OLDEST IVC sites in Haryana respectively?",
+                options: ["Banawali & Rakhigarhi", "Rakhigarhi & Bhirrana", "Bhirrana & Banawali", "Kalibangan & Rakhigarhi"],
+                answer: 1,
+                exp: "Rakhigarhi (Ghaggar, Haryana) = Largest IVC Site; Bhirrana (Haryana) = Oldest IVC Site."
+            }
+        ];
+
+        let quizScore = 0;
+        let answeredQuestions = new Set();
+
+        function updateScoreBadge() {
+            document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`;
+        }
+
+        function renderQuiz() {
+            quizScore = 0;
+            answeredQuestions.clear();
+            updateScoreBadge();
+
+            const container = document.getElementById('quizContainer');
+            container.innerHTML = quizData.map((item, idx) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div>
+                        <p class="font-extrabold text-sm mb-3">${item.q}</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            ${item.options.map((opt, oIdx) => `
+                                <button
+                                    onclick="checkAnswer(${idx}, ${oIdx})"
+                                    id="q-${idx}-opt-${oIdx}"
+                                    class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40 transition"
+                                >
+                                    ${String.fromCharCode(65 + oIdx)}. ${opt}
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <div id="q-exp-${idx}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">
+                        💡 ${item.exp}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function checkAnswer(qIdx, selectedIdx) {
+            if (answeredQuestions.has(qIdx)) return;
+            answeredQuestions.add(qIdx);
+            const correctIdx = quizData[qIdx].answer;
+            if (selectedIdx === correctIdx) {
+                quizScore++;
+                updateScoreBadge();
+            }
+            quizData[qIdx].options.forEach((_, oIdx) => {
+                const btn = document.getElementById(`q-${qIdx}-opt-${oIdx}`);
+                btn.disabled = true;
+                if (oIdx === correctIdx) {
+                    btn.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark";
+                    btn.innerHTML += " ✅";
+                } else if (oIdx === selectedIdx) {
+                    btn.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through";
+                    btn.innerHTML += " ❌";
+                }
+            });
+            document.getElementById(`q-exp-${qIdx}`).classList.remove('hidden');
+        }
+
+        function resetQuiz() {
+            renderQuiz();
+        }
+
+        // ==========================================================
+        // 7. INTERACTIVE "CLICK ANYWHERE TO ADD NOTES" SYSTEM
+        // ==========================================================
+        const STORAGE_KEY = 'indian_history_ivc_custom_notes_v1';
+        let studentNotes = [];
+        let clickNoteMode = false;
+        let currentTargetAnchorId = null;
+        let editingNoteId = null;
+        let selectedTheme = 'gold';
+        let confirmClearTimeout = null;
+
+        function initializeAnnotatableTargets() {
+            const selectors = [
+                'main .sub-card',
+                'main .trick-box',
+                'main table tbody tr',
+                'main section > div.bg-dark',
+                'main section ul > li',
+                'main section h2'
+            ];
+            const elements = document.querySelectorAll(selectors.join(', '));
+
+            elements.forEach((el, index) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance') || el.closest('#sites-master-table tbody')) return;
+
+                const anchorId = 'note-anchor-' + index;
+                el.setAttribute('data-note-anchor', anchorId);
+                el.classList.add('note-target-element');
+
+                if (el.tagName !== 'TR' && el.tagName !== 'H2') {
+                    const quickBtn = document.createElement('button');
+                    quickBtn.type = 'button';
+                    quickBtn.className = 'quick-add-note-btn no-print';
+                    quickBtn.innerHTML = '<i class="fa-solid fa-plus"></i> Note';
+                    quickBtn.title = 'Add your own extra note right below this point';
+                    quickBtn.addEventListener('click', function(e) {
+                        e.stopPropagation();
+                        openNoteEditorForTarget(anchorId);
+                    });
+                    el.appendChild(quickBtn);
+                }
+
+                el.addEventListener('click', function(e) {
+                    if (!clickNoteMode) return;
+                    if (e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault();
+                    e.stopPropagation();
+                    openNoteEditorForTarget(anchorId);
+                });
+            });
+        }
+
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            const body = document.body;
+            const btn = document.getElementById('clickNoteModeBtn');
+            const btnText = document.getElementById('clickNoteModeText');
+            const banner = document.getElementById('clickNoteBanner');
+            const floatingBtn = document.getElementById('floatingNoteModeBtn');
+            const floatingText = document.getElementById('floatingNoteBtnText');
+            const cursorBadge = document.getElementById('noteModeCursorBadge');
+
+            if (clickNoteMode) {
+                body.classList.add('click-note-mode-active');
+                btn.className = 'px-3 py-2 rounded-lg bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-cream shadow-lg flex items-center gap-1.5 shrink-0 ring-2 ring-gold';
+                btnText.textContent = '📝 Click-to-Note: ON';
+                banner.classList.remove('hidden');
+                floatingBtn.className = 'px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2 ring-4 ring-gold/50';
+                floatingText.textContent = 'Click Any Point Now (Exit)';
+                cursorBadge.style.display = 'block';
+            } else {
+                body.classList.remove('click-note-mode-active');
+                btn.className = 'px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow';
+                btnText.textContent = '📝 Click-to-Note: OFF';
+                banner.classList.add('hidden');
+                floatingBtn.className = 'px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl hover:bg-dark hover:text-gold transition-all flex items-center gap-2';
+                floatingText.textContent = 'Add Extra Note';
+                cursorBadge.style.display = 'none';
+            }
+        }
+
+        document.addEventListener('mousemove', function(e) {
+            if (!clickNoteMode) return;
+            const badge = document.getElementById('noteModeCursorBadge');
+            badge.style.left = (e.clientX + 14) + 'px';
+            badge.style.top = (e.clientY + 14) + 'px';
+        });
+
+        function openNoteEditorForTarget(anchorId, noteIdToEdit = null) {
+            currentTargetAnchorId = anchorId;
+            editingNoteId = noteIdToEdit;
+
+            const targetEl = document.querySelector(`[data-note-anchor="${anchorId}"]`);
+            let contextSnippet = 'General Study Note (Top of Notes)';
+            if (targetEl) {
+                const clone = targetEl.cloneNode(true);
+                clone.querySelectorAll('.student-custom-note, .quick-add-note-btn').forEach(n => n.remove());
+                contextSnippet = clone.innerText.replace(/\s+/g, ' ').trim().slice(0, 110) + '...';
+            }
+
+            document.getElementById('noteTargetPreviewText').textContent = `"${contextSnippet}"`;
+            document.getElementById('noteValidationError').classList.add('hidden');
+
+            if (noteIdToEdit) {
+                const existing = studentNotes.find(n => n.id === noteIdToEdit);
+                if (existing) {
+                    document.getElementById('noteModalTitle').textContent = 'Edit Your Custom Note';
+                    document.getElementById('noteTagInput').value = existing.tag || '';
+                    document.getElementById('noteContentInput').value = existing.content || '';
+                    selectNoteTheme(existing.theme || 'gold');
+                }
+            } else {
+                document.getElementById('noteModalTitle').textContent = 'Add Your Extra Note';
+                document.getElementById('noteTagInput').value = '⭐ Important Exam Point';
+                document.getElementById('noteContentInput').value = '';
+                selectNoteTheme('gold');
+            }
+
+            const modal = document.getElementById('noteEditorModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => document.getElementById('noteContentInput').focus(), 60);
+        }
+
+        function openStandaloneNoteModal() {
+            toggleNotesDrawer(false);
+            openNoteEditorForTarget('note-anchor-0');
+        }
+
+        function closeNoteEditorModal() {
+            const modal = document.getElementById('noteEditorModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            currentTargetAnchorId = null;
+            editingNoteId = null;
+        }
+
+        function setQuickTag(tagText) {
+            document.getElementById('noteTagInput').value = tagText;
+        }
+
+        function selectNoteTheme(theme) {
+            selectedTheme = theme;
+            ['gold', 'dark', 'cream'].forEach(t => {
+                const btn = document.getElementById('themeBtn-' + t);
+                if (t === theme) {
+                    btn.classList.remove('opacity-70');
+                    btn.classList.add('ring-2', 'ring-dark', 'scale-105');
+                } else {
+                    btn.classList.add('opacity-70');
+                    btn.classList.remove('ring-2', 'ring-dark', 'scale-105');
+                }
+            });
+        }
+
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Extra Study Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+
+            if (!content) {
+                document.getElementById('noteValidationError').classList.remove('hidden');
+                return;
+            }
+
+            const targetEl = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            let sectionTitle = 'General Note';
+            if (targetEl) {
+                const sec = targetEl.closest('section');
+                if (sec && sec.querySelector('h2')) {
+                    sectionTitle = sec.querySelector('h2').innerText.trim();
+                }
+            }
+
+            const nowStr = new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+
+            if (editingNoteId) {
+                const idx = studentNotes.findIndex(n => n.id === editingNoteId);
+                if (idx !== -1) {
+                    studentNotes[idx].tag = tag;
+                    studentNotes[idx].content = content;
+                    studentNotes[idx].theme = selectedTheme;
+                    studentNotes[idx].timestamp = nowStr + ' (Edited)';
+                }
+            } else {
+                studentNotes.push({
+                    id: 'snote-' + Date.now(),
+                    anchorId: currentTargetAnchorId || 'note-anchor-0',
+                    sectionTitle: sectionTitle,
+                    tag: tag,
+                    content: content,
+                    theme: selectedTheme,
+                    timestamp: nowStr
+                });
+            }
+
+            persistAndRenderStudentNotes();
+            closeNoteEditorModal();
+
+            if (clickNoteMode) {
+                toggleClickNoteMode();
+            }
+        }
+
+        function deleteStudentNote(noteId) {
+            studentNotes = studentNotes.filter(n => n.id !== noteId);
+            persistAndRenderStudentNotes();
+        }
+
+        function loadStudentNotes() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                studentNotes = raw ? JSON.parse(raw) : [];
+            } catch (e) {
+                studentNotes = [];
+            }
+            renderAllStudentNotes();
+        }
+
+        function persistAndRenderStudentNotes() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes));
+            } catch (e) {}
+            renderAllStudentNotes();
+        }
+
+        function escapeHtml(str) {
+            return String(str).replace(/[&<>"']/g, function(m) {
+                return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m];
+            });
+        }
+
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+
+            studentNotes.forEach(note => {
+                const targetEl = document.querySelector(`[data-note-anchor="${note.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!targetEl) return;
+
+                const themeClass = note.theme === 'dark' ? 'student-note-dark' : (note.theme === 'cream' ? 'student-note-cream' : 'student-note-gold');
+                const badgeClass = note.theme === 'dark' ? 'bg-gold text-dark' : 'bg-dark text-gold';
+
+                const noteHtml = `
+                    <div id="${note.id}" class="student-custom-note ${themeClass}" onclick="event.stopPropagation()">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-current/20 pb-1.5 mb-2">
+                            <div class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-thumbtack text-xs"></i>
+                                <span class="px-2 py-0.5 rounded text-[11px] font-extrabold uppercase tracking-wide ${badgeClass}">
+                                    ${escapeHtml(note.tag)}
+                                </span>
+                                <span class="text-[10px] opacity-75 font-semibold ml-1">${escapeHtml(note.timestamp)}</span>
+                            </div>
+                            <div class="flex items-center gap-1.5 no-print">
+                                <button type="button" onclick="openNoteEditorForTarget('${note.anchorId}', '${note.id}')" class="px-2 py-0.5 rounded text-xs font-bold bg-cream text-dark border border-dark hover:bg-olive hover:text-cream transition" title="Edit Note">
+                                    <i class="fa-solid fa-pen"></i> Edit
+                                </button>
+                                <button type="button" onclick="deleteStudentNote('${note.id}')" class="px-2 py-0.5 rounded text-xs font-bold bg-dark text-cream border border-cream/40 hover:bg-olive transition" title="Delete Note">
+                                    <i class="fa-solid fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="text-xs sm:text-sm font-semibold whitespace-pre-line leading-relaxed">${escapeHtml(note.content)}</div>
+                    </div>
+                `;
+
+                if (targetEl.tagName === 'TR') {
+                    const trWrapper = document.createElement('tr');
+                    trWrapper.className = 'student-custom-note-wrapper bg-gold/10';
+                    const td = document.createElement('td');
+                    td.colSpan = targetEl.children.length || 5;
+                    td.className = 'px-4 py-1';
+                    td.innerHTML = noteHtml;
+                    trWrapper.appendChild(td);
+                    targetEl.insertAdjacentElement('afterend', trWrapper);
+                } else {
+                    const divWrapper = document.createElement('div');
+                    divWrapper.className = 'student-custom-note-wrapper';
+                    divWrapper.innerHTML = noteHtml;
+                    targetEl.appendChild(divWrapper);
+                }
+            });
+
+            renderDrawerNotesList();
+        }
+
+        function renderDrawerNotesList() {
+            const listEl = document.getElementById('drawerNotesList');
+            if (studentNotes.length === 0) {
+                listEl.innerHTML = `
+                    <div class="text-center py-12 px-4 sub-card rounded-xl">
+                        <div class="w-12 h-12 rounded-full bg-gold/40 text-dark flex items-center justify-center mx-auto mb-3 text-xl">
+                            <i class="fa-solid fa-note-sticky"></i>
+                        </div>
+                        <h4 class="font-extrabold text-base text-dark">Abhi Koi Extra Note Nahi Hai!</h4>
+                        <p class="text-xs text-olive mt-1 leading-relaxed">
+                            Upar <strong>"📝 Click-to-Note"</strong> button ON karein aur notes mein jahan bhi aapko kuch extra likhna ho wahan click karein!
+                        </p>
+                    </div>
+                `;
+                return;
+            }
+
+            listEl.innerHTML = studentNotes.map(n => `
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark flex flex-col justify-between gap-2">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-1">
+                            <span class="gold-badge text-[11px] px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span>
+                            <span class="text-[10px] font-bold text-olive">${escapeHtml(n.timestamp)}</span>
+                        </div>
+                        <p class="text-[11px] font-bold text-olive mb-1 truncate">
+                            <i class="fa-solid fa-folder-open mr-1"></i> ${escapeHtml(n.sectionTitle)}
+                        </p>
+                        <p class="text-xs sm:text-sm font-semibold text-dark whitespace-pre-line">${escapeHtml(n.content)}</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-2 border-t border-olive/30 text-xs font-bold">
+                        <button onclick="jumpToSavedNote('${n.id}')" class="text-dark hover:text-olive flex items-center gap-1">
+                            <i class="fa-solid fa-location-arrow"></i> Jump to Note
+                        </button>
+                        <div class="flex items-center gap-2">
+                            <button onclick="toggleNotesDrawer(false); openNoteEditorForTarget('${n.anchorId}', '${n.id}')" class="text-olive hover:text-dark">
+                                <i class="fa-solid fa-pen"></i> Edit
+                            </button>
+                            <button onclick="deleteStudentNote('${n.id}')" class="text-dark hover:text-olive">
+                                <i class="fa-solid fa-trash"></i> Delete
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleNotesDrawer(open) {
+            const drawer = document.getElementById('myNotesDrawer');
+            const backdrop = document.getElementById('myNotesDrawerBackdrop');
+            if (open) {
+                renderDrawerNotesList();
+                backdrop.classList.remove('hidden');
+                drawer.classList.remove('translate-x-full');
+            } else {
+                backdrop.classList.add('hidden');
+                drawer.classList.add('translate-x-full');
+            }
+        }
+
+        function jumpToSavedNote(noteId) {
+            toggleNotesDrawer(false);
+            const noteEl = document.getElementById(noteId);
+            if (noteEl) {
+                noteEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                noteEl.classList.remove('section-active-pulse');
+                void noteEl.offsetWidth;
+                noteEl.classList.add('section-active-pulse');
+            }
+        }
+
+        function exportStudentNotes() {
+            if (studentNotes.length === 0) return;
+            let textContent = "====================================================\n";
+            textContent += "MY EXTRA NOTES - INDUS VALLEY CIVILIZATION (IVC)\n";
+            textContent += "====================================================\n\n";
+
+            studentNotes.forEach((n, idx) => {
+                textContent += `${idx + 1}. [${n.tag}] (${n.sectionTitle}) - ${n.timestamp}\n`;
+                textContent += `${n.content}\n`;
+                textContent += "----------------------------------------------------\n\n";
+            });
+
+            const blob = new Blob([textContent], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Indus_Valley_Civilization_My_Extra_Notes.txt';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function clearAllStudentNotes() {
+            if (studentNotes.length === 0) return;
+            const btn = document.getElementById('clearAllNotesBtn');
+            if (btn.getAttribute('data-confirming') === 'true') {
+                studentNotes = [];
+                persistAndRenderStudentNotes();
+                btn.removeAttribute('data-confirming');
+                btn.innerHTML = '<i class="fa-solid fa-trash-can"></i>';
+            } else {
+                btn.setAttribute('data-confirming', 'true');
+                btn.innerHTML = 'Confirm Clear?';
+                clearTimeout(confirmClearTimeout);
+                confirmClearTimeout = setTimeout(() => {
+                    btn.removeAttribute('data-confirming');
+                    btn.innerHTML = '<i class="fa-solid fa-trash-can"></i>';
+                }, 3000);
+            }
+        }
+
+        window.onload = function() {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            loadStudentNotes();
+        };
+    </script>
+</body>
+</html>
