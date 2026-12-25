@@ -21,7 +21,6 @@ import {
   Trophy,
   Flame,
   Bookmark,
-  Award,
   Zap,
   Brain
 } from 'lucide-react';
@@ -275,10 +274,6 @@ export const HomophonesView: React.FC = () => {
               <span className="px-3 py-1 rounded-full text-xs font-black tracking-wider uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 flex items-center gap-1.5 shadow-xs">
                 <Volume2 className="w-3.5 h-3.5" />
                 <span>Bilingual (E+H) Audio E-Book</span>
-              </span>
-              <span className="px-3 py-1 rounded-full text-xs font-bold bg-white/10 text-slate-200 border border-white/10 flex items-center gap-1.5">
-                <Award className="w-3.5 h-3.5 text-amber-400" />
-                <span>RBE Officer Batch Series</span>
               </span>
             </div>
 
