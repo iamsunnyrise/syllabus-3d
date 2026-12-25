@@ -4335,8 +4335,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             )}
 
                             {/* Ambient Edge Vignettes for Readability */}
-                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/45 via-transparent to-black/82" />
-                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0D0906]/90 via-[#0D0906]/25 to-transparent" />
+                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/45 via-transparent to-black/80" />
+                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0D0906]/90 via-[#0D0906]/30 to-transparent" />
 
                             {/* Clickable overlay to open Notes / toggle preview */}
                             <button
@@ -4354,12 +4354,12 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                               <div className="flex items-center gap-1.5 flex-wrap">
                                 <span className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-black uppercase tracking-wider backdrop-blur-md border shadow-xs ${
                                   isPolity
-                                    ? 'bg-[#EA580C]/85 text-white border-orange-200/35'
-                                    : 'bg-amber-600/85 text-white border-amber-200/35'
+                                    ? 'bg-[#EA580C]/90 text-white border-orange-200/40'
+                                    : 'bg-amber-600/90 text-white border-amber-200/40'
                                 }`}>
                                   {topic.subject}
                                 </span>
-                                <span className="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold tracking-wide bg-black/50 text-white/95 backdrop-blur-md border border-white/15 tabular-nums">
+                                <span className="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold tracking-wide bg-black/60 text-white backdrop-blur-md border border-white/20 tabular-nums">
                                   {chapterLabel}
                                 </span>
                               </div>
@@ -4377,25 +4377,25 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                                 className={`pointer-events-auto w-8 h-8 rounded-full flex items-center justify-center backdrop-blur-md border transition-all cursor-pointer active:scale-95 ${
                                   isExpanded
                                     ? 'bg-[#EA580C] text-white border-orange-200/60 shadow-md'
-                                    : 'bg-black/50 text-white/90 border-white/20 hover:bg-black/75'
+                                    : 'bg-black/60 text-white border-white/25 hover:bg-black/80'
                                 }`}
                               >
                                 <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isExpanded ? 'rotate-180' : ''}`} />
                               </button>
                             </div>
 
-                            {/* Overlaid Frosted Chapter Name Bar at Bottom (exact wireframe match) */}
-                            <header className="pointer-events-none absolute inset-x-3 bottom-3 z-10">
-                              <div className="rounded-2xl bg-[#100B08]/72 backdrop-blur-md border border-white/18 px-3.5 py-2.5 sm:px-4 sm:py-3 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.65)]">
-                                <h4 className="text-[15px] sm:text-[16px] font-extrabold text-white tracking-tight leading-snug line-clamp-2 drop-shadow-xs">
+                            {/* Overlaid Frosted Chapter Name Bar at Bottom (uses <div> to avoid global <header> theme rules) */}
+                            <div className="ga-poster-caption pointer-events-none absolute inset-x-3 bottom-3 z-10">
+                              <div className="ga-poster-caption-bar rounded-2xl bg-[#0F0B08]/[0.78] backdrop-blur-md border border-white/20 px-3.5 py-2.5 sm:px-4 sm:py-3 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.65)]">
+                                <h4 className="ga-poster-title text-[15px] sm:text-[16px] font-extrabold text-white tracking-tight leading-snug line-clamp-2">
                                   {topic.title}
                                 </h4>
-                                <p className="text-[11px] font-medium text-amber-100/85 mt-0.5 line-clamp-1 flex items-center gap-1.5">
-                                  <Sparkles className="w-3 h-3 text-amber-400 shrink-0" />
+                                <p className="ga-poster-meta text-[11px] font-semibold text-amber-200 mt-0.5 line-clamp-1 flex items-center gap-1.5">
+                                  <Sparkles className="ga-poster-meta-icon w-3 h-3 text-amber-400 shrink-0" />
                                   <span>{shortMeta}</span>
                                 </p>
                               </div>
-                            </header>
+                            </div>
                           </div>
 
                           {/* Split Action Pills Right Below Frame: [ Notes ]  <-->  [ Practice ] */}
