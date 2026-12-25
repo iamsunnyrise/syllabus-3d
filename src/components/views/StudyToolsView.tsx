@@ -1288,11 +1288,11 @@ const GA_TOPICS: GaTopic[] = [
       { label: '03. Term, Oath & Qualifications (Art 56-60)', detail: 'Term 5 yrs (resigns to VP). Eligible for re-election any number of times (naturalised citizen eligible). Min 35 yrs, LS qualified, no office of profit. Oath administered by CJI / Senior-most SC judge.' },
       { label: '04. Art 61 Impeachment & Vacancy (Art 62)', detail: 'Ground: Violation of Constitution. Initiated in either House by 1/4th members with 14 days notice; passed by 2/3rd of TOTAL membership of each House. Vacancy filled in 6 mos; Acting Pres: VP -> CJI -> Senior-most judge.' },
       { label: '05. Mnemonic Trick: "PrEEM TReQing..."', detail: '52-President, 53-Executive, 54-Election, 55-Manner, 56-Term, 57-Re-election, 58-Qualification, 59-Conditions, 60-Oath, 61-Impeachment, 62-Time to fill vacancy.' },
-      { label: '06. Vice-President (Art 63-70)', detail: 'Ex-officio Chairman of Rajya Sabha (Art 64), acting Pres max 6 mos. Election: All MPs (elected+nominated), 20+20 electors, ₹15k deposit. Removal: Initiated ONLY in RS (Effective Majority in RS + Simple Majority in LS).' },
-      { label: '07. Disputes (Art 71) & Pardoning (Art 72)', detail: 'Election disputes decided solely by Supreme Court. 5 Pardons: Pardon, Commutation, Remission, Respite (special condition/pregnancy), Reprieve. Pres pardons death sentences and court-martial (Governor Art 161 cannot). Kehar Singh Case 1988.' },
-      { label: '08. High-Yield Facts & 15 Presidents/VPs', detail: 'Rajendra Prasad longest (12 yrs), Zakir Hussain & Fakhruddin Ali Ahmed died in harness, Neelam Sanjiva Reddy elected unopposed, Pratibha Patil 1st woman, Droupadi Murmu 1st tribal & 15th President. 15th VP: C.P. Radhakrishnan.' }
+      { label: '06. Vice-President (Art 63–71)', detail: 'Ex-officio Chairman RS (Art 64), acting Pres max 6 mos. ALL MPs (elected+nominated), 20+20, ₹15k deposit, RS-qualified. Resigns to Pres (Jagdeep Dhankhar). Removal (67b): RS only (Eff. RS + Simple LS). Art 71(1–4) SC final.' },
+      { label: '07. Pardons (Art 72), Cases & Art 73', detail: '5 Pardons (Respite = pregnancy). Pres pardons death & court-martial (Gov Art 161 cannot). Maru Ram (1980) & Kehar Singh (1988). Judicial powers (non-binding SC advice, 2 mo civil notice). Art 73: Union exec power.' },
+      { label: '08. 15 Presidents & 15 VPs (2025)', detail: 'Rajendra Prasad longest; Zakir Husain & Fakhruddin died (B.D. Jatti acted); Reddy unopposed; Murmu 1st Tribal/15th Pres. VPs: Krishan Kant died; Hamid Ansari (2007–17, 3 Pres); Jagdeep Dhankhar (2022–25); C.P. Radhakrishnan (2025–Present).' }
     ],
-    summaryNote: 'Trick for Articles 52-62: "PrEEM TReQing pe chalna hai, so Come In Time". Pardons: Art 72 (President) vs Art 161 (Governor).'
+    summaryNote: 'Lecture 11 Complete: 9 Modules, 4 Diagrams, 25 MCQs — PrEEM TReQing (Art 52–62), 1969 Chain, Maru Ram & Kehar Singh, 15 Presidents, 15 VPs (C.P. Radhakrishnan 2025–Present) & Art 73.'
   },
   {
     id: 'ga-polity-parliament-part1',
