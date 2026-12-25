@@ -23,6 +23,7 @@ import {
   Flame,
   Award,
   Layers,
+  Landmark,
   HelpCircle,
   BookMarked,
   Filter,
@@ -421,6 +422,7 @@ const DEFAULT_VOCAB_DATA: VocabItem[] = [
 interface GaTopic {
   id: string;
   subject: 'Polity' | 'History' | 'Economics' | 'Geography' | 'Science' | 'Static GK';
+  subCategory?: 'Ancient History' | 'Medieval History' | 'Modern History';
   title: string;
   badge: string;
   keyPoints: { label: string; detail: string }[];
@@ -1399,6 +1401,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-stone-age',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Stone Age (Pre-History & Chalcolithic)',
     badge: 'Chapter 01 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1425,6 +1428,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-indus-valley-civilization',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Indus Valley Civilization (Harappan)',
     badge: 'Chapter 02 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1450,6 +1454,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-vedic-age',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Vedic Age (Early & Later Vedic)',
     badge: 'Chapter 03 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1474,6 +1479,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-jainism-buddhism',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Jainism & Buddhism',
     badge: 'Chapter 04 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1498,6 +1504,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-mahajanapada-magadha',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Mahajanapada & Magadha',
     badge: 'Chapter 05 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1518,6 +1525,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-maurya-empire',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Maurya Empire',
     badge: 'Chapter 06 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1538,6 +1546,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-post-maurya-empire',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Post-Maurya Empire',
     badge: 'Chapter 07 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1557,6 +1566,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-sangam-age',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Sangam Age',
     badge: 'Chapter 08 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1576,6 +1586,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-gupta-dynasty',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Gupta Dynasty',
     badge: 'Chapter 09 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1594,6 +1605,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-post-gupta-dynasties',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Post-Gupta Dynasties',
     badge: 'Chapter 10 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1613,6 +1625,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-temple-architecture',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Temple Architecture',
     badge: 'Chapter 11 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1632,6 +1645,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga-history-tripartite-and-cholas',
     subject: 'History',
+    subCategory: 'Ancient History',
     title: 'Tripartite Struggle & Cholas',
     badge: 'Chapter 12 • Master Notes',
     chapterTag: 'History Masterclass',
@@ -1650,6 +1664,7 @@ const GA_TOPICS: GaTopic[] = [
   {
     id: 'ga2',
     subject: 'History',
+    subCategory: 'Modern History',
     title: 'Modern Indian Freedom Struggle Milestones',
     badge: '1885 - 1947',
     coverImage: '/ga-covers/freedom-struggle.jpg',
@@ -2398,6 +2413,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   // -------------------------------------------------------------
   const [gaSearch, setGaSearch] = useState('');
   const [gaSubject, setGaSubject] = useState<string>('All');
+  const [historySubCategory, setHistorySubCategory] = useState<'All' | 'Ancient History' | 'Medieval History' | 'Modern History'>('All');
   const [expandedGaId, setExpandedGaId] = useState<string | null>(null);
   const [gaRecallIds, setGaRecallIds] = useState<Record<string, boolean>>({});
   const [gaRevealedPoints, setGaRevealedPoints] = useState<Record<string, boolean>>({});
@@ -2428,14 +2444,19 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const filteredGaTopics = useMemo(() => {
     return GA_TOPICS.filter(item => {
       const matchesSubj = gaSubject === 'All' || item.subject === gaSubject;
+      const matchesHistorySub =
+        gaSubject !== 'History' ||
+        historySubCategory === 'All' ||
+        item.subCategory === historySubCategory;
       const q = gaSearch.toLowerCase().trim();
       const matchesQ = !q ||
         item.title.toLowerCase().includes(q) ||
         item.summaryNote.toLowerCase().includes(q) ||
+        (item.subCategory?.toLowerCase().includes(q) ?? false) ||
         item.keyPoints.some(kp => kp.label.toLowerCase().includes(q) || kp.detail.toLowerCase().includes(q));
-      return matchesSubj && matchesQ;
+      return matchesSubj && matchesHistorySub && matchesQ;
     });
-  }, [gaSubject, gaSearch]);
+  }, [gaSubject, historySubCategory, gaSearch]);
 
   // Preload & decode GA chapter cover posters when GA tab is active
   useEffect(() => {
@@ -5246,6 +5267,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     onClick={() => {
                       soundManager.playClick();
                       setGaSubject(subj);
+                      if (subj !== 'History') {
+                        setHistorySubCategory('All');
+                      }
                     }}
                     className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer whitespace-nowrap shrink-0 border ${
                       isSelected
@@ -5267,6 +5291,56 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
             </div>
           </div>
 
+          {/* History-Only Sub-Category Bar (Ancient / Medieval / Modern) */}
+          {gaSubject === 'History' && (
+            <div
+              role="tablist"
+              aria-label="History sub-categories"
+              className="wc-toolbar flex flex-wrap items-center justify-between gap-2.5 p-2.5 sm:px-3.5 rounded-2xl bg-white dark:bg-[#1B1B1B] border border-slate-200/80 dark:border-white/[0.08] shadow-[0_1px_2px_rgba(15,23,42,0.04)]"
+            >
+              <div className="flex items-center gap-2 text-[11px] font-black uppercase tracking-wider text-slate-500 dark:text-zinc-400 px-1">
+                <Landmark className="wc-accent-icon w-3.5 h-3.5 text-[#EA580C] dark:text-[#FCEB3A]" />
+                <span>History Era</span>
+              </div>
+              <div className="flex flex-wrap items-center gap-1.5">
+                {(['All', 'Ancient History', 'Medieval History', 'Modern History'] as const).map(era => {
+                  const historyAll = GA_TOPICS.filter(t => t.subject === 'History');
+                  const count = era === 'All'
+                    ? historyAll.length
+                    : historyAll.filter(t => t.subCategory === era).length;
+                  const isActive = historySubCategory === era;
+                  return (
+                    <button
+                      key={era}
+                      role="tab"
+                      aria-selected={isActive}
+                      type="button"
+                      onClick={() => {
+                        soundManager.playClick();
+                        setHistorySubCategory(era);
+                        setExpandedGaId(null);
+                      }}
+                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer whitespace-nowrap shrink-0 border ${
+                        isActive
+                          ? 'wc-active-pill bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white border-[#C2410C]/40 shadow-sm'
+                          : 'wc-inactive-pill bg-slate-50 dark:bg-white/[0.04] text-slate-700 dark:text-zinc-300 border-slate-200/80 dark:border-white/[0.08] hover:border-orange-300 dark:hover:border-amber-400/35 hover:bg-white dark:hover:bg-white/[0.08]'
+                      }`}
+                    >
+                      <span>{era}</span>
+                      <span className={`px-1.5 py-0.2 rounded-md text-[10px] font-mono tabular-nums font-bold ${
+                        isActive
+                          ? 'wc-active-count bg-white/22 text-white'
+                          : 'wc-inactive-count bg-slate-200/75 dark:bg-white/10 text-slate-600 dark:text-zinc-300'
+                      }`}>
+                        {count}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
           {/* Results Summary Header */}
           <div className="flex items-center justify-between gap-2 px-1">
             <div className="flex items-center gap-2 text-xs font-semibold text-slate-600 dark:text-zinc-400">
@@ -5275,14 +5349,16 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 Showing <strong className="wc-word-title text-slate-900 dark:text-white font-bold tabular-nums">{filteredGaTopics.length}</strong>{' '}
                 {filteredGaTopics.length === 1 ? 'chapter' : 'chapters'}
                 {gaSubject !== 'All' ? ` in ${gaSubject}` : ''}
+                {gaSubject === 'History' && historySubCategory !== 'All' ? ` • ${historySubCategory}` : ''}
               </span>
             </div>
-            {(gaSubject !== 'All' || gaSearch.trim()) && (
+            {(gaSubject !== 'All' || historySubCategory !== 'All' || gaSearch.trim()) && (
               <button
                 type="button"
                 onClick={() => {
                   soundManager.playClick();
                   setGaSubject('All');
+                  setHistorySubCategory('All');
                   setGaSearch('');
                 }}
                 className="wc-eyebrow text-xs font-bold text-[#C2410C] dark:text-amber-400 hover:underline cursor-pointer"
@@ -5294,16 +5370,24 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
 
           {/* GA Chapter Library: Poster Cards (Polity & History) + Classic Cards (Other Subjects) */}
           {filteredGaTopics.length === 0 ? (
-            <div className="wc-flashcard p-10 sm:p-12 text-center rounded-3xl bg-white dark:bg-[#111319] border border-dashed border-slate-300 dark:border-white/[0.12] space-y-3">
-              <div className="w-12 h-12 rounded-2xl bg-orange-50 dark:bg-orange-500/12 text-[#EA580C] dark:text-amber-400 flex items-center justify-center mx-auto border border-orange-200/70 dark:border-orange-400/20">
-                <Search className="w-5 h-5" />
+            <div className="wc-flashcard p-10 sm:p-12 text-center rounded-3xl bg-white dark:bg-[#1B1B1B] border border-dashed border-slate-300 dark:border-white/[0.12] space-y-3">
+              <div className="w-12 h-12 rounded-2xl bg-orange-50 dark:bg-[#FCEB3A]/12 text-[#EA580C] dark:text-[#FCEB3A] flex items-center justify-center mx-auto border border-orange-200/70 dark:border-[#FCEB3A]/25">
+                {gaSubject === 'History' && historySubCategory !== 'All' && !gaSearch.trim() ? (
+                  <Landmark className="w-5 h-5" />
+                ) : (
+                  <Search className="w-5 h-5" />
+                )}
               </div>
               <div className="space-y-1">
                 <h3 className="wc-word-title text-base font-extrabold text-slate-900 dark:text-white">
-                  No chapters found
+                  {gaSubject === 'History' && historySubCategory !== 'All' && !gaSearch.trim()
+                    ? `${historySubCategory} notes coming soon`
+                    : 'No chapters found'}
                 </h3>
                 <p className="wc-muted-text text-xs text-slate-500 dark:text-zinc-400 max-w-sm mx-auto">
-                  Try another keyword or switch back to All subjects to browse every master note.
+                  {gaSubject === 'History' && historySubCategory !== 'All' && !gaSearch.trim()
+                    ? `Abhi ${historySubCategory} mein koi notes add nahi kiye gaye hain. PDF upload karte hi yahan chapters dikhne lagenge.`
+                    : 'Try another keyword or switch back to All subjects to browse every master note.'}
                 </p>
               </div>
               <button
@@ -5311,11 +5395,18 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 onClick={() => {
                   soundManager.playClick();
                   setGaSearch('');
-                  setGaSubject('All');
+                  if (gaSubject === 'History' && historySubCategory !== 'All') {
+                    setHistorySubCategory('Ancient History');
+                  } else {
+                    setGaSubject('All');
+                    setHistorySubCategory('All');
+                  }
                 }}
                 className="wc-primary-btn mt-1 px-4 py-2 rounded-xl bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white text-xs font-bold cursor-pointer active:scale-95 transition-all"
               >
-                Show All Chapters
+                {gaSubject === 'History' && historySubCategory !== 'All' && !gaSearch.trim()
+                  ? 'Browse Ancient History'
+                  : 'Show All Chapters'}
               </button>
             </div>
           ) : (() => {
