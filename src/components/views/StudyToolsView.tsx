@@ -1154,18 +1154,16 @@ const GA_TOPICS: GaTopic[] = [
     coverImage: '/ga-covers/making-of-constitution.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
-      { label: '01. Basics & Forms of Govt', detail: 'Tradition started in USA (1787). Partly rigid & partly flexible. Communist (State owns means of production), Monarchic (King), Totalitarian (North Korea), Oligarchic (Rule of few).' },
-      { label: '02. Early Demand (1928-1935)', detail: '1928: Nehru Report (Motilal Nehru at Lucknow). 1934: M.N. Roy proposed idea of Constituent Assembly. 1935: INC officially demanded Constituent Assembly.' },
-      { label: '03. British Offers Rejected', detail: 'August Offer (1940, Linlithgow), Cripps Proposal (1942), Wavell Plan (1945). All offered Dominion Status, rejected for Purna Swaraj ("Dominion status is dead as a door nail" - Nehru).' },
-      { label: '04. Cabinet Mission & 389 Seats', detail: 'Accepted 1946 Plan (Pethick-Lawrence, Stafford Cripps, A.V. Alexander). 389 Seats (292 Provinces + 4 Chief Commissioners ABCD + 93 Princely States). 1 Seat per 10 Lakh. INC won 208, ML 73.' },
-      { label: '05. Interim Govt (2 Sept 1946)', detail: 'All 13 Portfolios: Nehru (Ext. Affairs), Patel (Home/IB), Rajendra Prasad (Food/Agri), Liaquat Ali Khan (Finance), Baldev Singh (Defence), Jagjivan Ram (Labour).' },
-      { label: '06. Objective Resolution & Committees', detail: 'Moved 13 Dec 1946 by Nehru, accepted 22 Jan 1947 (became Preamble). 8 Major Committees (Union/States = Nehru, Steering/Rules = Prasad, Provinces/FR = Patel).' },
-      { label: '07. Drafting Committee (29 Aug 1947)', detail: '7 Members chaired by Dr. B.R. Ambedkar ("Modern Manu"). Mitter replaced by Madhava Rau, Khaitan replaced by Krishnamachari. Ambedkar elected from Bengal then Bombay.' },
-      { label: '08. Sessions & Commencements', detail: '11 Sessions (165 Days), 2 Yrs 11 Mos 18 Days, ₹64 Lakhs. Adopted 26 Nov 1949 (Constitution Day). Enforced 26 Jan 1950 (Republic Day, 20 yrs after 1930 Purna Swaraj Day).' },
-      { label: '09. Working & Dual Role of Assembly', detail: '1st meeting 9 Dec 1946 (Sinha temp, Prasad permanent). Dual Role: Constitution Making (Rajendra Prasad) vs Law Making (G.V. Mavalankar, 1st Speaker of Lok Sabha).' },
-      { label: '10. Significant Facts & 15 Women', detail: 'B.N. Rau (Legal Advisor), S.N. Mukherjee (Chief Draftsman), Raizada (English Calligraphy), Vaidya (Hindi Calligraphy), 284 Signers including 15 Women (Amrit Kaur, Sucheta Kripalani, Sarojini Naidu).' }
+      { label: '01. Basics, 4 Govt Forms & Timeline', detail: 'USA Constitution (1787; Ind. 4 Jul 1776). Communist, Oligarchic, Monarchic, Totalitarian. 1928 Nehru Report (Motilal Nehru), 1934 M.N. Roy, 1935 INC demand, 1938 J.L. Nehru adult franchise declaration.' },
+      { label: '02. British Offers & Cabinet Mission', detail: 'August Offer (1940), Cripps (1942 — Gandhi: "post-dated cheque on a crashing bank"), Wavell Plan (1945). Cabinet Mission (1946: Pethick-Lawrence, Cripps, Alexander). 389 seats = 296 Elected (292 Gov + 4 CC) + 93 Princely.' },
+      { label: '03. Elections, Praja Mandal & Interim', detail: 'PR + STV (Jul–Aug 1946): INC 208, ML 73, Ind 15. After partition: 299 (229 Elected + 70 Nominated). Praja Mandal (1920s–40s). Interim Govt: announced 24 Aug, formed 2 Sept 1946 (Wavell → Mountbatten; C-in-C Auchinleck).' },
+      { label: '04. 13 Portfolios & Objective Res.', detail: 'All 13 Interim Ministers incl. Nehru (Ext Affairs), Patel (Home/IB), Prasad (Agri), Liaquat (Finance), Jogendra Nath Mandal (Law), Bhabha (Works/Mines). 1st meeting 9 Dec 1946 (211/207); Dual role (Prasad / Mavalankar). Objective Res: 13 Dec 1946 → 22 Jan 1947.' },
+      { label: '05. 8 Major & 13 Minor Committees', detail: 'Major: Nehru (Union Powers/Const/States), Patel (Provincial/Advisory "Bismarck"), Ambedkar (Drafting), Prasad (Rules/Steering) + 3 sub-comm (Kripalani, Mukherjee, Thakkar). All 13 Minor incl. S.K. Dhar, S. Varadachariar, Usha Nath Sen.' },
+      { label: '06. Drafting, 3 Drafts & Readings', detail: '29 Aug 1947 (7 members, 141 days; Mitter→N. Madhav Rau, Khaitan→TTK). B.N. Rau (Advisor), S.N. Mukherjee (Chief Draftsman). Drafts: 21 Feb, 21 Oct, 4 Nov 1948. Readings: 1st (5d), 2nd (11m 2d), 3rd (26 Nov 1949). 11 sessions (165d), ₹64L, 2Y 11M 18D.' },
+      { label: '07. Enforcement & Key Facts', detail: '26 Jan 1950 (1930 Purna Swaraj Day). Early 26 Nov 1949: Art 5–9, 324–329, Provisional Parliament. Original: 395 Art, 8 Sch, 22 Parts. Flag (22 Jul 1947, Pingali Venkayya 3:2), Anthem/Song (24 Jan 1950), Somnath Lahiri (Samyobad), H.M. Seervai, 12 Volumes.' },
+      { label: '08. Calligraphers & Female Members', detail: 'English: Prem Bihari Narain Raizada; Hindi: Vasant Krishan Vaidya; Decorated: Nand Lal Bose & Beohar Rammanohar Sinha; Sec: H.V.R. Iyengar; Symbol: Elephant. Women: Rajkumari Amrit Kaur, Sucheta Kripalani, Sarojini Naidu.' }
     ],
-    summaryNote: 'Trick for 4 Chief Commissioner Provinces: "ABCD" (Ajmer-Marwar, Baluchistan, Coorg, Delhi). After Partition, seats reduced from 389 to 299.'
+    summaryNote: 'Latest Edition (Pages 2–9): 389 → 299 seats (229E+70N). 8 Major + 13 Minor Committees. 3 Drafts & 3 Readings. 284 signers (15 women), ₹64 Lakhs, 12 Volumes. Flag = 22 Jul 1947 (3:2); Symbol = Elephant.'
   },
   {
     id: 'ga-polity-salient-features-constitution',
