@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post-Maurya Empire (Ancient History) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-coins"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Ancient History • Complete Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Post-Maurya Empire</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search ruler, inscription, art..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya table row par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% Complete 9-Page PDF Coverage • Hinglish Notes
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Ancient History: <span class="text-gold underline decoration-olive">Post-Maurya Empire</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Shunga, Kanva, Satavahana &amp; Chedi</strong> se lekar Central Asian powers (<strong class="text-gold">Indo-Greeks, Shakas, Parthians, Kushans</strong>) tak — Garuda Pillar, Sudarshana Lake, Saka &amp; Vikram Samvat, Silk Route, Charaka/Sushruta aur <strong class="text-gold">Gandhara vs Mathura Art</strong>!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Shunga: <strong>185 BCE</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Vikram Samvat: <strong>57 BC</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Shaka Era: <strong>78 AD</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> Art Schools</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-archway"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 07 • POST-MAURYA</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Indigenous + Central Asian Eras</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Satavahanas</span><span class="text-sm font-extrabold">60 BC–225 AD</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Kanishka</span><span class="text-sm font-extrabold">127–150 AD</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">1st Gold Coins</span><span class="text-sm font-extrabold">Indo-Greeks</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Purest Gold</span><span class="text-sm font-extrabold">Kanishka</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2></div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">9 Modules + 22 SSC PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">01</span><h3 class="font-bold text-xs sm:text-sm">Shunga &amp; Kanva</h3><p class="text-[11px] text-olive mt-0.5">Pushyamitra, Yajnas, Vasudeva</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">02</span><h3 class="font-bold text-xs sm:text-sm">Satavahana Dynasty</h3><p class="text-[11px] text-olive mt-0.5">Simuka, Gautamiputra, lead coins</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">03</span><h3 class="font-bold text-xs sm:text-sm">Amaravati &amp; Chedi</h3><p class="text-[11px] text-olive mt-0.5">Art phase, symbols, Kharavela</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">04</span><h3 class="font-bold text-xs sm:text-sm">Indo-Greeks &amp; Heliodorus</h3><p class="text-[11px] text-olive mt-0.5">Menander, gold coins, Garuda Pillar</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">05</span><h3 class="font-bold text-xs sm:text-sm">Shakas &amp; Samvats</h3><p class="text-[11px] text-olive mt-0.5">Rudradaman, Sudarshana, 57 BC</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">06</span><h3 class="font-bold text-xs sm:text-sm">Parthians &amp; Kushans</h3><p class="text-[11px] text-olive mt-0.5">St. Thomas, Silk Route, Kanishka</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">07</span><h3 class="font-bold text-xs sm:text-sm">Satrap, Lit &amp; Medicine</h3><p class="text-[11px] text-olive mt-0.5">Strategos, Charaka, Sushruta</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">08</span><h3 class="font-bold text-xs sm:text-sm">Gandhara vs Mathura</h3><p class="text-[11px] text-olive mt-0.5">8-point art contrast table</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">09</span><h3 class="font-bold text-xs sm:text-sm">Coins &amp; Inscriptions Hub</h3><p class="text-[11px] text-olive mt-0.5">Quick cheat-sheet revision</p></button>
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">★</span><h3 class="font-bold text-xs sm:text-sm">22 SSC PYQ Quiz</h3><p class="text-[11px] text-cream/80 mt-0.5">Score &amp; Hinglish explanations</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: SHUNGA & KANVA -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 2 • Indigenous Successors</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Shunga (185 BCE) &amp; Kanva Dynasties</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-xs sm:text-sm mb-5">
+                <div class="lg:col-span-7 sub-card p-5 rounded-xl space-y-2 border-t-4 border-t-gold">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Pushyamitra Shunga (185 BCE)</span>
+                    <p>• Founder; Capital: <strong>Vidisha (MP)</strong> (main capital: <strong>Pataliputra</strong>).</p>
+                    <p>• Followed Brahmanism (devotee of Shiva) &amp; also gave patronage to Buddhism.</p>
+                    <p>• Son: <strong>Agnimitra</strong> — Kalidasa's play <strong class="quiz-item">"Malavikagnimitra"</strong> (love story of Agnimitra &amp; Malavika).</p>
+                    <p>• Per <strong>Patanjali's <em>Mahabhashya</em></strong> (contemporary): performed <strong>2 Ashvamedha Yajnas</strong> (also in <strong>Ayodhya inscription</strong> by <strong>Dhanadeva</strong> of Kosala).</p>
+                    <p>• <strong>Dhanabhuti</strong> expanded <strong>Bharhut Stupa (MP)</strong>. Last ruler: <strong class="quiz-item">Devabhuti</strong> (assassinated by commander-in-chief Vasudeva).</p>
+                </div>
+                <div class="lg:col-span-5 sub-card p-5 rounded-xl space-y-2 border-t-4 border-t-dark bg-gold/15">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">Kanva Dynasty</span>
+                    <p>• Founder: <strong class="quiz-item">Vasudeva Kanva</strong></p>
+                    <p>• Capital: <strong>Pataliputra</strong> | Religion: <strong>Brahmin dynasty</strong></p>
+                    <p>• Known as <strong class="quiz-item">"Shungabhritya"</strong> (<em>Servants of the Shungas</em>).</p>
+                    <hr class="border-olive/40 my-2">
+                    <p><strong>3 Vedic Yajnas:</strong><br>• <strong>Ashvamedha:</strong> Expansion / Chakravartin Samrat<br>• <strong>Rajasuya:</strong> Coronation / legitimacy<br>• <strong>Vajapeya:</strong> Valor, chariot race &amp; Somarasa (<em>"drink of strength"</em>)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: SATAVAHANA -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • Deccan Power (60 BCE–225 CE)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Satavahana Dynasty (Andhra / Andhrabhritya)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Overview</span>
+                    <p>• Founder: <strong class="quiz-item">Simuka</strong> (<strong>Naneghat inscription</strong>, MH).</p>
+                    <p>• Capital: <strong>Paithan / Pratishthana (MH)</strong>.</p>
+                    <p>• <strong>Matriarchal</strong> naming; <strong>Prakrit</strong> lang; districts = <strong>Ahara / Rashtra</strong>.</p>
+                    <p>• <strong>1st to grant land</strong> to Brahmanas &amp; Buddhist monks. Port: <strong>Ghantasala (AP)</strong>.</p>
+                    <p>• Coins: <strong class="quiz-item">Lead coins</strong> (Roman trade), copper, bronze, potin.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">Satakarni I (70–60 BC)</span>
+                    <p>• Described by wife <strong>Nayanika</strong> in <strong>Nashik inscription</strong> as <strong class="quiz-item">Dakshinapathapati</strong> (Lord of Deccan).</p>
+                    <p>• Also mentioned in <strong>Hathigumpha inscription</strong>.</p>
+                    <p>• Vashishthiputra Pulumavi was defeated by Saka ruler <strong>Rudradaman I</strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl space-y-1.5 bg-gold/20 border-dark">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">Gautamiputra Satakarni (106–130 AD)</span>
+                    <p>• Titles: <strong class="quiz-item">Ekabrahmana / Kshatriya-darpa-mardana</strong>.</p>
+                    <p>• Defeated Saka <strong>Kshatrapa Nahapana</strong> (<strong>Nashik inscription</strong> by mother <strong>Gautami Balashri</strong>).</p>
+                    <p>• Defeated by <strong>Rudradaman I</strong> (Junagadh inscription). Practiced <strong>endogamy</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: AMARAVATI, SYMBOLS & CHEDI -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 4–5 • Art, Symbols &amp; Kalinga</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Satavahana Architecture, Amaravati Art &amp; Chedi Dynasty</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-xs sm:text-sm">
+                <div class="lg:col-span-7 space-y-3">
+                    <div class="sub-card p-4 rounded-xl"><strong>Architecture:</strong> Chaityas &amp; Viharas at <strong>Bhaja, Kanheri, Karla (MH)</strong>; initial <strong>Ajanta Caves</strong>; Stupas at <strong>Amaravati &amp; Nagarjunakonda (AP)</strong>.</div>
+                    <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>Amaravati School of Art:</strong> Krishna–Godavari valley (Satavahana &amp; Ikshvaku); <strong class="quiz-item">marble-like white limestone</strong>; intricate narrative Jataka carvings.</div>
+                    <div class="sub-card p-4 rounded-xl"><strong>Symbolic (Hinayana) → Anthropomorphic (Mahayana):</strong> Early Sanchi/Bharhut/Amaravati used empty throne, footprints, Bodhi tree, Dharmachakra. Under <strong>Kushan/Kanishka</strong>, 1st human-form Buddha statues appeared in Mathura &amp; Gandhara, later Amaravati.</div>
+                </div>
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-2">
+                    <span class="px-2.5 py-0.5 rounded bg-gold text-dark font-extrabold text-xs uppercase">Chedi Dynasty (100–1 BCE)</span>
+                    <h3 class="font-serif font-bold text-xl text-gold mt-1">King Kharavela</h3>
+                    <p>• Region: <strong>Kalinga (Odisha)</strong> | Capital: <strong class="text-gold quiz-item">Shuktimati</strong></p>
+                    <p>• Associated with <strong class="text-gold quiz-item">Hathigumpha inscription</strong> (Prakrit lang, Brahmi script) at <strong>Udayagiri–Khandagiri twin hills</strong>, Bhubaneswar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: INDO-GREEKS & GARUDA PILLAR -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 5–6 • Central Asian Contacts</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Indo-Greeks (Bactrians) &amp; Garuda Pillar Inscription</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-xs sm:text-sm">
+                <div class="lg:col-span-7 sub-card p-5 rounded-xl space-y-1.5">
+                    <p><strong>Reasons for Invasions (~200 BCE):</strong> Construction of <strong>Great Wall of China</strong> &amp; weakening of <strong>Seleucid Empire</strong>.</p>
+                    <p>• <strong>1st to cross Hindu Kush</strong> mountains; Bactrians = Indo-Greeks.</p>
+                    <p>• Famous ruler: <strong class="quiz-item">Menander / Milinda</strong> (embraced Buddhism; <em>Milindapanho</em> with <strong>Nagasena</strong>; capital <strong>Sialkot</strong>).</p>
+                    <p>• <strong>1st to introduce gold coins</strong> &amp; <strong>portrait coins</strong> attributable to kings.</p>
+                    <p>• <strong>Demetrius:</strong> Issued <strong>bilingual</strong> inscribed coins.</p>
+                    <p>• Introduced <strong>Hellenistic art</strong> (Gandhara) — curly hair &amp; meditative face inspired by Greek god <strong class="quiz-item">'Apollo'</strong>.</p>
+                </div>
+                <div class="lg:col-span-5 trick-box p-5 rounded-xl space-y-2">
+                    <span class="text-xs font-extrabold uppercase text-gold">Garuda Pillar (Besnagar / Vidisha, MP)</span>
+                    <p>• Erected by <strong class="text-gold quiz-item">Heliodorus</strong> (ambassador of Indo-Greek king <strong>Antialcidas</strong> of Taxila).</p>
+                    <p>• In honor of <strong>Lord Vasudeva (Vishnu)</strong> during 14th year of Shunga ruler <strong class="text-gold quiz-item">Bhagabhadra</strong>.</p>
+                    <p>• Heliodorus called himself <em>'Bhagavata' (Paramabhagavata)</em> &amp; Vasudeva <em>'Devadevasa'</em>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: SHAKAS & SAMVATS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 6 • Western Satraps &amp; Calendars</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Shakas, Rudradaman I, Sudarshana Lake &amp; Samvats</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Shakas (Scythians)</span>
+                    <p>Western Satraps / Kshatrapas. <strong>5 branches</strong> (Western branch ruled till 4th C AD). Defeated by <strong>Yuezhi</strong> before India. <strong>Shaka Samvat</strong> = India's national solar calendar (Gazette of India).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl space-y-1.5 bg-gold/20 border-dark">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">Rudradaman I (130–150 AD)</span>
+                    <p>Kardamaka ruler. <strong>Junagadh inscription:</strong> India's <strong class="quiz-item">1st extensive pure Sanskrit inscription</strong> (Brahmi script) — vs Hathigumpha (Prakrit, Brahmi). Defeated Satavahana ruler Pulumavi.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">Vikramaditya Paramara (57 BC)</span>
+                    <p>Ujjain ruler defeated Shakas in <strong class="quiz-item">57 BC</strong> → began <strong>Vikram Samvat</strong> (<code>AD + 57</code>; e.g. <code>2026 + 57 = 2083</code>).</p>
+                </div>
+            </div>
+            <div class="bg-dark text-cream p-4 rounded-xl border-2 border-gold text-xs sm:text-sm">
+                <strong class="text-gold">Sudarshana Lake (Junagadh, GJ) 4-Ruler Chain:</strong>
+                Built by <strong>Pushyagupta</strong> (Chandragupta Maurya) → Repaired by <strong>Tushaspha</strong> (Ashoka) → Renovated by <strong>Rudradaman I</strong> → Renovated by <strong>Skandagupta</strong>.
+            </div>
+        </section>
+
+        <!-- MODULE 06: PARTHIANS & KUSHANS -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 7 • Silk Route Empire</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Parthians &amp; Kushans (Kanishka the Great)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-xs sm:text-sm">
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl space-y-1.5">
+                    <p><strong>Parthians:</strong> <strong class="quiz-item">Saint Thomas</strong> (disciple of Jesus) visited India during Indo-Parthian ruler <strong class="quiz-item">Gondophernes</strong>.</p>
+                    <hr class="border-olive/40 my-2">
+                    <p><strong>Kushans (1st–3rd C CE):</strong> Also <strong>Yuezhi / Tocharians</strong>. Capitals: <strong>Purushapura (Peshawar)</strong> → <strong>Mathura</strong>.</p>
+                    <p>• Title: <strong class="quiz-item">Devaputra</strong> (<em>Sons of Gods</em>) | Mathura statues found.</p>
+                    <p>• <strong>Largest number of gold coins</strong>; controlled <strong>Silk Route</strong> (China–India–Rome). Foreign invaders called <em>'Mlechchha'</em>.</p>
+                    <p>• <strong>Kadphises:</strong> 1. Kujula → 2. Vima → Kanishka (son of Vima).</p>
+                </div>
+                <div class="lg:col-span-6 bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-2">
+                    <span class="px-2.5 py-0.5 rounded bg-gold text-dark font-extrabold text-xs uppercase">Kanishka (127–150 AD)</span>
+                    <p>• Started <strong class="text-gold quiz-item">Saka Era (78 AD)</strong> — adopted by Govt. of India.</p>
+                    <p>• Issued the <strong class="text-gold quiz-item">purest gold coins</strong>.</p>
+                    <p>• Called <strong class="text-gold quiz-item">"Second Ashoka"</strong> | Patronized <strong>4th Buddhist Council (72 AD)</strong>.</p>
+                    <p>• Info from <strong class="text-gold quiz-item">Rabatak Inscription</strong> (Afghanistan, 2nd C AD, <strong>Bactrian language</strong>).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: POLITY, LIT & SCIENCE -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 8 • Culture, Science &amp; Governance</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Satrap System, Impact, Literature &amp; Ayurveda</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>Society &amp; Satrap System:</strong> Red clay pottery; turban &amp; sherwani; equestrian tech. Satraps = <em>"Strategos"</em> (military generals). Provincial head = <strong>Mahakshatrapa</strong>; lower = <strong>Kshatrapa</strong>.</div>
+                <div class="sub-card p-4 rounded-xl"><strong>Literature:</strong><br>• <strong>Buddhacharita:</strong> Ashvaghosha<br>• <strong>Mahavastu &amp; Divyavadana</strong><br>• <strong>Kamasutra:</strong> Vatsyayana</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark"><strong>Science &amp; Medicine:</strong><br>• <strong>Charaka Samhita</strong> (1st–2nd C CE): <strong>Charaka</strong> (<em>Father of Medicine</em>)<br>• <strong>Agnivesha Tantra</strong> (lost text, 3rd–2nd C BCE)<br>• <strong>Sushruta:</strong> <em>Father of Surgery</em></div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: GANDHARA VS MATHURA -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 8–9 • Master Art Contrast</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Gandhara School vs Mathura School of Art</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead><tr class="bg-dark text-gold uppercase text-xs"><th class="p-3 border-b-2 border-gold">Feature</th><th class="p-3 border-b-2 border-gold">Gandhara Art</th><th class="p-3 border-b-2 border-gold">Mathura Art</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Origin</td><td class="p-2.5">Initiated by Indo-Greeks (Hellenistic)</td><td class="p-2.5">Indigenous (developed by Kushans)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Religion / Themes</td><td class="p-2.5">Buddhist visual art</td><td class="p-2.5">Hinduism + Jainism + Buddhism</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Focus / Mudra</td><td class="p-2.5">Exquisite detailing</td><td class="p-2.5">Mainly <strong>Abhaya Mudra</strong> (fearlessness)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Eyes</td><td class="p-2.5 quiz-item font-bold">Half-closed</td><td class="p-2.5 quiz-item font-bold">Open</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Halo</td><td class="p-2.5">Not well-developed</td><td class="p-2.5">Well-developed</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Material</td><td class="p-2.5 quiz-item font-extrabold">Grey Schist</td><td class="p-2.5 quiz-item font-extrabold">Red Sandstone</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Robe / Clothing</td><td class="p-2.5">Opaque</td><td class="p-2.5">Transparent</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Facial Expression</td><td class="p-2.5">Calm, serious, emotionless (meditation)</td><td class="p-2.5">Cheerful, slight smile, inner energy</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 09: CHEAT SHEET -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Quick Revision</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Gold Coins &amp; Inscriptions Rapid Cheat-Sheet</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>Coins Comparison:</strong><br>• <strong>Lead coins:</strong> Satavahanas<br>• <strong>1st gold coins &amp; portraits:</strong> Indo-Greeks<br>• <strong>Largest number of gold coins:</strong> Kushans<br>• <strong>Purest gold coins:</strong> Kanishka</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>Key Inscriptions:</strong><br>• <strong>Ayodhya (Dhanadeva):</strong> Pushyamitra's 2 Ashvamedhas<br>• <strong>Nashik (Gautami Balashri):</strong> Nahapana defeat<br>• <strong>Hathigumpha (Prakrit/Brahmi):</strong> Kharavela<br>• <strong>Junagadh (1st pure Sanskrit/Brahmi):</strong> Rudradaman I<br>• <strong>Rabatak (Bactrian):</strong> Kanishka</div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 22 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (22 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 22</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Ancient History • Post-Maurya Empire Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">100% Zero-Omission Study Guide • Crafted for Fast Revision</span>
+        </div>
+    </footer>
+
+    <script>
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. Who founded the Shunga dynasty in 185 BCE?", options: ["Agnimitra", "Pushyamitra Shunga", "Devabhuti", "Vasudeva Kanva"], answer: 1, exp: "Pushyamitra Shunga ne 185 BCE mein sthapna ki (capital Vidisha/Pataliputra)." },
+            { q: "2. Kalidasa's play 'Malavikagnimitra' narrates the love story of which Shunga prince?", options: ["Devabhuti", "Agnimitra", "Bhagabhadra", "Dhanabhuti"], answer: 1, exp: "Agnimitra (Pushyamitra ka beta) aur Malavika ki prem kahani." },
+            { q: "3. Which text by Patanjali mentions Pushyamitra's two Ashvamedha Yajnas?", options: ["Arthashastra", "Mahabhashya", "Indica", "Mudrarakshasa"], answer: 1, exp: "Patanjali (contemporary) ki Mahabhashya aur Dhanadeva ka Ayodhya inscription dono confirm karte hain." },
+            { q: "4. The Kanva dynasty was called 'Shungabhritya', which means:", options: ["Enemies of Shungas", "Servants of the Shungas", "Priests of Kalinga", "Lords of Deccan"], answer: 1, exp: "Vasudeva Kanva ne Devabhuti ko maar kar Kanva dynasty sthapit ki." },
+            { q: "5. Who founded the Satavahana dynasty?", options: ["Satakarni I", "Simuka Satavahana", "Gautamiputra", "Pulumavi"], answer: 1, exp: "Simuka Satavahana (Naneghat inscription, MH). Capital: Paithan / Pratishthana." },
+            { q: "6. Which dynasty FIRST started granting land to Brahmanas & Buddhist monks?", options: ["Mauryas", "Satavahanas", "Shungas", "Kushans"], answer: 1, exp: "Satavahanas ne sabse pehle land grants aur lead coins (Roman trade) shuru kiye." },
+            { q: "7. Which inscription describes Gautamiputra Satakarni's victory over Nahapana?", options: ["Junagadh", "Nashik (Gautami Balashri)", "Hathigumpha", "Rabatak"], answer: 1, exp: "Unki maa Gautami Balashri dwara Nashik inscription mein unka zikr hai." },
+            { q: "8. The Amaravati School of Art mainly used which material?", options: ["Grey schist", "Red sandstone", "White marble-like limestone", "Terracotta"], answer: 2, exp: "Amaravati = white limestone. Gandhara = grey schist. Mathura = red sandstone." },
+            { q: "9. The Hathigumpha inscription belongs to which Chedi ruler of Kalinga?", options: ["Bhagabhadra", "King Kharavela", "Rudradaman I", "Nahapana"], answer: 1, exp: "King Kharavela (Udayagiri–Khandagiri hills, Odisha; Prakrit/Brahmi)." },
+            { q: "10. Who were the FIRST rulers to introduce gold coins and portrait coins in India?", options: ["Kushans", "Indo-Greeks", "Shakas", "Satavahanas"], answer: 1, exp: "Indo-Greeks = 1st gold & portrait coins. Kushans = largest number. Kanishka = purest." },
+            { q: "11. Who erected the Garuda Pillar at Besnagar (Vidisha, MP)?", options: ["Menander", "Heliodorus", "Demetrius", "Gondophernes"], answer: 1, exp: "Antialcidas ke ambassador Heliodorus ne Bhagabhadra ke 14th yr mein Vasudeva ke liye banwaya." },
+            { q: "12. Which is India's FIRST extensive inscription in pure Sanskrit (Brahmi script)?", options: ["Hathigumpha", "Junagadh (Rudradaman I)", "Maski", "Sohgaura"], answer: 1, exp: "Rudradaman I ka Junagadh inscription pure Sanskrit mein tha; Hathigumpha Prakrit mein." },
+            { q: "13. Who built the Sudarshana Lake in Junagadh during Chandragupta Maurya's reign?", options: ["Tushaspha", "Pushyagupta", "Skandagupta", "Rudradaman I"], answer: 1, exp: "Built: Pushyagupta (CM) → Repaired: Tushaspha (Ashoka) → Rudradaman I → Skandagupta." },
+            { q: "14. Vikram Samvat began in which year after Vikramaditya defeated the Shakas?", options: ["78 AD", "57 BC", "185 BC", "322 BC"], answer: 1, exp: "Vikram Samvat = 57 BC (AD + 57). Saka Era = 78 AD (Kanishka)." },
+            { q: "15. Saint Thomas came to India during the reign of which Indo-Parthian king?", options: ["Demetrius", "Gondophernes", "Kanishka", "Menander"], answer: 1, exp: "Gondophernes ke samay Saint Thomas Bharat aaye the." },
+            { q: "16. What title did Kushan rulers adopt to reflect divinity?", options: ["Seniya", "Devaputra", "Ekabrahmana", "Ekrat"], answer: 1, exp: "Devaputra (Sons of Gods / King of Kings)." },
+            { q: "17. Which inscription in Afghanistan (Bactrian language) gives info on Kanishka?", options: ["Rabatak Inscription", "Kandahar Bilingual", "Nigali Sagar", "Naneghat"], answer: 0, exp: "Rabatak Inscription (2nd C AD, Bactrian language)." },
+            { q: "18. Who was known as the 'Second Ashoka'?", options: ["Pushyamitra", "Menander", "Kanishka", "Gautamiputra"], answer: 2, exp: "Kanishka (78 AD Saka Era, 4th Buddhist Council, purest gold coins)." },
+            { q: "19. Who wrote 'Charaka Samhita' (Father of Medicine)?", options: ["Sushruta", "Charaka", "Vatsyayana", "Patanjali"], answer: 1, exp: "Charaka (Medicine); Sushruta (Father of Surgery); Vatsyayana (Kamasutra)." },
+            { q: "20. In Gandhara Art, what material is used and what is the style of Buddha's eyes?", options: ["Red sandstone, open", "Grey schist, half-closed", "White limestone, closed", "Bronze, open"], answer: 1, exp: "Gandhara = Grey schist, half-closed eyes, opaque robe, Greek Apollo influence." },
+            { q: "21. Which art school depicted Buddha in Abhaya Mudra with a slight smile & transparent robe?", options: ["Gandhara", "Mathura", "Amaravati", "Sarnath"], answer: 1, exp: "Mathura Art (Red sandstone, open eyes, well-developed halo, Hindu+Jain+Buddhist themes)." },
+            { q: "22. Under the Satrap system, what were provincial military governors called?", options: ["Strategos", "Mahakshatrapa", "Bhojaka", "Sthanika"], answer: 1, exp: "Greek 'Strategos' = Satrap; provincial head = Mahakshatrapa, lower = Kshatrapa." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_post_maurya_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Post_Maurya_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

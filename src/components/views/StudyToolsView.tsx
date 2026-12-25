@@ -589,6 +589,25 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-history-post-maurya-empire') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="pm-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1A151B" />
+            <stop offset="50%" stopColor="#613314" />
+            <stop offset="100%" stopColor="#E0A030" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#pm-bg)" />
+        <circle cx="320" cy="175" r="88" fill="#F6C86E" fillOpacity="0.22" stroke="#FDE68A" strokeWidth="2.5" strokeOpacity="0.65" />
+        <circle cx="320" cy="175" r="70" fill="#B45309" fillOpacity="0.38" stroke="#FEF3C7" strokeWidth="1.4" strokeDasharray="5 4" strokeOpacity="0.7" />
+        <path d="M120 260 Q320 205 520 260" fill="none" stroke="#FEF3C7" strokeWidth="2" strokeOpacity="0.38" />
+        <path d="M90 310 Q320 245 550 310" fill="none" stroke="#FDE68A" strokeWidth="1.6" strokeOpacity="0.3" />
+        <rect x="0" y="318" width="640" height="82" fill="#130E0A" fillOpacity="0.85" />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -1006,6 +1025,25 @@ const GA_TOPICS: GaTopic[] = [
       { label: '09–11. Admin, Provinces & Megasthenes', detail: 'Saptanga (7 elements), 2 courts (Vyavaharika/Pradeshta), 5 taxes (Hiranya/Pranaya/Pindakara/Senabhaktam/Parsvam), 5 provinces, 11 officers, 7 classes (PCS TWO C), ports (Bharuch, Sopara, Tamralipti) + 25 PYQs.' }
     ],
     summaryNote: '4 Ashoka-name edicts: M-N-B-G (Maski, Nettur, Brahmagiri, Gujjara). Megasthenes 7 classes: PCS TWO C. Kalinga = Edict 13; Deciphered = James Prinsep (1837).'
+  },
+  {
+    id: 'ga-history-post-maurya-empire',
+    subject: 'History',
+    title: 'Post-Maurya Empire',
+    badge: 'Chapter 07 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/post_maurya_empire.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Shunga & Kanva', detail: 'Pushyamitra Shunga (185 BCE), Agnimitra (Malavikagnimitra), Patanjali Mahabhashya (2 Ashvamedhas, Ayodhya/Dhanadeva), Bharhut (Dhanabhuti). Vasudeva Kanva ("Shungabhritya").' },
+      { label: '02–03. Satavahanas, Amaravati & Chedi', detail: 'Simuka (Naneghat), Paithan, matriarchal, land grants, lead coins, Gautamiputra Satakarni (Nashik/Nahapana). Amaravati white limestone art. Chedi Kharavela (Hathigumpha).' },
+      { label: '04. Indo-Greeks & Garuda Pillar', detail: 'Menander/Milinda (Milindapanho, Sialkot), 1st gold & portrait coins, Demetrius bilingual. Heliodorus Garuda Pillar (Besnagar/Vidisha, Bhagabhadra).' },
+      { label: '05. Shakas & Sudarshana Lake', detail: 'Rudradaman I Junagadh (1st pure Sanskrit inscription, Brahmi). Sudarshana Lake: Pushyagupta→Tushaspha→Rudradaman I→Skandagupta. Vikram Samvat (57 BC).' },
+      { label: '06. Parthians & Kushans', detail: 'St. Thomas during Gondophernes. Kushans (Yuezhi, Silk Route, Devaputra, largest gold coins). Kanishka: Saka Era 78 AD, purest gold, 4th Council, Rabatak (Bactrian).' },
+      { label: '07–09. Satrap, Science & Gandhara vs Mathura', detail: 'Strategos/Mahakshatrapa, Charaka Samhita, Sushruta, Kamasutra. Gandhara (Grey schist, half-closed, opaque) vs Mathura (Red sandstone, open, Abhaya, transparent) + 22 PYQs.' }
+    ],
+    summaryNote: 'Gold Coins: Indo-Greeks (1st), Kushans (largest no.), Kanishka (purest). Calendars: Vikram Samvat 57 BC vs Saka Era 78 AD.'
   },
   {
     id: 'ga2',
