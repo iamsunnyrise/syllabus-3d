@@ -1226,10 +1226,10 @@ const GA_TOPICS: GaTopic[] = [
       { label: '04. State Chronology & Sikkim', detail: 'Trick: "AAM GUNAH HAI MAIM TUSSI GAO AUR MOJ LO" (1956–87; 53rd/55th/56th CAAs). 1 Nov: 7 States + 2 UTs. Sikkim (Chogyal; 35th CA Art 2A; 36th CA 1975 22nd state). 2000 (CG/UK/JH), 2014 (Telangana).' },
       { label: '05. UTs, Art 239/A/AA & J&K 2019', detail: 'Art 239 (President), 239A (14th CA Puducherry), 239AA (69th CA NCT Delhi: excl. land/police/order). D&NH merged w/ D&D (26 Jan 2020). 31 Oct 2019: J&K/Ladakh UTs, LC abolished, 107 seats (24 PoK).' },
       { label: '06. Special Provisions: Art 371–371J', detail: 'Trick: "N-A-M-A-A-S-M-A-G-K". 371 (Vidarbha/Marathwada/Saurashtra/Kutch), 371A (Nagaland customary law), 371B/C (Assam/Manipur committees), 371D/E (AP/TS & Central Univ), 371J (Kalyana-Karnataka).' },
-      { label: '07. Part II: Citizenship (Art 5–11)', detail: 'Preserved reference: Single Citizenship (UK). Art 5 (Domicile), Art 6–7 (Pak migrants), Art 8 (PIO), Art 9 (No dual citizenship), Art 10 (Continuance), Art 11 (Parliament power).' },
-      { label: '08. Citizenship Act 1955 & CAA 2019', detail: 'Jus Soli/Sanguinis; BRAND (5 acquire: Reg 7y, Nat 12y+8th Sch); 3 lose (Renunciation, Termination, Deprivation). CAA 2019: 6 communities, BAP, cutoff 31 Dec 2014, Nat 6 yrs.' }
+      { label: '07. Part II: Art 5–11 & Permit System', detail: 'Single Citizenship (UK). Art 5 (Domicile), Art 6 (Pak→IN before 19 Jul 1948, Permit), Art 7 (IN→Pak after 1 Mar 1947), Art 8 (Embassy reg.), Art 9 (No dual), Art 10 (Continuance), Art 11 (Parliament).' },
+      { label: '08. 1955 Act, OCI, CAA 2019, 6A & NRC', detail: 'Sec 3–10 (Jus Soli <1 Jul 1987, Sanguinis >3 Dec 2004, 3rd Sch, CAA 2003 NRC base, Sec 10: 7y/2y in 5y). OCI (2005/PIO merge 2015). CAA 2019 (Sec 6B, 31 Dec 2014, 5y vs 11y). Assam Accord Sec 6A (24 Mar 1971); NRC (1951 / 31 Aug 2019); President (IN vs USA).' }
     ],
-    summaryNote: 'Latest Lecture 4 Update (Part I Pages 2–7): 5th/9th/100th CAAs, 53rd/55th/56th CAAs, 1 Nov (7 States+2 UTs), Art 239/A/AA, J&K 107/24 PoK & Art 371–371J. Part II (Citizenship) preserved intact.'
+    summaryNote: 'Latest Lectures 4 & 5 Complete: Part I (5th/9th/100th/53rd/55th/56th CAAs, Art 239A/AA, J&K 107/24, Art 371–J) + Part II (19 Jul 1948, 1987/2004, Sec 3–10, CAA 2003, OCI 2005/2015, Sec 6B CAA 2019, Sec 6A Assam & NRC).'
   },
   {
     id: 'ga-polity-fundamentals',
