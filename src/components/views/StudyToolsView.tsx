@@ -647,6 +647,24 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-history-post-gupta-dynasties') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="pg-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1D1626" />
+            <stop offset="52%" stopColor="#5C2D22" />
+            <stop offset="100%" stopColor="#D69032" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#pg-bg)" />
+        <polygon points="320,62 390,145 250,145" fill="#FDE68A" fillOpacity="0.18" stroke="#FEF3C7" strokeWidth="2" strokeOpacity="0.6" />
+        <rect x="262" y="145" width="116" height="173" fill="#231618" fillOpacity="0.68" stroke="#F6C86E" strokeWidth="1.6" strokeOpacity="0.55" />
+        <path d="M165 210 L215 150 L262 210 M378 210 L425 150 L475 210" fill="none" stroke="#FDE68A" strokeWidth="1.8" strokeOpacity="0.52" />
+        <rect x="0" y="318" width="640" height="82" fill="#130D14" fillOpacity="0.88" />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -1120,6 +1138,25 @@ const GA_TOPICS: GaTopic[] = [
       { label: '09–11. Culture, Vakatakas & Ajanta', detail: 'Varah (Udayagiri), Dasavatara (Deogarh), Bhitargaon Brick Temple, Bagh Caves, Eran Pillar (1st Sati, Bhanugupta), 18 Puranas (Vyasa). Vakatakas (Vindhyashakti, Pravarasena I "Samrat"), Ajanta (29 caves, UNESCO 1983, Padmapani Cave 1).' }
     ],
     summaryNote: 'Founder: Sri Gupta | Real: Chandragupta I (Dinar) | 1st Silver: Chandragupta II | Nalanda: Kumaragupta I | Huns resisted: Skandagupta | 1st Sati: Eran (Bhanugupta).'
+  },
+  {
+    id: 'ga-history-post-gupta-dynasties',
+    subject: 'History',
+    title: 'Post-Gupta Dynasties',
+    badge: 'Chapter 10 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/post_gupta_dynasties.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01–02. Pushyabhuti, Harsha & Hiuen Tsang', detail: 'Thanesar → Kannauj (606–647 AD), Sakalottarapathanatha, defeated by Pulakeshin II (Narmada 618 AD). Hiuen Tsang (Si-Yu-Ki), Ratnavali/Nagananda/Priyadarsika, Banabhatta (Harshacharita), Banskhera (628 CE).' },
+      { label: '03. Maukhari, Ikshvaku & Vishnukundin', detail: 'Ishanavarman (Maharajadhiraja). Ikshvakus (Chamtamula I, Vijayapuri/Nagarjunakonda — Amaravati art zenith). Vishnukundins (Amarpur/Amaravati).' },
+      { label: '04. Chalukyas & Badami Rulers', detail: '3 branches: Vatapi, Vengi, Kalyani. Jayasimha, Pulakeshin I (real founder), Pulakeshin II (Dakshinapatheshwara, Aihole Prashasti by Ravikirti, Pollilur win, Vatapi 642 loss).' },
+      { label: '05. Pallavas & Five Rathas', detail: 'Simha Vishnu, Kanchipuram, Dravida style. Mahendravarman I, Narasimhavarman I (Mahamalla/Vatapikonda, Mahabalipuram), Aparajitavarman (897 AD). 5 distinct Ratha plans.' },
+      { label: '06–07. Rashtrakutas (Manyakheta)', detail: 'Dantidurga (Hiranyagarbha), Krishna I (Ellora Kailasanatha), Dhruva (Tripartite start), Govinda III (Sarvabhauma), Amoghavarsha I (Ashoka of South, Kavirajamarga), Indra III (Al-Masudi), Krishna III (Takkolam 949), Indra IV (Sallekhana).' },
+      { label: '08–11. Successors & 25 PYQs', detail: 'Western Chalukyas (Kalyani), Paramaras (Dhara, Raja Bhoja, Bhojatal), Kalachuris (Tripuri, Lakshmikarna), Yadavas, Hoysalas (Belur/Halebid, Vishnuvardhana, Gadag style).' }
+    ],
+    summaryNote: 'Battles: Narmada 618 (Pulakeshin II > Harsha), Vatapi 642 (Narasimhavarman I > Pulakeshin II), Takkolam 949 (Krishna III > Parantaka I). Ellora Kailasa = Krishna I.'
   },
   {
     id: 'ga2',
