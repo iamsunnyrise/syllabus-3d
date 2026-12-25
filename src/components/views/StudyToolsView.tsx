@@ -1262,16 +1262,16 @@ const GA_TOPICS: GaTopic[] = [
     isInteractiveMasterChapter: true,
     quizAnchor: '#quick-quiz',
     keyPoints: [
-      { label: '01. Features & Quotes (Art 36-37)', detail: 'Borrowed from Ireland. Non-justiciable Welfare State blueprint. Resembles GoI Act 1935 Instrument of Instructions (Dr. Ambedkar: "Novel Features"). B.N. Rau: "Moral Percepts", K.T. Shah: "Cheque payable by bank at convenience", Austin: "Conscience of Constitution".' },
-      { label: '02. Articles 38 to 43B', detail: 'Art 38: Social order & reduce inequalities (44th CA). Art 39: Livelihood, resources distribution (b), avoid wealth concentration (c), equal pay for equal work (d), child health (f). Art 39A: Free Legal Aid (42nd CA). Art 40: Village Panchayats. Art 41-43: Work/Maternity/Living wage. Art 43A: Workers in management. Art 43B: Co-operatives (97th CA).' },
-      { label: '03. Articles 44 to 51', detail: 'Art 44: Uniform Civil Code (UCC). Art 45: Early childhood care below 6 yrs (86th CA 2002). Art 46: SC/ST & weaker sections. Art 47: Nutrition, public health & liquor prohibition. Art 48: Agriculture & animal husbandry (cow slaughter ban). Art 48A: Environment & wildlife (42nd CA). Art 49: Monuments. Art 50: Separate Judiciary from Executive (50-50). Art 51: International peace.' },
-      { label: '04. 3 Classifications & Amendments', detail: 'Socialist (38, 39, 39A, 41, 42, 43, 43A, 47), Gandhian (40, 43, 43B, 46, 47, 48), Liberal-Intellectual (44, 45, 48, 48A, 49, 50, 51). Amendments: 42nd CA (39f, 39A, 43A, 48A), 44th CA (38(2)), 86th CA (45), 97th CA (43B).' },
-      { label: '05. FR vs DPSP Conflict Cases', detail: 'Champakam Dorairajan (1951): FRs prevail. Golaknath (1967): FRs cannot be amended. 25th CA 1971: Inserted Art 31C (39b & 39c prevail over 14 & 19). Kesavananda (1973): Basic structure doctrine. Minerva Mills (1980): Constitution is founded on bedrock of balance between FR & DPSP.' },
-      { label: '06. Part IVA: Fundamental Duties Basics', detail: 'Borrowed from USSR. Sardar Swaran Singh Committee (1976) recommended 8 duties; 42nd CA 1976 added 10 duties. 86th CA 2002 added 11th duty [51A(k)]. Non-justiciable & applicable ONLY to Indian Citizens (not foreigners).' },
-      { label: '07. All 11 Duties (51A a to k)', detail: 'a-Anthem/Flag, b-Bapu/Bhagat ideals, c-3 words (Sovereignty, Unity, Integrity), d-Defend country, e-Equality/Brotherhood/Dignity of women, f-Fort/Heritage, g-Greenery/Environment, h-Humanism/Science, i-Eye (No violence & public property), j-Jadeja/Excellence, k-Kids education 6-14 yrs.' },
-      { label: '08. Justice Verma Committee & 6 Acts', detail: '1999 Committee identified legal provisions for FDs: UAPA 1967 (Duty c), National Honour Act 1971 (Duty a), Wildlife Act 1972 (Duty g), RPA 1951, IPC, Civil Rights Act 1955.' }
+      { label: '01. Features, 6 Quotes & Art 36–38', detail: 'Ireland, non-justiciable Welfare State. Quotes: Austin, Wheare ("manifesto"), K.T. Shah, B.N. Rau, T. Krishnamachari ("dustbin"), L.M. Singhvi ("life-giving"). Art 38(b) 44th CA 1978.' },
+      { label: '02. Art 39–41, Oxfam, NALSA & VB-G RAM G', detail: '39 ("LDC goes to PHC"). Oxfam: top 1% >40.5%, bottom 50% = 3%. 39A: Legal Services Act 1987 (Nov 9, 1995 NALSA). 41: VB-G RAM G Act 2025 (Jul 1, 2026; 100→125 days replacing MGNREGA).' },
+      { label: '03. Art 42–44 & UCC (2025–26 Status)', detail: '42: Factories 1948, Maternity 2017 (26 wks). 43A (42nd), 43B (97th). 44 UCC: Uttarakhand (Jan 27, 2025), Goa (1867), Gujarat (Mar 2026), Assam (May 2026, 1st NE), MP (Jul 2026).' },
+      { label: '04. Art 45–51 & 3 Classifications', detail: '45 (86th CA), 48A (42nd), 51(a–d, arbitration). Socialistic, Gandhian & Liberal-Intellectual (NOT in Constitution).' },
+      { label: '05. FR vs DPSP & Basic Structure', detail: 'Champakam, Golaknath→24th, 25th CA Art 31C, Kesavananda (13 judges), Minerva Mills (1980). 31A/B/C/300A, 6 Basic Structure elements & 6-row table.' },
+      { label: '06. Fundamental Duties (Art 51A a–k)', detail: 'USSR, Swaran Singh (1976: 8 proposed → 5 accepted, 3 rejected incl. taxes). 42nd CA (10), 86th CA (11th). Citizens only.' },
+      { label: '07. Verma, 7 Acts & Venkatachaliah', detail: 'UAPA 1967, Nat\'l Honour 1971, Wildlife 1972, Forest Conservation 1980, RPA 1951, IPC, Civil Rights 1955. H.R. Gokhale, UDHR & Venkatachaliah (2002).' },
+      { label: '08. 4 Majorities & Part XX (Art 368)', detail: 'Simple, Absolute (272/543), Effective (VP/Speaker), Special (249/312, 368, 368+States, 61). Art 368 (South Africa): 24th CA no veto, no joint sitting, 3 amendment types.' }
     ],
-    summaryNote: 'Trick for 11 Duties: A-to-K Mnemonic. DPSP is from Ireland (Instrument of Instructions 1935); Duties are from USSR (Swaran Singh Comm 1976). Minerva Mills 1980: Bedrock balance.'
+    summaryNote: 'Lectures 9 & 10 Complete: 10 Modules, 4 Diagrams, 25 MCQs — DPSP (VB-G RAM G 2026, UCC 2025–26, Oxfam, NALSA), Duties (Swaran Singh 8→5/3, 7 Acts) + 4 Majorities & Part XX (Art 368).'
   },
   {
     id: 'ga-polity-president-vice-president',
