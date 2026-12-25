@@ -665,6 +665,25 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-history-temple-architecture') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="ta-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1B120F" />
+            <stop offset="52%" stopColor="#7C3415" />
+            <stop offset="100%" stopColor="#F0B143" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#ta-bg)" />
+        <path d="M220 318 L245 145 Q280 78 320 62 Q360 78 395 145 L420 318 Z" fill="#2A1710" fillOpacity="0.72" stroke="#FDE68A" strokeWidth="2" strokeOpacity="0.65" />
+        <path d="M135 318 L155 210 L185 165 L215 210 L235 318" fill="#3B1E12" fillOpacity="0.55" stroke="#F6C86E" strokeWidth="1.4" strokeOpacity="0.48" />
+        <path d="M405 318 L425 210 L455 165 L485 210 L505 318" fill="#3B1E12" fillOpacity="0.55" stroke="#F6C86E" strokeWidth="1.4" strokeOpacity="0.48" />
+        <circle cx="320" cy="54" r="9" fill="#FEF3C7" fillOpacity="0.82" />
+        <rect x="0" y="318" width="640" height="82" fill="#130C09" fillOpacity="0.88" />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -1157,6 +1176,25 @@ const GA_TOPICS: GaTopic[] = [
       { label: '08–11. Successors & 25 PYQs', detail: 'Western Chalukyas (Kalyani), Paramaras (Dhara, Raja Bhoja, Bhojatal), Kalachuris (Tripuri, Lakshmikarna), Yadavas, Hoysalas (Belur/Halebid, Vishnuvardhana, Gadag style).' }
     ],
     summaryNote: 'Battles: Narmada 618 (Pulakeshin II > Harsha), Vatapi 642 (Narasimhavarman I > Pulakeshin II), Takkolam 949 (Krishna III > Parantaka I). Ellora Kailasa = Krishna I.'
+  },
+  {
+    id: 'ga-history-temple-architecture',
+    subject: 'History',
+    title: 'Temple Architecture',
+    badge: 'Chapter 11 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/temple_architecture.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01–02. Nagara, Khajuraho, Bhumija & Mitaoli', detail: 'Amalaka, Kalasha, Urushringa, Jagati. Kandariya Mahadeva (Vidyadhara, 84 spires), Lakshmana (complete Panchayatana). Bhumija (Samarangana Sutradhara, star-shaped). Chausath Yogini (Devapala, Old Parliament).' },
+      { label: '03. Kalinga Style (Odisha)', detail: 'Rekha, Pidha & Khakhara Deulas. Lingaraja (Yayati Kesari), Mukteswara ("Gem of Odisha"), Rajarani (no deity), Jagannath ("White Pagoda"), Konark ("Black Pagoda", 24 wheels, 7 horses), Vaital Deula (Chamunda).' },
+      { label: '04. Maru-Gurjara & Martand', detail: 'Coined by M. A. Dhaky. Modhera (Bhima I, Surya Kund), Dilwara (Mount Abu), Rani ki Vav (Udayamati, UNESCO 2014, ₹100), Ranakpur (1,444 pillars), Martand Sun Temple (Lalitaditya, J&K).' },
+      { label: '05–06. Pallava, Chola & Nayaka', detail: '7 Rathas (Draupadi smallest, Dharmaraja largest), Shore & Kanchi Kailasanathar (Rajasimha). Brihadisvara (Rajaraja I, 216-ft granite, UNESCO 1987). Meenakshi Amman (985 pillars, 14 Gopurams).' },
+      { label: '07–08. Chalukya, Aihole & Pattadakal', detail: 'Aihole (Cradle/Lab: Durga/Surya, Lad Khan, Meguti 634 CE). Pattadakal (Malaprabha, UNESCO 1987, Virupaksha/Lokamahadevi) vs Hampi Virupaksha (Tungabhadra, UNESCO 1986).' },
+      { label: '09–11. Ellora, Elephanta & UNESCO', detail: 'Ellora (34 caves, 1983, ₹20, Cave 10 Chaitya, Cave 16 Kailasa/Krishna I). Elephanta (7 caves, 1987, 20-ft Trimurti).' }
+    ],
+    summaryNote: 'UNESCO: Ellora 1983 (₹20) | Mahabalipuram 1984 | Khajuraho & Hampi 1986 | Brihadisvara, Pattadakal & Elephanta 1987 | Rani ki Vav 2014 (₹100).'
   },
   {
     id: 'ga2',

@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temple Architecture (Ancient History) - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-gopuram"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Ancient History • Complete Master Notes</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Temple Architecture</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search Nagara, Konark, Ellora..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya table row par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% Complete 14-Page PDF Coverage • Hinglish Notes
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Ancient History: <span class="text-gold underline decoration-olive">Temple Architecture</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Nagara, Bhumija, Kalinga, Maru-Gurjara, Kashmiri, Dravida &amp; Vesara</strong> — Khajuraho, Konark, Modhera, Mahabalipuram, Brihadisvara, Meenakshi, Aihole, Pattadakal, <strong class="text-gold">Ellora &amp; Elephanta Caves</strong> ke saare UNESCO years, builders aur terms ek jagah!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Nagara: <strong>5th c. CE</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> Kalinga Deulas</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Ellora: <strong>34 Caves</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Elephanta: <strong>7 Caves</strong></div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">CHAPTER 11 • TEMPLES</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">Indian Styles &amp; UNESCO Sites</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Khajuraho</span><span class="text-sm font-extrabold">UNESCO 1986</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Brihadisvara</span><span class="text-sm font-extrabold">UNESCO 1987</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Rani ki Vav</span><span class="text-sm font-extrabold">₹100 • 2014</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">Ellora Caves</span><span class="text-sm font-extrabold">₹20 • 1983</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">Quick Navigation Hub</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> Topics at a Glance</h2></div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">12 Modules + 25 SSC PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">01</span><h3 class="font-bold text-xs sm:text-sm">Nagara &amp; Khajuraho</h3><p class="text-[11px] text-olive mt-0.5">Anatomy, Kandariya, Lakshmana</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">02</span><h3 class="font-bold text-xs sm:text-sm">Bhumija &amp; Chausath Yogini</h3><p class="text-[11px] text-olive mt-0.5">Stellate plan, Mitaoli 65 chambers</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">03</span><h3 class="font-bold text-xs sm:text-sm">Kalinga Style (Odisha)</h3><p class="text-[11px] text-olive mt-0.5">3 Deulas, Lingaraja, Konark</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">04</span><h3 class="font-bold text-xs sm:text-sm">Maru-Gurjara &amp; Martand</h3><p class="text-[11px] text-olive mt-0.5">Modhera, Dilwara, Rani ki Vav</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">05</span><h3 class="font-bold text-xs sm:text-sm">Pallava Architecture</h3><p class="text-[11px] text-olive mt-0.5">7 Rathas, Shore, Kailasanathar</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">06</span><h3 class="font-bold text-xs sm:text-sm">Chola &amp; Nayaka Dravida</h3><p class="text-[11px] text-olive mt-0.5">Brihadisvara, Meenakshi Amman</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">07</span><h3 class="font-bold text-xs sm:text-sm">Chalukya &amp; Aihole Group</h3><p class="text-[11px] text-olive mt-0.5">Vesara, Durga, Lad Khan, Meguti</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">08</span><h3 class="font-bold text-xs sm:text-sm">Pattadakal &amp; Virupaksha</h3><p class="text-[11px] text-olive mt-0.5">Pattadakal vs Hampi contrast</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">09</span><h3 class="font-bold text-xs sm:text-sm">Ellora Caves</h3><p class="text-[11px] text-olive mt-0.5">34 caves, 3 religions, Cave 16</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">10</span><h3 class="font-bold text-xs sm:text-sm">Elephanta Caves</h3><p class="text-[11px] text-olive mt-0.5">Gharapuri, 7 caves, Trimurti</p></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">11</span><h3 class="font-bold text-xs sm:text-sm">UNESCO &amp; Notes Matrix</h3><p class="text-[11px] text-olive mt-0.5">All years + ₹20 / ₹100</p></button>
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">★</span><h3 class="font-bold text-xs sm:text-sm">25 SSC PYQ Quiz</h3><p class="text-[11px] text-cream/80 mt-0.5">Cheat-sheet + practice quiz</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: NAGARA & KHAJURAHO -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">North Indian Style</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Nagara Style Anatomy &amp; Khajuraho Temples</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-3 font-medium">Emerged in <strong>5th century CE (Gupta Period)</strong>; spread across North India (<strong>Himalayas to Vindhyas</strong>). Key diagram parts: <em>Adhisthana, Jagati, Jangha, Balconies, Entrance steps, Ardha Mandapa, Mandapa, Maha Mandapa, Uru-Shikhara, Shikhara, Amalaka, Kalasha, Garbhagriha</em>.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm mb-5">
+                <div class="sub-card p-3.5 rounded-xl"><strong>Mandapa &amp; Antarala:</strong> Pillared assembly hall (<em>Mandapa</em>) connected to sanctum by narrow vestibule (<span class="quiz-item font-bold">Antarala</span>).</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>Garbhagriha:</strong> Innermost sanctum sanctorum housing main deity beneath tallest tower.</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>Shikhara:</strong> Tall, curvilinear (<em>beehive-shaped</em>) tower curving inward at the top.</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>Amalaka &amp; Kalasha:</strong> Ribbed stone disc (<span class="quiz-item font-bold">Amalaka</span>) crowned by pot-shaped finial (<span class="quiz-item font-bold">Kalasha</span>).</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>Urushringa:</strong> Smaller subsidiary miniature spirelets attached to sides of main Shikhara.</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>Jagati:</strong> Raised stone platform/plinth with steps leading up to the temple.</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-dark space-y-2">
+                    <h3 class="font-extrabold text-base">Kandariya Mahadeva Temple (Khajuraho)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/kandariya_mahadeva.jpg','Kandariya Mahadeva Temple — Khajuraho, MP (UNESCO 1986)')">
+                        <img src="/study-tools-ga/history/temple-images/kandariya_mahadeva.jpg" alt="Kandariya Mahadeva Temple, Khajuraho" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                        <figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>Kandariya Mahadeva • Khajuraho</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption>
+                    </figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Location:</strong> Chhatarpur dist., MP (Western Group). <strong>UNESCO 1986</strong>.</li>
+                        <li><strong>Builder:</strong> Chandela Dynasty — <strong>King Vidyadhara</strong> (<strong>c. 1025–1050 CE</strong>).</li>
+                        <li><strong>Deity:</strong> <strong>Lord Shiva</strong> (marble Shiva Linga).</li>
+                        <li><strong>Signature:</strong> <strong>31-m Shikhara</strong> surrounded by <span class="quiz-item font-extrabold">84 Urushringas</span> (Mount Kailash). High Jagati, <em>Panchayatana</em> layout, <strong>870+ statues</strong> (deities, Apsaras, Mithuna), ornate <strong>Makara Torana</strong>.</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-olive bg-gold/15 space-y-2">
+                    <h3 class="font-extrabold text-base">Lakshmana Temple (Khajuraho)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/lakshmana_khajuraho.jpg','Lakshmana Temple — Khajuraho, MP (Intact Panchayatana)')">
+                        <img src="/study-tools-ga/history/temple-images/lakshmana_khajuraho.jpg" alt="Lakshmana Temple, Khajuraho" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                        <figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>Lakshmana Temple • Khajuraho</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption>
+                    </figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Builder:</strong> Chandela <strong>King Yashovarman (Lakshavarman)</strong> (<strong>930–950 CE</strong>; consecrated by son <strong>Dhangadeva, 954 CE</strong>).</li>
+                        <li><strong>Deity:</strong> <span class="quiz-item font-bold">Vaikuntha Vishnu</span> (rare 3-headed, 4-armed idol: human + <strong>Narasimha [lion]</strong> + <strong>Varaha [boar]</strong>).</li>
+                        <li><strong>Unique Status:</strong> <span class="quiz-item font-extrabold">ONLY temple at Khajuraho</span> preserving complete <strong>Panchayatana layout</strong> (Jagati + main + all 4 corner shrines intact).</li>
+                        <li>Doorway: <strong>Dashavatara</strong> + Goddess Lakshmi on lintel.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: BHUMIJA & CHAUSATH YOGINI -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Central Indian Variants</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Bhumija Style &amp; Chausath Yogini Temple (Mitaoli)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-2">
+                    <h3 class="font-extrabold text-base">Bhumija Style ("born from the earth" / storeyed)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/udayeshwara_bhumija.jpg','Udayeshwara (Nilakantha) Temple — Udayapur, MP (Bhumija Style)')">
+                        <img src="/study-tools-ga/history/temple-images/udayeshwara_bhumija.jpg" alt="Udayeshwara Temple, Udayapur MP" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300">
+                        <figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>Udayeshwara Temple • Udayapur, MP</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption>
+                    </figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Emerged <strong>10th–11th c. CE</strong> in <strong>Malwa (MP)</strong> under <strong>Paramaras</strong> (<strong>King Bhoja &amp; Udayaditya</strong>).</li>
+                        <li>1st described in <span class="quiz-item font-extrabold">Samarangana Sutradhara</span> (11th-c. treatise by <strong>King Bhoja</strong>).</li>
+                        <li>4 spire quadrants divided by <strong>latas</strong>, filled with grid of miniature spires (<strong>kutastambhas</strong>).</li>
+                        <li>Plan: <span class="quiz-item font-bold">Stellate (star-shaped)</span> by rotating squares; strictly <strong>Nirandhara</strong> (no enclosed internal circumambulatory path).</li>
+                        <li><strong>Examples:</strong> <em>Udayeshwara</em> (Udayapur, MP — Udayaditya), <em>Ambarnath Shiva</em> (Thane, MH — <strong>Shilahara</strong>), <em>Gondeshwar</em> (Sinnar, MH), <em>Mahanaleshwar</em> (Menal, RJ).</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold space-y-2">
+                    <h3 class="font-extrabold text-base text-gold">Chausath Yogini Temple, Mitaoli (Morena, MP)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-gold bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/chausath_yogini_mitaoli.jpg','Chausath Yogini Temple (Ekattarso Mahadeva) — Mitaoli, Morena, MP')">
+                        <img src="/study-tools-ga/history/temple-images/chausath_yogini_mitaoli.jpg" alt="Chausath Yogini Temple, Mitaoli" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300">
+                        <figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>Chausath Yogini • Morena, MP</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption>
+                    </figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Also called: <span class="quiz-item font-bold text-gold">Ekattarso Mahadeva Temple</span>.</li>
+                        <li>Built: <strong>11th c. CE</strong> by <span class="quiz-item font-bold text-gold">King Devapala</span> (<strong>Kachchhapaghata dynasty</strong>).</li>
+                        <li>Circular plan atop <strong>100-ft hill</strong>: <strong>65 chambers</strong> (<strong>64 Yoginis + 1 Devi</strong>) around open courtyard &amp; central circular Shiva shrine.</li>
+                        <li>Architectural inspiration behind India's <span class="quiz-item font-extrabold text-gold">Old Parliament House (Sansad Bhavan)</span>; ancient center for astrology &amp; maths.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: KALINGA STYLE -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Odisha Architecture</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Kalinga Style: Deulas, Chambers &amp; Patronage</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-base">3 Deula (Tower) Types</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Rekha Deula:</strong> Tall curvilinear spire over sanctum (<em>Lingaraja, Jagannath</em>).</li>
+                        <li><strong>Pidha Deula:</strong> Square hall with stepped pyramidal tiers (<em>pidhas</em>) for outer assembly halls.</li>
+                        <li><strong>Khakhara Deula:</strong> Rectangular barrel-vaulted roof (like Dravida Gopuram) exclusively for <span class="quiz-item font-bold">Shakti/Devi</span> shrines (<em>Vaital Deula</em>).</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1.5">
+                    <h3 class="font-extrabold text-base">4 Axial Chambers (West–East)</h3>
+                    <ol class="list-decimal pl-5 space-y-1">
+                        <li><strong>Deula / Vimana:</strong> Inner sanctum (<em>Garbhagriha</em>).</li>
+                        <li><strong>Jagamohana:</strong> Pillared assembly hall (<em>Mandapa</em>).</li>
+                        <li><strong>Natamandira:</strong> Festival &amp; ritual dance hall.</li>
+                        <li><strong>Bhogamandapa:</strong> Hall of food offerings.</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead><tr class="bg-dark text-gold uppercase text-xs"><th class="p-2.5 border-b-2 border-gold">Temple (Place)</th><th class="p-2.5 border-b-2 border-gold">Dynasty &amp; Builder</th><th class="p-2.5 border-b-2 border-gold">Exam Highlight</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Lingaraja (Bhubaneswar)</td><td class="p-2.5">Somavamshi — <strong>Yayati Kesari</strong> (10–11th c.)</td><td class="p-2.5">Finest Rekha Deula; <strong>Harihara</strong> (Shiva + Vishnu).</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Mukteswara (Bhubaneswar)</td><td class="p-2.5">Somavamshi — <strong>Yayati I</strong></td><td class="p-2.5 quiz-item font-bold">"Gem of Odisha Architecture"; free-standing Torana.</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Rajarani (Bhubaneswar)</td><td class="p-2.5">Somavamshi</td><td class="p-2.5">Reddish-gold sandstone; <strong>NO presiding deity inside</strong>.</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Jagannath (Puri)</td><td class="p-2.5">Eastern Ganga — <strong>Anantavarman Chodaganga Deva</strong></td><td class="p-2.5 quiz-item font-bold">"White Pagoda"; part of Char Dham.</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Konark Sun (Puri dist.)</td><td class="p-2.5">Eastern Ganga — <strong>Narasimhadeva I</strong> (12–13th c.)</td><td class="p-2.5"><span class="quiz-item font-bold">"Black Pagoda"</span>; <strong>24 wheels</strong> (sundials, 12 pairs) + <strong>7 horses</strong> (4 S, 3 N). 70m tower fell 19th c.; 39m Jagamohana stands.</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">Vaital / Baitala Deula</td><td class="p-2.5">Bhaumakara (8th c. CE)</td><td class="p-2.5">Prime <strong>Khakhara Deula</strong>; <strong>Goddess Chamunda</strong>.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 mt-5">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/lingaraja.jpg','Lingaraja Temple — Bhubaneswar (Somavamshi, Rekha Deula)')"><img src="/study-tools-ga/history/temple-images/lingaraja.jpg" alt="Lingaraja Temple" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Lingaraja • Bhubaneswar</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/mukteswara.jpg','Mukteswara Temple — Gem of Odisha Architecture (Torana)')"><img src="/study-tools-ga/history/temple-images/mukteswara.jpg" alt="Mukteswara Temple" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Mukteswara • Bhubaneswar</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/rajarani.jpg','Rajarani Temple — Bhubaneswar (No Presiding Deity)')"><img src="/study-tools-ga/history/temple-images/rajarani.jpg" alt="Rajarani Temple" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Rajarani • Bhubaneswar</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/jagannath_puri.jpg','Jagannath Temple — Puri (White Pagoda, Char Dham)')"><img src="/study-tools-ga/history/temple-images/jagannath_puri.jpg" alt="Jagannath Temple, Puri" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Jagannath • Puri (White Pagoda)</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/konark_sun.jpg','Konark Sun Temple — Puri dist. (Black Pagoda, 24 Wheels)')"><img src="/study-tools-ga/history/temple-images/konark_sun.jpg" alt="Konark Sun Temple" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Konark Sun • Black Pagoda</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/vaital_deula.jpg','Vaital (Baitala) Deula — Bhubaneswar (Khakhara Deula)')"><img src="/study-tools-ga/history/temple-images/vaital_deula.jpg" alt="Vaital Deula" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Vaital Deula • Khakhara</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- MODULE 04: MARU-GURJARA & MARTAND -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Western &amp; Kashmiri Schools</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Maru-Gurjara (Solanki) &amp; Martand Sun Temple</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-base">Maru-Gurjara Core Features (11–13th c. CE)</h3>
+                    <p>Gujarat &amp; Rajasthan under <strong>Chaulukya (Solanki)</strong>. Term coined by <span class="quiz-item font-bold">M. A. Dhaky</span> (<em>Marudesh + Gurjaratra</em>).</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Surya Kund / Vav:</strong> Massive rectangular stepped tank (exception to standard Nagara).</li>
+                        <li><strong>Kirti-Toranas &amp; Andola:</strong> Ornate arched gateways &amp; flying arches.</li>
+                        <li><strong>Mandapas:</strong> Octagonal open halls (<em>Sabha/Ranga</em>) with corbelled domes &amp; hanging lotus pendants (<strong>Padma-shila</strong>).</li>
+                        <li>Materials: golden-brown sandstone, black basalt, white marble. Geometric/floral filigree; <strong>east-facing solar alignment</strong>.</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1.5">
+                    <h3 class="font-extrabold text-base">Key Maru-Gurjara Monuments</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Modhera Sun Temple (Mehsana, GJ):</strong> Built by <span class="quiz-item font-bold">Bhima I (1026–27 CE)</span>; Surya Kund.</li>
+                        <li><strong>Dilwara Jain Temples (Mount Abu, RJ):</strong> White marble — <strong>Vimal Vasahi</strong> (<em>Vimal Shah</em>); <strong>Luna Vasahi</strong> (<em>Vastupala &amp; Tejapala</em>).</li>
+                        <li><strong>Rani ki Vav (Patan, GJ):</strong> 7-storeyed stepwell by <span class="quiz-item font-bold">Queen Udayamati</span>; <strong>UNESCO 2014</strong>; on <strong>₹100 note</strong>.</li>
+                        <li><strong>Ranakpur Jain Temple (Pali, RJ):</strong> Marble temple with <span class="quiz-item font-bold">1,444 carved pillars</span>.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm mb-5">
+                <strong class="text-gold">Martand Sun Temple (Anantnag, Jammu &amp; Kashmir):</strong> Built <strong>8th c. CE</strong> by <span class="quiz-item font-extrabold text-gold">King Lalitaditya Muktapida</span> (<strong>Karkota dynasty</strong>). Kashmiri fusion style (<strong>Gandharan + Gupta + Roman/Byzantine</strong>): <em>trefoil arches</em>, <em>pyramidal roofs</em>, massive pillared courtyard (<em>peristyle</em>).
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/modhera_sun.jpg','Modhera Sun Temple — Mehsana, Gujarat (Bhima I, Surya Kund)')"><img src="/study-tools-ga/history/temple-images/modhera_sun.jpg" alt="Modhera Sun Temple" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">Modhera Sun • GJ</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/dilwara_jain.jpg','Dilwara Jain Temples — Mount Abu, Rajasthan (White Marble)')"><img src="/study-tools-ga/history/temple-images/dilwara_jain.jpg" alt="Dilwara Jain Temples" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">Dilwara Jain • RJ</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/rani_ki_vav.jpg','Rani ki Vav — Patan, Gujarat (UNESCO 2014, ₹100 Note)')"><img src="/study-tools-ga/history/temple-images/rani_ki_vav.jpg" alt="Rani ki Vav" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">Rani ki Vav • ₹100</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/ranakpur_jain.jpg','Ranakpur Jain Temple — Pali, Rajasthan (1,444 Carved Pillars)')"><img src="/study-tools-ga/history/temple-images/ranakpur_jain.jpg" alt="Ranakpur Jain Temple" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">Ranakpur • 1,444 Pillars</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group col-span-2 md:col-span-1" onclick="openImgModal('/study-tools-ga/history/temple-images/martand_sun.jpg','Martand Sun Temple — Anantnag, J&K (Lalitaditya, Karkota)')"><img src="/study-tools-ga/history/temple-images/martand_sun.jpg" alt="Martand Sun Temple" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">Martand Sun • J&amp;K</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- MODULE 05: PALLAVA ARCHITECTURE -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Dravida Origins • UNESCO 1984</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Pallava Architecture: 7 Rathas, Shore &amp; Kailasanathar</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3 rounded-xl"><strong>Stage 1 • Mahendra Group:</strong><br>Mahendravarman I — rock-cut pillared cave halls (<em>Mandapas</em>).</div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15"><strong>Stage 2 • Narasimha (Mamalla):</strong><br>Narasimhavarman I — monolithic rock-cut temples at Mahabalipuram.</div>
+                <div class="sub-card p-3 rounded-xl"><strong>Stage 3 • Rajasimha Group:</strong><br>Narasimhavarman II — free-standing structural stone temples.</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs mb-4">
+                <div class="sub-card p-3 rounded-xl border-t-4 border-dark"><strong>Dharmaraja Ratha</strong><br>Largest &amp; tallest; 3-storeyed pyramidal Vimana.</div>
+                <div class="sub-card p-3 rounded-xl border-t-4 border-olive bg-gold/15"><strong>Bhima Ratha</strong><br>Rectangular, barrel-vaulted (inspired Gopurams).</div>
+                <div class="sub-card p-3 rounded-xl border-t-4 border-gold"><strong>Arjuna Ratha</strong><br>Two-tiered square shrine.</div>
+                <div class="sub-card p-3 rounded-xl border-t-4 border-dark bg-gold/15"><strong>Draupadi Ratha</strong><br><span class="quiz-item font-bold">Smallest</span> (hut roof); Goddess Durga.</div>
+                <div class="sub-card p-3 rounded-xl border-t-4 border-olive"><strong>Nakula–Sahadeva</strong><br>Apsidal (elephant-back) + stone elephant.</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-5">
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <strong>Shore Temple (Mahabalipuram, TN — UNESCO 1984):</strong> c. <strong>700–728 CE</strong>, <strong>Narasimhavarman II (Rajasimha)</strong>. Cut granite, 5-storeyed Vimana. <strong>3 shrines:</strong> east <em>Kshatriyasimhesvara</em> (Shiva), west <em>Rajasimha Pallaveshvara</em> (Shiva), middle reclining <em>Anantashayi Vishnu</em>. <em>("Seven Pagodas" legend — 6 submerged!)</em>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1">
+                    <strong>Kailasanathar Temple (Kanchipuram, TN):</strong> Oldest surviving structure in Kanchipuram. c. <strong>700–728 CE</strong>, <strong>Rajasimha</strong> (front shrine by son <strong>Mahendravarman III</strong>). <strong>16-faceted black basalt Shiva Linga</strong> + <em>Somaskanda panel</em>; sandstone over granite, 4-storeyed Vimana, octagonal Shikhara.
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/pancha_rathas.jpg','Pancha (Seven) Rathas — Mahabalipuram, TN (UNESCO 1984)')"><img src="/study-tools-ga/history/temple-images/pancha_rathas.jpg" alt="Pancha Rathas Mahabalipuram" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Pancha Rathas • Mahabalipuram</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/shore_temple.jpg','Shore Temple — Mahabalipuram, TN (Rajasimha, UNESCO 1984)')"><img src="/study-tools-ga/history/temple-images/shore_temple.jpg" alt="Shore Temple Mahabalipuram" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Shore Temple • Bay of Bengal</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/kanchi_kailasanathar.jpg','Kailasanathar Temple — Kanchipuram, TN (Rajasimha Group)')"><img src="/study-tools-ga/history/temple-images/kanchi_kailasanathar.jpg" alt="Kailasanathar Temple Kanchipuram" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Kailasanathar • Kanchipuram</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- MODULE 06: CHOLA & MEENAKSHI -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Tamil Nadu Grandeur</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Brihadisvara (Chola) &amp; Meenakshi Amman (Nayaka)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-2">
+                    <h3 class="font-extrabold text-base">Brihadisvara Temple (Thanjavur, TN)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/brihadisvara.jpg','Brihadisvara Temple (Rajarajesvaram) — Thanjavur, TN (UNESCO 1987)')"><img src="/study-tools-ga/history/temple-images/brihadisvara.jpg" alt="Brihadisvara Temple Thanjavur" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>Brihadisvara • Thanjavur (216-ft Vimana)</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption></figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Also: <strong>Rajarajesvaram / Peruvudaiyar Kovil</strong>; south bank of <strong>Kaveri</strong>.</li>
+                        <li>Built by <span class="quiz-item font-extrabold">Rajaraja Chola I (1003–1010 CE)</span>; deity <strong>Shiva</strong> (~13 ft Linga).</li>
+                        <li><strong>UNESCO 1987</strong> ("Great Living Chola Temples" + <em>Gangaikonda Cholapuram</em> &amp; <em>Airavatesvara</em>).</li>
+                        <li>Granite dry interlocking (<strong>no mortar</strong>); <strong>216-ft (66 m) 13-storeyed Vimana</strong> + <strong>80-ton monolithic cupola</strong>; taller than <em>Keralantakan &amp; Rajarajan</em> gates. <strong>~25-ton Nandi</strong>, Chola frescoes, musical stairs.</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-2">
+                    <h3 class="font-extrabold text-base">Meenakshi Amman Temple (Madurai, TN)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/meenakshi_amman.jpg','Meenakshi Amman Temple — Madurai, TN (14 Gopurams, 985 Pillars)')"><img src="/study-tools-ga/history/temple-images/meenakshi_amman.jpg" alt="Meenakshi Amman Temple Madurai" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>Meenakshi Amman • Madurai (Vaigai)</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption></figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>South bank of <strong>Vaigai</strong>; twin sanctums: <strong>Meenakshi (Parvati)</strong> &amp; <strong>Sundareswarar (Shiva)</strong>.</li>
+                        <li>Built originally by <strong>Pandyas (Kulasekara Pandya)</strong>; expanded 16–17th c. by <strong>Madurai Nayakas</strong> (<em>Vishwanatha &amp; Tirumala Nayaka</em>).</li>
+                        <li><strong>Nayaka Dravida:</strong> <strong>14 Gopurams</strong> (Southern tallest ~<strong>52 m / 170 ft</strong>) dwarfing Vimanas.</li>
+                        <li><strong>Ayiram Kaal Mandapam</strong> (Hall of 1000 Pillars): actually <span class="quiz-item font-bold">985 pillars</span> (<em>Ariyanatha Mudaliar</em>) + musical pillars. <strong>Porthamarai Kulam</strong> (Golden Lotus Tank — Sangam testing); <strong>Chithirai Festival</strong>.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: CHALUKYA & AIHOLE -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Vesara Style = Nagara + Dravida</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Chalukya 3 Groups &amp; Aihole Monuments (Karnataka)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm mb-4 text-center font-bold">
+                <div class="sub-card p-3 rounded-xl border-2 border-dark">1. Aihole<br><span class="text-olive font-medium">Cradle / Laboratory of Indian Temple Architecture</span></div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15 border-2 border-olive">2. Badami<br><span class="text-olive font-medium">Rock-cut cave temples</span></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-dark">3. Pattadakal<br><span class="text-olive font-medium">Nagara + Dravida (Vesara) blend</span></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl"><strong>Ravana Phadi Caves (Aihole):</strong> Dedicated to <strong>Shiva</strong>, Karnataka.</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>Lad Khan Temple (Aihole):</strong> Dedicated to <strong>Shiva</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>Durga Temple (Bagalkot, KA):</strong> <span class="quiz-item font-bold">Gaja-Prishta</span> (elliptical apsidal design); originally <strong>God Surya</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>Huchimalligudi Temple (Aihole):</strong> 7th c. <strong>Shiva</strong> temple (Early Chalukyas).</div>
+                <div class="sub-card p-3.5 rounded-xl lg:col-span-2 border-2 border-dark"><strong>Meguti Jain Temple (Aihole, 634 CE):</strong> <strong>Only dated temple at Aihole</strong>. Built by <span class="quiz-item font-extrabold">Ravikirti</span> (Pulakeshin II's court poet); Jain Tirthankara (<em>Adinatha / Jinendra</em>); proto-Dravida style.</div>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-5">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/ravana_phadi.jpg','Badami Cave Temples — Rock-cut Early Chalukya Architecture, Karnataka')"><img src="/study-tools-ga/history/temple-images/ravana_phadi.jpg" alt="Badami Cave Temples Karnataka" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">Badami Caves • KA</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/lad_khan.jpg','Lad Khan Temple — Aihole, Karnataka (Shiva)')"><img src="/study-tools-ga/history/temple-images/lad_khan.jpg" alt="Lad Khan Temple Aihole" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">Lad Khan • Aihole</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/durga_aihole.jpg','Durga Temple — Aihole, Bagalkot (Gaja-Prishta, Surya)')"><img src="/study-tools-ga/history/temple-images/durga_aihole.jpg" alt="Durga Temple Aihole" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">Durga Temple • Gaja-Prishta</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/meguti_jain.jpg','Meguti Jain Temple — Aihole (Only Dated, 634 CE, Ravikirti)')"><img src="/study-tools-ga/history/temple-images/meguti_jain.jpg" alt="Meguti Jain Temple Aihole" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">Meguti Jain • 634 CE</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- MODULE 08: PATTADAKAL & VIRUPAKSHA -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Royal Coronation Site</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Pattadakal Temples &amp; Virupaksha Contrast</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-3 font-medium"><strong>Pattadakal (Bagalkot, KA — Malaprabha River):</strong> Badami Chalukyas (7–8th c. CE), coronation site, <span class="quiz-item font-bold">UNESCO 1987</span> (<strong>10 sandstone temples: 9 Hindu + 1 Jain</strong>). Key temples: <strong>Virupaksha</strong> (largest, Queen Lokamahadevi c. 740 CE), <strong>Sangameshvara</strong> (oldest, Vijayaditya), <strong>Papanatha</strong> (Nagara+Dravida, Ramayana reliefs), <strong>Jain Narayana</strong> (9th c., Rashtrakutas).</p>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead><tr class="bg-dark text-gold uppercase text-xs"><th class="p-2.5 border-b-2 border-gold">Feature</th><th class="p-2.5 border-b-2 border-gold">Virupaksha — Pattadakal (KA)</th><th class="p-2.5 border-b-2 border-gold">Virupaksha — Hampi (KA)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">Builder / Era</td><td class="p-2.5"><strong>Queen Lokamahadevi</strong> (c. 740 CE, Vikramaditya II victory)</td><td class="p-2.5">Expanded by <strong>Krishnadevaraya</strong> (1510 CE, 50m E. Gopuram)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">River &amp; Style</td><td class="p-2.5"><strong>Malaprabha</strong> • Dravida/Vesara (Kanchi Kailasanathar inspired)</td><td class="p-2.5"><strong>Tungabhadra</strong> • Vijayanagara / Dravida</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">UNESCO Year</td><td class="p-2.5 quiz-item font-bold">1987 (Pattadakal Group)</td><td class="p-2.5 quiz-item font-bold">1986 (Hampi Group)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/virupaksha_pattadakal.jpg','Pattadakal Group of Monuments — Malaprabha River (UNESCO 1987)')"><img src="/study-tools-ga/history/temple-images/virupaksha_pattadakal.jpg" alt="Pattadakal Temples Karnataka" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Pattadakal Group • UNESCO 1987</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/virupaksha_hampi.jpg','Virupaksha Temple — Hampi, Tungabhadra River (UNESCO 1986)')"><img src="/study-tools-ga/history/temple-images/virupaksha_hampi.jpg" alt="Virupaksha Temple Hampi" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Virupaksha • Hampi (UNESCO 1986)</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- MODULE 09: ELLORA CAVES -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Rashtrakuta Masterpiece</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Ellora Caves (34 Caves • 3 Religions • UNESCO 1983)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-3 font-medium"><strong>Location:</strong> Charanandri Hills, Chhatrapati Sambhajinagar (Aurangabad), Maharashtra • <strong>6th–12th c. CE</strong> • <span class="quiz-item font-bold">UNESCO 1983</span> • Featured on <span class="quiz-item font-extrabold">₹20 banknote</span>.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3.5 rounded-xl"><strong>Caves 1–12 • Buddhist</strong><br>Cave 10: <strong>Vishwakarma</strong> (Carpenter's Cave — <em>only Chaitya hall</em>).</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>Caves 13–29 • Hindu</strong><br>Cave 15: <strong>Dashavatara</strong> (Dantidurga inscription); Cave 29: <strong>Dhumar Lena</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>Caves 30–34 • Jain</strong><br>Cave 32: <strong>Indra Sabha</strong> (<em>Digambara sect</em>).</div>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+                    <figure class="rounded-xl overflow-hidden border-2 border-gold bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/ellora_kailasa.jpg','Kailasa Temple (Cave 16) — Ellora Caves, Maharashtra (UNESCO 1983, ₹20 Note)')"><img src="/study-tools-ga/history/temple-images/ellora_kailasa.jpg" alt="Kailasa Temple Ellora Cave 16" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Cave 16 • Kailasa Temple</figcaption></figure>
+                    <div class="md:col-span-2 space-y-1.5">
+                        <strong class="text-gold text-base">★ Cave 16 — Kailasa Temple:</strong>
+                        <p>Built by Rashtrakuta <span class="quiz-item font-extrabold text-gold">King Krishna I (8th c. CE)</span> in <strong>Dravida style</strong>. World's largest single monolithic rock-cut structure, carved top-to-bottom from <strong>basalt</strong>; famous for <strong>Ravana shaking Mount Kailash</strong> relief.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 10: ELEPHANTA CAVES -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Mumbai Harbour Heritage</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Elephanta Caves (Gharapuri Island • UNESCO 1987)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm items-center">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/elephanta_caves.jpg','Elephanta Caves — Gharapuri Island, Mumbai Harbour (UNESCO 1987)')"><img src="/study-tools-ga/history/temple-images/elephanta_caves.jpg" alt="Elephanta Caves Mumbai Harbour" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">Elephanta Caves • Mumbai Harbour</figcaption></figure>
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <p><strong>• Location:</strong> <span class="quiz-item font-bold">Gharapuri Island</span>, Mumbai Harbour (MH) — named "Elephanta" by <strong>Portuguese</strong> after stone elephant statue.</p>
+                    <p><strong>• Era &amp; Patrons:</strong> <strong>5th–8th c. CE</strong>; mainly <strong>Kalachuri (King Krishnaraja)</strong> &amp; <strong>Rashtrakutas</strong>.</p>
+                    <p><strong>• UNESCO:</strong> <span class="quiz-item font-extrabold">1987</span></p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1">
+                    <p><strong>• Total:</strong> <strong>7 Basalt Caves</strong> (<span class="quiz-item font-bold">5 Hindu Shaiva + 2 Buddhist</span>).</p>
+                    <p><strong>• Cave 1 Highlight:</strong> <span class="quiz-item font-extrabold">20-ft Trimurti (Sadashiva)</span> (Shiva as Creator, Preserver, Destroyer) + <strong>Nataraja</strong> &amp; <strong>Ardhanarishvara</strong> panels.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: UNESCO & CURRENCY MATRIX -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Instant Year Recall</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">UNESCO World Heritage Years &amp; Currency Notes</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs sm:text-sm font-bold text-center">
+                <div class="sub-card p-3 rounded-xl">Ellora Caves<br><span class="text-olive">1983 • ₹20 Note</span></div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15">Mahabalipuram<br><span class="text-olive">1984 (Rathas/Shore)</span></div>
+                <div class="sub-card p-3 rounded-xl">Khajuraho &amp; Hampi<br><span class="text-olive">1986</span></div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15">Brihadisvara / Pattadakal / Elephanta<br><span class="text-olive">1987</span></div>
+                <div class="sub-card p-3 rounded-xl sm:col-span-2">Rani ki Vav (Patan, GJ)<br><span class="text-olive">2014 • ₹100 Note</span></div>
+                <div class="sub-card p-3 rounded-xl bg-dark text-gold border-2 border-gold sm:col-span-2">Pagoda Nicknames<br><span class="text-cream font-medium">Konark = Black • Jagannath = White • Mahabalipuram = Seven</span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 12: CHEAT SHEET -->
+        <section id="topic-12" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">12</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Final Revision</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Classic SSC Traps &amp; Quick Pairs</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl">• <strong>Rajarani (Bhubaneswar):</strong> NO deity inside.<br>• <strong>Lakshmana (Khajuraho):</strong> ONLY intact Panchayatana layout.<br>• <strong>Meguti Jain (Aihole):</strong> ONLY dated temple at Aihole (634 CE).<br>• <strong>Ayiram Kaal Mandapam (Madurai):</strong> 985 pillars (not 1000).</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15">• <strong>Durga Temple (Aihole):</strong> Dedicated to Surya, Gaja-Prishta plan.<br>• <strong>Bhumija:</strong> Star-shaped Nirandhara; <em>Samarangana Sutradhara</em> (Bhoja).<br>• <strong>Vaital Deula:</strong> Khakhara Deula (Goddess Chamunda).<br>• <strong>Ellora Cave 10:</strong> Only Buddhist Chaitya hall (Vishwakarma).</div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 25 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (25 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 25</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="imgLightboxModal" onclick="closeImgModal()" class="fixed inset-0 bg-dark/90 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="max-w-3xl w-full bg-cream rounded-2xl border-4 border-gold overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <div class="bg-dark text-gold px-4 py-2.5 flex items-center justify-between gap-2 text-xs sm:text-sm font-bold">
+                <span id="imgLightboxCaption">Temple Preview</span>
+                <button onclick="closeImgModal()" class="w-8 h-8 rounded-lg bg-olive/40 text-cream hover:bg-gold hover:text-dark transition" aria-label="Close image preview"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <img id="imgLightboxSrc" src="" alt="Enlarged temple view" class="w-full max-h-[75vh] object-contain bg-dark">
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Ancient History • Temple Architecture Complete Hinglish Master Notes</span>
+            <span class="text-cream/70">100% Zero-Omission Study Guide • Crafted for Fast Revision</span>
+        </div>
+    </footer>
+
+    <script>
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. In Nagara architecture, what is the ribbed stone disc placed atop the Shikhara?", options: ["Kalasha", "Amalaka", "Urushringa", "Jagati"], answer: 1, exp: "Amalaka ribbed disc hai; uske upar pot-shaped Kalasha hota hai." },
+            { q: "2. Kandariya Mahadeva Temple (Khajuraho) was built by which Chandela ruler?", options: ["Yashovarman", "King Vidyadhara", "Dhangadeva", "Devapala"], answer: 1, exp: "King Vidyadhara (c. 1025–1050 CE), 31-m Shikhara + 84 Urushringas, UNESCO 1986." },
+            { q: "3. Which is the ONLY temple at Khajuraho preserving its complete Panchayatana layout?", options: ["Kandariya Mahadeva", "Lakshmana Temple", "Chausath Yogini", "Udayeshwara"], answer: 1, exp: "Lakshmana Temple (Yashovarman, Vaikuntha Vishnu 3-headed idol) mein sabhi 4 corner shrines intact hain." },
+            { q: "4. Which 11th-century treatise by Paramara King Bhoja first described the Bhumija style?", options: ["Sarasvatikanthabharana", "Samarangana Sutradhara", "Kavirajamarga", "Brihat Samhita"], answer: 1, exp: "Samarangana Sutradhara (Bhumija = stellate star-shaped, strictly Nirandhara)." },
+            { q: "5. Chausath Yogini Temple at Mitaoli (Morena, MP) inspired which famous Indian building?", options: ["Rashtrapati Bhavan", "Old Parliament House (Sansad Bhavan)", "India Gate", "Supreme Court"], answer: 1, exp: "Ekattarso Mahadeva, 11th c. Devapala (Kachchhapaghata), circular 65 chambers (64+1)." },
+            { q: "6. In Kalinga style, which Deula type is built exclusively for Shakti/Devi shrines?", options: ["Rekha Deula", "Pidha Deula", "Khakhara Deula", "Vimana Deula"], answer: 2, exp: "Khakhara Deula (e.g. Vaital/Baitala Deula, Goddess Chamunda, Bhaumakara)." },
+            { q: "7. Which temple is called the 'Gem of Odisha Architecture' (free-standing Torana)?", options: ["Lingaraja", "Mukteswara Temple", "Rajarani Temple", "Jagannath Temple"], answer: 1, exp: "Mukteswara (Yayati I, Somavamshi). Rajarani = no deity inside." },
+            { q: "8. Which Puri temple is known as the 'White Pagoda'?", options: ["Konark Sun Temple", "Jagannath Temple", "Lingaraja Temple", "Mukteswara Temple"], answer: 1, exp: "Jagannath (Anantavarman Chodaganga Deva) = White Pagoda; Konark (Narasimhadeva I) = Black Pagoda." },
+            { q: "9. How many carved chariot wheels and horses feature in the Konark Sun Temple?", options: ["12 wheels, 7 horses", "24 wheels, 7 horses", "24 wheels, 12 horses", "16 wheels, 8 horses"], answer: 1, exp: "24 wheels (12 pairs, sundials) aur 7 horses (4 south, 3 north)." },
+            { q: "10. Who coined the term 'Maru-Gurjara' style of Western Indian temple architecture?", options: ["V. A. Smith", "M. A. Dhaky", "James Prinsep", "Ravikirti"], answer: 1, exp: "M. A. Dhaky ne Marudesh (Rajasthan) + Gurjaratra (Gujarat) ko combine kiya." },
+            { q: "11. Modhera Sun Temple (Gujarat) was built by which Chaulukya (Solanki) king?", options: ["Bhima I", "Mularaja", "Jayasimha", "Vastupala"], answer: 0, exp: "Bhima I (1026–27 CE); famous Surya Kund." },
+            { q: "12. Rani ki Vav (Patan, Gujarat) was built by Queen Udayamati and appears on which currency note?", options: ["₹20 note", "₹50 note", "₹100 note", "₹200 note"], answer: 2, exp: "UNESCO 2014, 7-storeyed stepwell, ₹100 note. Ellora = ₹20 note." },
+            { q: "13. Ranakpur Jain Temple (Pali, Rajasthan) is famous for how many carved marble pillars?", options: ["985", "1,008", "1,444", "1,200"], answer: 2, exp: "1,444 carved pillars (Ranakpur); 985 pillars (Ayiram Kaal Mandapam, Madurai)." },
+            { q: "14. Who built the Martand Sun Temple in Anantnag, Jammu & Kashmir (8th c. CE)?", options: ["Narasimhadeva I", "Lalitaditya Muktapida", "Bhima I", "Rajaraja I"], answer: 1, exp: "Karkota dynasty — Gandharan + Gupta + Roman/Byzantine Kashmiri fusion." },
+            { q: "15. Among the Pancha Rathas at Mahabalipuram, which is the smallest & dedicated to Durga?", options: ["Dharmaraja Ratha", "Bhima Ratha", "Draupadi Ratha", "Arjuna Ratha"], answer: 2, exp: "Draupadi = smallest (hut roof, Durga). Dharmaraja = largest (3-storey)." },
+            { q: "16. Both Shore Temple and Kanchi Kailasanathar Temple belong to which Pallava group?", options: ["Mahendra Group", "Narasimha Group", "Rajasimha Group", "Nandivarman Group"], answer: 2, exp: "Narasimhavarman II (Rajasimha), c. 700–728 CE." },
+            { q: "17. Brihadisvara Temple (Thanjavur) was built by which Chola emperor (1003–1010 CE)?", options: ["Aditya I", "Parantaka I", "Rajaraja Chola I", "Rajendra I"], answer: 2, exp: "Rajarajesvaram, granite (no mortar), 216-ft 13-storey Vimana, UNESCO 1987." },
+            { q: "18. How many pillars are actually in Madurai Meenakshi's 'Ayiram Kaal Mandapam'?", options: ["1,000", "985", "1,444", "870"], answer: 1, exp: "985 carved granite pillars (built by Ariyanatha Mudaliar)." },
+            { q: "19. Which site is called the 'Cradle / Laboratory of Indian Temple Architecture'?", options: ["Badami", "Aihole", "Pattadakal", "Kanchipuram"], answer: 1, exp: "Aihole (Karnataka); Badami = rock-cut caves; Pattadakal = Vesara blend." },
+            { q: "20. The apsidal 'Durga Temple' at Aihole (Gaja-Prishta plan) was originally dedicated to:", options: ["Goddess Durga", "Lord Shiva", "God Surya", "Lord Vishnu"], answer: 2, exp: "Durga Temple (Bagalkot, KA) originally God Surya ko samarpit tha." },
+            { q: "21. Which is the ONLY dated temple at Aihole (634 CE, built by Ravikirti)?", options: ["Lad Khan Temple", "Huchimalligudi", "Meguti Jain Temple", "Durga Temple"], answer: 2, exp: "Meguti Jain Temple (Adinatha / Jinendra), Pulakeshin II ke court poet Ravikirti." },
+            { q: "22. Pattadakal's Virupaksha Temple (UNESCO 1987) was built by Queen Lokamahadevi on which river?", options: ["Tungabhadra", "Malaprabha", "Kaveri", "Vaigai"], answer: 1, exp: "Pattadakal = Malaprabha (UNESCO 1987). Hampi Virupaksha = Tungabhadra (UNESCO 1986)." },
+            { q: "23. Which Ellora cave is the only Buddhist Chaitya hall (Carpenter's Cave)?", options: ["Cave 10 (Vishwakarma)", "Cave 15 (Dashavatara)", "Cave 16 (Kailasa)", "Cave 32 (Indra Sabha)"], answer: 0, exp: "Caves 1–12 Buddhist (Cave 10); 13–29 Hindu (Cave 15, 16, 29); 30–34 Jain (Cave 32)." },
+            { q: "24. Ellora Caves (UNESCO 1983) are depicted on which Indian currency note?", options: ["₹10 note", "₹20 note", "₹50 note", "₹100 note"], answer: 1, exp: "Ellora = ₹20 note; Rani ki Vav = ₹100 note." },
+            { q: "25. In Elephanta Cave 1 (Gharapuri Island, UNESCO 1987), the famous 20-ft sculpture depicts:", options: ["Padmapani", "Trimurti (Sadashiva)", "Gomateshwara", "Narasimha"], answer: 1, exp: "20-ft Trimurti (Sadashiva), Nataraja & Ardhanarishvara; 7 caves (5 Shaiva + 2 Buddhist)." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_temple_architecture_custom_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Temple_Architecture_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        function openImgModal(src, caption) {
+            const m = document.getElementById('imgLightboxModal');
+            document.getElementById('imgLightboxSrc').src = src;
+            document.getElementById('imgLightboxCaption').textContent = caption;
+            m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function closeImgModal() {
+            const m = document.getElementById('imgLightboxModal');
+            m.classList.add('hidden'); m.classList.remove('flex');
+            document.getElementById('imgLightboxSrc').src = '';
+        }
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeImgModal(); });
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>
