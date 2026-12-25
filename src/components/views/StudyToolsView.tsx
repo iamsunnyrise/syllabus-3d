@@ -545,6 +545,28 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-history-mahajanapada-magadha') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="mj-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1D1720" />
+            <stop offset="48%" stopColor="#5C2E14" />
+            <stop offset="100%" stopColor="#CA7B24" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#mj-bg)" />
+        <circle cx="320" cy="140" r="88" fill="#FEF3C7" fillOpacity="0.2" />
+        <path d="M0 285 Q120 175 235 240 Q320 155 415 238 Q520 170 640 280 V400 H0 Z" fill="#2A1C16" fillOpacity="0.72" />
+        <rect x="165" y="198" width="310" height="120" fill="#3B2418" stroke="#F6C86E" strokeWidth="1.8" />
+        {[165, 225, 285, 345, 405, 445].map((x) => (
+          <rect key={x} x={x} y="176" width="30" height="24" fill="#4A2E1E" stroke="#F6C86E" strokeWidth="1.5" />
+        ))}
+        <path d="M286 318 V262 Q320 232 354 262 V318 Z" fill="#17100D" stroke="#FDE68A" strokeWidth="1.8" />
+        <rect x="0" y="318" width="640" height="82" fill="#140E0B" fillOpacity="0.86" />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -922,6 +944,26 @@ const GA_TOPICS: GaTopic[] = [
       { label: '11. 5 Yakshis & 25 SSC PYQs', detail: 'Hariti, Gaj Lakshmi, Didarganj Yakshi (Chauri & Antari, Patna Museum), Salabhanjika, Prajnaparamita + 25 interactive SSC PYQ MCQs.' }
     ],
     summaryNote: 'Councils Trick: R-V-P-K (Rajgriha, Vaishali, Pataliputra, Kundalvana) | Patrons: A-K-A-K (Ajatshatru, Kalashoka, Ashoka, Kanishka). Jain lang = Prakrit; Early Buddhist = Pali.'
+  },
+  {
+    id: 'ga-history-mahajanapada-magadha',
+    subject: 'History',
+    title: 'Mahajanapada & Magadha',
+    badge: 'Chapter 05 • Master Notes',
+    chapterTag: 'History Masterclass',
+    htmlFile: '/study-tools-ga/history/mahajanapada_and_magadha.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. Origin & Sources', detail: 'Aryans → Tribes → Jana → Janapadas → Mahajanapadas. Panini\'s Ashtadhyayi (Sanskrit grammar, 600–300 BC). Anguttara Nikaya (16), Digha Nikaya (12), Bhagavati Sutra (Monarchical vs Republic).' },
+      { label: '02. All 16 Mahajanapadas Table', detail: 'Searchable capitals & rivers (Anga-Champa, Magadha-Rajagir/Pataliputra, Avanti-Ujjain/Mahismati, Asmaka-Paithan, Vajji-Vaishali [8 clans], Malla-Kusinara). Power shift: Kasi → Kosala → Magadha.' },
+      { label: '03. Rise Factors & Magadha', detail: 'Iron tools, urbanisation, trade, military & fertile Ganga plain. Magadha advantages: Rajgriha (5 hills), Pataliputra (Ganga–Son), elephants, Jharkhand iron mines.' },
+      { label: '04. Haryanka Dynasty', detail: 'Bimbisara (544–492 BC, "Seniya", physician Jivaka sent to Pradyota). Ajatshatru (1st Council, Mahashilakantaka & Rathmoosal, 2nd capital Pataliputra). Udayin (capital Rajgriha→Pataliputra). Last: Nagadasaka.' },
+      { label: '05. Shishunaga & Nanda Dynasties', detail: 'Shishunaga defeated Nagadasaka & merged Avanti; Kalashoka (2nd Council). Mahapadmananda ("Ekrat"); Dhanananda (last, Alexander invaded 326 BC).' },
+      { label: '06. Hydaspes, NBPW & Coins', detail: 'Battle of Hydaspes (326 BC): Alexander vs Porus on Jhelum. NBPW pottery, Shrenis (guilds) / Nigama (town), 2nd urbanization, punch-marked silver coins, gold Nishka & Satmana.' },
+      { label: '07. Posts, Taxes & 18 PYQs', detail: 'Bhojaka (village head), Bhaga (1/6th tax), Gahapatis (landowners), Bali (voluntary offering), Shaulkika/Shulkadhyaksha (toll collector) + 18 SSC PYQ MCQs.' }
+    ],
+    summaryNote: 'Magadha Dynasties: H-S-N (Haryanka → Shishunaga → Nanda). Bhaga = 1/6th compulsory tax vs Bali = voluntary offering. Hydaspes (326 BC) on Jhelum.'
   },
   {
     id: 'ga2',
