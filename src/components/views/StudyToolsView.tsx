@@ -492,6 +492,42 @@ const renderGaPosterFallback = (topicId: string) => {
       </svg>
     );
   }
+  if (topicId === 'ga-economics-microeconomics') {
+    return (
+      <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="micro-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#132624" />
+            <stop offset="52%" stopColor="#26403B" />
+            <stop offset="100%" stopColor="#9A5B25" />
+          </linearGradient>
+          <radialGradient id="micro-glow" cx="52%" cy="46%" r="54%">
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.45" />
+            <stop offset="58%" stopColor="#E1A837" stopOpacity="0.10" />
+            <stop offset="100%" stopColor="#132624" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#micro-bg)" />
+        <rect width="640" height="400" fill="url(#micro-glow)" />
+        <g stroke="#FDE68A" strokeOpacity="0.12" strokeWidth="1.2">
+          <line x1="110" y1="60" x2="530" y2="60" /><line x1="110" y1="115" x2="530" y2="115" />
+          <line x1="110" y1="170" x2="530" y2="170" /><line x1="110" y1="225" x2="530" y2="225" />
+          <line x1="190" y1="50" x2="190" y2="275" /><line x1="275" y1="50" x2="275" y2="275" />
+          <line x1="360" y1="50" x2="360" y2="275" /><line x1="445" y1="50" x2="445" y2="275" />
+        </g>
+        <line x1="110" y1="275" x2="545" y2="275" stroke="#FEF3C7" strokeWidth="3.5" strokeOpacity="0.72" strokeLinecap="round" />
+        <line x1="110" y1="275" x2="110" y2="48" stroke="#FEF3C7" strokeWidth="3.5" strokeOpacity="0.72" strokeLinecap="round" />
+        <path d="M130 92 Q290 96 420 272" fill="none" stroke="#F6C86E" strokeWidth="3" strokeDasharray="8 6" strokeOpacity="0.58" />
+        <line x1="158" y1="74" x2="486" y2="252" stroke="#FDE68A" strokeWidth="5.5" strokeLinecap="round" />
+        <line x1="158" y1="252" x2="486" y2="74" stroke="#5EEAD4" strokeWidth="5.5" strokeLinecap="round" />
+        <line x1="110" y1="163" x2="322" y2="163" stroke="#FEF3C7" strokeWidth="2" strokeDasharray="5 5" strokeOpacity="0.65" />
+        <line x1="322" y1="163" x2="322" y2="275" stroke="#FEF3C7" strokeWidth="2" strokeDasharray="5 5" strokeOpacity="0.65" />
+        <circle cx="322" cy="163" r="14" fill="#FDE68A" fillOpacity="0.32" />
+        <circle cx="322" cy="163" r="7.5" fill="#FEF3C7" stroke="#132624" strokeWidth="2.5" />
+        <path d="M0 302 Q320 276 640 302 V400 H0 Z" fill="#0E1715" fillOpacity="0.68" />
+      </svg>
+    );
+  }
   if (topicId === 'ga-history-vedic-age') {
     return (
       <svg viewBox="0 0 640 400" className="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -1275,6 +1311,27 @@ const GA_TOPICS: GaTopic[] = [
       { label: '08. Ownership, Views & Parallel Economy', detail: 'Public (BHEL, SAIL, ONGC — taxes/welfare; free-rider challenge) vs Private (Reliance, Wipro, ITC — profit/innovation; job insecurity). Normative ("what ought to be", opinions) vs Positive ("what is", verifiable facts). Parallel Economy = illicit black money.' }
     ],
     summaryNote: 'SSC Traps: Transport = Derived Service. Census 2011: Highest LFPR = Primary (54.6%), Highest GDP = Tertiary (54.15%). Netflix = Club Good; Ocean fish = Common Pool; Street light = Public Good (Free Rider). Normative = should / ought to be; Positive = verifiable data.'
+  },
+  {
+    id: 'ga-economics-microeconomics',
+    subject: 'Economics',
+    title: 'Microeconomics (PPC, Demand, Supply & Elasticity)',
+    badge: 'Chapter 02 • Master Notes',
+    chapterTag: 'Economics Masterclass',
+    htmlFile: '/study-tools-ga/economics/microeconomics.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#quick-quiz',
+    keyPoints: [
+      { label: '01. PPC / PPF & Opportunity Cost', detail: 'Concave to origin (increasing MRT = ΔY sacrificed / ΔX gained). On curve = full ₹6000; Inside (X) = under-used (₹4000); Outside (Y) = unattainable (₹7000). Free goods (air, sunlight) have zero opportunity cost.' },
+      { label: '02. Utility & Marginal Curves', detail: 'Cardinal (quantitative/numerical, less realistic) vs Ordinal (qualitative/ranked, more realistic). Includes MU, MP (inverted-U graph), MC (U-shaped graph), and MR.' },
+      { label: '03. DMU & Indifference Curve (IC)', detail: 'Law of DMU (Golgappa example). IC = equal satisfaction, convex to origin (decreasing MRS: Chai–Samosa 6→2→1), two ICs NEVER intersect.' },
+      { label: '04. Isoquant & Budget Line', detail: 'Isoquant (iso=same, quant=quantity; q=275, 375, 450) slope = MRTS. Budget Line = straight downward line P(0,12) to V(6,0) for fixed income.' },
+      { label: '05. Demand, Shifts & Exceptions', detail: 'Inverse P vs Q (Ceteris Paribus). Rightward shift = increase, Leftward = decrease. Exceptions: Giffen Goods (rice/bread) & Veblen Goods (Snob: iPhone, Mercedes). Hicks & Allen (1934): Price = Substitution + Income Effect. AD = C + I.' },
+      { label: '06. Supply & Market Equilibrium', detail: 'Direct positive slope (P↑ ⇒ S↑). Equilibrium = Demand intersects Supply (Market Clearing Price & Quantity).' },
+      { label: '07. Price Elasticity (5 SVG Curves)', detail: 'e_d = %ΔD / %ΔP (car: 15%/5% = 3, Elastic). Perfectly Elastic (e=∞, horizontal), Relatively Elastic (e>1), Relatively Inelastic (e<1), Perfectly Inelastic (e=0, vertical: water/wheat/rice), Unitary (e=1, rectangular hyperbola, TR MAX).' },
+      { label: '08. Income & Cross-Price Elasticity', detail: 'Luxury (YED>1) vs Inferior (YED<0). 3 Income graphs (elastic, inelastic, inverted-U). Cross-Price: Substitutes (+, Pepsi↑→Coke↑) vs Complements (−, P_Y↑→Qty X↓).' }
+    ],
+    summaryNote: 'SSC Traps: PPC = Concave (↑MRT); IC = Convex (↓MRS), never intersects; Isoquant slope = MRTS. Unitary e_d=1 = Rectangular Hyperbola (Max Total Revenue). Hicks & Allen = 1934. Giffen = essentials; Veblen = status luxury.'
   },
   {
     id: 'ga3',
