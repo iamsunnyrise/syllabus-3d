@@ -488,31 +488,28 @@ export const PictureVocabView: React.FC = () => {
       <div
         className={`relative overflow-hidden p-4 sm:p-6 rounded-2xl sm:rounded-3xl border transition-all duration-300 space-y-4 ${
           isDark
-            ? 'bg-gradient-to-br from-[#13162B] via-[#0E1122] to-[#080A15] border-white/[0.09] shadow-[0_18px_45px_rgba(0,0,0,0.55)]'
+            ? 'bg-[#242424] border-[#4A4A4A] shadow-none'
             : isWarmCream
               ? 'bg-[#FFFDF8] border-[#E2D1B3] shadow-[0_10px_28px_rgba(56,55,13,0.08)]'
               : 'bg-gradient-to-br from-white via-[#FFFBF7] to-[#FFF2E2] border-orange-200/90 shadow-[0_12px_32px_-8px_rgba(234,88,12,0.12)]'
         }`}
       >
-        {/* Subtle Ambient Glows */}
-        <div
-          className={`pointer-events-none absolute -top-20 -right-12 w-64 h-64 rounded-full blur-3xl ${
-            isDark
-              ? 'bg-violet-600/20'
-              : isWarmCream
-                ? 'bg-[#E1A837]/15'
-                : 'bg-orange-400/20'
-          }`}
-        />
-        <div
-          className={`pointer-events-none absolute -bottom-20 left-1/4 w-56 h-56 rounded-full blur-3xl ${
-            isDark
-              ? 'bg-indigo-500/15'
-              : isWarmCream
-                ? 'bg-amber-400/10'
-                : 'bg-amber-400/15'
-          }`}
-        />
+        {isDark && <div className="absolute top-0 inset-x-0 h-[2px] bg-[#FCEB3A] pointer-events-none" />}
+        {/* Subtle Ambient Glows (hidden in matte charcoal dark mode) */}
+        {!isDark && (
+          <>
+            <div
+              className={`pointer-events-none absolute -top-20 -right-12 w-64 h-64 rounded-full blur-3xl ${
+                isWarmCream ? 'bg-[#E1A837]/15' : 'bg-orange-400/20'
+              }`}
+            />
+            <div
+              className={`pointer-events-none absolute -bottom-20 left-1/4 w-56 h-56 rounded-full blur-3xl ${
+                isWarmCream ? 'bg-amber-400/10' : 'bg-amber-400/15'
+              }`}
+            />
+          </>
+        )}
 
         <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           {/* Brand & Context */}
@@ -520,7 +517,7 @@ export const PictureVocabView: React.FC = () => {
             <div
               className={`w-12 h-12 rounded-2xl flex items-center justify-center shadow-lg shrink-0 ${
                 isDark
-                  ? 'bg-gradient-to-br from-violet-500 via-indigo-600 to-purple-700 text-white shadow-violet-600/30 ring-1 ring-white/20'
+                  ? 'bg-[#1B1B1B] text-[#FCEB3A] border border-[#4A4A4A] shadow-none'
                   : isWarmCream
                     ? 'bg-gradient-to-br from-[#E1A837] to-[#8D7A02] text-white'
                     : 'bg-gradient-to-br from-orange-500 via-[#EA580C] to-[#C2410C] text-white shadow-orange-500/25'
@@ -536,7 +533,7 @@ export const PictureVocabView: React.FC = () => {
                 <span
                   className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold border ${
                     isDark
-                      ? 'bg-violet-500/15 text-violet-300 border-violet-400/30'
+                      ? 'bg-[#1B1B1B] text-[#FCEB3A] border-[#4A4A4A]'
                       : isWarmCream
                         ? 'bg-[#FAF0DC] text-[#7D6C02] border-[#E1A837]/40'
                         : 'bg-orange-100/90 text-orange-800 border-orange-300/70'
@@ -568,7 +565,7 @@ export const PictureVocabView: React.FC = () => {
             aria-label="Picture Vocabulary study mode"
             className={`inline-flex items-center gap-1 p-1.5 rounded-2xl border self-start lg:self-auto shrink-0 ${
               isDark
-                ? 'bg-[#090B15]/90 border-white/10 shadow-inner'
+                ? 'bg-[#1B1B1B] border-[#3F3F3F] shadow-none'
                 : isWarmCream
                   ? 'bg-[#FAF0DC] border-[#E2D1B3]'
                   : 'bg-white/90 border-orange-200/90 shadow-xs'
@@ -582,11 +579,11 @@ export const PictureVocabView: React.FC = () => {
               className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer transition-all ${
                 viewMode === 'cards'
                   ? isDark
-                    ? 'vocab-tab-selected bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-[0_4px_14px_rgba(124,58,237,0.4)]'
+                    ? 'vocab-tab-selected bg-[#FCEB3A] text-[#141414] font-black shadow-none'
                     : isWarmCream
                       ? 'vocab-tab-selected bg-[#8D7A02] text-white shadow-xs'
                       : 'vocab-tab-selected bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white shadow-[0_4px_12px_rgba(194,65,12,0.3)]'
-                  : 'text-stone-600 dark:text-slate-300 hover:bg-orange-50 dark:hover:bg-white/[0.06]'
+                  : 'text-stone-600 dark:text-[#D4D4D4] hover:bg-orange-50 dark:hover:bg-[#2E2E2E]'
               }`}
             >
               <BookOpen className="w-3.5 h-3.5" />
@@ -605,11 +602,11 @@ export const PictureVocabView: React.FC = () => {
               className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer transition-all ${
                 viewMode === 'flashcards'
                   ? isDark
-                    ? 'vocab-tab-selected bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-[0_4px_14px_rgba(124,58,237,0.4)]'
+                    ? 'vocab-tab-selected bg-[#FCEB3A] text-[#141414] font-black shadow-none'
                     : isWarmCream
                       ? 'vocab-tab-selected bg-[#8D7A02] text-white shadow-xs'
                       : 'vocab-tab-selected bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white shadow-[0_4px_12px_rgba(194,65,12,0.3)]'
-                  : 'text-stone-600 dark:text-slate-300 hover:bg-orange-50 dark:hover:bg-white/[0.06]'
+                  : 'text-stone-600 dark:text-[#D4D4D4] hover:bg-orange-50 dark:hover:bg-[#2E2E2E]'
               }`}
             >
               <Layers className="w-3.5 h-3.5" />
@@ -627,11 +624,11 @@ export const PictureVocabView: React.FC = () => {
               className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer transition-all ${
                 viewMode === 'quiz'
                   ? isDark
-                    ? 'vocab-tab-selected bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-[0_4px_14px_rgba(124,58,237,0.4)]'
+                    ? 'vocab-tab-selected bg-[#FCEB3A] text-[#141414] font-black shadow-none'
                     : isWarmCream
                       ? 'vocab-tab-selected bg-[#8D7A02] text-white shadow-xs'
                       : 'vocab-tab-selected bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white shadow-[0_4px_12px_rgba(194,65,12,0.3)]'
-                  : 'text-stone-600 dark:text-slate-300 hover:bg-orange-50 dark:hover:bg-white/[0.06]'
+                  : 'text-stone-600 dark:text-[#D4D4D4] hover:bg-orange-50 dark:hover:bg-[#2E2E2E]'
               }`}
             >
               <ClipboardCheck className="w-3.5 h-3.5" />
@@ -695,7 +692,7 @@ export const PictureVocabView: React.FC = () => {
                 className={`h-full rounded-full transition-all duration-500 ${
                   isLight
                     ? 'bg-gradient-to-r from-orange-500 via-amber-500 to-emerald-500'
-                    : 'bg-gradient-to-r from-violet-500 via-indigo-400 to-emerald-400'
+                    : 'bg-[#FCEB3A]'
                 }`}
                 style={{ width: `${Math.max(progressPct, progressPct > 0 ? 3 : 0)}%` }}
               />
@@ -717,7 +714,7 @@ export const PictureVocabView: React.FC = () => {
       <div
         className={`p-3 sm:p-4 rounded-2xl border space-y-3 transition-all ${
           isDark
-            ? 'bg-[#0E1120]/95 border-white/[0.08] shadow-[0_10px_28px_rgba(0,0,0,0.45)]'
+            ? 'bg-[#242424] border-[#3F3F3F] shadow-none'
             : isWarmCream
               ? 'bg-[#FFFDF8] border-[#E2D1B3] shadow-xs'
               : 'bg-gradient-to-b from-white via-[#FFFDF9] to-[#FFF6EC] border-orange-200/85 shadow-[0_8px_24px_-6px_rgba(234,88,12,0.09)]'
@@ -763,12 +760,12 @@ export const PictureVocabView: React.FC = () => {
                     className={`flex-none px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition-all flex items-center gap-1.5 whitespace-nowrap border ${
                       isActiveSet
                         ? isDark
-                          ? 'bg-gradient-to-r from-violet-600 to-indigo-600 text-white border-violet-400/50 shadow-[0_4px_12px_rgba(99,102,241,0.35)]'
+                          ? 'bg-[#FCEB3A] text-[#141414] border-[#FCEB3A] font-black shadow-none'
                           : isWarmCream
                             ? 'bg-[#8D7A02] text-white border-[#8D7A02] shadow-xs'
                             : 'bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white border-[#C2410C] shadow-[0_4px_12px_rgba(194,65,12,0.28)]'
                         : isDark
-                          ? 'bg-white/[0.04] hover:bg-white/[0.09] text-slate-300 border-white/10 hover:border-indigo-400/50'
+                          ? 'bg-[#1B1B1B] hover:bg-[#2E2E2E] text-[#D4D4D4] hover:text-white border-[#3F3F3F] hover:border-[#FCEB3A]'
                           : 'bg-white hover:bg-orange-50 text-stone-700 border-orange-200/80 hover:border-orange-400'
                     }`}
                   >
@@ -809,7 +806,7 @@ export const PictureVocabView: React.FC = () => {
               className={`h-8 px-2.5 sm:px-3 rounded-xl border text-xs font-bold flex items-center gap-1.5 shrink-0 cursor-pointer transition-all ${
                 isSetGridOpen
                   ? isDark
-                    ? 'bg-violet-500/20 text-violet-200 border-violet-400/50'
+                    ? 'bg-[#FCEB3A] text-[#141414] border-[#FCEB3A] font-black'
                     : 'bg-orange-100 text-orange-800 border-orange-300'
                   : isDark
                     ? 'bg-white/[0.05] hover:bg-white/[0.1] text-slate-300 border-white/10'
@@ -827,7 +824,7 @@ export const PictureVocabView: React.FC = () => {
             <div
               className={`p-2.5 rounded-xl border grid grid-cols-4 sm:grid-cols-7 md:grid-cols-10 lg:grid-cols-12 gap-1.5 animate-fade-in ${
                 isDark
-                  ? 'bg-[#080A14]/80 border-white/[0.08]'
+                  ? 'bg-[#1B1B1B] border-[#3F3F3F]'
                   : 'bg-orange-50/50 border-orange-200/70'
               }`}
             >
@@ -846,10 +843,10 @@ export const PictureVocabView: React.FC = () => {
                     className={`px-2 py-1.5 rounded-lg text-[11px] font-bold cursor-pointer transition-all flex items-center justify-center gap-1 border ${
                       isActiveSet
                         ? isDark
-                          ? 'bg-violet-600 text-white border-violet-400/50'
+                          ? 'bg-[#FCEB3A] text-[#141414] border-[#FCEB3A] font-black'
                           : 'bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white border-[#C2410C]'
                         : isDark
-                          ? 'bg-white/[0.04] hover:bg-white/[0.1] text-slate-300 border-white/10'
+                          ? 'bg-[#242424] hover:bg-[#2E2E2E] text-[#D4D4D4] border-[#3F3F3F]'
                           : 'bg-white hover:bg-orange-100/70 text-stone-700 border-orange-200/70'
                     }`}
                   >
@@ -889,7 +886,7 @@ export const PictureVocabView: React.FC = () => {
                 placeholder="Search word, Hindi meaning, trick, or synonym..."
                 className={`w-full pl-10 pr-9 py-2 rounded-xl border text-xs sm:text-sm focus:outline-none transition-all ${
                   isDark
-                    ? 'bg-[#080A14] border-white/10 text-white placeholder:text-slate-500 focus:border-violet-500 focus:ring-2 focus:ring-violet-500/20'
+                    ? 'bg-[#1B1B1B] border-[#424242] text-white placeholder:text-[#8F8F8F] focus:border-[#FCEB3A] focus:ring-2 focus:ring-[#FCEB3A]/20'
                     : isWarmCream
                       ? 'bg-white border-[#E2D1B3] text-[#38370D] placeholder:text-[#8D7A02]/60 focus:border-[#E1A837]'
                       : 'bg-white border-orange-200/90 text-stone-900 placeholder:text-stone-400 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20'
@@ -933,12 +930,12 @@ export const PictureVocabView: React.FC = () => {
                     className={`px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition-all flex items-center gap-1.5 border ${
                       selected
                         ? isDark
-                          ? 'vocab-tab-selected bg-gradient-to-r from-violet-600 to-indigo-600 text-white border-violet-400/50 shadow-xs'
+                          ? 'vocab-tab-selected bg-[#FCEB3A] text-[#141414] border-[#FCEB3A] font-black shadow-none'
                           : isWarmCream
                             ? 'vocab-tab-selected bg-[#8D7A02] text-white border-[#8D7A02]'
                             : 'vocab-tab-selected bg-gradient-to-r from-[#CC4309] to-[#B83908] text-white border-[#C2410C] shadow-xs'
                         : isDark
-                          ? 'bg-white/[0.04] hover:bg-white/[0.09] text-slate-300 border-white/10'
+                          ? 'bg-[#1B1B1B] hover:bg-[#2E2E2E] text-[#D4D4D4] border-[#3F3F3F] hover:border-[#FCEB3A]'
                           : 'bg-white hover:bg-orange-50 text-stone-700 border-orange-200/80'
                     }`}
                   >
@@ -946,9 +943,11 @@ export const PictureVocabView: React.FC = () => {
                     <span
                       className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono font-black tabular-nums ${
                         selected
-                          ? 'bg-white/20 text-white'
+                          ? isDark
+                            ? 'bg-black/15 text-[#141414]'
+                            : 'bg-white/20 text-white'
                           : isDark
-                            ? 'bg-white/10 text-slate-300'
+                            ? 'bg-[#2E2E2E] text-[#D4D4D4]'
                             : 'bg-orange-100/90 text-orange-800'
                       }`}
                     >
@@ -989,19 +988,23 @@ export const PictureVocabView: React.FC = () => {
                   key={item.id}
                   className={`rounded-3xl overflow-hidden transition-all duration-300 ${
                     isDark
-                      ? 'bg-gradient-to-b from-[#111528] via-[#0D1020] to-[#0A0D18] border border-white/[0.1] hover:border-white/25 shadow-[0_16px_42px_rgba(0,0,0,0.55)]'
+                      ? 'bg-[#242424] border border-[#3F3F3F] hover:border-[#FCEB3A] shadow-none'
                       : isWarmCream
                         ? 'bg-[#FFFDF8] border-2 border-[#E2D1B3] hover:border-[#E1A837] shadow-[0_10px_28px_rgba(56,55,13,0.08)]'
                         : 'bg-gradient-to-br from-white via-[#FFFDFB] to-[#FFF6EC] border border-orange-200/85 hover:border-orange-400/80 shadow-[0_12px_36px_-10px_rgba(234,88,12,0.12),0_4px_12px_rgba(15,23,42,0.03)] hover:shadow-[0_20px_48px_-12px_rgba(234,88,12,0.20)]'
                   } ${isMastered ? 'ring-1 ring-emerald-400/45 dark:ring-emerald-500/35' : ''}`}
                 >
                   {/* Word Banner Header */}
-                  <div className={`px-5 sm:px-7 py-4 bg-gradient-to-r ${accent.headerBg} text-white border-b border-white/15 flex flex-wrap items-center justify-between gap-3`}>
+                  <div className={`px-5 sm:px-7 py-4 flex flex-wrap items-center justify-between gap-3 ${
+                    isDark
+                      ? 'bg-[#1B1B1B] border-b border-[#3F3F3F] text-white'
+                      : `bg-gradient-to-r ${accent.headerBg} text-white border-b border-white/15`
+                  }`}>
                     <div className="flex items-center gap-3 sm:gap-3.5 flex-wrap min-w-0">
                       <span
                         className={`min-w-10 h-9 px-2.5 rounded-xl font-mono font-black text-sm flex items-center justify-center shadow-sm shrink-0 tabular-nums border ${
                           isDark
-                            ? 'bg-slate-950/75 text-white border-white/25'
+                            ? 'bg-[#FCEB3A] text-[#141414] border-[#FCEB3A] shadow-none'
                             : 'bg-white/95 text-slate-900 border-white'
                         }`}
                       >
@@ -1066,7 +1069,7 @@ export const PictureVocabView: React.FC = () => {
                         onClick={() => { soundManager.playClick(); setZoomedWord(item); }}
                         className={`rounded-2xl overflow-hidden border p-3 sm:p-4 cursor-zoom-in flex flex-col gap-2.5 transition-all ${
                           isDark
-                            ? 'border-white/10 bg-gradient-to-b from-[#070912] to-[#0E1324] shadow-inner'
+                            ? 'border-[#3F3F3F] bg-[#1B1B1B] shadow-none hover:border-[#FCEB3A]'
                             : 'border-orange-200/75 bg-gradient-to-b from-white to-orange-50/50 shadow-inner hover:border-orange-300'
                         }`}
                       >
@@ -1085,7 +1088,7 @@ export const PictureVocabView: React.FC = () => {
                           <span
                             className={`px-2.5 py-1 rounded-lg text-[11px] font-bold flex items-center gap-1.5 transition-colors ${
                               isDark
-                                ? 'bg-white/15 text-[#F8FAFC] group-hover:bg-violet-600 group-hover:text-white'
+                                ? 'bg-[#2E2E2E] text-[#FFFFFF] group-hover:bg-[#FCEB3A] group-hover:text-[#141414]'
                                 : 'bg-orange-100/90 text-orange-800 group-hover:bg-[#CC4309] group-hover:text-white'
                             }`}
                           >
@@ -1099,7 +1102,7 @@ export const PictureVocabView: React.FC = () => {
                     {/* Meaning, Trick, Synonyms, Antonyms, Example */}
                     <div className="md:col-span-7 space-y-4 sm:space-y-4.5 min-w-0">
                       <div className="space-y-1.5">
-                        <div className={`text-[clamp(1.4rem,1.1rem+0.9vw,2rem)] font-black leading-snug ${accent.hindiText}`}>
+                        <div className={`text-[clamp(1.4rem,1.1rem+0.9vw,2rem)] font-black leading-snug ${isDark ? 'text-[#FCEB3A]' : accent.hindiText}`}>
                           {item.hindiMeaning}
                         </div>
                         <p className={`text-sm sm:text-base lg:text-[17px] font-semibold leading-relaxed ${
@@ -1113,16 +1116,20 @@ export const PictureVocabView: React.FC = () => {
                       <div
                         className={`p-3.5 sm:p-4 rounded-2xl border flex items-start gap-3 shadow-2xs ${
                           isDark
-                            ? 'bg-gradient-to-r from-[#241A0C] via-[#1B1717] to-[#131626] border-amber-400/35'
+                            ? 'bg-[#1B1B1B] border-[#4A4A4A] shadow-none'
                             : 'bg-gradient-to-r from-amber-50 via-orange-50/80 to-amber-50/40 border-amber-300/75'
                         }`}
                       >
-                        <span className="px-2.5 py-1 rounded-lg bg-gradient-to-r from-amber-500 to-orange-600 text-white text-[11px] font-black tracking-wider shrink-0 mt-0.5 flex items-center gap-1.5 shadow-2xs">
+                        <span className={`px-2.5 py-1 rounded-lg text-[11px] font-black tracking-wider shrink-0 mt-0.5 flex items-center gap-1.5 ${
+                          isDark
+                            ? 'bg-[#FCEB3A] text-[#141414] shadow-none'
+                            : 'bg-gradient-to-r from-amber-500 to-orange-600 text-white shadow-2xs'
+                        }`}>
                           <Lightbulb className="w-3.5 h-3.5" />
                           TRICK
                         </span>
                         <p className={`text-sm sm:text-base font-semibold leading-relaxed min-w-0 ${
-                          isDark ? 'text-[#FEF3C7]' : 'text-stone-800'
+                          isDark ? 'text-[#FFFFFF]' : 'text-stone-800'
                         }`}>
                           {item.trick}
                         </p>

@@ -3114,10 +3114,10 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   currentFlashcard.type === 'idiom' ? 'wc-idiom-card' : 'wc-flashcard'
                 } relative w-full flex flex-col justify-between p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl backdrop-blur-2xl ${
                   vocabTypeFilter === 'root'
-                    ? 'bg-white/95 dark:bg-[#0D101D]/95 border-emerald-500/40 dark:border-emerald-500/30 shadow-[0_20px_50px_rgba(16,185,129,0.12)]'
+                    ? 'bg-white/95 dark:bg-[#242424] border-emerald-500/40 dark:border-emerald-500/40 shadow-[0_20px_50px_rgba(16,185,129,0.12)] dark:shadow-none'
                     : currentFlashcard.type === 'idiom'
-                      ? 'bg-gradient-to-br from-white via-[#FFF9FA] to-[#FFF0F3] dark:from-[#150E18] dark:via-[#100C15] dark:to-[#0C0A11] border-rose-200/90 dark:border-rose-500/25 shadow-[0_20px_50px_-15px_rgba(225,29,72,0.14)] dark:shadow-[0_25px_65px_-12px_rgba(0,0,0,0.55)]'
-                      : 'bg-gradient-to-br from-white via-[#FFFDF9] to-[#FFF5EA] dark:bg-none dark:bg-[#0D101D]/95 border-orange-200/85 dark:border-white/[0.12] shadow-[0_20px_50px_-15px_rgba(234,88,12,0.13)] dark:shadow-[0_25px_65px_-12px_rgba(0,0,0,0.45)]'
+                      ? 'bg-gradient-to-br from-white via-[#FFF9FA] to-[#FFF0F3] dark:bg-none dark:bg-[#242424] border-rose-200/90 dark:border-[#4A4A4A] shadow-[0_20px_50px_-15px_rgba(225,29,72,0.14)] dark:shadow-none'
+                      : 'bg-gradient-to-br from-white via-[#FFFDF9] to-[#FFF5EA] dark:bg-none dark:bg-[#242424] border-orange-200/85 dark:border-[#4A4A4A] shadow-[0_20px_50px_-15px_rgba(234,88,12,0.13)] dark:shadow-none'
                 } border sm:border-2 min-h-[390px] sm:min-h-[480px] lg:min-h-[515px] select-none transition-all duration-300 overflow-hidden`}
               >
                 {/* Subtle Corner Flare Radiants */}
@@ -3188,8 +3188,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         vocabTypeFilter === 'root'
                           ? 'bg-gradient-to-r from-emerald-500 to-teal-500'
                           : currentFlashcard.type === 'idiom'
-                            ? 'bg-gradient-to-r from-rose-500 via-pink-500 to-fuchsia-500'
-                            : 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C]'
+                            ? 'bg-gradient-to-r from-rose-500 via-pink-500 to-fuchsia-500 dark:bg-none dark:bg-[#FCEB3A]'
+                            : 'bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#C2410C] dark:bg-none dark:bg-[#FCEB3A]'
                       }`}
                       style={{ width: `${Math.max(2, Math.round(((activeCardIndex + 1) / Math.max(1, filteredVocab.length)) * 100))}%` }}
                     />
@@ -3380,7 +3380,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                           onClick={() => speakWord(currentFlashcard.word)}
                           title="Pronounce word"
                           aria-label={`Pronounce ${currentFlashcard.word}`}
-                          className="wc-primary-btn p-2 sm:p-2.5 rounded-xl bg-gradient-to-br from-[#F97316] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] active:scale-95 text-white shadow-sm shadow-orange-500/25 dark:from-amber-500/25 dark:to-orange-500/20 dark:text-amber-300 dark:border dark:border-amber-400/35 dark:shadow-none transition-all cursor-pointer group/audio"
+                          className="wc-primary-btn p-2 sm:p-2.5 rounded-xl bg-gradient-to-br from-[#F97316] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] active:scale-95 text-white shadow-sm shadow-orange-500/25 dark:bg-none dark:bg-[#1B1B1B] dark:hover:bg-[#2E2E2E] dark:text-[#FCEB3A] dark:border dark:border-[#4A4A4A] dark:hover:border-[#FCEB3A] dark:shadow-none transition-all cursor-pointer group/audio"
                         >
                           <Volume2 className="w-4 h-4 group-hover/audio:scale-110 transition-transform" />
                         </button>
@@ -3415,13 +3415,13 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       <div className={`wc-accent-bar absolute inset-y-0 left-0 w-1.5 ${
                         vocabTypeFilter === 'root'
                           ? 'bg-gradient-to-b from-emerald-500 to-teal-600'
-                          : 'bg-gradient-to-b from-[#F97316] to-[#C2410C]'
+                          : 'bg-gradient-to-b from-[#F97316] to-[#C2410C] dark:bg-none dark:bg-[#FCEB3A]'
                       }`} />
                       <div className="flex items-center gap-1.5 shrink-0">
                         <span className={`px-2.5 py-1 rounded-lg text-[10px] sm:text-xs font-mono font-black uppercase tracking-wider ${
                           vocabTypeFilter === 'root'
                             ? 'bg-emerald-600 text-white shadow-xs shadow-emerald-600/20'
-                            : 'wc-primary-btn bg-gradient-to-r from-[#F97316] to-[#C2410C] text-white shadow-xs shadow-orange-500/20'
+                            : 'wc-primary-btn bg-gradient-to-r from-[#F97316] to-[#C2410C] dark:bg-none dark:bg-[#FCEB3A] text-white dark:text-[#141414] shadow-xs shadow-orange-500/20 dark:shadow-none'
                         } flex items-center gap-1.5`}>
                           <Languages className="w-3.5 h-3.5" />
                           <span>हिंदी अर्थ</span>
@@ -3448,7 +3448,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                           });
                         }}
                         aria-label={`Open full-size visual mnemonic for ${currentFlashcard.word}`}
-                        className="wc-gallery-mat group/img w-full h-full rounded-[26px] p-2 sm:p-2.5 bg-gradient-to-br from-white via-[#F9FAFB] to-[#F1F5F9] dark:from-[#1B2034] dark:via-[#121626] dark:to-[#0C0F1C] border border-[#E2E8F0] dark:border-white/15 ring-1 ring-black/[0.03] dark:ring-white/[0.05] shadow-[0_18px_42px_-16px_rgba(15,23,42,0.18),0_4px_12px_-4px_rgba(15,23,42,0.06)] dark:shadow-[0_24px_55px_-14px_rgba(0,0,0,0.7)] hover:border-orange-300/90 dark:hover:border-amber-400/45 hover:shadow-[0_24px_52px_-14px_rgba(234,88,12,0.20)] transition-all duration-300 flex flex-col justify-between gap-2.5 cursor-zoom-in text-left"
+                        className="wc-gallery-mat group/img w-full h-full rounded-[26px] p-2 sm:p-2.5 bg-gradient-to-br from-white via-[#F9FAFB] to-[#F1F5F9] dark:from-[#1B1B1B] dark:via-[#1B1B1B] dark:to-[#1B1B1B] border border-[#E2E8F0] dark:border-[#4A4A4A] ring-1 ring-black/[0.03] dark:ring-transparent shadow-[0_18px_42px_-16px_rgba(15,23,42,0.18),0_4px_12px_-4px_rgba(15,23,42,0.06)] dark:shadow-none hover:border-orange-300/90 dark:hover:border-[#FCEB3A] hover:shadow-[0_24px_52px_-14px_rgba(234,88,12,0.20)] transition-all duration-300 flex flex-col justify-between gap-2.5 cursor-zoom-in text-left"
                       >
                         <div className="wc-gallery-img-wrap relative w-full flex-1 aspect-[16/9] min-h-[210px] sm:min-h-[280px] lg:min-h-[325px] rounded-[18px] overflow-hidden ring-1 ring-black/10 dark:ring-white/10 bg-slate-900/5">
                           <img
@@ -3485,13 +3485,13 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       ? 'contents'
                       : `p-3.5 sm:p-5 md:p-6 rounded-2xl sm:rounded-3xl ${
                           vocabTypeFilter === 'root'
-                            ? 'bg-white/95 dark:bg-[#121528] border-emerald-500/35 dark:border-emerald-500/25 shadow-emerald-500/5'
-                            : 'bg-white/95 dark:bg-[#121528] border-orange-200/80 dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(234,88,12,0.08)] dark:shadow-xs'
+                            ? 'bg-white/95 dark:bg-[#1B1B1B] border-emerald-500/35 dark:border-emerald-500/35 shadow-emerald-500/5 dark:shadow-none'
+                            : 'bg-white/95 dark:bg-[#1B1B1B] border-orange-200/80 dark:border-[#3F3F3F] shadow-[0_6px_22px_-8px_rgba(234,88,12,0.08)] dark:shadow-none'
                         } border sm:border-2 space-y-3.5 sm:space-y-4`
                   }>
                     <div className={
                       currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
-                        ? 'wc-def-panel lg:col-span-5 lg:col-start-1 lg:row-start-2 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121528] border border-[#E5E7EB] dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(15,23,42,0.07)] flex flex-col justify-between gap-3.5'
+                        ? 'wc-def-panel lg:col-span-5 lg:col-start-1 lg:row-start-2 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1B1B1B] border border-[#E5E7EB] dark:border-[#3F3F3F] shadow-[0_6px_22px_-8px_rgba(15,23,42,0.07)] dark:shadow-none flex flex-col justify-between gap-3.5'
                         : 'space-y-3.5 sm:space-y-4'
                     }>
                     {/* Unified Horizontal Header Bar: Section Title + Flip/Hide Action */}
@@ -3671,10 +3671,10 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       : 'mb-4'
                     : currentFlashcard.imageUrl && currentFlashcard.type !== 'root'
                       ? isCardFlipped
-                        ? 'mb-4 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#121528] border border-[#E5E7EB] dark:border-white/10 shadow-[0_6px_22px_-8px_rgba(15,23,42,0.07)]'
+                        ? 'mb-4 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1B1B1B] border border-[#E5E7EB] dark:border-[#3F3F3F] shadow-[0_6px_22px_-8px_rgba(15,23,42,0.07)] dark:shadow-none'
                         : 'mb-4'
                       : isCardFlipped
-                        ? 'mb-4 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#121528] border border-slate-200/80 dark:border-white/10 shadow-xs'
+                        ? 'mb-4 p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#1B1B1B] border border-slate-200/80 dark:border-[#3F3F3F] shadow-xs dark:shadow-none'
                         : 'mb-3'
                 }`}>
                     {isCardFlipped ? (
