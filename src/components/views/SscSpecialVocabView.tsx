@@ -383,16 +383,16 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
 
   // Render the iframe canvas: contains all cached iframes (active shown, inactive hidden)
   const renderIframeCanvas = (isFs: boolean) => (
-    <div className={`relative w-full max-w-full h-full bg-[#FAEED9] dark:bg-[#121104] overflow-hidden ${isFs ? '' : 'rounded-3xl border border-slate-200/90 dark:border-white/10 shadow-lg'}`}>
+    <div className={`relative w-full max-w-full h-full bg-[#FAEED9] dark:bg-[#141414] overflow-hidden ${isFs ? '' : 'rounded-3xl border border-slate-200/90 dark:border-[#3F3F3F] shadow-lg dark:shadow-none'}`}>
       {/* Loading Overlay */}
       {isCurrentLoading && (
-        <div className="absolute inset-0 z-30 flex flex-col items-center justify-center bg-[#FAEED9]/95 dark:bg-[#121104]/95 backdrop-blur-xs space-y-3">
-          <div className="w-10 h-10 border-4 border-amber-500/20 border-t-amber-500 rounded-full animate-spin" />
+        <div className="absolute inset-0 z-30 flex flex-col items-center justify-center bg-[#FAEED9]/95 dark:bg-[#141414]/95 backdrop-blur-xs space-y-3">
+          <div className="w-10 h-10 border-4 border-amber-500/20 border-t-amber-500 dark:border-[#3F3F3F] dark:border-t-[#FCEB3A] rounded-full animate-spin" />
           <div className="text-center px-4">
             <p className="text-sm font-bold text-slate-900 dark:text-white tracking-wide">
               Loading {activeModule.shortTitle}...
             </p>
-            <p className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">{activeModule.hindiTitle}</p>
+            <p className="text-xs text-slate-600 dark:text-[#B5B5B5] mt-0.5">{activeModule.hindiTitle}</p>
           </div>
         </div>
       )}
@@ -412,7 +412,7 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
             src={`/ssc-vocab/${mod.fileName}`}
             title={mod.title}
             onLoad={() => handleIframeLoaded(mod.id)}
-            className="w-full max-w-full h-full border-0 bg-[#FAEED9] dark:bg-[#121104]"
+            className="w-full max-w-full h-full border-0 bg-[#FAEED9] dark:bg-[#141414]"
             style={{
               display: isCurrent ? 'block' : 'none',
               width: '100%',
@@ -435,10 +435,10 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
       ───────────────────────────────────────────────────────────── */}
       <div ref={containerRef} className="space-y-5 animate-fade-in">
         {/* Top Banner / Module Selector Strip */}
-        <div className="flex flex-col gap-4 p-5 sm:p-6 rounded-3xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
+        <div className="flex flex-col gap-4 p-5 sm:p-6 rounded-3xl bg-white dark:bg-[#242424] border border-slate-200/80 dark:border-[#3F3F3F] dark:border-t-2 dark:border-t-[#FCEB3A] shadow-xs dark:shadow-none">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div className="flex items-center gap-3.5">
-              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-500/20 via-purple-500/20 to-amber-500/20 border border-amber-500/30 text-amber-600 dark:text-amber-400 flex items-center justify-center font-bold shadow-xs">
+              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-500/20 via-purple-500/20 to-amber-500/20 dark:bg-none dark:bg-[#1B1B1B] border border-amber-500/30 dark:border-[#3F3F3F] text-amber-600 dark:text-[#FCEB3A] flex items-center justify-center font-bold shadow-xs dark:shadow-none">
                 <GraduationCap className="w-6 h-6" />
               </div>
               <div>
@@ -446,7 +446,7 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
                   <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight">
                     SSC Special English Mastery
                   </h2>
-                  <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/30">
+                  <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-amber-500/10 dark:bg-[#1B1B1B] text-amber-700 dark:text-[#FCEB3A] border border-amber-500/30 dark:border-[#3F3F3F]">
                     EXCLUSIVE NOTES
                   </span>
                 </div>
@@ -455,13 +455,13 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
 
             {/* Quick Search Bar */}
             <div className="relative w-full sm:w-64">
-              <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+              <Search className="w-3.5 h-3.5 text-slate-400 dark:text-[#B5B5B5] absolute left-3 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
                 value={searchFilter}
                 onChange={e => setSearchFilter(e.target.value)}
                 placeholder="Search module..."
-                className="w-full pl-8 pr-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-[#161826] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-1 focus:ring-amber-500"
+                className="w-full pl-8 pr-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-[#1B1B1B] border border-slate-200 dark:border-[#3F3F3F] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-[#8E8E8E] focus:outline-none focus:ring-1 focus:ring-amber-500 dark:focus:ring-[#FCEB3A] dark:focus:border-[#FCEB3A]"
               />
             </div>
           </div>
@@ -479,20 +479,20 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
                   onClick={() => handleSelectModule(mod.id)}
                   className={`flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer whitespace-nowrap shrink-0 border ${
                     isActive
-                      ? 'bg-slate-950 dark:bg-white text-white dark:text-slate-950 shadow-md border-transparent font-black ring-2 ring-amber-500/50'
-                      : 'bg-slate-50 dark:bg-[#151726] text-slate-700 dark:text-slate-300 border-slate-200/80 dark:border-white/10 hover:border-amber-500/40 hover:bg-slate-100 dark:hover:bg-white/[0.04]'
+                      ? 'bg-slate-950 dark:bg-[#FCEB3A] text-white dark:text-[#141414] shadow-md dark:shadow-none border-transparent font-black ring-2 ring-amber-500/50 dark:ring-0'
+                      : 'bg-slate-50 dark:bg-[#1B1B1B] text-slate-700 dark:text-[#D4D4D4] border-slate-200/80 dark:border-[#3F3F3F] hover:border-amber-500/40 dark:hover:border-[#FCEB3A]/60 hover:bg-slate-100 dark:hover:bg-[#2E2E2E] dark:hover:text-white'
                   }`}
                 >
                   <Icon
                     className="w-3.5 h-3.5"
-                    style={{ color: isActive ? undefined : mod.accentColor }}
+                    style={{ color: isActive ? undefined : (isDark ? '#FCEB3A' : mod.accentColor) }}
                   />
                   <span>{mod.shortTitle}</span>
                   <span
                     className={`text-[10px] font-mono px-1.5 py-0.2 rounded-md ${
                       isActive
-                        ? 'bg-white/20 dark:bg-black/20 text-white dark:text-slate-950 font-bold'
-                        : 'bg-slate-200/80 dark:bg-white/10 text-slate-600 dark:text-slate-400'
+                        ? 'bg-white/20 dark:bg-[#141414]/15 text-white dark:text-[#141414] font-bold'
+                        : 'bg-slate-200/80 dark:bg-[#2E2E2E] text-slate-600 dark:text-[#B5B5B5]'
                     }`}
                   >
                     {mod.stats}
@@ -504,14 +504,15 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
         </div>
 
         {/* Active Module Control Bar */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#242424] border border-slate-200/80 dark:border-[#3F3F3F] shadow-xs dark:shadow-none">
           <div className="flex items-center gap-2.5">
             <div
-              className="w-8 h-8 rounded-xl flex items-center justify-center font-bold"
-              style={{
-                backgroundColor: `${activeModule.accentColor}20`,
-                color: activeModule.accentColor
-              }}
+              className={`w-8 h-8 rounded-xl flex items-center justify-center font-bold ${isDark ? 'border border-[#3F3F3F]' : ''}`}
+              style={
+                isDark
+                  ? { backgroundColor: '#1B1B1B', color: '#FCEB3A' }
+                  : { backgroundColor: `${activeModule.accentColor}20`, color: activeModule.accentColor }
+              }
             >
               <CurrentIcon className="w-4 h-4" />
             </div>
@@ -520,7 +521,11 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
                 <h3 className="text-sm sm:text-base font-black text-slate-900 dark:text-white">
                   {activeModule.title}
                 </h3>
-                <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${activeModule.badgeColor}`}>
+                <span
+                  className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${
+                    isDark ? 'bg-[#1B1B1B] text-[#FCEB3A] border-[#3F3F3F]' : activeModule.badgeColor
+                  }`}
+                >
                   {activeModule.badge}
                 </span>
               </div>
@@ -533,7 +538,7 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
               type="button"
               onClick={handleReloadFrame}
               title="Reload Note"
-              className="p-2 rounded-xl bg-slate-100 dark:bg-white/[0.05] hover:bg-slate-200 dark:hover:bg-white/10 text-slate-600 dark:text-slate-300 transition-all cursor-pointer"
+              className="p-2 rounded-xl bg-slate-100 dark:bg-[#1B1B1B] hover:bg-slate-200 dark:hover:bg-[#2E2E2E] text-slate-600 dark:text-[#D4D4D4] dark:hover:text-white dark:border dark:border-[#3F3F3F] transition-all cursor-pointer"
             >
               <RotateCw className="w-4 h-4" />
             </button>
@@ -543,7 +548,7 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
               target="_blank"
               rel="noopener noreferrer"
               title="Open in Standalone New Tab"
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-white/[0.05] hover:bg-slate-200 dark:hover:bg-white/10 text-slate-700 dark:text-slate-200 text-xs font-bold transition-all cursor-pointer"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-[#1B1B1B] hover:bg-slate-200 dark:hover:bg-[#2E2E2E] text-slate-700 dark:text-[#D4D4D4] dark:hover:text-white dark:border dark:border-[#3F3F3F] text-xs font-bold transition-all cursor-pointer"
             >
               <ExternalLink className="w-3.5 h-3.5" />
               <span className="hidden sm:inline">New Tab</span>
@@ -553,7 +558,7 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
               type="button"
               onClick={handleEnterFullscreen}
               title="Fullscreen Distraction-Free Reading Mode"
-              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 text-white text-xs font-bold transition-all cursor-pointer shadow-xs active:scale-95"
+              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 dark:bg-none dark:bg-[#FCEB3A] dark:hover:bg-[#FFF370] text-white dark:text-[#141414] text-xs font-bold dark:font-black transition-all cursor-pointer shadow-xs dark:shadow-none active:scale-95"
             >
               <Maximize2 className="w-3.5 h-3.5" />
               <span>Fullscreen</span>
@@ -575,34 +580,30 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
         createPortal(
           <div
             ref={fullscreenContainerRef}
-            className="fixed inset-0 z-[99999] bg-[#090D16] text-white flex flex-col overflow-hidden font-sans select-none animate-fade-in"
+            className="fixed inset-0 z-[99999] bg-[#141414] text-white flex flex-col overflow-hidden font-sans select-none animate-fade-in"
           >
             {/* Ultra-Clean Fullscreen Header Bar */}
-            <header className="h-14 px-3 sm:px-5 bg-[#0C101C]/95 backdrop-blur-md border-b border-white/10 flex items-center justify-between gap-3 shrink-0 shadow-lg z-50">
+            <header className="h-14 px-3 sm:px-5 bg-[#242424] border-b border-[#3F3F3F] flex items-center justify-between gap-3 shrink-0 z-50">
               {/* Left: Exit Fullscreen & Active Module Title */}
               <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
                 <button
                   type="button"
                   onClick={handleExitFullscreen}
-                  className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-pink-500/15 hover:bg-pink-500/25 border border-pink-500/30 text-pink-400 text-xs font-bold transition-all cursor-pointer active:scale-95 group"
+                  className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#FCEB3A] hover:bg-[#FFF370] text-[#141414] text-xs font-black transition-all cursor-pointer active:scale-95 group"
                   title="Exit Fullscreen (Esc)"
                 >
                   <Minimize2 className="w-3.5 h-3.5 group-hover:scale-110 transition-transform" />
                   <span>Exit Fullscreen</span>
-                  <kbd className="hidden sm:inline-block text-[10px] font-mono bg-white/10 px-1.5 py-0.2 rounded text-pink-200">
+                  <kbd className="hidden sm:inline-block text-[10px] font-mono bg-[#141414]/15 px-1.5 py-0.2 rounded text-[#141414]">
                     Esc
                   </kbd>
                 </button>
 
-                <div className="h-5 w-px bg-white/10 hidden sm:block" />
+                <div className="h-5 w-px bg-[#3F3F3F] hidden sm:block" />
 
                 <div className="hidden md:flex items-center gap-2">
                   <div
-                    className="w-7 h-7 rounded-lg flex items-center justify-center font-bold"
-                    style={{
-                      backgroundColor: `${activeModule.accentColor}25`,
-                      color: activeModule.accentColor
-                    }}
+                    className="w-7 h-7 rounded-lg flex items-center justify-center font-bold bg-[#1B1B1B] border border-[#3F3F3F] text-[#FCEB3A]"
                   >
                     <CurrentIcon className="w-3.5 h-3.5" />
                   </div>
@@ -610,7 +611,7 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
                     <h3 className="text-xs sm:text-sm font-bold text-white line-clamp-1">
                       {activeModule.title}
                     </h3>
-                    <p className="text-[10px] text-slate-400 line-clamp-1">
+                    <p className="text-[10px] text-[#B5B5B5] line-clamp-1">
                       {activeModule.hindiTitle}
                     </p>
                   </div>
@@ -629,14 +630,14 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
                       onClick={() => handleSelectModule(mod.id)}
                       className={`flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer whitespace-nowrap shrink-0 border ${
                         isActive
-                          ? 'bg-pink-600 text-white border-pink-500 shadow-sm font-black'
-                          : 'bg-white/[0.05] hover:bg-white/10 text-slate-300 border-white/5 hover:border-white/10'
+                          ? 'bg-[#FCEB3A] text-[#141414] border-[#FCEB3A] font-black'
+                          : 'bg-[#1B1B1B] hover:bg-[#2E2E2E] text-[#D4D4D4] border-[#3F3F3F] hover:border-[#FCEB3A]/60'
                       }`}
                       title={mod.title}
                     >
                       <ModIcon
                         className="w-3 h-3"
-                        style={{ color: isActive ? '#fff' : mod.accentColor }}
+                        style={{ color: isActive ? '#141414' : '#FCEB3A' }}
                       />
                       <span>{mod.shortTitle}</span>
                     </button>
@@ -650,7 +651,7 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
                   type="button"
                   onClick={handleReloadFrame}
                   title="Reload Notes"
-                  className="p-2 rounded-xl bg-white/[0.06] hover:bg-white/10 text-slate-300 hover:text-white transition-all cursor-pointer"
+                  className="p-2 rounded-xl bg-[#1B1B1B] hover:bg-[#2E2E2E] border border-[#3F3F3F] text-[#D4D4D4] hover:text-white transition-all cursor-pointer"
                 >
                   <RotateCw className="w-4 h-4" />
                 </button>
@@ -660,7 +661,7 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
                   target="_blank"
                   rel="noopener noreferrer"
                   title="Open in Standalone Tab"
-                  className="p-2 rounded-xl bg-white/[0.06] hover:bg-white/10 text-slate-300 hover:text-white transition-all cursor-pointer hidden sm:flex items-center justify-center"
+                  className="p-2 rounded-xl bg-[#1B1B1B] hover:bg-[#2E2E2E] border border-[#3F3F3F] text-[#D4D4D4] hover:text-white transition-all cursor-pointer hidden sm:flex items-center justify-center"
                 >
                   <ExternalLink className="w-4 h-4" />
                 </a>
@@ -669,7 +670,7 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
                   type="button"
                   onClick={handleExitFullscreen}
                   title="Close Fullscreen (Esc)"
-                  className="p-2 rounded-xl bg-white/[0.06] hover:bg-red-500/20 text-slate-300 hover:text-red-400 transition-all cursor-pointer"
+                  className="p-2 rounded-xl bg-[#1B1B1B] hover:bg-red-500/20 border border-[#3F3F3F] text-[#D4D4D4] hover:text-red-400 transition-all cursor-pointer"
                 >
                   <X className="w-4 h-4" />
                 </button>
@@ -677,7 +678,7 @@ export const SscSpecialVocabView: React.FC<SscSpecialVocabViewProps> = ({
             </header>
 
             {/* Fullscreen Iframe Canvas: 100% full viewport height & width */}
-            <main className="flex-1 w-full h-full min-h-0 relative bg-[#090D16]">
+            <main className="flex-1 w-full h-full min-h-0 relative bg-[#141414]">
               {renderIframeCanvas(true)}
             </main>
           </div>,

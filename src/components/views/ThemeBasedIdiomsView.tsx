@@ -716,30 +716,30 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
           {currentThemeIdioms.length > 0 ? (
             /* HAS IDIOMS: Render Advanced Standard Flashcard (Full-Width) */
             <div className="w-full relative group/card">
-              {/* Ambient Multi-Spectrum Glow Aura for luxury floating depth */}
-              <div className="absolute -inset-1 sm:-inset-1.5 rounded-3xl sm:rounded-[32px] blur-xl opacity-40 dark:opacity-30 group-hover/card:opacity-60 transition-opacity duration-500 pointer-events-none bg-gradient-to-r from-amber-500/25 via-orange-500/15 to-purple-500/25" />
+              {/* Ambient Multi-Spectrum Glow Aura for luxury floating depth (hidden in flat matte dark mode) */}
+              <div className="absolute -inset-1 sm:-inset-1.5 rounded-3xl sm:rounded-[32px] blur-xl opacity-40 dark:hidden group-hover/card:opacity-60 transition-opacity duration-500 pointer-events-none bg-gradient-to-r from-amber-500/25 via-orange-500/15 to-purple-500/25" />
 
               {/* Full-Width Interactive Word Flashcard with Native Mobile Swipe Gestures */}
               <div
                 onTouchStart={handleCardTouchStart}
                 onTouchEnd={handleCardTouchEnd}
-                className="relative w-full flex flex-col justify-between p-3.5 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#0D101D]/95 backdrop-blur-2xl border border-slate-200/90 dark:border-white/[0.12] sm:border-2 shadow-[0_25px_65px_-12px_rgba(0,0,0,0.35),0_0_25px_rgba(245,158,11,0.06)] min-h-[390px] sm:min-h-[490px] lg:min-h-[530px] select-none transition-all duration-300 overflow-hidden"
+                className="relative w-full flex flex-col justify-between p-3.5 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#242424] backdrop-blur-2xl dark:backdrop-blur-none border border-slate-200/90 dark:border-[#4A4A4A] sm:border-2 dark:sm:border shadow-[0_25px_65px_-12px_rgba(0,0,0,0.35),0_0_25px_rgba(245,158,11,0.06)] dark:shadow-none min-h-[390px] sm:min-h-[490px] lg:min-h-[530px] select-none transition-all duration-300 overflow-hidden"
               >
-                {/* Subtle Corner Flare Radiants */}
-                <div className="absolute top-0 right-0 w-80 h-80 bg-amber-500/[0.04] dark:bg-amber-400/[0.03] rounded-full blur-3xl pointer-events-none" />
-                <div className="absolute bottom-0 left-0 w-80 h-80 bg-indigo-500/[0.04] dark:bg-indigo-500/[0.03] rounded-full blur-3xl pointer-events-none" />
+                {/* Subtle Corner Flare Radiants (hidden in flat matte dark mode) */}
+                <div className="absolute top-0 right-0 w-80 h-80 bg-amber-500/[0.04] dark:hidden rounded-full blur-3xl pointer-events-none" />
+                <div className="absolute bottom-0 left-0 w-80 h-80 bg-indigo-500/[0.04] dark:hidden rounded-full blur-3xl pointer-events-none" />
 
                 {/* 1. Top Card Meta Bar */}
-                <div className="relative z-10 flex items-center justify-between gap-1.5 sm:gap-2 border-b border-slate-100 dark:border-white/10 pb-3 sm:pb-4">
+                <div className="relative z-10 flex items-center justify-between gap-1.5 sm:gap-2 border-b border-slate-100 dark:border-[#3F3F3F] pb-3 sm:pb-4">
                   {/* Left Badges: Card Index & High Frequency */}
                   <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                    <span className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-mono font-black tracking-wider bg-slate-100/90 dark:bg-white/[0.08] text-slate-800 dark:text-slate-100 border border-slate-200/90 dark:border-white/15 shadow-2xs flex items-center gap-1 shrink-0">
-                      <Layers className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                    <span className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-mono font-black tracking-wider bg-slate-100/90 dark:bg-[#1B1B1B] text-slate-800 dark:text-white border border-slate-200/90 dark:border-[#3F3F3F] shadow-2xs dark:shadow-none flex items-center gap-1 shrink-0">
+                      <Layers className="w-3.5 h-3.5 text-amber-500 dark:text-[#FCEB3A] shrink-0" />
                       <span>CARD {String(activeCardIndex + 1).padStart(2, '0')}/{String(currentThemeIdioms.length).padStart(2, '0')}</span>
                     </span>
 
-                    <span className="text-[11px] sm:text-xs font-bold text-amber-900 dark:text-amber-300 px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-xl bg-amber-500/15 dark:bg-amber-400/15 border border-amber-500/30 dark:border-amber-400/30 flex items-center gap-1 shadow-2xs shrink-0">
-                      <Flame className="w-3.5 h-3.5 text-amber-500 animate-pulse shrink-0" />
+                    <span className="text-[11px] sm:text-xs font-bold text-amber-900 dark:text-[#FCEB3A] px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-xl bg-amber-500/15 dark:bg-[#1B1B1B] border border-amber-500/30 dark:border-[#FCEB3A]/40 flex items-center gap-1 shadow-2xs dark:shadow-none shrink-0">
+                      <Flame className="w-3.5 h-3.5 text-amber-500 dark:text-[#FCEB3A] animate-pulse dark:animate-none shrink-0" />
                       <span>{currentIdiom?.frequency || 'Repeated'}</span>
                       <span className="hidden xs:inline">Freq</span>
                     </span>
@@ -750,7 +750,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                     <button
                       type="button"
                       onClick={() => handleCopyCard(`${currentIdiom?.word} - ${currentIdiom?.meaning} (${currentIdiom?.hindi})`)}
-                      className="p-1.5 sm:p-2 rounded-xl bg-slate-100/90 dark:bg-white/[0.08] text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-white/15 border border-slate-200/90 dark:border-white/15 transition-colors cursor-pointer shadow-2xs shrink-0"
+                      className="p-1.5 sm:p-2 rounded-xl bg-slate-100/90 dark:bg-[#1B1B1B] text-slate-700 dark:text-[#D4D4D4] hover:bg-slate-200 dark:hover:bg-[#2E2E2E] dark:hover:text-white border border-slate-200/90 dark:border-[#3F3F3F] transition-colors cursor-pointer shadow-2xs dark:shadow-none shrink-0"
                       title="Copy Idiom"
                     >
                       {isCopied ? <Check className="w-3.5 h-3.5 text-emerald-500" /> : <Copy className="w-3.5 h-3.5" />}
@@ -759,13 +759,13 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                     <button
                       type="button"
                       onClick={() => toggleMastered(currentIdiom?.id)}
-                      className={`flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all cursor-pointer shadow-xs shrink-0 ${
+                      className={`flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all cursor-pointer shadow-xs dark:shadow-none shrink-0 ${
                         currentIdiom?.id && masteredIds.has(currentIdiom.id)
-                          ? 'bg-emerald-500 hover:bg-emerald-600 text-white font-black shadow-emerald-500/25 ring-2 ring-emerald-500/40'
-                          : 'bg-slate-100/90 dark:bg-white/[0.08] text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-white/15 border border-slate-200 dark:border-white/15'
+                          ? 'bg-emerald-500 hover:bg-emerald-600 text-white font-black shadow-emerald-500/25 ring-2 ring-emerald-500/40 dark:ring-0'
+                          : 'bg-slate-100/90 dark:bg-[#1B1B1B] text-slate-700 dark:text-[#D4D4D4] hover:bg-slate-200 dark:hover:bg-[#2E2E2E] dark:hover:text-white border border-slate-200 dark:border-[#3F3F3F]'
                       }`}
                     >
-                      <CheckCircle2 className={`w-3.5 h-3.5 ${currentIdiom?.id && masteredIds.has(currentIdiom.id) ? 'text-white' : 'text-slate-400 dark:text-slate-500'} shrink-0`} />
+                      <CheckCircle2 className={`w-3.5 h-3.5 ${currentIdiom?.id && masteredIds.has(currentIdiom.id) ? 'text-white' : 'text-slate-400 dark:text-[#B5B5B5]'} shrink-0`} />
                       <span className="hidden xs:inline">{currentIdiom?.id && masteredIds.has(currentIdiom.id) ? 'Mastered ✓' : 'Mark Mastered'}</span>
                       <span className="xs:hidden">{currentIdiom?.id && masteredIds.has(currentIdiom.id) ? 'Mastered ✓' : 'Mastered?'}</span>
                     </button>
@@ -790,50 +790,50 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                         type="button"
                         onClick={() => currentIdiom?.word && speakWord(currentIdiom.word)}
                         title="Pronounce idiom"
-                        className="p-2 sm:p-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 active:scale-95 text-amber-700 dark:text-amber-300 border border-amber-500/30 dark:border-amber-400/30 transition-all cursor-pointer shadow-xs hover:shadow-amber-500/20 group/audio"
+                        className="p-2 sm:p-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 dark:bg-[#1B1B1B] dark:hover:bg-[#2E2E2E] active:scale-95 text-amber-700 dark:text-[#FCEB3A] border border-amber-500/30 dark:border-[#4A4A4A] dark:hover:border-[#FCEB3A] transition-all cursor-pointer shadow-xs dark:shadow-none hover:shadow-amber-500/20 group/audio"
                       >
-                        <Volume2 className="w-4 h-4 text-amber-700 dark:text-amber-300 group-hover/audio:scale-110 transition-transform" />
+                        <Volume2 className="w-4 h-4 text-amber-700 dark:text-[#FCEB3A] group-hover/audio:scale-110 transition-transform" />
                       </button>
                       {currentIdiom?.phonetic && (
-                        <span className="px-2.5 sm:px-3.5 py-1 rounded-xl text-xs sm:text-sm font-mono font-bold bg-slate-100/80 dark:bg-white/[0.07] text-slate-600 dark:text-amber-200/90 border border-slate-200/80 dark:border-white/10 shadow-2xs">
+                        <span className="px-2.5 sm:px-3.5 py-1 rounded-xl text-xs sm:text-sm font-mono font-bold bg-slate-100/80 dark:bg-[#1B1B1B] text-slate-600 dark:text-[#D4D4D4] border border-slate-200/80 dark:border-[#3F3F3F] shadow-2xs dark:shadow-none">
                           {currentIdiom.phonetic}
                         </span>
                       )}
                     </div>
 
                     {/* Mobile & Tablet Gesture Guidance Ribbon */}
-                    <div className="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 py-1.5 px-3 rounded-xl bg-slate-100/70 dark:bg-white/[0.04] border border-slate-200/60 dark:border-white/[0.06] backdrop-blur-xs">
-                      <span className="flex items-center gap-1 font-semibold text-slate-700 dark:text-slate-300">
-                        <ChevronLeft className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                    <div className="flex items-center justify-between text-[11px] text-slate-500 dark:text-[#B5B5B5] py-1.5 px-3 rounded-xl bg-slate-100/70 dark:bg-[#1B1B1B] border border-slate-200/60 dark:border-[#3F3F3F] backdrop-blur-xs dark:backdrop-blur-none">
+                      <span className="flex items-center gap-1 font-semibold text-slate-700 dark:text-[#D4D4D4]">
+                        <ChevronLeft className="w-3.5 h-3.5 text-amber-500 dark:text-[#FCEB3A] shrink-0" />
                         <span>Swipe or Arrow Keys to Navigate</span>
-                        <ChevronRight className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                        <ChevronRight className="w-3.5 h-3.5 text-amber-500 dark:text-[#FCEB3A] shrink-0" />
                       </span>
-                      <span className="flex items-center gap-1 font-bold text-amber-600 dark:text-amber-400">
-                        <Sparkles className="w-3 h-3 text-amber-500 shrink-0" />
+                      <span className="flex items-center gap-1 font-bold text-amber-600 dark:text-[#FCEB3A]">
+                        <Sparkles className="w-3 h-3 text-amber-500 dark:text-[#FCEB3A] shrink-0" />
                         <span className="hidden xs:inline">Tap Details Below</span>
                       </span>
                     </div>
 
                     {/* Row 2: Unified High-Contrast Hindi Meaning Ribbon */}
-                    <div className="p-3 sm:p-4 rounded-2xl bg-amber-500/[0.08] dark:bg-amber-500/[0.10] border border-amber-500/30 dark:border-amber-400/25 shadow-xs flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3.5 transition-colors">
+                    <div className="p-3 sm:p-4 rounded-2xl bg-amber-500/[0.08] dark:bg-[#1B1B1B] border border-amber-500/30 dark:border-[#3F3F3F] shadow-xs dark:shadow-none flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3.5 transition-colors">
                       <div className="flex items-center gap-1.5 shrink-0">
-                        <span className="px-2.5 py-1 rounded-lg text-[10px] sm:text-xs font-mono font-black uppercase tracking-wider bg-amber-500/25 text-amber-950 dark:text-amber-200 border border-amber-500/40 flex items-center gap-1 shadow-2xs">
+                        <span className="px-2.5 py-1 rounded-lg text-[10px] sm:text-xs font-mono font-black uppercase tracking-wider bg-amber-500/25 dark:bg-[#FCEB3A] text-amber-950 dark:text-[#141414] border border-amber-500/40 dark:border-[#FCEB3A] flex items-center gap-1 shadow-2xs dark:shadow-none">
                           <Languages className="w-3.5 h-3.5" />
                           <span>हिंदी अर्थ</span>
                         </span>
                       </div>
-                      <h3 className="text-base sm:text-xl font-bold font-sans text-slate-900 dark:text-slate-50 tracking-normal break-words leading-relaxed drop-shadow-xs">
+                      <h3 className="text-base sm:text-xl font-bold font-sans text-slate-900 dark:text-white tracking-normal break-words leading-relaxed drop-shadow-xs dark:drop-shadow-none">
                         {currentIdiom?.hindi}
                       </h3>
                     </div>
                   </div>
 
                   {/* 3. Exam Definition & Synonyms Panel */}
-                  <div className="p-3 sm:p-5 md:p-6 rounded-2xl sm:rounded-3xl bg-slate-50/90 dark:bg-[#121528] border border-slate-200/90 dark:border-white/10 sm:border-2 shadow-xs space-y-3 sm:space-y-4">
+                  <div className="p-3 sm:p-5 md:p-6 rounded-2xl sm:rounded-3xl bg-slate-50/90 dark:bg-[#1B1B1B] border border-slate-200/90 dark:border-[#3F3F3F] sm:border-2 dark:sm:border shadow-xs dark:shadow-none space-y-3 sm:space-y-4">
                     {/* Unified Horizontal Header Bar: Section Title + Flip/Hide Action */}
-                    <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-slate-200/60 dark:border-white/10 w-full min-w-0">
-                      <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-500/15 dark:bg-amber-400/20 border border-amber-500/30 text-amber-950 dark:text-amber-200 text-xs font-bold font-sans shadow-2xs shrink-0">
-                        <BookOpen className="w-3.5 h-3.5 text-amber-700 dark:text-amber-300 shrink-0" />
+                    <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-slate-200/60 dark:border-[#3F3F3F] w-full min-w-0">
+                      <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-500/15 dark:bg-[#2E2E2E] border border-amber-500/30 dark:border-[#4A4A4A] text-amber-950 dark:text-[#FCEB3A] text-xs font-bold font-sans shadow-2xs dark:shadow-none shrink-0">
+                        <BookOpen className="w-3.5 h-3.5 text-amber-700 dark:text-[#FCEB3A] shrink-0" />
                         <span>Exam Meaning & Context</span>
                       </div>
                       
@@ -844,20 +844,20 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                           soundManager.playClick();
                           setIsFlipped(prev => !prev);
                         }}
-                        className={`px-3 py-1.5 rounded-xl font-bold text-xs shadow-md flex items-center gap-1.5 transition-all cursor-pointer hover:scale-105 active:scale-95 shrink-0 ${
+                        className={`px-3 py-1.5 rounded-xl font-bold text-xs shadow-md dark:shadow-none flex items-center gap-1.5 transition-all cursor-pointer hover:scale-105 active:scale-95 shrink-0 ${
                           isFlipped
-                            ? 'bg-slate-200 dark:bg-white/10 hover:bg-slate-300 dark:hover:bg-white/15 text-slate-800 dark:text-slate-100 border border-slate-300/80 dark:border-white/15'
-                            : 'bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 shadow-amber-500/20'
+                            ? 'bg-slate-200 dark:bg-[#2E2E2E] hover:bg-slate-300 dark:hover:bg-[#3A3A3A] text-slate-800 dark:text-white border border-slate-300/80 dark:border-[#4A4A4A]'
+                            : 'bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 hover:from-amber-400 hover:to-orange-400 dark:bg-none dark:bg-[#FCEB3A] dark:hover:bg-[#FFF370] text-slate-950 dark:text-[#141414] shadow-amber-500/20'
                         }`}
                       >
                         {isFlipped ? (
                           <>
-                            <EyeOff className="w-3.5 h-3.5 text-slate-700 dark:text-slate-300" />
+                            <EyeOff className="w-3.5 h-3.5 text-slate-700 dark:text-[#D4D4D4]" />
                             <span>Hide Details</span>
                           </>
                         ) : (
                           <>
-                            <Eye className="w-3.5 h-3.5 text-slate-950" />
+                            <Eye className="w-3.5 h-3.5 text-slate-950 dark:text-[#141414]" />
                             <span>Flip to Reveal</span>
                           </>
                         )}
@@ -866,7 +866,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
 
                     <div className="space-y-1">
                       {!isFlipped && (
-                        <span className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300 block">
+                        <span className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-amber-800 dark:text-[#FCEB3A] block">
                           Primary Exam Meaning
                         </span>
                       )}
@@ -933,31 +933,31 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
 
                         {/* Editorial Usage Example Card */}
                         {currentIdiom?.example && (
-                          <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-amber-500/[0.08] via-amber-500/[0.04] to-transparent border-l-4 border-amber-500 border-y border-r border-amber-500/20 shadow-xs space-y-2">
+                          <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-amber-500/[0.08] via-amber-500/[0.04] to-transparent dark:bg-none dark:bg-[#242424] border-l-4 border-amber-500 dark:border-l-[#FCEB3A] border-y border-r border-amber-500/20 dark:border-[#3F3F3F] shadow-xs dark:shadow-none space-y-2">
                             <div className="flex items-center justify-between">
-                              <span className="text-[11px] font-mono font-black uppercase tracking-wider text-amber-700 dark:text-amber-400 flex items-center gap-1.5">
-                                <Quote className="w-3.5 h-3.5 text-amber-500" />
+                              <span className="text-[11px] font-mono font-black uppercase tracking-wider text-amber-700 dark:text-[#FCEB3A] flex items-center gap-1.5">
+                                <Quote className="w-3.5 h-3.5 text-amber-500 dark:text-[#FCEB3A]" />
                                 Exam Usage Example
                               </span>
-                              <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400">Contextual Sentence</span>
+                              <span className="text-[10px] font-mono text-slate-500 dark:text-[#B5B5B5]">Contextual Sentence</span>
                             </div>
-                            <p className="text-base sm:text-xl font-medium text-slate-900 dark:text-slate-100 italic leading-relaxed">
+                            <p className="text-base sm:text-xl font-medium text-slate-900 dark:text-white italic leading-relaxed">
                               "{currentIdiom.example}"
                             </p>
                           </div>
                         )}
 
-                        {/* Glowing Memory Trick / Origin Vault */}
+                        {/* Memory Trick / Origin Vault */}
                         {currentIdiom?.mnemonic && (
-                          <div className="p-4 sm:p-5 rounded-2xl bg-purple-500/[0.08] dark:bg-purple-950/30 border border-purple-500/30 dark:border-purple-500/25 shadow-xs flex items-start gap-3 sm:gap-4">
-                            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-purple-500/20 text-purple-700 dark:text-purple-300 flex items-center justify-center text-lg sm:text-xl shrink-0 shadow-2xs">
+                          <div className="p-4 sm:p-5 rounded-2xl bg-purple-500/[0.08] dark:bg-[#242424] border border-purple-500/30 dark:border-[#3F3F3F] shadow-xs dark:shadow-none flex items-start gap-3 sm:gap-4">
+                            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-purple-500/20 dark:bg-[#1B1B1B] dark:border dark:border-[#3F3F3F] text-purple-700 dark:text-[#FCEB3A] flex items-center justify-center text-lg sm:text-xl shrink-0 shadow-2xs dark:shadow-none">
                               🏛️
                             </div>
                             <div className="space-y-1 flex-1 min-w-0">
-                              <span className="text-[11px] font-mono font-black uppercase tracking-wider text-purple-700 dark:text-purple-300 block">
+                              <span className="text-[11px] font-mono font-black uppercase tracking-wider text-purple-700 dark:text-[#FCEB3A] block">
                                 Origin & Memory Trick (Mnemonic Vault)
                               </span>
-                              <p className="text-sm sm:text-base md:text-lg font-medium text-purple-950 dark:text-purple-100 leading-relaxed">
+                              <p className="text-sm sm:text-base md:text-lg font-medium text-purple-950 dark:text-[#D4D4D4] leading-relaxed">
                                 {currentIdiom.mnemonic}
                               </p>
                             </div>
@@ -971,22 +971,22 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                           soundManager.playClick();
                           setIsFlipped(true);
                         }}
-                        className="mt-3 p-3.5 sm:p-4 rounded-2xl bg-slate-100/70 dark:bg-white/[0.03] hover:bg-slate-200/60 dark:hover:bg-white/[0.06] border border-slate-200/80 dark:border-white/10 transition-all cursor-pointer group/teaser shadow-2xs"
+                        className="mt-3 p-3.5 sm:p-4 rounded-2xl bg-slate-100/70 dark:bg-[#141414] hover:bg-slate-200/60 dark:hover:bg-[#1A1A1A] border border-slate-200/80 dark:border-[#3F3F3F] transition-all cursor-pointer group/teaser shadow-2xs dark:shadow-none"
                       >
-                        <div className="flex items-center justify-between gap-2 pb-2 mb-2.5 border-b border-slate-200/60 dark:border-white/5">
-                          <span className="text-xs font-bold font-sans text-slate-700 dark:text-slate-300 flex items-center gap-1.5 shrink-0">
-                            <Brain className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                        <div className="flex items-center justify-between gap-2 pb-2 mb-2.5 border-b border-slate-200/60 dark:border-[#3F3F3F]">
+                          <span className="text-xs font-bold font-sans text-slate-700 dark:text-[#D4D4D4] flex items-center gap-1.5 shrink-0">
+                            <Brain className="w-3.5 h-3.5 text-amber-500 dark:text-[#FCEB3A] shrink-0" />
                             <span>Active Recall Challenge — Guess before flipping</span>
                           </span>
-                          <span className="text-xs font-bold text-amber-600 dark:text-amber-400 group-hover/teaser:translate-x-0.5 transition-transform flex items-center gap-0.5 shrink-0">
+                          <span className="text-xs font-bold text-amber-600 dark:text-[#FCEB3A] group-hover/teaser:translate-x-0.5 transition-transform flex items-center gap-0.5 shrink-0">
                             <span>Tap to Reveal</span>
-                            <ChevronRight className="w-3.5 h-3.5 text-amber-500" />
+                            <ChevronRight className="w-3.5 h-3.5 text-amber-500 dark:text-[#FCEB3A]" />
                           </span>
                         </div>
 
                         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                          <div className="p-2 sm:p-2.5 rounded-xl bg-emerald-500/10 dark:bg-emerald-500/15 border border-emerald-500/25 flex items-center gap-2">
-                            <div className="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 flex items-center justify-center font-bold text-xs shrink-0">
+                          <div className="p-2 sm:p-2.5 rounded-xl bg-emerald-500/10 dark:bg-[#1B1B1B] border border-emerald-500/25 dark:border-[#3F3F3F] flex items-center gap-2">
+                            <div className="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-700 dark:text-emerald-400 flex items-center justify-center font-bold text-xs shrink-0">
                               ✓
                             </div>
                             <div className="min-w-0">
@@ -997,8 +997,8 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                             </div>
                           </div>
 
-                          <div className="p-2 sm:p-2.5 rounded-xl bg-rose-500/10 dark:bg-rose-500/15 border border-rose-500/25 flex items-center gap-2">
-                            <div className="w-6 h-6 rounded-lg bg-rose-500/20 text-rose-700 dark:text-rose-300 flex items-center justify-center font-bold text-xs shrink-0">
+                          <div className="p-2 sm:p-2.5 rounded-xl bg-rose-500/10 dark:bg-[#1B1B1B] border border-rose-500/25 dark:border-[#3F3F3F] flex items-center gap-2">
+                            <div className="w-6 h-6 rounded-lg bg-rose-500/20 text-rose-700 dark:text-rose-400 flex items-center justify-center font-bold text-xs shrink-0">
                               ✕
                             </div>
                             <div className="min-w-0">
@@ -1009,24 +1009,24 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                             </div>
                           </div>
 
-                          <div className="p-2 sm:p-2.5 rounded-xl bg-purple-500/10 dark:bg-purple-500/15 border border-purple-500/25 flex items-center gap-2">
-                            <div className="w-6 h-6 rounded-lg bg-purple-500/20 text-purple-700 dark:text-purple-300 flex items-center justify-center text-xs shrink-0">
+                          <div className="p-2 sm:p-2.5 rounded-xl bg-purple-500/10 dark:bg-[#1B1B1B] border border-purple-500/25 dark:border-[#3F3F3F] flex items-center gap-2">
+                            <div className="w-6 h-6 rounded-lg bg-purple-500/20 dark:bg-[#2E2E2E] text-purple-700 dark:text-[#FCEB3A] flex items-center justify-center text-xs shrink-0">
                               🏛️
                             </div>
                             <div className="min-w-0">
-                              <div className="text-[10px] font-mono uppercase font-bold text-purple-700 dark:text-purple-400">Origin / Trick</div>
+                              <div className="text-[10px] font-mono uppercase font-bold text-purple-700 dark:text-[#FCEB3A]">Origin / Trick</div>
                               <div className="text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">
                                 {currentIdiom?.mnemonic ? 'Available' : 'Standard'}
                               </div>
                             </div>
                           </div>
 
-                          <div className="p-2 sm:p-2.5 rounded-xl bg-amber-500/10 dark:bg-amber-500/15 border border-amber-500/25 flex items-center gap-2">
-                            <div className="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-700 dark:text-amber-300 flex items-center justify-center text-xs shrink-0">
+                          <div className="p-2 sm:p-2.5 rounded-xl bg-amber-500/10 dark:bg-[#1B1B1B] border border-amber-500/25 dark:border-[#3F3F3F] flex items-center gap-2">
+                            <div className="w-6 h-6 rounded-lg bg-amber-500/20 dark:bg-[#2E2E2E] text-amber-700 dark:text-[#FCEB3A] flex items-center justify-center text-xs shrink-0">
                               💬
                             </div>
                             <div className="min-w-0">
-                              <div className="text-[10px] font-mono uppercase font-bold text-amber-700 dark:text-amber-400">Context</div>
+                              <div className="text-[10px] font-mono uppercase font-bold text-amber-700 dark:text-[#FCEB3A]">Context</div>
                               <div className="text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">
                                 Exam Example
                               </div>
@@ -1039,19 +1039,19 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                 </div>
 
                 {/* 4. Bottom Navigation Bar */}
-                <div className="relative z-10 flex items-center justify-between gap-2 sm:gap-4 pt-4 sm:pt-6 border-t border-slate-200/80 dark:border-white/10">
+                <div className="relative z-10 flex items-center justify-between gap-2 sm:gap-4 pt-4 sm:pt-6 border-t border-slate-200/80 dark:border-[#3F3F3F]">
                   <button
                     type="button"
                     onClick={handlePrevCard}
-                    className="flex-1 sm:flex-initial px-4 sm:px-7 py-3 rounded-2xl bg-slate-100 dark:bg-white/[0.08] hover:bg-slate-200 dark:hover:bg-white/15 text-slate-900 dark:text-white text-xs sm:text-sm font-black transition-all cursor-pointer shadow-xs hover:-translate-x-0.5 active:translate-x-0 border border-slate-200/90 dark:border-white/15 flex items-center justify-center gap-1.5"
+                    className="flex-1 sm:flex-initial px-4 sm:px-7 py-3 rounded-2xl bg-slate-100 dark:bg-[#1B1B1B] hover:bg-slate-200 dark:hover:bg-[#2E2E2E] text-slate-900 dark:text-white text-xs sm:text-sm font-black transition-all cursor-pointer shadow-xs dark:shadow-none hover:-translate-x-0.5 active:translate-x-0 border border-slate-200/90 dark:border-[#3F3F3F] flex items-center justify-center gap-1.5"
                   >
                     <ChevronLeft className="w-4 h-4" />
                     <span>Prev Idiom</span>
                   </button>
 
                   <div className="flex flex-col items-center justify-center gap-0.5 px-2">
-                    <div className="text-xs sm:text-sm font-mono font-black text-slate-800 dark:text-slate-200">
-                      {activeCardIndex + 1} <span className="text-slate-400 dark:text-slate-500 font-normal">/</span> {currentThemeIdioms.length}
+                    <div className="text-xs sm:text-sm font-mono font-black text-slate-800 dark:text-white">
+                      {activeCardIndex + 1} <span className="text-slate-400 dark:text-[#8E8E8E] font-normal">/</span> {currentThemeIdioms.length}
                     </div>
                     <div className="text-[10px] sm:text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
                       <CheckCircle2 className="w-3 h-3 text-emerald-500" />
@@ -1062,7 +1062,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                   <button
                     type="button"
                     onClick={handleNextCard}
-                    className="flex-1 sm:flex-initial px-5 sm:px-8 py-3 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer shadow-md flex items-center justify-center gap-1.5 hover:scale-[1.02] active:scale-[0.98] shadow-[0_0_20px_rgba(245,158,11,0.35)]"
+                    className="flex-1 sm:flex-initial px-5 sm:px-8 py-3 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 hover:from-amber-400 hover:to-orange-400 dark:bg-none dark:bg-[#FCEB3A] dark:hover:bg-[#FFF370] text-slate-950 dark:text-[#141414] text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer shadow-md flex items-center justify-center gap-1.5 hover:scale-[1.02] active:scale-[0.98] shadow-[0_0_20px_rgba(245,158,11,0.35)] dark:shadow-none"
                   >
                     <span>Next Idiom</span>
                     <ChevronRight className="w-4 h-4" />
@@ -1070,7 +1070,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                 </div>
 
                 {/* 5. Pro Tip Footer & Add Custom Action */}
-                <div className="mt-3.5 pt-3 border-t border-dashed border-slate-200/80 dark:border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-amber-900 dark:text-amber-300 font-medium bg-amber-500/[0.07] dark:bg-amber-500/[0.05] p-3 rounded-2xl border border-amber-500/20">
+                <div className="mt-3.5 pt-3 border-t border-dashed border-slate-200/80 dark:border-[#3F3F3F] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-amber-900 dark:text-[#D4D4D4] font-medium bg-amber-500/[0.07] dark:bg-[#1B1B1B] p-3 rounded-2xl border border-amber-500/20 dark:border-[#3F3F3F]">
                   <div className="flex items-center gap-2 min-w-0">
                     <span className="text-base shrink-0">🎯</span>
                     <span className="leading-relaxed"><strong>Active Recall Pro Tip:</strong> Guess the meaning and Hindi phrase in your head before revealing to increase retention by 300%.</span>
@@ -1078,7 +1078,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                   <button
                     type="button"
                     onClick={() => setIsAddModalOpen(true)}
-                    className="flex items-center gap-1.5 text-xs font-black text-amber-700 dark:text-amber-300 hover:underline shrink-0 cursor-pointer"
+                    className="flex items-center gap-1.5 text-xs font-black text-amber-700 dark:text-[#FCEB3A] hover:underline shrink-0 cursor-pointer"
                   >
                     <Plus className="w-3.5 h-3.5" />
                     <span>+ Add Custom Idiom</span>

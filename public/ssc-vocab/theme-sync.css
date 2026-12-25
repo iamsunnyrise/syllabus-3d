@@ -5,43 +5,43 @@
    ========================================================================== */
 
 /* ──────────────────────────────────────────────────────────────────────────
-   1. DARK THEME: DEEP OBSIDIAN BRONZE & RADIANT GOLD
+   1. DARK THEME: MATTE CHARCOAL & #FCEB3A (MATCHES SYLLABUS 3D DARK UI)
    ────────────────────────────────────────────────────────────────────────── */
 :root,
 [data-theme="dark"],
 html.dark {
   /* Core Canvas & Surfaces */
-  --bg-primary: #121104;
-  --bg-base: #121104;
-  --bg-sidebar: #171605;
-  --bg-secondary: #1c1b05;
-  --bg-card: #262507;
-  --bg-card-hover: #38370d;
-  --bg-hover: #38370d;
-  --border-color: rgba(141, 122, 2, 0.42);
+  --bg-primary: #141414;
+  --bg-base: #141414;
+  --bg-sidebar: #1B1B1B;
+  --bg-secondary: #1B1B1B;
+  --bg-card: #242424;
+  --bg-card-hover: #2E2E2E;
+  --bg-hover: #2E2E2E;
+  --border-color: #3F3F3F;
 
   /* Primary Brand Accents */
-  --accent-primary: #E1A837;      /* Royal Warm Gold */
-  --accent-secondary: #C084FC;    /* Radiant Purple */
-  --accent-amber: #FBBF24;        /* Luminous Amber */
+  --accent-primary: #FCEB3A;      /* Lemon-Gold Primary Accent */
+  --accent-secondary: #D4D4D4;    /* Neutral Silver for POS Tags */
+  --accent-amber: #FCEB3A;        /* Unified Lemon-Gold */
   --accent-emerald: #22C55E;
   --accent-rose: #F87171;
-  --accent-cyan: #38BDF8;
+  --accent-cyan: #FCEB3A;
 
   /* Typography */
-  --text-main: #FAEED9;           /* Warm Parchment Cream */
-  --text-muted: #D6C7A8;          /* Soft Bronze Cream */
-  --text-hindi: #FDE047;          /* Luminous Golden Yellow */
+  --text-main: #FFFFFF;           /* Crisp White */
+  --text-muted: #B5B5B5;          /* Neutral Muted Gray */
+  --text-hindi: #FCEB3A;          /* High-Contrast Lemon-Gold */
 
   /* Badges & Tags */
-  --tag-bg: rgba(225, 168, 55, 0.16);
-  --tag-color: #FBBF24;
-  --tag-root-bg: rgba(225, 168, 55, 0.16);
-  --tag-root-color: #FBBF24;
+  --tag-bg: #1B1B1B;
+  --tag-color: #FCEB3A;
+  --tag-root-bg: #1B1B1B;
+  --tag-root-color: #FCEB3A;
 
-  /* Elevation */
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.45);
-  --shadow-lg: 0 14px 30px -5px rgba(0, 0, 0, 0.7);
+  /* Elevation (Flat Matte) */
+  --shadow-sm: none;
+  --shadow-lg: none;
 }
 
 /* ──────────────────────────────────────────────────────────────────────────
@@ -90,12 +90,21 @@ html.warm-cream {
 body {
   background-color: var(--bg-primary) !important;
   color: var(--text-main) !important;
-  background-image: 
-    radial-gradient(ellipse at 50% -10%, rgba(225, 168, 55, 0.16) 0%, transparent 60%),
-    radial-gradient(ellipse at 95% 40%, rgba(141, 122, 2, 0.10) 0%, transparent 50%),
-    radial-gradient(ellipse at 5% 80%, rgba(225, 168, 55, 0.10) 0%, transparent 50%) !important;
-  background-attachment: fixed !important;
+  background-image: none !important;
   transition: background-color 0.25s ease, color 0.25s ease !important;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track,
+html.dark ::-webkit-scrollbar-track {
+  background: #141414 !important;
+}
+[data-theme="dark"] ::-webkit-scrollbar-thumb,
+html.dark ::-webkit-scrollbar-thumb {
+  background: #3F3F3F !important;
+}
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover,
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #FCEB3A !important;
 }
 
 [data-theme="light"] body,
@@ -111,13 +120,15 @@ html.warm-cream body {
    4. HEADER BANNER & BRAND STYLING
    ────────────────────────────────────────────────────────────────────────── */
 .header-banner {
-  background: linear-gradient(135deg, #1c1b05 0%, #262507 50%, #171604 100%) !important;
-  border: 1.5px solid rgba(225, 168, 55, 0.35) !important;
-  box-shadow: 0 12px 30px -5px rgba(0, 0, 0, 0.65), 0 0 25px rgba(225, 168, 55, 0.08) !important;
+  background: #242424 !important;
+  border: 1px solid #3F3F3F !important;
+  border-top: 2px solid #FCEB3A !important;
+  box-shadow: none !important;
 }
 
 .header-banner::before {
-  background: radial-gradient(circle, rgba(225, 168, 55, 0.22) 0%, rgba(141, 122, 2, 0.12) 60%, transparent 100%) !important;
+  display: none !important;
+  background: none !important;
 }
 
 [data-theme="light"] .header-banner,
@@ -125,37 +136,42 @@ html.warm-cream body {
 html.warm-cream .header-banner {
   background: linear-gradient(135deg, #FFFDF8 0%, #FBF4E6 50%, #F6EBD4 100%) !important;
   border: 1.5px solid #E2D1B3 !important;
+  border-top: 1.5px solid #E2D1B3 !important;
   box-shadow: 0 6px 20px rgba(56, 55, 13, 0.06), 0 0 15px rgba(225, 168, 55, 0.08) !important;
 }
 
 [data-theme="light"] .header-banner::before,
 [data-theme="warm-cream"] .header-banner::before,
 html.warm-cream .header-banner::before {
+  display: block !important;
   background: radial-gradient(circle, rgba(225, 168, 55, 0.18) 0%, rgba(141, 122, 2, 0.08) 60%, transparent 100%) !important;
 }
 
 .brand-icon {
-  background: linear-gradient(135deg, #E1A837 0%, #8D7A02 100%) !important;
-  color: #121104 !important;
-  box-shadow: 0 4px 14px rgba(225, 168, 55, 0.4) !important;
-  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  background: #FCEB3A !important;
+  color: #141414 !important;
+  box-shadow: none !important;
+  border: none !important;
 }
 
 [data-theme="light"] .brand-icon,
 [data-theme="warm-cream"] .brand-icon,
 html.warm-cream .brand-icon {
+  background: linear-gradient(135deg, #E1A837 0%, #8D7A02 100%) !important;
   color: #FFFDF8 !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
   box-shadow: 0 4px 14px rgba(225, 168, 55, 0.28) !important;
 }
 
 /* Stat Cards in Banner */
 .stat-box {
-  background: rgba(28, 27, 5, 0.75) !important;
-  border: 1px solid rgba(141, 122, 2, 0.35) !important;
-  backdrop-filter: blur(8px) !important;
+  background: #1B1B1B !important;
+  border: 1px solid #3F3F3F !important;
+  backdrop-filter: none !important;
 }
-.stat-box i {
-  color: #E1A837 !important;
+.stat-box i,
+.stat-box svg {
+  color: #FCEB3A !important;
 }
 
 [data-theme="light"] .stat-box,
@@ -166,7 +182,10 @@ html.warm-cream .stat-box {
 }
 [data-theme="light"] .stat-box i,
 [data-theme="warm-cream"] .stat-box i,
-html.warm-cream .stat-box i {
+html.warm-cream .stat-box i,
+[data-theme="light"] .stat-box svg,
+[data-theme="warm-cream"] .stat-box svg,
+html.warm-cream .stat-box svg {
   color: #D97706 !important;
 }
 
@@ -174,56 +193,97 @@ html.warm-cream .stat-box i {
    5. CONTROLS, SEARCH & VIEW SWITCHER
    ────────────────────────────────────────────────────────────────────────── */
 .controls-panel {
+  background: #242424 !important;
+  border: 1px solid #3F3F3F !important;
+  box-shadow: none !important;
+}
+[data-theme="light"] .controls-panel,
+[data-theme="warm-cream"] .controls-panel,
+html.warm-cream .controls-panel {
   background: var(--bg-secondary) !important;
   border: 1.5px solid var(--border-color) !important;
 }
 
 .search-input {
-  background: var(--bg-card) !important;
-  border: 1.5px solid var(--border-color) !important;
+  background: #1B1B1B !important;
+  border: 1px solid #3F3F3F !important;
   color: var(--text-main) !important;
 }
 .search-input:focus {
+  border-color: #FCEB3A !important;
+  box-shadow: 0 0 0 2px rgba(252, 235, 58, 0.2) !important;
+}
+[data-theme="light"] .search-input,
+[data-theme="warm-cream"] .search-input,
+html.warm-cream .search-input {
+  background: var(--bg-card) !important;
+  border: 1.5px solid var(--border-color) !important;
+}
+[data-theme="light"] .search-input:focus,
+[data-theme="warm-cream"] .search-input:focus,
+html.warm-cream .search-input:focus {
   border-color: var(--accent-primary) !important;
   box-shadow: 0 0 0 3px rgba(225, 168, 55, 0.25) !important;
 }
 
 .view-switcher {
+  background: #1B1B1B !important;
+  border: 1px solid #3F3F3F !important;
+}
+[data-theme="light"] .view-switcher,
+[data-theme="warm-cream"] .view-switcher,
+html.warm-cream .view-switcher {
   background: var(--bg-card) !important;
   border: 1.5px solid var(--border-color) !important;
 }
 
 .view-btn.active {
-  background: #E1A837 !important;
-  color: #121104 !important;
+  background: #FCEB3A !important;
+  color: #141414 !important;
   font-weight: 800 !important;
-  box-shadow: 0 2px 8px rgba(225, 168, 55, 0.4) !important;
+  box-shadow: none !important;
 }
 [data-theme="light"] .view-btn.active,
 [data-theme="warm-cream"] .view-btn.active,
 html.warm-cream .view-btn.active {
+  background: #E1A837 !important;
   color: #38370D !important;
+  box-shadow: 0 2px 8px rgba(225, 168, 55, 0.4) !important;
 }
 
 /* Alphabet Filter Pills */
 .pill-btn {
-  background: var(--bg-card) !important;
-  border: 1px solid var(--border-color) !important;
+  background: #1B1B1B !important;
+  border: 1px solid #3F3F3F !important;
   color: var(--text-muted) !important;
 }
 .pill-btn:hover {
-  border-color: var(--accent-primary) !important;
-  color: var(--text-main) !important;
+  border-color: #FCEB3A !important;
+  color: #FFFFFF !important;
 }
 .pill-btn.active {
-  background: #E1A837 !important;
-  border-color: #8D7A02 !important;
-  color: #121104 !important;
+  background: #FCEB3A !important;
+  border-color: #FCEB3A !important;
+  color: #141414 !important;
   font-weight: 800 !important;
+}
+[data-theme="light"] .pill-btn,
+[data-theme="warm-cream"] .pill-btn,
+html.warm-cream .pill-btn {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-color) !important;
+}
+[data-theme="light"] .pill-btn:hover,
+[data-theme="warm-cream"] .pill-btn:hover,
+html.warm-cream .pill-btn:hover {
+  border-color: var(--accent-primary) !important;
+  color: var(--text-main) !important;
 }
 [data-theme="light"] .pill-btn.active,
 [data-theme="warm-cream"] .pill-btn.active,
 html.warm-cream .pill-btn.active {
+  background: #E1A837 !important;
+  border-color: #8D7A02 !important;
   color: #38370D !important;
 }
 
@@ -237,6 +297,27 @@ html.warm-cream .pill-btn.active {
 .phrase-card,
 .idiom-card {
   background: var(--bg-card) !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: none !important;
+}
+[data-theme="light"] .vocab-card,
+[data-theme="warm-cream"] .vocab-card,
+html.warm-cream .vocab-card,
+[data-theme="light"] .card,
+[data-theme="warm-cream"] .card,
+html.warm-cream .card,
+[data-theme="light"] .module-card,
+[data-theme="warm-cream"] .module-card,
+html.warm-cream .module-card,
+[data-theme="light"] .confused-card,
+[data-theme="warm-cream"] .confused-card,
+html.warm-cream .confused-card,
+[data-theme="light"] .phrase-card,
+[data-theme="warm-cream"] .phrase-card,
+html.warm-cream .phrase-card,
+[data-theme="light"] .idiom-card,
+[data-theme="warm-cream"] .idiom-card,
+html.warm-cream .idiom-card {
   border: 1.5px solid var(--border-color) !important;
   box-shadow: var(--shadow-sm) !important;
 }
@@ -248,42 +329,112 @@ html.warm-cream .pill-btn.active {
 .phrase-card:hover,
 .idiom-card:hover {
   border-color: var(--accent-primary) !important;
+  box-shadow: none !important;
+}
+[data-theme="light"] .vocab-card:hover,
+[data-theme="warm-cream"] .vocab-card:hover,
+html.warm-cream .vocab-card:hover,
+[data-theme="light"] .card:hover,
+[data-theme="warm-cream"] .card:hover,
+html.warm-cream .card:hover,
+[data-theme="light"] .module-card:hover,
+[data-theme="warm-cream"] .module-card:hover,
+html.warm-cream .module-card:hover,
+[data-theme="light"] .confused-card:hover,
+[data-theme="warm-cream"] .confused-card:hover,
+html.warm-cream .confused-card:hover,
+[data-theme="light"] .phrase-card:hover,
+[data-theme="warm-cream"] .phrase-card:hover,
+html.warm-cream .phrase-card:hover,
+[data-theme="light"] .idiom-card:hover,
+[data-theme="warm-cream"] .idiom-card:hover,
+html.warm-cream .idiom-card:hover {
   box-shadow: var(--shadow-lg), 0 0 16px rgba(225, 168, 55, 0.12) !important;
+}
+
+[data-theme="dark"] .card-top-row,
+html.dark .card-top-row {
+  border-bottom-color: #3F3F3F !important;
+}
+
+[data-theme="dark"] .icon-btn,
+html.dark .icon-btn {
+  background: #1B1B1B !important;
+  border-color: #3F3F3F !important;
+  color: #D4D4D4 !important;
+}
+[data-theme="dark"] .icon-btn:hover,
+html.dark .icon-btn:hover {
+  background: #2E2E2E !important;
+  border-color: #FCEB3A !important;
+  color: #FCEB3A !important;
 }
 
 /* Word ID & Badges */
 .word-id-pill {
-  background: rgba(225, 168, 55, 0.16) !important;
-  color: #FBBF24 !important;
-  border: 1px solid rgba(225, 168, 55, 0.25) !important;
+  background: #1B1B1B !important;
+  color: #FCEB3A !important;
+  border: 1px solid #3F3F3F !important;
 }
 [data-theme="light"] .word-id-pill,
 [data-theme="warm-cream"] .word-id-pill,
 html.warm-cream .word-id-pill {
+  background: rgba(225, 168, 55, 0.16) !important;
   color: #8D7A02 !important;
   border-color: rgba(141, 122, 2, 0.3) !important;
 }
 
 .word-pos-tag {
+  color: #D4D4D4 !important;
+  background: #1B1B1B !important;
+  border: 1px solid #3F3F3F !important;
+}
+[data-theme="light"] .word-pos-tag,
+[data-theme="warm-cream"] .word-pos-tag,
+html.warm-cream .word-pos-tag {
   color: var(--accent-secondary) !important;
   background: rgba(192, 132, 252, 0.14) !important;
   border: 1px solid rgba(192, 132, 252, 0.22) !important;
 }
 
 .hindi-meaning-badge {
+  background: #1B1B1B !important;
+  color: #FCEB3A !important;
+  border: 1px solid #3F3F3F !important;
+  border-left: 3px solid #FCEB3A !important;
+  border-radius: 8px !important;
+}
+[data-theme="light"] .hindi-meaning-badge,
+[data-theme="warm-cream"] .hindi-meaning-badge,
+html.warm-cream .hindi-meaning-badge {
   background: rgba(225, 168, 55, 0.16) !important;
   color: var(--text-hindi) !important;
   border: 1px solid rgba(225, 168, 55, 0.28) !important;
+  border-left: 3.5px solid var(--accent-primary) !important;
+  border-radius: 0 6px 6px 0 !important;
+}
+
+[data-theme="dark"] .english-def-box,
+html.dark .english-def-box {
+  color: #D4D4D4 !important;
 }
 
 /* Mnemonic Memory Boxes */
 .mnemonic-box {
-  background: rgba(28, 27, 5, 0.8) !important;
-  border-left: 4px solid #E1A837 !important;
-  color: var(--text-main) !important;
-  border-top: 1px solid var(--border-color) !important;
-  border-right: 1px solid var(--border-color) !important;
-  border-bottom: 1px solid var(--border-color) !important;
+  background: #1B1B1B !important;
+  border: 1px solid #3F3F3F !important;
+  border-left: 3px solid #FCEB3A !important;
+  color: #D4D4D4 !important;
+}
+[data-theme="dark"] .mnemonic-box strong,
+html.dark .mnemonic-box strong {
+  color: #FFFFFF !important;
+}
+[data-theme="dark"] .mnemonic-box i,
+[data-theme="dark"] .mnemonic-box svg,
+html.dark .mnemonic-box i,
+html.dark .mnemonic-box svg {
+  color: #FCEB3A !important;
 }
 [data-theme="light"] .mnemonic-box,
 [data-theme="warm-cream"] .mnemonic-box,
@@ -291,25 +442,102 @@ html.warm-cream .mnemonic-box {
   background: #FFFDF8 !important;
   border-color: #E2D1B3 !important;
   border-left: 4px solid #D97706 !important;
+  color: var(--text-main) !important;
 }
 
 /* Example Sentences */
 .example-section {
-  background: rgba(255, 255, 255, 0.03) !important;
-  border-left: 3px solid rgba(141, 122, 2, 0.5) !important;
+  background: #1B1B1B !important;
+  border: 1px solid #3F3F3F !important;
+  border-left: 3px solid #4A4A4A !important;
+}
+[data-theme="dark"] .example-section strong,
+html.dark .example-section strong {
+  color: #FCEB3A !important;
+}
+[data-theme="dark"] .example-section em,
+html.dark .example-section em {
+  color: #D4D4D4 !important;
 }
 [data-theme="light"] .example-section,
 [data-theme="warm-cream"] .example-section,
 html.warm-cream .example-section {
   background: rgba(246, 235, 212, 0.5) !important;
+  border-color: #e2e8f0 !important;
   border-left: 3px solid #8D7A02 !important;
 }
 
 /* Synonym Pills */
 .syno-pill {
+  background: #2E2E2E !important;
+  color: #FFFFFF !important;
+  border: 1px solid #3F3F3F !important;
+}
+[data-theme="light"] .syno-pill,
+[data-theme="warm-cream"] .syno-pill,
+html.warm-cream .syno-pill {
   background: rgba(225, 168, 55, 0.12) !important;
   color: var(--text-main) !important;
   border: 1px solid var(--border-color) !important;
+}
+
+/* Glossary, Flashcard, Quiz & Mobile Bar (Dark Mode Matte Consistency) */
+[data-theme="dark"] .glossary-group,
+html.dark .glossary-group,
+[data-theme="dark"] .quiz-mode,
+html.dark .quiz-mode,
+[data-theme="dark"] .table-container,
+html.dark .table-container {
+  background: #242424 !important;
+  border-color: #3F3F3F !important;
+  box-shadow: none !important;
+}
+[data-theme="dark"] .glossary-word-item,
+html.dark .glossary-word-item,
+[data-theme="dark"] .quiz-question-box,
+html.dark .quiz-question-box,
+[data-theme="dark"] .quiz-option-btn,
+html.dark .quiz-option-btn,
+[data-theme="dark"] .quiz-score-pill,
+html.dark .quiz-score-pill {
+  background: #1B1B1B !important;
+  border-color: #3F3F3F !important;
+  color: #FFFFFF !important;
+}
+[data-theme="dark"] .glossary-word-item:hover,
+html.dark .glossary-word-item:hover,
+[data-theme="dark"] .quiz-option-btn:hover:not(:disabled),
+html.dark .quiz-option-btn:hover:not(:disabled) {
+  background: #2E2E2E !important;
+  border-color: #FCEB3A !important;
+}
+[data-theme="dark"] .flashcard-front,
+html.dark .flashcard-front,
+[data-theme="dark"] .flashcard-back,
+html.dark .flashcard-back {
+  background: #242424 !important;
+  border-color: #4A4A4A !important;
+  box-shadow: none !important;
+}
+[data-theme="dark"] .glossary-letter-badge,
+html.dark .glossary-letter-badge {
+  background: #FCEB3A !important;
+  color: #141414 !important;
+}
+[data-theme="dark"] .quiz-progress-badge,
+html.dark .quiz-progress-badge {
+  background: #1B1B1B !important;
+  color: #FCEB3A !important;
+  border: 1px solid #3F3F3F !important;
+}
+[data-theme="dark"] .quiz-progress-bar-fill,
+html.dark .quiz-progress-bar-fill {
+  background: #FCEB3A !important;
+}
+[data-theme="dark"] .mobile-fab-bar,
+html.dark .mobile-fab-bar {
+  background: #1B1B1B !important;
+  border-top-color: #3F3F3F !important;
 }
 
 /* Master Table Styling */
@@ -333,6 +561,12 @@ html.warm-cream .example-section {
   background: var(--bg-card-hover) !important;
 }
 .quiz-option.selected {
+  border-color: #FCEB3A !important;
+  background: #2E2E2E !important;
+}
+[data-theme="light"] .quiz-option.selected,
+[data-theme="warm-cream"] .quiz-option.selected,
+html.warm-cream .quiz-option.selected {
   border-color: #E1A837 !important;
   background: rgba(225, 168, 55, 0.15) !important;
 }
