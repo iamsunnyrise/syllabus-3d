@@ -45,6 +45,7 @@ import {
 import { soundManager } from '../../utils/soundEffects';
 import { haptics } from '../../utils/haptics';
 import { fireCelebration } from '../../utils/confettiHelper';
+import { preloadImages, HIGH_FETCH_PRIORITY_ATTR } from '../../utils/imagePreloader';
 
 const MASTERED_STORAGE_KEY = 'syllabus_picture_vocab_mastered_v1';
 const STARRED_STORAGE_KEY = 'syllabus_picture_vocab_starred_v1';
@@ -216,6 +217,30 @@ export const PictureVocabView: React.FC = () => {
   const activeFlashcardList = filteredWords.length > 0 ? filteredWords : batchWords;
   const safeFlashcardIndex = Math.min(flashcardIndex, Math.max(0, activeFlashcardList.length - 1));
   const currentFlashcard = activeFlashcardList[safeFlashcardIndex];
+
+  // Preload & decode images ahead of scroll / Next-Prev card navigation for instant display
+  useEffect(() => {
+    if (viewMode === 'cards') {
+      const cap = Math.min(filteredWords.length, 24);
+      preloadImages(
+        filteredWords.slice(0, cap).map(w => w.imageUrl),
+        { priority: 'low' }
+      );
+      return;
+    }
+
+    if (viewMode === 'flashcards' && activeFlashcardList.length > 0) {
+      const upcoming: string[] = [];
+      const total = activeFlashcardList.length;
+      for (let offset = 1; offset <= 6; offset++) {
+        upcoming.push(activeFlashcardList[(safeFlashcardIndex + offset) % total].imageUrl);
+      }
+      for (let offset = 1; offset <= 2; offset++) {
+        upcoming.push(activeFlashcardList[(safeFlashcardIndex - offset + total) % total].imageUrl);
+      }
+      preloadImages(upcoming, { priority: 'low' });
+    }
+  }, [viewMode, filteredWords, activeFlashcardList, safeFlashcardIndex]);
 
   const examSourceWords = useMemo(() => {
     if (batchRange === 'all') return PICTURE_VOCAB_WORDS;
@@ -977,7 +1002,7 @@ export const PictureVocabView: React.FC = () => {
           </div>
         ) : (
           <div className="space-y-6">
-            {filteredWords.map(item => {
+            {filteredWords.map((item, idx) => {
               const accent = ACCENT_STYLES[item.accentColor];
               const isMastered = masteredIds.has(item.id);
               const isStarred = starredIds.has(item.id);
@@ -1077,7 +1102,9 @@ export const PictureVocabView: React.FC = () => {
                           <img
                             src={item.imageUrl}
                             alt={`${item.word} visual mnemonic`}
-                            loading="lazy"
+                            loading={idx < 4 ? 'eager' : 'lazy'}
+                            decoding="async"
+                            {...(idx === 0 ? HIGH_FETCH_PRIORITY_ATTR : {})}
                             className="block w-full h-60 sm:h-76 lg:h-[21.5rem] object-contain rounded-xl transition-transform duration-300 group-hover:scale-[1.03]"
                           />
                         </div>
@@ -1269,6 +1296,9 @@ export const PictureVocabView: React.FC = () => {
               <img
                 src={currentFlashcard.imageUrl}
                 alt={currentFlashcard.word}
+                loading="eager"
+                decoding="async"
+                {...HIGH_FETCH_PRIORITY_ATTR}
                 className="block w-full h-64 sm:h-80 object-contain mx-auto"
               />
             </div>
@@ -2103,6 +2133,7 @@ export const PictureVocabView: React.FC = () => {
             <img
               src={zoomedWord.imageUrl}
               alt={zoomedWord.word}
+              decoding="async"
               className="w-full max-h-[70vh] object-contain rounded-2xl bg-slate-50 dark:bg-black/40"
             />
           </div>

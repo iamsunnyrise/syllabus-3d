@@ -62,6 +62,7 @@ import {
 import { AppView } from '../layout/Sidebar';
 import { soundManager } from '../../utils/soundEffects';
 import { haptics } from '../../utils/haptics';
+import { preloadImages, HIGH_FETCH_PRIORITY_ATTR } from '../../utils/imagePreloader';
 import {
   initBackgroundVocabCache,
   syncAllVocabForOffline,
@@ -1601,6 +1602,35 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
 
   const currentFlashcard = filteredVocab[activeCardIndex] || filteredVocab[0];
 
+  // Preload & decode neighboring illustrated vocab cards (OWS / Idioms) for instant Next/Prev display
+  useEffect(() => {
+    if (
+      activeTab !== 'vocab' ||
+      vocabSubTab === 'picture-vocab' ||
+      filteredVocab.length === 0
+    ) {
+      return;
+    }
+
+    const total = filteredVocab.length;
+    const urls: string[] = [];
+    const currentUrl = filteredVocab[activeCardIndex]?.imageUrl;
+    if (currentUrl) urls.push(currentUrl);
+
+    for (let offset = 1; offset <= 6; offset++) {
+      const nextUrl = filteredVocab[(activeCardIndex + offset) % total]?.imageUrl;
+      if (nextUrl) urls.push(nextUrl);
+    }
+    for (let offset = 1; offset <= 2; offset++) {
+      const prevUrl = filteredVocab[(activeCardIndex - offset + total) % total]?.imageUrl;
+      if (prevUrl) urls.push(prevUrl);
+    }
+
+    if (urls.length > 0) {
+      preloadImages(urls, { priority: 'low' });
+    }
+  }, [activeTab, vocabSubTab, filteredVocab, activeCardIndex]);
+
   const handleNextCard = () => {
     soundManager.playClick();
     setIsCardFlipped(false);
@@ -1701,6 +1731,17 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
       return matchesSubj && matchesQ;
     });
   }, [gaSubject, gaSearch]);
+
+  // Preload & decode GA chapter cover posters when GA tab is active
+  useEffect(() => {
+    if (activeTab !== 'ga') return;
+    const coverUrls = filteredGaTopics
+      .map(t => t.coverImage)
+      .filter((u): u is string => Boolean(u));
+    if (coverUrls.length > 0) {
+      preloadImages(coverUrls, { priority: 'low' });
+    }
+  }, [activeTab, filteredGaTopics]);
 
   return (
     <div className="w-full max-w-[1920px] mx-auto space-y-4 sm:space-y-6 pb-36 sm:pb-16 pt-1 sm:pt-2 px-2.5 sm:px-4 lg:px-6 animate-view-fade">
@@ -3224,6 +3265,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             src={currentFlashcard.imageUrl}
                             alt={`Visual story for idiom ${currentFlashcard.word}: ${currentFlashcard.meaning}`}
                             loading="eager"
+                            decoding="async"
+                            {...HIGH_FETCH_PRIORITY_ATTR}
                             className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover/img:scale-[1.035]"
                           />
                           {/* Subtle bottom gradient scrim so floating glass badges stay crisp on any scene */}
@@ -3455,6 +3498,8 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             src={currentFlashcard.imageUrl}
                             alt={`Visual memory aid for ${currentFlashcard.word}: ${currentFlashcard.meaning}`}
                             loading="eager"
+                            decoding="async"
+                            {...HIGH_FETCH_PRIORITY_ATTR}
                             className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover/img:scale-[1.03]"
                           />
                           <div className="pointer-events-none absolute inset-0 rounded-[18px] ring-1 ring-inset ring-white/25 dark:ring-white/10" />
@@ -4741,8 +4786,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                               <img
                                 src={topic.coverImage}
                                 alt={topic.title}
-                                loading={idx < 3 ? 'eager' : 'lazy'}
+                                loading={idx < 6 ? 'eager' : 'lazy'}
                                 decoding="async"
+                                {...(idx === 0 ? HIGH_FETCH_PRIORITY_ATTR : {})}
                                 className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.05]"
                               />
                             ) : (
@@ -5584,6 +5630,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               <img
                 src={zoomedVocabImage.url}
                 alt={`Visual memory aid for ${zoomedVocabImage.word}`}
+                decoding="async"
                 className="w-full h-full object-contain"
               />
             </div>

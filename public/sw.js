@@ -2,7 +2,7 @@
 // SYLLABUS 3D — AUTO-UPDATING OFFLINE-READY SERVICE WORKER (PWA)
 // ═══════════════════════════════════════════════════════════════════
 
-const VERSION = 'v3.2.0';
+const VERSION = 'v3.3.0';
 const CACHE_NAME = `syllabus-3d-${VERSION}`;
 const DYNAMIC_CACHE = `syllabus-3d-dynamic-${VERSION}`;
 
@@ -231,7 +231,37 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Strategy C: Other requests (images, fonts, APIs) → Network First with Cache Fallback
+  // Strategy F: Same-origin Static Images → Instant Cache-First with Background Revalidation
+  const isSameOrigin = url.origin === self.location.origin;
+  const isStaticImagePath =
+    url.pathname.startsWith('/picture-vocab/') ||
+    url.pathname.startsWith('/vocab-images/') ||
+    url.pathname.startsWith('/ga-covers/') ||
+    url.pathname.startsWith('/exam-logos/') ||
+    /\.(?:webp|jpe?g|png|gif|avif|svg)$/i.test(url.pathname);
+
+  if (isSameOrigin && (request.destination === 'image' || isStaticImagePath)) {
+    event.respondWith(
+      caches.match(request).then((cachedResponse) => {
+        if (cachedResponse) {
+          return cachedResponse;
+        }
+
+        return fetch(request)
+          .then((networkResponse) => {
+            if (networkResponse && networkResponse.status === 200) {
+              const copy = networkResponse.clone();
+              caches.open(DYNAMIC_CACHE).then((cache) => cache.put(request, copy));
+            }
+            return networkResponse;
+          })
+          .catch(() => new Response('', { status: 503, statusText: 'Offline' }));
+      })
+    );
+    return;
+  }
+
+  // Strategy C: Other requests (external images, fonts, APIs) → Network First with Cache Fallback
   event.respondWith(
     fetch(request)
       .then((networkResponse) => {
@@ -244,11 +274,6 @@ self.addEventListener('fetch', (event) => {
       .catch(() => {
         return caches.match(request).then((cached) => {
           if (cached) return cached;
-          if (request.destination === 'image') {
-            return new Response('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=', {
-              headers: { 'Content-Type': 'image/png' }
-            });
-          }
           return new Response('Offline content unavailable', { status: 503, statusText: 'Offline' });
         });
       })
