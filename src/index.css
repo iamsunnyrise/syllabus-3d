@@ -1543,20 +1543,20 @@
 
   /* Segmented Controls (Target Board / Calendar / Routine) */
   html.warm-cream .p-1:has(> button):not(.pdf-reader-isolated *) {
-    background-color: #EFE0C2 !important;
-    border-color: #E2D1B3 !important;
+    background-color: #EFE6D5 !important;
+    border-color: #DFD2BC !important;
   }
 
   html.warm-cream .p-1:has(> button):not(.pdf-reader-isolated *) button {
-    color: #5C5716 !important;
+    color: #5C4B37 !important;
   }
 
   html.warm-cream .p-1:has(> button):not(.pdf-reader-isolated *) button.bg-white,
   html.warm-cream .p-1:has(> button):not(.pdf-reader-isolated *) button.shadow-xs,
   html.warm-cream .p-1:has(> button):not(.pdf-reader-isolated *) button.font-black {
-    background-color: #FFFDF8 !important;
-    color: #1C1B05 !important;
-    box-shadow: 0 1px 4px rgba(56, 55, 13, 0.1) !important;
+    background-color: #FFFDF9 !important;
+    color: #1E160F !important;
+    box-shadow: 0 1px 4px rgba(42, 28, 12, 0.08) !important;
     font-weight: 800 !important;
   }
 
@@ -2062,6 +2062,87 @@
     background-color: #F5E8E5 !important;
     border-color: #D9B7B0 !important;
     color: #7A1E31 !important;
+  }
+
+  /* 12. Study Tools Hero, Tab Switcher & General Awareness Library (Warm Parchment Only) */
+  html.warm-cream #root .wc-hero-banner {
+    background: linear-gradient(165deg, #FFFDF9 0%, #FAF3E7 100%) !important;
+    border-color: #DFD1BA !important;
+    box-shadow: 0 2px 6px rgba(42, 28, 12, 0.04), 0 14px 32px -18px rgba(42, 28, 12, 0.12) !important;
+  }
+
+  html.warm-cream #root .wc-hero-glow {
+    opacity: 0.35 !important;
+  }
+
+  html.warm-cream #root .wc-tool-tabs {
+    background-color: #EFE6D5 !important;
+    border-color: #DFD2BC !important;
+  }
+
+  html.warm-cream #root .wc-tool-tabs .wc-tool-tab-active,
+  html.warm-cream #root .wc-tool-tabs .wc-tool-tab-active * {
+    color: #FFFDF8 !important;
+  }
+
+  html.warm-cream #root .wc-tool-tabs .wc-tool-tab-active {
+    background: linear-gradient(135deg, #C2591A 0%, #9A3412 100%) !important;
+    border-color: #8C3B0C !important;
+    box-shadow: 0 3px 10px -2px rgba(154, 52, 18, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+  }
+
+  html.warm-cream #root .wc-tool-tabs .wc-tool-tab-inactive {
+    background-color: transparent !important;
+    color: #4A3929 !important;
+  }
+
+  html.warm-cream #root .wc-tool-tabs .wc-tool-tab-inactive:hover {
+    background-color: #FFFDF9 !important;
+    color: #1E160F !important;
+  }
+
+  html.warm-cream #root .wc-ga-card {
+    background-color: #FFFDF9 !important;
+    border-color: #E2D4BD !important;
+    box-shadow: 0 1px 2px rgba(42, 28, 12, 0.03), 0 8px 20px -14px rgba(42, 28, 12, 0.1) !important;
+  }
+
+  html.warm-cream #root .wc-ga-card:hover {
+    border-color: #C99665 !important;
+    box-shadow: 0 14px 28px -16px rgba(154, 52, 18, 0.18) !important;
+  }
+
+  html.warm-cream #root .wc-ga-emblem {
+    border-color: #D6B17C !important;
+  }
+
+  html.warm-cream #root .wc-ga-num {
+    background-color: #211810 !important;
+    color: #FFFDF8 !important;
+  }
+
+  html.warm-cream #root .wc-ga-chip-polity {
+    background-color: #FBF0E2 !important;
+    border-color: #E6C7A3 !important;
+    color: #8C3B0C !important;
+  }
+
+  html.warm-cream #root .wc-ga-chip-history {
+    background-color: #F8F0DC !important;
+    border-color: #DFCA99 !important;
+    color: #7A4B0C !important;
+  }
+
+  html.warm-cream #root .wc-ga-chip-science {
+    background-color: #E9F0F0 !important;
+    border-color: #BFD2D2 !important;
+    color: #1F4E54 !important;
+  }
+
+  html.warm-cream #root .wc-ga-chip-static {
+    background-color: #F6E9E7 !important;
+    border-color: #DFC2BD !important;
+    color: #7A2331 !important;
   }
 
   /* App Titles & Headings → Plus Jakarta Sans Bold with editorial tracking */

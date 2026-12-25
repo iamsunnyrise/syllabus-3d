@@ -1202,26 +1202,27 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
       </div>
 
       {/* 🌟 Desktop Hero Portal Banner */}
-      <div className="hidden sm:block relative overflow-hidden rounded-3xl bg-white dark:bg-[#0E101B] border border-slate-200/90 dark:border-white/10 p-4 sm:p-8 shadow-xs">
-        <div className="absolute top-0 right-0 -mr-16 -mt-16 w-72 h-72 bg-gradient-to-br from-amber-500/10 via-purple-500/10 to-transparent rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute bottom-0 left-1/3 -mb-20 w-80 h-80 bg-gradient-to-tr from-blue-500/10 via-indigo-500/10 to-transparent rounded-full blur-3xl pointer-events-none" />
+      <div className="wc-hero-banner hidden sm:block relative overflow-hidden rounded-3xl bg-white dark:bg-[#111319] border border-slate-200/90 dark:border-white/[0.08] p-5 sm:p-7 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_10px_28px_-14px_rgba(15,23,42,0.08)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_20px_48px_-16px_rgba(0,0,0,0.75)]">
+        <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-[#EA580C]/70 to-transparent pointer-events-none" />
+        <div className="wc-hero-glow absolute top-0 right-0 -mr-16 -mt-16 w-72 h-72 bg-gradient-to-br from-orange-400/12 via-amber-300/8 to-transparent rounded-full blur-3xl pointer-events-none" />
+        <div className="wc-hero-glow absolute bottom-0 left-1/3 -mb-20 w-80 h-80 bg-gradient-to-tr from-amber-300/8 via-orange-200/6 to-transparent rounded-full blur-3xl pointer-events-none" />
 
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-5">
-          <div className="space-y-2.5 max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/10 dark:bg-amber-500/15 text-amber-900 dark:text-amber-300 border border-amber-500/30 shadow-2xs">
-              <Sparkles className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+          <div className="space-y-2 max-w-3xl">
+            <div className="wc-freq-chip inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-[#FFF7ED] dark:bg-amber-500/12 text-[#9A3412] dark:text-amber-300 border border-[#FED7AA] dark:border-amber-400/25 shadow-2xs">
+              <Sparkles className="wc-accent-icon w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
               <span>Exam Practice Tools</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-slate-950 dark:text-white tracking-tight">
+            <h1 className="wc-word-title text-2xl sm:text-3xl md:text-4xl font-black text-slate-950 dark:text-white tracking-tight">
               Study Tools
             </h1>
-            <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 font-medium leading-relaxed">
+            <p className="wc-muted-text text-xs sm:text-sm text-slate-600 dark:text-zinc-400 font-medium leading-relaxed">
               Practice Vocabulary, Speed Maths, and General Awareness for competitive exams.
             </p>
           </div>
 
           {/* 3 Main Tool Selector Tabs */}
-          <div className="grid grid-cols-3 w-full md:flex md:w-auto p-1 sm:p-1.5 rounded-2xl bg-slate-100 dark:bg-[#141624] border border-slate-200/80 dark:border-white/10 shadow-xs gap-1 sm:gap-1.5">
+          <div className="wc-tool-tabs grid grid-cols-3 w-full md:flex md:w-auto p-1 sm:p-1.5 rounded-2xl bg-slate-100 dark:bg-[#171A22] border border-slate-200/80 dark:border-white/[0.08] shadow-xs gap-1 sm:gap-1.5">
             <button
               type="button"
               onClick={() => {
@@ -1230,10 +1231,10 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 setActiveTab('vocab');
                 onNavigate?.('study-tools-vocab');
               }}
-              className={`flex items-center justify-center gap-1.5 px-2 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center ${
+              className={`flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center ${
                 activeTab === 'vocab'
-                  ? 'bg-amber-500 text-slate-950 font-black shadow-sm ring-1 ring-amber-400/50'
-                  : 'text-slate-700 dark:text-slate-300 hover:text-slate-950 dark:hover:text-white hover:bg-white dark:hover:bg-white/[0.06]'
+                  ? 'wc-tool-tab-active bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white font-bold shadow-sm'
+                  : 'wc-tool-tab-inactive text-slate-600 dark:text-zinc-300 hover:text-slate-950 dark:hover:text-white hover:bg-white/80 dark:hover:bg-white/[0.06]'
               }`}
             >
               <BookOpen className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
@@ -1249,13 +1250,13 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 setActiveTab('maths');
                 onNavigate?.('study-tools-calc-booster');
               }}
-              className={`flex items-center justify-center gap-1.5 px-2 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center ${
+              className={`flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center ${
                 activeTab === 'maths'
-                  ? 'bg-blue-600 text-white font-black shadow-sm ring-1 ring-blue-400/50'
-                  : 'text-slate-700 dark:text-slate-300 hover:text-slate-950 dark:hover:text-white hover:bg-white dark:hover:bg-white/[0.06]'
+                  ? 'wc-tool-tab-active bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white font-bold shadow-sm'
+                  : 'wc-tool-tab-inactive text-slate-600 dark:text-zinc-300 hover:text-slate-950 dark:hover:text-white hover:bg-white/80 dark:hover:bg-white/[0.06]'
               }`}
             >
-              <Zap className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-300 shrink-0" />
+              <Zap className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
               <span className="hidden sm:inline">Calculation Booster</span>
               <span className="sm:hidden">Math Booster</span>
             </button>
@@ -1268,10 +1269,10 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 setActiveTab('ga');
                 onNavigate?.('study-tools-ga');
               }}
-              className={`flex items-center justify-center gap-1.5 px-2 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center ${
+              className={`flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center ${
                 activeTab === 'ga'
-                  ? 'bg-purple-600 text-white font-black shadow-sm ring-1 ring-purple-400/50'
-                  : 'text-slate-700 dark:text-slate-300 hover:text-slate-950 dark:hover:text-white hover:bg-white dark:hover:bg-white/[0.06]'
+                  ? 'wc-tool-tab-active bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white font-bold shadow-sm'
+                  : 'wc-tool-tab-inactive text-slate-600 dark:text-zinc-300 hover:text-slate-950 dark:hover:text-white hover:bg-white/80 dark:hover:bg-white/[0.06]'
               }`}
             >
               <Compass className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
@@ -3876,105 +3877,220 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
           MODULE 3: GENERAL AWARENESS (GA) REVISION HUB
           ========================================================= */}
       {activeTab === 'ga' && (
-        <div className="space-y-6 animate-fade-in">
-          
-          {/* Controls: Search + Subject Pills */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
-            <div className="relative flex-1 max-w-lg">
-              <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+        <div className="space-y-4 sm:space-y-5 animate-fade-in">
+
+          {/* Controls: Search + Subject Pills with Live Counts */}
+          <div className="wc-pill-bar flex flex-col lg:flex-row lg:items-center justify-between gap-3 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#111319] border border-slate-200/85 dark:border-white/[0.08] shadow-[0_1px_2px_rgba(15,23,42,0.03)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.04)]">
+            <div className="relative flex-1 max-w-md">
+              <Search className="wc-muted-text w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
               <input
                 type="text"
                 value={gaSearch}
                 onChange={e => setGaSearch(e.target.value)}
                 placeholder="Search polity, history, geography, science..."
-                className="w-full pl-9 pr-4 py-2 text-xs sm:text-sm rounded-xl bg-slate-50 dark:bg-[#161826] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-purple-500/50 shadow-2xs"
+                aria-label="Search General Awareness chapters"
+                className="w-full pl-10 pr-9 py-2.5 text-xs sm:text-sm rounded-xl bg-slate-50 dark:bg-[#171A22] border border-slate-200/90 dark:border-white/[0.09] text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#EA580C]/35 focus:border-[#EA580C] transition-all"
               />
+              {gaSearch && (
+                <button
+                  type="button"
+                  onClick={() => setGaSearch('')}
+                  aria-label="Clear search"
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-white/10 transition-colors cursor-pointer"
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              )}
             </div>
 
-            {/* Subject Filter Pills */}
-            <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1">
-              {['All', 'Polity', 'History', 'Geography', 'Science', 'Static GK'].map(subj => (
-                <button
-                  key={subj}
-                  type="button"
-                  onClick={() => {
-                    soundManager.playClick();
-                    setGaSubject(subj);
-                  }}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
-                    gaSubject === subj
-                      ? 'bg-purple-600 text-white shadow-xs'
-                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-white/[0.05]'
-                  }`}
-                >
-                  {subj}
-                </button>
-              ))}
+            {/* Subject Filter Pills with Live Counts */}
+            <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
+              {(['All', 'Polity', 'History', 'Geography', 'Science', 'Static GK'] as const).map(subj => {
+                const count = subj === 'All'
+                  ? GA_TOPICS.length
+                  : GA_TOPICS.filter(t => t.subject === subj).length;
+                const isSelected = gaSubject === subj;
+                return (
+                  <button
+                    key={subj}
+                    type="button"
+                    onClick={() => {
+                      soundManager.playClick();
+                      setGaSubject(subj);
+                    }}
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer whitespace-nowrap shrink-0 border ${
+                      isSelected
+                        ? 'wc-active-pill bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white border-[#C2410C]/40 shadow-sm'
+                        : 'wc-inactive-pill bg-slate-50 dark:bg-white/[0.04] text-slate-700 dark:text-zinc-300 border-slate-200/80 dark:border-white/[0.08] hover:border-orange-300 dark:hover:border-orange-400/35 hover:bg-white dark:hover:bg-white/[0.08]'
+                    }`}
+                  >
+                    <span>{subj}</span>
+                    <span className={`px-1.5 py-0.2 rounded-md text-[10px] font-mono tabular-nums font-bold ${
+                      isSelected
+                        ? 'wc-active-count bg-white/22 text-white'
+                        : 'wc-inactive-count bg-slate-200/75 dark:bg-white/10 text-slate-600 dark:text-zinc-300'
+                    }`}>
+                      {count}
+                    </span>
+                  </button>
+                );
+              })}
             </div>
           </div>
 
-          {/* GA Accordion & Knowledge Capsules */}
-          <div className="space-y-4">
-            {filteredGaTopics.map(topic => {
-              const isExpanded = expandedGaId === topic.id;
-              return (
-                <div
-                  key={topic.id}
-                  className="rounded-3xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 overflow-hidden shadow-xs transition-all"
-                >
-                  {/* Topic Header Toggle */}
+          {/* Results Summary Header */}
+          <div className="flex items-center justify-between gap-2 px-1">
+            <div className="flex items-center gap-2 text-xs font-semibold text-slate-600 dark:text-zinc-400">
+              <Layers className="wc-accent-icon w-3.5 h-3.5 text-[#EA580C] dark:text-amber-400" />
+              <span>
+                Showing <strong className="wc-word-title text-slate-900 dark:text-white font-bold tabular-nums">{filteredGaTopics.length}</strong>{' '}
+                {filteredGaTopics.length === 1 ? 'chapter' : 'chapters'}
+                {gaSubject !== 'All' ? ` in ${gaSubject}` : ''}
+              </span>
+            </div>
+            {(gaSubject !== 'All' || gaSearch.trim()) && (
+              <button
+                type="button"
+                onClick={() => {
+                  soundManager.playClick();
+                  setGaSubject('All');
+                  setGaSearch('');
+                }}
+                className="wc-eyebrow text-xs font-bold text-[#C2410C] dark:text-amber-400 hover:underline cursor-pointer"
+              >
+                Reset filters
+              </button>
+            )}
+          </div>
+
+          {/* GA Editorial 2-Column Chapter Library Grid */}
+          {filteredGaTopics.length === 0 ? (
+            <div className="wc-flashcard p-10 sm:p-12 text-center rounded-3xl bg-white dark:bg-[#111319] border border-dashed border-slate-300 dark:border-white/[0.12] space-y-3">
+              <div className="w-12 h-12 rounded-2xl bg-orange-50 dark:bg-orange-500/12 text-[#EA580C] dark:text-amber-400 flex items-center justify-center mx-auto border border-orange-200/70 dark:border-orange-400/20">
+                <Search className="w-5 h-5" />
+              </div>
+              <div className="space-y-1">
+                <h3 className="wc-word-title text-base font-extrabold text-slate-900 dark:text-white">
+                  No chapters found
+                </h3>
+                <p className="wc-muted-text text-xs text-slate-500 dark:text-zinc-400 max-w-sm mx-auto">
+                  Try another keyword or switch back to All subjects to browse every master note.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  soundManager.playClick();
+                  setGaSearch('');
+                  setGaSubject('All');
+                }}
+                className="wc-primary-btn mt-1 px-4 py-2 rounded-xl bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white text-xs font-bold cursor-pointer active:scale-95 transition-all"
+              >
+                Show All Chapters
+              </button>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-3.5 sm:gap-4 items-stretch">
+              {filteredGaTopics.map((topic, idx) => {
+                const isExpanded = expandedGaId === topic.id;
+                const chapterMatch = topic.badge.match(/Chapter\s+(\d+)/i);
+                const chapterNum = chapterMatch ? chapterMatch[1].padStart(2, '0') : String(idx + 1).padStart(2, '0');
+                const subjChipClass =
+                  topic.subject === 'Polity'
+                    ? 'wc-ga-chip-polity bg-orange-50 text-[#9A3412] border-orange-200/80 dark:bg-orange-500/12 dark:text-orange-300 dark:border-orange-400/25'
+                    : topic.subject === 'History'
+                      ? 'wc-ga-chip-history bg-amber-50 text-[#92400E] border-amber-200/80 dark:bg-amber-500/12 dark:text-amber-300 dark:border-amber-400/25'
+                      : topic.subject === 'Geography'
+                        ? 'wc-pos-badge bg-emerald-50 text-emerald-800 border-emerald-200/80 dark:bg-emerald-500/12 dark:text-emerald-300 dark:border-emerald-400/25'
+                        : topic.subject === 'Science'
+                          ? 'wc-ga-chip-science bg-sky-50 text-sky-800 border-sky-200/80 dark:bg-sky-500/12 dark:text-sky-300 dark:border-sky-400/25'
+                          : 'wc-ga-chip-static bg-rose-50 text-rose-800 border-rose-200/80 dark:bg-rose-500/12 dark:text-rose-300 dark:border-rose-400/25';
+
+                return (
                   <div
-                    onClick={() => {
-                      soundManager.playClick();
-                      setExpandedGaId(isExpanded ? null : topic.id);
-                    }}
-                    role="button"
-                    tabIndex={0}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
+                    key={topic.id}
+                    className={`wc-ga-card group rounded-2xl sm:rounded-3xl bg-white dark:bg-[#111319] border border-slate-200/85 dark:border-white/[0.08] hover:border-orange-300/90 dark:hover:border-orange-400/35 shadow-[0_1px_2px_rgba(15,23,42,0.03),0_8px_20px_-14px_rgba(15,23,42,0.08)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] hover:shadow-[0_12px_28px_-14px_rgba(234,88,12,0.16)] overflow-hidden transition-all duration-200 flex flex-col justify-between ${
+                      isExpanded ? 'lg:col-span-2 ring-1 ring-[#EA580C]/20' : ''
+                    }`}
+                  >
+                    {/* Card Top Body */}
+                    <div
+                      onClick={() => {
                         soundManager.playClick();
                         setExpandedGaId(isExpanded ? null : topic.id);
-                      }
-                    }}
-                    className="w-full p-5 sm:p-6 flex items-center justify-between text-left hover:bg-slate-50/50 dark:hover:bg-white/[0.02] cursor-pointer transition-colors"
-                  >
-                    <div className="flex items-center gap-3.5">
-                      {topic.subject === 'Polity' ? (
-                        <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl overflow-hidden shrink-0 shadow-md border border-amber-400/40 bg-black flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
-                          <img
-                            src="/polity-constitution-icon.jpg"
-                            alt="Constitution of India"
-                            className="w-full h-full object-cover transform scale-[1.06]"
-                            loading="lazy"
-                          />
-                        </div>
-                      ) : (
-                        <div className="w-9 h-9 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20 flex items-center justify-center font-bold shrink-0">
-                          <Compass className="w-4 h-4" />
-                        </div>
-                      )}
-                      <div>
-                        <div className="flex items-center gap-2 flex-wrap">
-                          <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-purple-500/10 text-purple-700 dark:text-purple-300">
+                      }}
+                      role="button"
+                      tabIndex={0}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          soundManager.playClick();
+                          setExpandedGaId(isExpanded ? null : topic.id);
+                        }
+                      }}
+                      className="p-4 sm:p-5 flex items-start gap-3.5 sm:gap-4 text-left cursor-pointer hover:bg-orange-50/[0.25] dark:hover:bg-white/[0.02] transition-colors flex-1"
+                    >
+                      {/* Framed Subject / Constitution Emblem + Chapter Number */}
+                      <div className="relative shrink-0">
+                        {topic.subject === 'Polity' ? (
+                          <div className="wc-ga-emblem w-12 h-12 sm:w-14 sm:h-14 rounded-2xl overflow-hidden shadow-sm border border-amber-400/40 bg-[#14110B] flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+                            <img
+                              src="/polity-constitution-icon.jpg"
+                              alt="Constitution of India"
+                              className="w-full h-full object-cover transform scale-[1.06]"
+                              loading="lazy"
+                            />
+                          </div>
+                        ) : (
+                          <div className="wc-freq-chip w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-orange-50 dark:bg-orange-500/12 text-[#C2410C] dark:text-amber-300 border border-orange-200/80 dark:border-orange-400/25 flex items-center justify-center font-bold transition-transform duration-300 group-hover:scale-105">
+                            <Compass className="w-5 h-5" />
+                          </div>
+                        )}
+                        <span className="wc-ga-num absolute -bottom-1.5 -right-1.5 px-1.5 py-0.2 rounded-md text-[9.5px] font-mono font-black bg-slate-900 dark:bg-white text-white dark:text-slate-950 shadow-xs tabular-nums">
+                          {chapterNum}
+                        </span>
+                      </div>
+
+                      <div className="min-w-0 flex-1 space-y-1.5">
+                        <div className="flex items-center gap-1.5 flex-wrap">
+                          <span className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded-md border ${subjChipClass}`}>
                             {topic.subject}
                           </span>
-                          <span className="text-[10px] font-mono text-slate-400">
+                          <span className="wc-muted-text text-[11px] font-mono text-slate-500 dark:text-zinc-400">
                             {topic.badge}
                           </span>
                           {topic.htmlFile && (
-                            <span className="text-[9px] font-bold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400 border border-amber-500/30">
-                              ⚡ Interactive Masterclass
+                            <span className="wc-meta-chip inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-white/[0.06] text-slate-700 dark:text-zinc-300 border border-slate-200/80 dark:border-white/[0.08]">
+                              <Sparkles className="wc-accent-icon w-2.5 h-2.5 text-[#EA580C] dark:text-amber-400" />
+                              Masterclass
                             </span>
                           )}
                         </div>
-                        <h4 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-0.5">
+                        <h4 className="wc-word-title text-base sm:text-[17px] font-extrabold text-slate-900 dark:text-white tracking-tight leading-snug group-hover:text-[#C2410C] dark:group-hover:text-amber-300 transition-colors">
                           {topic.title}
                         </h4>
+                        <p className="wc-muted-text text-xs text-slate-500 dark:text-zinc-400 line-clamp-1">
+                          {topic.keyPoints.length} key modules • Hinglish notes &amp; quick mnemonic
+                        </p>
                       </div>
                     </div>
 
-                    <div className="flex items-center gap-1.5 sm:gap-2">
+                    {/* Sleek Card Action Footer */}
+                    <div className="wc-card-divider-top px-4 sm:px-5 py-2.5 border-t border-slate-100 dark:border-white/[0.06] bg-slate-50/60 dark:bg-white/[0.015] flex items-center justify-between gap-2">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          soundManager.playClick();
+                          setExpandedGaId(isExpanded ? null : topic.id);
+                        }}
+                        className="wc-muted-text inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 dark:text-zinc-300 hover:text-slate-950 dark:hover:text-white transition-colors cursor-pointer"
+                      >
+                        <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                          isExpanded ? 'rotate-180 text-[#EA580C]' : 'rotate-0'
+                        }`} />
+                        <span>{isExpanded ? 'Hide Preview' : `Preview (${topic.keyPoints.length})`}</span>
+                      </button>
+
                       {topic.htmlFile && (
                         <button
                           type="button"
@@ -3984,97 +4100,100 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             setIframeLoading(true);
                             setInteractiveGaModal({ url: topic.htmlFile!, title: topic.title });
                           }}
-                          className="inline-flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-[11px] sm:text-xs font-bold shadow-xs transition-all cursor-pointer shrink-0 active:scale-95"
+                          className="wc-primary-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-b from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-xs font-bold shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_3px_10px_-2px_rgba(234,88,12,0.3)] border border-[#C2410C]/35 transition-all cursor-pointer shrink-0 active:scale-95"
                         >
                           <BookOpen className="w-3.5 h-3.5 shrink-0" />
-                          <span><span className="hidden xs:inline">Open </span>Notes</span>
+                          <span>Open Notes</span>
+                          <ArrowRight className="w-3.5 h-3.5 shrink-0" />
                         </button>
                       )}
-                      <ChevronDown className={`w-4 h-4 text-slate-400 transition-transform duration-200 ${
-                        isExpanded ? 'rotate-180' : 'rotate-0'
-                      }`} />
                     </div>
-                  </div>
 
-                  {/* Expanded Capsule Details */}
-                  {isExpanded && (
-                    <div className="p-5 sm:p-6 pt-0 border-t border-slate-100 dark:border-white/10 space-y-4 animate-fade-in">
-                      {/* Masterclass Banner for interactive HTML capsule */}
-                      {topic.htmlFile && (
-                        <div className="mt-4 p-4 rounded-2xl bg-gradient-to-r from-purple-900/30 via-indigo-900/20 to-purple-900/30 border border-purple-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                          <div className="flex items-center gap-3.5">
-                            {topic.subject === 'Polity' && (
-                              <img
-                                src="/polity-constitution-icon.jpg"
-                                alt="Constitution of India"
-                                className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl object-cover shadow-lg border border-amber-400/40 shrink-0 transform scale-[1.05]"
-                              />
-                            )}
-                            <div className="space-y-1">
-                              <div className="flex items-center gap-2 flex-wrap">
-                                <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-400 text-slate-950 uppercase tracking-wider">
-                                  Interactive Master Chapter
-                                </span>
-                                <span className="text-xs text-purple-600 dark:text-purple-300 font-medium">10 Modules • PYQ Quiz • Self-Test Mode</span>
+                    {/* Expanded Capsule Details */}
+                    {isExpanded && (
+                      <div className="wc-card-divider-top p-4 sm:p-5 border-t border-slate-100 dark:border-white/[0.08] space-y-4 animate-fade-in">
+                        {/* Masterclass Banner for interactive HTML capsule */}
+                        {topic.htmlFile && (
+                          <div className="wc-hindi-ribbon p-4 rounded-2xl bg-gradient-to-r from-[#FFF7ED] via-[#FFFBF6] to-white dark:from-orange-500/[0.09] dark:via-[#171A22] dark:to-[#13161E] border border-[#FED7AA] dark:border-orange-400/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                            <div className="flex items-center gap-3.5">
+                              {topic.subject === 'Polity' && (
+                                <img
+                                  src="/polity-constitution-icon.jpg"
+                                  alt="Constitution of India"
+                                  className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl object-cover shadow-md border border-amber-400/40 shrink-0 transform scale-[1.05]"
+                                />
+                              )}
+                              <div className="space-y-1">
+                                <div className="flex items-center gap-2 flex-wrap">
+                                  <span className="wc-primary-btn px-2 py-0.5 rounded-md text-[10px] font-bold bg-[#EA580C] text-white uppercase tracking-wider">
+                                    Interactive Master Chapter
+                                  </span>
+                                  <span className="wc-eyebrow text-xs text-[#9A3412] dark:text-amber-300 font-semibold">
+                                    {topic.keyPoints.length} Modules • PYQ Quiz • Self-Test Mode
+                                  </span>
+                                </div>
+                                <p className="wc-muted-text text-xs text-slate-600 dark:text-zinc-300">
+                                  Complete high-yield Hinglish notes with interactive self-testing, PYQ practice quiz, and student note taking.
+                                </p>
                               </div>
-                              <p className="text-xs text-slate-600 dark:text-slate-300">
-                                Complete high-yield Hinglish notes with interactive self-testing, PYQ practice quiz, and student note taking.
-                              </p>
+                            </div>
+                            <div className="flex items-center gap-2 w-full sm:w-auto">
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  soundManager.playClick();
+                                  setIframeLoading(true);
+                                  setInteractiveGaModal({ url: topic.htmlFile!, title: topic.title });
+                                }}
+                                className="wc-primary-btn flex-1 sm:flex-initial px-4 py-2 rounded-xl bg-gradient-to-b from-[#F97316] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition-all cursor-pointer shrink-0"
+                              >
+                                <BookOpen className="w-4 h-4" />
+                                <span>Launch Master Notes</span>
+                              </button>
+                              <a
+                                href={topic.htmlFile}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="wc-secondary-btn px-3 py-2 rounded-xl bg-white dark:bg-white/[0.08] hover:bg-orange-50 dark:hover:bg-white/15 border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-zinc-200 text-xs font-semibold flex items-center gap-1.5 transition-colors shrink-0"
+                                title="Open in new tab"
+                              >
+                                <ExternalLink className="w-3.5 h-3.5" />
+                                <span className="hidden sm:inline">New Tab</span>
+                              </a>
                             </div>
                           </div>
-                          <div className="flex items-center gap-2 w-full sm:w-auto">
-                            <button
-                              type="button"
-                              onClick={() => {
-                                soundManager.playClick();
-                                setIframeLoading(true);
-                                setInteractiveGaModal({ url: topic.htmlFile!, title: topic.title });
-                              }}
-                              className="flex-1 sm:flex-initial px-4 py-2 rounded-xl bg-purple-600 hover:bg-purple-500 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-lg shadow-purple-900/30 transition-all cursor-pointer shrink-0"
+                        )}
+
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                          {topic.keyPoints.map((kp, kpIdx) => (
+                            <div
+                              key={kpIdx}
+                              className="wc-def-panel p-3.5 rounded-2xl bg-slate-50/90 dark:bg-[#171A22] border border-slate-200/75 dark:border-white/[0.07] space-y-1"
                             >
-                              <BookOpen className="w-4 h-4" />
-                              <span>Launch Master Notes</span>
-                            </button>
-                            <a
-                              href={topic.htmlFile}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="px-3 py-2 rounded-xl bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/15 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center gap-1.5 transition-colors shrink-0"
-                              title="Open in new tab"
-                            >
-                              <ExternalLink className="w-3.5 h-3.5" />
-                              <span className="hidden sm:inline">New Tab</span>
-                            </a>
-                          </div>
+                              <span className="wc-eyebrow text-xs font-bold text-[#C2410C] dark:text-amber-300 block">
+                                {kp.label}
+                              </span>
+                              <p className="wc-muted-text text-xs text-slate-700 dark:text-zinc-300 leading-relaxed">
+                                {kp.detail}
+                              </p>
+                            </div>
+                          ))}
                         </div>
-                      )}
 
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
-                        {topic.keyPoints.map((kp, idx) => (
-                          <div
-                            key={idx}
-                            className="p-3.5 rounded-2xl bg-slate-50 dark:bg-[#151726] border border-slate-200/70 dark:border-white/[0.06] space-y-1"
-                          >
-                            <span className="text-xs font-bold text-purple-700 dark:text-purple-300 block">
-                              {kp.label}
-                            </span>
-                            <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-                              {kp.detail}
-                            </p>
+                        {/* Summary Mnemonic Box */}
+                        <div className="wc-tip-banner p-3.5 rounded-2xl bg-[#FFF7ED] dark:bg-amber-500/[0.08] border border-[#FED7AA] dark:border-amber-400/20 text-xs text-[#7C2D12] dark:text-amber-200 leading-relaxed flex items-start gap-2.5">
+                          <div className="wc-primary-btn w-6 h-6 rounded-lg bg-[#EA580C] text-white flex items-center justify-center shrink-0 mt-0.5">
+                            <Lightbulb className="w-3.5 h-3.5" />
                           </div>
-                        ))}
+                          <span><strong>Memory Mnemonic / Quick Note:</strong> {topic.summaryNote}</span>
+                        </div>
                       </div>
-
-                      {/* Summary Mnemonic Box */}
-                      <div className="p-3.5 rounded-2xl bg-purple-500/10 border border-purple-500/20 text-xs text-purple-900 dark:text-purple-200 leading-relaxed">
-                        💡 <strong>Memory Mnemonic / Quick Note:</strong> {topic.summaryNote}
-                      </div>
-                    </div>
-                  )}
-                </div>
-              );
-            })}
-          </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          )}
         </div>
       )}
 
