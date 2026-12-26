@@ -1988,6 +1988,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 08 • Master Notes',
     chapterTag: 'Economics Masterclass',
     htmlFile: '/study-tools-ga/economics/banking_system_part_1.html',
+    htmlFileHi: '/study-tools-ga/economics/banking_system_part_1_hi.html',
     isInteractiveMasterChapter: true,
     quizAnchor: '#quick-quiz',
     keyPoints: [

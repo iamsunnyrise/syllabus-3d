@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>बैंकिंग प्रणाली (Part-1) — RBI, मुद्रा, बैंक, NABARD, SEBI, MUDRA एवं PSL हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 08</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">बैंकिंग प्रणाली (Part-1) <span class="text-gold text-sm font-semibold">(Banking System)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/banking_system_part_1.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="RBI, टकसाल, SEBI, MUDRA, PSL..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        बैंकिंग प्रणाली <span class="text-gold underline decoration-olive">Part-1</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">RBI इतिहास एवं केंद्रीय निदेशक मंडल (21 सदस्य)</strong>, बैंकिंग लोकपाल (1995 / RB-IOS 2021), छपाई प्रेस एवं टकसाल चिन्ह, मुद्रा के 4 प्रमुख कार्य, कागज़ी मुद्रा व 17 भाषाएँ, <strong class="text-gold">विमुद्रीकरण (1978 बनाम 2016)</strong>, आदेशात्मक/प्रत्ययी/प्लास्टिक/चंचल मुद्रा, बैंक वर्गीकरण व राष्ट्रीयकरण (1969/1980), <strong class="text-gold">RRB, NABARD, SEBI, SIDBI, IRDAI, NHB</strong>, MFI/SHG/JLG, <strong class="text-gold">PMMY मुद्रा (तरुण प्लस सहित)</strong> एवं <strong class="text-gold">PSL व शहरी सहकारी बैंक (UCBs)</strong> तक!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>8</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">RBI अधिनियम: <strong>1934</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">मुद्रा: <strong>₹20 लाख तक</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ प्रश्न</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-14 h-14 mx-auto mb-2.5 rounded-full bg-dark text-gold flex items-center justify-center text-2xl border-2 border-olive">
+                        <i class="fa-solid fa-landmark-dome"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dark">अध्याय 08 • बैंकिंग-1</h3>
+                    <p class="text-xs text-olive font-bold mt-0.5">केंद्रीय बैंक व वित्तीय संस्थान</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold mb-3">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">RBI शुरुआत</span><span class="font-extrabold">1 अप्रैल 1935</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">राष्ट्रीयकरण</span><span class="font-extrabold">1 जन. 1949</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">मंडल सदस्य</span><span class="font-extrabold">21 सदस्य</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">PSL (वाणि.)</span><span class="font-extrabold">40% ANBC</span></div>
+                    </div>
+                    <a href="/study-tools-ga/economics/banking_system_part_1.html" onclick="return switchLanguage(event, 'en', this.href)" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-language"></i> English Notes पर जाएँ →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब (Quick Navigation)</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 8 आरेख + 20 प्रश्न</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">RBI इतिहास व केंद्रीय मंडल</h3><p class="text-olive mt-1">1926–1949 समयरेखा, 21 सदस्य व लोकपाल</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">कार्य, छपाई प्रेस व टकसाल</h3><p class="text-olive mt-1">4 RBI भूमिकाएँ, सिक्कों के निशान व वस्तु विनिमय</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">मुद्रा के कार्य एवं इतिहास</h3><p class="text-olive mt-1">4 कार्य आरेख, पूर्णकाय/प्रतीक, 17 भाषाएँ</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">विमुद्रीकरण व मुद्रा प्रकार</h3><p class="text-olive mt-1">1978 बनाम 2016 तालिका, फिएट/हॉट, स्वच्छ नोट</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">वर्गीकरण एवं बैंकिंग इतिहास</h3><p class="text-olive mt-1">अनुसूचित/गैर-अनुसूचित वृक्ष, 1969/80 व समयरेखा</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">वाणिज्यिक, RRB व NABARD</h3><p class="text-olive mt-1">50/35/15 हिस्सेदारी, समितियाँ, SHG व ई-शक्ति</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">अन्य शीर्ष वित्तीय संस्थान</h3><p class="text-olive mt-1">NHB, SIDBI, SEBI, IRDAI, NAFED, IDBI तालिका</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">MFI, मुद्रा, PSL व UCBs</h3><p class="text-olive mt-1">SEWA, SHG/JLG, 4 मुद्रा श्रेणी व RIDF/UCB आरेख</p></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर, RBI अधिनियम, टकसाल चिन्ह, विमुद्रीकरण, NABARD, मुद्रा व PSL</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold shrink-0"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: RBI का इतिहास, केंद्रीय निदेशक मंडल एवं लोकपाल -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01–02 • भारत का केंद्रीय बैंक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">RBI का इतिहास, केंद्रीय निदेशक मंडल <span class="hi-term">(Central Board)</span> एवं लोकपाल</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark mb-5 text-xs sm:text-sm">
+                <strong class="text-dark">बैंकिंग प्रणाली की मुख्य गतिविधियाँ <span class="hi-term">(Core Activities)</span>:</strong> व्यक्तियों, व्यवसायों व सरकारों को वित्तीय सेवाएँ प्रदान करना — <strong>(1) जमा स्वीकार करना</strong>, <strong>(2) पैसा उधार देना</strong>, <strong>(3) लेनदेन की सुविधा प्रदान करना</strong>। भारतीय रिज़र्व बैंक (RBI) को अक्सर <strong>"सभी बैंकों का जनक"</strong> कहा जाता है क्योंकि यह पूरी बैंकिंग प्रणाली का प्रबंधन, नियंत्रण और नियमन करता है।
+            </div>
+            <!-- DIAGRAM 01: RBI TIMELINE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-clock-rotate-left text-gold"></i> आरेख 01 • भारतीय रिज़र्व बैंक (RBI) ऐतिहासिक समयरेखा (1926–1949)</span>
+                <svg viewBox="0 0 680 128" class="eco-diagram-svg" role="img" aria-label="RBI समयरेखा: 1926 हिल्टन यंग कमीशन, 1934 RBI अधिनियम पारित, 1935 परिचालन 1 अप्रैल कलकत्ता, 1937 मुख्यालय मुंबई स्थानांतरित, 1949 राष्ट्रीयकरण 1 जनवरी">
+                    <rect x="0" y="0" width="680" height="128" rx="8" fill="#FFFDF8"/>
+                    <line x1="80" y1="64" x2="600" y2="64" stroke="#8D7A02" stroke-width="3"/>
+                    <g>
+                        <rect x="14" y="16" width="118" height="96" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.6"/>
+                        <text x="73" y="37" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1D4ED8">1926</text>
+                        <text x="73" y="57" text-anchor="middle" font-size="9.2" font-weight="700" fill="#38370D">हिल्टन यंग</text>
+                        <text x="73" y="72" text-anchor="middle" font-size="9.2" font-weight="700" fill="#38370D">कमीशन</text>
+                        <text x="73" y="92" text-anchor="middle" font-size="7.4" font-weight="600" fill="#655602">रॉयल कमीशन</text>
+                    </g>
+                    <g>
+                        <rect x="148" y="16" width="118" height="96" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                        <text x="207" y="37" text-anchor="middle" font-size="11.5" font-weight="800" fill="#B45309">1934</text>
+                        <text x="207" y="57" text-anchor="middle" font-size="9" font-weight="700" fill="#38370D">RBI अधिनियम</text>
+                        <text x="207" y="72" text-anchor="middle" font-size="9" font-weight="700" fill="#38370D">पारित</text>
+                        <text x="207" y="92" text-anchor="middle" font-size="7.4" font-weight="600" fill="#655602">सांविधिक आधार</text>
+                    </g>
+                    <g>
+                        <rect x="282" y="16" width="118" height="96" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                        <text x="341" y="37" text-anchor="middle" font-size="11.5" font-weight="800" fill="#047857">1935</text>
+                        <text x="341" y="56" text-anchor="middle" font-size="8.6" font-weight="700" fill="#38370D">परिचालन शुरू</text>
+                        <text x="341" y="72" text-anchor="middle" font-size="8.9" font-weight="800" fill="#047857">1 अप्रैल 1935</text>
+                        <text x="341" y="92" text-anchor="middle" font-size="7.6" font-weight="600" fill="#655602">कलकत्ता</text>
+                    </g>
+                    <g>
+                        <rect x="416" y="16" width="118" height="96" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                        <text x="475" y="37" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0369A1">1937</text>
+                        <text x="475" y="56" text-anchor="middle" font-size="8.6" font-weight="700" fill="#38370D">मुख्यालय स्थानांतरण</text>
+                        <text x="475" y="72" text-anchor="middle" font-size="8.4" font-weight="700" fill="#38370D">(कलकत्ता → मुंबई)</text>
+                        <text x="475" y="92" text-anchor="middle" font-size="7.8" font-weight="800" fill="#0369A1">स्थायी मुख्यालय</text>
+                    </g>
+                    <g>
+                        <rect x="550" y="16" width="118" height="96" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                        <text x="609" y="37" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FDE68A">1949</text>
+                        <text x="609" y="56" text-anchor="middle" font-size="8.8" font-weight="700" fill="#FAEED9">राष्ट्रीयकरण</text>
+                        <text x="609" y="72" text-anchor="middle" font-size="8.8" font-weight="800" fill="#FDE68A">1 जनवरी 1949</text>
+                        <text x="609" y="92" text-anchor="middle" font-size="7.4" font-weight="600" fill="#E1A837">अधिनियम 1948</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">प्रमुख व्यक्तित्व, अधिनियम एवं प्रतीक चिन्ह</strong>
+                    <p>• <strong>स्थापना आधार:</strong> भारतीय मुद्रा और वित्त पर रॉयल कमीशन (अध्यक्ष: <strong>हिल्टन यंग, 1926</strong>) → <strong>RBI अधिनियम, 1934</strong>।</p>
+                    <p>• <strong>राष्ट्रीयकरण:</strong> <strong>1 जनवरी 1949</strong> — <strong>RBI (सार्वजनिक स्वामित्व में हस्तांतरण) अधिनियम, 1948</strong> (सरकार ने निजी कंपनी से पूर्ण शेयरधारिता प्राप्त की)।</p>
+                    <p>• <strong>पहले गवर्नर:</strong> <span class="quiz-item">सर ऑसबॉर्न स्मिथ</span></p>
+                    <p>• <strong>पहले भारतीय गवर्नर:</strong> <span class="quiz-item">सर सी. डी. देशमुख</span></p>
+                    <p>• <strong>वर्तमान गवर्नर:</strong> <span class="quiz-item">संजय मल्होत्रा</span></p>
+                    <p>• <strong>प्रतीक चिन्ह <span class="hi-term">(Emblem)</span>:</strong> <span class="quiz-item">एक बाघ और ताड़ का पेड़</span></p>
+                    <p class="p-2 rounded bg-gold/25 border border-olive/50 text-xs font-bold">• बैंकिंग लोकपाल योजना: <strong>1995</strong> &nbsp;|&nbsp; स्थिर दर रेपो की घोषणा: <strong>1997</strong></p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">गवर्नर की नियुक्ति, कार्यकाल एवं स्वायत्तता</strong>
+                    <p>• <strong>नियुक्ति:</strong> केंद्र सरकार द्वारा (प्रधानमंत्री की अध्यक्षता वाली मंत्रिमंडल की नियुक्ति समिति — <strong>ACC</strong> की मंज़ूरी से)।</p>
+                    <p>• <strong>कार्यकाल (RBI अधिनियम, 1934):</strong> एक बार में अधिकतम <strong class="quiz-item">5 वर्ष</strong>; सामान्यतः शुरुआती नियुक्ति <strong>3 वर्ष</strong> (जिसे 2 वर्ष या अधिक बढ़ाया/पुनर्नियुक्त किया जा सकता है)।</p>
+                    <p>• <strong>केंद्रीय निदेशक मंडल:</strong> सर्वोच्च शासी निकाय, भारत सरकार (GOI) द्वारा <strong>4 वर्षों</strong> के लिए नियुक्त; सभी कार्यों का <strong>सामान्य अधीक्षण और निर्देशन (General Superintendence and Direction)</strong> — कुल <strong>21 सदस्य</strong>।</p>
+                    <p>• <strong>RBI और सरकार में अंतर:</strong> RBI एक <strong>स्वायत्त वैधानिक निकाय (Autonomous Statutory Body)</strong> है जो <em>मौद्रिक नीति (Monetary Policy)</em> व मुद्रास्फीति नियंत्रित करता है; जबकि सरकार <em>राजकोषीय नीति (Fiscal Policy)</em> (बजट, कर, व्यय) सँभालती है।</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 02: CENTRAL BOARD OF DIRECTORS (21 MEMBERS) -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-users-gear text-gold"></i> आरेख 02 • RBI केंद्रीय निदेशक मंडल (कुल = 21 सदस्य)</span>
+                <svg viewBox="0 0 680 132" class="eco-diagram-svg" role="img" aria-label="RBI केंद्रीय निदेशक मंडल कुल 21 सदस्य: 1 गवर्नर अध्यक्ष, 4 डिप्टी गवर्नर पूर्णकालिक, 10 गैर-आधिकारिक निदेशक, 2 सरकारी अधिकारी वित्त मंत्रालय, 4 स्थानीय मंडल निदेशक">
+                    <rect x="0" y="0" width="680" height="132" rx="8" fill="#FFFDF8"/>
+                    <rect x="200" y="8" width="280" height="26" rx="13" fill="#38370D"/>
+                    <text x="340" y="25" text-anchor="middle" font-size="10.2" font-weight="800" fill="#FDE68A">मंडल में शामिल: 1 + 4 + 10 + 2 + 4 = 21 सदस्य</text>
+                    <rect x="14" y="46" width="122" height="76" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                    <text x="75" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#FDE68A">1</text>
+                    <text x="75" y="90" text-anchor="middle" font-size="8.8" font-weight="800" fill="#FAEED9">गवर्नर</text>
+                    <text x="75" y="106" text-anchor="middle" font-size="7.6" font-weight="600" fill="#E1A837">(अध्यक्ष)</text>
+
+                    <rect x="146" y="46" width="122" height="76" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                    <text x="207" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#0369A1">4</text>
+                    <text x="207" y="90" text-anchor="middle" font-size="8.4" font-weight="800" fill="#38370D">डिप्टी गवर्नर</text>
+                    <text x="207" y="106" text-anchor="middle" font-size="7.6" font-weight="600" fill="#0369A1">(पूर्णकालिक)</text>
+
+                    <rect x="278" y="46" width="124" height="76" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                    <text x="340" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#B45309">10</text>
+                    <text x="340" y="90" text-anchor="middle" font-size="8.1" font-weight="800" fill="#38370D">गैर-आधिकारिक निदेशक</text>
+                    <text x="340" y="106" text-anchor="middle" font-size="7.4" font-weight="600" fill="#92400E">(विभिन्न क्षेत्रों से)</text>
+
+                    <rect x="412" y="46" width="122" height="76" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+                    <text x="473" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#B91C1C">2</text>
+                    <text x="473" y="90" text-anchor="middle" font-size="8.3" font-weight="800" fill="#38370D">सरकारी अधिकारी</text>
+                    <text x="473" y="106" text-anchor="middle" font-size="7.4" font-weight="600" fill="#B91C1C">(वित्त मंत्रालय)</text>
+
+                    <rect x="544" y="46" width="122" height="76" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                    <text x="605" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#047857">4</text>
+                    <text x="605" y="90" text-anchor="middle" font-size="8.3" font-weight="800" fill="#38370D">स्थानीय मंडल</text>
+                    <text x="605" y="106" text-anchor="middle" font-size="7.5" font-weight="600" fill="#047857">निदेशक</text>
+                </svg>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-olive text-xs sm:text-sm">
+                <strong class="text-dark block mb-1">बैंकिंग लोकपाल योजना (1995) एवं एकीकृत लोकपाल योजना <span class="hi-term">(RB-IOS, 2021)</span></strong>
+                <p>• यदि किसी ग्राहक को सेवा में कमी <em>(Deficiency in Service)</em> की शिकायत है और बैंक <strong>30 दिनों</strong> के भीतर समाधान नहीं करता, तो वह बैंकिंग लोकपाल के पास शिकायत दर्ज कर सकता है।<br>• <strong>RB-IOS (2021):</strong> बैंकिंग, NBFCs और डिजिटल लेनदेन की अलग-अलग लोकपाल योजनाओं को मिलाकर <strong>'एक राष्ट्र, एक लोकपाल' (One Nation, One Ombudsman)</strong> के तहत एकीकृत किया गया।</p>
+            </div>
+        </section>
+
+        <!-- MODULE 02: RBI के कार्य, छपाई प्रेस एवं टकसाल -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02–03 • अधिकार क्षेत्र एवं मुद्रा उत्पादन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">RBI के कार्य, मुद्रा छपाई प्रेस एवं सिक्कों की टकसाल <span class="hi-term">(Presses &amp; Mints)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark"><strong class="text-dark block">1. बैंकों का नियामक ("बैंकों का बैंक")</strong><p><strong>बैंकिंग विनियमन अधिनियम, 1949</strong> के अंतर्गत लाइसेंस प्रदान करना, मानदंड सुनिश्चित करना, <strong>CRR व SLR</strong> का विनियमन और <strong>रेपो दर</strong> (वह दर जिस पर बैंक RBI से उधार लेते हैं) के माध्यम से ब्याज दरों को प्रभावित करना।</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive"><strong class="text-dark block">2. मौद्रिक प्राधिकरण <span class="hi-term">(Monetary Authority)</span></strong><p>मुद्रास्फीति नियंत्रित करने, मुद्रा आपूर्ति का प्रबंधन करने व विभिन्न क्षेत्रों में ऋण प्रवाह सुनिश्चित करने हेतु मौद्रिक नीति (रेपो रेट आदि) तैयार और कार्यान्वित करना।</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15"><strong class="text-dark block">3. अंतिम ऋणदाता <span class="hi-term">(Lender of Last Resort)</span></strong><p>वित्तीय संकट के दौरान जब वाणिज्यिक बैंक अन्य स्रोतों से ऋण न पा सकें, तो RBI वित्तपोषण के अंतिम स्रोत के रूप में कार्य करता है।</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark"><strong class="text-dark block">4. मुद्रा मुद्रण एवं प्रबंधन <span class="hi-term">(Currency Issue)</span></strong><p>सभी बैंक नोटों की छपाई व प्रबंधन RBI करता है — <strong class="quiz-item">अपवाद: ₹1 का नोट और सभी सिक्के</strong> भारत सरकार के <strong>वित्त मंत्रालय</strong> द्वारा जारी किए जाते हैं। भारतीय रुपये के नोट <strong class="quiz-item">100% कॉटन</strong> से बनते हैं।</p></div>
+            </div>
+            <!-- DIAGRAM 03: CURRENCY PRINTING PRESSES & COIN MINTS -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-coins text-gold"></i> आरेख 03 • मुद्रा छपाई प्रेस (4) एवं सिक्कों की ढलाई टकसाल (4) व पहचान चिन्ह</span>
+                <svg viewBox="0 0 680 158" class="eco-diagram-svg" role="img" aria-label="चार मुद्रा छपाई प्रेस नासिक, देवास, मैसूर, सालबोनी और चार सिक्कों की टकसाल मुंबई हीरा, हैदराबाद सितारा, कोलकाता कोई निशान नहीं, नोएडा बिंदु">
+                    <rect x="0" y="0" width="680" height="158" rx="8" fill="#FFFDF8"/>
+                    <!-- Left: Printing Presses -->
+                    <rect x="14" y="14" width="318" height="130" rx="10" fill="#FAEED9" stroke="#B45309" stroke-width="1.8"/>
+                    <rect x="66" y="24" width="214" height="24" rx="12" fill="#B45309"/>
+                    <text x="173" y="40" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">मुद्रा की छपाई प्रेस (4)</text>
+                    <g font-size="9.5" font-weight="800" fill="#38370D">
+                        <rect x="28" y="64" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#8D7A02" stroke-width="1.4"/><text x="96" y="83" text-anchor="middle">1. नासिक (महाराष्ट्र)</text>
+                        <rect x="180" y="64" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#8D7A02" stroke-width="1.4"/><text x="248" y="83" text-anchor="middle">2. देवास (म.प्र.)</text>
+                        <rect x="28" y="102" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#8D7A02" stroke-width="1.4"/><text x="96" y="121" text-anchor="middle">3. मैसूर (कर्नाटक)</text>
+                        <rect x="180" y="102" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#8D7A02" stroke-width="1.4"/><text x="248" y="121" text-anchor="middle">4. सालबोनी (प. बंगाल)</text>
+                    </g>
+                    <!-- Right: Coin Mints -->
+                    <rect x="348" y="14" width="318" height="130" rx="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.8"/>
+                    <rect x="394" y="24" width="226" height="24" rx="12" fill="#0369A1"/>
+                    <text x="507" y="40" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">सिक्कों की ढलाई टकसाल व चिन्ह (4)</text>
+                    <g font-size="9.1" font-weight="800" fill="#38370D">
+                        <rect x="362" y="64" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="430" y="83" text-anchor="middle">मुंबई: ◆ हीरा (Diamond)</text>
+                        <rect x="514" y="64" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="582" y="83" text-anchor="middle">हैदराबाद: ★ सितारा (Star)</text>
+                        <rect x="362" y="102" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="430" y="121" text-anchor="middle">कोलकाता: कोई निशान नहीं</text>
+                        <rect x="514" y="102" width="136" height="30" rx="6" fill="#FFFDF8" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="582" y="121" text-anchor="middle">नोएडा: ● बिंदु (Dot)</text>
+                    </g>
+                </svg>
+                <p class="text-[11px] font-semibold text-olive mt-2"><strong>सिक्कों की पहचान:</strong> सिक्के पर छपे वर्ष के ठीक नीचे छोटे निशान को देखें — हीरा (मुंबई), सितारा (हैदराबाद), कोई निशान नहीं (कलकत्ता/कोलकाता), बिंदु (नोएडा)।</p>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15 text-xs sm:text-sm">
+                <strong class="text-dark">वस्तु विनिमय प्रणाली की सीमा <span class="hi-term">(Barter System Limitation)</span>:</strong> सबसे बड़ी कमी थी <strong class="quiz-item">आवश्यकताओं का दोहरा संयोग (Double Coincidence of Wants)</strong> — व्यापार हेतु दोनों पक्षों के पास एक-दूसरे की आवश्यकता की वस्तु होना अनिवार्य था। इसे दूर करने हेतु <strong>मुद्रा (Money)</strong> का विकास हुआ।
+            </div>
+        </section>
+
+        <!-- MODULE 03: मुद्रा के कार्य, विकास एवं कागज़ी मुद्रा का इतिहास -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03–04 • वस्तु विनिमय से बैंक नोट तक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मुद्रा के कार्य, विकास <span class="hi-term">(Evolution)</span> एवं कागज़ी मुद्रा का इतिहास</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 04: 4 FUNCTIONS OF MONEY -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-indian-rupee-sign text-gold"></i> आरेख 04 • मुद्रा के 4 प्रमुख कार्य (Functions of Money)</span>
+                <svg viewBox="0 0 680 158" class="eco-diagram-svg" role="img" aria-label="मुद्रा के चार मुख्य कार्य: विनिमय का माध्यम, मूल्य का संचय, लेखा की इकाई या मूल्य का मापक, और स्थगित भुगतानों का मानक">
+                    <rect x="0" y="0" width="680" height="158" rx="8" fill="#FFFDF8"/>
+                    <rect x="16" y="14" width="224" height="58" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                    <text x="128" y="34" text-anchor="middle" font-size="9.6" font-weight="800" fill="#047857">1. विनिमय का माध्यम</text>
+                    <text x="128" y="49" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">(Medium of Exchange)</text>
+                    <text x="128" y="63" text-anchor="middle" font-size="7.5" font-weight="600" fill="#38370D">दोहरे संयोग की कठिनाई समाप्त</text>
+
+                    <rect x="440" y="14" width="224" height="58" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                    <text x="552" y="34" text-anchor="middle" font-size="9.6" font-weight="800" fill="#0369A1">2. मूल्य का संचय</text>
+                    <text x="552" y="49" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">(Store of Value)</text>
+                    <text x="552" y="63" text-anchor="middle" font-size="7.5" font-weight="600" fill="#38370D">भविष्य हेतु क्रय शक्ति सुरक्षित</text>
+
+                    <rect x="16" y="86" width="224" height="58" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                    <text x="128" y="106" text-anchor="middle" font-size="9.5" font-weight="800" fill="#92400E">3. लेखा की इकाई / मूल्य का मापक</text>
+                    <text x="128" y="121" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">(Unit of Account)</text>
+                    <text x="128" y="135" text-anchor="middle" font-size="7.5" font-weight="600" fill="#38370D">हिसाब-किताब का सामान्य पैमाना</text>
+
+                    <rect x="440" y="86" width="224" height="58" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+                    <text x="552" y="106" text-anchor="middle" font-size="9.4" font-weight="800" fill="#B91C1C">4. स्थगित भुगतानों का मानक</text>
+                    <text x="552" y="121" text-anchor="middle" font-size="7.8" font-weight="600" fill="#38370D">(Deferred Payments)</text>
+                    <text x="552" y="135" text-anchor="middle" font-size="7.5" font-weight="600" fill="#38370D">ऋण, ब्याज व किस्तें चुकाना आसान</text>
+
+                    <!-- Connectors -->
+                    <path d="M240,44 L292,66 M440,44 L388,66 M240,114 L292,92 M440,114 L388,92" stroke="#8D7A02" stroke-width="2.2"/>
+                    <circle cx="340" cy="79" r="46" fill="#38370D" stroke="#E1A837" stroke-width="3"/>
+                    <text x="340" y="76" text-anchor="middle" font-size="22" font-weight="800" fill="#FDE68A">₹</text>
+                    <text x="340" y="97" text-anchor="middle" font-size="8.6" font-weight="800" fill="#FAEED9">मुद्रा</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">मुद्रा का विकास <span class="hi-term">(4 Stages)</span></strong>
+                    <p><strong>1. आहत सिक्के (Punch-Marked Coins):</strong> भारत में लगभग <strong>6ठी शताब्दी ई.पू.</strong> में चाँदी और ताँबे के ठप्पे अंकित सिक्के।</p>
+                    <p><strong>2. शेरशाह सूरी का 'रुपया' (Rupiya):</strong> <strong>16वीं शताब्दी</strong> में मानक चाँदी का सिक्का — आधुनिक 'रुपया' इसी से निकला।</p>
+                    <p><strong>3. पूर्णकाय सिक्के (Full-Bodied Coins):</strong> <strong>अंकित मूल्य = आंतरिक/धातु मूल्य</strong>। सीमा: धातु की कीमत बढ़ने पर लोग सिक्कों को पिघलाकर बेचने या जमाखोरी करने लगते थे।</p>
+                    <p><strong>4. प्रतीक / सांकेतिक सिक्के (Token Coins):</strong> <strong>अंकित मूल्य &gt; आंतरिक मूल्य</strong> (वर्तमान ₹1, ₹2, ₹5, ₹10 के सिक्के)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">भारत में कागज़ी मुद्रा का इतिहास</strong>
+                    <p>• <strong>पेपर करेंसी एक्ट, 1861:</strong> ब्रिटिश सरकार ने आधिकारिक कागज़ी नोट शुरू किए (महारानी विक्टोरिया → जॉर्ज पंचम व षष्ठम; <strong>1938 में RBI का पहला नोट = जॉर्ज षष्ठम</strong>)।</p>
+                    <p>• <strong>अशोक स्तंभ (1949–1950):</strong> स्वतंत्रता के बाद <strong>1949 में ₹1 के नोट पर</strong> और <strong>1950 (गणतंत्र)</strong> में सभी नोटों पर सारनाथ का अशोक स्तंभ।</p>
+                    <p>• <strong>महात्मा गांधी श्रृंखला:</strong> <strong>1969</strong> (100वीं जयंती, सेवाग्राम आश्रम सहित स्मारक नोट) | <strong>1987</strong> (₹500 पर नियमित) | <strong>1996</strong> (स्थायी रूप से सभी मूल्यवर्ग के नोटों पर)।</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 text-xs sm:text-sm">
+                <strong class="text-dark block mb-1">भारतीय मुद्रा नोटों पर भाषाएँ (कुल = <span class="quiz-item">17 भाषाएँ</span>) एवं मुद्राशास्त्र</strong>
+                <p>• <strong>नोट के सामने (Front — 2 भाषाएँ):</strong> हिंदी और अंग्रेज़ी।<br>• <strong>नोट के पीछे (भाषा पैनल — 15 क्षेत्रीय भाषाएँ):</strong> असमिया, बंगाली, गुजराती, कन्नड़, कश्मीरी, कोंकणी, मलयालम, मराठी, नेपाली, उड़िया, पंजाबी, संस्कृत, तमिल, तेलुगु और उर्दू।<br>• <strong>सिक्कों का अध्ययन:</strong> <strong class="quiz-item">मुद्राशास्त्र (Numismatics)</strong>।</p>
+            </div>
+        </section>
+
+        <!-- MODULE 04: विमुद्रीकरण, मुद्रा के प्रकार एवं स्वच्छ नोट नीति -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05–06 • मुद्रा निर्णय एवं रूप</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">विमुद्रीकरण <span class="hi-term">(Demonetization)</span>, मुद्रा के प्रकार एवं स्वच्छ नोट नीति</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="overflow-x-auto mb-5">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">विवरण</th><th class="p-2.5 text-left">1978 (स्वतंत्र भारत का पहला)</th><th class="p-2.5 text-left">2016 (स्वतंत्र भारत का दूसरा)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2 font-bold">तारीख</td><td class="p-2">16 जनवरी 1978</td><td class="p-2">8 नवंबर 2016</td></tr>
+                        <tr><td class="p-2 font-bold">बंद किए गए नोट</td><td class="p-2">₹1,000, ₹5,000 और ₹10,000</td><td class="p-2">₹500 और ₹1,000</td></tr>
+                        <tr><td class="p-2 font-bold">प्रधानमंत्री (PM)</td><td class="p-2">मोरारजी देसाई</td><td class="p-2">नरेन्द्र मोदी</td></tr>
+                        <tr><td class="p-2 font-bold">राष्ट्रपति (President)</td><td class="p-2">नीलम संजीव रेड्डी</td><td class="p-2">प्रणब मुखर्जी</td></tr>
+                        <tr><td class="p-2 font-bold">वित्त मंत्री (Finance Minister)</td><td class="p-2">एच. एम. पटेल (H. M. Patel)</td><td class="p-2">अरुण जेटली</td></tr>
+                        <tr><td class="p-2 font-bold">RBI गवर्नर</td><td class="p-2 font-extrabold">आई. जी. पटेल (I. G. Patel)</td><td class="p-2 font-extrabold">उर्जित पटेल</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">1. आदेशात्मक मुद्रा <span class="hi-term">(Fiat Money / Legal Tender)</span></strong>
+                    <p>• सरकार द्वारा 'लीगल टेंडर' (वैध मुद्रा) घोषित; RBI द्वारा जारी; सोना या चाँदी जैसी किसी भौतिक वस्तु द्वारा समर्थित नहीं।</p>
+                    <p>• <strong>नियम:</strong> <strong>अंकित मूल्य &gt; आंतरिक मूल्य</strong>। (पुराने मोटे <strong>₹5 के सिक्के</strong> बंद किए गए क्योंकि उन्हें <strong>बांग्लादेश</strong> तस्करी कर रेज़र ब्लेड बनाने हेतु पिघलाया जा रहा था — धातु कीमत ₹5 से अधिक थी!)</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">2. प्रत्ययी मुद्रा <span class="hi-term">(Fiduciary Money)</span></strong>
+                    <p>• भुगतानकर्ता व प्राप्तकर्ता के <strong>आपसी विश्वास</strong> पर आधारित; <strong class="quiz-item">वैध मुद्रा नहीं</strong>; कोई आंतरिक मूल्य नहीं; बैंक खाते में रखी वास्तविक धनराशि पर दावे का प्रतिनिधित्व।</p>
+                    <p>• <strong>उदाहरण:</strong> चेक, बैंक ड्राफ्ट, वचन पत्र, विनिमय बिल, टोकन/बिटकॉइन।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">3. प्लास्टिक मुद्रा <span class="hi-term">(Plastic / Electronic Money)</span></strong>
+                    <p>• <strong>डेबिट कार्ड, क्रेडिट कार्ड, प्रीपेड कार्ड, स्मार्ट कार्ड</strong>; कैशलेस सुविधा, PIN, EMV चिप व कॉन्टैक्टलेस एन्क्रिप्शन, वैश्विक नेटवर्क (<strong>वीज़ा, मास्टरकार्ड, रुपे</strong>), डिजिटल रिकॉर्ड।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700 space-y-1.5">
+                    <strong class="text-dark block text-sm">4. अस्थिर / चंचल मुद्रा <span class="hi-term">(Hot Money)</span></strong>
+                    <p>• उच्च गतिशीलता, अल्पकालिक दृष्टिकोण (दीर्घकालिक FDI के विपरीत), बाज़ार अस्थिरता, ब्याज दर संवेदनशीलता व सट्टा प्रकृति।</p>
+                    <p>• <strong>उदाहरण:</strong> <span class="quiz-item">विदेशी संस्थागत निवेश (FII) / पोर्टफोलियो प्रवाह</span>, करेंसी कैरी ट्रेड, अल्पकालिक ट्रेजरी बिल, सट्टा क्रिप्टोकरेंसी।</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-olive bg-cream text-xs sm:text-sm">
+                <strong class="text-dark">स्वच्छ नोट नीति (1999):</strong> RBI द्वारा <strong class="quiz-item">बैंकिंग विनियमन अधिनियम, 1949 की धारा 35A</strong> के तहत लागू — बैंकों को निर्देश दिया गया कि वे ग्राहकों को मैले, फटे और लिखे हुए नोट न दें तथा उन्हें RBI में जमा करें।
+            </div>
+        </section>
+
+        <!-- MODULE 05: बैंकिंग वर्गीकरण, राष्ट्रीयकरण एवं इतिहास -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 07 • RBI अधिनियम 1934 पदानुक्रम</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">बैंकिंग वर्गीकरण, राष्ट्रीयकरण एवं भारत में बैंकिंग इतिहास</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 05: BANKING CLASSIFICATION TREE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> आरेख 05 • बैंकिंग प्रणाली का वर्गीकरण (RBI अधिनियम, 1934)</span>
+                <svg viewBox="0 0 680 236" class="eco-diagram-svg" role="img" aria-label="RBI अधिनियम 1934 के तहत बैंकिंग प्रणाली: अनुसूचित बैंक (वाणिज्यिक, लाभ उद्देश्य, 12 राष्ट्रीयकृत सार्वजनिक व निजी भारतीय HDFC कोटक तथा विदेशी सिटीग्रुप HSBC) और गैर-अनुसूचित बैंक (सहकारी बैंक, गैर-लाभकारी, जमाकर्ता ही मालिक)">
+                    <rect x="0" y="0" width="680" height="236" rx="8" fill="#FFFDF8"/>
+                    <rect x="175" y="8" width="330" height="26" rx="8" fill="#38370D"/>
+                    <text x="340" y="25" text-anchor="middle" font-size="10" font-weight="800" fill="#FDE68A">बैंकिंग प्रणाली (RBI अधिनियम, 1934)</text>
+                    <path d="M340,34 V46 H220 V56 M340,46 H538 V56" stroke="#8D7A02" stroke-width="2" fill="none"/>
+
+                    <rect x="125" y="56" width="190" height="26" rx="6" fill="#E1A837" stroke="#38370D" stroke-width="1.5"/>
+                    <text x="220" y="73" text-anchor="middle" font-size="9.6" font-weight="800" fill="#38370D">अनुसूचित बैंक (Scheduled)</text>
+                    <rect x="443" y="56" width="190" height="26" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                    <text x="538" y="73" text-anchor="middle" font-size="9.4" font-weight="800" fill="#0369A1">गैर-अनुसूचित बैंक (Non-sch.)</text>
+
+                    <path d="M220,82 V94 M538,82 V94" stroke="#8D7A02" stroke-width="1.8"/>
+                    <rect x="135" y="94" width="170" height="24" rx="6" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.4"/>
+                    <text x="220" y="110" text-anchor="middle" font-size="9.2" font-weight="800" fill="#38370D">वाणिज्यिक बैंक (Commercial)</text>
+                    <rect x="453" y="94" width="170" height="24" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                    <text x="538" y="110" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0369A1">सहकारी बैंक (Cooperative)</text>
+
+                    <path d="M220,118 V130 M538,118 V130" stroke="#8D7A02" stroke-width="1.8"/>
+                    <rect x="145" y="130" width="150" height="22" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                    <text x="220" y="145" text-anchor="middle" font-size="8.6" font-weight="800" fill="#047857">लाभ कमाने के उद्देश्य से</text>
+                    <rect x="453" y="130" width="170" height="22" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                    <text x="538" y="145" text-anchor="middle" font-size="8.1" font-weight="800" fill="#92400E">गैर-लाभकारी / सामाजिक सेवा</text>
+                    <path d="M538,152 V168" stroke="#B45309" stroke-width="1.6"/>
+                    <rect x="450" y="168" width="176" height="28" rx="6" fill="#F1F5F9" stroke="#475569" stroke-width="1.3"/>
+                    <text x="538" y="186" text-anchor="middle" font-size="8.4" font-weight="700" fill="#38370D">जमाकर्ता ही इसके मालिक होते हैं</text>
+
+                    <path d="M220,152 V162 H96 V172 M220,162 H306 V172" stroke="#047857" stroke-width="1.6" fill="none"/>
+                    <rect x="16" y="172" width="160" height="50" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                    <text x="96" y="190" text-anchor="middle" font-size="8.8" font-weight="800" fill="#047857">सार्वजनिक क्षेत्र के बैंक</text>
+                    <text x="96" y="209" text-anchor="middle" font-size="8.4" font-weight="700" fill="#38370D">12 राष्ट्रीयकृत बैंक</text>
+
+                    <rect x="190" y="172" width="238" height="50" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/>
+                    <text x="309" y="189" text-anchor="middle" font-size="8.8" font-weight="800" fill="#B91C1C">निजी क्षेत्र के बैंक</text>
+                    <text x="249" y="208" text-anchor="middle" font-size="7.5" font-weight="700" fill="#38370D">भारतीय: HDFC, कोटक</text>
+                    <line x1="309" y1="196" x2="309" y2="216" stroke="#B91C1C" stroke-width="1"/>
+                    <text x="369" y="208" text-anchor="middle" font-size="7.5" font-weight="700" fill="#38370D">विदेशी: सिटी ग्रुप, HSBC</text>
+                </svg>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 mb-5 text-xs sm:text-sm space-y-1">
+                <strong class="text-dark block text-sm">बैंकों का राष्ट्रीयकरण (1969 एवं 1980)</strong>
+                <p>• उस समय <strong>भारतीय स्टेट बैंक (SBI)</strong> एकमात्र राष्ट्रीयकृत बैंक था। <strong>बैंकिंग कंपनी (उपक्रमों का अर्जन और अंतरण) अधिनियम, 1969</strong> से <strong class="quiz-item">50 करोड़ से अधिक</strong> जमा वाले <strong>14 बैंकों</strong> का राष्ट्रीयकरण किया गया।</p>
+                <p>• बाद में <strong>अधिनियम, 1980</strong> से <strong class="quiz-item">200 करोड़ से अधिक</strong> जमा वाले <strong>6 बैंकों</strong> (<em>आंध्र बैंक, कॉर्पोरेशन बैंक, न्यू बैंक ऑफ इंडिया, ओरिएंटल बैंक ऑफ कॉमर्स, पंजाब एंड सिंध बैंक, विजया बैंक</em>) का राष्ट्रीयकरण हुआ।</p>
+            </div>
+            <!-- DIAGRAM 06: HISTORY OF BANKING TIMELINE -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-timeline text-gold"></i> आरेख 06 • भारत में बैंकिंग प्रणाली का इतिहास (1770–1976)</span>
+                <svg viewBox="0 0 680 188" class="eco-diagram-svg" role="img" aria-label="भारत में बैंकिंग इतिहास: 1770 बैंक ऑफ हिंदुस्तान कलकत्ता, 1806 1840 1843 प्रेसीडेंसी बैंक का 1921 इंपीरियल बैंक में विलय, 1955 SBI, 1865 इलाहाबाद बैंक, 2 अक्टूबर 1975 प्रथमा ग्रामीण बैंक मुरादाबाद UP, 1976 RRB अधिनियम">
+                    <rect x="0" y="0" width="680" height="188" rx="8" fill="#FFFDF8"/>
+                    <!-- Row 1 -->
+                    <rect x="16" y="14" width="144" height="68" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                    <text x="88" y="32" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0369A1">1770</text>
+                    <text x="88" y="49" text-anchor="middle" font-size="8.6" font-weight="800" fill="#38370D">बैंक ऑफ हिंदुस्तान</text>
+                    <text x="88" y="65" text-anchor="middle" font-size="7.4" font-weight="600" fill="#655602">पहला बैंक (कलकत्ता)</text>
+
+                    <path d="M160,48 H176" stroke="#8D7A02" stroke-width="2.2"/>
+                    <rect x="176" y="14" width="320" height="68" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                    <text x="260" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#B45309">1806, 1840, 1843</text>
+                    <text x="260" y="45" text-anchor="middle" font-size="7.6" font-weight="700" fill="#38370D">कलकत्ता (1806) • बॉम्बे (1840)</text>
+                    <text x="260" y="59" text-anchor="middle" font-size="7.6" font-weight="700" fill="#38370D">मद्रास (1843)</text>
+                    <path d="M352,48 H374" stroke="#B45309" stroke-width="2"/>
+                    <text x="434" y="32" text-anchor="middle" font-size="10.2" font-weight="800" fill="#B45309">1921</text>
+                    <text x="434" y="49" text-anchor="middle" font-size="8.4" font-weight="800" fill="#38370D">इंपीरियल बैंक</text>
+                    <text x="434" y="64" text-anchor="middle" font-size="7.6" font-weight="600" fill="#92400E">ऑफ इंडिया में विलय</text>
+
+                    <path d="M496,48 H514" stroke="#8D7A02" stroke-width="2.2"/>
+                    <rect x="514" y="14" width="150" height="68" rx="8" fill="#0F766E" stroke="#38370D" stroke-width="1.6"/>
+                    <text x="589" y="32" text-anchor="middle" font-size="10.2" font-weight="800" fill="#FDE68A">1955</text>
+                    <text x="589" y="49" text-anchor="middle" font-size="8.6" font-weight="800" fill="#FFFFFF">भारतीय स्टेट बैंक (SBI)</text>
+                    <text x="589" y="65" text-anchor="middle" font-size="7.2" font-weight="600" fill="#CCFBF1">राष्ट्रीयकरण व नया नाम</text>
+
+                    <!-- Row 2 -->
+                    <rect x="16" y="104" width="194" height="68" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.5"/>
+                    <text x="113" y="122" text-anchor="middle" font-size="10.2" font-weight="800" fill="#7C3AED">1865</text>
+                    <text x="113" y="139" text-anchor="middle" font-size="8.8" font-weight="800" fill="#38370D">इलाहाबाद बैंक</text>
+                    <text x="113" y="155" text-anchor="middle" font-size="7.5" font-weight="600" fill="#5B21B6">पहला भारतीय स्वामित्व वाला बैंक</text>
+
+                    <path d="M210,138 H232" stroke="#8D7A02" stroke-width="2.2"/>
+                    <rect x="232" y="104" width="212" height="68" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                    <text x="338" y="122" text-anchor="middle" font-size="9.6" font-weight="800" fill="#0369A1">1975 (2 अक्टूबर)</text>
+                    <text x="338" y="139" text-anchor="middle" font-size="8.8" font-weight="800" fill="#38370D">प्रथमा ग्रामीण बैंक</text>
+                    <text x="338" y="155" text-anchor="middle" font-size="7.4" font-weight="600" fill="#0369A1">मुरादाबाद, उ.प्र. (पहला RRB)</text>
+
+                    <path d="M444,138 H466" stroke="#8D7A02" stroke-width="2.2"/>
+                    <rect x="466" y="104" width="198" height="68" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <text x="565" y="122" text-anchor="middle" font-size="10.2" font-weight="800" fill="#047857">1976</text>
+                    <text x="565" y="139" text-anchor="middle" font-size="8.8" font-weight="800" fill="#38370D">RRB अधिनियम, 1976</text>
+                    <text x="565" y="155" text-anchor="middle" font-size="7.4" font-weight="600" fill="#047857">ग्रामीण बैंकिंग विस्तार</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 06: वाणिज्यिक बैंक, RRB एवं नाबार्ड (NABARD) -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 08–09 • ग्रामीण एवं खुदरा ऋण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">वाणिज्यिक बैंक, क्षेत्रीय ग्रामीण बैंक <span class="hi-term">(RRB)</span> एवं नाबार्ड <span class="hi-term">(NABARD)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">वाणिज्यिक बैंक: प्राथमिक कार्य</strong>
+                    <p>जनता से जमा स्वीकार करना (<strong>बचत, चालू व सावधि जमा</strong>) तथा ऋण व अग्रिम (<strong>नकद ऋण, ओवरड्राफ्ट, बिल भुनाना</strong>)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block mb-1">द्वितीयक: एजेंसी सेवाएँ</strong>
+                    <p>• चेकों का संग्रहण<br>• बिलों का भुगतान<br>• एजेंट के रूप में कार्य करना</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block mb-1">द्वितीयक: सामान्य उपयोगिता</strong>
+                    <p>• लॉकर सुविधा, डिमांड ड्राफ्ट<br>• विदेशी मुद्रा विनिमय<br>• कार्ड और ऑनलाइन बैंकिंग</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">क्षेत्रीय ग्रामीण बैंक <span class="hi-term">(RRBs)</span></strong>
+                    <p>• <strong>स्वामित्व विभाजन:</strong> केंद्र सरकार <strong class="quiz-item">50%</strong> | प्रायोजक वाणिज्यिक बैंक <strong class="quiz-item">35%</strong> | राज्य सरकार <strong class="quiz-item">15%</strong>।</p>
+                    <p>• <strong>पर्यवेक्षण:</strong> <strong>नाबार्ड (NABARD)</strong> &nbsp;|&nbsp; <strong>विनियमन:</strong> <strong>आरबीआई (RBI)</strong>।</p>
+                    <p>• स्थापना: ग्रामीण ऋण पर <strong>नरसिम्हम समिति</strong> की सिफ़ारिशों पर।</p>
+                    <p>• <strong>समेकन (2005 में प्रारंभ):</strong> <strong>डॉ. व्यास समिति (2001)</strong>।</p>
+                    <p>• <strong>केलकर समिति (1986):</strong> अधिकृत पूँजी <strong>₹5 करोड़</strong> व चुकता पूँजी <strong>₹1 करोड़</strong> करके कमज़ोर RRBs का सुदृढ़ीकरण।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">राष्ट्रीय कृषि और ग्रामीण विकास बैंक <span class="hi-term">(NABARD)</span></strong>
+                    <p>• स्थापना: <strong class="quiz-item">12 जुलाई 1982</strong> | मुख्यालय: <strong>मुंबई</strong>।</p>
+                    <p>• सिफ़ारिश: <strong>बी. शिवरामन समिति (1979)</strong> द्वारा <strong>नाबार्ड अधिनियम 1981</strong>।</p>
+                    <p>• <strong>प्रमुख कार्यक्रम:</strong> <strong>SHG–बैंक लिंकेज कार्यक्रम (1992)</strong> व <strong>ई-शक्ति परियोजना (2015)</strong>; PMAY, KCC व रुपे किसान कार्ड।</p>
+                    <p>• सहकारी बैंकों व RRBs की निगरानी; <strong class="quiz-item">सीधे जनता/व्यक्तियों को ऋण नहीं देता</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: अन्य शीर्ष वित्तीय संस्थान -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 09 • नियामक एवं विकास बैंक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">NHB, SIDBI, SEBI, IRDAI, NAFED एवं IDBI</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">संस्थान</th><th class="p-2.5 text-left">स्थापना / अधिनियम</th><th class="p-2.5 text-left">मुख्यालय</th><th class="p-2.5 text-left">महत्वपूर्ण परीक्षा बिंदु</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-extrabold">NHB</td><td class="p-2.5">1988 (1987 अधिनियम)</td><td class="p-2.5">नई दिल्ली</td><td class="p-2.5">राष्ट्रीय आवास बैंक</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">SIDBI</td><td class="p-2.5">2 अप्रैल 1990</td><td class="p-2.5 font-extrabold">लखनऊ</td><td class="p-2.5">भारतीय लघु उद्योग विकास बैंक (मुद्रा को 100% वित्तपोषण)</td></tr>
+                        <tr class="bg-gold/20"><td class="p-2.5 font-extrabold">SEBI</td><td class="p-2.5">12 अप्रैल 1988 (गैर-सांविधिक)<br>30 जनवरी 1992 (SEBI अधिनियम 1992)</td><td class="p-2.5">मुंबई</td><td class="p-2.5">अध्यक्ष: <strong>तुहिन कांत पांडे</strong>; प्रतिभूति बाज़ार में निवेशकों की रक्षा</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">IRDAI</td><td class="p-2.5">अप्रैल 2000 (1999 अधिनियम)</td><td class="p-2.5 font-extrabold">हैदराबाद</td><td class="p-2.5">भारतीय बीमा विनियामक और विकास प्राधिकरण (सांविधिक निकाय)</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">NAFED</td><td class="p-2.5">2 अक्टूबर 1958</td><td class="p-2.5">नई दिल्ली</td><td class="p-2.5">कृषि उपज विपणन सहकारी समितियों का शीर्ष संगठन</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">IDBI</td><td class="p-2.5">1964 (RBI सहायक संस्था)</td><td class="p-2.5">मुंबई</td><td class="p-2.5">बाद में <strong>LIC</strong> ने <strong>51% हिस्सेदारी</strong> का अधिग्रहण किया</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 08: MFI, SHG/JLG, PMMY मुद्रा, PSL एवं UCBs -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 09–11 • वित्तीय समावेशन एवं अनिवार्य लक्ष्य</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">सूक्ष्मवित्त <span class="hi-term">(MFI)</span>, मुद्रा <span class="hi-term">(PMMY)</span>, अग्रणी बैंक, PSL एवं UCBs</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1">
+                    <strong class="text-dark block">सूक्ष्मवित्त संस्थान <span class="hi-term">(MFIs)</span></strong>
+                    <p>• <strong class="quiz-item">₹3 लाख/वर्ष</strong> तक आय वाले परिवारों को संपार्श्विक-मुक्त सूक्ष्म ऋण।</p>
+                    <p>• जनक: <strong>मुहम्मद यूनुस</strong> (ग्रामीण बैंक हेतु <strong>2006 नोबेल शांति पुरस्कार</strong>)।</p>
+                    <p>• भारत में पहला MFI: <span class="quiz-item">स्व-नियोजित महिला संघ (SEWA) बैंक, अहमदाबाद (1974)</span>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1">
+                    <strong class="text-dark block">SHG बनाम JLG</strong>
+                    <p>• <strong>स्वयं सहायता समूह (SHG):</strong> BPL के <strong class="quiz-item">10–20 लोगों</strong> का समूह; संपार्श्विक-मुक्त कम ब्याज ऋण, महिला आत्मनिर्भरता।</p>
+                    <p>• <strong>संयुक्त देयता समूह (JLG):</strong> <strong class="quiz-item">4–10 लोग</strong>; व्यक्ति, काश्तकार, बटाईदार व लघु/सीमांत किसान।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1">
+                    <strong class="text-dark block">अग्रणी बैंक योजना एवं PMMY</strong>
+                    <p>• <strong>अग्रणी बैंक योजना (Lead Bank):</strong> <strong>दिसंबर 1969</strong> में RBI द्वारा; ज़िला स्तर पर <strong>"क्षेत्र दृष्टिकोण"</strong>।</p>
+                    <p>• <strong>PMMY (मुद्रा):</strong> सूक्ष्म इकाई विकास एवं पुनर्वित्त एजेंसी लि.; <strong>8 अप्रैल 2015</strong>; <strong class="quiz-item">SIDBI से 100% वित्तपोषण</strong>।</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 07: PMMY MUDRA 4 TIERS -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sack-dollar text-gold"></i> आरेख 07 • PMMY मुद्रा (MUDRA) ऋण श्रेणियाँ (शिशु से तरुण प्लस)</span>
+                <svg viewBox="0 0 680 116" class="eco-diagram-svg" role="img" aria-label="चार PMMY मुद्रा ऋण श्रेणियां: शिशु ₹50,000 तक, किशोर ₹50,000 से ₹5 लाख, तरुण ₹5 लाख से ₹10 लाख, और तरुण प्लस ₹10 लाख से ₹20 लाख">
+                    <rect x="0" y="0" width="680" height="116" rx="8" fill="#FFFDF8"/>
+                    <rect x="16" y="14" width="152" height="88" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                    <rect x="16" y="14" width="152" height="26" rx="10" fill="#B45309"/>
+                    <text x="92" y="31" text-anchor="middle" font-size="10.2" font-weight="800" fill="#FFFFFF">शिशु (Shishu)</text>
+                    <text x="92" y="63" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">₹50,000 तक</text>
+                    <text x="92" y="83" text-anchor="middle" font-size="8" font-weight="600" fill="#92400E">शुरुआती सूक्ष्म इकाई</text>
+
+                    <rect x="181" y="14" width="152" height="88" rx="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                    <rect x="181" y="14" width="152" height="26" rx="10" fill="#0369A1"/>
+                    <text x="257" y="31" text-anchor="middle" font-size="10.2" font-weight="800" fill="#FFFFFF">किशोर (Kishor)</text>
+                    <text x="257" y="63" text-anchor="middle" font-size="9.8" font-weight="800" fill="#38370D">₹50,000 – ₹5 लाख</text>
+                    <text x="257" y="83" text-anchor="middle" font-size="8" font-weight="600" fill="#0369A1">बढ़ती हुई इकाइयाँ</text>
+
+                    <rect x="346" y="14" width="152" height="88" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                    <rect x="346" y="14" width="152" height="26" rx="10" fill="#047857"/>
+                    <text x="422" y="31" text-anchor="middle" font-size="10.2" font-weight="800" fill="#FFFFFF">तरुण (Tarun)</text>
+                    <text x="422" y="63" text-anchor="middle" font-size="9.8" font-weight="800" fill="#38370D">₹5 लाख – ₹10 लाख</text>
+                    <text x="422" y="83" text-anchor="middle" font-size="8" font-weight="600" fill="#047857">व्यवसाय विस्तार</text>
+
+                    <rect x="511" y="14" width="152" height="88" rx="10" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6"/>
+                    <rect x="511" y="14" width="152" height="26" rx="10" fill="#7C3AED"/>
+                    <text x="587" y="31" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">तरुण प्लस (Tarun Plus)</text>
+                    <text x="587" y="63" text-anchor="middle" font-size="9.6" font-weight="800" fill="#38370D">₹10 लाख – ₹20 लाख</text>
+                    <text x="587" y="83" text-anchor="middle" font-size="8" font-weight="600" fill="#5B21B6">उच्चतम सूक्ष्म-ऋण श्रेणी</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive text-xs sm:text-sm space-y-1.5">
+                    <strong class="text-dark block text-sm">प्राथमिकता क्षेत्र ऋण <span class="hi-term">(PSL — % of ANBC)</span></strong>
+                    <p>• <strong>वाणिज्यिक बैंक (घरेलू और विदेशी):</strong> ANBC (समायोजित निवल बैंक ऋण) का <strong class="quiz-item">40%</strong> अनिवार्य।</p>
+                    <p>• <strong>क्षेत्रीय ग्रामीण बैंक (RRBs):</strong> ANBC का <strong class="quiz-item">75%</strong>।</p>
+                    <p>• <strong>लघु वित्त बैंक (SFBs):</strong> ANBC का <strong class="quiz-item">60%</strong>।</p>
+                    <p>• <strong>NBFCs:</strong> सामान्यतः वाणिज्यिक बैंकों की तरह विशिष्ट PSL लक्ष्य नहीं होते।</p>
+                </div>
+                <!-- DIAGRAM 08: PSL SUB-TARGETS, RIDF & UCB DUAL REGULATION -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-bullseye text-gold"></i> आरेख 08 • PSL उप-लक्ष्य, RIDF एवं UCB दोहरा नियंत्रण</span>
+                    <svg viewBox="0 0 420 160" class="eco-diagram-svg" role="img" aria-label="PSL उप-लक्ष्य: कृषि 18%, कमज़ोर वर्ग SC ST महिला 12%, गैर-उपलब्धि पर नाबार्ड द्वारा प्रबंधित RIDF में जमा, और शहरी सहकारी बैंक दोहरे नियामक RBI तथा RCS">
+                        <rect x="0" y="0" width="420" height="160" rx="8" fill="#FFFDF8"/>
+                        <rect x="12" y="10" width="124" height="64" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="74" y="29" text-anchor="middle" font-size="8.8" font-weight="800" fill="#047857">कृषि (Agriculture)</text>
+                        <text x="74" y="56" text-anchor="middle" font-size="18" font-weight="800" fill="#047857">18%</text>
+
+                        <rect x="148" y="10" width="124" height="64" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="210" y="26" text-anchor="middle" font-size="8.4" font-weight="800" fill="#92400E">कमज़ोर वर्ग</text>
+                        <text x="210" y="38" text-anchor="middle" font-size="6.9" font-weight="600" fill="#655602">(SC, ST और महिला)</text>
+                        <text x="210" y="61" text-anchor="middle" font-size="18" font-weight="800" fill="#B45309">12%</text>
+
+                        <rect x="284" y="10" width="124" height="64" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="346" y="25" text-anchor="middle" font-size="7.8" font-weight="800" fill="#B91C1C">गैर-उपलब्धि पर</text>
+                        <text x="346" y="42" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">कमी → RIDF</text>
+                        <text x="346" y="55" text-anchor="middle" font-size="6.8" font-weight="600" fill="#B91C1C">ग्रामीण अवसंरचना निधि</text>
+                        <text x="346" y="67" text-anchor="middle" font-size="7.1" font-weight="700" fill="#38370D">(नाबार्ड द्वारा प्रबंधित)</text>
+
+                        <!-- UCB Dual Regulation -->
+                        <rect x="12" y="86" width="396" height="64" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="210" y="103" text-anchor="middle" font-size="8.6" font-weight="800" fill="#0369A1">शहरी सहकारी बैंक (UCBs) — दोहरा विनियमन</text>
+                        <rect x="28" y="112" width="166" height="28" rx="6" fill="#38370D"/>
+                        <text x="111" y="130" text-anchor="middle" font-size="8.3" font-weight="800" fill="#FDE68A">1. भारतीय रिज़र्व बैंक (RBI)</text>
+                        <rect x="226" y="112" width="166" height="28" rx="6" fill="#0369A1"/>
+                        <text x="309" y="130" text-anchor="middle" font-size="7.9" font-weight="800" fill="#FFFFFF">2. सहकारी समितियों के रजिस्ट्रार (RCS)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अपना ज्ञान परखें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">अतिरिक्त नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • बैंकिंग प्रणाली (Part-1) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">8 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. RBI की स्थापना किस आयोग (1926) की सिफ़ारिश पर की गई थी?", options: ["एकवर्थ आयोग", "हिल्टन यंग कमीशन", "नरसिम्हम समिति", "शिवरामन समिति"], answer: 1, exp: "भारतीय मुद्रा और वित्त पर रॉयल कमीशन (हिल्टन यंग, 1926) की सिफ़ारिश पर RBI अधिनियम, 1934 बना।" },
+            { q: "2. RBI ने परिचालन कब शुरू किया और उसका राष्ट्रीयकरण कब हुआ?", options: ["1934 और 1947", "1 अप्रैल 1935 और 1 जनवरी 1949", "1 जुलाई 1935 और 15 अगस्त 1947", "1 जनवरी 1937 और 26 जनवरी 1950"], answer: 1, exp: "शुरुआत: 1 अप्रैल 1935 (कलकत्ता); मुख्यालय मुंबई: 1937; राष्ट्रीयकरण: 1 जनवरी 1949 (1948 अधिनियम द्वारा)।" },
+            { q: "3. RBI के पहले भारतीय गवर्नर कौन थे?", options: ["सर ऑसबॉर्न स्मिथ", "सर सी. डी. देशमुख", "आई. जी. पटेल", "संजय मल्होत्रा"], answer: 1, exp: "पहले गवर्नर = सर ऑसबॉर्न स्मिथ; पहले भारतीय गवर्नर = सर सी. डी. देशमुख।" },
+            { q: "4. RBI के केंद्रीय निदेशक मंडल में कुल कितने सदस्य होते हैं?", options: ["12 सदस्य", "15 सदस्य", "21 सदस्य", "25 सदस्य"], answer: 2, exp: "1 गवर्नर + 4 डिप्टी गवर्नर + 10 गैर-आधिकारिक + 2 सरकारी अधिकारी + 4 स्थानीय मंडल निदेशक = 21 सदस्य।" },
+            { q: "5. बैंकिंग लोकपाल / RB-IOS (2021) के तहत शिकायत के कितने दिनों में समाधान न होने पर अपील की जा सकती है?", options: ["7 दिन", "15 दिन", "30 दिन", "90 दिन"], answer: 2, exp: "यदि बैंक 30 दिनों के भीतर शिकायत हल न करे, तो ग्राहक लोकपाल के पास जा सकता है (योजना 1995 में शुरू)।" },
+            { q: "6. कौन सा नोट और सिक्के भारत सरकार के वित्त मंत्रालय द्वारा जारी किए जाते हैं (RBI नहीं)?", options: ["₹10 का नोट", "₹1 का नोट और सभी सिक्के", "₹500 का नोट", "₹200 का नोट"], answer: 1, exp: "RBI सभी नोट छापता है, अपवाद: ₹1 का नोट व सभी सिक्के वित्त मंत्रालय द्वारा। नोट 100% कॉटन से बनते हैं।" },
+            { q: "7. सिक्के पर वर्ष के ठीक नीचे 'सितारा (★)' चिन्ह किस टकसाल को दर्शाता है?", options: ["मुंबई", "हैदराबाद", "कोलकाता", "नोएडा"], answer: 1, exp: "हीरा (◆) = मुंबई, सितारा (★) = हैदराबाद, कोई निशान नहीं = कोलकाता, बिंदु (●) = नोएडा।" },
+            { q: "8. भारत में मुद्रा की चार छपाई प्रेस कहाँ स्थित हैं?", options: ["मुंबई, दिल्ली, चेन्नई, पुणे", "नासिक, देवास, मैसूर, सालबोनी", "हैदराबाद, नोएडा, लखनऊ, पटना", "जयपुर, इंदौर, सूरत, कोच्चि"], answer: 1, exp: "चार छपाई प्रेस: नासिक, देवास, मैसूर और सालबोनी।" },
+            { q: "9. भारतीय रुपये के नोट पर कुल कितनी भाषाओं में मूल्य लिखा होता है?", options: ["12", "15", "17 (सामने 2 + पीछे 15)", "22"], answer: 2, exp: "सामने 2 भाषाएँ (हिंदी व अंग्रेज़ी) और पीछे के पैनल पर 15 क्षेत्रीय भाषाएँ = कुल 17।" },
+            { q: "10. स्वतंत्र भारत के पहले विमुद्रीकरण (16 जनवरी 1978) के समय RBI गवर्नर कौन थे?", options: ["उर्जित पटेल", "आई. जी. पटेल", "सी. डी. देशमुख", "मोरारजी देसाई"], answer: 1, exp: "1978: PM मोरारजी देसाई, राष्ट्रपति नीलम संजीव रेड्डी, वित्त मंत्री एच. एम. पटेल, RBI गवर्नर आई. जी. पटेल।" },
+            { q: "11. निम्न में से कौन 'प्रत्ययी मुद्रा' (Fiduciary Money — वैध मुद्रा नहीं) का उदाहरण है?", options: ["₹500 का नोट", "₹10 का सिक्का", "चेक और बैंक ड्राफ्ट", "₹200 का नोट"], answer: 2, exp: "प्रत्ययी मुद्रा आपसी विश्वास पर चलती है (कानूनी रूप से अनिवार्य नहीं): चेक, ड्राफ्ट, वचन पत्र।" },
+            { q: "12. स्वच्छ नोट नीति (1999) बैंकिंग विनियमन अधिनियम, 1949 की किस धारा के तहत लागू की गई?", options: ["धारा 10", "धारा 22", "धारा 35A", "धारा 45"], answer: 2, exp: "स्वच्छ नोट नीति (1999) धारा 35A के अंतर्गत लागू की गई।" },
+            { q: "13. 1969 में 14 बैंकों का राष्ट्रीयकरण किया गया जिनकी कुल जमा राशि से अधिक थी:", options: ["₹25 करोड़", "₹50 करोड़", "₹100 करोड़", "₹200 करोड़"], answer: 1, exp: "1969: 14 बैंक (>₹50 करोड़ जमा); 1980: 6 बैंक (>₹200 करोड़ जमा)।" },
+            { q: "14. भारत में स्थापित पहला बैंक (1770, कलकत्ता) कौन सा था?", options: ["इलाहाबाद बैंक", "बैंक ऑफ हिंदुस्तान", "इंपीरियल बैंक", "बैंक ऑफ मद्रास"], answer: 1, exp: "बैंक ऑफ हिंदुस्तान (1770, कलकत्ता)। इलाहाबाद बैंक (1865) = पहला भारतीय स्वामित्व वाला बैंक।" },
+            { q: "15. क्षेत्रीय ग्रामीण बैंकों (RRBs) में स्वामित्व हिस्सेदारी क्या होती है?", options: ["50% केंद्र, 35% प्रायोजक बैंक, 15% राज्य", "51% केंद्र, 49% राज्य", "40% केंद्र, 40% प्रायोजक, 20% राज्य", "60% केंद्र, 25% RBI, 15% राज्य"], answer: 0, exp: "केंद्र 50% | प्रायोजक वाणिज्यिक बैंक 35% | संबंधित राज्य सरकार 15%।" },
+            { q: "16. नाबार्ड (12 जुलाई 1982) की स्थापना किस समिति की सिफ़ारिश पर हुई थी?", options: ["नरसिम्हम समिति", "बी. शिवरामन समिति (1979)", "केलकर समिति", "व्यास समिति"], answer: 1, exp: "नाबार्ड (अधिनियम 1981, मुख्यालय मुंबई) की स्थापना बी. शिवरामन समिति (1979) की सिफ़ारिश पर हुई।" },
+            { q: "17. SIDBI और IRDAI के मुख्यालय क्रमशः कहाँ स्थित हैं?", options: ["मुंबई और नई दिल्ली", "लखनऊ और हैदराबाद", "कोलकाता और पुणे", "अहमदाबाद और चेन्नई"], answer: 1, exp: "SIDBI (1990) = लखनऊ; IRDAI (2000) = हैदराबाद; NHB व NAFED = नई दिल्ली।" },
+            { q: "18. भारत का पहला सूक्ष्मवित्त संस्थान (अहमदाबाद, 1974) कौन सा था?", options: ["ग्रामीण बैंक", "सेवा (SEWA) बैंक", "मुद्रा लिमिटेड", "बंधन बैंक"], answer: 1, exp: "स्व-नियोजित महिला संघ (SEWA) बैंक, 1974 में अहमदाबाद में स्थापित।" },
+            { q: "19. PMMY (मुद्रा) की 'तरुण प्लस' श्रेणी में ऋण की सीमा कितनी है?", options: ["₹50,000 तक", "₹50,000 से ₹5 लाख", "₹5 लाख से ₹10 लाख", "₹10 लाख से ₹20 लाख"], answer: 3, exp: "शिशु ≤₹50,000 | किशोर ₹50,000–₹5 लाख | तरुण ₹5–10 लाख | तरुण प्लस ₹10–20 लाख (100% SIDBI वित्तपोषित)।" },
+            { q: "20. PSL लक्ष्य पूरा न करने पर कमी को RIDF में जमा किया जाता है, जिसका प्रबंधन कौन करता है?", options: ["SEBI", "NABARD", "SIDBI", "NHB"], answer: 1, exp: "ग्रामीण अवसंरचना विकास निधि (RIDF) का प्रबंधन नाबार्ड करता है। PSL: वाणिज्यिक 40%, SFB 60%, RRB 75%।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_banking_part_1_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Banking_System_Part1_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
