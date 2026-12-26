@@ -38,6 +38,36 @@
             display: block;
             font-family: 'Inter', system-ui, sans-serif;
         }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
     </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
@@ -58,7 +88,11 @@
                 </div>
             </a>
             <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
-                <div class="relative w-full sm:w-52 md:w-60">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <span class="lang-active" aria-current="page">EN</span>
+                    <a href="/study-tools-ga/polity/making_of_indian_constitution_hi.html" onclick="return switchLanguage(event, 'hi', this.href)" class="lang-idle" title="हिन्दी मास्टर नोट्स में जाएँ">हिन्दी</a>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
                     <input type="text" id="searchInput" placeholder="Search 1946, committees, drafts..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
                     <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
                     <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
@@ -100,6 +134,7 @@
                         <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Committees: <strong>8 Major + 13 Minor</strong></div>
                         <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Drafting: <strong>2Y 11M 18D</strong></div>
                         <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ MCQs</div>
+                        <a href="/study-tools-ga/polity/making_of_indian_constitution_hi.html" onclick="return switchLanguage(event, 'hi', this.href)" class="px-3 py-1.5 rounded-lg bg-gold text-dark font-extrabold border border-cream hover:bg-cream transition"><i class="fa-solid fa-language mr-1"></i> हिन्दी में पढ़ें →</a>
                     </div>
                 </div>
                 <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
@@ -322,7 +357,7 @@
                             <tr><td class="p-1.5">Labour</td><td class="p-1.5">Jagjivan Ram (INC)</td></tr>
                             <tr><td class="p-1.5">Law</td><td class="p-1.5">Jogendra Nath Mandal (ML)</td></tr>
                             <tr><td class="p-1.5">Education &amp; Arts</td><td class="p-1.5">C. Rajagopalachari (INC)</td></tr>
-                            <tr><td class="p-1.5">Communications, Post &amp; Air</td><td class="p-1.5">Abdur Rab Nishtar (ML)</td></tr>
+                            <tr><td class="p-1.5">Railways &amp; Communications, Post &amp; Air</td><td class="p-1.5">Abdur Rab Nishtar (ML)</td></tr>
                             <tr><td class="p-1.5">Industries &amp; Supplies</td><td class="p-1.5">John Mathai (INC)</td></tr>
                             <tr><td class="p-1.5">Works, Mines &amp; Power</td><td class="p-1.5">C. H. Bhabha</td></tr>
                         </tbody>
@@ -468,7 +503,7 @@
                 </div>
                 <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
                     <strong class="text-dark block text-sm">Other Functions of Constituent Assembly</strong>
-                    <p>• Functioned as the <strong>'First Parliament of India'</strong>.<br>• Adopted <strong>National Flag:</strong> <span class="quiz-item">22 July 1947</span>.<br>• Adopted <strong>National Anthem</strong> (<em>Jana Gana Mana</em>, Rabindranath Tagore) &amp; <strong>National Song</strong> (<em>Vande Mataram</em>, Bankim Chandra Chatterjee): <span class="quiz-item">24 Jan 1950</span>.<br>• Ratified <strong>Commonwealth membership:</strong> <strong>May 1949</strong>.<br>• Elected <strong>Dr. Rajendra Prasad</strong> as 1st President: <strong>26 Jan 1950</strong>.</p>
+                    <p>• Functioned as the <strong>'First Parliament of India'</strong>.<br>• Adopted <strong>National Flag:</strong> <span class="quiz-item">22 July 1947</span>.<br>• Adopted <strong>National Anthem</strong> (<em>Jana Gana Mana</em>, Rabindranath Tagore) &amp; <strong>National Song</strong> (<em>Vande Mataram</em>, Bankim Chandra Chatterjee): <span class="quiz-item">24 Jan 1950</span>.<br>• Ratified <strong>Commonwealth membership:</strong> <strong>May 1949</strong>.<br>• Elected <strong>Dr. Rajendra Prasad</strong> as 1st President: <strong>24 Jan 1950</strong>.</p>
                 </div>
             </div>
             <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive text-xs sm:text-sm space-y-1.5">
@@ -568,6 +603,22 @@
     </footer>
 
     <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
         function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
         function jumpToTopic(id) {
             const el = document.getElementById(id); if (!el) return;
@@ -722,7 +773,13 @@
             if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
             else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
         }
-        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
     </script>
 </body>
 </html>

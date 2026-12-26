@@ -1187,6 +1187,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 01 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/making_of_indian_constitution.html',
+    htmlFileHi: '/study-tools-ga/polity/making_of_indian_constitution_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/making-of-constitution.jpg',
     quizAnchor: '#quick-quiz',
