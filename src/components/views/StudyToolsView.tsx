@@ -1233,6 +1233,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 03 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/preamble.html',
+    htmlFileHi: '/study-tools-ga/polity/preamble_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/preamble.jpg',
     quizAnchor: '#quick-quiz',
