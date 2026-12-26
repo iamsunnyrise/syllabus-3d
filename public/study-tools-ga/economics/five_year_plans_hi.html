@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>पंचवर्षीय योजनाएँ, राष्ट्रीय MPI, HDR 2025, वित्तीय समावेशन सूचकांक व गिनी — हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.83rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.3;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.45rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.45rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 14</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">पंचवर्षीय योजनाएँ <span class="text-gold text-sm font-semibold">(Five-Year Plans)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/five_year_plans.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="महालनोबिस, RLEGP, HDR, FI..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        पंचवर्षीय <span class="text-gold underline decoration-olive">योजनाएँ</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        स्वतंत्रता पूर्व योजनाएँ (<strong class="text-gold">विश्वेश्वरैया, NPC, बॉम्बे, गांधीवादी, जन, सर्वोदय</strong>), योजना आयोग व <span class="hi-term">NDC</span>, <strong class="text-gold">सभी 12 पंचवर्षीय योजनाएँ (लक्ष्य बनाम वास्तविक स्तंभ आरेख)</strong>, योजना अवकाश, अनवरत योजना, वार्षिक योजनाएँ, <strong class="text-gold">RLEGP बनाम मनरेगा</strong>, पोखरण-II, <strong class="text-gold">राष्ट्रीय MPI (12 संकेतक व भार)</strong>, <strong class="text-gold">HDR 2025 (भारत #130, 0.685)</strong>, <strong class="text-gold">वित्तीय समावेशन सूचकांक</strong> एवं लोरेंज वक्र।
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">योजनाएँ: <strong>1वीं से 12वीं</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">HDR 2025: <strong>#130 / 193</strong></div>
+                        <a href="/study-tools-ga/economics/five_year_plans.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3 py-1.5 rounded-lg bg-gold text-dark font-extrabold border border-cream hover:bg-cream transition"><i class="fa-solid fa-language mr-1"></i> Read in English →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="font-extrabold text-lg text-dark">अध्याय 14 • नियोजन</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">12 योजनाएँ व वैश्विक सूचकांक</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">योजना आयोग</span><span class="text-sm font-extrabold">मार्च 1950</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">NDC स्थापना</span><span class="text-sm font-extrabold">6 अगस्त 1952</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">MPI मान</span><span class="text-sm font-extrabold">0.069</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">HDI मान</span><span class="text-sm font-extrabold">0.685</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में विषय <span class="text-sm text-olive font-bold">(Topics at a Glance)</span></h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 5 आरेख + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">स्वतंत्रता पूर्व योजनाएँ व NDC</h3><p class="text-xs text-olive mt-1">1934–1950 समयरेखा, PC, 4 लक्ष्य</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">लक्ष्य बनाम वास्तविक वृद्धि</h3><p class="text-xs text-olive mt-1">सभी 12 योजनाओं का स्तंभ आरेख</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">1वीं–3वीं योजना व महालनोबिस</h3><p class="text-xs text-olive mt-1">बांध, 5 IIT, इस्पात संयंत्र, PL-480</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">अवकाश, 4वीं–5वीं व रोलिंग</h3><p class="text-xs text-olive mt-1">हरित क्रांति, स्माइलिंग बुद्धा, गरीबी हटाओ</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">6वीं–7वीं व RLEGP बनाम मनरेगा</h3><p class="text-xs text-olive mt-1">हिंदू विकास दर, NABARD व तुलना तालिका</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">8वीं–12वीं व पोखरण-II</h3><p class="text-xs text-olive mt-1">संकेतात्मक नीति, NPT/CTBT, समावेशी विकास</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">वैश्विक व राष्ट्रीय MPI (12 भार)</h3><p class="text-xs text-olive mt-1">0.069, HCR व 1/6, 1/12, 1/21 वृक्ष आरेख</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">HDR 2025, FI सूचकांक व गिनी</h3><p class="text-xs text-olive mt-1">भारत #130 (0.685), 3 स्तंभ व लोरेंज वक्र</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर — मॉडल, इस्पात संयंत्र, RLEGP/मनरेगा, MPI, HDR 2025 एवं FI सूचकांक</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: PRE-INDEPENDENCE PLANNING & PC/NDC -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">उत्पत्ति एवं संस्थाएँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">स्वतंत्रता पूर्व नियोजन, योजना आयोग व NDC</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 01: PRE-INDEPENDENCE TIMELINE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-timeline text-gold"></i> आरेख 01 • स्वतंत्रता पूर्व एवं प्रारंभिक नियोजन समयरेखा (1934–1950)</span>
+                <svg viewBox="0 0 680 124" class="eco-diagram-svg" role="img" aria-label="1934 से 1950 तक प्रमुख आर्थिक योजनाओं की समयरेखा">
+                    <rect x="0" y="0" width="680" height="124" rx="8" fill="#FFFDF8"/>
+                    <line x1="60" y1="62" x2="620" y2="62" stroke="#8D7A02" stroke-width="2.6"/>
+                    <rect x="10" y="16" width="102" height="92" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                    <text x="61" y="34" text-anchor="middle" font-size="9.5" font-weight="800" fill="#1D4ED8">1934</text>
+                    <text x="61" y="52" text-anchor="middle" font-size="7.4" font-weight="800" fill="#38370D">विश्वेश्वरैया योजना</text>
+                    <text x="61" y="67" text-anchor="middle" font-size="6.7" font-weight="600" fill="#655602">प्लांड इकोनॉमी</text>
+                    <text x="61" y="80" text-anchor="middle" font-size="6.7" font-weight="600" fill="#655602">फॉर इंडिया (10-वर्ष)</text>
+
+                    <rect x="122" y="16" width="102" height="92" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                    <text x="173" y="34" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0369A1">1938</text>
+                    <text x="173" y="52" text-anchor="middle" font-size="7.4" font-weight="800" fill="#38370D">रा. योजना समिति</text>
+                    <text x="173" y="67" text-anchor="middle" font-size="6.7" font-weight="600" fill="#38370D">स्थापना: सुभाष बोस</text>
+                    <text x="173" y="80" text-anchor="middle" font-size="6.7" font-weight="700" fill="#0369A1">अध्यक्ष: नेहरू</text>
+
+                    <rect x="234" y="16" width="102" height="92" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                    <text x="285" y="34" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B45309">1944–45</text>
+                    <text x="285" y="52" text-anchor="middle" font-size="7.4" font-weight="800" fill="#38370D">बॉम्बे योजना</text>
+                    <text x="285" y="67" text-anchor="middle" font-size="6.7" font-weight="600" fill="#38370D">जे.आर.डी. टाटा</text>
+                    <text x="285" y="80" text-anchor="middle" font-size="6.7" font-weight="600" fill="#92400E">एवं पूंजीपति (2 भाग)</text>
+
+                    <rect x="346" y="16" width="102" height="92" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                    <text x="397" y="34" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">1944</text>
+                    <text x="397" y="52" text-anchor="middle" font-size="7.4" font-weight="800" fill="#38370D">गांधीवादी योजना</text>
+                    <text x="397" y="67" text-anchor="middle" font-size="6.7" font-weight="600" fill="#38370D">विकेंद्रीकृत संरचना</text>
+                    <text x="397" y="80" text-anchor="middle" font-size="6.7" font-weight="600" fill="#047857">स्वनिर्भर गाँव</text>
+
+                    <rect x="458" y="16" width="102" height="92" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.4"/>
+                    <text x="509" y="34" text-anchor="middle" font-size="9.5" font-weight="800" fill="#7C3AED">1945</text>
+                    <text x="509" y="52" text-anchor="middle" font-size="7.4" font-weight="800" fill="#38370D">जन योजना</text>
+                    <text x="509" y="67" text-anchor="middle" font-size="7" font-weight="700" fill="#5B21B6">एम. एन. रॉय</text>
+                    <text x="509" y="80" text-anchor="middle" font-size="6.5" font-weight="600" fill="#38370D">युद्धोत्तर पुनर्निर्माण</text>
+
+                    <rect x="570" y="16" width="100" height="92" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.8"/>
+                    <text x="620" y="34" text-anchor="middle" font-size="9.5" font-weight="800" fill="#FDE68A">1950</text>
+                    <text x="620" y="52" text-anchor="middle" font-size="7.3" font-weight="800" fill="#FAEED9">सर्वोदय योजना</text>
+                    <text x="620" y="67" text-anchor="middle" font-size="6.8" font-weight="700" fill="#E1A837">जयप्रकाश नारायण</text>
+                    <text x="620" y="80" text-anchor="middle" font-size="6.5" font-weight="700" fill="#FDE68A">(1934 CSP गठन)</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm mb-3">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark space-y-1"><strong class="text-dark block">सर एम. विश्वेश्वरैया (1861–1962)</strong><p>महान अभियंता व 'आधुनिक मैसूर के निर्माता'; वर्ष <strong>1955</strong> में भारत रत्न; जन्मदिन <strong>15 सितंबर</strong> = भारत, श्रीलंका व तंजानिया में <strong>अभियंता दिवस <span class="hi-term">(Engineer's Day)</span></strong>। पुस्तक <em>"प्लांड इकोनॉमी फॉर इंडिया" (1934)</em> के कारण 'आर्थिक नियोजन के जनक'।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1"><strong class="text-dark block">योजना आयोग व राष्ट्रीय विकास परिषद (NDC)</strong><p>अवधारणा <strong>USSR (जोसेफ स्टालिन, 1928)</strong> से ली गई। <strong>योजना आयोग: मार्च 1950</strong> (कार्यकारी निकाय; PM पदेन अध्यक्ष; प्रणब मुखर्जी उपाध्यक्ष रहे)। <strong>NDC: 6 अगस्त 1952</strong> (अंतिम स्वीकृति; गैर-संवैधानिक, गैर-सांविधिक; अध्यक्ष PM, केंद्रीय कैबिनेट मंत्री, सभी CM व UT प्रशासक)। अब यह भूमिका <strong>नीति आयोग की शासी परिषद <span class="hi-term">(Governing Council)</span></strong> निभाती है।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive space-y-1"><strong class="text-dark block">4 लक्ष्य एवं परिप्रेक्ष्य योजना</strong><p>• <strong>विकास <span class="hi-term">(Growth)</span></strong> • <strong>आधुनिकीकरण <span class="hi-term">(Modernisation)</span></strong> • <strong>आत्मनिर्भरता <span class="hi-term">(Self-reliance)</span></strong> • <strong>समानता <span class="hi-term">(Equity)</span></strong>।<br>• पृष्ठभूमि में बनने वाली <strong>20 वर्षों</strong> की दीर्घकालिक योजना को <strong>परिप्रेक्ष्य योजना <span class="hi-term">(Perspective Plan)</span></strong> कहा जाता है।</p></div>
+            </div>
+            <p class="text-xs font-semibold text-olive"><strong>अन्य नोट्स:</strong> <strong>NPC (1938)</strong> की स्थापना सुभाष चंद्र बोस ने की (अप्रैल 1939 में भारतीय राष्ट्रीय कांग्रेस अध्यक्ष पद से इस्तीफा दिया); प्रथम अध्यक्ष जवाहर लाल नेहरू। <strong>बॉम्बे योजना</strong> का पहला भाग 1944 व दूसरा भाग 1945 में आया। <strong>जन योजना (1945):</strong> एम. एन. रॉय (भारतीय व्यापार संघ की युद्धोत्तर पुनर्निर्माण समिति के अध्यक्ष)।</p>
+        </section>
+
+        <!-- MODULE 02: ALL 12 FYPs TARGET VS ACHIEVED BAR CHART -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">प्रदर्शन सारांश</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">सभी 12 पंचवर्षीय योजनाएँ: लक्ष्य बनाम वास्तविक वृद्धि (%)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 02: 12 FYP GROUPED BAR CHART -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-chart-column text-gold"></i> आरेख 02 • पंचवर्षीय योजना वृद्धि दर (%): लक्ष्य बनाम वास्तविक उपलब्धि</span>
+                <svg viewBox="0 0 680 202" class="eco-diagram-svg" role="img" aria-label="1951 से 2017 तक सभी 12 पंचवर्षीय योजनाओं की लक्ष्य और वास्तविक वृद्धि दर का स्तंभ आरेख">
+                    <rect x="0" y="0" width="680" height="202" rx="8" fill="#FFFDF8"/>
+                    <g font-size="8.4" font-weight="700" fill="#38370D">
+                        <rect x="210" y="8" width="12" height="10" rx="2" fill="#38370D"/><text x="227" y="16">लक्ष्य (%)</text>
+                        <rect x="298" y="8" width="12" height="10" rx="2" fill="#047857"/><text x="315" y="16">प्राप्त ≥ लक्ष्य</text>
+                        <rect x="408" y="8" width="12" height="10" rx="2" fill="#B91C1C"/><text x="425" y="16">प्राप्त &lt; लक्ष्य</text>
+                    </g>
+                    <line x1="40" y1="162" x2="660" y2="162" stroke="#38370D" stroke-width="2"/>
+                    <g font-size="7" font-weight="800" text-anchor="middle">
+                        <rect x="48" y="134.7" width="16" height="27.3" fill="#38370D"/><text x="56" y="131">2.1</text>
+                        <rect x="66" y="115.2" width="16" height="46.8" fill="#047857"/><text x="74" y="111" fill="#047857">3.6</text>
+                        <text x="65" y="176">I</text><text x="65" y="186" font-size="6.2" fill="#655602">51-56</text>
+
+                        <rect x="99" y="103.5" width="16" height="58.5" fill="#38370D"/><text x="107" y="100">4.5</text>
+                        <rect x="117" y="106.1" width="16" height="55.9" fill="#B91C1C"/><text x="125" y="102" fill="#B91C1C">4.3</text>
+                        <text x="116" y="176">II</text><text x="116" y="186" font-size="6.2" fill="#655602">56-61</text>
+
+                        <rect x="150" y="89.2" width="16" height="72.8" fill="#38370D"/><text x="158" y="85">5.6</text>
+                        <rect x="168" y="125.6" width="16" height="36.4" fill="#B91C1C"/><text x="176" y="121" fill="#B91C1C">2.8</text>
+                        <text x="167" y="176">III</text><text x="167" y="186" font-size="6.2" fill="#655602">61-66</text>
+
+                        <rect x="201" y="89.2" width="16" height="72.8" fill="#38370D"/><text x="209" y="85">5.6</text>
+                        <rect x="219" y="119.1" width="16" height="42.9" fill="#B91C1C"/><text x="227" y="115" fill="#B91C1C">3.3</text>
+                        <text x="218" y="176">IV</text><text x="218" y="186" font-size="6.2" fill="#655602">69-74</text>
+
+                        <rect x="252" y="104.8" width="16" height="57.2" fill="#38370D"/><text x="260" y="101">4.4</text>
+                        <rect x="270" y="99.6" width="16" height="62.4" fill="#047857"/><text x="278" y="95" fill="#047857">4.8</text>
+                        <text x="269" y="176">V</text><text x="269" y="186" font-size="6.2" fill="#655602">74-78</text>
+
+                        <rect x="303" y="94.4" width="16" height="67.6" fill="#38370D"/><text x="311" y="90">5.2</text>
+                        <rect x="321" y="87.9" width="16" height="74.1" fill="#047857"/><text x="329" y="84" fill="#047857">5.7</text>
+                        <text x="320" y="176">VI</text><text x="320" y="186" font-size="6.2" fill="#655602">80-85</text>
+
+                        <rect x="354" y="97" width="16" height="65" fill="#38370D"/><text x="362" y="93">5.0</text>
+                        <rect x="372" y="84" width="16" height="78" fill="#047857"/><text x="380" y="80" fill="#047857">6.0</text>
+                        <text x="371" y="176">VII</text><text x="371" y="186" font-size="6.2" fill="#655602">85-90</text>
+
+                        <rect x="405" y="89.2" width="16" height="72.8" fill="#38370D"/><text x="413" y="85">5.6</text>
+                        <rect x="423" y="73.6" width="16" height="88.4" fill="#047857"/><text x="431" y="69" fill="#047857">6.8</text>
+                        <text x="422" y="176">VIII</text><text x="422" y="186" font-size="6.2" fill="#655602">92-97</text>
+
+                        <rect x="456" y="77.5" width="16" height="84.5" fill="#38370D"/><text x="464" y="73">6.5</text>
+                        <rect x="474" y="91.8" width="16" height="70.2" fill="#B91C1C"/><text x="482" y="87" fill="#B91C1C">5.4</text>
+                        <text x="473" y="176">IX</text><text x="473" y="186" font-size="6.2" fill="#655602">97-02</text>
+
+                        <rect x="507" y="58" width="16" height="104" fill="#38370D"/><text x="515" y="54">8.0</text>
+                        <rect x="525" y="63.2" width="16" height="98.8" fill="#B91C1C"/><text x="533" y="59" fill="#B91C1C">7.6</text>
+                        <text x="524" y="176">X</text><text x="524" y="186" font-size="6.2" fill="#655602">02-07</text>
+
+                        <rect x="558" y="45" width="16" height="117" fill="#38370D"/><text x="566" y="41">9.0</text>
+                        <rect x="576" y="58" width="16" height="104" fill="#B91C1C"/><text x="584" y="54" fill="#B91C1C">8.0</text>
+                        <text x="575" y="176">XI</text><text x="575" y="186" font-size="6.2" fill="#655602">07-12</text>
+
+                        <rect x="614" y="58" width="22" height="104" fill="#38370D"/><text x="625" y="54">8.0</text>
+                        <text x="625" y="176">XII</text><text x="625" y="186" font-size="6.2" fill="#655602">12-17</text>
+                    </g>
+                    <text x="16" y="102" text-anchor="middle" font-size="8.6" font-weight="800" fill="#38370D" transform="rotate(-90 16 102)">वृद्धि दर (%)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 03: 1ST–3RD FYP & MAHALANOBIS -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">1951 से 1966 तक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">प्रथम, द्वितीय व तृतीय पंचवर्षीय योजना एवं प्रमुख संस्थान</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">1वीं योजना (1 अप्रैल 1951 – 1956) • नेहरू</strong>
+                    <p>• मॉडल: <span class="quiz-item">हैरोड-डोमर मॉडल</span> | लक्ष्य <strong>2.1% → वास्तविक 3.6%</strong> (अत्यधिक सफल)। फोकस: कृषि व ग्रामीण विकास (1950–51 GDP में उद्योग केवल <strong>13%</strong>)।</p>
+                    <p>• सिंचाई बांध: <strong>भाखड़ा नांगल (सतलुज), हीराकुंड (महानदी), नागार्जुन सागर (कृष्णा)</strong>।</p>
+                    <p>• <strong>5 IITs:</strong> पहला <strong>IIT खड़गपुर (1951)</strong>; बाद में <strong>बॉम्बे (1958), कानपुर (1959), मद्रास (1959), दिल्ली (1961)</strong>।</p>
+                    <p>• कृषि सुधार: "जोतने वाले की भूमि" (जमींदारी उन्मूलन); <strong>कृषि भूमि सीमा अधिनियम (1950–60 के दशक में शुरू)</strong>; HYV बीज; <strong>सामुदायिक विकास कार्यक्रम (1952)</strong>।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700 space-y-1.5">
+                    <strong class="text-dark block">2वीं योजना (1956–1961) • नेहरू</strong>
+                    <p>• मॉडल: <span class="quiz-item">पी. सी. महालनोबिस मॉडल</span> | लक्ष्य <strong>4.5% → वास्तविक 4.3%</strong> (मध्यम सफल)। आधारभूत नीति: <strong>द्वितीय IPR (1956)</strong>; SSI को सुरक्षा। आलोचना: <strong>बी. आर. शेनॉय</strong> (मशीनरी आयात हेतु विदेशी ऋण निर्भरता)।</p>
+                    <p>• <strong>3 इस्पात संयंत्र:</strong> <strong>राउरकेला (ओडिशा — जर्मन)</strong>, <strong>दुर्गापुर (पश्चिम बंगाल — ब्रिटिश)</strong>, <strong>भिलाई (छत्तीसगढ़ — USSR)</strong>। <em>(पहला संयंत्र: टिस्को, जमशेदपुर, झारखंड)</em>।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-red-700 space-y-1.5">
+                    <strong class="text-dark block">3वीं योजना (1961–1966) • नेहरू</strong>
+                    <p>• मॉडल: <strong>गडगिल सूत्र/योजना</strong> | लक्ष्य <strong>5.6% → वास्तविक 2.8%</strong> (असफल)। उद्देश्य: आत्मनिर्भर व स्व-उत्पादक अर्थव्यवस्था तथा राज्यों को केंद्रीय सहायता।</p>
+                    <p>• विफलता: <strong>चीन-भारतीय युद्ध (1962)</strong>, <strong>भारत-पाक युद्ध (1965)</strong>, गंभीर सूखा।</p>
+                    <p>• <strong>PL-480 योजना:</strong> अमेरिका से गेहूँ आयात। PM लाल बहादुर शास्त्री का नारा: <em>"जय जवान जय किसान"</em>।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive space-y-1">
+                    <strong>पी. सी. महालनोबिस एवं उद्योगों के प्रकार:</strong> भारतीय योजना के मुख्य वास्तुकार; <strong>29 जून = सांख्यिकी दिवस</strong>; <strong>भारतीय सांख्यिकी संस्थान (ISI), कोलकाता</strong> की स्थापना; पत्रिका <strong>"सांख्य"</strong>।
+                    <p class="text-[11px]">• <strong>मूलभूत उद्योग <span class="hi-term">(Basic)</span>:</strong> लोहा व इस्पात, तांबा/एल्युमीनियम प्रगलन, सीमेंट, भारी रसायन, विद्युत। &nbsp;|&nbsp; <strong>भारी उद्योग <span class="hi-term">(Heavy)</span>:</strong> लोहा व इस्पात, भारी इंजीनियरिंग, जहाज निर्माण, रेलवे इंजन, ऑटोमोबाइल। <em>(लोहा एवं इस्पात दोनों श्रेणियों में!)</em></p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dark bg-gold/15 space-y-1">
+                    <strong>प्रमुख संस्थानों की स्थापना (1963–65):</strong>
+                    <p>• <strong>UTI (भारतीय यूनिट ट्रस्ट):</strong> संसद अधिनियम 1963, स्थापित <strong>1 फरवरी 1964</strong><br>• <strong>IDBI (भारतीय औद्योगिक विकास बैंक):</strong> <strong>1 जुलाई 1964</strong><br>• <strong>CACP (कृषि लागत व मूल्य आयोग):</strong> <strong>1 जनवरी 1965</strong> (MSP की सिफारिश)<br>• <strong>FCI (भारतीय खाद्य निगम):</strong> <strong>14 जनवरी 1965</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: PLAN HOLIDAY, 4TH, 5TH & ROLLING PLAN -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">1966 से 1980 तक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">योजना अवकाश, 4वीं–5वीं योजना व अनवरत योजना</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-600 space-y-1"><strong>योजना अवकाश (1966–1969)</strong><p>युद्ध व गंभीर सूखे से विराम। <strong>हरित क्रांति (HYV बीज):</strong> पहला चरण (मध्य 1960–1970 का दशक), दूसरा चरण (मध्य 1970–मध्य 1980)। <strong>1971: बांग्लादेश मुक्ति संग्राम</strong>।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-red-700 space-y-1"><strong>4वीं योजना (1969–74) • इंदिरा गांधी</strong><p>गडगिल सूत्र / <strong>अशोक रुद्र – एलन मन्ने मॉडल</strong> | <strong>5.6% → 3.3%</strong> (असफल)। 14 बैंकों का राष्ट्रीयकरण (1969), MRTP अधिनियम (1969), सूखा प्रवण क्षेत्र कार्यक्रम (1973–74), <strong>"स्माइलिंग बुद्धा" (1974; राष्ट्रपति वी. वी. गिरि; नेतृत्व BARC, सहयोग DRDO व भारतीय सेना)</strong>।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-700 bg-gold/15 space-y-1"><strong>5वीं योजना (1974–78) • केवल 4 वर्ष</strong><p><strong>डी. पी. धर मॉडल</strong> | <strong>4.4% → 4.8%</strong> (मध्यम सफल)। नारा: <em>"गरीबी हटाओ"</em>, न्यूनतम आवश्यकता कार्यक्रम (1974), 20 सूत्रीय कार्यक्रम (1975), <strong>प्रथमा बैंक (पहला RRB: 2 अक्टूबर 1975, मुरादाबाद उ.प्र.)</strong>, पर्वतीय क्षेत्र विकास कार्यक्रम (1974–75)।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700 space-y-1"><strong>अनवरत योजना (रोलिंग प्लान: 1978–80)</strong><p>जनता पार्टी / <strong>मोरारजी देसाई</strong>। हर वर्ष के अंत में मूल्यांकन, लक्ष्यों में संशोधन व 1 वर्ष आगे विस्तार। मुख्य उद्देश्य: GDP, रोजगार व कृषि उत्पादन।</p></div>
+            </div>
+            <div class="sub-card p-3 rounded-xl border border-olive mt-3 text-xs sm:text-sm">
+                <strong>राष्ट्रीय परिवार नियोजन एवं जनसंख्या नीति समयरेखा:</strong> <strong>1952</strong> (विश्व का पहला देश) → <strong>1966</strong> (स्वास्थ्य मंत्रालय में अलग विभाग) → <strong>1976</strong> (आपातकाल में प्रथम राष्ट्रीय जनसंख्या नीति, जबरन नसबंदी) → <strong>1977</strong> (समाप्त कर <em>'परिवार कल्याण कार्यक्रम'</em> नाम व पूर्णतः स्वैच्छिक <span class="hi-term">Voluntary</span>) → <strong>राष्ट्रीय जनसंख्या नीति, 2000</strong> (दूसरी व वर्तमान नीति)।
+            </div>
+        </section>
+
+        <!-- MODULE 05: 6TH–7TH FYP & RLEGP VS MGNREGA -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">1980 से 1990 तक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">6वीं–7वीं योजना एवं RLEGP बनाम मनरेगा (MGNREGA)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark space-y-1"><strong>6वीं योजना (1980–85) • इंदिरा गांधी (5.2% → 5.7%, सफल)</strong><p><strong>TRYSEM</strong> (युवा स्व-रोजगार प्रशिक्षण), <strong>IRDP</strong> (एकीकृत ग्रामीण विकास), <strong>NREP</strong> (राष्ट्रीय ग्रामीण रोजगार), <strong>NABARD (1982)</strong>, <strong>RLEGP (15 अगस्त 1983)</strong>।<br><em>हिंदू विकास दर (1978, प्रोफेसर राज कृष्ण):</em> 1960–1980 की धीमी आर्थिक वृद्धि दर।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive space-y-1"><strong>7वीं योजना (1985–90) • राजीव गांधी (5% → 6%, सफल)</strong><p>मुख्य उद्देश्य: <strong>खाद्य, कार्य एवं उत्पादकता</strong> ("सामाजिक न्याय" से आर्थिक उत्पादकता)। लघु व कुटीर उद्योगों पर बल; भारत सरकार द्वारा <strong>जैव प्रौद्योगिकी विभाग</strong> की स्थापना; <strong>1 अप्रैल 1989</strong> को RLEGP (1983) व NREP (1980) के विलय से <strong>जवाहर रोजगार योजना (JRY)</strong>।</p></div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">आधार</th><th class="p-2.5 text-left">RLEGP (ग्रामीण भूमिहीन रोजगार गारंटी कार्यक्रम)</th><th class="p-2.5 text-left">NREGA / MGNREGA (मनरेगा)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-bold">प्रारंभ तिथि</td><td class="p-2.5">15 अगस्त 1983 (6वीं पंचवर्षीय योजना)</td><td class="p-2.5">अधिनियम: 2005; लागू: 2 फरवरी 2006 (10वीं योजना)</td></tr>
+                        <tr><td class="p-2.5 font-bold">कानूनी स्थिति</td><td class="p-2.5">केवल सरकारी योजना (कानूनी बाध्यता नहीं)</td><td class="p-2.5">संसद अधिनियम द्वारा प्रदत्त कानूनी अधिकार <span class="hi-term">(Right to Work)</span></td></tr>
+                        <tr><td class="p-2.5 font-bold">लक्षित समूह</td><td class="p-2.5">केवल ग्रामीण <em>भूमिहीन</em> परिवारों के ≥1 सदस्य</td><td class="p-2.5">प्रत्येक ग्रामीण परिवार के अकुशल श्रम इच्छुक वयस्क</td></tr>
+                        <tr><td class="p-2.5 font-bold">रोजगार अवधि</td><td class="p-2.5">प्रति वर्ष 100 दिनों तक का रोजगार</td><td class="p-2.5">एक वित्तीय वर्ष में कम से कम <strong>100 दिनों</strong> की कानूनी गारंटी</td></tr>
+                        <tr><td class="p-2.5 font-bold">बेरोजगारी भत्ता</td><td class="p-2.5">कोई कानूनी प्रावधान नहीं था</td><td class="p-2.5">आवेदन के <strong>15 दिनों</strong> के भीतर काम न मिलने पर कानूनी अधिकार</td></tr>
+                        <tr><td class="p-2.5 font-bold">वित्तपोषण</td><td class="p-2.5">100% केंद्र सरकार द्वारा</td><td class="p-2.5">अकुशल मजदूरी: <strong>100% केंद्र</strong>; सामग्री: <strong>75% केंद्र व 25% राज्य</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 06: 8TH–12TH FYP & POKHRAN-II -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">1990 से 2017 तक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">वार्षिक योजनाएँ, 8वीं–12वीं योजना व पोखरण-II</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-red-700 space-y-1"><strong>वार्षिक योजनाएँ (1990–92)</strong><p>राजनीतिक अनिश्चितता के कारण कोई पंचवर्षीय योजना नहीं; <strong>1991 BoP संकट → LPG सुधार</strong>। (1990 तक कृषि पर निर्भर जनसंख्या: <strong>~65%</strong>; 1950 में 67.5% से 1990 में 64.9%)।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-700 bg-gold/15 space-y-1"><strong>8वीं योजना (1992–97) • पी. वी. नरसिम्हा राव</strong><p><strong>5.6% → 6.8%</strong> (अत्यधिक सफल)। संरचनात्मक समायोजन व <strong>नई संकेतात्मक नीति <span class="hi-term">(Indicative Policy)</span></strong> — सरकार एक सुगमकर्ता <span class="hi-term">(Facilitator)</span>; मानव विकास; लाइसेंस राज अंत; बागवानी, पशुपालन, मत्स्य व लघु उद्योग पर बल।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark space-y-1"><strong>9वीं योजना (1997–2002) • वाजपेयी</strong><p><strong>6.5% → 5.4%</strong> (असफल)। सामाजिक न्याय व समानता के साथ विकास। <strong>पोखरण-II (ऑपरेशन शक्ति, 11 व 13 मई 1998 — डॉ. ए. पी. जे. अब्दुल कलाम व डॉ. आर. चिदंबरम; 5 भूमिगत परीक्षण)</strong>; अमेरिका/जापान के प्रतिबंध। भारत ने <strong>NPT (1968; 5 परमाणु राष्ट्र: अमेरिका, रूस, ब्रिटेन, फ्रांस, चीन)</strong> व <strong>CTBT</strong> पर हस्ताक्षर नहीं किए।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive space-y-1"><strong>10वीं योजना (2002–07) • वाजपेयी व मनमोहन सिंह</strong><p><strong>8% → 7.6%</strong> (असफल)। राष्ट्रीय बागवानी मिशन (NHM), जूट प्रौद्योगिकी मिशन व सूक्ष्म सिंचाई कार्यक्रम।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700 space-y-1"><strong>11वीं योजना (2007–12) • डॉ. मनमोहन सिंह</strong><p><strong>9% → 8%</strong> (असफल)। <em>"तेज़ी से और अधिक समावेशी विकास की ओर"</em>; वैश्विक वित्तीय संकट (2008) व्याप्त।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-700 space-y-1"><strong>12वीं योजना (2012–17) • डॉ. मनमोहन सिंह</strong><p>लक्ष्य <strong>8%</strong>। <em>"तेज़, अधिक समावेशी और सतत विकास की ओर"</em>।</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: NATIONAL MPI (12 INDICATORS & EXACT WEIGHTS) -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">नीति आयोग नवंबर 2021</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">वैश्विक एवं राष्ट्रीय MPI (12 संकेतक व भार) तथा HCR</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+                <p class="text-xs sm:text-sm font-semibold max-w-2xl"><strong>वैश्विक MPI (2010, UNDP व OPHI):</strong> 3 आयामों (स्वास्थ्य, शिक्षा, जीवन स्तर) में <strong>10 संकेतक</strong>। <strong>भारत का MPI मान: <span class="quiz-item">0.069</span></strong>। <strong>राष्ट्रीय MPI (नीति आयोग, नवंबर 2021):</strong> कुल <strong>12 संकेतक</strong> (वैश्विक के अतिरिक्त <em>मातृ स्वास्थ्य</em> व <em>बैंक खाता</em> शामिल)।</p>
+                <div class="eco-formula text-xs">HCR = <span class="eco-frac"><span class="eco-frac-num">निर्धनता रेखा से नीचे जनसंख्या</span><span class="eco-frac-den">कुल जनसंख्या</span></span> × 100</div>
+            </div>
+            <!-- DIAGRAM 03: NATIONAL MPI 12 INDICATORS & EXACT WEIGHTS -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> आरेख 03 • राष्ट्रीय MPI: 3 आयाम (प्रत्येक 1/3) → 12 सटीक संकेतक भार</span>
+                <svg viewBox="0 0 680 186" class="eco-diagram-svg" role="img" aria-label="राष्ट्रीय बहुआयामी गरीबी सूचकांक के 3 आयाम और 12 संकेतक भार">
+                    <rect x="0" y="0" width="680" height="186" rx="8" fill="#FFFDF8"/>
+                    <rect x="14" y="14" width="210" height="158" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                    <rect x="34" y="24" width="170" height="24" rx="12" fill="#047857"/><text x="119" y="40" text-anchor="middle" font-size="9.5" font-weight="800" fill="#FFFFFF">स्वास्थ्य — 1/3</text>
+                    <g font-size="8.1" font-weight="700" fill="#38370D">
+                        <rect x="26" y="60" width="186" height="26" rx="5" fill="#FFFDF8" stroke="#047857"/><text x="36" y="77">1. पोषण (Nutrition)</text><text x="202" y="77" text-anchor="end" fill="#047857" font-weight="800">1/6</text>
+                        <rect x="26" y="94" width="186" height="30" rx="5" fill="#FFFDF8" stroke="#047857"/><text x="36" y="108">2. बाल एवं किशोर</text><text x="36" y="119">    मृत्यु दर</text><text x="202" y="113" text-anchor="end" fill="#047857" font-weight="800">1/12</text>
+                        <rect x="26" y="132" width="186" height="26" rx="5" fill="#FFFDF8" stroke="#047857"/><text x="36" y="149">3. मातृ स्वास्थ्य ★</text><text x="202" y="149" text-anchor="end" fill="#047857" font-weight="800">1/12</text>
+                    </g>
+                    <rect x="235" y="14" width="210" height="158" rx="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                    <rect x="255" y="24" width="170" height="24" rx="12" fill="#0369A1"/><text x="340" y="40" text-anchor="middle" font-size="9.5" font-weight="800" fill="#FFFFFF">शिक्षा — 1/3</text>
+                    <g font-size="8.2" font-weight="700" fill="#38370D">
+                        <rect x="247" y="72" width="186" height="30" rx="5" fill="#FFFDF8" stroke="#0369A1"/><text x="257" y="91">4. स्कूली शिक्षा के वर्ष</text><text x="423" y="91" text-anchor="end" fill="#0369A1" font-weight="800">1/6</text>
+                        <rect x="247" y="114" width="186" height="30" rx="5" fill="#FFFDF8" stroke="#0369A1"/><text x="257" y="133">5. विद्यालय उपस्थिति</text><text x="423" y="133" text-anchor="end" fill="#0369A1" font-weight="800">1/6</text>
+                    </g>
+                    <rect x="456" y="14" width="210" height="158" rx="10" fill="#FCE7F3" stroke="#BE185D" stroke-width="1.6"/>
+                    <rect x="476" y="24" width="170" height="24" rx="12" fill="#BE185D"/><text x="561" y="40" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">जीवन स्तर — 1/3</text>
+                    <g font-size="7.9" font-weight="700" fill="#38370D">
+                        <text x="470" y="66">6. रसोई गैस / ईंधन</text><text x="652" y="66" text-anchor="end" fill="#BE185D" font-weight="800">1/21</text>
+                        <text x="470" y="81">7. स्वच्छता</text><text x="652" y="81" text-anchor="end" fill="#BE185D" font-weight="800">1/21</text>
+                        <text x="470" y="96">8. पीने का पानी</text><text x="652" y="96" text-anchor="end" fill="#BE185D" font-weight="800">1/21</text>
+                        <text x="470" y="111">9. आवास</text><text x="652" y="111" text-anchor="end" fill="#BE185D" font-weight="800">1/21</text>
+                        <text x="470" y="126">10. बिजली</text><text x="652" y="126" text-anchor="end" fill="#BE185D" font-weight="800">1/21</text>
+                        <text x="470" y="141">11. संपत्ति (Assets)</text><text x="652" y="141" text-anchor="end" fill="#BE185D" font-weight="800">1/21</text>
+                        <text x="470" y="156" fill="#BE185D" font-weight="800">12. बैंक खाता ★</text><text x="652" y="156" text-anchor="end" fill="#BE185D" font-weight="800">1/21</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 08: HDR 2025, FI INDEX & LORENZ/GINI -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">2025 वैश्विक रैंकिंग व समावेशन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">HDR 2025, वित्तीय समावेशन सूचकांक व गिनी</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark mb-5 text-xs sm:text-sm space-y-1">
+                <strong class="text-dark block text-sm">मानव विकास रिपोर्ट <span class="hi-term">(HDR) 2025</span> (2023 के आँकड़ों पर — UNDP)</strong>
+                <p>• <strong>HDI निर्माण (1990):</strong> महबूब-उल-हक़ (पाकिस्तान) और <strong>अमर्त्य सेन</strong> (भारत — <em>क्षमता दृष्टिकोण</em>)।<br>• <strong>भारत:</strong> रैंक <strong class="quiz-item">130वें / 193</strong> (मध्यम मानव विकास श्रेणी) | HDI मान: <strong class="quiz-item">0.685</strong>।<br>• <strong>शीर्ष:</strong> <strong>आइसलैंड (0.972)</strong> &nbsp;|&nbsp; <strong>अंतिम (193वाँ):</strong> <strong>दक्षिण सूडान (0.388)</strong>।<br>• <strong>4 उपागम:</strong> आय, कल्याण, <em>आधारभूत आवश्यकता (ILO)</em> एवं <em>क्षमता उपागम (अमर्त्य सेन)</em>।</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                <!-- DIAGRAM 04: FINANCIAL INCLUSION INDEX -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-building-columns text-gold"></i> आरेख 04 • RBI वित्तीय समावेशन सूचकांक (FI Index: पैमाना 0–100)</span>
+                    <svg viewBox="0 0 540 144" class="eco-diagram-svg" role="img" aria-label="वित्तीय समावेशन सूचकांक के तीन स्तंभ: जारीकर्ता RBI, शामिल क्षेत्र और मानदंड पहुँच 35%, उपयोग 45%, गुणवत्ता 20%">
+                        <rect x="0" y="0" width="540" height="144" rx="8" fill="#FFFDF8"/>
+                        <rect x="10" y="14" width="166" height="116" rx="9" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                        <text x="93" y="34" text-anchor="middle" font-size="8.6" font-weight="800" fill="#0369A1">01 • जारीकर्ता / जारी</text>
+                        <g font-size="7.4" font-weight="700" fill="#38370D">
+                            <text x="19" y="54">• भारतीय रिज़र्व बैंक (RBI)</text>
+                            <text x="19" y="72">• बिना किसी 'आधार वर्ष' के</text>
+                            <text x="19" y="90">• शुरुआत: 2021 (हर जुलाई)</text>
+                            <text x="19" y="109" fill="#0369A1">• 53.9 (2021) → 56.4 (2022)</text>
+                        </g>
+                        <rect x="187" y="14" width="166" height="116" rx="9" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                        <text x="270" y="34" text-anchor="middle" font-size="8.6" font-weight="800" fill="#92400E">02 • शामिल क्षेत्र</text>
+                        <g font-size="7.9" font-weight="700" fill="#38370D">
+                            <text x="200" y="56">• बैंकिंग</text>
+                            <text x="200" y="74">• निवेश</text>
+                            <text x="200" y="92">• बीमा</text>
+                            <text x="200" y="110">• डाक और पेंशन क्षेत्र</text>
+                        </g>
+                        <rect x="364" y="14" width="166" height="116" rx="9" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                        <text x="447" y="34" text-anchor="middle" font-size="8.6" font-weight="800" fill="#047857">03 • मानदंड (100%)</text>
+                        <g font-size="8.1" font-weight="800" fill="#38370D">
+                            <text x="378" y="60">• पहुँच (Access): <tspan fill="#047857">35%</tspan></text>
+                            <text x="378" y="83">• उपयोग (Usage): <tspan fill="#047857">45% ★</tspan></text>
+                            <text x="378" y="106">• गुणवत्ता (Quality): <tspan fill="#047857">20%</tspan></text>
+                        </g>
+                    </svg>
+                    <p class="text-[11px] font-semibold text-olive mt-2"><strong>पहल (2005 में RBI द्वारा प्रस्तुत):</strong> PMJDY, आधार, NCFE, CFL परियोजना। <strong>0</strong> = पूर्ण वित्तीय बहिष्करण, <strong>100</strong> = पूर्ण वित्तीय समावेशन।</p>
+                </div>
+                <!-- DIAGRAM 05: LORENZ CURVE & GINI -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-chart-area text-gold"></i> आरेख 05 • लोरेंज वक्र एवं गिनी गुणांक (A / [A + B])</span>
+                    <svg viewBox="0 0 360 202" class="eco-diagram-svg" role="img" aria-label="लोरेंज वक्र और गिनी गुणांक क्षेत्र A और B आरेख">
+                        <rect x="0" y="0" width="360" height="202" rx="8" fill="#FFFDF8"/>
+                        <polygon points="62,166 320,166 320,22" fill="#DCFCE7" opacity="0.88"/>
+                        <path d="M62,166 Q220,152 320,22 L62,166 Z" fill="#BFDBFE" opacity="0.9"/>
+                        <line x1="62" y1="166" x2="320" y2="22" stroke="#047857" stroke-width="2" stroke-dasharray="5,4"/>
+                        <path d="M62,166 Q220,152 320,22" fill="none" stroke="#B91C1C" stroke-width="2.6"/>
+                        <line x1="62" y1="166" x2="320" y2="166" stroke="#38370D" stroke-width="2"/>
+                        <line x1="62" y1="166" x2="62" y2="22" stroke="#38370D" stroke-width="2"/>
+                        <text x="155" y="99" font-size="8.2" font-weight="800" fill="#38370D" transform="rotate(-29 155 99)">पूर्ण समानता की रेखा (45°)</text>
+                        <text x="234" y="106" font-size="16" font-weight="800" fill="#B91C1C">A</text>
+                        <text x="280" y="147" font-size="16" font-weight="800" fill="#047857">B</text>
+                        <text x="228" y="131" font-size="8" font-weight="800" fill="#B91C1C" transform="rotate(-22 228 131)">लोरेंज वक्र</text>
+                        <text x="191" y="191" text-anchor="middle" font-size="8" font-weight="800" fill="#38370D">निम्न से उच्च आय लोगों का संचयी हिस्सा (%)</text>
+                        <text x="18" y="96" text-anchor="middle" font-size="8" font-weight="800" fill="#38370D" transform="rotate(-90 18 96)">अर्जित आय का संचयी हिस्सा (%)</text>
+                    </svg>
+                    <p class="text-[11px] font-semibold text-olive mt-1"><strong>सीमा (0–1):</strong> <strong>0</strong> = पूर्ण समानता (सबकी आय समान); <strong>1</strong> = पूर्ण असमानता (सारी आय एक ही व्यक्ति के पास)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अपना ज्ञान परखें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">अतिरिक्त नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • पंचवर्षीय योजनाएँ एवं सूचकांक हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">5 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. 'प्लांड इकोनॉमी फॉर इंडिया' (1934) के लेखक व 'आर्थिक नियोजन के जनक' हैं:", options: ["एम. एन. रॉय", "सर एम. विश्वेश्वरैया", "जवाहरलाल नेहरू", "जयप्रकाश नारायण"], answer: 1, exp: "सर एम. विश्वेश्वरैया — भारत रत्न 1955; जन्मदिन 15 सितंबर = अभियंता दिवस।" },
+            { q: "2. जन योजना (1945) और सर्वोदय योजना (1950) क्रमशः किसने तैयार कीं?", options: ["टाटा व गांधी", "एम. एन. रॉय व जयप्रकाश नारायण", "बोस व नेहरू", "महालनोबिस व गडगिल"], answer: 1, exp: "जन योजना (1945) = एम. एन. रॉय; सर्वोदय योजना (1950) = जयप्रकाश नारायण।" },
+            { q: "3. राष्ट्रीय विकास परिषद (NDC) की स्थापना कब हुई थी?", options: ["15 अगस्त 1947", "15 मार्च 1950", "6 अगस्त 1952", "1 जनवरी 2015"], answer: 2, exp: "योजना आयोग = मार्च 1950; NDC = 6 अगस्त 1952 (गैर-संवैधानिक, गैर-सांविधिक)।" },
+            { q: "4. प्रथम पंचवर्षीय योजना (1951–56) किस मॉडल पर आधारित थी?", options: ["महालनोबिस मॉडल", "हैरोड-डोमर मॉडल", "डी. पी. धर मॉडल", "गडगिल सूत्र"], answer: 1, exp: "प्रथम योजना: 2.1% लक्ष्य → 3.6% वास्तविक (भाखड़ा नांगल, हीराकुंड, नागार्जुन सागर)।" },
+            { q: "5. दूसरी योजना में स्थापित किस इस्पात संयंत्र में जर्मन सहयोग मिला?", options: ["दुर्गापुर", "भिलाई", "राउरकेला (ओडिशा)", "बोकारो"], answer: 2, exp: "राउरकेला = जर्मन; दुर्गापुर = ब्रिटिश; भिलाई = USSR।" },
+            { q: "6. पी. सी. महालनोबिस की स्मृति में 'सांख्यिकी दिवस' कब मनाया जाता है?", options: ["15 सितंबर", "29 जून", "2 अक्टूबर", "12 जुलाई"], answer: 1, exp: "29 जून — ISI कोलकाता के संस्थापक व 'सांख्य' पत्रिका के जनक।" },
+            { q: "7. किस योजना (1961–66) में सबसे बड़ी गिरावट (5.6% → 2.8%) दर्ज हुई?", options: ["प्रथम", "द्वितीय", "तृतीय पंचवर्षीय योजना", "छठी"], answer: 2, exp: "1962 चीन युद्ध, 1965 पाक युद्ध व सूखा; PL-480 अमेरिकी गेहूँ आयात।" },
+            { q: "8. FCI और CACP की स्थापना कब हुई थी?", options: ["1952", "जनवरी 1965", "1975", "1982"], answer: 1, exp: "CACP = 1 जनवरी 1965; FCI = 14 जनवरी 1965 (UTI = 1 फरवरी 1964; IDBI = 1 जुलाई 1964)।" },
+            { q: "9. 'योजना अवकाश' (जिसमें हरित क्रांति शुरू हुई) किस अवधि में था?", options: ["1961–64", "1966–69", "1978–80", "1990–92"], answer: 1, exp: "1966–69 = योजना अवकाश; 1978–80 = अनवरत योजना; 1990–92 = वार्षिक योजनाएँ।" },
+            { q: "10. 'गरीबी हटाओ' नारा और डी. पी. धर मॉडल किस योजना से संबंधित हैं?", options: ["तीसरी", "चौथी", "पाँचवीं योजना (1974–78)", "छठी"], answer: 2, exp: "केवल 4 वर्ष चली (4.4% → 4.8%): MNP 1974, 20 सूत्रीय 1975, प्रथमा बैंक (2 अक्टूबर 1975)।" },
+            { q: "11. 'हिंदू विकास दर' (1978) शब्द किसने दिया था?", options: ["अमर्त्य सेन", "प्रोफेसर राज कृष्ण", "बी. आर. शेनॉय", "डी. पी. धर"], answer: 1, exp: "प्रोफेसर राज कृष्ण ने 1960–1980 की धीमी वृद्धि दर को वर्णित किया।" },
+            { q: "12. मनरेगा (2 फरवरी 2006) में सामग्री लागत पर केंद्र:राज्य अनुपात है:", options: ["50:50", "75% केंद्र : 25% राज्य", "100% राज्य", "90:10"], answer: 1, exp: "अकुशल मजदूरी = 100% केंद्र; सामग्री लागत = 75% केंद्र व 25% राज्य।" },
+            { q: "13. जवाहर रोजगार योजना (1 अप्रैल 1989) में किन दो योजनाओं का विलय हुआ?", options: ["IRDP व TRYSEM", "RLEGP (1983) व NREP (1980)", "MNP व DPAP", "PMJDY व मुद्रा"], answer: 1, exp: "7वीं योजना (राजीव गांधी) में RLEGP + NREP मिलाकर JRY शुरू हुई।" },
+            { q: "14. 'नई संकेतात्मक नीति' व 6.8% वृद्धि (लक्ष्य 5.6%) किस योजना में रही?", options: ["छठी", "सातवीं", "आठवीं योजना (1992–97)", "ग्यारहवीं"], answer: 2, exp: "8वीं योजना (पी. वी. नरसिम्हा राव): अत्यधिक सफल, लाइसेंस राज अंत।" },
+            { q: "15. ऑपरेशन शक्ति (पोखरण-II, मई 1998) किस पंचवर्षीय योजना में हुआ?", options: ["सातवीं", "आठवीं", "नौवीं योजना (1997–2002)", "दसवीं"], answer: 2, exp: "PM वाजपेयी के नेतृत्व में 11 व 13 मई 1998 (डॉ. कलाम व डॉ. आर. चिदंबरम)।" },
+            { q: "16. बारहवीं पंचवर्षीय योजना (2012–17) का मुख्य उद्देश्य क्या था?", options: ["गरीबी हटाओ", "खाद्य, कार्य व उत्पादकता", "तेज़, अधिक समावेशी और सतत विकास", "तीव्र औद्योगीकरण"], answer: 2, exp: "11वीं = तेज़ी से और अधिक समावेशी; 12वीं = तेज़, अधिक समावेशी और सतत विकास।" },
+            { q: "17. राष्ट्रीय MPI (12 संकेतक) में 'जीवन स्तर' के प्रत्येक संकेतक का भार है:", options: ["1/6", "1/12", "1/21", "1/3"], answer: 2, exp: "7 संकेतकों के बीच 1/3 भार बँटता है → प्रत्येक 1/21 (बैंक खाता सहित)।" },
+            { q: "18. UNDP की मानव विकास रिपोर्ट (HDR) 2025 में भारत की रैंक व HDI मान है:", options: ["110वाँ (0.720)", "130वाँ / 193 (0.685)", "145वाँ (0.610)", "98वाँ (0.750)"], answer: 1, exp: "भारत = 130/193, HDI 0.685 (मध्यम)। शीर्ष आइसलैंड (0.972), अंतिम दक्षिण सूडान (0.388)।" },
+            { q: "19. मानव विकास का 'आधारभूत आवश्यकता उपागम' मूलतः किसने प्रस्तावित किया?", options: ["IMF", "अंतर्राष्ट्रीय श्रम संगठन (ILO)", "WTO", "RBI"], answer: 1, exp: "आधारभूत आवश्यकता उपागम = ILO; क्षमता उपागम = अमर्त्य सेन।" },
+            { q: "20. RBI के वित्तीय समावेशन सूचकांक (बिना आधार वर्ष) में 45% भार किसका है?", options: ["पहुँच (35%)", "उपयोग (45%)", "गुणवत्ता (20%)", "संपत्ति (50%)"], answer: 1, exp: "FI सूचकांक (हर जुलाई): उपयोग 45% | पहुँच 35% | गुणवत्ता 20%।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_five_year_plans_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Five_Year_Plans_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>

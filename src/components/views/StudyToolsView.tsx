@@ -2120,6 +2120,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 14 • Master Notes',
     chapterTag: 'Economics Masterclass',
     htmlFile: '/study-tools-ga/economics/five_year_plans.html',
+    htmlFileHi: '/study-tools-ga/economics/five_year_plans_hi.html',
     isInteractiveMasterChapter: true,
     quizAnchor: '#quick-quiz',
     keyPoints: [
