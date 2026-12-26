@@ -1256,6 +1256,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 04 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/part1_part2_union_citizenship.html',
+    htmlFileHi: '/study-tools-ga/polity/part1_part2_union_citizenship_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/union-citizenship.jpg',
     quizAnchor: '#quick-quiz',

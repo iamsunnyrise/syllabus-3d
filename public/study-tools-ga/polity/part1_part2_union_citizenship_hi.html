@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>भाग I (संघ और राज्यक्षेत्र) एवं भाग II (नागरिकता) — हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय राजव्यवस्था • अध्याय 04</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">भाग I एवं भाग II <span class="text-gold text-sm font-semibold">(Union &amp; Citizenship)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/polity/part1_part2_union_citizenship.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="अनु. 3, 371J, सिक्किम, CAA..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        भाग I <span class="text-gold">(संघ एवं राज्यक्षेत्र)</span> व भाग II <span class="text-gold">(नागरिकता)</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">भाग I (अनुच्छेद 1–4):</strong> राज्यों का संघ बनाम महासंघ, 5वां/9वां/100वां संशोधन, देशी रियासतें, धर/JVP/फ़ज़ल अली, <strong class="text-gold">राज्यों के गठन का कालानुक्रम</strong>, सिक्किम, केंद्रशासित प्रदेश व अनुच्छेद 239/A/AA, जम्मू-कश्मीर (2019) एवं <strong class="text-gold">अनुच्छेद 371–371J</strong>। <strong class="text-gold">भाग II (अनुच्छेद 5–11):</strong> परमिट प्रणाली, नागरिकता अधिनियम 1955 (<strong class="text-gold">धारा 3–10</strong>, CAA 2003 NRC आधार), <strong class="text-gold">OCI (2005/2015)</strong>, CAA 2019 (<strong class="text-gold">धारा 6B</strong>), <strong class="text-gold">असम समझौता धारा 6A</strong> एवं NRC!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">भाग I: <strong>अनु. 1–4 व 371–J</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">भाग II: <strong>अनु. 5–11 व CAA</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> वेक्टर आरेख</div>
+                        <a href="/study-tools-ga/polity/part1_part2_union_citizenship.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3 py-1.5 rounded-lg bg-gold text-dark font-extrabold border border-cream hover:bg-cream transition"><i class="fa-solid fa-language mr-1"></i> Read in English →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">दो मास्टर ट्रिक्स</span>
+                    <div class="space-y-2 text-xs font-bold mb-3">
+                        <div class="p-2 rounded-lg bg-gold/25 border border-olive"><span class="text-[10px] uppercase text-olive block">राज्यों का क्रम</span>आम गुनाह है मैम, तुस्सी गाओ और मौज लो</div>
+                        <div class="p-2 rounded-lg bg-gold/25 border border-olive"><span class="text-[10px] uppercase text-olive block">अनुच्छेद 371-A से 371-J</span>N-A-M-A-A-S-M-A-G-K</div>
+                    </div>
+                    <a href="#quick-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> 20 प्रश्न हल करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित नेविगेशन हब</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2">
+                        <i class="fa-solid fa-compass text-gold"></i> एक नज़र में विषय <span class="text-sm text-olive font-bold">(Topics at a Glance)</span>
+                    </h2>
+                </div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">10 मॉड्यूल • 3 आरेख • 20 MCQs</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm text-dark">अनु. 1–4 व संशोधन</h3><p class="text-olive mt-1">5वां / 9वां / 100वां CAA</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm text-dark">देशी रियासतें</h3><p class="text-olive mt-1">562/565 व भाग A–D</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm text-dark">समितियाँ व 1956</h3><p class="text-olive mt-1">धर, JVP व फ़ज़ल अली</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm text-dark">राज्यों का क्रम</h3><p class="text-olive mt-1">13-क्रम ट्रिक व सिक्किम</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm text-dark">UT व J&amp;K 2019</h3><p class="text-olive mt-1">अनु. 239A/AA व PoK</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm text-dark">अनु. 371 से 371-J</h3><p class="text-olive mt-1">N-A-M-A-A-S-M-A-G-K</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm text-dark">अनु. 5–11 (भाग II)</h3><p class="text-olive mt-1">19 जुलाई 1948 व परमिट</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm text-dark">अधिनियम 1955 (धारा 3–10)</h3><p class="text-olive mt-1">1987/2004, CAA 2003</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold inline-flex items-center justify-center mb-2">09</span><h3 class="font-bold text-sm text-dark">OCI व CAA 2019</h3><p class="text-olive mt-1">2005/2015 व धारा 6B</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold inline-flex items-center justify-center mb-2">10</span><h3 class="font-bold text-sm text-gold">असम 6A व NRC</h3><p class="text-cream/80 mt-1">1971, 1951 व राष्ट्रपति</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: PART I — ARTICLES 1 TO 4 -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग I — संघ और उसका राज्यक्षेत्र <span class="hi-term">(Union &amp; Territory)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 1, 2, 3 और 4 + 5वां, 9वां एवं 100वां संशोधन</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">अनुच्छेद 1 — संघ का नाम और क्षेत्र</strong>
+                    <p>• <strong>1(1):</strong> <em>"<span class="quiz-item font-bold">इंडिया अर्थात भारत, राज्यों का एक संघ होगा</span>।"</em></p>
+                    <p>• <strong>1(2):</strong> राज्य और उनके राज्यक्षेत्र वे होंगे जो <strong>प्रथम अनुसूची</strong> में विनिर्दिष्ट हैं।</p>
+                    <p>• <strong>1(3):</strong> भारत के राज्य क्षेत्र में शामिल होंगे: <strong>(a)</strong> राज्यों के क्षेत्र; <strong>(b)</strong> प्रथम अनुसूची में निर्दिष्ट संघ राज्य क्षेत्र; और <strong>(c)</strong> ऐसे अन्य क्षेत्र जो <strong>भविष्य में अधिगृहीत</strong> किए जा सकते हैं।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">राजव्यवस्था का प्रकार <span class="hi-term">(Union vs Federation)</span></strong>
+                    <p>• भारत एक महासंघ नहीं बल्कि राज्यों का संघ है; संविधान में कहीं भी <strong>'महासंघ' <span class="hi-term">(Federation)</span></strong> शब्द का उल्लेख नहीं है।</p>
+                    <p>• <strong>राज्यों का महासंघ (अमेरिका):</strong> संधि या समझौते के माध्यम से बनी नई इकाई।</p>
+                    <p>• <strong>राज्यों का संघ (भारत):</strong> राज्यों के बीच कोई समझौता नहीं; <strong>संघ से अलग होने का अधिकार नहीं</strong>।</p>
+                    <p>• <strong>भारत:</strong> <span class="quiz-item font-bold">नाशवान राज्यों का एक अविनाशी संघ</span>।<br>• <strong>अमेरिका:</strong> <span class="quiz-item font-bold">अविनाशी राज्यों का अविनाशी संघ</span>।</p>
+                </div>
+            </div>
+
+            <!-- DIAGRAM 01: ART 2 vs ART 3 & ART 4 MAJORITY -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-code-branch text-gold"></i> आरेख 01 • अनुच्छेद 2, 3 और 4 की विधायी प्रक्रिया</span>
+                <svg viewBox="0 0 700 144" class="pol-diagram-svg" role="img" aria-label="अनुच्छेद 2 बाहरी क्षेत्र, अनुच्छेद 3 आंतरिक पुनर्गठन, बेरूबारी 1960 क्षेत्र सौंपना अनुच्छेद 368 एवं अनुच्छेद 4 साधारण बहुमत">
+                    <rect x="0" y="0" width="700" height="144" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="16" y="14" width="212" height="66" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                        <text x="122" y="36" font-size="10.2" font-weight="800" fill="#0369A1">अनुच्छेद 2 (बाहरी क्षेत्र)</text>
+                        <text x="122" y="54" font-size="8" font-weight="700" fill="#38370D">नए राज्यों का प्रवेश या स्थापना</text>
+                        <text x="122" y="70" font-size="7.4" font-weight="600" fill="#0369A1">(जो अभी भारत का हिस्सा नहीं हैं)</text>
+
+                        <rect x="244" y="14" width="212" height="66" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                        <text x="350" y="36" font-size="10.2" font-weight="800" fill="#92400E">अनुच्छेद 3 (आंतरिक)</text>
+                        <text x="350" y="54" font-size="8" font-weight="700" fill="#38370D">मौजूदा राज्यों का पुनर्गठन/नाम</text>
+                        <text x="350" y="70" font-size="7.2" font-weight="600" fill="#92400E">(राष्ट्रपति की पूर्व सिफारिश अनिवार्य)</text>
+
+                        <rect x="472" y="14" width="212" height="66" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+                        <text x="578" y="36" font-size="10" font-weight="800" fill="#B91C1C">क्षेत्र सौंपना (बेरूबारी 1960)</text>
+                        <text x="578" y="54" font-size="7.9" font-weight="700" fill="#38370D">भारतीय क्षेत्र विदेश को सौंपना</text>
+                        <text x="578" y="70" font-size="7.4" font-weight="700" fill="#B91C1C">अनुच्छेद 368 (9वां व 100वां CA)</text>
+                    </g>
+                    <path d="M122,80 V92 H350 V80 M236,92 V102" stroke="#047857" stroke-width="2" fill="none"/>
+                    <rect x="16" y="102" width="440" height="30" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <text x="236" y="121" text-anchor="middle" font-size="8.6" font-weight="800" fill="#047857">अनु. 4(2): साधारण बहुमत = (उपस्थित व मतदान सदस्य / 2) + 1 (अनु. 368 नहीं)</text>
+                    <rect x="472" y="102" width="212" height="30" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.4"/>
+                    <text x="578" y="121" text-anchor="middle" font-size="8.2" font-weight="800" fill="#FDE68A">100वां CA: 111 BD को • 51 भारत को</text>
+                </svg>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1">
+                    <strong class="text-dark block">अनुच्छेद 3 — 5 संसदीय शक्तियाँ एवं 5वां संशोधन</strong>
+                    <p><strong>(a)</strong> क्षेत्र अलग कर या मिलाकर नया राज्य बनाना; <strong>(b)</strong> किसी राज्य का क्षेत्र बढ़ाना; <strong>(c)</strong> क्षेत्र कम करना; <strong>(d)</strong> सीमाओं में परिवर्तन; <strong>(e)</strong> किसी भी राज्य का नाम बदलना।</p>
+                    <p>• विधेयक <strong>राष्ट्रपति की पूर्व सिफारिश</strong> से प्रस्तुत होता है तथा संबंधित राज्य विधानमंडल को भेजा जाता है।</p>
+                    <p>• <strong class="quiz-item">5वें संविधान संशोधन</strong> ने राष्ट्रपति को राज्य विधानमंडल के विचार व्यक्त करने हेतु <strong>समय सीमा</strong> निर्धारित करने का अधिकार दिया।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1">
+                    <strong class="text-dark block">अनुच्छेद 4(2), बेरूबारी (1960) व 100वां संशोधन</strong>
+                    <p>• अनु. 2 या 3 के तहत पहली व चौथी अनुसूची में संशोधन करने वाला कानून <strong>अनुच्छेद 368</strong> नहीं माना जाता → <strong>साधारण बहुमत <span class="hi-term">(Simple Majority)</span></strong> से पारित।</p>
+                    <p>• <strong>भारतीय क्षेत्र सौंपना:</strong> <strong>अनुच्छेद 368</strong> आवश्यक (<em>बेरूबारी संघ मामला, 1960</em> → <strong class="quiz-item">9वां संवैधानिक संशोधन अधिनियम, 1960</strong>)।</p>
+                    <p>• <strong class="quiz-item">100वां संविधान संशोधन (2015):</strong> भारत-बांग्लादेश सीमा समझौता — भारत ने <strong>111 परिक्षेत्र</strong> बांग्लादेश को और बांग्लादेश ने <strong>51 परिक्षेत्र</strong> भारत को हस्तांतरित किए।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: PRINCELY STATES & 1950 CLASSIFICATION -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भारत का एकीकरण (1947–50) <span class="hi-term">(Integration)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">देशी रियासतों का एकीकरण एवं 1950 का चार-स्तरीय वर्गीकरण</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-4">• 1947 में <strong>565 में से 562</strong> देशी रियासतों ने <strong>विलय पत्र <span class="hi-term">(Instrument of Accession)</span></strong> पर हस्ताक्षर कर भारतीय संघ में शामिल होने पर सहमति जताई। शुरू में इनकार करने वाली <strong>3 प्रमुख रियासतें:</strong></p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-700"><strong class="text-dark block mb-1">1. जम्मू और कश्मीर</strong><p><strong class="quiz-item">26 अक्टूबर 1947</strong> को <strong>महाराजा हरि सिंह</strong> ने विलय पत्र पर हस्ताक्षर किए तथा पाकिस्तान समर्थित जनजातीय बलों के आक्रमण के बाद सैन्य सहायता मांगी।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600"><strong class="text-dark block mb-1">2. जूनागढ़</strong><p><strong class="quiz-item">जनमत संग्रह <span class="hi-term">(Referendum)</span></strong> के बाद भारत का हिस्सा बना।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700"><strong class="text-dark block mb-1">3. हैदराबाद</strong><p><strong>सितंबर 1948</strong> में <strong class="quiz-item">"ऑपरेशन पोलो" <span class="hi-term">(Operation POLO)</span></strong> नामक सैन्य अभियान से भारत में एकीकृत किया गया।</p></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
+                <div class="sub-card p-3.5 rounded-xl border border-olive text-center"><span class="dark-badge px-2 py-0.5 rounded inline-block mb-1">भाग A</span><p class="font-bold text-dark">गवर्नर प्रांत</p></div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive text-center"><span class="dark-badge px-2 py-0.5 rounded inline-block mb-1">भाग B</span><p class="font-bold text-dark">देशी रियासतें</p></div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive text-center"><span class="dark-badge px-2 py-0.5 rounded inline-block mb-1">भाग C</span><p class="font-bold text-dark">मुख्य आयुक्त प्रांत</p></div>
+                <div class="sub-card p-3.5 rounded-xl border border-dark bg-gold/20 text-center"><span class="gold-badge px-2 py-0.5 rounded inline-block mb-1">भाग D</span><p class="font-bold text-dark">अंडमान और निकोबार</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: LINGUISTIC COMMITTEES & 1956 ACT -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाषाई पुनर्गठन समितियाँ <span class="hi-term">(Committees)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">धर, जेवीपी, फ़ज़ल अली आयोग एवं राज्य पुनर्गठन अधिनियम (1956)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive"><strong class="text-dark block">धर समिति (1948)</strong><p>अध्यक्ष: <strong class="quiz-item">एस. के. धर</strong>। सिफारिश: पुनर्गठन <strong>प्रशासनिक सुविधा</strong> के आधार पर हो, न कि भाषाई कारकों पर।</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive"><strong class="text-dark block">जेवीपी (JVP) समिति (1948)</strong><p><strong>जवाहरलाल नेहरू, वल्लभभाई पटेल और पट्टाभि सीतारमैया</strong>। इसने भी भाषाई आधार को <strong>खारिज</strong> कर दिया।</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark bg-gold/15"><strong class="text-dark block">फ़ज़ल अली आयोग (SRC)</strong><p><strong>न्यायमूर्ति फ़ज़ल अली, के. एम. पणिक्कर और एच. एन. कुंजरू</strong>। <em>"एक भाषा, एक राज्य"</em> सिद्धांत खारिज, पर भाषाई पुनर्गठन का समर्थन किया।</p></div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-dark bg-dark text-cream text-xs sm:text-sm mb-4">
+                <strong class="text-gold">1952 महत्वपूर्ण मोड़:</strong> अलग तेलुगु भाषी राज्य की मांग पर आमरण अनशन के बाद <strong class="text-gold quiz-item">पोट्टि श्रीरामुलु</strong> की मृत्यु हो गई <em>(नोट: PDF पृष्ठ 03 में मुद्रण त्रुटि से '1925' लिखा है; सही ऐतिहासिक वर्ष 1952 है)</em> → <strong>आंध्र प्रदेश</strong> बना भारत का <strong>पहला भाषाई राज्य (1953)</strong>।
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 text-xs sm:text-sm space-y-1">
+                <strong class="text-dark block text-sm">राज्य पुनर्गठन अधिनियम, 1956 (7वां संविधान संशोधन)</strong>
+                <p>• चार-स्तरीय वर्गीकरण समाप्त कर <strong>1 नवंबर, 1956</strong> को <strong class="quiz-item">14 राज्य + 6 केंद्रशासित प्रदेश</strong> बनाए गए।</p>
+                <p>• उत्तर भारत के हिंदी भाषी क्षेत्र को <strong>4 राज्यों</strong> में बाँटा: <strong>बिहार, उत्तर प्रदेश, मध्य प्रदेश और राजस्थान</strong>। पूर्व के प्रांत मामूली समायोजन सहित रहे।</p>
+                <p>• <strong>अस्वीकृत मांगें:</strong> <strong>बिहार और असम</strong> से अलग जनजातीय राज्यों की मांग खारिज; <strong>सिख राज्य</strong> के गठन से भी आयोग सहमत नहीं था।</p>
+            </div>
+        </section>
+
+        <!-- MODULE 04: CHRONOLOGY OF STATES & SIKKIM -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">1956 से 2014 समयरेखा <span class="hi-term">(Chronology)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">राज्यों के गठन का कालानुक्रमिक क्रम एवं सिक्किम (विशेष मामला)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 02: 13-STEP CHRONOLOGY STRIP -->
+            <div class="pol-diagram-card mb-5">
+                <span class="pol-diagram-title"><i class="fa-solid fa-timeline text-gold"></i> आरेख 02 • ट्रिक: "आम गुनाह है मैम, तुस्सी गाओ और मौज लो"</span>
+                <svg viewBox="0 0 700 168" class="pol-diagram-svg" role="img" aria-label="भारत में राज्यों के गठन का 13-चरणीय कालानुक्रम: 1956 आंध्र प्रदेश से 1987 मिजोरम तक">
+                    <rect x="0" y="0" width="700" height="168" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="13" y="14" width="106" height="65" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.3"/><text x="66" y="31" font-size="8.2" font-weight="800" fill="#B91C1C">1. आं</text><text x="66" y="49" font-size="8.5" font-weight="800" fill="#38370D">आंध्र प्रदेश</text><text x="66" y="65" font-size="7.1" font-weight="700" fill="#655602">1 नव. 1956</text>
+                        <rect x="126" y="14" width="106" height="65" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.3"/><text x="179" y="31" font-size="8.2" font-weight="800" fill="#0369A1">2. म</text><text x="179" y="49" font-size="8.5" font-weight="800" fill="#38370D">महाराष्ट्र</text><text x="179" y="65" font-size="7.1" font-weight="700" fill="#655602">1 मई 1960</text>
+                        <rect x="239" y="14" width="106" height="65" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.3"/><text x="292" y="31" font-size="8.2" font-weight="800" fill="#047857">3. गु</text><text x="292" y="49" font-size="8.5" font-weight="800" fill="#38370D">गुजरात</text><text x="292" y="65" font-size="7.1" font-weight="700" fill="#655602">1 मई 1960</text>
+                        <rect x="352" y="14" width="106" height="65" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.3"/><text x="405" y="31" font-size="8.2" font-weight="800" fill="#7C3AED">4. ना</text><text x="405" y="49" font-size="8.5" font-weight="800" fill="#38370D">नागालैंड</text><text x="405" y="65" font-size="7.1" font-weight="700" fill="#655602">1963</text>
+                        <rect x="465" y="14" width="106" height="65" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/><text x="518" y="31" font-size="8.2" font-weight="800" fill="#B45309">5. ह</text><text x="518" y="49" font-size="8.5" font-weight="800" fill="#38370D">हरियाणा</text><text x="518" y="65" font-size="6.9" font-weight="700" fill="#655602">1966 (CH UT)</text>
+                        <rect x="578" y="14" width="109" height="65" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.3"/><text x="632" y="31" font-size="8.2" font-weight="800" fill="#0369A1">6. है</text><text x="632" y="49" font-size="8.2" font-weight="800" fill="#38370D">हिमाचल प्रदेश</text><text x="632" y="65" font-size="7.1" font-weight="700" fill="#655602">1971</text>
+
+                        <rect x="13" y="89" width="90" height="65" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.3"/><text x="58" y="106" font-size="7.6" font-weight="800" fill="#8D7A02">7. मै</text><text x="58" y="124" font-size="8" font-weight="800" fill="#38370D">मेघालय</text><text x="58" y="140" font-size="6.6" font-weight="700" fill="#655602">21 जन. 1972</text>
+                        <rect x="110" y="89" width="90" height="65" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.3"/><text x="155" y="106" font-size="7.6" font-weight="800" fill="#047857">8. म</text><text x="155" y="124" font-size="8" font-weight="800" fill="#38370D">मणिपुर</text><text x="155" y="140" font-size="6.6" font-weight="700" fill="#655602">21 जन. 1972</text>
+                        <rect x="207" y="89" width="90" height="65" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.3"/><text x="252" y="106" font-size="7.6" font-weight="800" fill="#B91C1C">9. तू</text><text x="252" y="124" font-size="8" font-weight="800" fill="#38370D">त्रिपुरा</text><text x="252" y="140" font-size="6.6" font-weight="700" fill="#655602">21 जन. 1972</text>
+                        <rect x="304" y="89" width="92" height="65" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="350" y="106" font-size="7.6" font-weight="800" fill="#FDE68A">10. सी</text><text x="350" y="124" font-size="8.2" font-weight="800" fill="#FAEED9">सिक्किम</text><text x="350" y="140" font-size="6.4" font-weight="700" fill="#86EFAC">16 मई 75 (36वां)</text>
+                        <rect x="403" y="89" width="90" height="65" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/><text x="448" y="106" font-size="7.6" font-weight="800" fill="#B45309">11. गाओ</text><text x="448" y="124" font-size="8" font-weight="800" fill="#38370D">गोवा (25वां)</text><text x="448" y="140" font-size="6.4" font-weight="700" fill="#655602">30 मई 87 (56वां)</text>
+                        <rect x="500" y="89" width="92" height="65" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.3"/><text x="546" y="106" font-size="7.6" font-weight="800" fill="#0369A1">12. और</text><text x="546" y="124" font-size="7.7" font-weight="800" fill="#38370D">अरुणाचल</text><text x="546" y="140" font-size="6.4" font-weight="700" fill="#655602">20 फर. 87 (55वां)</text>
+                        <rect x="599" y="89" width="88" height="65" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.3"/><text x="643" y="106" font-size="7.4" font-weight="800" fill="#7C3AED">13. मौज लो</text><text x="643" y="124" font-size="8" font-weight="800" fill="#38370D">मिजोरम</text><text x="643" y="140" font-size="6.4" font-weight="700" fill="#655602">20 फर. 87 (53वां)</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 space-y-1">
+                    <strong class="text-dark block">1 नवंबर — स्थापना दिवस (7 राज्य + 2 UT)</strong>
+                    <p><strong>राज्य:</strong> कर्नाटक, केरल, आंध्र प्रदेश, मध्य प्रदेश (1956); पंजाब, हरियाणा (1966); छत्तीसगढ़ (2000)।</p>
+                    <p><strong>UT:</strong> लक्षद्वीप (1 नव. 1956), पुडुचेरी (1 नव. 1954)।<br><em>बॉम्बे पुनर्गठन (1960): महाराष्ट्र व गुजरात (1 मई)।</em></p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark bg-gold/15 space-y-1">
+                    <strong class="text-dark block">सिक्किम <span class="hi-term">(विशेष मामला)</span></strong>
+                    <p>• पहले <strong class="quiz-item">चोग्याल राजवंश</strong> द्वारा शासित।</p>
+                    <p>• सहयोगी राज्य: <strong>अनुच्छेद 2A</strong> (<strong class="quiz-item">35वां संशोधन, 1974</strong>)।</p>
+                    <p>• पूर्ण राज्य (1975): <strong class="quiz-item">36वां संशोधन</strong> → <strong>22वाँ राज्य</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1">
+                    <strong class="text-dark block">बाद के राज्य (2000 एवं 2014)</strong>
+                    <p>• <strong>2000:</strong> छत्तीसगढ़ (MP से), उत्तराखंड (UP से), झारखंड (बिहार से)।</p>
+                    <p>• <strong>तेलंगाना:</strong> <strong class="quiz-item">2 जून 2014</strong> को भारत का <strong>29वाँ राज्य</strong>।</p>
+                    <p>• मिजोरम व अरुणाचल कभी <strong>NEFA</strong> का हिस्सा थे।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: UTs, ARTICLES 239/239A/239AA & J&K 2019 -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">केंद्र शासित प्रदेश <span class="hi-term">(Union Territories)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">UT कालानुक्रम, अनु. 239/239A/239AA एवं J&amp;K (2019)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">अनुच्छेद 239</strong><p>एक केंद्र शासित प्रदेश का प्रशासन <strong>भारत के राष्ट्रपति</strong> द्वारा किया जाता है।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-emerald-700"><strong class="text-dark block mb-1">अनुच्छेद 239A (<span class="quiz-item">14वां संशोधन, 1962</span>)</strong><p>संसद कुछ UTs के लिए विधायिका या मंत्रिपरिषद का सृजन कर सकती है (विशेष रूप से <strong>पुडुचेरी</strong>)।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-700"><strong class="text-dark block mb-1">अनुच्छेद 239AA (<span class="quiz-item">69वां संशोधन, 1991</span>)</strong><p>दिल्ली → <strong>राष्ट्रीय राजधानी क्षेत्र (NCT)</strong>; विधानसभा को <strong>भूमि, पुलिस व लोक व्यवस्था</strong> पर सीमित अधिकार।</p></div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">केंद्रशासित प्रदेशों का कालानुक्रमिक क्रम</strong>
+                    <p>• <strong>1956 (राज्य पुनर्गठन अधिनियम):</strong> अंडमान और निकोबार, दिल्ली, लक्षद्वीप (1 नव. 1956)।</p>
+                    <p>• <strong>1960–62 (पूर्व उपनिवेश):</strong> दादरा और नगर हवेली (<strong class="quiz-item">10वां CAA 1961</strong>; <strong>26 जनवरी 2020</strong> को दमन-दीव के साथ विलय); गोवा, दमन और दीव (<strong>ऑपरेशन विजय 1961</strong>, 20 दि. 1961 पुर्तगालियों से मुक्त; <strong class="quiz-item">12वां CAA 1962</strong>); पुडुचेरी (<strong>16 अगस्त 1962</strong> फ़्रांस से हस्तांतरित; <strong>14वां CAA</strong>)।</p>
+                    <p>• <strong>1966 (पंजाब पुनर्गठन अधिनियम):</strong> <strong>चंडीगढ़</strong> (1 नव. 1966)।</p>
+                    <p>• <strong>1987:</strong> <strong>दमन और दीव</strong> अलग UT बना (गोवा <strong>56वें CAA</strong> से राज्य बना)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-dark text-cream space-y-1.5">
+                    <strong class="text-gold block text-sm">31 अक्टूबर, 2019 — जम्मू-कश्मीर पुनर्गठन</strong>
+                    <p>• जम्मू और कश्मीर को <strong>जम्मू-कश्मीर</strong> एवं <strong>लद्दाख</strong> केंद्रशासित प्रदेशों में पुनर्गठित किया गया।</p>
+                    <p>• जम्मू-कश्मीर की <strong>विधान परिषद</strong> को औपचारिक रूप से <strong>समाप्त</strong> कर दिया गया।</p>
+                    <p>• जम्मू-कश्मीर विधानसभा की <strong class="text-gold quiz-item">107 सीटों</strong> में से <strong class="text-gold quiz-item">24 सीटें पाकिस्तान अधिकृत कश्मीर (PoK)</strong> के लिए खाली रहती हैं।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: ARTICLES 371 TO 371-J -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">विशेष प्रावधान — भाग XXI <span class="hi-term">(Special Provisions)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 371 से 371-J एवं ट्रिक "N-A-M-A-A-S-M-A-G-K"</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="overflow-x-auto mb-4">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-center w-16">ट्रिक</th><th class="p-2 text-left w-36">अनुच्छेद संख्या</th><th class="p-2 text-left">विषय वस्तु / विशेष प्रावधान</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2 text-center font-bold">—</td><td class="p-2 font-bold">अनुच्छेद 371</td><td class="p-2">महाराष्ट्र एवं गुजरात (विदर्भ, मराठवाड़ा, सौराष्ट्र व कच्छ हेतु पृथक विकास बोर्ड)</td></tr>
+                        <tr class="bg-gold/10"><td class="p-2 text-center font-extrabold">N</td><td class="p-2 font-bold">अनुच्छेद 371-A</td><td class="p-2">नागालैंड (नागा प्रथागत कानून, भूमि व संसाधनों हेतु विधानसभा की सहमति आवश्यक)</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">A</td><td class="p-2 font-bold">अनुच्छेद 371-B</td><td class="p-2">असम (जनजातीय क्षेत्रों से निर्वाचित सदस्यों की समितियाँ)</td></tr>
+                        <tr class="bg-gold/10"><td class="p-2 text-center font-extrabold">M</td><td class="p-2 font-bold">अनुच्छेद 371-C</td><td class="p-2">मणिपुर (पहाड़ी क्षेत्रों से निर्वाचित सदस्यों की समितियाँ)</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">A</td><td class="p-2 font-bold">अनुच्छेद 371-D</td><td class="p-2">आंध्र प्रदेश अथवा तेलंगाना (शिक्षा व सरकारी रोजगार में समान अवसर)</td></tr>
+                        <tr class="bg-gold/10"><td class="p-2 text-center font-extrabold">A</td><td class="p-2 font-bold">अनुच्छेद 371-E</td><td class="p-2">आंध्र प्रदेश में केंद्रीय विश्वविद्यालय की स्थापना</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">S</td><td class="p-2 font-bold">अनुच्छेद 371-F</td><td class="p-2">सिक्किम राज्य के संबंध में विशेष प्रावधान</td></tr>
+                        <tr class="bg-gold/10"><td class="p-2 text-center font-extrabold">M</td><td class="p-2 font-bold">अनुच्छेद 371-G</td><td class="p-2">मिजोरम राज्य के संबंध में विशेष प्रावधान</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">A</td><td class="p-2 font-bold">अनुच्छेद 371-H</td><td class="p-2">अरुणाचल प्रदेश राज्य के संबंध में विशेष प्रावधान</td></tr>
+                        <tr class="bg-gold/10"><td class="p-2 text-center font-extrabold">G</td><td class="p-2 font-bold">अनुच्छेद 371-I</td><td class="p-2">गोवा राज्य के संबंध में विशेष प्रावधान</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">K</td><td class="p-2 font-bold">अनुच्छेद 371-J</td><td class="p-2">कर्नाटक (पिछड़े कल्याण-कर्नाटक क्षेत्र हेतु विशेष विकास बोर्ड एवं आरक्षण)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 07: PART II — CITIZENSHIP (ARTICLES 5 TO 11) -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग II — नागरिकता <span class="hi-term">(Citizenship)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 5 से 11 एवं विभाजन परमिट प्रणाली</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 03: CITIZENSHIP OVERVIEW -->
+            <div class="pol-diagram-card mb-5">
+                <span class="pol-diagram-title"><i class="fa-solid fa-id-card text-gold"></i> आरेख 03 • नागरिकता का विभाजन एवं ढाँचा</span>
+                <svg viewBox="0 0 700 124" class="pol-diagram-svg" role="img" aria-label="एकल नागरिकता ब्रिटेन से, 26 जनवरी 1950 से पहले संविधान अनुच्छेद 5 से 11, बाद में नागरिकता अधिनियम 1955">
+                    <rect x="0" y="0" width="700" height="124" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="18" y="18" width="202" height="86" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                        <text x="119" y="45" font-size="10.2" font-weight="800" fill="#FDE68A">एकल नागरिकता</text>
+                        <text x="119" y="66" font-size="8.4" font-weight="700" fill="#FAEED9">यूके / ब्रिटेन से लिया गया</text>
+                        <text x="119" y="84" font-size="7.5" font-weight="600" fill="#86EFAC">अनु. 9: दोहरी नागरिकता नहीं</text>
+
+                        <rect x="249" y="18" width="202" height="86" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="350" y="45" font-size="9.6" font-weight="800" fill="#92400E">26 जनवरी 1950 से पहले</text>
+                        <text x="350" y="66" font-size="8.4" font-weight="700" fill="#38370D">संविधान (अनुच्छेद 5 से 11)</text>
+                        <text x="350" y="84" font-size="7.4" font-weight="600" fill="#655602">परमिट: 19 जुलाई 48 / 1 मार्च 47</text>
+
+                        <rect x="480" y="18" width="202" height="86" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="581" y="45" font-size="9.6" font-weight="800" fill="#047857">26 जनवरी 1950 के बाद</text>
+                        <text x="581" y="66" font-size="8.4" font-weight="700" fill="#38370D">नागरिकता अधिनियम, 1955</text>
+                        <text x="581" y="84" font-size="7.5" font-weight="600" fill="#047857">धारा 3–10 • धारा 6A • 6B</text>
+                    </g>
+                    <path d="M220,61 H249 M451,61 H480" stroke="#8D7A02" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark mb-4 text-xs sm:text-sm">
+                <strong class="text-dark">अनुच्छेद 5 (संविधान प्रारंभ — 26 जनवरी 1950):</strong> कोई भी शर्त पूरी होने पर भारत का नागरिक माना जाएगा: <strong>(a)</strong> भारत में पैदा हुआ हो; <strong>(b)</strong> माता-पिता में से किसी एक का जन्म भारत में हुआ हो; या <strong>(c)</strong> 26 जनवरी 1950 से ठीक पहले कम से कम <strong>5 वर्षों</strong> तक भारत का सामान्य निवासी रहा हो।
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm mb-3">
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-blue-700"><strong>अनुच्छेद 6 (पाक → भारत):</strong> <span class="quiz-item font-bold">19 जुलाई 1948</span> से पहले पाकिस्तान से भारत आए व्यक्तियों को स्वतः ही नागरिकता।</div>
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-amber-600"><strong>अनुच्छेद 7 (भारत → पाक → वापसी):</strong> <span class="quiz-item font-bold">1 मार्च 1947</span> के बाद भारत से पाकिस्तान गए व्यक्ति नागरिक नहीं, जब तक <strong>पुनर्वास या स्थायी वापसी की अनुमति</strong> से वापस न आए हों।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>अनुच्छेद 8 (विदेश में PIO):</strong> भारत के बाहर रहने वाले भारतीय मूल के व्यक्ति अपने निवास देश में <strong>भारतीय दूतावास</strong> में पंजीकरण कराकर नागरिकता ले सकते हैं।</div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dark bg-gold/15"><strong>अनुच्छेद 9:</strong> स्वेच्छा से विदेशी नागरिकता लेने पर <strong class="quiz-item">भारत का नागरिक नहीं रहेगा</strong> (एकल नागरिकता — ब्रिटेन)।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>अनुच्छेद 10:</strong> नागरिकता के अधिकारों की निरंतरता।</div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dark bg-gold/15"><strong>अनुच्छेद 11:</strong> <strong>संसद</strong> कानून द्वारा नागरिकता के अधिकार को विनियमित करेगी।</div>
+            </div>
+            <p class="p-3 rounded-lg bg-dark text-gold text-xs font-bold">परमिट प्रणाली (Permit System): <strong>1947 के विभाजन</strong> के बाद भारत और पाकिस्तान के बीच लोगों की आवाजाही और प्रवास को विनियमित व नियंत्रित करने के लिए शुरू की गई।</p>
+        </section>
+
+        <!-- MODULE 08: CITIZENSHIP ACT 1955 (SECTIONS 3–10 & CAA 2003) -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">26 जन. 1950 के बाद <span class="hi-term">(Sections 3–10)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">नागरिकता अधिनियम, 1955 एवं CAA 2003 (NRC आधार)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1">
+                    <strong class="text-dark block">1. जन्म से (<span class="quiz-item">धारा 3</span>) — Jus Soli (मिट्टी का अधिकार)</strong>
+                    <p><strong class="quiz-item">1 जुलाई 1987</strong> से पहले भारत में पैदा हुआ कोई भी व्यक्ति स्वचालित रूप से भारतीय नागरिकता प्राप्त करता था, चाहे माता-पिता की राष्ट्रीयता कुछ भी हो।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700 space-y-1">
+                    <strong class="text-dark block">1. जन्म से (धारा 3) — Jus Sanguinis (रक्त का अधिकार)</strong>
+                    <p><strong class="quiz-item">3 दिसंबर 2004</strong> के बाद पैदा व्यक्तियों के लिए तभी, जब जन्म के समय <strong>माता-पिता में से कम से कम एक भारतीय नागरिक</strong> हो और दूसरा <strong>अवैध अप्रवासी न</strong> हो।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">नागरिकता प्राप्ति के तरीके 2–5</strong>
+                    <p>• <strong>2. वंश के आधार पर (<span class="quiz-item">धारा 4</span>):</strong> भारत के बाहर जन्म; माता/पिता में एक नागरिक + जन्म के <strong>1 वर्ष के भीतर</strong> वाणिज्य दूतावास में पंजीकरण।<br>
+                    • <strong>3. पंजीकरण द्वारा (<span class="quiz-item">धारा 5</span>):</strong> भारतीय मूल, जीवनसाथी या नाबालिग बच्चे जो <strong>7 वर्षों</strong> से भारत में रह रहे हों।<br>
+                    • <strong>4. प्राकृतिकीकरण द्वारा (<span class="quiz-item">धारा 6</span>):</strong> विदेशी नागरिक जो <strong>12 वर्षों</strong> से निवासी (पिछले 14 में 11 वर्ष + आवेदन से ठीक पहले 1 वर्ष) + <strong>8वीं अनुसूची की एक भाषा</strong> का ज्ञान। योग्यताएँ 1955 अधिनियम की <strong class="quiz-item">तीसरी अनुसूची</strong> में।<br>
+                    • <strong>5. क्षेत्र के विलय द्वारा (<span class="quiz-item">धारा 7</span>):</strong> नया क्षेत्र जुड़ने पर भारत सरकार योग्य व्यक्ति निर्दिष्ट करती है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1.5">
+                    <strong class="text-dark block">नागरिकता खोने के 3 माध्यम</strong>
+                    <p>• <strong>1. त्याग (<span class="quiz-item">धारा 8</span>):</strong> स्वेच्छा से भारतीय नागरिकता त्यागना।<br>
+                    • <strong>2. समाप्ति (<span class="quiz-item">धारा 9</span>):</strong> स्वेच्छा से अन्य देश की नागरिकता अर्जित करना।<br>
+                    • <strong>3. वंचित करना (<span class="quiz-item">धारा 10</span>):</strong> धोखाधड़ी, फर्जी दस्तावेज़ या युद्ध में दुश्मन की मदद — <strong>तथा:</strong><br>
+                    &nbsp;&nbsp;– संविधान के प्रति निष्ठाहीनता<br>
+                    &nbsp;&nbsp;– <strong class="quiz-item">सात वर्षों</strong> तक भारत के बाहर निरंतर निवास<br>
+                    &nbsp;&nbsp;– पंजीकरण के बाद <strong>5 वर्षों में <span class="quiz-item">2 वर्ष</span> का कारावास</strong><br>
+                    &nbsp;&nbsp;– युद्ध के दौरान दुश्मन देश के साथ संचार या संबद्धता</p>
+                </div>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl border-2 border-dashed border-olive bg-gold/15 text-xs sm:text-sm">
+                <strong>नागरिकता (संशोधन) अधिनियम, 2003:</strong> अवैध प्रवासी <strong>पंजीकरण या प्राकृतिकीकरण</strong> से भारतीय नागरिकता प्राप्त नहीं कर सकता। इसने <strong>राष्ट्रीय नागरिक रजिस्टर (NRC)</strong> के निर्माण की नींव रखी।
+            </div>
+        </section>
+
+        <!-- MODULE 09: OCI SCHEME, PIO MERGER & CAA 2019 (SEC 6B) -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">प्रवासी एवं हालिया संशोधन <span class="hi-term">(OCI &amp; CAA 2019)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">OCI योजना (2005/2015) एवं CAA 2019 (धारा 6B)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 p-3.5 rounded-xl bg-gold/20 border border-olive text-xs sm:text-sm mb-4">
+                <span><strong>OCI योजना:</strong> <strong class="quiz-item">2005</strong> में शुरू। <strong>PIO व OCI का विलय <span class="quiz-item">2015</span></strong> में किया गया ताकि विदेश में रहने वाले भारतीय मूल के लोगों हेतु प्रणाली सरल हो।</span>
+                <span class="px-2.5 py-1 rounded bg-dark text-gold font-bold text-xs">प्रवासी = अपने देश से दूर रहने वाले लोग</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700 space-y-1">
+                    <strong class="text-dark block">OCI कार्डधारकों पर 4 प्रतिबंध</strong>
+                    <p>1. चुनावों में <strong>वोट देने का अधिकार नहीं</strong>।<br>
+                    2. सार्वजनिक सेवाओं या सरकारी पदों हेतु <strong>पात्र नहीं</strong>।<br>
+                    3. भारत में <strong>कृषि संपत्ति</strong> के स्वामित्व की अनुमति नहीं।<br>
+                    4. <strong>भारतीय पासपोर्ट</strong> जारी नहीं किया जाता (वे विदेशी नागरिक होते हैं)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-emerald-700 space-y-1">
+                    <strong class="text-dark block">OCI कार्डधारकों के लिए 4 लाभ</strong>
+                    <p>1. भारत आने हेतु <strong>आजीवन बहु-प्रवेश वीज़ा</strong>।<br>
+                    2. आर्थिक, वित्तीय व शैक्षिक क्षेत्रों में <strong>NRI के समान</strong> सुविधाएँ।<br>
+                    3. <strong>कृषि भूमि, वृक्षारोपण संपत्ति या फार्महाउस छोड़कर</strong> अचल संपत्ति खरीदने/बेचने की अनुमति।<br>
+                    4. कुछ निश्चित व्यवसायों में अभ्यास करने के लिए पात्र।</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm space-y-1">
+                <strong class="text-gold block text-sm">नागरिकता संशोधन अधिनियम, 2019 (<span class="quiz-item">धारा 6B</span>)</strong>
+                <p>• <strong>3 देश:</strong> बांग्लादेश, अफगानिस्तान, पाकिस्तान &nbsp;|&nbsp; <strong>6 समुदाय:</strong> हिंदू, सिख, पारसी, जैन, ईसाई, बौद्ध।</p>
+                <p>• <strong class="text-gold quiz-item">31 दिसंबर 2014</strong> को या उससे पहले भारत में प्रवेश किया हो • प्राकृतिकीकरण हेतु कम से कम <strong class="text-gold quiz-item">5 साल</strong> भारत में रहे हों <em>(पहले के 11 साल के स्थान पर)</em>।</p>
+            </div>
+        </section>
+
+        <!-- MODULE 10: ASSAM ACCORD (SEC 6A), NRC & PRESIDENT ELIGIBILITY -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gold text-dark font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-gold">विशेष प्रावधान एवं तुलना</span><h2 class="text-xl md:text-2xl font-extrabold text-cream">असम समझौता (धारा 6A), NRC एवं राष्ट्रपति पात्रता</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-cream"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl bg-cream text-dark space-y-1">
+                    <strong class="text-dark block">असम समझौता CAA, 1985 (<span class="quiz-item">धारा 6A</span>)</strong>
+                    <p>असम में प्रवासियों हेतु <strong class="quiz-item">24 मार्च, 1971</strong> की सीमा निर्धारित करती है। यह उन लोगों को नागरिकता प्रदान करता है जिन्होंने <strong>1966 से पहले</strong> प्रवेश किया था।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-cream text-dark space-y-1">
+                    <strong class="text-dark block">राष्ट्रीय नागरिक रजिस्टर (NRC)</strong>
+                    <p>वैध भारतीय नागरिकों का आधिकारिक डेटाबेस। पहली बार <strong class="quiz-item">1951</strong> में दशकीय जनगणना के बाद तैयार। असम में 24 मार्च 1971 के बाद आए प्रवासियों हेतु अद्यतन (<strong class="quiz-item">31 अगस्त, 2019</strong> को प्रकाशित)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold text-dark border border-cream space-y-1">
+                    <strong class="text-dark block">राष्ट्रपति पात्रता: भारत बनाम अमेरिका</strong>
+                    <p><strong>भारत:</strong> जन्म से व प्राकृतिकीकरण द्वारा <strong>दोनों</strong> नागरिक पात्र हैं।<br><strong>अमेरिका:</strong> प्राकृतिकीकरण द्वारा नागरिक राष्ट्रपति पद हेतु <strong class="quiz-item">पात्र नहीं</strong> होते।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अपनी तैयारी जाँचें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नया नोट</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">एक्सपोर्ट</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय राजव्यवस्था • भाग I (संघ) एवं भाग II (नागरिकता) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">3 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. किस संशोधन ने राष्ट्रपति को अनुच्छेद 3 के तहत राज्य विधानमंडल के विचार हेतु समय सीमा तय करने का अधिकार दिया?", options: ["5वां CAA", "7वां CAA", "9वां CAA", "10वां CAA"], answer: 0, exp: "5वें संविधान संशोधन ने राष्ट्रपति को समय सीमा तय करने का अधिकार दिया।" },
+            { q: "2. बेरूबारी संघ मामले (1960) के बाद विदेशी राष्ट्र को भारतीय क्षेत्र सौंपने हेतु कौन-सा संशोधन हुआ?", options: ["7वां CA 1956", "9वां CA 1960", "12वां CA 1962", "100वां CA 2015"], answer: 1, exp: "बेरूबारी संघ मामला (1960) सीधे 9वें संवैधानिक संशोधन अधिनियम, 1960 से जुड़ा है।" },
+            { q: "3. 100वें संविधान संशोधन (2015) के तहत भारत व बांग्लादेश ने कितने परिक्षेत्र बदले?", options: ["51 BD को, 111 भारत को", "111 BD को, 51 भारत को", "100 BD को, 50 भारत को", "115 BD को, 45 भारत को"], answer: 1, exp: "भारत ने 111 परिक्षेत्र बांग्लादेश को और बांग्लादेश ने 51 परिक्षेत्र भारत को दिए।" },
+            { q: "4. महाराजा हरि सिंह ने जम्मू और कश्मीर के विलय पत्र पर किस तिथि को हस्ताक्षर किए?", options: ["15 अगस्त 1947", "26 अक्टूबर 1947", "26 जनवरी 1948", "सितंबर 1948"], answer: 1, exp: "26 अक्टूबर 1947 (J&K); हैदराबाद = ऑपरेशन पोलो (सितंबर 1948); जूनागढ़ = जनमत संग्रह।" },
+            { q: "5. 1950 के चार-स्तरीय वर्गीकरण में केवल अंडमान और निकोबार किस भाग में था?", options: ["भाग A", "भाग B", "भाग C", "भाग D"], answer: 3, exp: "भाग A=गवर्नर प्रांत, B=देशी रियासतें, C=मुख्य आयुक्त प्रांत, D=अंडमान और निकोबार।" },
+            { q: "6. फ़ज़ल अली आयोग (राज्य पुनर्गठन आयोग) के बारे में कौन-सा कथन सत्य है?", options: ["'एक भाषा, एक राज्य' स्वीकार किया", "सिख राज्य पर सहमत हुआ", "बिहार व असम से अलग जनजातीय राज्यों को खारिज किया", "एस. के. धर सदस्य थे"], answer: 2, exp: "फ़ज़ल अली, पणिक्कर व कुंजरू ने 'एक भाषा, एक राज्य', जनजातीय राज्यों व सिख राज्य को अस्वीकार किया।" },
+            { q: "7. राज्य पुनर्गठन अधिनियम, 1956 (7वां CA) ने 1 नवंबर 1956 को कितने राज्य व UT बनाए?", options: ["14 राज्य + 6 UT", "15 राज्य + 5 UT", "16 राज्य + 7 UT", "12 राज्य + 8 UT"], answer: 0, exp: "4-स्तरीय वर्गीकरण समाप्त कर 14 राज्य + 6 केंद्रशासित प्रदेश बनाए गए।" },
+            { q: "8. सिक्किम ___ से सहयोगी राज्य (अनु. 2A) और ___ से 22वां पूर्ण राज्य (1975) बना:", options: ["34वां व 35वां CA", "35वां व 36वां CA", "36वां व 42वां CA", "53वां व 55वां CA"], answer: 1, exp: "चोग्याल वंश → 35वां CA 1974 (अनु. 2A) → 36वां CA 1975 (22वां राज्य)।" },
+            { q: "9. 1987 में मिजोरम, अरुणाचल प्रदेश व गोवा को राज्य दर्जा देने वाले संशोधन क्रमशः हैं:", options: ["53वां, 55वां व 56वां CA", "55वां, 53वां व 56वां CA", "56वां, 55वां व 53वां CA", "52वां, 54वां व 56वां CA"], answer: 0, exp: "मिजोरम = 53वां (20 फर. 1987) | अरुणाचल = 55वां | गोवा = 56वां (30 मई 1987)।" },
+            { q: "10. किन दो केंद्रशासित प्रदेशों का स्थापना दिवस 1 नवंबर को मनाया जाता है?", options: ["दिल्ली व चंडीगढ़", "लक्षद्वीप व पुडुचेरी", "दमन-दीव व लद्दाख", "अंडमान व दादरा"], answer: 1, exp: "1 नवंबर मानचित्र: 7 राज्य + 2 UT — लक्षद्वीप (1 नव. 1956) और पुडुचेरी (1 नव. 1954)।" },
+            { q: "11. दादरा और नगर हवेली (10वां CA 1961) का दमन और दीव के साथ विलय कब हुआ?", options: ["31 अक्टूबर 2019", "26 जनवरी 2020", "16 अगस्त 1962", "20 दिसंबर 1961"], answer: 1, exp: "26 जनवरी 2020 को विलय किया गया।" },
+            { q: "12. अनुच्छेद 239AA (69वां CA 1991) दिल्ली विधानसभा को किन विषयों पर सीमित शक्ति देता है?", options: ["रक्षा, रेल, बैंकिंग", "भूमि, पुलिस एवं लोक व्यवस्था", "शिक्षा व स्वास्थ्य", "कर व व्यापार"], answer: 1, exp: "NCT दिल्ली विधानसभा के पास भूमि, पुलिस व लोक व्यवस्था पर सीमित अधिकार हैं।" },
+            { q: "13. अनुच्छेद 6 के तहत किस तिथि से पहले पाकिस्तान से आए लोगों को स्वतः नागरिकता मिली?", options: ["1 मार्च 1947", "15 अगस्त 1947", "19 जुलाई 1948", "26 जनवरी 1950"], answer: 2, exp: "अनु. 6: 19 जुलाई 1948 से पहले (परमिट प्रणाली)। अनु. 7: 1 मार्च 1947 के बाद पाक गए।" },
+            { q: "14. धारा 3 (जन्म से) में Jus Sanguinis (रक्त का अधिकार) किस तिथि के बाद जन्मे व्यक्तियों पर लागू है?", options: ["1 जुलाई 1987", "3 दिसंबर 2004", "26 जनवरी 1950", "31 दिसंबर 2014"], answer: 1, exp: "1 जुलाई 1987 पहले = Jus Soli। 3 दिसंबर 2004 बाद = 1 भारतीय माता/पिता, दूसरा अवैध अप्रवासी न हो।" },
+            { q: "15. प्राकृतिकीकरण (धारा 6) की योग्यताएँ नागरिकता अधिनियम, 1955 की किस अनुसूची में हैं?", options: ["पहली अनुसूची", "दूसरी अनुसूची", "तीसरी अनुसूची", "आठवीं अनुसूची"], answer: 2, exp: "1955 अधिनियम की तीसरी अनुसूची (साथ ही 8वीं अनुसूची की 1 भारतीय भाषा का ज्ञान अनिवार्य)।" },
+            { q: "16. किस संशोधन अधिनियम ने राष्ट्रीय नागरिक रजिस्टर (NRC) के निर्माण की नींव रखी?", options: ["CAA 1985", "CAA 2003", "CAA 2005", "CAA 2019"], answer: 1, exp: "CAA 2003 ने अवैध प्रवासी के पंजीकरण/प्राकृतिकीकरण पर रोक लगाई व NRC की नींव रखी।" },
+            { q: "17. धारा 10 (वंचित करना) के तहत विदेश में ___ वर्ष निरंतर निवास या 5 वर्ष में ___ वर्ष कारावास:", options: ["5 वर्ष व 1 वर्ष", "7 वर्ष व 2 वर्ष", "10 वर्ष व 3 वर्ष", "3 वर्ष व 6 माह"], answer: 1, exp: "7 वर्षों तक बाहर निरंतर निवास; या पंजीकरण के बाद 5 वर्षों के भीतर 2 वर्ष का कारावास।" },
+            { q: "18. OCI योजना ___ में शुरू की गई और ___ में PIO योजना के साथ विलय किया गया:", options: ["2003 व 2014", "2005 व 2015", "2005 व 2019", "2000 व 2015"], answer: 1, exp: "OCI शुरू = 2005; PIO व OCI का विलय = 2015।" },
+            { q: "19. धारा 6A (असम समझौता 1985) की कटऑफ़ तिथि क्या है? (असम NRC प्रकाशन: 31 अगस्त 2019)", options: ["19 जुलाई 1948", "24 मार्च 1971", "3 दिसंबर 2004", "31 दिसंबर 2014"], answer: 1, exp: "धारा 6A सीमा = 24 मार्च 1971 (1966 पहले प्रवेश करने वालों को नागरिकता)। प्रथम NRC = 1951।" },
+            { q: "20. राष्ट्रपति पद पात्रता (नागरिकता आधार) के संबंध में कौन-सा कथन सही है?", options: ["दोनों देशों में प्राकृतिकीकृत अयोग्य", "भारत में दोनों पात्र; अमेरिका में प्राकृतिकीकृत अपात्र", "अमेरिका में दोनों पात्र", "केवल अनु. 371-J राज्य"], answer: 1, exp: "भारत: जन्म से व प्राकृतिकीकरण दोनों पात्र। अमेरिका: प्राकृतिकीकृत नागरिक अपात्र।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_part1_and_part2_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Part1_Part2_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
