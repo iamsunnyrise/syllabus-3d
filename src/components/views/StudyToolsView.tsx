@@ -1839,7 +1839,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/basics_of_economy.html',
     htmlFileHi: '/study-tools-ga/economics/basics_of_economy_hi.html',
     isInteractiveMasterChapter: true,
-    coverImage: '/ga-covers/basics-of-economy.jpg',
+    coverImage: '/ga-covers/basics-of-economy.jpg?v=2',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Scarcity & Animal Spirits', detail: 'Lionel Robbins: relationship between limited resources & unlimited wants. Animal spirits quotes: J. M. Keynes (decisions result of animal spirits), Robert J. Shiller (active govt role), Manmohan Singh (revive animal spirit).' },
@@ -5923,9 +5923,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   />
                 )}
 
-                {/* Flagship Poster Cards Grid for Polity, History & Economics (Grid mode / All) */}
+                {/* Flagship 2-Column Cinema Poster Cards Grid for Polity, History & Economics (Grid mode / All) */}
                 {!((gaSubject === 'Economics' || gaSubject === 'Polity' || gaSubject === 'History') && economicsLayout === 'roadmap') && posterTopics.length > 0 && (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-5 gap-y-6 items-start">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-7 items-stretch">
                     {posterTopics.map((topic, idx) => {
                       const isExpanded = expandedGaId === topic.id;
                       const chapterMatch = topic.badge.match(/Chapter\s+(\d+)/i);
@@ -5933,37 +5933,39 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         ? `CH ${chapterMatch[1].padStart(2, '0')}`
                         : topic.badge;
                       const isPolity = topic.subject === 'Polity';
+                      const parenMatch = topic.title.match(/^(.+?)\s*\((.+)\)\s*$/);
+                      const cardHeading = parenMatch ? parenMatch[1].trim() : topic.title;
+                      const cardSubtitle = parenMatch ? parenMatch[2].trim() : '';
 
                       return (
                         <article
                           key={topic.id}
-                          className={`ga-poster-card wc-ga-poster-card group flex flex-col rounded-[24px] overflow-hidden bg-white dark:bg-[#1B1B1B] border border-slate-200/90 dark:border-white/[0.10] shadow-[0_2px_6px_rgba(15,23,42,0.05),0_14px_28px_-18px_rgba(15,23,42,0.22)] dark:shadow-[0_16px_34px_-18px_rgba(0,0,0,0.72)] transition-all duration-300 hover:border-orange-300/90 dark:hover:border-[#FCEB3A]/45 hover:-translate-y-0.5 ${
-                            isExpanded ? 'sm:col-span-2 xl:col-span-3' : ''
+                          className={`ga-poster-card wc-ga-poster-card group flex flex-col rounded-[26px] overflow-hidden bg-white dark:bg-[#14171D] border border-slate-200/90 dark:border-white/[0.09] shadow-[0_2px_8px_rgba(15,23,42,0.05),0_18px_36px_-22px_rgba(15,23,42,0.22)] dark:shadow-[0_20px_44px_-22px_rgba(0,0,0,0.82)] transition-all duration-300 hover:border-orange-400/70 dark:hover:border-[#FCEB3A]/45 motion-safe:hover:-translate-y-0.5 ${
+                            isExpanded ? 'md:col-span-2' : ''
                           }`}
                         >
-                          {/* Unified Card Poster Image Area */}
-                          <div className="wc-ga-poster-frame relative overflow-hidden bg-[#16110D] border-b border-slate-100 dark:border-white/[0.06] aspect-[16/10] w-full">
-                            {/* Cover Artwork */}
+                          {/* Unobstructed 16:9 Cinema Cover Artwork */}
+                          <div className="wc-ga-poster-frame relative overflow-hidden bg-[#0D1117] border-b border-slate-100 dark:border-white/[0.06] aspect-[16/9] w-full">
                             {topic.coverImage ? (
                               <img
                                 src={topic.coverImage}
                                 alt={topic.title}
-                                loading={idx < 6 ? 'eager' : 'lazy'}
+                                loading={idx < 4 ? 'eager' : 'lazy'}
                                 decoding="async"
                                 {...(idx === 0 ? HIGH_FETCH_PRIORITY_ATTR : {})}
-                                className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.05]"
+                                className="w-full h-full object-cover transition-transform duration-500 ease-out motion-safe:group-hover:scale-[1.035]"
                               />
                             ) : (
-                              <div className="w-full h-full transition-transform duration-500 ease-out group-hover:scale-[1.04]">
+                              <div className="w-full h-full transition-transform duration-500 ease-out motion-safe:group-hover:scale-[1.03]">
                                 {renderGaPosterFallback(topic.id)}
                               </div>
                             )}
 
-                            {/* Ambient Edge Vignettes for Readability */}
-                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-transparent" />
-                            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0D0906]/88 via-[#0D0906]/38 to-transparent" />
+                            {/* Subtle top scrim for corner badges only — artwork stays crystal clear */}
+                            <div className="pointer-events-none absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/50 via-black/15 to-transparent" />
+                            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-black/28 to-transparent" />
 
-                            {/* Clickable overlay to open Notes / toggle preview */}
+                            {/* Clickable artwork overlay to open Notes */}
                             <button
                               type="button"
                               onClick={() => {
@@ -5974,19 +5976,19 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                               className="absolute inset-0 z-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#F97316]"
                             />
 
-                            {/* Top Edge Corner Badges + Preview Toggle */}
-                            <div className="pointer-events-none absolute top-3 left-3 right-3 flex items-center justify-between gap-2 z-10">
+                            {/* Minimal Corner Badges + Preview Toggle */}
+                            <div className="pointer-events-none absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2 z-10">
                               <div className="flex items-center gap-1.5 flex-wrap">
                                 <span className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-black uppercase tracking-wider backdrop-blur-md border shadow-xs ${
                                   isPolity
-                                    ? 'bg-[#EA580C]/90 text-white border-orange-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
+                                    ? 'bg-[#EA580C]/92 text-white border-orange-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
                                     : topic.subject === 'Economics'
-                                      ? 'bg-teal-600/90 text-white border-teal-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
-                                      : 'bg-amber-600/90 text-white border-amber-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
+                                      ? 'bg-teal-600/92 text-white border-teal-200/40 dark:bg-[#2DD4BF] dark:text-[#042F2E] dark:border-[#5EEAD4]'
+                                      : 'bg-amber-600/92 text-white border-amber-200/40 dark:bg-[#FCEB3A] dark:text-[#141414] dark:border-[#FCEB3A]'
                                 }`}>
                                   {topic.subject}
                                 </span>
-                                <span className="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold tracking-wide bg-black/60 text-white backdrop-blur-md border border-white/20 tabular-nums">
+                                <span className="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold tracking-wide bg-black/62 text-white backdrop-blur-md border border-white/20 tabular-nums">
                                   {chapterLabel}
                                 </span>
                               </div>
@@ -6010,43 +6012,93 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                                 <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isExpanded ? 'rotate-180' : ''}`} />
                               </button>
                             </div>
-
-                            {/* Transparent Overlaid Chapter Name at Bottom (no opaque box) */}
-                            <div className="ga-poster-caption pointer-events-none absolute inset-x-3.5 bottom-3 z-10">
-                              <div className="ga-poster-caption-bar bg-transparent border-0 shadow-none px-1 py-0.5">
-                                <h4 className="ga-poster-title text-[16px] sm:text-[17px] font-extrabold text-white tracking-tight leading-snug line-clamp-2">
-                                  {topic.title}
-                                </h4>
-                              </div>
-                            </div>
                           </div>
 
-                          {/* Split Action Pills Inside Unified Card Footer */}
-                          <footer className="wc-ga-poster-footer flex items-center justify-between gap-3 px-3.5 py-3 bg-white dark:bg-[#1B1B1B]">
-                            <button
-                              type="button"
-                              onClick={() => {
-                                soundManager.playClick();
-                                openGaModal(topic, 'notes');
-                              }}
-                              className="wc-primary-btn inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-xs sm:text-[13px] font-extrabold tracking-tight border border-[#C2410C]/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.24),0_6px_16px_-6px_rgba(234,88,12,0.45)] transition-all cursor-pointer active:scale-95 min-w-[116px]"
-                            >
-                              <BookOpen className="w-3.5 h-3.5 shrink-0" />
-                              <span>Notes</span>
-                            </button>
+                          {/* Editorial Content Band Below Artwork */}
+                          <div className="flex flex-col flex-1 px-5 pt-4 pb-4 bg-white dark:bg-[#14171D]">
+                            <div className="flex items-start justify-between gap-3">
+                              <div className="min-w-0 space-y-1">
+                                <h4 className="wc-word-title text-[18px] sm:text-[19px] font-extrabold text-slate-900 dark:text-white tracking-tight leading-snug line-clamp-2 group-hover:text-[#EA580C] dark:group-hover:text-[#FCEB3A] transition-colors">
+                                  {cardHeading}
+                                </h4>
+                                {cardSubtitle && (
+                                  <p className="wc-muted-text text-xs sm:text-[13px] font-medium text-slate-500 dark:text-zinc-400 leading-relaxed line-clamp-1">
+                                    {cardSubtitle}
+                                  </p>
+                                )}
+                              </div>
+                            </div>
 
-                            <button
-                              type="button"
-                              onClick={() => {
-                                soundManager.playClick();
-                                openGaModal(topic, 'practice');
-                              }}
-                              className="wc-ga-practice-btn inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-slate-50 dark:bg-[#242424] hover:bg-slate-900 dark:hover:bg-white text-slate-900 dark:text-white hover:text-white dark:hover:text-slate-950 text-xs sm:text-[13px] font-extrabold tracking-tight border border-slate-300/85 dark:border-white/[0.14] hover:border-slate-900 dark:hover:border-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-all cursor-pointer active:scale-95 min-w-[122px] group/prac"
-                            >
-                              <ClipboardCheck className="wc-ga-practice-icon w-3.5 h-3.5 text-[#EA580C] dark:text-[#FCEB3A] group-hover/prac:text-amber-300 dark:group-hover/prac:text-[#EA580C] shrink-0 transition-colors" />
-                              <span>Practice</span>
-                            </button>
-                          </footer>
+                            <div className="mt-2.5 flex items-center flex-wrap gap-2 text-[11px] font-semibold">
+                              <span className="wc-muted-text px-2 py-0.5 rounded-md bg-slate-100 dark:bg-white/[0.06] text-slate-600 dark:text-zinc-300 border border-slate-200/70 dark:border-white/[0.08]">
+                                {topic.keyPoints.length} Modules
+                              </span>
+                              {topic.htmlFileHi && (
+                                <span className="px-2 py-0.5 rounded-md bg-amber-50 dark:bg-amber-400/12 text-amber-800 dark:text-amber-300 border border-amber-200/80 dark:border-amber-400/25">
+                                  EN + हिन्दी
+                                </span>
+                              )}
+                              {topic.quizAnchor && (
+                                <span className="px-2 py-0.5 rounded-md bg-teal-50 dark:bg-teal-400/10 text-teal-800 dark:text-teal-300 border border-teal-200/70 dark:border-teal-400/25">
+                                  PYQ Quiz
+                                </span>
+                              )}
+                            </div>
+
+                            {/* Split Action Pills Footer */}
+                            <footer className="wc-ga-poster-footer mt-auto pt-4 flex items-center justify-between gap-2.5 border-t border-slate-100 dark:border-white/[0.06]">
+                              <div className="flex items-center gap-2">
+                                <button
+                                  type="button"
+                                  onClick={() => {
+                                    soundManager.playClick();
+                                    openGaModal(topic, 'notes');
+                                  }}
+                                  className="wc-primary-btn inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-xs sm:text-[13px] font-extrabold tracking-tight border border-[#C2410C]/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.24),0_6px_16px_-6px_rgba(234,88,12,0.45)] transition-all cursor-pointer active:scale-95 min-w-[108px]"
+                                >
+                                  <BookOpen className="w-3.5 h-3.5 shrink-0" />
+                                  <span>Notes</span>
+                                </button>
+
+                                {topic.htmlFileHi && (
+                                  <button
+                                    type="button"
+                                    onClick={() => {
+                                      soundManager.playClick();
+                                      setIframeLoading(true);
+                                      setInteractiveGaModal({
+                                        url: topic.htmlFile!,
+                                        urlHi: topic.htmlFileHi,
+                                        lang: 'hi',
+                                        sectionHash: '',
+                                        title: topic.title,
+                                        quizAnchor: topic.quizAnchor,
+                                        practiceHtmlFile: topic.practiceHtmlFile,
+                                        mode: 'notes',
+                                      });
+                                    }}
+                                    aria-label={`Open Hindi Notes for ${cardHeading}`}
+                                    title="हिन्दी मास्टर नोट्स खोलें"
+                                    className="inline-flex items-center justify-center px-3.5 py-2.5 rounded-full bg-amber-400/90 hover:bg-amber-300 text-[#1C1917] text-xs font-black border border-amber-500/40 shadow-xs transition-all cursor-pointer active:scale-95"
+                                  >
+                                    <span>हिन्दी</span>
+                                  </button>
+                                )}
+                              </div>
+
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  soundManager.playClick();
+                                  openGaModal(topic, 'practice');
+                                }}
+                                className="wc-ga-practice-btn inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-slate-50 dark:bg-[#1E222B] hover:bg-slate-900 dark:hover:bg-white text-slate-900 dark:text-white hover:text-white dark:hover:text-slate-950 text-xs sm:text-[13px] font-extrabold tracking-tight border border-slate-300/85 dark:border-white/[0.14] hover:border-slate-900 dark:hover:border-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-all cursor-pointer active:scale-95 min-w-[114px] group/prac"
+                              >
+                                <ClipboardCheck className="wc-ga-practice-icon w-3.5 h-3.5 text-[#EA580C] dark:text-[#FCEB3A] group-hover/prac:text-amber-300 dark:group-hover/prac:text-[#EA580C] shrink-0 transition-colors" />
+                                <span>Practice</span>
+                              </button>
+                            </footer>
+                          </div>
 
                           {/* Expandable Key Modules & Mnemonic Preview Drawer */}
                           {isExpanded && renderExpandedDetails(topic, true)}
