@@ -428,6 +428,7 @@ interface GaTopic {
   keyPoints: { label: string; detail: string }[];
   summaryNote: string;
   htmlFile?: string;
+  htmlFileHi?: string;
   chapterTag?: string;
   isInteractiveMasterChapter?: boolean;
   coverImage?: string;
@@ -1833,6 +1834,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 01 • Master Notes',
     chapterTag: 'Economics Masterclass',
     htmlFile: '/study-tools-ga/economics/basics_of_economy.html',
+    htmlFileHi: '/study-tools-ga/economics/basics_of_economy_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/basics-of-economy.jpg',
     quizAnchor: '#quick-quiz',
@@ -2565,12 +2567,31 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const [gaRevealedPoints, setGaRevealedPoints] = useState<Record<string, boolean>>({});
   const [interactiveGaModal, setInteractiveGaModal] = useState<{
     url: string;
+    urlHi?: string;
+    lang?: 'en' | 'hi';
+    sectionHash?: string;
     title: string;
     quizAnchor?: string;
     practiceHtmlFile?: string;
     mode: 'notes' | 'practice';
   } | null>(null);
   const [iframeLoading, setIframeLoading] = useState(true);
+
+  useEffect(() => {
+    const handleGaMessage = (event: MessageEvent) => {
+      if (!event.data || event.data.type !== 'ga-switch-lang') return;
+      const nextLang = event.data.lang === 'hi' ? 'hi' : 'en';
+      const nextHash = typeof event.data.hash === 'string' && event.data.hash.startsWith('#') ? event.data.hash : '';
+      setIframeLoading(true);
+      setInteractiveGaModal(prev => {
+        if (!prev || !prev.urlHi) return prev;
+        if (prev.lang === nextLang && (prev.sectionHash || '') === nextHash) return prev;
+        return { ...prev, lang: nextLang, sectionHash: nextHash, mode: nextHash === prev.quizAnchor ? 'practice' : 'notes' };
+      });
+    };
+    window.addEventListener('message', handleGaMessage);
+    return () => window.removeEventListener('message', handleGaMessage);
+  }, []);
 
   // Background prefetch for instant 0.01s opening of current & future GA interactive capsules
   useEffect(() => {
@@ -2582,6 +2603,13 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
           prefetchLink.href = topic.htmlFile;
           prefetchLink.as = 'document';
           document.head.appendChild(prefetchLink);
+        }
+        if (topic.htmlFileHi) {
+          const prefetchHi = document.createElement('link');
+          prefetchHi.rel = 'prefetch';
+          prefetchHi.href = topic.htmlFileHi;
+          prefetchHi.as = 'document';
+          document.head.appendChild(prefetchHi);
         }
       });
     }
@@ -5571,6 +5599,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               setIframeLoading(true);
               setInteractiveGaModal({
                 url: topic.htmlFile,
+                urlHi: topic.htmlFileHi,
+                lang: 'en',
+                sectionHash: '',
                 title: topic.title,
                 quizAnchor: topic.quizAnchor,
                 practiceHtmlFile: topic.practiceHtmlFile,
@@ -5611,6 +5642,29 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                           <BookOpen className="w-3.5 h-3.5" />
                           <span>Notes</span>
                         </button>
+                        {topic.htmlFileHi && (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              soundManager.playClick();
+                              setIframeLoading(true);
+                              setInteractiveGaModal({
+                                url: topic.htmlFile!,
+                                urlHi: topic.htmlFileHi,
+                                lang: 'hi',
+                                sectionHash: '',
+                                title: topic.title,
+                                quizAnchor: topic.quizAnchor,
+                                practiceHtmlFile: topic.practiceHtmlFile,
+                                mode: 'notes',
+                              });
+                            }}
+                            className="px-3.5 py-2 rounded-full bg-amber-500/15 hover:bg-amber-500/25 text-amber-800 dark:text-amber-300 border border-amber-400/50 text-xs font-extrabold flex items-center justify-center gap-1.5 transition-all cursor-pointer shrink-0"
+                            title="हिन्दी नोट्स खोलें"
+                          >
+                            <span>हिन्दी</span>
+                          </button>
+                        )}
                         {topic.quizAnchor && (
                           <button
                             type="button"
@@ -5960,13 +6014,49 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </h3>
                 <span className="text-[11px] text-amber-300/90 font-medium hidden sm:inline">
                   {interactiveGaModal.mode === 'practice'
-                    ? (interactiveGaModal.practiceHtmlFile ? 'TCS iON CBT Mock Test • Bilingual PYQs' : 'Practice Quiz • SSC PYQs')
-                    : 'Interactive Study Capsule • Hinglish Notes'}
+                    ? (interactiveGaModal.practiceHtmlFile ? 'TCS iON CBT Mock Test • Bilingual PYQs' : (interactiveGaModal.lang === 'hi' ? 'अभ्यास क्विज़ • हिन्दी + English Terms' : 'Practice Quiz • SSC PYQs'))
+                    : (interactiveGaModal.lang === 'hi' ? 'हिन्दी मास्टर नोट्स • English Terms सहित' : 'Interactive Study Capsule • Hinglish Notes')}
                 </span>
               </div>
             </div>
 
             <div className="flex items-center gap-2 shrink-0">
+              {interactiveGaModal.urlHi && (
+                <div className="inline-flex items-center p-0.5 rounded-full bg-white/[0.08] border border-amber-400/40" role="group" aria-label="Switch notes language">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if ((interactiveGaModal.lang || 'en') === 'en') return;
+                      soundManager.playClick();
+                      setIframeLoading(true);
+                      setInteractiveGaModal({ ...interactiveGaModal, lang: 'en', sectionHash: '' });
+                    }}
+                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
+                      (interactiveGaModal.lang || 'en') === 'en'
+                        ? 'bg-amber-400 text-slate-950 shadow-xs'
+                        : 'text-slate-300 hover:text-white'
+                    }`}
+                  >
+                    EN
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (interactiveGaModal.lang === 'hi') return;
+                      soundManager.playClick();
+                      setIframeLoading(true);
+                      setInteractiveGaModal({ ...interactiveGaModal, lang: 'hi', sectionHash: '' });
+                    }}
+                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
+                      interactiveGaModal.lang === 'hi'
+                        ? 'bg-amber-400 text-slate-950 shadow-xs'
+                        : 'text-slate-300 hover:text-white'
+                    }`}
+                  >
+                    हिन्दी
+                  </button>
+                </div>
+              )}
               {(interactiveGaModal.quizAnchor || interactiveGaModal.practiceHtmlFile) && (
                 <div className="inline-flex items-center p-0.5 rounded-full bg-white/[0.08] border border-white/10">
                   <button
@@ -6004,11 +6094,12 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 </div>
               )}
               <a
-                href={interactiveGaModal.mode === 'practice' && interactiveGaModal.practiceHtmlFile
-                  ? interactiveGaModal.practiceHtmlFile
-                  : (interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor
-                    ? `${interactiveGaModal.url}${interactiveGaModal.quizAnchor}`
-                    : interactiveGaModal.url)}
+                href={(() => {
+                  const baseUrl = interactiveGaModal.lang === 'hi' && interactiveGaModal.urlHi ? interactiveGaModal.urlHi : interactiveGaModal.url;
+                  if (interactiveGaModal.mode === 'practice' && interactiveGaModal.practiceHtmlFile) return interactiveGaModal.practiceHtmlFile;
+                  if (interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor) return `${baseUrl}${interactiveGaModal.quizAnchor}`;
+                  return interactiveGaModal.sectionHash ? `${baseUrl}${interactiveGaModal.sectionHash}` : baseUrl;
+                })()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 text-slate-200 text-xs font-medium transition-colors"
@@ -6045,12 +6136,17 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               </div>
             )}
             <iframe
-              key={`${interactiveGaModal.url}:${interactiveGaModal.mode}`}
-              src={interactiveGaModal.mode === 'practice' && interactiveGaModal.practiceHtmlFile
-                ? `${interactiveGaModal.practiceHtmlFile}?theme=${document.documentElement.classList.contains('dark') ? 'dark' : 'light'}`
-                : (interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor
-                  ? `${interactiveGaModal.url}${interactiveGaModal.quizAnchor}`
-                  : interactiveGaModal.url)}
+              key={`${interactiveGaModal.url}:${interactiveGaModal.lang || 'en'}:${interactiveGaModal.mode}:${interactiveGaModal.sectionHash || ''}`}
+              src={(() => {
+                const baseUrl = interactiveGaModal.lang === 'hi' && interactiveGaModal.urlHi ? interactiveGaModal.urlHi : interactiveGaModal.url;
+                if (interactiveGaModal.mode === 'practice' && interactiveGaModal.practiceHtmlFile) {
+                  return `${interactiveGaModal.practiceHtmlFile}?theme=${document.documentElement.classList.contains('dark') ? 'dark' : 'light'}`;
+                }
+                if (interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor) {
+                  return `${baseUrl}${interactiveGaModal.quizAnchor}`;
+                }
+                return interactiveGaModal.sectionHash ? `${baseUrl}${interactiveGaModal.sectionHash}` : baseUrl;
+              })()}
               title={interactiveGaModal.title}
               onLoad={() => setIframeLoading(false)}
               className="w-full h-full border-none"
