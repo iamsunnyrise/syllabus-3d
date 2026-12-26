@@ -1325,6 +1325,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 07 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/president_and_vice_president.html',
+    htmlFileHi: '/study-tools-ga/polity/president_and_vice_president_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/president-vice-president.jpg',
     quizAnchor: '#quiz-section',
