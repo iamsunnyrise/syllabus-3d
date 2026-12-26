@@ -2045,6 +2045,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/monetary_policy.html',
     htmlFileHi: '/study-tools-ga/economics/monetary_policy_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/monetary-policy.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Balance Sheet, NDTL & Reserves', detail: 'Deposits = Liabilities (Demand: Saving/Current; Time: FD/RD); Loans = Assets. NDTL = deposits excl. interbank holdings. CRR = cash ONLY with RBI (₹0 int.). SLR = cash/gold/G-Secs with bank itself.' },
@@ -2067,6 +2068,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/balance_of_payments.html',
     htmlFileHi: '/study-tools-ga/economics/balance_of_payments_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/balance-of-payments.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. BoP Tree & Current Account', detail: 'Visible (Goods) + Invisible (Services) + Unilateral Transfers (Remittances/Aid). India #1 remittances (#2 Mexico). Top 5: USA 27.7%, UAE 19.2%, UK 10.8%, Saudi 6.7%, Singapore 6.6%.' },
@@ -2089,6 +2091,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/poverty.html',
     htmlFileHi: '/study-tools-ga/economics/poverty_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/poverty-and-indices.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Types & Agency', detail: 'Absolute, Relative & Subjective poverty. Estimated by NITI Aayog task force using NSSO (MoSPI) data.' },
@@ -2111,6 +2114,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/economic_policies_1991_reforms.html',
     htmlFileHi: '/study-tools-ga/economics/economic_policies_1991_reforms_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/economic-policies-1991-reforms.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Basel I, II & III', detail: 'BCBS/BIS (Basel, Switzerland). CRAR = (Tier 1+2)/RWA × 100. Basel I (1988), II (2004, 3 pillars), III (2010).' },
@@ -2133,6 +2137,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/five_year_plans.html',
     htmlFileHi: '/study-tools-ga/economics/five_year_plans_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/five-year-plans.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Pre-1950 Plans & PC/NDC', detail: 'Visvesvaraya (1934), NPC (1938), Bombay (1944), Gandhian (1944), People Plan (1945, M.N. Roy), Sarvodaya (1950, JP). PC (Mar 1950), NDC (6 Aug 1952).' },
