@@ -1360,14 +1360,14 @@ const GA_TOPICS: GaTopic[] = [
     coverImage: '/ga-covers/parliament-part-1.jpg',
     quizAnchor: '#quiz-section',
     keyPoints: [
-      { label: '01. Art 79 & 80: Parliament & RS', detail: 'Westminster model (UK). Parliament = President + LS + RS. 1st sitting both: 13 May 1952. RS max 250 (238 elected via PR+STV from S. Africa + 12 nominated LISAS from Ireland). Complete 31 States/UTs seats.' },
-      { label: '02. 2014 Elections (FPTP) & Art 81 (LS)', detail: 'FPTP example: BSP ~4.2% vote share = 0 seats, AIADMK 3.27% = 37 seats. LS max 550 (530 states + 20 UTs); Anglo-Indians (Art 331) removed by 104th CAA 2019. Carpet symbolism: Green (LS - Agriculture/Grassroots), Red (RS - Royalty/Freedom Sacrifices). All 36 States/UTs seats.' },
-      { label: '03. Art 82, 83 & 84: Delimitation & Terms', detail: '4 Delimitation Acts (1952, 1962, 1972, 2002); 84th CA 2001 froze seats till 2026. RS permanent, 1/3rd retire every 2 yrs, 6 yr term (RPA 1951, 2003 state elector rule removed). LS 5 yrs (max 6 mo gap). Min age: RS 30 yrs, LS 25 yrs.' },
-      { label: '04. Art 85: Sessions, Motions & Questions', detail: '3 Sessions: Budget (longest), Monsoon, Winter (shortest). 11 AM-12 PM: Question Hour (Starred=Oral+Suppl, Unstarred=Written, Short Notice 10 days). 12-1 PM: Zero Hour. Adjournment Motion (50 members). Censure vs No-Confidence Motion.' },
-      { label: '05. Art 86-99: Address & Presiding Officers', detail: 'Art 87 Motion of Thanks. Art 88 AG speaks without vote. RS: Chairman (VP, not member) & Dy Chairman (Art 89-92, Effective majority removal, PT Usha in panel). LS: Speaker (G.V. Mavalankar) & Dy Speaker (M.A. Ayyangar). Protem Speaker: Bhartruhari Mehtab (2024).' },
-      { label: '06. Art 100-106 & Art 73: Quorum & Privileges', detail: 'Art 100: Quorum 1/10th, Casting vote only. Art 101: 60 days absence vacancy. Art 102: Disqualifications (10th Schedule Defection, 2/3rd merger exception 91st CA, Kihoto Hollohan 1992). Art 104: ₹500/day penalty. Art 105: 40 days civil arrest immunity. Art 73: Union Executive power.' }
+      { label: '01. Art 79 & New Parliament Building', detail: 'Westminster (UK), 1954 Hindi names. RS (3 Apr 1952), LS (17 Apr 1952), 1st sit (13 May 1952). New triangular 4-story complex (May 28, 2023, Bimal Patel): Gaja (N), Ashva (S), Garuda (E); Peacock (LS) & Lotus (RS).' },
+      { label: '02. Art 80–81: All 30 RS & 36 LS Seats', detail: 'RS: 250 max / 245 present (233E+12N LISAS, open ballot, S. Africa/Ireland). LS: 550 max / 543E (104th CA 2019 removed Anglo-Indians Art 331). Colors: Green (LS), Red (RS).' },
+      { label: '03. Art 82–85: Delimitation & Motions', detail: '4 Acts (1952/62/72/2002); 84th CA till 2026; 12th LS shortest (13m 4d); 2003 RS elector rule removed. Sessions, Adjournment Motion (50 MPs), Closure, Call Attention, Point of Order (no debate), Censure vs No-Confidence.' },
+      { label: '04. Questions & Art 86–88', detail: 'Starred (Green/oral), Unstarred (White/written), Short Notice (Pink/10d). 11–12 Question Hr, 12–1 Zero Hr. Art 87 (1 Apr–31 Mar). Art 88 (AG no vote; RS PM cannot vote on LS No-Confidence).' },
+      { label: '05. Officers (Art 89–98) & Secretariat', detail: 'RS: Harivansh Narayan Singh, Panel max 6. LS: Mavalankar, Ayyangar, Meira Kumar, no Dy Speaker since 2019, IPG, Panel max 10, Art 96 no casting vote, Cabinet Secretariat (5 functions).' },
+      { label: '06. Art 99–106: Quorum, RPA, Whip & Privileges', detail: 'Pro-tem: Bhartruhari Mahtab (18th LS), Somnath Chatterjee caption. Quorum 1/10th, 60d absent, RPA Sec 8(1–3), Whip 15d (2/3rd 91st CA), Art 103 (EC) vs Kihoto Hollohan, ₹500/day, 40d civil immunity vs Art 361.' }
     ],
-    summaryNote: 'Trick for Ages: LS 25, RS 30, Pres 35. Quorum: 1/10th. Penalty: ₹500/day. Top LS Seats: UP (80) > MH (48) > WB (42) > BR (40) > TN (39). Defection review: Kihoto Hollohan (1992).'
+    summaryNote: 'Lectures 13 & 14 Complete: 12 Modules, 4 Diagrams, 30 MCQs — Bimal Patel (3 Gates, Peacock/Lotus), 30 RS + 36 LS seats, 12th LS (13m 4d), Question Colors, Harivansh, IPG, Cabinet Sec., RPA Sec 8(1–3) & Art 105 vs 361.'
   },
   {
     id: 'ga-polity-parliament-part2',
