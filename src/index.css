@@ -6864,6 +6864,63 @@ html.dark .eco-roadmap-shell {
   box-shadow: 0 28px 60px -26px rgba(0, 0, 0, 0.85);
 }
 
+/* Polity Constitutional Palette Overrides */
+.eco-roadmap-shell[data-subject="polity"] {
+  background:
+    radial-gradient(circle at 16% 6%, rgba(194, 94, 10, 0.11), transparent 36%),
+    radial-gradient(circle at 84% 26%, rgba(185, 28, 74, 0.07), transparent 38%),
+    radial-gradient(circle at 20% 78%, rgba(29, 78, 216, 0.08), transparent 38%),
+    radial-gradient(rgba(15, 23, 42, 0.055) 1px, transparent 1px),
+    linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%);
+  background-size: auto, auto, auto, 24px 24px, auto;
+}
+
+html.warm-cream .eco-roadmap-shell[data-subject="polity"] {
+  background:
+    radial-gradient(circle at 16% 6%, rgba(194, 94, 10, 0.13), transparent 36%),
+    radial-gradient(circle at 84% 26%, rgba(185, 28, 74, 0.08), transparent 38%),
+    radial-gradient(rgba(120, 88, 36, 0.09) 1px, transparent 1px),
+    linear-gradient(180deg, #FBF2E0 0%, #FDF7EA 100%);
+  background-size: auto, auto, 24px 24px, auto;
+}
+
+html.dark .eco-roadmap-shell[data-subject="polity"] {
+  background:
+    radial-gradient(circle at 14% 4%, rgba(217, 119, 6, 0.17), transparent 34%),
+    radial-gradient(circle at 88% 28%, rgba(225, 29, 72, 0.12), transparent 36%),
+    radial-gradient(circle at 20% 62%, rgba(37, 99, 235, 0.14), transparent 36%),
+    radial-gradient(circle at 82% 84%, rgba(13, 148, 136, 0.12), transparent 36%),
+    radial-gradient(rgba(148, 163, 184, 0.085) 1px, transparent 1px),
+    linear-gradient(180deg, #131218 0%, #0B0D12 100%);
+  background-size: auto, auto, auto, auto, 26px 26px, auto;
+}
+
+.eco-roadmap-shell[data-subject="polity"] .eco-roadmap-kicker {
+  color: #B45309;
+}
+
+html.dark .eco-roadmap-shell[data-subject="polity"] .eco-roadmap-kicker {
+  color: #FBBF24;
+}
+
+.eco-roadmap-shell[data-subject="polity"] .eco-mastery-ring-fill {
+  stroke: #D97706;
+}
+
+html.dark .eco-roadmap-shell[data-subject="polity"] .eco-mastery-ring-fill {
+  stroke: #FBBF24;
+}
+
+.eco-roadmap-shell[data-subject="polity"] .eco-continue-btn {
+  background: linear-gradient(135deg, #C25E0A 0%, #9F1239 100%);
+  box-shadow: 0 8px 20px -8px rgba(194, 94, 10, 0.65);
+}
+
+.eco-roadmap-shell[data-subject="polity"] .eco-phase-tab.is-active {
+  background: var(--tab-accent, #B45309);
+  box-shadow: 0 6px 16px -6px rgba(180, 83, 9, 0.55);
+}
+
 .eco-roadmap-ambient {
   position: absolute;
   inset: 0;
