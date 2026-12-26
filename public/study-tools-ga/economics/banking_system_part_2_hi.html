@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>बैंकिंग प्रणाली (Part-2) — तरलता, मुद्रा आपूर्ति M0–M4, NPA, बैड बैंक व IBC हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.83rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.3;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.45rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.45rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-vault"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 09</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">बैंकिंग प्रणाली (Part-2) <span class="text-gold text-sm font-semibold">(Liquidity, M0–M4 &amp; NPA)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/banking_system_part_2.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="तरलता, M3, NPA, IBC..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        बैंकिंग प्रणाली <span class="text-gold underline decoration-olive">Part-2</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        तरलता का क्रम (<strong class="text-gold">नकद &gt; सोना &gt; चेक &gt; बॉन्ड</strong>), जमा (देयता) बनाम ऋण (परिसंपत्ति) एवं स्प्रेड, कीन्स का <strong class="text-gold">तरलता पसंद सिद्धांत व तरलता जाल</strong>, मितव्ययिता का विरोधाभास, तकनीकी मंदी, <strong class="text-gold">CDR व M0–M4 मौद्रिक समुच्चय</strong>, <strong class="text-gold">NPA (अवमानक / संदिग्ध / हानि)</strong>, बैड बैंक (NARCL/IDRCL व हेयरकट), <strong class="text-gold">SARFAESI 2002</strong> एवं <strong class="text-gold">IBC 2016 (NCLT/NCLAT)</strong> तक!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">M3: <strong>व्यापक मुद्रा</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">NPA: <strong>&gt; 90 दिन</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ प्रश्न</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-14 h-14 mx-auto mb-2.5 rounded-full bg-dark text-gold flex items-center justify-center text-2xl border-2 border-olive">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dark">अध्याय 09 • बैंकिंग-2</h3>
+                    <p class="text-xs text-olive font-bold mt-0.5">तरलता, NPA एवं कानून</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold mb-3">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">आधार मुद्रा</span><span class="font-extrabold">M0</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">व्यापक मुद्रा</span><span class="font-extrabold">M3</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">SARFAESI</span><span class="font-extrabold">अधि. 2002</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">IBC स्थगन</span><span class="font-extrabold">180 दिन</span></div>
+                    </div>
+                    <a href="/study-tools-ga/economics/banking_system_part_2.html" onclick="return switchLanguage(event, 'en', this.href)" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-language"></i> English Notes पर जाएँ →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब (Quick Navigation)</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 5 आरेख + 20 प्रश्न</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">तरलता, बैंक व स्प्रेड</h3><p class="text-olive mt-1">नकद&gt;सोना&gt;चेक&gt;बॉन्ड + देयता/परिसंपत्ति आरेख</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">तरलता पसंद व 3 उद्देश्य</h3><p class="text-olive mt-1">कीन्स, कैम्ब्रिज व मुद्रा रखने के कारण</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">तरलता जाल व विरोधाभास</h3><p class="text-olive mt-1">Ms वक्र, क्षैतिज जाल व मितव्ययिता सिद्धांत</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">मंदी व मुद्रा के प्रकार</h3><p class="text-olive mt-1">2 तिमाही, CRR/NDTL, POSB व CDR सूत्र</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">मौद्रिक समुच्चय (M0–M4)</h3><p class="text-olive mt-1">उच्च शक्ति, संकीर्ण एवं व्यापक मुद्रा</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">बैंक परिसंपत्तियाँ व NPA</h3><p class="text-olive mt-1">नियमित, तनावग्रस्त व NPA समयरेखा आरेख</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">बैड बैंक एवं हेयरकट</h3><p class="text-olive mt-1">NARCL, IDRCL व 60% हेयरकट उदाहरण</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">SARFAESI 2002 व IBC 2016</h3><p class="text-olive mt-1">दोहरी तुलन-पत्र, CIRP, NCLT व NCLAT</p></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर, तरलता जाल, M0–M4, NPA, NARCL व IBC प्रश्न</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold shrink-0"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: तरलता, बैंक कार्यप्रणाली व स्प्रेड -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01–02 • बैंकिंग की मूल कार्यप्रणाली</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">तरलता <span class="hi-term">(Liquidity)</span>, बैंक कार्यप्रणाली एवं ब्याज दर अंतर <span class="hi-term">(Spread)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-5 items-center text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">तरलता क्या है? <span class="hi-term">(Liquidity)</span></strong>
+                    <p>• किसी संपत्ति को बिना उसके मूल्य में गिरावट के आसानी से नकदी में बदलने की क्षमता (विनिमय की गति व सुगमता मापती है)।</p>
+                    <p>• <strong>धन (नकदी)</strong> की तरलता सबसे अधिक होती है क्योंकि यह पहले से नकदी रूप में है।</p>
+                    <p>• <strong>माँग जमा (Demand Deposit)</strong> अवधि जमा (Term Deposit) से अधिक तरल होती है।</p>
+                    <p>• <strong>वस्तु विनिमय प्रणाली की सीमाएँ:</strong> आवश्यकताओं का दोहरा संयोग, विभाज्यता का अभाव, मूल्य के संचय का अभाव।</p>
+                </div>
+                <!-- DIAGRAM 01: LIQUIDITY ORDER -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-bolt text-gold"></i> आरेख 01 • तरलता का क्रम (उच्चतम → निम्नतम)</span>
+                    <svg viewBox="0 0 420 98" class="eco-diagram-svg" role="img" aria-label="तरलता का घटता क्रम: नकद से अधिक सोना, चेक, बॉन्ड">
+                        <rect x="0" y="0" width="420" height="98" rx="8" fill="#FFFDF8"/>
+                        <rect x="12" y="20" width="80" height="58" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.8"/>
+                        <text x="52" y="45" text-anchor="middle" font-size="11" font-weight="800" fill="#047857">नकद</text>
+                        <text x="52" y="63" text-anchor="middle" font-size="7.4" font-weight="700" fill="#38370D">(100% तरल)</text>
+                        <text x="105" y="54" text-anchor="middle" font-size="16" font-weight="800" fill="#38370D">&gt;</text>
+
+                        <rect x="118" y="20" width="80" height="58" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+                        <text x="158" y="45" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">सोना</text>
+                        <text x="158" y="63" text-anchor="middle" font-size="7.4" font-weight="700" fill="#38370D">(उच्च)</text>
+                        <text x="211" y="54" text-anchor="middle" font-size="16" font-weight="800" fill="#38370D">&gt;</text>
+
+                        <rect x="224" y="20" width="80" height="58" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.8"/>
+                        <text x="264" y="45" text-anchor="middle" font-size="11" font-weight="800" fill="#0369A1">चेक</text>
+                        <text x="264" y="63" text-anchor="middle" font-size="7.3" font-weight="700" fill="#38370D">(क्लियरिंग समय)</text>
+                        <text x="317" y="54" text-anchor="middle" font-size="16" font-weight="800" fill="#38370D">&gt;</text>
+
+                        <rect x="330" y="20" width="80" height="58" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.8"/>
+                        <text x="370" y="45" text-anchor="middle" font-size="10.4" font-weight="800" fill="#B91C1C">बॉन्ड/बंधपत्र</text>
+                        <text x="370" y="63" text-anchor="middle" font-size="7.3" font-weight="700" fill="#38370D">(निश्चित अवधि)</text>
+                    </svg>
+                </div>
+            </div>
+            <!-- DIAGRAM 02: HOW BANKS WORK (DEPOSIT LIABILITY & LOAN ASSET) -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-building-columns text-gold"></i> आरेख 02 • बैंक की कार्यप्रणाली: जमा (देयता) और ऋण (परिसंपत्ति)</span>
+                <svg viewBox="0 0 680 188" class="eco-diagram-svg" role="img" aria-label="वाणिज्यिक बैंक कार्यप्रणाली: जमाकर्ता की जमा बैंक की देयता है (बचत खाता 3-4% मांग जमा, FD 6-7% समय जमा) और दिया गया ऋण बैंक की परिसंपत्ति है">
+                    <rect x="0" y="0" width="680" height="188" rx="8" fill="#FFFDF8"/>
+                    <!-- Top flow -->
+                    <rect x="16" y="34" width="96" height="48" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                    <text x="64" y="56" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0369A1">जमाकर्ता</text>
+                    <text x="64" y="72" text-anchor="middle" font-size="7.3" font-weight="600" fill="#38370D">नकदी जमा करता</text>
+                    <path d="M112,58 H132" stroke="#B91C1C" stroke-width="2.5"/>
+
+                    <rect x="132" y="24" width="144" height="68" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.8"/>
+                    <text x="204" y="42" text-anchor="middle" font-size="8.6" font-weight="800" fill="#B91C1C">बैंक की देयता (Liability)</text>
+                    <text x="204" y="59" text-anchor="middle" font-size="9.1" font-weight="800" fill="#38370D">जमा राशि (Deposit)</text>
+                    <text x="204" y="76" text-anchor="middle" font-size="7.2" font-weight="600" fill="#B91C1C">ग्राहकों को वापस करनी होती है</text>
+                    <path d="M276,58 H296" stroke="#38370D" stroke-width="2.5"/>
+
+                    <rect x="296" y="20" width="108" height="76" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2.4"/>
+                    <text x="350" y="50" text-anchor="middle" font-size="16" font-weight="800" fill="#FDE68A">₹</text>
+                    <text x="350" y="69" text-anchor="middle" font-size="8.6" font-weight="800" fill="#FAEED9">वाणिज्यिक</text>
+                    <text x="350" y="83" text-anchor="middle" font-size="8.6" font-weight="800" fill="#FDE68A">बैंक (Bank)</text>
+                    <path d="M404,58 H424" stroke="#047857" stroke-width="2.5"/>
+
+                    <rect x="424" y="24" width="144" height="68" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.8"/>
+                    <text x="496" y="42" text-anchor="middle" font-size="8.5" font-weight="800" fill="#047857">बैंक की परिसंपत्ति (Asset)</text>
+                    <text x="496" y="59" text-anchor="middle" font-size="9.1" font-weight="800" fill="#38370D">ऋण (Loan)</text>
+                    <text x="496" y="76" text-anchor="middle" font-size="7.2" font-weight="600" fill="#047857">ब्याज के रूप में आय मिलती है</text>
+                    <path d="M568,58 H586" stroke="#047857" stroke-width="2.5"/>
+
+                    <rect x="586" y="34" width="78" height="48" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                    <text x="625" y="56" text-anchor="middle" font-size="8.6" font-weight="800" fill="#92400E">उधारकर्ता</text>
+                    <text x="625" y="71" text-anchor="middle" font-size="7.1" font-weight="600" fill="#38370D">ब्याज चुकाता</text>
+
+                    <!-- Bottom breakdown -->
+                    <path d="M204,92 V108" stroke="#B91C1C" stroke-width="1.8"/>
+                    <rect x="18" y="108" width="166" height="66" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.4"/>
+                    <text x="101" y="126" text-anchor="middle" font-size="8.6" font-weight="800" fill="#38370D">बचत खाता (Saving)</text>
+                    <text x="101" y="142" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">3–4% ब्याज दर</text>
+                    <text x="101" y="159" text-anchor="middle" font-size="7.8" font-weight="800" fill="#0369A1">माँग जमा (Demand)</text>
+
+                    <rect x="196" y="108" width="166" height="66" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.4"/>
+                    <text x="279" y="126" text-anchor="middle" font-size="8.6" font-weight="800" fill="#38370D">सावधि जमा / FD</text>
+                    <text x="279" y="142" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">6–7% ब्याज दर</text>
+                    <text x="279" y="159" text-anchor="middle" font-size="7.8" font-weight="800" fill="#B91C1C">समय / मियादी जमा</text>
+
+                    <rect x="380" y="108" width="284" height="66" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                    <text x="522" y="127" text-anchor="middle" font-size="9" font-weight="800" fill="#FDE68A">स्प्रेड / ब्याज दर अंतर (बैंक लाभ)</text>
+                    <text x="522" y="146" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FAEED9">स्प्रेड = ऋण ब्याज दर − जमा ब्याज दर</text>
+                    <text x="522" y="163" text-anchor="middle" font-size="8.2" font-weight="700" fill="#86EFAC">उदा.: 9% (ऋण) − 4% (जमा) = 5% स्प्रेड</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 02: तरलता पसंद सिद्धांत, कैम्ब्रिज दृष्टिकोण व 3 उद्देश्य -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02–03 • मुद्रा की माँग के सिद्धांत</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">तरलता पसंद सिद्धांत, कैम्ब्रिज दृष्टिकोण एवं 3 उद्देश्य</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <strong class="text-dark block text-sm mb-1">तरलता पसंद सिद्धांत <span class="hi-term">(Liquidity Preference Theory)</span></strong>
+                    <p>जॉन मेनार्ड कीन्स ने अपनी प्रसिद्ध पुस्तक <strong>'The General Theory of Employment, Interest and Money' (1936)</strong> में दिया — ब्याज दरें केवल बचत और निवेश के बजाय <strong>मुद्रा की माँग और आपूर्ति</strong> द्वारा निर्धारित होती हैं।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                    <strong class="text-dark block text-sm mb-1">कैम्ब्रिज नकद शेष दृष्टिकोण <span class="hi-term">(Cambridge Approach)</span></strong>
+                    <p><strong class="quiz-item">मार्शल, पीगू और कीन्स</strong> द्वारा विकसित — मुद्रा का मूल्य केवल लेनदेन के वेग के बजाय <strong>नकद शेष (मूल्य के संचय के रूप में)</strong> रखने की माँग से निर्धारित होता है।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-emerald-600"><strong class="text-dark block mb-1">1. लेन-देन का उद्देश्य <span class="hi-term">(Transaction)</span></strong><p>नियमित खरीदारी जैसे किराना, परिवहन या बिलों के भुगतान हेतु नकद रखना।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-600"><strong class="text-dark block mb-1">2. एहतियाती उद्देश्य <span class="hi-term">(Precautionary)</span></strong><p>अप्रत्याशित या आपातकालीन खर्च — जैसे बीमारी, दुर्घटनाएँ या अचानक वित्तीय ज़रूरत।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600 bg-gold/15"><strong class="text-dark block mb-1">3. सट्टा उद्देश्य <span class="hi-term">(Speculative — कीन्स द्वारा)</span></strong><p>निवेश अवसरों का लाभ उठाने या नुकसान से बचने हेतु नकद रखना (जैसे बाज़ार गिरने पर स्टॉक्स खरीदना)।</p></div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-olive flex flex-col md:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+                <div class="space-y-1">
+                    <strong class="text-dark block">मुद्रा की काल्पनिक / सट्टा माँग बनाम ब्याज दर (विपरीत संबंध!)</strong>
+                    <p>• <strong>परिदृश्य A (ब्याज दरें बढ़ती हैं ↑):</strong> लोग नकद रखने के बजाय बॉन्ड व वित्तीय संपत्तियों में निवेश करते हैं → सट्टा माँग <strong>घटती है ↓</strong>।</p>
+                    <p>• <strong>परिदृश्य B (ब्याज दरें घटती हैं ↓):</strong> निवेश पर प्रतिफल कम → लोग अधिक नकद रखते हैं → सट्टा माँग <strong>बढ़ती है ↑</strong>।</p>
+                </div>
+                <div class="eco-formula shrink-0">मुद्रा की सट्टा माँग ∝ <span class="eco-frac"><span class="eco-frac-num">1</span><span class="eco-frac-den">ब्याज दर</span></span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: सट्टा माँग वक्र, तरलता जाल व मितव्ययिता का विरोधाभास -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03 • अत्यंत निम्न ब्याज दर क्षेत्र</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">तरलता जाल <span class="hi-term">(Liquidity Trap)</span> एवं मितव्ययिता का विरोधाभास</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mb-4">
+                <!-- DIAGRAM 03: SPECULATIVE DEMAND FORMULA CURVE -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-chart-line text-gold"></i> आरेख 03 • मुद्रा की सट्टा माँग वक्र (r<sub>max</sub> से r<sub>min</sub>)</span>
+                    <svg viewBox="0 0 380 220" class="eco-diagram-svg" role="img" aria-label="मुद्रा की सट्टा मांग वक्र अधिकतम ब्याज दर r max से न्यूनतम ब्याज दर r min तक">
+                        <rect x="0" y="0" width="380" height="220" rx="8" fill="#FFFDF8"/>
+                        <line x1="62" y1="180" x2="345" y2="180" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="62" y1="180" x2="62" y2="24" stroke="#38370D" stroke-width="2.2"/>
+                        <!-- r_min horizontal asymptote -->
+                        <line x1="62" y1="146" x2="338" y2="146" stroke="#8D7A02" stroke-width="1.4" stroke-dasharray="5 4"/>
+                        <!-- Curve -->
+                        <path d="M62,46 C96,104 176,142 332,145" fill="none" stroke="#1D4ED8" stroke-width="3"/>
+                        <text x="54" y="50" text-anchor="end" font-size="10" font-weight="800" fill="#38370D">r<tspan dy="2" font-size="7.2">max</tspan><tspan dy="-2"></tspan></text>
+                        <text x="54" y="150" text-anchor="end" font-size="10" font-weight="800" fill="#38370D">r<tspan dy="2" font-size="7.2">min</tspan><tspan dy="-2"></tspan></text>
+                        <text x="206" y="88" text-anchor="middle" font-size="10.2" font-weight="800" fill="#1D4ED8">M<tspan dy="2" font-size="7.4">s</tspan><tspan dy="-2"> = (r</tspan><tspan dy="2" font-size="7.2">max</tspan><tspan dy="-2"> − r) / (r − r</tspan><tspan dy="2" font-size="7.2">min</tspan><tspan dy="-2">)</tspan></text>
+                        <text x="204" y="202" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">मुद्रा की सट्टा माँग (M<tspan dy="2" font-size="7.2">s</tspan><tspan dy="-2">)</tspan></text>
+                        <text x="22" y="102" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D" transform="rotate(-90 22 102)">ब्याज दर (r)</text>
+                    </svg>
+                </div>
+                <!-- DIAGRAM 04: LIQUIDITY TRAP -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-wave-square text-gold"></i> आरेख 04 • तरलता जाल (पूर्णतः लोचदार / क्षैतिज वक्र)</span>
+                    <svg viewBox="0 0 380 220" class="eco-diagram-svg" role="img" aria-label="तरलता अधिमान वक्र 3 प्रतिशत ब्याज दर के पास क्षैतिज होकर तरलता जाल दर्शाता है जहाँ मुद्रा की मांग अनंत लोचदार है">
+                        <rect x="0" y="0" width="380" height="220" rx="8" fill="#FFFDF8"/>
+                        <line x1="62" y1="180" x2="345" y2="180" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="62" y1="180" x2="62" y2="24" stroke="#38370D" stroke-width="2.2"/>
+                        <!-- Y ticks -->
+                        <g font-size="8.2" font-weight="700" fill="#38370D" text-anchor="end">
+                            <text x="54" y="42">15</text><text x="54" y="70">12</text><text x="54" y="98">9</text>
+                            <text x="54" y="126">6</text><text x="54" y="152">3</text><text x="54" y="182">0</text>
+                        </g>
+                        <!-- Curve flattening horizontally at r=3% -->
+                        <path d="M68,38 C78,108 116,144 196,149 L336,149" fill="none" stroke="#B91C1C" stroke-width="3.2"/>
+                        <rect x="196" y="132" width="136" height="32" rx="6" fill="#FEE2E2" fill-opacity="0.55"/>
+                        <text x="264" y="124" text-anchor="middle" font-size="9.8" font-weight="800" fill="#B91C1C">तरलता जाल (Trap)</text>
+                        <text x="264" y="169" text-anchor="middle" font-size="7.7" font-weight="700" fill="#38370D">अनंत / पूर्णतः लोचदार (L)</text>
+                        <text x="204" y="202" text-anchor="middle" font-size="9.2" font-weight="800" fill="#38370D">मुद्रा की सट्टा माँग</text>
+                        <text x="20" y="104" text-anchor="middle" font-size="9.2" font-weight="800" fill="#38370D" transform="rotate(-90 20 104)">ब्याज की दर (%)</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1">
+                    <strong class="text-dark block">तरलता जाल की विशेषताएँ <span class="hi-term">(Liquidity Trap)</span></strong>
+                    <p>• ब्याज दरें बहुत कम होती हैं → उपभोक्ता निवेश/खर्च के बजाय नकदी जमा करना पसंद करते हैं।<br>• <strong>अनंत लोच:</strong> तरलता अधिमान वक्र <strong>क्षैतिज (पूर्णतः लोचदार)</strong> हो जाता है।<br>• <strong class="quiz-item">मौद्रिक नीति की विफलता:</strong> RBI द्वारा मुद्रा आपूर्ति बढ़ाने पर भी लोग भविष्य में बेहतर दरों की उम्मीद में अतिरिक्त नकदी अपने पास जमा रखते हैं।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1">
+                    <strong class="text-dark block">मितव्ययिता का विरोधाभास <span class="hi-term">(Paradox of Thrift — कीनेसियन)</span></strong>
+                    <p>आर्थिक मंदी के दौरान व्यक्तिगत रूप से अधिक <strong>बचत (मितव्ययिता)</strong> करने से उपभोग घटता है → व्यापार राजस्व कम होता है → आय गिरती है → सामूहिक रूप से <strong>समग्र माँग व कुल बचत दोनों कम</strong> हो जाती हैं!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: मंदी की स्थिति व अर्थव्यवस्था में मुद्रा के प्रकार -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04 • आर्थिक मंदी एवं मुद्रा के घटक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मंदी की स्थिति <span class="hi-term">(Recession)</span> एवं अर्थव्यवस्था में मुद्रा के प्रकार</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 mb-5 text-xs sm:text-sm space-y-1.5">
+                <strong class="text-dark block text-sm">तकनीकी मंदी (Technical Recession): GDP वृद्धि दर लगातार <span class="quiz-item">दो तिमाहियों (6 महीने)</span> तक ऋणात्मक</strong>
+                <p><strong>5 मुख्य लक्षण:</strong> (1) समग्र माँग में गिरावट &nbsp;|&nbsp; (2) उत्पादन में कमी &nbsp;|&nbsp; (3) बेरोज़गारी में वृद्धि &nbsp;|&nbsp; (4) निवेश और आय में गिरावट &nbsp;|&nbsp; (5) कीमतों में गिरावट (अपस्फीति / Deflation)।</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">1. प्रचलन में मुद्रा</strong><p>• <strong>बैंकों के पास मुद्रा:</strong> दैनिक कार्यों हेतु रखी गई।<br>• <strong>जनता के पास मुद्रा:</strong> व्यय के लिए उपलब्ध।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block mb-1">2. बैंकों में जमा</strong><p>• <strong>माँग जमा:</strong> कभी भी निकासी (<em>बचत व चालू खाते</em>)।<br>• <strong>अवधि जमा:</strong> निश्चित अवधि (<em>सावधि / आवर्ती जमा</em>)।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15"><strong class="text-dark block mb-1">3. भारतीय रिज़र्व बैंक (RBI) में जमा</strong><p>• <strong>RBI के पास बैंक जमा (CRR):</strong> बैंक की शुद्ध माँग व समय देनदारियों <strong>(NDTL)</strong> का अनिवार्य %।<br>• <strong>अन्य जमा:</strong> सरकारी संस्थाएँ, विदेशी केंद्रीय बैंक, अंतरराष्ट्रीय संगठन व कुछ निजी संस्थाएँ।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">4. डाक जमा</strong><p>बैंक जमा के समान, लेकिन इन्हें <strong>डाकघर बचत बैंक (POSB)</strong> द्वारा प्रबंधित किया जाता है।</p></div>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-3 p-3.5 rounded-xl bg-cream border-2 border-olive">
+                <strong class="text-sm text-dark">मुद्रा जमा अनुपात (CDR):</strong>
+                <div class="eco-formula">CDR = <span class="eco-frac"><span class="eco-frac-num">जनता द्वारा धारित मुद्रा</span><span class="eco-frac-den">जनता द्वारा जमा की गई राशि</span></span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: मौद्रिक समुच्चय (M0–M4) -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05 • RBI मुद्रा आपूर्ति मापक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मौद्रिक समुच्चय <span class="hi-term">(Money Aggregates: M0, M1, M2, M3 &amp; M4)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="overflow-x-auto mb-4">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">प्रकार</th><th class="p-2.5 text-left">सटीक सूत्र (Formula / घटक)</th><th class="p-2.5 text-left">विशेष परीक्षा नाम</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr class="bg-gold/25"><td class="p-2.5 font-extrabold">M0</td><td class="p-2.5">प्रचलन में मुद्रा + RBI के पास बैंकों की जमा + RBI के पास अन्य जमा</td><td class="p-2.5 font-extrabold">उच्च शक्ति मुद्रा / आधार मुद्रा / आरक्षित मुद्रा</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">M1</td><td class="p-2.5">जनता के पास नकदी + बैंकों के पास माँग जमा + RBI के पास अन्य जमा</td><td class="p-2.5 font-extrabold">संकीर्ण मुद्रा (Narrow Money)</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">M2</td><td class="p-2.5">M1 + डाकघर बचत बैंक (POSB) में बचत जमा</td><td class="p-2.5">संकीर्ण मुद्रा का विस्तार</td></tr>
+                        <tr class="bg-gold/25"><td class="p-2.5 font-extrabold">M3</td><td class="p-2.5">M1 + वाणिज्यिक बैंकों के नेट सावधि जमा (FD/RD)</td><td class="p-2.5 font-extrabold">व्यापक मुद्रा एवं समग्र धन संसाधन (Broad Money)</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">M4</td><td class="p-2.5">M3 + डाकघर बचत संगठनों में कुल जमा (राष्ट्रीय बचत प्रमाणपत्र / NSC को छोड़कर)</td><td class="p-2.5">व्यापक मुद्रा का विस्तार</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs font-bold">
+                <div class="p-3 rounded-xl bg-dark text-gold text-center">M0 = RBI द्वारा मुद्रित मुद्रा की कुल मात्रा (आधार मुद्रा)</div>
+                <div class="p-3 rounded-xl bg-dark text-gold text-center">M1 = संकीर्ण मुद्रा (सर्वाधिक तरल जनता की मुद्रा)</div>
+                <div class="p-3 rounded-xl bg-dark text-gold text-center">M3 = व्यापक मुद्रा व समग्र धन संसाधन</div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: बैंक परिसंपत्तियाँ एवं गैर-निष्पादित परिसंपत्तियाँ (NPAs) -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05–06 • परिसंपत्ति गुणवत्ता वर्गीकरण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">नियमित, तनावग्रस्त एवं गैर-निष्पादित परिसंपत्तियाँ <span class="hi-term">(NPAs)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-4"><strong>संपत्तियाँ <span class="hi-term">(Assets)</span>:</strong> वे संसाधन जिनका आर्थिक मूल्य होता है (<strong>आरक्षित राशि + ऋण</strong>)।</p>
+            <!-- DIAGRAM 05: ASSET QUALITY & NPA AGING TIMELINE -->
+            <div class="eco-diagram-card mb-4">
+                <span class="eco-diagram-title"><i class="fa-solid fa-hourglass-half text-gold"></i> आरेख 05 • बैंक ऋण वर्गीकरण एवं NPA अवधि समयरेखा</span>
+                <svg viewBox="0 0 680 132" class="eco-diagram-svg" role="img" aria-label="NPA समयरेखा: नियमित परिसंपत्तियाँ समय पर भुगतान, तनावग्रस्त परिसंपत्तियाँ 90 दिन से कम बकाया, अवमानक 90 दिन से 12 महीने, संदिग्ध 12 महीने से अधिक, हानि असंग्रहणीय">
+                    <rect x="0" y="0" width="680" height="132" rx="8" fill="#FFFDF8"/>
+                    <rect x="14" y="18" width="120" height="94" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                    <text x="74" y="38" text-anchor="middle" font-size="9.4" font-weight="800" fill="#047857">1. नियमित</text>
+                    <text x="74" y="57" text-anchor="middle" font-size="8.2" font-weight="700" fill="#38370D">0 दिन बकाया</text>
+                    <text x="74" y="76" text-anchor="middle" font-size="7.3" font-weight="600" fill="#047857">ब्याज व मूलधन</text>
+                    <text x="74" y="90" text-anchor="middle" font-size="7.3" font-weight="600" fill="#047857">समय पर चुकाया</text>
+
+                    <rect x="147" y="18" width="120" height="94" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                    <text x="207" y="38" text-anchor="middle" font-size="9.4" font-weight="800" fill="#92400E">2. तनावग्रस्त</text>
+                    <text x="207" y="57" text-anchor="middle" font-size="8.4" font-weight="800" fill="#B45309">&lt; 90 दिन</text>
+                    <text x="207" y="76" text-anchor="middle" font-size="7.3" font-weight="600" fill="#38370D">NPA बनने का</text>
+                    <text x="207" y="90" text-anchor="middle" font-size="7.3" font-weight="600" fill="#38370D">खतरा मौजूद</text>
+
+                    <!-- NPA Bracket -->
+                    <rect x="276" y="8" width="394" height="114" rx="10" fill="#FEE2E2" fill-opacity="0.45" stroke="#B91C1C" stroke-width="1.6" stroke-dasharray="4 3"/>
+                    <text x="473" y="23" text-anchor="middle" font-size="8.2" font-weight="800" fill="#B91C1C">3. गैर-निष्पादित परिसंपत्तियाँ (NPA: &gt; 90 दिन से अधिक बकाया)</text>
+
+                    <rect x="284" y="31" width="118" height="81" rx="8" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.5"/>
+                    <text x="343" y="49" text-anchor="middle" font-size="9" font-weight="800" fill="#C2410C">अवमानक</text>
+                    <text x="343" y="61" text-anchor="middle" font-size="7.1" font-weight="700" fill="#9A3412">(Substandard)</text>
+                    <text x="343" y="78" text-anchor="middle" font-size="8.1" font-weight="800" fill="#38370D">&gt; 90 दिन से</text>
+                    <text x="343" y="93" text-anchor="middle" font-size="8.1" font-weight="800" fill="#38370D">&lt; 12 महीने तक</text>
+
+                    <rect x="414" y="31" width="118" height="81" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                    <text x="473" y="49" text-anchor="middle" font-size="9" font-weight="800" fill="#B91C1C">संदिग्ध</text>
+                    <text x="473" y="61" text-anchor="middle" font-size="7.1" font-weight="700" fill="#991B1B">(Doubtful)</text>
+                    <text x="473" y="79" text-anchor="middle" font-size="8.2" font-weight="800" fill="#38370D">12 महीने तक</text>
+                    <text x="473" y="94" text-anchor="middle" font-size="7.3" font-weight="600" fill="#B91C1C">अवमानक श्रेणी में रहे</text>
+
+                    <rect x="544" y="31" width="118" height="81" rx="8" fill="#38370D" stroke="#B91C1C" stroke-width="1.8"/>
+                    <text x="603" y="49" text-anchor="middle" font-size="9" font-weight="800" fill="#FCA5A5">हानि परिसंपत्तियाँ</text>
+                    <text x="603" y="61" text-anchor="middle" font-size="7.1" font-weight="700" fill="#FDE68A">(Loss Assets)</text>
+                    <text x="603" y="79" text-anchor="middle" font-size="8" font-weight="700" fill="#FAEED9">असंग्रहणीय</text>
+                    <text x="603" y="94" text-anchor="middle" font-size="7.1" font-weight="600" fill="#E1A837">वसूली की संभावना नहीं</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 07: बैड बैंक व हेयरकट -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 06 • NPA समाधान संस्थाएँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">बैड बैंक <span class="hi-term">(NARCL, IDRCL)</span> एवं हेयरकट <span class="hi-term">(Haircut)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">बैड बैंक (2021 के बजट में घोषणा)</strong>
+                    <p>विशेष वित्तीय इकाई जो वाणिज्यिक बैंकों से खराब ऋण (NPAs) खरीदती है और कम से कम एक हिस्से की वसूली का प्रयास करती है।</p>
+                    <p>• <strong class="quiz-item">NARCL:</strong> राष्ट्रीय परिसंपत्ति पुनर्निर्माण कंपनी लिमिटेड (National Asset Reconstruction Co. Ltd.)।</p>
+                    <p>• <strong class="quiz-item">IDRCL:</strong> भारत ऋण समाधान कंपनी लिमिटेड (India Debt Resolution Co. Ltd.)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">'हेयरकट' क्या होता है? <span class="hi-term">(Haircut)</span></strong>
+                    <p>डिफ़ॉल्ट ऋण का निपटान या बिक्री करते समय ऋणदाता द्वारा स्वीकार की गई <strong>हानि</strong> (बैड बैंक, NPA या IBC समाधान में)।</p>
+                    <p class="p-2.5 rounded-lg bg-dark text-gold font-bold text-xs">उदाहरण: ₹100 करोड़ बकाया → ₹40 करोड़ में निपटान/बिक्री ⇒ <strong>60% का हेयरकट!</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: SARFAESI अधिनियम 2002 एवं IBC 2016 -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 06 • बैंकिंग नियम और सुरक्षा कानून</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">SARFAESI अधिनियम (2002) एवं दिवाला संहिता <span class="hi-term">(IBC, 2016)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">SARFAESI अधिनियम, 2002</strong>
+                    <p>• <strong>पूर्ण रूप:</strong> वित्तीय परिसंपत्तियों का प्रतिभूतिकरण और पुनर्निर्माण तथा प्रतिभूति हित का प्रवर्तन अधिनियम।</p>
+                    <p>• <strong>उद्देश्य:</strong> बैंकों को ऋण न चुकाने वाले उधारकर्ताओं की संपत्तियों को <strong class="quiz-item">न्यायालय की अनुमति के बिना</strong> ज़ब्त करने का अधिकार देता है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">दिवाला और शोधन अक्षमता संहिता <span class="hi-term">(IBC, 2016)</span></strong>
+                    <p>• <strong>उद्देश्य:</strong> <strong class="quiz-item">दोहरी तुलन-पत्र समस्या (Twin Balance Sheet Problem)</strong> का समाधान (तनावग्रस्त बैंक + कॉर्पोरेट कर्ज़)।</p>
+                    <p>• <strong>CIRP:</strong> कॉर्पोरेट दिवाला समाधान प्रक्रिया के तहत समयबद्ध पुनर्भुगतान।</p>
+                    <p>• <strong>स्थगन / शांत अवधि (Moratorium):</strong> <strong class="quiz-item">180 दिन</strong> (कुछ मामलों में <strong>270 दिन / 330 दिन</strong> तक बढ़ाई जा सकती है)।</p>
+                    <p>• <strong>दो शासी निकाय:</strong> <strong>NCLT</strong> (प्रारंभिक दिवाला मामले) व <strong>NCLAT</strong> (NCLT निर्णयों के विरुद्ध अपील)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अपना ज्ञान परखें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">अतिरिक्त नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • बैंकिंग प्रणाली (Part-2) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">5 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. तरलता (Liquidity) का उच्चतम से निम्नतम सही क्रम क्या है?", options: ["बॉन्ड > चेक > सोना > नकद", "नकद > सोना > चेक > बॉन्ड", "सोना > नकद > बॉन्ड > चेक", "चेक > नकद > सोना > बॉन्ड"], answer: 1, exp: "नकद > सोना > चेक > बॉन्ड। माँग जमा भी अवधि जमा से अधिक तरल होती है।" },
+            { q: "2. वाणिज्यिक बैंक के लिए ग्राहक की जमा ___ और दिया गया ऋण ___ होता है:", options: ["परिसंपत्ति, देयता", "देयता, परिसंपत्ति", "लाभ, हानि", "पूँजी, कर"], answer: 1, exp: "जमा राशि बैंक को ग्राहकों को लौटानी होती है (देयता); ऋण से बैंक को ब्याज आय मिलती है (परिसंपत्ति)।" },
+            { q: "3. यदि कोई बैंक जमा पर 4% ब्याज देता है और ऋण पर 9% वसूलता है, तो उसका 'स्प्रेड' है:", options: ["13%", "5%", "36%", "2.25%"], answer: 1, exp: "स्प्रेड = ऋण ब्याज दर − जमा ब्याज दर = 9% − 4% = 5%।" },
+            { q: "4. कैम्ब्रिज नकद शेष दृष्टिकोण किसके द्वारा विकसित किया गया?", options: ["केवल एडम स्मिथ", "मार्शल, पीगू और कीन्स", "मिल्टन फ्रीडमैन", "इरविंग फिशर"], answer: 1, exp: "कैम्ब्रिज दृष्टिकोण मार्शल, पीगू और कीन्स ने विकसित किया (मूल्य के संचय के रूप में नकद शेष)।" },
+            { q: "5. बीमारी या दुर्घटना जैसे आपातकालीन खर्चों हेतु नकद रखना कौन सा उद्देश्य है?", options: ["लेन-देन उद्देश्य", "एहतियाती उद्देश्य", "सट्टा उद्देश्य", "लाभ उद्देश्य"], answer: 1, exp: "आपात स्थिति = एहतियाती; नियमित बिल = लेन-देन; निवेश अवसर = सट्टा (जे.एम. कीन्स द्वारा)।" },
+            { q: "6. जब ब्याज दरें बढ़ती हैं, तो मुद्रा की सट्टा माँग:", options: ["बढ़ती है", "घटती है (बॉन्ड में निवेश)", "अनंत हो जाती है", "अपरिवर्तित रहती है"], answer: 1, exp: "मुद्रा की सट्टा माँग ∝ 1 / ब्याज दर (विपरीत संबंध)।" },
+            { q: "7. 'तरलता जाल' (Liquidity Trap) में तरलता अधिमान वक्र कैसा हो जाता है?", options: ["ऊर्ध्वाधर (शून्य लोच)", "ऊपर की ओर ढलवाँ", "क्षैतिज (अनंत लोचदार)", "वृत्ताकार"], answer: 2, exp: "तरलता जाल में वक्र क्षैतिज और पूर्णतः (अनंत) लोचदार हो जाता है।" },
+            { q: "8. तरलता जाल के दौरान मौद्रिक नीति (Monetary Policy) पर क्या प्रभाव पड़ता है?", options: ["अत्यधिक प्रभावी", "अप्रभावी हो जाती है (नकद जमाखोरी)", "GDP तुरंत दोगुना", "कर समाप्त"], answer: 1, exp: "अतिरिक्त मुद्रा आपूर्ति को लोग खर्च/निवेश के बजाय बेहतर दरों की उम्मीद में अपने पास जमा रखते हैं।" },
+            { q: "9. कीन्स का 'मितव्ययिता का विरोधाभास' (Paradox of Thrift) क्या कहता है?", options: ["कुल बचत बढ़ती है", "समग्र माँग व अंततः कुल बचत कम हो जाती है", "अति-मुद्रास्फीति होती है", "बैंक स्प्रेड बढ़ता है"], answer: 1, exp: "उपभोग घटने से व्यापार राजस्व घटता है → आय गिरती है → अंततः कुल बचत कम हो जाती है।" },
+            { q: "10. तकनीकी रूप से 'मंदी' (Recession) तब मानी जाती है जब GDP वृद्धि दर ऋणात्मक रहे:", options: ["1 महीने तक", "लगातार 2 तिमाहियाँ (6 महीने)", "1 वर्ष तक", "3 वर्ष तक"], answer: 1, exp: "लगातार दो तिमाहियों (6 महीने) तक ऋणात्मक GDP वृद्धि दर = तकनीकी मंदी।" },
+            { q: "11. CRR बैंक की किस राशि का अनिवार्य प्रतिशत होता है जिसे RBI में रखा जाता है?", options: ["सकल लाभ", "NDTL (शुद्ध माँग व समय देनदारियाँ)", "NPA", "पूँजी निर्माण"], answer: 1, exp: "CRR बैंक के NDTL का अनिवार्य प्रतिशत है जिसे RBI के पास रखना आवश्यक होता है।" },
+            { q: "12. किस मौद्रिक समुच्चय को 'उच्च शक्ति मुद्रा / आधार मुद्रा / आरक्षित मुद्रा' कहते हैं?", options: ["M0", "M1", "M2", "M3"], answer: 0, exp: "M0 = RBI द्वारा मुद्रित मुद्रा की कुल मात्रा (आधार मुद्रा / उच्च शक्ति मुद्रा)।" },
+            { q: "13. किस समुच्चय को 'व्यापक मुद्रा / समग्र धन संसाधन' (Broad Money) कहते हैं?", options: ["M0", "M1", "M2", "M3"], answer: 3, exp: "M3 = M1 + वाणिज्यिक बैंकों के नेट सावधि जमा (FD/RD)। M1 = संकीर्ण मुद्रा।" },
+            { q: "14. यदि मूलधन + ब्याज 90 दिनों से कम समय से बकाया हो, तो वह ऋण कहलाता है:", options: ["नियमित परिसंपत्ति", "तनावग्रस्त परिसंपत्ति", "संदिग्ध परिसंपत्ति", "हानि परिसंपत्ति"], answer: 1, exp: "90 दिन से कम बकाया = तनावग्रस्त परिसंपत्ति; 90 दिन से अधिक = NPA।" },
+            { q: "15. वह NPA जो 90 दिन से अधिक लेकिन 12 महीने से कम समय से अतिदेय हो:", options: ["तनावग्रस्त परिसंपत्ति", "अवमानक परिसंपत्ति (Substandard)", "संदिग्ध परिसंपत्ति", "हानि परिसंपत्ति"], answer: 1, exp: "अवमानक: >90 दिन से <12 महीने | संदिग्ध: 12 महीने तक अवमानक में | हानि: असंग्रहणीय।" },
+            { q: "16. NPA समाधान हेतु 2021 के बजट में किन दो बैड बैंकों की घोषणा की गई?", options: ["SIDBI व NHB", "NARCL व IDRCL", "SEBI व IRDAI", "NCLT व NCLAT"], answer: 1, exp: "NARCL (राष्ट्रीय परिसंपत्ति पुनर्निर्माण कं. लि.) व IDRCL (भारत ऋण समाधान कं. लि.)।" },
+            { q: "17. यदि ₹100 करोड़ बकाया ऋण को ₹40 करोड़ में निपटाया जाए, तो 'हेयरकट' कितना होगा?", options: ["40%", "60%", "140%", "10%"], answer: 1, exp: "हेयरकट = ऋणदाता द्वारा स्वीकार हानि = (₹100 − ₹40) करोड़ = 60%।" },
+            { q: "18. कौन सा कानून बैंकों को न्यायालय की अनुमति के बिना संपत्ति ज़ब्त करने देता है?", options: ["RBI अधिनियम 1934", "SARFAESI अधिनियम 2002", "FRBM अधिनियम 2003", "नाबार्ड अधिनियम 1981"], answer: 1, exp: "SARFAESI अधिनियम, 2002 बिना न्यायालय अनुमति के गिरवी संपत्ति ज़ब्त करने की शक्ति देता है।" },
+            { q: "19. IBC, 2016 के तहत प्रारंभिक स्थगन अवधि (Moratorium / शांत अवधि) कितनी होती है?", options: ["30 दिन", "90 दिन", "180 दिन (270/330 तक)", "365 दिन"], answer: 2, exp: "IBC, 2016 दोहरी तुलन-पत्र समस्या हल करता है — 180 दिन स्थगन (270/330 दिन तक विस्तार)।" },
+            { q: "20. IBC, 2016 में NCLT के निर्णयों के विरुद्ध अपील किस निकाय में की जाती है?", options: ["RBI गवर्नर", "SEBI", "NCLAT", "NABARD"], answer: 2, exp: "NCLT = प्रारंभिक मामले; NCLAT = राष्ट्रीय कंपनी विधि अपीलीय अधिकरण (अपील)।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_banking_part_2_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Banking_System_Part2_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
