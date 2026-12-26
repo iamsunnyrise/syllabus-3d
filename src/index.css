@@ -2193,7 +2193,7 @@
   }
 
   html.warm-cream #root .wc-ga-poster-footer {
-    background-color: #FFFDF9 !important;
+    background-color: transparent !important;
   }
 
   html.dark #root .wc-ga-poster-card {
@@ -2207,7 +2207,7 @@
   }
 
   html.dark #root .wc-ga-poster-footer {
-    background-color: #1B1B1B !important;
+    background-color: transparent !important;
   }
 
   html.warm-cream #root .wc-ga-practice-btn {

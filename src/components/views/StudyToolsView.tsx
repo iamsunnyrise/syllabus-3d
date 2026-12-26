@@ -5940,7 +5940,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       return (
                         <article
                           key={topic.id}
-                          className={`ga-poster-card wc-ga-poster-card group flex flex-col rounded-[26px] overflow-hidden bg-white dark:bg-[#14171D] border border-slate-200/90 dark:border-white/[0.09] shadow-[0_2px_8px_rgba(15,23,42,0.05),0_18px_36px_-22px_rgba(15,23,42,0.22)] dark:shadow-[0_20px_44px_-22px_rgba(0,0,0,0.82)] transition-all duration-300 hover:border-orange-400/70 dark:hover:border-[#FCEB3A]/45 motion-safe:hover:-translate-y-0.5 ${
+                          className={`ga-poster-card wc-ga-poster-card group flex flex-col rounded-[26px] overflow-hidden bg-white dark:bg-[#1B1B1B] border border-slate-200/90 dark:border-white/[0.10] shadow-[0_2px_8px_rgba(15,23,42,0.05),0_18px_36px_-22px_rgba(15,23,42,0.22)] dark:shadow-[0_20px_44px_-22px_rgba(0,0,0,0.82)] transition-all duration-300 hover:border-orange-400/70 dark:hover:border-[#FCEB3A]/45 motion-safe:hover:-translate-y-0.5 ${
                             isExpanded ? 'md:col-span-2' : ''
                           }`}
                         >
@@ -6014,91 +6014,89 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                             </div>
                           </div>
 
-                          {/* Editorial Content Band Below Artwork */}
-                          <div className="flex flex-col flex-1 px-5 pt-4 pb-4 bg-white dark:bg-[#14171D]">
-                            <div className="flex items-start justify-between gap-3">
-                              <div className="min-w-0 space-y-1">
-                                <h4 className="wc-word-title text-[18px] sm:text-[19px] font-extrabold text-slate-900 dark:text-white tracking-tight leading-snug line-clamp-2 group-hover:text-[#EA580C] dark:group-hover:text-[#FCEB3A] transition-colors">
-                                  {cardHeading}
-                                </h4>
-                                {cardSubtitle && (
-                                  <p className="wc-muted-text text-xs sm:text-[13px] font-medium text-slate-500 dark:text-zinc-400 leading-relaxed line-clamp-1">
-                                    {cardSubtitle}
-                                  </p>
-                                )}
-                              </div>
+                          {/* Editorial Content Band Below Artwork (inherits card surface seamlessly) */}
+                          <div className="flex flex-col flex-1 px-5 pt-4 pb-3.5 bg-transparent">
+                            <div className="min-w-0 space-y-1">
+                              <h4 className="wc-word-title text-[18px] sm:text-[19px] font-extrabold text-slate-900 dark:text-white tracking-tight leading-snug line-clamp-2 group-hover:text-[#EA580C] dark:group-hover:text-[#FCEB3A] transition-colors">
+                                {cardHeading}
+                              </h4>
+                              {cardSubtitle && (
+                                <p className="wc-muted-text text-xs sm:text-[13px] font-medium text-slate-500 dark:text-zinc-400 leading-relaxed line-clamp-1">
+                                  {cardSubtitle}
+                                </p>
+                              )}
                             </div>
 
-                            <div className="mt-2.5 flex items-center flex-wrap gap-2 text-[11px] font-semibold">
-                              <span className="wc-muted-text px-2 py-0.5 rounded-md bg-slate-100 dark:bg-white/[0.06] text-slate-600 dark:text-zinc-300 border border-slate-200/70 dark:border-white/[0.08]">
+                            <div className="mt-3 flex items-center flex-wrap gap-2 text-[11px] font-semibold">
+                              <span className="wc-muted-text px-2.5 py-0.5 rounded-md bg-slate-100 dark:bg-white/[0.06] text-slate-600 dark:text-zinc-300 border border-slate-200/70 dark:border-white/[0.08]">
                                 {topic.keyPoints.length} Modules
                               </span>
                               {topic.htmlFileHi && (
-                                <span className="px-2 py-0.5 rounded-md bg-amber-50 dark:bg-amber-400/12 text-amber-800 dark:text-amber-300 border border-amber-200/80 dark:border-amber-400/25">
+                                <span className="px-2.5 py-0.5 rounded-md bg-amber-50 dark:bg-[#2A2416] text-amber-800 dark:text-[#FCEB3A] border border-amber-200/80 dark:border-[#FCEB3A]/25">
                                   EN + हिन्दी
                                 </span>
                               )}
                               {topic.quizAnchor && (
-                                <span className="px-2 py-0.5 rounded-md bg-teal-50 dark:bg-teal-400/10 text-teal-800 dark:text-teal-300 border border-teal-200/70 dark:border-teal-400/25">
+                                <span className="px-2.5 py-0.5 rounded-md bg-teal-50 dark:bg-[#132928] text-teal-800 dark:text-[#5EEAD4] border border-teal-200/70 dark:border-[#2DD4BF]/25">
                                   PYQ Quiz
                                 </span>
                               )}
                             </div>
+                          </div>
 
-                            {/* Split Action Pills Footer */}
-                            <footer className="wc-ga-poster-footer mt-auto pt-4 flex items-center justify-between gap-2.5 border-t border-slate-100 dark:border-white/[0.06]">
-                              <div className="flex items-center gap-2">
-                                <button
-                                  type="button"
-                                  onClick={() => {
-                                    soundManager.playClick();
-                                    openGaModal(topic, 'notes');
-                                  }}
-                                  className="wc-primary-btn inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-xs sm:text-[13px] font-extrabold tracking-tight border border-[#C2410C]/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.24),0_6px_16px_-6px_rgba(234,88,12,0.45)] transition-all cursor-pointer active:scale-95 min-w-[108px]"
-                                >
-                                  <BookOpen className="w-3.5 h-3.5 shrink-0" />
-                                  <span>Notes</span>
-                                </button>
-
-                                {topic.htmlFileHi && (
-                                  <button
-                                    type="button"
-                                    onClick={() => {
-                                      soundManager.playClick();
-                                      setIframeLoading(true);
-                                      setInteractiveGaModal({
-                                        url: topic.htmlFile!,
-                                        urlHi: topic.htmlFileHi,
-                                        lang: 'hi',
-                                        sectionHash: '',
-                                        title: topic.title,
-                                        quizAnchor: topic.quizAnchor,
-                                        practiceHtmlFile: topic.practiceHtmlFile,
-                                        mode: 'notes',
-                                      });
-                                    }}
-                                    aria-label={`Open Hindi Notes for ${cardHeading}`}
-                                    title="हिन्दी मास्टर नोट्स खोलें"
-                                    className="inline-flex items-center justify-center px-3.5 py-2.5 rounded-full bg-amber-400/90 hover:bg-amber-300 text-[#1C1917] text-xs font-black border border-amber-500/40 shadow-xs transition-all cursor-pointer active:scale-95"
-                                  >
-                                    <span>हिन्दी</span>
-                                  </button>
-                                )}
-                              </div>
-
+                          {/* Seamless Aligned Action Footer */}
+                          <footer className="wc-ga-poster-footer mt-auto px-5 py-3.5 border-t border-slate-100 dark:border-white/[0.07] bg-transparent flex items-center justify-between gap-3">
+                            <div className="flex items-center gap-2.5">
                               <button
                                 type="button"
                                 onClick={() => {
                                   soundManager.playClick();
-                                  openGaModal(topic, 'practice');
+                                  openGaModal(topic, 'notes');
                                 }}
-                                className="wc-ga-practice-btn inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-slate-50 dark:bg-[#1E222B] hover:bg-slate-900 dark:hover:bg-white text-slate-900 dark:text-white hover:text-white dark:hover:text-slate-950 text-xs sm:text-[13px] font-extrabold tracking-tight border border-slate-300/85 dark:border-white/[0.14] hover:border-slate-900 dark:hover:border-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-all cursor-pointer active:scale-95 min-w-[114px] group/prac"
+                                className="wc-primary-btn h-10 inline-flex items-center justify-center gap-1.5 px-5 rounded-full bg-gradient-to-b from-[#F97316] via-[#EA580C] to-[#C2410C] hover:from-[#FB923C] hover:to-[#EA580C] text-white text-[13px] font-extrabold tracking-tight border border-[#C2410C]/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_4px_12px_-4px_rgba(234,88,12,0.5)] transition-all cursor-pointer active:scale-95 min-w-[108px]"
                               >
-                                <ClipboardCheck className="wc-ga-practice-icon w-3.5 h-3.5 text-[#EA580C] dark:text-[#FCEB3A] group-hover/prac:text-amber-300 dark:group-hover/prac:text-[#EA580C] shrink-0 transition-colors" />
-                                <span>Practice</span>
+                                <BookOpen className="w-3.5 h-3.5 shrink-0" />
+                                <span>Notes</span>
                               </button>
-                            </footer>
-                          </div>
+
+                              {topic.htmlFileHi && (
+                                <button
+                                  type="button"
+                                  onClick={() => {
+                                    soundManager.playClick();
+                                    setIframeLoading(true);
+                                    setInteractiveGaModal({
+                                      url: topic.htmlFile!,
+                                      urlHi: topic.htmlFileHi,
+                                      lang: 'hi',
+                                      sectionHash: '',
+                                      title: topic.title,
+                                      quizAnchor: topic.quizAnchor,
+                                      practiceHtmlFile: topic.practiceHtmlFile,
+                                      mode: 'notes',
+                                    });
+                                  }}
+                                  aria-label={`Open Hindi Notes for ${cardHeading}`}
+                                  title="हिन्दी मास्टर नोट्स खोलें"
+                                  className="h-10 inline-flex items-center justify-center px-4 rounded-full bg-[#FEF3C7] hover:bg-[#FDE68A] text-[#78350F] border border-[#F59E0B]/45 dark:bg-[#2A2416] dark:hover:bg-[#3A311D] dark:text-[#FCEB3A] dark:border-[#FCEB3A]/35 text-[13px] font-extrabold transition-all cursor-pointer active:scale-95"
+                                >
+                                  <span>हिन्दी</span>
+                                </button>
+                              )}
+                            </div>
+
+                            <button
+                              type="button"
+                              onClick={() => {
+                                soundManager.playClick();
+                                openGaModal(topic, 'practice');
+                              }}
+                              className="wc-ga-practice-btn h-10 inline-flex items-center justify-center gap-1.5 px-5 rounded-full bg-slate-50 dark:bg-[#252525] hover:bg-slate-900 dark:hover:bg-white text-slate-900 dark:text-white hover:text-white dark:hover:text-slate-950 text-[13px] font-extrabold tracking-tight border border-slate-300/85 dark:border-white/[0.15] hover:border-slate-900 dark:hover:border-white transition-all cursor-pointer active:scale-95 min-w-[114px] group/prac"
+                            >
+                              <ClipboardCheck className="wc-ga-practice-icon w-3.5 h-3.5 text-[#EA580C] dark:text-[#FCEB3A] group-hover/prac:text-amber-300 dark:group-hover/prac:text-[#EA580C] shrink-0 transition-colors" />
+                              <span>Practice</span>
+                            </button>
+                          </footer>
 
                           {/* Expandable Key Modules & Mnemonic Preview Drawer */}
                           {isExpanded && renderExpandedDetails(topic, true)}
