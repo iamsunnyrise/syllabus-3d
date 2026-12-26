@@ -1302,6 +1302,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 06 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/dpsp.html',
+    htmlFileHi: '/study-tools-ga/polity/dpsp_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/dpsp.jpg',
     quizAnchor: '#quick-quiz',

@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DPSP, मौलिक कर्तव्य, बहुमत के प्रकार एवं संविधान संशोधन — हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-landmark-dome"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय राजव्यवस्था • भाग IV, IV-A एवं XX</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">DPSP, मौलिक कर्तव्य व अनु. 368 <span class="text-gold text-sm font-semibold">(Amendments)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/polity/dpsp.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="UCC, 51A, VB-G RAM G..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट नोट्स"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>नोट मोड चालू है:</strong> किसी भी बॉक्स, बिंदु या चित्र कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ सकते हैं!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">मोड बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        नीति निदेशक सिद्धांत, <span class="text-gold">मौलिक कर्तव्य</span> व <span class="text-gold underline decoration-olive">संशोधन</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">भाग IV (अनुच्छेद 36–51 — DPSP):</strong> 6 विद्वान टिप्पणियाँ, ऑक्सफैम रिपोर्ट, NALSA (1987/1995), <strong class="text-gold">वीबी-जी रैम जी अधिनियम 2025 (125 दिन)</strong>, मातृत्व अवकाश (26 व 12 सप्ताह), शाह बानो (1985), <strong class="text-gold">समान नागरिक संहिता (UCC 2025–26)</strong> व FR बनाम DPSP वाद। <strong class="text-gold">भाग IV-A (अनुच्छेद 51A):</strong> स्वर्ण सिंह समिति (8→5/3 अस्वीकृत), 11 कर्तव्य + 7 कानून, जस्टिस वर्मा व वेंकटचलैया (2002)। <strong class="text-gold">4 बहुमत एवं भाग XX (अनुच्छेद 368 — दक्षिण अफ्रीका)</strong>!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>10</strong> मॉड्यूल</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">भाग: <strong>IV • IV-A • XX</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>25</strong> SSC PYQ प्रश्न</div>
+                        <a href="/study-tools-ga/polity/dpsp.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark border border-cream font-extrabold hover:bg-cream transition inline-flex items-center gap-1.5"><i class="fa-solid fa-language"></i> Read in English →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">प्रमुख संवैधानिक स्रोत</span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">DPSP → <strong>आयरलैंड</strong> <span class="hi-term">(Ireland)</span></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">मौलिक कर्तव्य → <strong>सोवियत संघ</strong> <span class="hi-term">(USSR)</span></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">संशोधन (368) → <strong>दक्षिण अफ्रीका</strong> <span class="hi-term">(S. Africa)</span></div>
+                    </div>
+                    <a href="#quick-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> 25 MCQ अभ्यास शुरू करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित नेविगेशन हब <span class="hi-term">(Quick Hub)</span></span><h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> एक नज़र में सभी विषय</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">10 मॉड्यूल • 4 आरेख • 25 MCQ</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">विशेषताएँ व अनु. 36–38</strong><p class="text-olive mt-1">6 टिप्पणियाँ व 44वां CA</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">अनु. 39–41 व योजनाएँ</strong><p class="text-olive mt-1">ऑक्सफैम, NALSA, VB-G RAM G</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">अनु. 42–44 व UCC</strong><p class="text-olive mt-1">26/12 सप्ताह, शाह बानो</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">अनु. 45–51 व वर्गीकरण</strong><p class="text-olive mt-1">3 सिद्धांत व संशोधन</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">FR बनाम DPSP वाद</strong><p class="text-olive mt-1">31A/B/C व अंतर तालिका</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">मौलिक कर्तव्य (51A)</strong><p class="text-olive mt-1">स्वर्ण सिंह 8→5/3 अस्वीकृत</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">वर्मा समिति व 7 कानून</strong><p class="text-olive mt-1">ट्रिक तालिका व 2002 आयोग</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">बहुमत के 4 प्रकार</strong><p class="text-olive mt-1">249, 368, 61 एवं 272</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">भाग XX (अनु. 368)</strong><p class="text-olive mt-1">24वां CA व 3 प्रकार</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-gold">चीट शीट</strong><p class="text-cream/80 mt-1">तिथियाँ व संशोधन</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: FEATURES, 6 COMMENTS & ART 36–38 -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग IV • राज्य के नीति निदेशक सिद्धांत (DPSP)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मुख्य विशेषताएँ, 6 विद्वान टिप्पणियाँ एवं अनुच्छेद 36–38</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">नीति निदेशक सिद्धांतों की मुख्य विशेषताएँ <span class="hi-term">(Salient Features of DPSP)</span></strong>
+                    <p>• ये <strong>गैर-न्यायसंगत</strong> <span class="hi-term">(Non-justiciable)</span> हैं, अर्थात् न्यायालयों द्वारा कानूनी रूप से लागू नहीं कराए जा सकते।</p>
+                    <p>• यह अवधारणा <strong class="quiz-item">आयरलैंड के संविधान</strong> <span class="hi-term">(Irish Constitution)</span> से ली गई है।</p>
+                    <p>• ये सामाजिक एवं आर्थिक न्याय बढ़ावा देने हेतु राज्य पर <strong>सकारात्मक दायित्व</strong> <span class="hi-term">(Positive Obligations)</span> डालते हैं तथा <strong>सामाजिक व आर्थिक लोकतंत्र</strong> <span class="hi-term">(Social &amp; Economic Democracy)</span> की स्थापना करते हैं।</p>
+                    <p>• ये संविधान में निहित <strong>कल्याणकारी राज्य</strong> <span class="hi-term">(Welfare State)</span> के दृष्टिकोण को दर्शाते हैं और संवैधानिक आदर्शों के अनुरूप कानूनों के आकलन का मापदंड हैं।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <p>• <strong>अनुच्छेद 36 — राज्य की परिभाषा <span class="hi-term">(Definition of State)</span>:</strong> भाग IV में “राज्य” का वही अर्थ है जो मौलिक अधिकारों (भाग III) के अंतर्गत <strong>अनुच्छेद 12</strong> में है।</p>
+                    <p>• <strong>अनुच्छेद 37 — सिद्धांतों का अनुप्रयोग <span class="hi-term">(Application)</span>:</strong> ये गैर-न्यायसंगत हैं, परंतु <strong>शासन के लिए मौलिक</strong> <span class="hi-term">(Fundamental to Governance)</span> हैं; कानून व नीतियाँ बनाते समय इन्हें लागू करना राज्य का कर्तव्य है।</p>
+                    <p>• <strong>अनुच्छेद 38 — कल्याणकारी सामाजिक व्यवस्था <span class="hi-term">(Social Order &amp; Welfare)</span>:</strong> <strong>(a)</strong> राज्य सामाजिक, आर्थिक और राजनीतिक न्याय सुनिश्चित कर जन-कल्याण को बढ़ावा देगा। <strong>(b)</strong> आय, स्थिति, सुविधाओं और अवसरों की असमानताओं को कम करने का प्रयास करेगा (<strong class="quiz-item">44वां संविधान संशोधन, 1978</strong>)।</p>
+                </div>
+            </div>
+            <div class="mb-2"><span class="text-xs font-extrabold uppercase tracking-wider text-olive"><i class="fa-solid fa-quote-left text-gold mr-1"></i> DPSP पर 6 प्रमुख टिप्पणियाँ <span class="hi-term">(Scholar Comments)</span></span></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3 rounded-xl border border-dashed border-olive"><strong>1. ग्रैनविल ऑस्टिन <span class="hi-term">(Granville Austin)</span>:</strong> “संविधान की अंतरात्मा” <span class="hi-term">(Conscience of Constitution)</span></div>
+                <div class="sub-card p-3 rounded-xl border border-dashed border-olive"><strong>2. के. सी. व्हेयर <span class="hi-term">(K. C. Wheare)</span>:</strong> “<span class="quiz-item">लक्ष्य और आकांक्षाओं का घोषणापत्र</span>” <span class="hi-term">(Manifesto of aims &amp; aspirations)</span></div>
+                <div class="sub-card p-3 rounded-xl border border-dashed border-olive"><strong>3. के. टी. शाह <span class="hi-term">(K. T. Shah)</span>:</strong> “बैंक द्वारा अपनी सुविधानुसार भुगतान योग्य चेक” <span class="hi-term">(Cheque payable at bank’s convenience)</span></div>
+                <div class="sub-card p-3 rounded-xl border border-dashed border-olive"><strong>4. बी. एन. राव <span class="hi-term">(B. N. Rau)</span>:</strong> “राज्य के अधिकारियों के लिए नैतिक अवधारणाएँ” <span class="hi-term">(Moral Precepts)</span></div>
+                <div class="sub-card p-3 rounded-xl border border-dashed border-dark bg-gold/15"><strong>5. टी. कृष्णामचारी <span class="hi-term">(T. Krishnamachari)</span>:</strong> “<span class="quiz-item">भावनाओं का कूड़ेदान</span>” <span class="hi-term">(Dustbin of sentiments)</span></div>
+                <div class="sub-card p-3 rounded-xl border border-dashed border-dark bg-gold/15"><strong>6. एल. एम. सिंघवी <span class="hi-term">(L. M. Singhvi)</span>:</strong> “<span class="quiz-item">संविधान को जीवन देने वाले प्रावधान</span>” <span class="hi-term">(Life-giving provisions)</span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: ART 39, OXFAM, 39A NALSA, 40 & 41 VB-G RAM G -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">नीति सिद्धांत, असमानता, कानूनी सहायता व रोज़गार गारंटी</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 39 (“LDC goes to PHC”), 39(A), 40 एवं 41</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 39 — राज्य द्वारा अनुसरण नीति सिद्धांत | ट्रिक: <span class="quiz-item">“LDC goes to PHC”</span></strong>
+                    <p>• <strong>L — (a)</strong> सभी नागरिकों के लिए <strong>आजीविका</strong> <span class="hi-term">(Livelihood)</span><br>
+                    • <strong>D — (b)</strong> सामूहिक हित के लिए संसाधनों का उचित <strong>वितरण</strong> <span class="hi-term">(Distribution)</span><br>
+                    • <strong>C — (c)</strong> धन और उत्पादन के <strong>संकेंद्रण</strong> <span class="hi-term">(Concentration)</span> को रोकना<br>
+                    • <strong>P — (d)</strong> पुरुषों एवं महिलाओं के लिए समान कार्य के लिए <strong>समान वेतन</strong> <span class="hi-term">(Pay)</span><br>
+                    • <strong>H — (e)</strong> श्रमिकों के <strong>स्वास्थ्य</strong> <span class="hi-term">(Health)</span> एवं बच्चों को शोषण से बचाव<br>
+                    • <strong>C — (f)</strong> <strong>बच्चों</strong> <span class="hi-term">(Children)</span> के लिए उचित स्वस्थ विकास के अवसर (<strong class="quiz-item">42वां संशोधन, 1976</strong>)</p>
+                </div>
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark"><strong>ऑक्सफैम रिपोर्ट <span class="hi-term">(Oxfam Report — Survival of the Richest)</span>:</strong> भारत में आर्थिक असमानता <span class="hi-term">(Economic Inequality)</span> — देश के सबसे अमीर <strong>1%</strong> लोगों के पास कुल राष्ट्रीय संपत्ति का <strong>40%</strong> <span class="hi-term">(&gt;40.5%)</span> हिस्सा है, जबकि नीचे की आधी आबादी <strong>(50%)</strong> मात्र <strong>3%</strong> संपत्ति पर जीवन यापन कर रही है।</div>
+                    <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनुच्छेद 39(A) (<span class="quiz-item">42वां संविधान संशोधन, 1976</span>):</strong> समान न्याय और गरीबों/कमजोर वर्गों को <strong>निःशुल्क कानूनी सहायता</strong> <span class="hi-term">(Free Legal Aid)</span>। इसे लागू करने हेतु संसद ने <strong>विधिक सेवा प्राधिकरण अधिनियम <span class="hi-term">(Legal Services Authorities Act — LSA Act), 1987</span></strong> पारित किया — <strong>NALSA</strong> और <strong>लोक अदालतों</strong> का गठन (अधिनियमित: <strong>11 अक्टूबर 1987</strong>, लागू: <strong>9 नवंबर 1995</strong> — <em>राष्ट्रीय विधिक सेवा दिवस</em>)।</div>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700"><strong>अनुच्छेद 40 — ग्राम पंचायत एवं स्थानीय स्वशासन:</strong> संसद ने <strong>73वें और 74वें संविधान संशोधन (1992)</strong> के माध्यम से क्रमशः <strong>भाग IX (पंचायत)</strong> और <strong>भाग IX-A (नगरपालिका)</strong> जोड़कर मजबूत संवैधानिक ढांचा प्रदान किया।</div>
+                <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold"><strong>अनुच्छेद 41 — काम, शिक्षा व सार्वजनिक सहायता का अधिकार:</strong> <strong class="text-gold quiz-item">वीबी-जी रैम जी अधिनियम, 2025</strong> <span class="hi-term">(VB-G RAM G — Viksit Bharat Guarantee for Rozgar &amp; Ajeevika Mission Gramin)</span> <strong>1 जुलाई, 2026</strong> को लागू हुआ, जिसने 2 दशक पुराने <strong>मनरेगा <span class="hi-term">(MGNREGA, 2005 — 100 दिन)</span></strong> का स्थान लिया। अब प्रति परिवार वार्षिक वैधानिक गारंटी <strong>100 → 125 दिन</strong> है!</div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: ART 42, 43, 43A/B & ART 44 UCC -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">श्रम कल्याण, सहकारिता व समान नागरिक संहिता</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 42, 43/A/B एवं अनुच्छेद 44 (UCC व शाह बानो मामला)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 42 — मानवीय कार्य परिस्थितियाँ व मातृत्व राहत</strong>
+                    <p>• <strong>कारखाना अधिनियम, 1948 <span class="hi-term">(Factories Act, 1948)</span>:</strong> काम के घंटे, संवातन <span class="hi-term">(ventilation)</span>, सुरक्षा मानक व कार्यस्थल की स्वच्छता।</p>
+                    <p>• <strong>मातृत्व लाभ अधिनियम, 1961 व (संशोधन) अधिनियम, 2017:</strong> <strong class="quiz-item">पहले दो बच्चों के लिए 26 सप्ताह</strong> और <strong>तीसरे बच्चे के लिए 12 सप्ताह</strong> सवैतनिक मातृत्व अवकाश <span class="hi-term">(paid maternity leave)</span>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 43, 43A एवं 43B <span class="hi-term">(Living Wages &amp; Co-operatives)</span></strong>
+                    <p>• <strong>अनु. 43:</strong> जीवन निर्वाह मजदूरी व उचित कार्य परिस्थितियाँ।</p>
+                    <p>• <strong>अनु. 43A (<span class="quiz-item">42वां संशोधन, 1976</span>):</strong> उद्योगों के प्रबंधन में श्रमिकों की भागीदारी।</p>
+                    <p>• <strong>अनु. 43B (<span class="quiz-item">97वां संशोधन, 2011</span>):</strong> सहकारी समितियों <span class="hi-term">(Co-operative Societies)</span> का गठन व लोकतांत्रिक प्रबंधन।</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 01 (UCC STATUS) -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-map text-gold"></i> आरेख 01 • अनुच्छेद 44: समान नागरिक संहिता (UCC) की वर्तमान स्थिति (2025–26)</span>
+                <svg viewBox="0 0 700 120" class="pol-diagram-svg" role="img" aria-label="समान नागरिक संहिता की स्थिति: उत्तराखंड 27 जनवरी 2025 लागू, गोवा 1867 निरंतर, गुजरात मार्च 2026, असम मई 2026, मध्य प्रदेश जुलाई 2026 विधेयक पारित">
+                    <rect x="0" y="0" width="700" height="120" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="10" y="16" width="128" height="88" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                        <text x="74" y="40" font-size="10.2" font-weight="800" fill="#FDE68A">उत्तराखंड</text>
+                        <text x="74" y="59" font-size="7.6" font-weight="700" fill="#86EFAC">सक्रिय लागू (आज़ादी बाद 1st)</text>
+                        <text x="74" y="81" font-size="8.6" font-weight="800" fill="#FAEED9">27 जनवरी, 2025</text>
+
+                        <rect x="148" y="16" width="128" height="88" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="212" y="40" font-size="10.4" font-weight="800" fill="#047857">गोवा</text>
+                        <text x="212" y="59" font-size="7.6" font-weight="700" fill="#38370D">1961 विलय बाद निरंतर लागू</text>
+                        <text x="212" y="81" font-size="7.8" font-weight="800" fill="#047857">पुर्तगाली संहिता 1867</text>
+
+                        <rect x="286" y="16" width="128" height="88" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                        <text x="350" y="40" font-size="10.2" font-weight="800" fill="#92400E">गुजरात</text>
+                        <text x="350" y="59" font-size="7.6" font-weight="700" fill="#38370D">विधानसभा में विधेयक पारित</text>
+                        <text x="350" y="81" font-size="8.6" font-weight="800" fill="#92400E">मार्च 2026</text>
+
+                        <rect x="424" y="16" width="128" height="88" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="488" y="40" font-size="9.6" font-weight="800" fill="#0369A1">असम (पूर्वोत्तर 1st)</text>
+                        <text x="488" y="59" font-size="7.6" font-weight="700" fill="#38370D">विधानसभा में विधेयक पारित</text>
+                        <text x="488" y="81" font-size="8.6" font-weight="800" fill="#0369A1">मई 2026</text>
+
+                        <rect x="562" y="16" width="128" height="88" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.4"/>
+                        <text x="626" y="40" font-size="9.8" font-weight="800" fill="#7C3AED">मध्य प्रदेश</text>
+                        <text x="626" y="59" font-size="7.6" font-weight="700" fill="#38370D">ध्वनि मत से पारित</text>
+                        <text x="626" y="81" font-size="8.6" font-weight="800" fill="#7C3AED">जुलाई 2026</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>वर्तमान विधिक परिदृश्य <span class="hi-term">(Personal Laws)</span>:</strong> <em>हिंदू कानून</em> (हिंदू, सिख, जैन, बौद्ध: हिंदू विवाह अधिनियम <strong>1955</strong>, हिंदू उत्तराधिकार अधिनियम <strong>1956</strong>) • <em>मुस्लिम पर्सनल कानून</em> (शरीयत आवेदन अधिनियम <strong>1937</strong>) • <em>ईसाई व पारसी</em> (भारतीय ईसाई विवाह अधिनियम <strong>1872</strong>, पारसी विवाह व तलाक अधिनियम <strong>1936</strong>)।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>UCC के 4 प्रमुख क्षेत्र:</strong> <strong>1.</strong> विवाह और तलाक <span class="hi-term">(एकविवाह/monogamy)</span> • <strong>2.</strong> विरासत और उत्तराधिकार <span class="hi-term">(समान संपत्ति अधिकार)</span> • <strong>3.</strong> भरण-पोषण और निर्वाह व्यय <span class="hi-term">(Maintenance)</span> • <strong>4.</strong> दत्तक ग्रहण और संरक्षण <span class="hi-term">(Adoption &amp; Guardianship)</span>।</div>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl bg-gold/15 border-2 border-dark text-xs sm:text-sm">
+                <strong>शाह बानो मामला (1985) <span class="hi-term">(Shah Bano Case)</span>:</strong> तलाकशुदा मुस्लिम महिलाओं के गुज़ारा भत्ता <span class="hi-term">(Maintenance)</span> पर ऐतिहासिक विवाद। सर्वोच्च न्यायालय ने निर्णय दिया कि <strong>CrPC की धारा 125</strong> (एक धर्मनिरपेक्ष कानून) सभी नागरिकों पर लागू होती है। किंतु रूढ़िवादी विरोध के बाद तत्कालीन केंद्र सरकार ने <strong>1986 में नया कानून (मुस्लिम महिला अधिनियम)</strong> पारित करके इस फैसले को पलट दिया था।
+            </div>
+        </section>
+
+        <!-- MODULE 04: ART 45–51, CLASSIFICATIONS & AMENDMENTS -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">कल्याण, पर्यावरण, विदेश नीति व 3 वैचारिक श्रेणियाँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 45–51, DPSP का वर्गीकरण एवं संशोधन</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <p>• <strong>अनु. 45:</strong> 6 वर्ष से कम आयु के बच्चों हेतु प्रारंभिक बाल्यावस्था देखरेख व शिक्षा (<strong class="quiz-item">86वां संशोधन, 2002</strong>)।</p>
+                    <p>• <strong>अनु. 46:</strong> SC, ST व कमजोर वर्गों के शैक्षिक/आर्थिक हित (संबंधित: <strong>अनु. 15(4)</strong>, प्रथम संशोधन 1951 — शैक्षणिक संस्थानों में आरक्षण)।</p>
+                    <p>• <strong>अनु. 47:</strong> स्वास्थ्य के लिए हानिकारक मादक पेय एवं नशीली दवाओं पर रोक।</p>
+                    <p>• <strong>अनु. 48:</strong> कृषि व पशुपालन संगठन (गायों, बछड़ों व उपयोगी मवेशियों के वध पर रोक)। • <strong>अनु. 48A (42वां CA):</strong> पर्यावरण, वन और वन्य जीवन संरक्षण।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>अनु. 49:</strong> राष्ट्रीय स्मारकों एवं धरोहरों का संरक्षण।</p>
+                    <p>• <strong>अनु. 50:</strong> न्यायपालिका को कार्यपालिका से अलग करना <span class="hi-term">(Separation of Judiciary &amp; Executive)</span>।</p>
+                    <p>• <strong>अनु. 51 — अंतर्राष्ट्रीय शांति व सुरक्षा:</strong> <strong>(a)</strong> शांति व सुरक्षा अभिवृद्धि • <strong>(b)</strong> राष्ट्रों के बीच न्यायसंगत व सम्मानपूर्ण संबंध • <strong>(c)</strong> अंतर्राष्ट्रीय विधि व संधि बाध्यताओं का सम्मान • <strong>(d)</strong> अंतर्राष्ट्रीय विवादों का <strong class="quiz-item">मध्यस्थता</strong> <span class="hi-term">(arbitration)</span> द्वारा निपटारा।</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 02: 3 CLASSIFICATIONS -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-diagram-project text-gold"></i> आरेख 02 • DPSP का तीन सिद्धांतों में वर्गीकरण (नोट: संविधान में उल्लिखित नहीं है!)</span>
+                <svg viewBox="0 0 680 116" class="pol-diagram-svg" role="img" aria-label="DPSP के तीन वर्गीकरण: समाजवादी, गांधीवादी और उदारवादी-बौद्धिक">
+                    <rect x="0" y="0" width="680" height="116" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="18" y="14" width="204" height="88" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="120" y="38" font-size="10.8" font-weight="800" fill="#B91C1C">समाजवादी (Socialistic)</text>
+                        <text x="120" y="58" font-size="8" font-weight="600" fill="#38370D">समानता एवं कल्याणकारी राज्य</text>
+                        <text x="120" y="82" font-size="9.4" font-weight="800" fill="#38370D">38, 39, 41, 42, 43, 43A, 47</text>
+
+                        <rect x="238" y="14" width="204" height="88" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="340" y="38" font-size="10.8" font-weight="800" fill="#047857">गांधीवादी (Gandhian)</text>
+                        <text x="340" y="58" font-size="8" font-weight="600" fill="#38370D">विकेंद्रीकृत शासन व आत्मनिर्भरता</text>
+                        <text x="340" y="82" font-size="9.4" font-weight="800" fill="#38370D">40, 43, 46, 47, 48</text>
+
+                        <rect x="458" y="14" width="204" height="88" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="560" y="38" font-size="10" font-weight="800" fill="#0369A1">उदारवादी-बौद्धिक (Liberal)</text>
+                        <text x="560" y="58" font-size="8" font-weight="600" fill="#38370D">व्यक्तिगत स्वतंत्रता व तर्कसंगत राज्य</text>
+                        <text x="560" y="82" font-size="9.4" font-weight="800" fill="#38370D">44, 45, 48A, 49, 50, 51</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+                <div class="sub-card p-3 rounded-xl bg-gold/15 border border-dark"><strong>42वां संशोधन (1976):</strong> 39(f), 39A, 43A, 48A</div>
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>44वां संशोधन (1978):</strong> अनु. 38 (असमानता घटाना)</div>
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>86वां संशोधन (2002):</strong> अनु. 45 (प्रारंभिक बाल्यावस्था)</div>
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>97वां संशोधन (2011):</strong> अनु. 43B (सहकारी समितियाँ)</div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: FR vs DPSP CASES, BASIC STRUCTURE & TABLE -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">न्यायिक इतिहास व तुलना</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">FR बनाम DPSP प्रमुख वाद, मूल ढांचा एवं अंतर तालिका</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>चंपकम दोरईराजन मामला (1951):</strong> मौलिक अधिकार DPSP पर प्रभावी होंगे; उनमें संशोधन संभव है।</p>
+                    <p>• <strong>गोलकनाथ मामला (1967):</strong> संसद FR रद्द/संशोधित नहीं कर सकती → जवाब में संसद ने <strong>24वां संशोधन</strong> पारित किया।</p>
+                    <p>• <strong>25वां संशोधन (1971) — अनुच्छेद 31(ग) <span class="hi-term">(31C)</span>:</strong> <strong>(i)</strong> 39(b)/(c) लागू करने वाले कानूनों को अनु. 14 व 19 से संरक्षण; <strong>(ii)</strong> <em>“अदालत में सवाल नहीं उठाया जा सकता”</em> → मूल ढांचे के उल्लंघन के कारण <strong>असंवैधानिक घोषित!</strong></p>
+                    <p>• <strong>केशवानंद भारती केस (1973, <span class="quiz-item">13 न्यायाधीशों की पीठ</span>):</strong> मूल ढांचा सिद्धांत <span class="hi-term">(Basic Structure)</span>; 25वें संशोधन का दूसरा खंड रद्द।</p>
+                    <p>• <strong>मिनर्वा मिल्स केस (1980):</strong> संविधान FR और DPSP के बीच <strong>संतुलन की आधारशिला</strong> पर आधारित है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-2">
+                    <div>
+                        <strong class="text-dark block">अनुच्छेद 31 — संपत्ति का अधिकार <span class="hi-term">(Right to Property)</span></strong>
+                        <p class="text-xs mt-1"><strong>44वें संशोधन (1978)</strong> ने इसे हटाकर <strong>अनु. 300A</strong> (विधिक अधिकार) बनाया।<br>• <strong>31A (1st CA 1951):</strong> भूमि सुधार/जमींदारी उन्मूलन को अनु. 14/19 से संरक्षण।<br>• <strong>31B (1st CA 1951):</strong> 9वीं अनुसूची के कानूनों को न्यायिक समीक्षा से संरक्षण।<br>• <strong>31C (25th CA 1971):</strong> 39(b)/(c) कानूनों को अनु. 14/19 से संरक्षण।</p>
+                    </div>
+                    <div class="p-2.5 rounded-lg bg-gold/15 border border-dark text-xs">
+                        <strong>मूल ढांचे के 6 प्रमुख तत्त्व:</strong> 1. शक्तियों का पृथक्करण <span class="hi-term">(Separation of Power)</span> • 2. राष्ट्र की एकता और अखंडता • 3. मौलिक अधिकार • 4. न्यायिक समीक्षा/पुनरावलोकन <span class="hi-term">(Judicial Review)</span> • 5. संविधान की सर्वोच्चता • 6. संसदीय शासन प्रणाली।
+                    </div>
+                </div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">मौलिक अधिकार <span class="hi-term">(Fundamental Rights)</span></th><th class="p-2.5 text-left">राज्य के नीति निदेशक सिद्धांत <span class="hi-term">(DPSP)</span></th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5">नकारात्मक दायित्व <span class="hi-term">(Negative)</span></td><td class="p-2.5">सकारात्मक दायित्व <span class="hi-term">(Positive)</span></td></tr>
+                        <tr><td class="p-2.5">न्यायसंगत अधिकार <span class="hi-term">(Justiciable)</span></td><td class="p-2.5">गैर-न्यायसंगत <span class="hi-term">(Non-justiciable)</span></td></tr>
+                        <tr><td class="p-2.5">राजनीतिक लोकतंत्र पर केंद्रित</td><td class="p-2.5">सामाजिक/आर्थिक कल्याण को बढ़ावा</td></tr>
+                        <tr><td class="p-2.5">कानूनी प्रतिबंधों द्वारा संरक्षित</td><td class="p-2.5">नैतिक/राजनीतिक प्रतिबंधों द्वारा समर्थित</td></tr>
+                        <tr><td class="p-2.5">व्यक्तिगत कल्याण की ओर उन्मुख</td><td class="p-2.5">सामाजिक कल्याण पर केंद्रित</td></tr>
+                        <tr><td class="p-2.5">स्वचालित रूप से प्रवर्तनीय; न्यायालय उल्लंघनकारी कानून रद्द कर सकता है</td><td class="p-2.5">विधायी अधिनियमन आवश्यक; न्यायालय उल्लंघनकारी कानून अमान्य नहीं कर सकते</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 06: PART IVA — FUNDAMENTAL DUTIES (ART 51A) -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग IV-A • अनुच्छेद 51A (Fundamental Duties)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मौलिक कर्तव्य (a–k) एवं स्वर्ण सिंह समिति</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 03: SWARAN SINGH FUNNEL -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-filter text-gold"></i> आरेख 03 • मौलिक कर्तव्यों का विकास क्रम (1976 → 2002)</span>
+                <svg viewBox="0 0 700 108" class="pol-diagram-svg" role="img" aria-label="स्वर्ण सिंह समिति 1976 ने 8 कर्तव्य सुझाए, 5 स्वीकार व 3 अस्वीकृत, 42वें संशोधन से 10 और 86वें संशोधन से 11वां जोड़ा गया">
+                    <rect x="0" y="0" width="700" height="108" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="16" width="156" height="76" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="92" y="38" font-size="9" font-weight="800" fill="#0369A1">स्वर्ण सिंह समिति (1976)</text>
+                        <text x="92" y="58" font-size="8.4" font-weight="700" fill="#38370D">8 कर्तव्य प्रस्तावित</text>
+                        <text x="92" y="76" font-size="7.4" font-weight="600" fill="#655602">PM इंदिरा गांधी</text>
+
+                        <rect x="184" y="16" width="160" height="76" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/>
+                        <text x="264" y="38" font-size="8.8" font-weight="800" fill="#B91C1C">5 स्वीकार • 3 अस्वीकृत</text>
+                        <text x="264" y="57" font-size="7.3" font-weight="600" fill="#38370D">दंड • चुनौती पर रोक</text>
+                        <text x="264" y="75" font-size="7.6" font-weight="700" fill="#B91C1C">कर भुगतान कर्तव्य</text>
+
+                        <rect x="358" y="16" width="158" height="76" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                        <text x="437" y="38" font-size="9" font-weight="800" fill="#92400E">42वां संशोधन (1976)</text>
+                        <text x="437" y="58" font-size="8.6" font-weight="800" fill="#38370D">10 कर्तव्य जोड़े गए</text>
+                        <text x="437" y="76" font-size="7.4" font-weight="600" fill="#655602">भाग IV-A • 51A(a–j)</text>
+
+                        <rect x="530" y="16" width="156" height="76" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                        <text x="608" y="38" font-size="9" font-weight="800" fill="#FDE68A">86वां संशोधन (2002)</text>
+                        <text x="608" y="58" font-size="8.4" font-weight="800" fill="#86EFAC">+11वां: 51A(k)</text>
+                        <text x="608" y="76" font-size="7.4" font-weight="600" fill="#FAEED9">शिक्षा 6–14 वर्ष (K-12)</text>
+                    </g>
+                    <path d="M170,54 H184 M344,54 H358 M516,54 H530" stroke="#8D7A02" stroke-width="2"/>
+                </svg>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-3">• स्रोत: <strong>सोवियत संघ (USSR)</strong> <em>(प्रस्तावना में सामाजिक, आर्थिक व राजनैतिक न्याय भी USSR से)</em> • वैधानिक व गैर-प्रवर्तनीय/गैर-न्यायसंगत • मूल संविधान का हिस्सा नहीं थे • <strong>केवल भारतीय नागरिकों पर लागू</strong> (विदेशियों पर नहीं)। <strong>3 अस्वीकृत सिफारिशें:</strong> (i) पालन न करने पर दंड लगाना, (ii) न्यायालय में दंड कानूनों को चुनौती देने पर प्रतिबंध, (iii) <strong>करों का भुगतान करने का कर्तव्य</strong>।</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs sm:text-sm">
+                <div class="sub-card p-2.5 rounded-lg"><strong>(a)</strong> संविधान का पालन तथा आदर्शों, संस्थाओं, राष्ट्रध्वज व राष्ट्रगान का आदर।</div>
+                <div class="sub-card p-2.5 rounded-lg"><strong>(b)</strong> स्वतंत्रता संग्राम को प्रेरित करने वाले महान आदर्शों को संजोना।</div>
+                <div class="sub-card p-2.5 rounded-lg"><strong>(c)</strong> भारत की संप्रभुता, एकता और अखंडता की रक्षा।</div>
+                <div class="sub-card p-2.5 rounded-lg"><strong>(d)</strong> देश की रक्षा और आह्वान किए जाने पर राष्ट्रीय सेवा।</div>
+                <div class="sub-card p-2.5 rounded-lg"><strong>(e)</strong> सद्भाव/भाईचारा बढ़ावा देना; महिलाओं की गरिमा हेतु अपमानजनक प्रथाओं का त्याग।</div>
+                <div class="sub-card p-2.5 rounded-lg"><strong>(f)</strong> हमारी समग्र संस्कृति की समृद्ध विरासत को महत्व देना व संरक्षण।</div>
+                <div class="sub-card p-2.5 rounded-lg"><strong>(g)</strong> वनों, झीलों, नदियों, वन्य जीवन की रक्षा व प्राणीमात्र के प्रति दया।</div>
+                <div class="sub-card p-2.5 rounded-lg"><strong>(h)</strong> वैज्ञानिक दृष्टिकोण <span class="hi-term">(Scientific temper)</span>, मानवतावाद, अन्वेषण व सुधार।</div>
+                <div class="sub-card p-2.5 rounded-lg"><strong>(i)</strong> सार्वजनिक संपत्ति की सुरक्षा एवं हिंसा का परित्याग।</div>
+                <div class="sub-card p-2.5 rounded-lg"><strong>(j)</strong> व्यक्तिगत व सामूहिक गतिविधि के सभी क्षेत्रों में उत्कृष्टता की ओर बढ़ना।</div>
+                <div class="sub-card p-2.5 rounded-lg md:col-span-2 bg-gold/20 border-dark font-bold"><strong>(k) 86वां संशोधन, 2002:</strong> 6 से 14 वर्ष की आयु के बच्चों को माता-पिता/अभिभावक द्वारा शिक्षा के अवसर प्रदान करना।</div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: VERMA COMMITTEE, 7 ACTS & 11 DUTIES TRICK TABLE -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">लागू करने वाले कानून व याद रखने की ट्रिक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">जस्टिस वर्मा समिति, 7 प्रमुख कानून व 11 कर्तव्य ट्रिक तालिका</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-2.5 mb-4 text-xs">
+                <div class="sub-card p-3 rounded-xl"><strong>UAPA (1967):</strong> संप्रभुता व अखंडता → <strong>कर्तव्य (c)</strong></div>
+                <div class="sub-card p-3 rounded-xl"><strong>राष्ट्रीय सम्मान अपमान निवारण (1971):</strong> ध्वज/गान → <strong>कर्तव्य (a)</strong></div>
+                <div class="sub-card p-3 rounded-xl"><strong>वन्यजीव संरक्षण (1972):</strong> जंगली पशु/पक्षी → <strong>कर्तव्य (g)</strong></div>
+                <div class="sub-card p-3 rounded-xl"><strong>वन संरक्षण अधिनियम (1980):</strong> वनों की सुरक्षा → <strong>कर्तव्य (g)</strong></div>
+                <div class="sub-card p-3 rounded-xl"><strong>लोक प्रतिनिधित्व अधिनियम (1951):</strong> चुनाव/लोकतंत्र → <strong>कर्तव्य (a)</strong></div>
+                <div class="sub-card p-3 rounded-xl"><strong>भारतीय दंड संहिता (IPC):</strong> व्यवस्था/महिला गरिमा → <strong>(i) और (e)</strong></div>
+                <div class="sub-card p-3 rounded-xl lg:col-span-2 bg-gold/15 border-dark"><strong>नागरिक अधिकार संरक्षण अधिनियम (1955):</strong> अस्पृश्यता समाप्त / समानता → <strong>कर्तव्य (e)</strong></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>जस्टिस वर्मा समिति:</strong> कानूनी प्रावधानों की पहचान व स्कूली बच्चों को मौलिक कर्तव्यों के बारे में पढ़ाना।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>एच. आर. गोखले (कानून मंत्री, 1976):</strong> 1975 आपातकाल पूर्व राष्ट्रविरोधी गतिविधियाँ रोकने हेतु जोड़े गए। आंशिक रूप से <strong>UDHR</strong> से मिलते-जुलते हैं।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-dark text-gold border border-gold"><strong>संविधान समीक्षा आयोग (2002):</strong> अध्यक्षता — <strong>एम. एन. वेंकटचलैया</strong> <span class="hi-term">(M.N. Venkatachaliah)</span>।</div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-center w-14">अक्षर</th><th class="p-2 text-left">ट्रिक विवरण <span class="hi-term">(11 Fundamental Duties Memory Table)</span></th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2 text-center font-extrabold">a</td><td class="p-2">राष्ट्रगान <span class="hi-term">(anthem)</span> और झंडे का सम्मान</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">b</td><td class="p-2">भगत सिंह <span class="hi-term">(Bhagat Singh)</span> / बापू के आदर्शों का पालन करें</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">c</td><td class="p-2">मतलब 3 — संप्रभुता, एकता, अखंडता</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">d</td><td class="p-2">देश की रक्षा करें <span class="hi-term">(Defend the country)</span></td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">e</td><td class="p-2">मतलब 5 व समानता <span class="hi-term">(Equality)</span> — भाईचारा, महिलाओं की गरिमा</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">f</td><td class="p-2">“किले” <span class="hi-term">(Fort)</span> — विरासत को महत्त्व व देखभाल</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">g</td><td class="p-2">हरियाली <span class="hi-term">(Greenery)</span> — पर्यावरण संरक्षण</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">h</td><td class="p-2">मानवतावाद <span class="hi-term">(Humanism)</span> व वैज्ञानिक दृष्टिकोण</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">i</td><td class="p-2">Eye (आँख के बदले आँख नहीं) — हिंसा त्यागें, सार्वजनिक संपत्ति बचाएँ</td></tr>
+                        <tr><td class="p-2 text-center font-extrabold">j</td><td class="p-2">जडेजा <span class="hi-term">(Jadeja)</span> की तरह सभी क्षेत्रों में उत्कृष्ट प्रदर्शन</td></tr>
+                        <tr class="bg-gold/20"><td class="p-2 text-center font-extrabold">k</td><td class="p-2">K-12 <span class="hi-term">(Kids)</span> — 6–14 वर्ष स्कूल शिक्षा अवसर (86वां CA 2002)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 08: 4 TYPES OF MAJORITY -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">लोकसभा निर्वाचित: 543 • राज्यसभा निर्वाचित: 245</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">संसदीय बहुमत के 4 प्रकार <span class="hi-term">(Types of Majority)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 04: MAJORITIES -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-chart-column text-gold"></i> आरेख 04 • चार प्रकार के बहुमत एक नज़र में</span>
+                <svg viewBox="0 0 700 126" class="pol-diagram-svg" role="img" aria-label="चार प्रकार के संसदीय बहुमत: साधारण, पूर्ण, प्रभावी और विशेष बहुमत">
+                    <rect x="0" y="0" width="700" height="126" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="16" width="160" height="94" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                        <text x="92" y="38" font-size="9.6" font-weight="800" fill="#047857">1. साधारण (Simple)</text>
+                        <text x="92" y="60" font-size="7.6" font-weight="700" fill="#38370D">(उपस्थित व मतदान / 2) + 1</text>
+                        <text x="92" y="84" font-size="7.4" font-weight="600" fill="#047857">धन विधेयक, 356/360</text>
+
+                        <rect x="184" y="16" width="160" height="94" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="264" y="38" font-size="9.6" font-weight="800" fill="#0369A1">2. पूर्ण (Absolute)</text>
+                        <text x="264" y="60" font-size="7.6" font-weight="700" fill="#38370D">(सदन के सदस्य / 2) + 1</text>
+                        <text x="264" y="84" font-size="7.4" font-weight="600" fill="#0369A1">LS: 272+ / 543 • सरकार</text>
+
+                        <rect x="356" y="16" width="160" height="94" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                        <text x="436" y="38" font-size="9.6" font-weight="800" fill="#92400E">3. प्रभावी (Effective)</text>
+                        <text x="436" y="60" font-size="7.6" font-weight="700" fill="#38370D">(कुल − रिक्तियाँ) / 2 + 1</text>
+                        <text x="436" y="84" font-size="7.4" font-weight="600" fill="#92400E">VP, LS अध्यक्ष हटाना</text>
+
+                        <rect x="528" y="16" width="160" height="94" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                        <text x="608" y="36" font-size="9.6" font-weight="800" fill="#FDE68A">4. विशेष (Special)</text>
+                        <text x="608" y="56" font-size="7.3" font-weight="700" fill="#FAEED9">249/312: 2/3 उप. व मत.</text>
+                        <text x="608" y="74" font-size="7.3" font-weight="700" fill="#86EFAC">368: &gt;50% + 2/3 उप./मत.</text>
+                        <text x="608" y="92" font-size="7.3" font-weight="700" fill="#FDE68A">61: 2/3 कुल (राष्ट्रपति)</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border border-olive space-y-1.5">
+                    <p>• <strong>साधारण बहुमत <span class="hi-term">(Simple / Working / Functional)</span>:</strong> उपस्थित व मतदान करने वालों का <code>50%+</code> (अनुपस्थित व <em>abstentions</em> शामिल नहीं)। उपयोग: साधारण/धन/वित्त विधेयक, विश्वास/अविश्वास/निंदा/स्थगन प्रस्ताव, LS अध्यक्ष/उपाध्यक्ष चुनाव, राष्ट्रपति शासन व वित्तीय आपातकाल।</p>
+                    <p>• <strong>पूर्ण बहुमत <span class="hi-term">(Absolute Majority)</span>:</strong> कुल सदस्य संख्या का <code>&gt;50%</code> (<strong>543 LS में 272+</strong>) — केंद्र/राज्य में सरकार गठन; विशेष बहुमत में आधारभूत आवश्यकता।</p>
+                    <p>• <strong>प्रभावी बहुमत <span class="hi-term">(Effective Majority)</span>:</strong> प्रभावी संख्या <code>(कुल − रिक्तियाँ)</code> का <code>&gt;50%</code> — <strong>उपराष्ट्रपति (RS से)</strong>, LS अध्यक्ष/उपाध्यक्ष व RS उपसभापति को हटाने में।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border border-dark bg-gold/15 space-y-1.5">
+                    <p>• <strong>अनु. 249 (एवं अनु. 312 AIS):</strong> उपस्थित व मतदान करने वालों का <code>≥2/3</code> (RS विशिष्ट — राज्य सूची विषय / नई अखिल भारतीय सेवा)।</p>
+                    <p>• <strong>अनु. 368:</strong> कुल सदस्य संख्या का <code>&gt;50%</code> <strong>तथा</strong> उपस्थित/मतदान का <code>2/3</code> (अधिकांश CAB, SC/HC न्यायाधीश, CAG/CEC हटाना, राष्ट्रीय आपातकाल)।</p>
+                    <p>• <strong>अनु. 368 + राज्य अनुसमर्थन:</strong> उपरोक्त + <code>≥50%</code> राज्य विधानमंडल (साधारण बहुमत से) — राष्ट्रपति निर्वाचन प्रक्रिया, संघ-राज्य विधायी शक्तियाँ।</p>
+                    <p>• <strong>अनु. 61:</strong> रिक्त/अनुपस्थित सीटों सहित <strong>कुल सदस्य संख्या का <code>≥2/3</code></strong> — विशेष रूप से राष्ट्रपति के महाभियोग के लिए।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: PART XX — CONSTITUTIONAL AMENDMENT -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग XX • अनुच्छेद 368</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">संविधान संशोधन प्रक्रिया एवं 3 प्रकार <span class="hi-term">(Constitutional Amendment)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 368 की प्रक्रिया व नियम</strong>
+                    <p>• स्रोत: <strong class="quiz-item">दक्षिण अफ्रीका का संविधान</strong> <span class="hi-term">(South Africa)</span>। मूल ढांचा संविधान में उल्लिखित नहीं है — इसकी उत्पत्ति <em>केशवानंद भारती वाद (1973)</em> में हुई (उदा.: न्यायिक समीक्षा, स्वतंत्र न्यायपालिका, शक्तियों का पृथक्करण, संघीय ढांचा, धर्मनिरपेक्षता/पंथनिरपेक्षता, संविधान की सर्वोच्चता)।</p>
+                    <p>• संसद के किसी भी सदन <strong>(लोकसभा/राज्यसभा)</strong> में पेश — <strong>राज्य विधानमंडल में नहीं</strong>; किसी भी <strong>मंत्री या गैर-सरकारी सदस्य</strong> <span class="hi-term">(private member)</span> द्वारा; <strong>राष्ट्रपति की पूर्व सिफारिश आवश्यक नहीं</strong>।</p>
+                    <p>• <strong>24वां संशोधन (1971):</strong> राष्ट्रपति की सहमति अनिवार्य — <strong>कोई वीटो (निषेधाधिकार) नहीं</strong>। • <strong>संयुक्त बैठक <span class="hi-term">(joint sitting)</span> का प्रावधान नहीं</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">संविधान संशोधनों के 3 प्रकार</strong>
+                    <p><strong>1. संसद के साधारण बहुमत द्वारा:</strong> यह <strong>अनुच्छेद 368 के दायरे से बाहर</strong> है (सामान्य कानून की तरह पारित)।</p>
+                    <p><strong>2. संसद के विशेष बहुमत द्वारा (अनु. 368):</strong> प्रत्येक सदन में कुल सदस्यता का बहुमत + उपस्थित व मतदान का कम-से-कम <code>2/3</code>।</p>
+                    <p><strong>3. विशेष बहुमत + ≥1/2 (आधे) राज्य विधानमंडलों का अनुसमर्थन:</strong> संघीय ढांचे से संबंधित प्रावधान (राज्यों द्वारा साधारण बहुमत से अनुसमर्थन)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 10: QUICK REVISION CHEAT SHEET -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-olive pb-4 mb-4">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gold text-dark font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-gold">एक-झलक पुनरावृत्ति</span><h2 class="text-xl md:text-2xl font-extrabold text-cream">उच्च-प्राथमिकता तिथियाँ, संशोधन एवं रिपोर्ट चीट शीट</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-cream"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                <div class="sub-card p-3 rounded-xl bg-cream text-dark"><strong>ताज़ा 2025–26 अपडेट्स:</strong><br>• UCC उत्तराखंड: <strong>27 जनवरी, 2025</strong><br>• UCC विधेयक 2026: <strong>गुजरात (मार्च), असम (मई), MP (जुलाई)</strong><br>• <strong>VB-G RAM G:</strong> <strong>1 जुलाई, 2026 (125 दिन)</strong></div>
+                <div class="sub-card p-3 rounded-xl bg-cream text-dark"><strong>DPSP प्रमुख संशोधन:</strong><br>• <strong>42वां (1976):</strong> 39(f), 39A, 43A, 48A<br>• <strong>44वां (1978):</strong> 38 | <strong>86वां:</strong> 45 | <strong>97वां:</strong> 43B</div>
+                <div class="sub-card p-3 rounded-xl bg-cream text-dark"><strong>प्रमुख रिपोर्ट व अधिनियम:</strong><br>• ऑक्सफैम: <strong>1% = 40%+, 50% = 3%</strong><br>• NALSA: <strong>11 अक्टू 1987 / 9 नव 1995</strong><br>• मातृत्व: <strong>26 सप्ताह (2 बच्चे) / 12 सप्ताह (3रा)</strong></div>
+                <div class="sub-card p-3 rounded-xl bg-gold text-dark"><strong>भाग IV-A व XX:</strong><br>• स्वर्ण सिंह: <strong>8→5 स्वीकार / 3 अस्वीकृत</strong><br>• वेंकटचलैया आयोग: <strong>2002</strong><br>• अनु. 368: <strong>द. अफ्रीका • 24वां CA</strong></div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 25 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">ज्ञान परीक्षण</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास प्रश्नोत्तरी (25 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 25</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर जाएँ</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग लिखें..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">डार्क</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय राजव्यवस्था • DPSP, मौलिक कर्तव्य, बहुमत एवं अनुच्छेद 368 हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">10 मॉड्यूल • 4 वेक्टर आरेख • 25 PYQ प्रश्न</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. किसने DPSP को ‘भावनाओं का कूड़ेदान’ (dustbin of sentiments) बताया?", options: ["के. टी. शाह", "टी. कृष्णामचारी", "एल. एम. सिंघवी", "के. सी. व्हेयर"], answer: 1, exp: "टी. कृष्णामचारी = भावनाओं का कूड़ेदान; एल. एम. सिंघवी = संविधान को जीवन देने वाले प्रावधान।" },
+            { q: "2. किसने DPSP को ‘संविधान को जीवन देने वाले प्रावधान’ कहा?", options: ["बी. एन. राव", "ग्रैनविल ऑस्टिन", "एल. एम. सिंघवी", "के. टी. शाह"], answer: 2, exp: "एल. एम. सिंघवी ने यह टिप्पणी की; बी. एन. राव = नैतिक अवधारणाएँ।" },
+            { q: "3. असमानता कम करने वाला अनुच्छेद 38(b) किस संशोधन द्वारा जोड़ा गया?", options: ["42वां CA 1976", "44वां CA 1978", "86वां CA 2002", "97वां CA 2011"], answer: 1, exp: "44वां संविधान संशोधन, 1978 द्वारा अनुच्छेद 38(b) जोड़ा गया।" },
+            { q: "4. ऑक्सफैम रिपोर्ट के अनुसार भारत के शीर्ष 1% लोगों के पास लगभग ___% संपत्ति है (जबकि नीचे की 50% के पास 3%):", options: ["25%", "33%", "40%+", "55%"], answer: 2, exp: "शीर्ष 1% के पास 40% (>40.5%) और निचली 50% आबादी के पास मात्र 3% संपत्ति है।" },
+            { q: "5. विधिक सेवा प्राधिकरण अधिनियम, 1987 (NALSA) किस तिथि को लागू हुआ (राष्ट्रीय विधिक सेवा दिवस)?", options: ["11 अक्टूबर 1987", "9 नवंबर 1995", "26 जनवरी 1990", "26 नवंबर 1995"], answer: 1, exp: "अधिनियमित: 11 अक्टूबर 1987; प्रभावी: 9 नवंबर 1995।" },
+            { q: "6. वीबी-जी रैम जी अधिनियम, 2025 (1 जुलाई 2026 से लागू) ने मनरेगा के स्थान पर वार्षिक गारंटी बढ़ाकर कितने दिन की?", options: ["100 दिन", "120 दिन", "125 दिन", "150 दिन"], answer: 2, exp: "मनरेगा = 100 दिन; VB-G RAM G Act 2025 = 125 दिन प्रति परिवार।" },
+            { q: "7. मातृत्व लाभ (संशोधन) अधिनियम, 2017 के तहत पहले 2 बच्चों और तीसरे बच्चे के लिए सवैतनिक अवकाश क्रमशः है:", options: ["12 व 6 सप्ताह", "26 व 12 सप्ताह", "24 व 12 सप्ताह", "26 व 18 सप्ताह"], answer: 1, exp: "पहले दो बच्चों के लिए 26 सप्ताह और तीसरे बच्चे के लिए 12 सप्ताह।" },
+            { q: "8. उत्तराखंड में समान नागरिक संहिता (UCC) आधिकारिक तौर पर कब लागू हुई?", options: ["27 जनवरी 2025", "मार्च 2026", "मई 2026", "जुलाई 2026"], answer: 0, exp: "उत्तराखंड = 27 जनवरी, 2025; गोवा में 1867 की पुर्तगाली संहिता निरंतर लागू है।" },
+            { q: "9. वर्ष 2026 में किन तीन राज्यों की विधानसभाओं ने UCC विधेयक पारित किए?", options: ["UP, बिहार, MP", "गुजरात, असम व MP", "असम, केरल, गोवा", "राजस्थान, GJ, UP"], answer: 1, exp: "गुजरात (मार्च 2026), असम (मई 2026 — पूर्वोत्तर का पहला), MP (जुलाई 2026 ध्वनि मत)।" },
+            { q: "10. शाह बानो मामले (1985) में सर्वोच्च न्यायालय ने किस धारा के अंतर्गत गुज़ारा भत्ता सभी नागरिकों पर लागू बताया?", options: ["CrPC धारा 125", "CrPC धारा 144", "अनुच्छेद 43B", "अनुच्छेद 50"], answer: 0, exp: "CrPC धारा 125 को धर्मनिरपेक्ष कानून माना गया; 1986 में मुस्लिम महिला अधिनियम द्वारा निर्णय पलट दिया गया।" },
+            { q: "11. निम्न में से कौन-सा अनुच्छेद समूह ‘गांधीवादी’ वर्गीकरण में आता है?", options: ["38, 39, 41, 42", "40, 43, 46, 47, 48", "44, 45, 49, 50, 51", "39A, 43A, 48A"], answer: 1, exp: "गांधीवादी = 40, 43, 46, 47, 48 (ध्यान दें: यह वर्गीकरण संविधान में उल्लिखित नहीं है)।" },
+            { q: "12. केशवानंद भारती वाद (1973) में अनुच्छेद 31(ग) / 31C का कौन-सा खंड असंवैधानिक घोषित हुआ?", options: ["39(b)/(c) संरक्षण", "न्यायालय में चुनौती न देने वाला दूसरा खंड", "अनु. 300A स्थानांतरण", "9वीं अनुसूची"], answer: 1, exp: "न्यायिक समीक्षा रोकने वाला दूसरा प्रावधान मूल ढांचे के विरुद्ध था।" },
+            { q: "13. केशवानंद भारती (1973) मामले में कितने न्यायाधीशों की पीठ बैठी थी?", options: ["7", "9", "11", "13"], answer: 3, exp: "13 न्यायाधीशों की ऐतिहासिक पीठ बैठी थी।" },
+            { q: "14. स्वर्ण सिंह समिति की 8 प्रस्तावित सिफारिशों में से कौन-सी अस्वीकृत (rejected) कर दी गई?", options: ["राष्ट्रध्वज का सम्मान", "देश की रक्षा", "करों का भुगतान करने का कर्तव्य", "पर्यावरण रक्षा"], answer: 2, exp: "3 अस्वीकृत: दंड लगाना, दंड कानून चुनौती रोक, कर भुगतान कर्तव्य।" },
+            { q: "15. 11वां मौलिक कर्तव्य अनुच्छेद 51A(k) (6–14 वर्ष शिक्षा) किस संशोधन से जोड़ा गया?", options: ["42वां CA 1976", "44वां CA 1978", "86वां CA 2002", "97वां CA 2011"], answer: 2, exp: "42वें ने 10 कर्तव्य जोड़े; 86वें संशोधन (2002) ने 11वां जोड़ा।" },
+            { q: "16. वन संरक्षण अधिनियम (1980) व वन्यजीव संरक्षण अधिनियम (1972) किस मौलिक कर्तव्य को लागू करते हैं?", options: ["कर्तव्य (a)", "कर्तव्य (c)", "कर्तव्य (e)", "कर्तव्य (g)"], answer: 3, exp: "कर्तव्य (g) = वन, झील, नदी, वन्यजीवन एवं प्राकृतिक पर्यावरण संरक्षण।" },
+            { q: "17. मौलिक कर्तव्यों के प्रभावी कार्यान्वयन हेतु 2002 में गठित संविधान समीक्षा आयोग के अध्यक्ष कौन थे?", options: ["जस्टिस वर्मा", "एम. एन. वेंकटचलैया", "स्वर्ण सिंह", "एच. आर. गोखले"], answer: 1, exp: "एम. एन. वेंकटचलैया (2002)। एच. आर. गोखले 1976 में कानून मंत्री थे।" },
+            { q: "18. राज्यसभा से भारत के उपराष्ट्रपति को हटाने के लिए कौन-सा बहुमत आवश्यक है?", options: ["साधारण", "पूर्ण", "प्रभावी (Effective)", "विशेष (अनु. 61)"], answer: 2, exp: "प्रभावी बहुमत = (कुल सदस्य − रिक्तियाँ) का >50%।" },
+            { q: "19. 543 सदस्यीय लोकसभा में पूर्ण बहुमत (Absolute Majority) की सीमा क्या है?", options: ["270", "271", "272+", "362"], answer: 2, exp: "(543 / 2) + 1 = 272 या उससे अधिक मत।" },
+            { q: "20. नई अखिल भारतीय सेवा (अनुच्छेद 312) सृजित करने के लिए किस बहुमत के समान सीमा चाहिए?", options: ["अनुच्छेद 61", "अनुच्छेद 249", "अनुच्छेद 368", "साधारण बहुमत"], answer: 1, exp: "अनु. 249 व 312 दोनों में उपस्थित व मतदान करने वालों का ≥2/3 (राज्यसभा विशेष)।" },
+            { q: "21. किस विशेष बहुमत में रिक्त व अनुपस्थित सीटों सहित कुल सदस्य संख्या का ≥2/3 आवश्यक होता है?", options: ["अनु. 249", "अनु. 368", "अनु. 368 + राज्य", "अनु. 61 (महाभियोग)"], answer: 3, exp: "अनुच्छेद 61 केवल भारत के राष्ट्रपति के महाभियोग के लिए आरक्षित है।" },
+            { q: "22. भाग XX (अनुच्छेद 368) की संविधान संशोधन प्रक्रिया किस देश से ली गई है?", options: ["आयरलैंड", "सोवियत संघ (USSR)", "दक्षिण अफ्रीका", "अमेरिका"], answer: 2, exp: "DPSP = आयरलैंड | कर्तव्य = USSR | संशोधन (अनु. 368) = दक्षिण अफ्रीका।" },
+            { q: "23. किस संशोधन ने संविधान संशोधन विधेयक पर राष्ट्रपति की सहमति अनिवार्य (कोई वीटो नहीं) कर दी?", options: ["1st CA 1951", "24वां CA 1971", "25वां CA 1971", "42वां CA 1976"], answer: 1, exp: "24वें संशोधन अधिनियम (1971) द्वारा वीटो शक्ति समाप्त कर सहमति अनिवार्य की गई।" },
+            { q: "24. अनुच्छेद 368 के अंतर्गत संविधान संशोधन विधेयक कौन और कहाँ पेश कर सकता है?", options: ["राज्य विधानमंडल में", "केवल मंत्रियों द्वारा", "मंत्री या गैर-सरकारी सदस्य (LS/RS)", "केवल राष्ट्रपति द्वारा"], answer: 2, exp: "LS या RS में मंत्री या गैर-सरकारी सदस्य द्वारा; पूर्व राष्ट्रपति सिफारिश व संयुक्त बैठक नहीं।" },
+            { q: "25. किस प्रकार का संविधान संशोधन अनुच्छेद 368 के दायरे से बाहर होता है?", options: ["साधारण बहुमत से", "विशेष बहुमत से", "विशेष + 1/2 राज्य", "राष्ट्रपति महाभियोग"], answer: 0, exp: "साधारण बहुमत वाले संशोधन अनुच्छेद 368 से बाहर होते हैं।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_dpsp_fd_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'DPSP_FD_Amendments_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
