@@ -1348,6 +1348,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 08 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/pm_and_council_of_ministers.html',
+    htmlFileHi: '/study-tools-ga/polity/pm_and_council_of_ministers_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/pm-council-of-ministers.jpg',
     quizAnchor: '#quiz-section',
