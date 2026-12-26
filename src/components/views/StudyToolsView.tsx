@@ -1272,6 +1272,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/fundamentals.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/fundamentals.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Basics, Art 12–13 & Champakam', detail: '7→6 FRs (44th CA 1978 → Art 300-A). Doctrine of Waiver, Severability & Eclipse (13(1–4), 24th CA 1971). BCCI/NCERT ≠ State. Marbury v. Madison (1803). Champakam (9 Apr 1951 → 1st CA, Art 15(4)).' },
@@ -1293,6 +1294,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/dpsp.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/dpsp.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Features, 6 Quotes & Art 36–38', detail: 'Ireland, non-justiciable Welfare State. Quotes: Austin, Wheare ("manifesto"), K.T. Shah, B.N. Rau, T. Krishnamachari ("dustbin"), L.M. Singhvi ("life-giving"). Art 38(b) 44th CA 1978.' },
@@ -1336,6 +1338,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/pm_and_council_of_ministers.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/pm-council-of-ministers.jpg',
     quizAnchor: '#quiz-section',
     keyPoints: [
       { label: '01. PM Chairmanships & Art 74', detail: 'Real/De facto head. Chairs NITI Aayog, Inter-State Council & NDMA. Art 74(1–2): no court inquiry. 42nd CA (1976): binding; 44th CA (1978): one reconsideration + inserted "Cabinet" in Art 352(3).' },
@@ -1437,6 +1440,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/local_government.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/local-government.jpg',
     quizAnchor: '#sec-quiz',
     keyPoints: [
       { label: '01. Vision (Art 40) & 6 PRI Committees', detail: 'Gandhi\'s Gram Swaraj. Balwant Rai Mehta (1957, 3-tier; Nagaur 2 Oct 1959, AP 11 Oct 1959), Ashok Mehta (1977, 2-tier), G.V.K. Rao (1985), L.M. Singhvi (1986, constitutional status), Thungon (1988) & Gadgil (1988).' },
@@ -1455,6 +1459,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/centre_state_relations.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/centre-state-relations.jpg',
     quizAnchor: '#sec-quiz',
     keyPoints: [
       { label: '01. Legislative Relations (Part XI • 245–255)', detail: 'Canada strong-Centre model. Art 245(2) extra-territorial (FEOA 2018). 246A GST, 248 residuary, 249 RS 2/3 (1 yr), 250 Emergency (6 mos), 252–253, 254(2) Repugnancy, 255 subsequent assent.' },
@@ -1473,6 +1478,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/constitutional_non_constitutional_bodies.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/constitutional-bodies.jpg',
     quizAnchor: '#sec-quiz',
     keyPoints: [
       { label: '01. ECI (Art 324–329) & Services (308–314)', detail: 'Est. 26 Jan 1950; EPIC 1993; 61st CAA (21→18); 19th CAA; Sukumar Sen (1st) & Gyanesh Kumar (26th). Art 312 AIS (IAS/IPS/IFoS; RS 2/3); 28th CAA 1972 (312A & repealed 314).' },
@@ -1491,6 +1497,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/emergency_language_uts.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/emergency-language-uts.jpg',
     quizAnchor: '#sec-quiz',
     keyPoints: [
       { label: '01. Emergency Basics (Part XVIII • 352–360)', detail: 'Weimar Germany + GoI Act 1935. 3 grounds (Armed Rebellion, 44th CAA). 1962/1971/1975 (25 June Samvidhan Hatya Diwas). Operation Gibraltar (1965), Tashkent (1966), Shimla (2 July 1972), Bangladesh PM Tarique Rahman (17 Feb 2026).' },
@@ -1509,6 +1516,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/historical_background.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/historical-background.jpg',
     quizAnchor: '#sec-quiz',
     keyPoints: [
       { label: '01. EIC & 1773–1793 Acts', detail: 'Charter 1600; Masulipatnam 1611, Surat 1613 (Jahangir). 1773: Warren Hastings, SC Calcutta 1774 (Elijah Impey). 1781 Settlement. 1784 Pitt\'s India (Dual Control). 1793 (+20 yrs).' },
