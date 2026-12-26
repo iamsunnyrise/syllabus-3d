@@ -2076,6 +2076,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 12 • Master Notes',
     chapterTag: 'Economics Masterclass',
     htmlFile: '/study-tools-ga/economics/poverty.html',
+    htmlFileHi: '/study-tools-ga/economics/poverty_hi.html',
     isInteractiveMasterChapter: true,
     quizAnchor: '#quick-quiz',
     keyPoints: [

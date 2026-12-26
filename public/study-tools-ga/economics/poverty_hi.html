@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>गरीबी एवं विकास सूचकांक (समितियाँ, MPI, EPI, MVI, HDI, SDGs, MPC, SEZ व गिनी) हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.83rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.3;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.45rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.45rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-hands-holding-circle"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 12</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">गरीबी एवं सूचकांक <span class="text-gold text-sm font-semibold">(Poverty &amp; Indices)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/poverty.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="तेंदुलकर, MPI, HDI, SEZ..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        गरीबी एवं <span class="text-gold underline decoration-olive">असमानता</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        पूर्ण/सापेक्ष/व्यक्तिपरक गरीबी, <strong class="text-gold">नौरोजी, अलग, लकड़वाला, तेंदुलकर (₹816/₹1000) व रंगराजन (₹972/₹1407)</strong>, सामान्यतः/परिवर्तनशील/कभी-कभी गरीब, <strong class="text-gold">MPI (वैश्विक 10 / राष्ट्रीय 12), EPI (4 स्तंभ), MVI, HDI (1990)</strong>, 17 SDGs, <strong class="text-gold">MPC व कीनेसियन गुणक</strong>, SEZ (2005), NIP (₹111 लाख करोड़) और <strong class="text-gold">लोरेंज वक्र व गिनी गुणांक</strong> तक!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">SDGs: <strong>17 लक्ष्य</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">NIP: <strong>₹111 लाख करोड़</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ प्रश्न</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-14 h-14 mx-auto mb-2.5 rounded-full bg-dark text-gold flex items-center justify-center text-2xl border-2 border-olive">
+                        <i class="fa-solid fa-scale-unbalanced"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dark">अध्याय 12 • गरीबी</h3>
+                    <p class="text-xs text-olive font-bold mt-0.5">आकलन एवं कल्याण</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold mb-3">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">2011–12 BPL</span><span class="font-extrabold">21.9%</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">MPI से बाहर</span><span class="font-extrabold">24.82 करोड़</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">HDI उत्पत्ति</span><span class="font-extrabold">1990</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">गिनी सीमा</span><span class="font-extrabold">0 से 1</span></div>
+                    </div>
+                    <a href="/study-tools-ga/economics/poverty.html" onclick="return switchLanguage(event, 'en', this.href)" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-language"></i> English Notes पर जाएँ →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब (Quick Navigation)</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 5 आरेख + 20 प्रश्न</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">प्रकार एवं आकलन एजेंसी</h3><p class="text-olive mt-1">पूर्ण/सापेक्ष/व्यक्तिपरक, नीति आयोग + NSSO</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">गरीबी आकलन समितियाँ</h3><p class="text-olive mt-1">नौरोजी से रंगराजन तक पूरी तालिका</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">रुझान व गरीबों के प्रकार</h3><p class="text-olive mt-1">राज्य रैंक + गरीबी रेखा तरंग आरेख</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">MPI, EPI एवं MVI सूचकांक</h3><p class="text-olive mt-1">वैश्विक/राष्ट्रीय MPI + EPI 4-स्तंभ आरेख</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">HDI, HCR एवं 17 SDGs</h3><p class="text-olive mt-1">अमर्त्य सेन, HDI आरेख व SDG 1–17 ग्रिड</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">MPC, स्वायत्त व्यय व गुणक</h3><p class="text-olive mt-1">C = A + cY, बचत व 1/(1−c)</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">SEZ एवं NIP (₹111L Cr)</h3><p class="text-olive mt-1">कांडला 1965, MAT, धारा 10AA सनसेट</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">लोरेंज वक्र एवं गिनी गुणांक</h3><p class="text-olive mt-1">45° समानता रेखा व A/(A+B) आरेख</p></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर, समितियाँ, MPI/EPI/HDI, SDGs, SEZ व गिनी गुणांक प्रश्न</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold shrink-0"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: गरीबी के प्रकार एवं आकलन एजेंसी -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02 • मूल परिभाषाएँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">गरीबी की परिभाषा, 3 प्रकार एवं आकलन एजेंसी</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-4"><strong>गरीबी:</strong> वह अवस्था जिसमें जीवन के बुनियादी स्तर हेतु वित्तीय संसाधनों व आवश्यक वस्तुओं का अभाव हो (पर्यावरणीय, कानूनी, सामाजिक, आर्थिक व राजनीतिक कारण/प्रभाव सहित)।</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700"><strong class="text-dark block mb-1">1. पूर्ण गरीबी <span class="hi-term">(Absolute Poverty)</span></strong><p>भोजन, स्वच्छ पानी, आवास, कपड़े, स्वास्थ्य सेवा व शिक्षा जैसी बुनियादी आवश्यकताओं का अभाव। गरीबी रेखा के निश्चित मानक पर आधारित।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block mb-1">2. सापेक्ष गरीबी <span class="hi-term">(Relative Poverty)</span></strong><p>आय/संसाधन समाज के औसत आय स्तर की तुलना में काफी कम होना — मुख्य रूप से <strong>आय की असमानता</strong> दर्शाती है।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15"><strong class="text-dark block mb-1">3. व्यक्तिपरक गरीबी <span class="hi-term">(Subjective Poverty)</span></strong><p>व्यक्तिगत धारणाओं पर आधारित — सामाजिक तुलना व मनोवैज्ञानिक कारकों से व्यक्ति खुद को गरीब महसूस करते हैं।</p></div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark text-xs sm:text-sm">
+                <strong>भारत में गरीबी का अनुमान:</strong> आय या उपभोग स्तर के आधार पर <strong>गरीबी रेखा से नीचे (BPL)</strong> मापन। यह आकलन <strong class="quiz-item">नीति आयोग की टास्क फोर्स</strong> द्वारा <strong>MoSPI</strong> के अंतर्गत <strong>राष्ट्रीय नमूना सर्वेक्षण कार्यालय (NSSO)</strong> के आँकड़ों से किया जाता है।
+            </div>
+        </section>
+
+        <!-- MODULE 02: गरीबी आकलन समितियाँ -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02–04 • स्वतंत्रता-पूर्व एवं उपरांत</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">ऐतिहासिक गरीबी रेखा समितियाँ <span class="hi-term">(Poverty Committees)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">समिति / योजना (वर्ष)</th><th class="p-2 text-left">पद्धति / आधार</th><th class="p-2 text-left">सीमा / प्रमुख तथ्य</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2 font-extrabold">दादाभाई नौरोजी</td><td class="p-2">"कैदी मेनू" (जेल निर्वाह लागत: आटा, चावल, दाल)</td><td class="p-2"><strong>₹16 से ₹35 प्रति व्यक्ति/वर्ष</strong>; पुस्तक <em>पावर्टी एंड अनब्रिटिश रूल इन इंडिया</em> (राष्ट्रीय आय के प्रथम आकलनकर्ता)</td></tr>
+                        <tr><td class="p-2 font-extrabold">राष्ट्रीय योजना समिति — NPC (1938)</td><td class="p-2">सुभाष चंद्र बोस द्वारा स्थापित, अध्यक्ष: जे. एल. नेहरू</td><td class="p-2"><strong>₹15 से ₹20 प्रति व्यक्ति/माह</strong> (न्यूनतम जीवन स्तर व अप्रत्यक्ष पोषण)</td></tr>
+                        <tr><td class="p-2 font-extrabold">बॉम्बे योजना (1944)</td><td class="p-2">बॉम्बे के प्रभावशाली उद्योगपतियों के प्रस्ताव</td><td class="p-2"><strong>₹75 प्रति व्यक्ति/वर्ष</strong></td></tr>
+                        <tr><td class="p-2 font-extrabold">वी. एम. दांडेकर और एन. रथ (1971)</td><td class="p-2">NSSO आँकड़ों पर पहला व्यवस्थित व्यय-आधारित आकलन</td><td class="p-2">ग्रामीण व शहरी दोनों में <strong>2250 कैलोरी/दिन</strong></td></tr>
+                        <tr><td class="p-2 font-extrabold">अलघ समिति (1979)</td><td class="p-2">वाई. के. अलघ; पोषण एवं उपभोग व्यय</td><td class="p-2">ग्रामीण: <strong>2400 कैलोरी (₹49.09/माह)</strong> | शहरी: <strong>2100 कैलोरी (₹56.64/माह)</strong></td></tr>
+                        <tr><td class="p-2 font-extrabold">लकड़वाला समिति (1993)</td><td class="p-2">CPI-IW व CPI-AL; राज्य-विशिष्ट गरीबी रेखाएँ</td><td class="p-2">पहले की तरह कैलोरी उपभोग पर आधारित व्यय गणना</td></tr>
+                        <tr class="bg-gold/25"><td class="p-2 font-extrabold">तेंदुलकर समिति (2005 / रिपोर्ट 2009)</td><td class="p-2">कैलोरी मॉडल से हटे; स्वास्थ्य व शिक्षा पर निजी व्यय; <strong>URP → MRP</strong> (30 दिन खाद्य, 365 दिन गैर-खाद्य)</td><td class="p-2"><strong>₹33/दिन (PPP)</strong>; 2011–12: ग्रामीण <strong>₹816/माह</strong> (25.7%), शहरी <strong>₹1,000/माह</strong> (13.7%), कुल <strong>21.9%</strong></td></tr>
+                        <tr class="bg-gold/20"><td class="p-2 font-extrabold">रंगराजन समिति (2012 / रिपोर्ट 2014)</td><td class="p-2">3 घटक (खाद्य + आवश्यक व व्यवहारिक गैर-खाद्य), प्रोटीन/वसा; <strong>MMRP</strong> (साप्ताहिक/मासिक/वार्षिक)</td><td class="p-2">ग्रामीण: <strong>₹972/माह</strong> | शहरी: <strong>₹1407/माह</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 03: रुझान, राज्य-वार गरीबी व गरीबों के प्रकार -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04–05 • गतिशील वर्गीकरण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">गरीबी में कमी के रुझान, राज्य-वार दरें एवं गरीबों के प्रकार</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1">
+                    <strong class="text-dark block">गरीबी में कमी के रुझान</strong>
+                    <p>• <strong>2004–2005:</strong> <strong>40.7 करोड़</strong> गरीब (<strong>37.2%</strong> BPL — ग्रामीण 41.8%, शहरी 25.7%)।<br>• <strong>2011–2012:</strong> घटकर <strong>27 करोड़</strong>।<br>• गिरावट दर: <strong>0.74%/वर्ष</strong> (1993–94 से 2004–05) → <strong>2.4%/वर्ष</strong> (2004–05 से 2011–12)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1">
+                    <strong class="text-dark block">राज्य-वार गरीबी (2011–2012)</strong>
+                    <p>• <strong>सर्वाधिक गरीबी:</strong> 1. <span class="quiz-item">छत्तीसगढ़ (39.9%)</span>, 2. झारखंड (37%), 3. बिहार (33.7%)।<br>• <strong>न्यूनतम गरीबी:</strong> 1. <span class="quiz-item">गोवा (5.09%)</span>, 2. केरल (7.1%)।</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 01: USUALLY / CHURNING / OCCASIONALLY POOR WAVE -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-wave-square text-gold"></i> आरेख 01 • सामान्यतः, परिवर्तनशील एवं कभी-कभी गरीब (गरीबी रेखा के सापेक्ष)</span>
+                <svg viewBox="0 0 680 156" class="eco-diagram-svg" role="img" aria-label="गरीबी रेखा तरंग आरेख: सामान्यतः गरीब रेखा से नीचे, परिवर्तनशील गरीब रेखा के अंदर और बाहर आते-जाते, कभी-कभी गरीब सामान्यतः ऊपर">
+                    <rect x="0" y="0" width="680" height="156" rx="8" fill="#FFFDF8"/>
+                    <rect x="14" y="14" width="212" height="128" rx="8" fill="#FEE2E2" fill-opacity="0.45"/>
+                    <rect x="234" y="14" width="212" height="128" rx="8" fill="#FEF3C7" fill-opacity="0.45"/>
+                    <rect x="454" y="14" width="212" height="128" rx="8" fill="#DCFCE7" fill-opacity="0.45"/>
+                    <!-- Poverty line -->
+                    <line x1="14" y1="68" x2="666" y2="68" stroke="#38370D" stroke-width="2.2" stroke-dasharray="6 4"/>
+                    <text x="20" y="60" font-size="8.4" font-weight="800" fill="#38370D">गरीबी रेखा</text>
+                    <!-- Wave -->
+                    <path d="M24,78 C54,116 96,112 132,76 C168,42 198,94 244,72 C290,46 318,108 358,72 C394,40 434,82 478,52 C518,24 556,64 596,44 C626,28 648,48 662,38" fill="none" stroke="#1D4ED8" stroke-width="3.2"/>
+                    <circle cx="88" cy="103" r="6" fill="#B91C1C"/>
+                    <circle cx="300" cy="68" r="6" fill="#B45309"/>
+                    <circle cx="518" cy="39" r="6" fill="#047857"/>
+                    <g font-size="9.4" font-weight="800" text-anchor="middle">
+                        <text x="120" y="122" fill="#B91C1C">सामान्यतः गरीब</text>
+                        <text x="120" y="135" font-size="7.4" font-weight="600" fill="#38370D">सामान्यतः रेखा के नीचे</text>
+                        <text x="340" y="122" fill="#92400E">परिवर्तनशील गरीब</text>
+                        <text x="340" y="135" font-size="7.4" font-weight="600" fill="#38370D">रेखा के अंदर-बाहर आना-जाना</text>
+                        <text x="560" y="122" fill="#047857">कभी-कभी गरीब</text>
+                        <text x="560" y="135" font-size="7.4" font-weight="600" fill="#38370D">सामान्यतः रेखा के ऊपर</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 04: MPI, EPI एवं MVI -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05–07 • बहुआयामी ढाँचे</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">MPI, निर्यात तैयारी सूचकांक <span class="hi-term">(EPI)</span> एवं MVI</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 02: GLOBAL MPI STRUCTURE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-diagram-project text-gold"></i> आरेख 02 • वैश्विक MPI संरचना (UNDP व OPHI, 2010 — 10 संकेतक)</span>
+                <svg viewBox="0 0 680 150" class="eco-diagram-svg" role="img" aria-label="वैश्विक बहुआयामी गरीबी सूचकांक: स्वास्थ्य (पोषण, बाल मृत्यु दर), शिक्षा (स्कूली शिक्षा के वर्ष, उपस्थिति), जीवन स्तर (खाना पकाने का ईंधन, स्वच्छता, पीने का पानी, बिजली, आवास, संपत्ति) कुल 10 संकेतक">
+                    <rect x="0" y="0" width="680" height="150" rx="8" fill="#FFFDF8"/>
+                    <rect x="18" y="12" width="440" height="36" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                    <text x="34" y="34" font-size="10.2" font-weight="800" fill="#B91C1C">स्वास्थ्य (2):</text>
+                    <text x="128" y="34" font-size="8.9" font-weight="700" fill="#38370D">पोषण • बाल मृत्यु दर</text>
+
+                    <rect x="18" y="57" width="440" height="36" rx="8" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.5"/>
+                    <text x="34" y="79" font-size="10.2" font-weight="800" fill="#C2410C">शिक्षा (2):</text>
+                    <text x="116" y="79" font-size="8.9" font-weight="700" fill="#38370D">स्कूली शिक्षा के वर्ष • स्कूल में उपस्थिति</text>
+
+                    <rect x="18" y="102" width="440" height="36" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <text x="34" y="118" font-size="9.3" font-weight="800" fill="#047857">जीवन स्तर (6):</text>
+                    <text x="34" y="131" font-size="8.1" font-weight="700" fill="#38370D">खाना पकाने का ईंधन • स्वच्छता • पीने का पानी • बिजली • आवास • संपत्ति</text>
+
+                    <path d="M458,30 L516,75 M458,75 H516 M458,120 L516,75" stroke="#8D7A02" stroke-width="2.4"/>
+                    <rect x="516" y="40" width="146" height="70" rx="12" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                    <text x="589" y="66" text-anchor="middle" font-size="16" font-weight="800" fill="#FDE68A">MPI</text>
+                    <text x="589" y="84" text-anchor="middle" font-size="7.6" font-weight="700" fill="#FAEED9">गरीबी की तीव्रता व</text>
+                    <text x="589" y="97" text-anchor="middle" font-size="7.6" font-weight="700" fill="#E1A837">जनसंख्या अनुपात</text>
+                </svg>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 mb-5 text-xs sm:text-sm space-y-1">
+                <strong class="text-dark">राष्ट्रीय MPI (नीति आयोग, नवंबर 2021 — NFHS आँकड़े, 12 संकेतक):</strong>
+                <p>• पिछले 9 वर्षों में <strong class="quiz-item">24.82 करोड़</strong> लोग बहुआयामी गरीबी से बाहर आए।<br>• <strong>सर्वाधिक लोगों को बाहर निकालने वाला राज्य:</strong> <strong>उत्तर प्रदेश</strong> | <strong>सबसे अधिक MPI:</strong> <span class="quiz-item">बिहार</span> | <strong>सबसे कम MPI:</strong> <span class="quiz-item">केरल</span>।</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
+                <!-- DIAGRAM 03: EPI 4 PILLARS -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-ship text-gold"></i> आरेख 03 • निर्यात तैयारी सूचकांक (EPI) — 4 मुख्य स्तंभ</span>
+                    <svg viewBox="0 0 420 148" class="eco-diagram-svg" role="img" aria-label="निर्यात तैयारी सूचकांक 4 स्तंभ: नीति 20%, व्यापार पारिस्थितिकी तंत्र 40%, निर्यात पारिस्थितिकी तंत्र 20%, निर्यात प्रदर्शन 20%">
+                        <rect x="0" y="0" width="420" height="148" rx="8" fill="#FFFDF8"/>
+                        <rect x="10" y="14" width="94" height="120" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="57" y="32" text-anchor="middle" font-size="9.2" font-weight="800" fill="#047857">नीति</text>
+                        <text x="57" y="53" text-anchor="middle" font-size="14" font-weight="800" fill="#38370D">20%</text>
+                        <text x="57" y="77" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">निर्यात संवर्धन 10%</text>
+                        <text x="57" y="93" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">संस्थागत ढाँचा 10%</text>
+
+                        <rect x="112" y="14" width="96" height="120" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="160" y="30" text-anchor="middle" font-size="7.5" font-weight="800" fill="#92400E">व्यापार पारिस्थितिकी</text>
+                        <text x="160" y="53" text-anchor="middle" font-size="14" font-weight="800" fill="#38370D">40%</text>
+                        <text x="160" y="75" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">व्यापार वातावरण 15%</text>
+                        <text x="160" y="90" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">अवसंरचना 10%</text>
+                        <text x="160" y="105" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">परिवहन संपर्क 15%</text>
+
+                        <rect x="216" y="14" width="96" height="120" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="264" y="30" text-anchor="middle" font-size="7.5" font-weight="800" fill="#0369A1">निर्यात पारिस्थितिकी</text>
+                        <text x="264" y="53" text-anchor="middle" font-size="14" font-weight="800" fill="#38370D">20%</text>
+                        <text x="264" y="75" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">निर्यात ढाँचा 5%</text>
+                        <text x="264" y="90" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">व्यापार समर्थन 10%</text>
+                        <text x="264" y="105" text-anchor="middle" font-size="6.8" font-weight="700" fill="#38370D">R&amp;D ढाँचा 5%</text>
+
+                        <rect x="320" y="14" width="90" height="120" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.5"/>
+                        <text x="365" y="31" text-anchor="middle" font-size="7.8" font-weight="800" fill="#5B21B6">निर्यात प्रदर्शन</text>
+                        <text x="365" y="53" text-anchor="middle" font-size="14" font-weight="800" fill="#38370D">20%</text>
+                        <text x="365" y="77" text-anchor="middle" font-size="6.7" font-weight="700" fill="#38370D">वृद्धि/अभिविन्यास 10%</text>
+                        <text x="365" y="93" text-anchor="middle" font-size="6.7" font-weight="700" fill="#38370D">विविधीकरण 10%</text>
+                    </svg>
+                    <p class="text-[11px] font-semibold text-olive mt-1.5">प्रकाशक: <strong>नीति आयोग</strong> ('प्रतिस्पर्धात्मकता संस्थान' के सहयोग से)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-olive text-xs sm:text-sm space-y-1.5">
+                    <strong class="text-dark block text-sm">बहुआयामी भेद्यता सूचकांक <span class="hi-term">(MVI)</span></strong>
+                    <p>• प्रकाशक: <strong class="quiz-item">संयुक्त राष्ट्र महासभा (UNGA)</strong>।<br>• उद्देश्य: 3 आयामों (<em>आर्थिक, पर्यावरणीय एवं सामाजिक</em>) में संरचनात्मक <strong>संवेदनशीलता (भेद्यता)</strong> तथा <strong>लचीलेपन/प्रतिरोधक क्षमता</strong> की कमी को मापकर देश की रूपरेखा (कंट्री प्रोफ़ाइल) तैयार करना।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: HDI, HCR एवं 17 SDGs -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 07–08 • मानव विकास व संयुक्त राष्ट्र एजेंडा</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">HDI, जनगणना अनुपात <span class="hi-term">(HCR)</span> एवं 17 सतत विकास लक्ष्य <span class="hi-term">(SDGs)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 04: HDI 3 DIMENSIONS -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-heart-pulse text-gold"></i> आरेख 04 • मानव विकास सूचकांक (HDI — 1990)</span>
+                <svg viewBox="0 0 680 130" class="eco-diagram-svg" role="img" aria-label="मानव विकास सूचकांक 3 आयाम: लंबा और स्वस्थ जीवन (जीवन प्रत्याशा), ज्ञान (स्कूली शिक्षा के वर्ष), और एक सभ्य जीवन स्तर (प्रति व्यक्ति GNI PPP डॉलर)">
+                    <rect x="0" y="0" width="680" height="130" rx="8" fill="#FFFDF8"/>
+                    <rect x="18" y="10" width="446" height="32" rx="7" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                    <text x="32" y="30" font-size="9" font-weight="800" fill="#0369A1">लंबा और स्वस्थ जीवन</text>
+                    <text x="166" y="30" font-size="8.2" font-weight="700" fill="#38370D">→ जन्म के समय जीवन प्रत्याशा → जीवन प्रत्याशा सूचकांक</text>
+
+                    <rect x="18" y="49" width="446" height="32" rx="7" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.4"/>
+                    <text x="32" y="69" font-size="9" font-weight="800" fill="#1D4ED8">ज्ञान (Knowledge)</text>
+                    <text x="150" y="69" font-size="8.1" font-weight="700" fill="#38370D">→ अपेक्षित व औसत स्कूली शिक्षा वर्ष → शिक्षा सूचकांक</text>
+
+                    <rect x="18" y="88" width="446" height="32" rx="7" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                    <text x="32" y="108" font-size="9" font-weight="800" fill="#047857">एक सभ्य जीवन स्तर</text>
+                    <text x="162" y="108" font-size="8.2" font-weight="700" fill="#38370D">→ प्रति व्यक्ति GNI (PPP $) → जीएनआई सूचकांक</text>
+
+                    <path d="M464,26 L516,65 M464,65 H516 M464,104 L516,65" stroke="#0369A1" stroke-width="2.4"/>
+                    <rect x="516" y="30" width="146" height="70" rx="12" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                    <text x="589" y="59" text-anchor="middle" font-size="16" font-weight="800" fill="#FDE68A">HDI</text>
+                    <text x="589" y="77" text-anchor="middle" font-size="7.5" font-weight="700" fill="#FAEED9">महबूब-उल-हक़ एवं</text>
+                    <text x="589" y="90" text-anchor="middle" font-size="7.4" font-weight="700" fill="#E1A837">अमर्त्य सेन (नोबेल 1998)</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 items-center text-xs sm:text-sm">
+                <div class="eco-formula">जनगणना अनुपात (HCR) = <span class="eco-frac"><span class="eco-frac-num">बहुआयामी रूप से गरीब / BPL लोग</span><span class="eco-frac-den">कुल जनसंख्या</span></span></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong>संयुक्त राष्ट्र SDG (MDG 2015 के बाद):</strong> स्वीकृत <strong>2015</strong> (न्यूयॉर्क) | प्रभावी <strong>1 जनवरी 2016</strong> | लक्ष्य वर्ष <strong>2030</strong> | <strong class="quiz-item">17 लक्ष्य एवं 169 उद्देश्य</strong>।</div>
+            </div>
+            <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5 text-[10px] font-bold text-white text-center">
+                <div class="p-2 rounded bg-red-600">1. कोई गरीबी नहीं</div><div class="p-2 rounded bg-amber-600">2. शून्य भूख</div><div class="p-2 rounded bg-emerald-600">3. अच्छा स्वास्थ्य</div><div class="p-2 rounded bg-red-700">4. गुणवत्तापूर्ण शिक्षा</div><div class="p-2 rounded bg-orange-600">5. लैंगिक समानता</div><div class="p-2 rounded bg-cyan-600">6. स्वच्छ जल</div>
+                <div class="p-2 rounded bg-yellow-600">7. स्वच्छ ऊर्जा</div><div class="p-2 rounded bg-rose-800">8. सभ्य काम व वृद्धि</div><div class="p-2 rounded bg-orange-700">9. उद्योग व ढाँचा</div><div class="p-2 rounded bg-pink-600">10. असमानता कमी</div><div class="p-2 rounded bg-amber-700">11. टिकाऊ शहर</div><div class="p-2 rounded bg-yellow-700">12. ज़िम्मेदार उपभोग</div>
+                <div class="p-2 rounded bg-green-800">13. जलवायु कार्रवाई</div><div class="p-2 rounded bg-blue-600">14. जल के नीचे जीवन</div><div class="p-2 rounded bg-lime-700">15. भूमि पर जीवन</div><div class="p-2 rounded bg-sky-700">16. शांति और न्याय</div><div class="p-2 rounded bg-indigo-900 col-span-2">17. लक्ष्यों के लिए भागीदारी</div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: MPC, स्वायत्त व्यय व गुणक -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 08–09 • कीनेसियन उपभोग</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">सीमांत उपभोग प्रवृत्ति <span class="hi-term">(MPC)</span>, स्वायत्त व्यय एवं गुणक</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-2">
+                    <strong class="text-dark block text-sm">सीमांत उपभोग प्रवृत्ति (MPC मान: 0–1)</strong>
+                    <div class="eco-formula">MPC = <span class="eco-frac"><span class="eco-frac-num">उपभोग में परिवर्तन (ΔC)</span><span class="eco-frac-den">आय में परिवर्तन (ΔY)</span></span></div>
+                    <p>• उच्च आय स्तरों पर MPC कम होती है।<br>• उदाहरण: आय <strong>₹10,000</strong> बढ़े और खर्च <strong>₹1,000</strong> बढ़े ⇒ <strong>MPC = 1000/10000 = 0.1</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 space-y-2">
+                    <strong class="text-dark block text-sm">स्वायत्त व्यय (C = A + cY)</strong>
+                    <p>• <strong>A:</strong> आय-स्वतंत्र उपभोग | <strong>cY:</strong> आय-आश्रित उपभोग (c = MPC, Y = आय का स्तर)।</p>
+                    <div class="flex flex-wrap gap-2">
+                        <div class="eco-formula">बचत = 1 − c</div>
+                        <div class="eco-formula">गुणक = <span class="eco-frac"><span class="eco-frac-num">1</span><span class="eco-frac-den">1 − c</span></span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: विशेष आर्थिक क्षेत्र (SEZ) एवं राष्ट्रीय अवसंरचना पाइपलाइन (NIP) -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 09–10 • निर्यात व अवसंरचना</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">विशेष आर्थिक क्षेत्र <span class="hi-term">(SEZ)</span> एवं राष्ट्रीय अवसंरचना पाइपलाइन <span class="hi-term">(NIP)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">विशेष आर्थिक क्षेत्र (SEZ)</strong>
+                    <p>• उद्देश्य: निर्यात बढ़ाना, प्रोत्साहन, निवेश आकर्षित करना, रोज़गार सृजन, विदेशी मुद्रा अर्जन व बुनियादी ढाँचा विकास।</p>
+                    <p>• नीति: <strong>2000</strong> | <strong>SEZ अधिनियम लागू:</strong> <span class="quiz-item">2005</span> | एशिया का पहला EPZ: <span class="quiz-item">कांडला, गुजरात (1965)</span>।</p>
+                    <p>• <strong>चुनौतियाँ:</strong> <strong>न्यूनतम वैकल्पिक कर (MAT)</strong> तथा <strong>सनसेट क्लॉज़</strong> (आयकर अधिनियम धारा 10AA की छूट केवल <strong>1 अप्रैल, 2020</strong> से पूर्व शुरू इकाइयों को)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">राष्ट्रीय अवसंरचना पाइपलाइन (NIP)</strong>
+                    <p>• अवधि: <strong>2020–2025</strong> (5-वर्षीय योजना) | कुल निवेश: <strong class="quiz-item">₹111 लाख करोड़</strong>।</p>
+                    <p>• <strong>हिस्सेदारी:</strong> केंद्र <strong>39%</strong> | राज्य <strong>39%</strong> | निजी क्षेत्र <strong>22%</strong>।</p>
+                    <p class="text-xs text-olive font-semibold"><strong>मुख्य क्षेत्र (लाख करोड़ ₹):</strong> ऊर्जा <strong>₹25</strong> • सड़कें <strong>₹20</strong> • सिंचाई/ग्रामीण/कृषि <strong>₹16</strong> • गतिशीलता <strong>₹16</strong> • रेलवे <strong>₹14</strong> • डिजिटल <strong>₹3.2</strong> • बंदरगाह/हवाई अड्डा <strong>₹2.5</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: लोरेंज वक्र एवं गिनी गुणांक -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 11 • असमानता का मापन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">लोरेंज वक्र <span class="hi-term">(Lorenz Curve)</span> एवं गिनी गुणांक <span class="hi-term">(Gini Coefficient)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-center text-xs sm:text-sm">
+                <div class="space-y-3">
+                    <p class="font-semibold">• <strong>लोरेंज वक्र:</strong> आय की असमानता या धन वितरण का ग्राफ़िकल प्रतिनिधित्व। 45° समानता की रेखा से जितना दूर ⇒ उतनी अधिक असमानता।</p>
+                    <div class="eco-formula">गिनी गुणांक = <span class="eco-frac"><span class="eco-frac-num">A</span><span class="eco-frac-den">A + B</span></span></div>
+                    <p class="font-semibold">• <strong>सीमा (0–1):</strong> <strong class="quiz-item">0 = पूर्ण समानता</strong> (सबके पास समान आय) | <strong class="quiz-item">1 = पूर्ण असमानता</strong> (सारी आय केवल एक व्यक्ति के पास)।</p>
+                </div>
+                <!-- DIAGRAM 05: LORENZ CURVE SVG -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-chart-area text-gold"></i> आरेख 05 • लोरेंज वक्र एवं गिनी गुणांक (A / [A+B])</span>
+                    <svg viewBox="0 0 380 226" class="eco-diagram-svg" role="img" aria-label="लोरेंज वक्र और गिनी गुणांक आरेख: 45 डिग्री पूर्ण समानता की रेखा, नीचे लोरेंज वक्र, बीच का क्षेत्र A और नीचे का क्षेत्र B">
+                        <rect x="0" y="0" width="380" height="226" rx="8" fill="#FFFDF8"/>
+                        <polygon points="62,182 322,22 322,182" fill="#FEE2E2" fill-opacity="0.5"/>
+                        <path d="M62,182 C164,174 268,144 322,22 L322,182 Z" fill="#DCFCE7" fill-opacity="0.8"/>
+                        <line x1="62" y1="182" x2="322" y2="22" stroke="#38370D" stroke-width="2.2" stroke-dasharray="5 3"/>
+                        <path d="M62,182 C164,174 268,144 322,22" fill="none" stroke="#B91C1C" stroke-width="3.2"/>
+                        <line x1="62" y1="182" x2="322" y2="182" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="62" y1="182" x2="62" y2="22" stroke="#38370D" stroke-width="2.2"/>
+                        <text x="160" y="106" font-size="8.6" font-weight="800" fill="#38370D" transform="rotate(-31 160 106)">पूर्ण समानता की रेखा (45°)</text>
+                        <text x="234" y="114" font-size="18" font-weight="800" fill="#B91C1C">A</text>
+                        <text x="282" y="158" font-size="18" font-weight="800" fill="#047857">B</text>
+                        <text x="232" y="141" font-size="8.3" font-weight="800" fill="#B91C1C" transform="rotate(-24 232 141)">लोरेंज वक्र</text>
+                        <text x="192" y="208" text-anchor="middle" font-size="8.6" font-weight="800" fill="#38370D">निम्न से उच्च आय वाले लोगों का संचयी हिस्सा (%)</text>
+                        <text x="18" y="104" text-anchor="middle" font-size="8.6" font-weight="800" fill="#38370D" transform="rotate(-90 18 104)">अर्जित आय का संचयी हिस्सा (%)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अपना ज्ञान परखें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">अतिरिक्त नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • गरीबी एवं विकास सूचकांक (Poverty &amp; Indices) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">5 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. भारत में गरीबी का आकलन ___ द्वारा NSSO के आँकड़ों से किया जाता है:", options: ["RBI", "नीति आयोग की टास्क फोर्स", "SEBI", "वित्त आयोग"], answer: 1, exp: "नीति आयोग की टास्क फोर्स MoSPI के NSSO आँकड़ों के आधार पर गरीबी रेखा की गणना करती है।" },
+            { q: "2. प्रथम गरीबी रेखा आकलन (₹16–₹35/वर्ष) हेतु 'कैदी मेनू' का उपयोग किसने किया?", options: ["आर. सी. दत्त", "दादाभाई नौरोजी", "जे. एल. नेहरू", "वाई. के. अलघ"], answer: 1, exp: "दादाभाई नौरोजी ने 'पावर्टी एंड अनब्रिटिश रूल इन इंडिया' में कैदी मेनू का प्रयोग किया।" },
+            { q: "3. किस समिति ने ग्रामीण में 2400 कैलोरी और शहरी में 2100 कैलोरी प्रतिदिन तय की?", options: ["दांडेकर व रथ (1971)", "अलघ समिति (1979)", "तेंदुलकर समिति (2005)", "रंगराजन समिति (2012)"], answer: 1, exp: "अलघ समिति (1979): ग्रामीण 2400 (₹49.09/माह), शहरी 2100 (₹56.64/माह)।" },
+            { q: "4. URP से MRP (30/365 दिन) अपनाने और ₹816/₹1,000 तय करने वाली समिति:", options: ["लकड़वाला", "तेंदुलकर समिति (2005/2009)", "अलघ", "शिवरामन"], answer: 1, exp: "तेंदुलकर (2011–12): ग्रामीण ₹816 (25.7%), शहरी ₹1,000 (13.7%), कुल 21.9%।" },
+            { q: "5. रंगराजन समिति (2012 / रिपोर्ट 2014) ने कौन सी गरीबी रेखा सुझाई?", options: ["₹816 / ₹1,000", "₹972 (ग्रामीण) / ₹1407 (शहरी)", "₹500 / ₹750", "₹1,200 / ₹2,000"], answer: 1, exp: "रंगराजन ने MMRP शुरू किया: ग्रामीण ₹972/माह, शहरी ₹1407/माह।" },
+            { q: "6. 2011–12 के अनुसार सर्वाधिक और न्यूनतम गरीबी दर वाले राज्य हैं:", options: ["बिहार व पंजाब", "छत्तीसगढ़ (39.9%) व गोवा (5.09%)", "उ.प्र. व केरल", "झारखंड व सिक्किम"], answer: 1, exp: "सर्वाधिक: छत्तीसगढ़ (39.9%), झारखंड (37%), बिहार (33.7%)। न्यूनतम: गोवा (5.09%), केरल (7.1%)।" },
+            { q: "7. जो लोग गरीबी रेखा के अंदर और बाहर आते-जाते रहते हैं, कहलाते हैं:", options: ["सामान्यतः गरीब", "परिवर्तनशील गरीब (Churning Poor)", "कभी-कभी गरीब", "पूर्ण गरीब"], answer: 1, exp: "परिवर्तनशील गरीब = रेखा के अंदर-बाहर आना-जाना।" },
+            { q: "8. UNDP व OPHI द्वारा 2010 में शुरू वैश्विक MPI में कितने संकेतक हैं?", options: ["6", "8", "10", "12"], answer: 2, exp: "वैश्विक MPI = 10 संकेतक (3 आयाम); राष्ट्रीय MPI (नीति आयोग, 2021) = 12 संकेतक।" },
+            { q: "9. नीति आयोग के अनुसार पिछले 9 वर्षों में कितने लोग बहुआयामी गरीबी से बाहर आए?", options: ["10 करोड़", "24.82 करोड़", "40 करोड़", "5 करोड़"], answer: 1, exp: "24.82 करोड़; उत्तर प्रदेश शीर्ष पर; सर्वाधिक MPI = बिहार; न्यूनतम MPI = केरल।" },
+            { q: "10. नीति आयोग के निर्यात तैयारी सूचकांक (EPI) में सर्वाधिक भारांक (40%) किस स्तंभ का है?", options: ["नीति", "व्यापार पारिस्थितिकी तंत्र", "निर्यात पारिस्थितिकी तंत्र", "निर्यात प्रदर्शन"], answer: 1, exp: "EPI: नीति 20%, व्यापार पारिस्थितिकी तंत्र 40%, निर्यात पारिस्थितिकी तंत्र 20%, निर्यात प्रदर्शन 20%।" },
+            { q: "11. बहुआयामी भेद्यता सूचकांक (MVI) किसके द्वारा जारी किया जाता है?", options: ["IMF", "संयुक्त राष्ट्र महासभा (UNGA)", "नीति आयोग", "RBI"], answer: 1, exp: "UNGA आर्थिक, पर्यावरणीय व सामाजिक भेद्यता/लचीलापन मापता है।" },
+            { q: "12. 1990 में HDI महबूब-उल-हक़ और किस भारतीय अर्थशास्त्री द्वारा बनाया गया?", options: ["जे. एम. कीन्स", "अमर्त्य सेन (नोबेल 1998)", "इरविंग फिशर", "पी. सी. महालनोबिस"], answer: 1, exp: "अमर्त्य सेन अर्थशास्त्र में नोबेल पुरस्कार (1998) जीतने वाले पहले भारतीय अर्थशास्त्री।" },
+            { q: "13. संयुक्त राष्ट्र के सतत विकास लक्ष्यों (SDGs, 2016–2030) में कितने लक्ष्य व उद्देश्य हैं?", options: ["8 लक्ष्य व 21 उद्देश्य", "15 लक्ष्य व 100 उद्देश्य", "17 लक्ष्य व 169 उद्देश्य", "20 लक्ष्य व 200 उद्देश्य"], answer: 2, exp: "स्वीकृत 2015, प्रभावी 1 जनवरी 2016, लक्ष्य वर्ष 2030: 17 लक्ष्य व 169 उद्देश्य।" },
+            { q: "14. यदि आय ₹10,000 बढ़े और खर्च ₹1,000 बढ़े, तो MPC का मान है:", options: ["0.01", "0.1", "0.9", "10"], answer: 1, exp: "MPC = ΔC / ΔY = 1000 / 10000 = 0.1 (मान 0 से 1 के बीच)।" },
+            { q: "15. यदि MPC (c) = 0.5 हो, तो कीनेसियन गुणक [1 / (1 − c)] होगा:", options: ["0.5", "1", "2", "5"], answer: 2, exp: "गुणक = 1 / (1 − 0.5) = 2।" },
+            { q: "16. एशिया का पहला निर्यात प्रसंस्करण क्षेत्र (EPZ) 1965 में कहाँ स्थापित हुआ?", options: ["नोएडा", "कांडला, गुजरात", "मुंबई", "चेन्नई"], answer: 1, exp: "कांडला, गुजरात (1965)। SEZ नीति 2000; SEZ अधिनियम लागू 2005।" },
+            { q: "17. धारा 10AA (सनसेट क्लॉज़) कर छूट किस तिथि से पूर्व शुरू SEZ इकाइयों को मिलती है?", options: ["1 जनवरी 2015", "1 अप्रैल 2020", "1 जुलाई 2017", "1 अप्रैल 2025"], answer: 1, exp: "1 अप्रैल, 2020 से पूर्व परिचालन शुरू करने वाली इकाइयाँ ही पात्र हैं।" },
+            { q: "18. राष्ट्रीय अवसंरचना पाइपलाइन (NIP, 2020–2025) में अनुमानित कुल निवेश है:", options: ["₹11 लाख करोड़", "₹50 लाख करोड़", "₹111 लाख करोड़", "₹250 लाख करोड़"], answer: 2, exp: "NIP (2020–2025): ₹111 लाख करोड़ (केंद्र 39%, राज्य 39%, निजी क्षेत्र 22%)।" },
+            { q: "19. लोरेंज वक्र में 45° की विकर्ण रेखा क्या दर्शाती है?", options: ["पूर्ण असमानता", "पूर्ण समानता की रेखा", "अति-मुद्रास्फीति", "तरलता जाल"], answer: 1, exp: "45° रेखा = पूर्ण समानता; वक्र जितना दूर, असमानता उतनी अधिक।" },
+            { q: "20. गिनी गुणांक (Gini Coefficient) का मान '0' क्या दर्शाता है?", options: ["पूर्ण असमानता", "पूर्ण समानता", "50% BPL", "ऋणात्मक GDP"], answer: 1, exp: "गिनी = A / (A + B)। सीमा: 0 (पूर्ण समानता) से 1 (पूर्ण असमानता)।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_poverty_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Poverty_and_Indices_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
