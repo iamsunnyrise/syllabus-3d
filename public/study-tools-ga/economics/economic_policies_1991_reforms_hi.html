@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>आर्थिक नीतियाँ एवं 1991 के सुधार (बेसल मानदंड, औद्योगिक नीतियाँ, CPSEs, LPG व LERMS) हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.83rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.3;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.45rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.45rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-industry"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 13</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">आर्थिक नीतियाँ व 1991 सुधार <span class="text-gold text-sm font-semibold">(Policies &amp; LPG)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/economic_policies_1991_reforms.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="बेसल, IPR, महारत्न, LPG..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        आर्थिक नीतियाँ और <span class="text-gold underline decoration-olive">1991 के सुधार</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">बेसल I, II एवं III मानदंड</strong> (<span class="hi-term">CRAR, CCB, CCyB, Leverage, LCR/NSFR</span>), <strong class="text-gold">औद्योगिक नीति संकल्प (1948, 1956, 1977, 1980 व 1991)</strong>, कर्वे समिति (1955), <strong class="text-gold">महारत्न (14) / नवरत्न (26) / मिनीरत्न (~58)</strong>, 1991 भुगतान संतुलन (<span class="hi-term">BoP</span>) संकट (67 टन स्वर्ण गिरवी, दो-चरणीय अवमूल्यन), <strong class="text-gold">LPG मॉडल, DIPAM व विनिवेश</strong>, 1966 अवमूल्यन (36.5%), <strong class="text-gold">LERMS</strong> एवं संयुक्त क्षेत्र (दत्त समिति)।
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">बेसल III (RBI): <strong>11.5%</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">नई नीति: <strong>24 जुलाई 1991</strong></div>
+                        <a href="/study-tools-ga/economics/economic_policies_1991_reforms.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3 py-1.5 rounded-lg bg-gold text-dark font-extrabold border border-cream hover:bg-cream transition"><i class="fa-solid fa-language mr-1"></i> Read in English →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-landmark-flag"></i>
+                    </div>
+                    <h3 class="font-extrabold text-lg text-dark">अध्याय 13 • सुधार</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">बेसल, IPR व LPG</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">1991 फ़ॉरेक्स</span><span class="text-sm font-extrabold">~$1.1 Bn</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">स्वर्ण गिरवी</span><span class="text-sm font-extrabold">~67 टन</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">महारत्न</span><span class="text-sm font-extrabold">14 CPSEs</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">1966 अवमूल्यन</span><span class="text-sm font-extrabold">36.5%</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में विषय <span class="text-sm text-olive font-bold">(Topics at a Glance)</span></h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 4 आरेख + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">बेसल I, II व III मानदंड</h3><p class="text-xs text-olive mt-1">CRAR, टियर 1/2, RWA व विकास तालिका</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">बेसल III बफ़र व अनुपात</h3><p class="text-xs text-olive mt-1">RBI बनाम BCBS आरेख, LCR व NSFR</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">IPR 1948, कर्वे व 1956</h3><p class="text-xs text-olive mt-1">मिश्रित अर्थव्यवस्था, 3 अनुसूचियाँ, लेनिन</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">CPSEs: महारत्न–मिनीरत्न</h3><p class="text-xs text-olive mt-1">14 / 26 / ~58 आरेख एवं मानदंड</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">IPR 1977 एवं 1980</h3><p class="text-xs text-olive mt-1">अति लघु इकाई ₹1L→₹2L, MRTP</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">1991 संकट एवं स्थिरीकरण</h3><p class="text-xs text-olive mt-1">4 कारण, 67t सोना व दो-चरणीय अवमूल्यन</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">LPG, DIPAM व विनिवेश</h3><p class="text-xs text-olive mt-1">4 प्रकार, वैश्वीकरण व 1966 अवमूल्यन</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">LERMS, संरचनात्मक बदलाव व संयुक्त क्षेत्र</h3><p class="text-xs text-olive mt-1">सेवा क्षेत्र उछाल, HDFC व दत्त समिति</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर — बेसल मानदंड, IPR, महारत्न, 1991 स्वर्ण गिरवी एवं LERMS</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: BASEL NORMS EVOLUTION -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">अंतर्राष्ट्रीय बैंकिंग पर्यवेक्षण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">बेसल मानदंड (बेसल I, II और III समझौते) <span class="hi-term">(Basel Norms)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark mb-4 text-xs sm:text-sm space-y-1.5">
+                <p><strong>परिभाषा <span class="hi-term">(Definition)</span>:</strong> बैंक की शोधन क्षमता <span class="hi-term">(Solvency)</span> और वित्तीय स्थिरता <span class="hi-term">(Financial Stability)</span> को मजबूत करने हेतु बैंकिंग पर्यवेक्षण पर बेसल समिति <span class="hi-term">(BCBS)</span> द्वारा जारी अंतर्राष्ट्रीय मानक। इसका मुख्यालय <strong>बेसल, स्विट्जरलैंड</strong> में अंतर्राष्ट्रीय निपटान बैंक <span class="hi-term">(BIS — Bank for International Settlements)</span> में स्थित है।</p>
+                <p><strong>मुख्य उद्देश्य <span class="hi-term">(Core Objective)</span>:</strong> यह सुनिश्चित करना कि बैंकों के पास बिना ढहे अप्रत्याशित वित्तीय और परिचालन आघातों को सहन करने के लिए पर्याप्त पूंजी और तरलता हो।</p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-4 mb-4">
+                <div class="eco-formula">CRAR (CAR) = <span class="eco-frac"><span class="eco-frac-num">टियर 1 पूंजी + टियर 2 पूंजी</span><span class="eco-frac-den">जोखिम-भारित परिसंपत्तियाँ (RWA)</span></span> × 100</div>
+                <div class="sub-card p-3 rounded-xl border border-olive text-xs font-semibold">
+                    <div>• <strong>CRAR:</strong> पूंजी से जोखिम-भारित परिसंपत्ति अनुपात <span class="hi-term">(Capital to Risk-Weighted Assets Ratio)</span></div>
+                    <div>• <strong>CAR:</strong> पूंजी पर्याप्तता अनुपात <span class="hi-term">(Capital Adequacy Ratio)</span></div>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">टियर 1 पूंजी (मूल पूंजी) <span class="hi-term">(Core Capital)</span></strong><p>चालू व्यवसाय पूंजी <span class="hi-term">(Going-concern)</span> जो बैंक के संचालन जारी रहने के दौरान हानि को अवशोषित करती है — उदा. प्रदत्त इक्विटी शेयर पूंजी <span class="hi-term">(Paid-up Equity)</span>, वैधानिक आरक्षित निधि <span class="hi-term">(Statutory Reserves)</span>।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block mb-1">टियर 2 पूंजी (पूरक पूंजी) <span class="hi-term">(Supplementary)</span></strong><p>अचालू व्यवसाय पूंजी <span class="hi-term">(Gone-concern)</span> जो परिसमापन <span class="hi-term">(Liquidation)</span> के दौरान हानि को अवशोषित करती है — उदा. अधीनस्थ ऋण <span class="hi-term">(Subordinated Debt)</span>, सामान्य प्रावधान, पुनर्मूल्यांकन आरक्षित निधि।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15"><strong class="text-dark block mb-1">जोखिम-भारित परिसंपत्तियाँ <span class="hi-term">(RWA)</span></strong><p>बैंक की वे परिसंपत्तियाँ जो उनके ऋण जोखिम के अनुसार भारित हों — उदा. नकदी/केंद्र सरकार की प्रतिभूतियों के लिए <strong class="quiz-item">0% जोखिम भार</strong>; अधिक जोखिम वाले कॉर्पोरेट/असुरक्षित ऋणों के लिए <strong>100%+</strong>।</p></div>
+            </div>
+            <h3 class="font-extrabold text-sm text-dark mb-2">विकास तालिका: बेसल I, II और III</h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">विशेषता</th><th class="p-2.5 text-left">बेसल I (1988)</th><th class="p-2.5 text-left">बेसल II (2004)</th><th class="p-2.5 text-left">बेसल III (2010, 2008 संकट के बाद)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-bold">मुख्य फोकस</td><td class="p-2.5">केवल ऋण जोखिम <span class="hi-term">(Credit Risk)</span></td><td class="p-2.5">ऋण, बाजार और परिचालन जोखिम (3 स्तंभ)</td><td class="p-2.5">पूंजी गुणवत्ता, उत्तोलन <span class="hi-term">(Leverage)</span> व तरलता (प्रणालीगत स्थिरता)</td></tr>
+                        <tr><td class="p-2.5 font-bold">न्यूनतम CAR (BCBS)</td><td class="p-2.5">8%</td><td class="p-2.5">8%</td><td class="p-2.5">8% (+ 2.5% CCB = <strong>10.5%</strong>)</td></tr>
+                        <tr class="bg-gold/25"><td class="p-2.5 font-bold">न्यूनतम CAR (RBI)</td><td class="p-2.5">9% (1999 में अपनाया गया)</td><td class="p-2.5">9%</td><td class="p-2.5">9% (+ 2.5% CCB = <strong class="quiz-item">11.5%</strong>)</td></tr>
+                        <tr><td class="p-2.5 font-bold">प्रमुख परिवर्धन</td><td class="p-2.5">मानकीकृत जोखिम भार (0%, 20%, 50%, 100%)</td><td class="p-2.5">3 स्तंभ: न्यूनतम पूंजी, पर्यवेक्षी समीक्षा, बाजार अनुशासन</td><td class="p-2.5">CCB, CCyB, उत्तोलन अनुपात, LCR और NSFR</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 02: BASEL III RATIOS, BUFFERS & LIQUIDITY -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">RBI के सख्त मानक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">बेसल III: प्रमुख अनुपात, बफ़र, उत्तोलन व तरलता</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-3">भारत वैश्विक <strong>BCBS</strong> आधार रेखा की तुलना में अधिक सख्त पूंजी मानदंड अनिवार्य करता है: सामान्य इक्विटी टियर 1 (<span class="hi-term">CET 1</span>) = RWA का <strong>5.5%</strong> (BCBS: 4.5%), कुल टियर 1 पूंजी = <strong>7.0%</strong> (BCBS: 6.0%) और कुल CRAR (टियर 1 + टियर 2) = <strong>9.0%</strong> (BCBS: 8.0%)।</p>
+            <!-- DIAGRAM 01: RBI VS BCBS GROUPED BAR CHART -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-chart-column text-gold"></i> आरेख 01 • बेसल III न्यूनतम पूंजी अनुपात (RWA का %): RBI बनाम BCBS</span>
+                <svg viewBox="0 0 640 184" class="eco-diagram-svg" role="img" aria-label="RBI बनाम BCBS बेसल III अनुपात तुलनात्मक स्तंभ आरेख">
+                    <rect x="0" y="0" width="640" height="184" rx="8" fill="#FFFDF8"/>
+                    <line x1="60" y1="142" x2="600" y2="142" stroke="#38370D" stroke-width="2"/>
+                    <g font-size="8.6" font-weight="800" text-anchor="middle">
+                        <rect x="96" y="92.5" width="38" height="49.5" rx="4" fill="#38370D"/><text x="115" y="86" fill="#38370D">5.5%</text>
+                        <rect x="138" y="101.5" width="38" height="40.5" rx="4" fill="#E1A837"/><text x="157" y="95" fill="#92400E">4.5%</text>
+                        <text x="136" y="159" fill="#38370D">CET 1</text>
+
+                        <rect x="220" y="79" width="38" height="63" rx="4" fill="#38370D"/><text x="239" y="72" fill="#38370D">7.0%</text>
+                        <rect x="262" y="88" width="38" height="54" rx="4" fill="#E1A837"/><text x="281" y="81" fill="#92400E">6.0%</text>
+                        <text x="260" y="159" fill="#38370D">कुल टियर 1</text>
+
+                        <rect x="344" y="61" width="38" height="81" rx="4" fill="#38370D"/><text x="363" y="54" fill="#38370D">9.0%</text>
+                        <rect x="386" y="70" width="38" height="72" rx="4" fill="#E1A837"/><text x="405" y="63" fill="#92400E">8.0%</text>
+                        <text x="384" y="159" fill="#38370D">कुल CRAR</text>
+
+                        <rect x="468" y="38.5" width="38" height="103.5" rx="4" fill="#047857"/><text x="487" y="32" fill="#047857">11.5%</text>
+                        <rect x="510" y="47.5" width="38" height="94.5" rx="4" fill="#E1A837"/><text x="529" y="41" fill="#92400E">10.5%</text>
+                        <text x="508" y="159" fill="#047857">CRAR + 2.5% CCB</text>
+                    </g>
+                    <g font-size="8.4" font-weight="700" fill="#38370D">
+                        <rect x="196" y="10" width="12" height="12" rx="2" fill="#38370D"/><text x="214" y="20">RBI मानक (भारत)</text>
+                        <rect x="352" y="10" width="12" height="12" rx="2" fill="#E1A837"/><text x="370" y="20">BCBS आधार रेखा (वैश्विक)</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block">2. पूंजी बफ़र <span class="hi-term">(Capital Buffers)</span></strong>
+                    <p>• <strong>पूंजी संरक्षण बफ़र <span class="hi-term">(CCB)</span>:</strong> RWA का <strong>2.5%</strong> (CET 1 में रखा गया); सामान्य समय में निर्मित ताकि तनाव में हानि अवशोषित हो सके → भारत में कुल प्रभावी CRAR <strong>11.5%</strong> (BCBS: 10.5%)।</p>
+                    <p>• <strong>प्रतिचक्रीय पूंजी बफ़र <span class="hi-term">(CCyB)</span>:</strong> RWA का <strong>0% से 2.5%</strong>; बुलबुलों <span class="hi-term">(Bubbles)</span> को रोकने के लिए केवल अत्यधिक ऋण वृद्धि की अवधि में RBI द्वारा सक्रिय।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-2">
+                    <strong class="text-dark block">3. उत्तोलन अनुपात <span class="hi-term">(Leverage Ratio)</span></strong>
+                    <p class="text-[11px] font-bold text-olive">(गैर-जोखिम-आधारित बैकस्टॉप — जोखिम भार देखे बिना अत्यधिक ऋण संचय रोकता है)</p>
+                    <div class="eco-formula w-full justify-center text-xs">उत्तोलन अनुपात = <span class="eco-frac"><span class="eco-frac-num">टियर 1 पूंजी</span><span class="eco-frac-den">कुल एक्सपोज़र (ऑन + ऑफ़-बैलेंस शीट)</span></span></div>
+                    <p>RBI: घरेलू प्रणालीगत रूप से महत्वपूर्ण बैंकों <span class="hi-term">(D-SIBs: SBI, HDFC, ICICI)</span> हेतु <strong class="quiz-item">4%</strong> | अन्य बैंकों हेतु <strong>3.5%</strong> (BCBS: <strong>3%</strong>)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1.5">
+                    <strong class="text-dark block">4. तरलता अनुपात <span class="hi-term">(Liquidity Ratios)</span></strong>
+                    <p>• <strong>तरलता कवरेज अनुपात <span class="hi-term">(LCR: &gt;100%)</span>:</strong> बैंकों को <strong class="quiz-item">30 दिनों</strong> के गंभीर तनाव परिदृश्य में टिके रहने हेतु पर्याप्त उच्च-गुणवत्ता वाली तरल परिसंपत्तियाँ <span class="hi-term">(HQLA)</span> रखना अनिवार्य।</p>
+                    <p>• <strong>शुद्ध स्थिर वित्तपोषण अनुपात <span class="hi-term">(NSFR: &gt;100%)</span>:</strong> <strong class="quiz-item">1 वर्ष</strong> की अवधि में स्थिर वित्तपोषण स्रोतों से दीर्घकालिक परिसंपत्तियों का वित्तपोषण सुनिश्चित करता है।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: IPR 1948, KARVE COMMITTEE & IPR 1956 -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">प्रारंभिक औद्योगिक ढाँचे</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">IPR 1948, कर्वे समिति (1955) व IPR 1956</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-3"><strong>औद्योगिक नीति प्रस्ताव <span class="hi-term">(IPRs)</span>:</strong> भारत सरकार द्वारा औद्योगिक वृद्धि को विनियमित करने, सार्वजनिक और निजी क्षेत्रों की भूमिका परिभाषित करने और आर्थिक विकास को बढ़ावा देने के नीतिगत ढाँचे।</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">पहला औद्योगिक नीति संकल्प, 1948 (लाइसेंस राज की शुरुआत)</strong>
+                    <p>• स्वतंत्र भारत की पहली आधिकारिक औद्योगिक नीति। नेतृत्वकर्ता: <strong class="quiz-item">डॉ. श्यामा प्रसाद मुखर्जी</strong> (उद्योग एवं आपूर्ति मंत्री <span class="hi-term">Industry &amp; Supply</span>)।</p>
+                    <p>• भारतीय अर्थव्यवस्था को <strong>मिश्रित अर्थव्यवस्था <span class="hi-term">(Mixed Economy)</span></strong> (समाजवाद + पूंजीवाद) घोषित किया और प्रमुख उद्योगों में सार्वजनिक क्षेत्र के प्रभुत्व की नींव रखी।</p>
+                    <p>• <strong>4 श्रेणियाँ:</strong> (1) <em>रणनीतिक उद्योग (सार्वजनिक क्षेत्र):</em> रेलवे, रक्षा, परमाणु ऊर्जा; (2) <em>आधारभूत/प्रमुख (सार्वजनिक-सह-निजी):</em> कोयला, इस्पात, विमान, दूरसंचार; (3) <em>नियंत्रित निजी क्षेत्र:</em> चीनी, सीमेंट, वस्त्र; (4) <em>अन्य (निजी व सहकारी):</em> उपभोक्ता वस्तुएँ एवं लघु उद्योग।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">दूसरा औद्योगिक नीति संकल्प, 1956 ("भारत का आर्थिक संविधान")</strong>
+                    <p>• मुख्य उद्देश्य: <strong>समानता के साथ संवृद्धि <span class="hi-term">(Growth with Equity)</span></strong>; समाजवादी औद्योगिक विकास की रूपरेखा।</p>
+                    <p>• <strong>कमांडिंग हाइट्स सिद्धांत <span class="hi-term">(Commanding Heights Doctrine)</span>:</strong> <strong>1922 में व्लादिमीर लेनिन</strong> द्वारा गढ़ा गया — भारी उद्योग, खनन एवं बुनियादी ढाँचे पर पूर्ण सरकारी नियंत्रण।</p>
+                    <p>• <strong>3 अनुसूचियाँ:</strong> <strong>अनुसूची A (<span class="quiz-item">17 उद्योग</span> — सार्वजनिक एकाधिकार):</strong> विमानन, परमाणु ऊर्जा, रेलवे, शस्त्र व गोला-बारूद, इस्पात और लोहा आदि | <strong>अनुसूची B (<span class="quiz-item">12 उद्योग</span> — सार्वजनिक + निजी):</strong> एल्युमीनियम, मशीन उपकरण, रसायन आदि | <strong>अनुसूची C (अन्य सभी — निजी क्षेत्र):</strong> उपभोक्ता वस्तुएँ, वस्त्र, ऑटोमोबाइल आदि।</p>
+                    <p>• IPR 1956 के क्रमिक विकास से महारत्न कंपनियों का गठन हुआ; <strong>महारत्न योजना: 2010</strong>।</p>
+                </div>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl border-2 border-olive text-xs sm:text-sm">
+                <strong>कर्वे समिति (1955 — ग्राम और लघु उद्योग समिति <span class="hi-term">Village &amp; SSI Committee</span>):</strong> भारत के योजना आयोग द्वारा <strong>दत्तात्रेय गोपाल कर्वे</strong> की अध्यक्षता में स्थापित। इसका उद्देश्य लघु उद्योगों और स्थानीय, श्रम-गहन उत्पादन का समर्थन करके द्वितीय पंचवर्षीय योजना (<strong>1956–61</strong>) के दौरान ग्रामीण औद्योगीकरण, रोजगार व संतुलित आर्थिक वृद्धि को बढ़ावा देना था।
+            </div>
+        </section>
+
+        <!-- MODULE 04: CPSEs (MAHARATNA, NAVRATNA, MINIRATNA) -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">केंद्रीय सार्वजनिक क्षेत्र उद्यम (CPSEs)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">CPSEs का वर्गीकरण: महारत्न (14), नवरत्न (26) व मिनीरत्न (~58)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 02: CPSE TIERS -->
+            <div class="eco-diagram-card mb-4">
+                <span class="eco-diagram-title"><i class="fa-solid fa-ranking-star text-gold"></i> आरेख 02 • CPSE श्रेणियाँ एवं बिना स्वीकृति निवेश स्वायत्तता</span>
+                <svg viewBox="0 0 680 124" class="eco-diagram-svg" role="img" aria-label="महारत्न 14, नवरत्न 26 और मिनीरत्न लगभग 58 कंपनियों का पदानुक्रम आरेख">
+                    <rect x="0" y="0" width="680" height="124" rx="8" fill="#FFFDF8"/>
+                    <rect x="14" y="14" width="210" height="96" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                    <text x="119" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">महारत्न (कुल - 14)</text>
+                    <text x="119" y="56" text-anchor="middle" font-size="8" font-weight="700" fill="#FAEED9">3-वर्ष औसत: ₹25,000+ करोड़ कारोबार</text>
+                    <text x="119" y="71" text-anchor="middle" font-size="8" font-weight="700" fill="#FAEED9">₹15k+ cr निवल मूल्य | ₹5k+ cr लाभ</text>
+                    <text x="119" y="90" text-anchor="middle" font-size="8.2" font-weight="800" fill="#86EFAC">निवेश: ₹5,000 करोड़ या 15% NW</text>
+
+                    <rect x="235" y="14" width="210" height="96" rx="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.8"/>
+                    <text x="340" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#0369A1">नवरत्न (कुल - 26)</text>
+                    <text x="340" y="56" text-anchor="middle" font-size="8" font-weight="700" fill="#38370D">मिनीरत्न श्रेणी I या अनुसूची A</text>
+                    <text x="340" y="71" text-anchor="middle" font-size="8" font-weight="700" fill="#38370D">नवरत्न स्कोर ≥ 60 / 100</text>
+                    <text x="340" y="90" text-anchor="middle" font-size="8.2" font-weight="800" fill="#0369A1">निवेश: ₹1,000 करोड़ या 15% NW</text>
+
+                    <rect x="456" y="14" width="210" height="96" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+                    <text x="561" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">मिनीरत्न (लगभग - 58)</text>
+                    <text x="561" y="56" text-anchor="middle" font-size="7.8" font-weight="700" fill="#38370D">श्रेणी I: 3-वर्ष लाभ + ≥₹30 करोड़ कर-पूर्व</text>
+                    <text x="561" y="71" text-anchor="middle" font-size="7.8" font-weight="700" fill="#38370D">श्रेणी II: 3-वर्ष लाभ + सकारात्मक NW</text>
+                    <text x="561" y="90" text-anchor="middle" font-size="7.8" font-weight="800" fill="#92400E">उदा.: AAI, भारत डायनेमिक्स लि.</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dark"><strong class="text-dark block mb-1">महारत्न (सर्वोच्च दर्जा)</strong><p>वैश्विक उपस्थिति वाले बड़े CPSEs; <strong>नवरत्न दर्जा</strong> + <strong>भारतीय स्टॉक एक्सचेंजों में सूचीबद्ध</strong> + पिछले 3 वर्षों का औसत वार्षिक कारोबार <strong>₹25,000+ करोड़</strong>, निवल मूल्य <strong>₹15,000+ करोड़</strong> व शुद्ध लाभ <strong>₹5,000+ करोड़</strong>; बिना स्वीकृति <strong>₹5,000 करोड़</strong> या 15% NW निवेश। उदा.: <em>NTPC, BHEL, HAL</em>।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">नवरत्न (मध्यम आकार CPSEs)</strong><p>प्रतिस्पर्धी लाभ वाले मध्यम उद्यम; बिना सरकारी स्वीकृति ₹1,000 करोड़ या निवल मूल्य का 15% निवेश। उदा.: <em>BEL, इंजीनियर्स इंडिया लिमिटेड (EIL)</em>।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-gold bg-gold/15"><strong class="text-dark block mb-1">मिनीरत्न (छोटे, लाभदायक)</strong><p>श्रेणी I: 3 वर्ष लगातार लाभ व 1 वर्ष में ≥₹30 करोड़ कर-पूर्व लाभ। श्रेणी II: 3 वर्ष लाभ व सकारात्मक निवल मूल्य। उदा.: <em>भारतीय विमानपत्तन प्राधिकरण, भारत डायनेमिक्स लिमिटेड</em>।</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: 3RD IPR (1977) & 4TH IPR (1980) -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">1991 से पूर्व के बदलाव</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">तीसरा IPR (1977) एवं चौथा IPR (1980)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">तीसरा औद्योगिक नीति संकल्प, 1977 (1956 की नीति का विस्तार)</strong>
+                    <p><strong>सरकार:</strong> मोरारजी देसाई सरकार (जनता पार्टी)।</p>
+                    <p>1. लघु उद्योगों <span class="hi-term">(SSI)</span> की वृद्धि पर विशेष जोर।<br>2. <strong class="quiz-item">"अति लघु इकाई" <span class="hi-term">(Tiny Unit)</span></strong> की अवधारणा — <strong>₹1 लाख</strong> से कम निवेश वाले छोटे उद्यम।<br>3. बहुराष्ट्रीय निगमों <span class="hi-term">(MNCs)</span> पर प्रतिबंध — आत्मनिर्भरता पर ध्यान।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">चौथा औद्योगिक नीति संकल्प, 1980</strong>
+                    <p><strong>सरकार:</strong> इंदिरा गांधी सरकार।</p>
+                    <p>1. ध्यान वापस <strong>भारी उद्योगों</strong> की ओर स्थानांतरित।<br>2. विदेशी प्रौद्योगिकी हस्तांतरण एवं निवेश को प्रोत्साहित — <strong>1973 का FERA अधिनियम</strong>।<br>3. एकाधिकार और प्रतिबंधात्मक व्यापार व्यवहार <span class="hi-term">(MRTP)</span> अधिनियम, 1969 में संशोधन कर परिसंपत्ति सीमा हटाई गई (बाद में <strong class="quiz-item">प्रतिस्पर्धा अधिनियम 2002</strong> द्वारा प्रतिस्थापित)।<br>4. अति लघु इकाई की निवेश सीमा बढ़ाकर <strong class="quiz-item">₹2 लाख</strong> की गई।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: 1991 CRISIS & EMERGENCY ACTION -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">संकट और आपातकालीन बचाव</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">1991 का आर्थिक संकट (BoP) एवं स्थिरीकरण उपाय</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-3">1991 में भारत ने एक गंभीर भुगतान संतुलन <span class="hi-term">(BoP — Balance of Payments)</span> संकट का सामना किया जिसने <strong>चालू खाते</strong> (व्यापार घाटा व गिरता विप्रेषण) और <strong>पूंजी खाते</strong> (<span class="hi-term">NRI</span> जमाओं का बहिर्वाह व निवेशक विश्वास में कमी) दोनों को प्रभावित किया। नेतृत्व: <strong>प्रधानमंत्री पी. वी. नरसिम्हा राव</strong> और <strong>वित्त मंत्री डॉ. मनमोहन सिंह</strong>।</p>
+            <!-- DIAGRAM 03: 1991 TWO-PRONGED STRATEGY -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-shield-halved text-gold"></i> आरेख 03 • 1991 संकट: 4 कारण → अल्पकालिक स्थिरीकरण → दीर्घकालिक LPG सुधार</span>
+                <svg viewBox="0 0 680 136" class="eco-diagram-svg" role="img" aria-label="1991 संकट के 4 कारण, अल्पकालिक स्वर्ण गिरवी व अवमूल्यन और दीर्घकालिक LPG सुधार का प्रवाह आरेख">
+                    <rect x="0" y="0" width="680" height="136" rx="8" fill="#FFFDF8"/>
+                    <rect x="12" y="14" width="210" height="108" rx="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+                    <text x="117" y="32" text-anchor="middle" font-size="8.8" font-weight="800" fill="#B91C1C">4 प्रमुख कारण</text>
+                    <g font-size="7.6" font-weight="700" fill="#38370D">
+                        <text x="22" y="51">1. दोहरा घाटा (CAD + FD ~10%)</text>
+                        <text x="22" y="69">2. खाड़ी युद्ध (1990–91, तेल व रेमिट.)</text>
+                        <text x="22" y="87">3. सोवियत पतन (रुपया-रूबल व्यापार)</text>
+                        <text x="22" y="105">4. राजनीतिक अस्थिरता (1989–91)</text>
+                    </g>
+                    <path d="M224,68 H246" stroke="#38370D" stroke-width="2.5"/>
+                    <rect x="246" y="14" width="214" height="108" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                    <text x="353" y="32" text-anchor="middle" font-size="8.8" font-weight="800" fill="#92400E">अल्पकालिक स्थिरीकरण</text>
+                    <g font-size="7.5" font-weight="700" fill="#38370D">
+                        <text x="256" y="50">• स्वर्ण गिरवी (~67 टन → ~$605M)</text>
+                        <text x="262" y="65">मई: 20t UBS | जुलाई: 46.91t BoE/BoJ</text>
+                        <text x="256" y="84">• दो-चरणीय अवमूल्यन (जुलाई 1991):</text>
+                        <text x="262" y="98">~9% (1 जु.) + ~11% (3 जु.) ≈ 18–19%</text>
+                        <text x="262" y="112">विनिमय दर: ~₹21 → ~₹26 प्रति USD</text>
+                    </g>
+                    <path d="M462,68 H484" stroke="#38370D" stroke-width="2.5"/>
+                    <rect x="484" y="14" width="184" height="108" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="1.8"/>
+                    <text x="576" y="32" text-anchor="middle" font-size="8.8" font-weight="800" fill="#047857">दीर्घकालिक LPG सुधार</text>
+                    <text x="576" y="53" text-anchor="middle" font-size="8.2" font-weight="800" fill="#38370D">नई औद्योगिक नीति</text>
+                    <text x="576" y="70" text-anchor="middle" font-size="9.4" font-weight="800" fill="#047857">24 जुलाई 1991</text>
+                    <text x="576" y="90" text-anchor="middle" font-size="7.5" font-weight="700" fill="#38370D">लाइसेंस राज समाप्त • PSU</text>
+                    <text x="576" y="105" text-anchor="middle" font-size="7.5" font-weight="700" fill="#38370D">एकाधिकार कम • FDI खुला</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1.5">
+                    <strong class="text-dark block">संकट के 4 प्रमुख कारण (विस्तृत)</strong>
+                    <p><strong>1. दोहरा घाटा <span class="hi-term">(CAD + FD)</span>:</strong> आयात &gt; निर्यात से चालू खाता घाटा और उच्च सरकारी व्यय (सब्सिडी, रक्षा, ब्याज भुगतान) से राजकोषीय घाटा (मुद्रास्फीति व भारी उधार)।</p>
+                    <p><strong>2. खाड़ी युद्ध <span class="hi-term">(1990–91)</span>:</strong> कुवैत पर इराक के आक्रमण से कच्चा तेल महँगा हुआ व भारतीय श्रमिकों की वापसी से विप्रेषण <span class="hi-term">(Remittance)</span> गिरा।</p>
+                    <p><strong>3. सोवियत गुट का पतन <span class="hi-term">(1991)</span>:</strong> USSR के विघटन (रूस, यूक्रेन आदि) से रुपया-रूबल व्यापार बाधित हुआ और रक्षा/तेल के लिए कठोर मुद्रा <span class="hi-term">(USD)</span> देनी पड़ी।</p>
+                    <p><strong>4. राजनीतिक अस्थिरता <span class="hi-term">(1989–91)</span>:</strong> वी. पी. सिंह व चंद्रशेखर सरकारों के बदलाव से सुधार रुके (1991 का केंद्रीय बजट भी अटका), रेटिंग गिरी, पूंजी पलायन व NRI जमा निकासी हुई।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block">आपातकालीन कार्रवाई एवं फ़ॉरेक्स तुलना</strong>
+                    <p>• <strong>विदेशी मुद्रा भंडार <span class="hi-term">(Forex)</span>:</strong> 1991 में <strong>$2 बिलियन से नीचे (~$1.1 बिलियन, ~2 सप्ताह का आयात)</strong> → 2024 में बढ़कर <strong>$700 बिलियन से अधिक (~1 वर्ष का आयात कवर)</strong>।</p>
+                    <p>• <strong>मई 1991 (UBS पट्टा):</strong> सरकार ने (SBI के माध्यम से) पुनर्खरीद विकल्प के साथ <strong>20 टन जब्त सोना</strong> यूनियन बैंक ऑफ स्विट्जरलैंड को पट्टे पर देकर <strong>~$200 मिलियन</strong> जुटाए।</p>
+                    <p>• <strong>जुलाई 1991 (BoE / BoJ गिरवी):</strong> RBI ने <strong>46.91 टन (~47 टन)</strong> सोना 4 किस्तों में हवाई मार्ग से बैंक ऑफ इंग्लैंड व बैंक ऑफ जापान के पास रखकर <strong>$405 मिलियन</strong> जुटाए।</p>
+                    <p>• <strong>दो-चरणीय रुपया अवमूल्यन (जुलाई 1991):</strong> चरण 1 (<strong>1 जुलाई 1991</strong>): <strong>~9%</strong> | चरण 2 (<strong>3 जुलाई 1991</strong>): <strong>~11%</strong> → अमेरिकी डॉलर के मुकाबले संचयी <strong class="quiz-item">~18%–19%</strong> अवमूल्यन (विनिमय दर <strong>~₹21 से ~₹26 प्रति USD</strong>)।</p>
+                    <p>• <strong>पुनर्भुगतान:</strong> सितंबर–नवंबर 1991 के बीच RBI ने $405 मिलियन चुकाकर गिरवी सोना छुड़ा लिया।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: LPG, DIPAM, DISINVESTMENT & 1966 PRECEDENT -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">खुली अर्थव्यवस्था की ओर संक्रमण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">LPG मॉडल, DIPAM, विनिवेश एवं 1966 का अवमूल्यन</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark space-y-1">
+                    <strong class="text-dark block">1. उदारीकरण <span class="hi-term">(Liberalisation)</span></strong>
+                    <p>सरकारी विनियमनों व लाइसेंस राज में कमी, वित्तीय सुधार और व्यापार प्रतिबंधों का अंत। <strong>1991 से पहले</strong> भारत <strong>आयात प्रतिस्थापन रणनीति <span class="hi-term">(ISI — संरक्षणवादी)</span></strong> अपनाता था — उच्च प्रशुल्क, कोटा, सब्सिडी व प्रतिबंधित FDI → परिणाम: कम प्रतिस्पर्धा, लालफीताशाही व धीमी वृद्धि।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive space-y-1">
+                    <strong class="text-dark block">2. निजीकरण <span class="hi-term">(Privatisation)</span> व DIPAM</strong>
+                    <p>सार्वजनिक उपक्रमों का स्वामित्व/प्रबंधन निजी क्षेत्र को हस्तांतरित करना। वित्त मंत्रालय के अधीन <strong>दीपम <span class="hi-term">(DIPAM — निवेश और लोक परिसंपत्ति प्रबंधन विभाग; पूर्व में विनिवेश विभाग)</span></strong> विनिवेश का प्रबंधन करता है।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1">
+                    <strong class="text-dark block">3. वैश्वीकरण <span class="hi-term">(Globalisation)</span></strong>
+                    <p>गैर-ऋण विदेशी पूंजी (<strong>FDI — स्वचालित मार्ग</strong> व <strong>FII/FPI</strong>), अधिकतम सीमा/आयात शुल्क में कमी, गैर-प्रशुल्क बाधाओं (कोटा व लाइसेंसिंग) की समाप्ति और अंग्रेजी-भाषी कुशल कार्यबल से <strong>BPO, ITeS</strong>, कॉल सेंटर व सॉफ्टवेयर निर्यात का उछाल।</p>
+                </div>
+            </div>
+            <h3 class="font-extrabold text-sm text-dark mb-2">विनिवेश के 4 प्रकार <span class="hi-term">(Types of Disinvestment)</span></h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong>अल्पांश विनिवेश <span class="hi-term">(Minority)</span>:</strong> सरकार बहुमत हिस्सेदारी (<strong class="quiz-item">&gt;51%</strong>) और प्रबंधन नियंत्रण अपने पास रखती है।</div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong>बहुमत विनिवेश <span class="hi-term">(Majority)</span>:</strong> सरकार अपनी हिस्सेदारी <strong>51% से कम</strong> कर देती है (बहुमत नियंत्रण निजी/अन्य को)।</div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong>रणनीतिक विनिवेश <span class="hi-term">(Strategic)</span>:</strong> प्रबंधन नियंत्रण के हस्तांतरण के साथ बड़े हिस्से (अक्सर <strong>50% या अधिक</strong>) की बिक्री।</div>
+                <div class="sub-card p-3 rounded-xl border-2 border-dark bg-gold/15"><strong>पूर्ण निजीकरण <span class="hi-term">(Full Exit)</span>:</strong> सरकार अपनी <strong>100% इक्विटी</strong> बेचकर उद्यम से पूरी तरह बाहर निकल जाती है।</div>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-red-700 text-xs sm:text-sm">
+                <strong>पूर्व ऐतिहासिक उदाहरण — 1965–66 का BoP संकट एवं अवमूल्यन:</strong> 1965 के भारत-पाकिस्तान युद्ध, लगातार सूखे/खाद्यान्न कमी और विदेशी सहायता के निलंबन के कारण <strong>6 जून 1966</strong> को (प्रधानमंत्री इंदिरा गांधी के नेतृत्व में, विश्व बैंक/IMF के दबाव के बाद) रुपये का <strong class="quiz-item">36.5% अवमूल्यन (₹4.76 से ₹7.50 प्रति USD)</strong> किया गया।
+            </div>
+        </section>
+
+        <!-- MODULE 08: LERMS, STRUCTURAL CHANGES & JOINT SECTOR -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">1991 के बाद का रूपांतरण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">LERMS, संरचनात्मक बदलाव व संयुक्त क्षेत्र</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 04: STRUCTURAL GDP SHIFT -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-arrow-trend-up text-gold"></i> आरेख 04 • भारत की GDP हिस्सेदारी में संरचनात्मक परिवर्तन (1990–92 बनाम हाल के वर्ष)</span>
+                <svg viewBox="0 0 640 162" class="eco-diagram-svg" role="img" aria-label="सेवा क्षेत्र 39% से 55-60%+ और कृषि क्षेत्र 30% से 15-18% तक परिवर्तन दर्शाता आरेख">
+                    <rect x="0" y="0" width="640" height="162" rx="8" fill="#FFFDF8"/>
+                    <line x1="60" y1="126" x2="585" y2="126" stroke="#38370D" stroke-width="2"/>
+                    <g font-size="8.6" font-weight="800" text-anchor="middle">
+                        <!-- Services: 39% -> 58% (1% = 1.45px) -->
+                        <rect x="108" y="69.5" width="44" height="56.5" rx="4" fill="#94A3B8"/><text x="130" y="63" fill="#475569">~39%</text>
+                        <rect x="158" y="42" width="44" height="84" rx="4" fill="#047857"/><text x="180" y="35" fill="#047857">55–60%+</text>
+                        <text x="155" y="143" fill="#047857">सेवा क्षेत्र (Services)</text>
+                        <!-- Agriculture: 30% -> 16.5% -->
+                        <rect x="298" y="82.5" width="44" height="43.5" rx="4" fill="#94A3B8"/><text x="320" y="76" fill="#475569">~30%</text>
+                        <rect x="348" y="102" width="44" height="24" rx="4" fill="#B45309"/><text x="370" y="95" fill="#92400E">15–18%</text>
+                        <text x="345" y="143" fill="#92400E">कृषि (Agriculture)</text>
+                        <!-- Manufacturing: Stable -->
+                        <rect x="466" y="78" width="90" height="36" rx="8" fill="#FEF3C7" stroke="#8D7A02" stroke-width="1.6"/>
+                        <text x="511" y="94" fill="#38370D" font-size="8.4">मोटे तौर पर</text>
+                        <text x="511" y="107" fill="#38370D" font-size="8.8">स्थिर (Stable)</text>
+                        <text x="511" y="143" fill="#38370D">विनिर्माण (Manufacturing)</text>
+                    </g>
+                    <g font-size="8.2" font-weight="700" fill="#38370D">
+                        <rect x="210" y="10" width="12" height="12" rx="2" fill="#94A3B8"/><text x="228" y="20">1990–92</text>
+                        <rect x="308" y="10" width="12" height="12" rx="2" fill="#047857"/><text x="326" y="20">हाल के वर्ष (सेवा)</text>
+                        <rect x="430" y="10" width="12" height="12" rx="2" fill="#B45309"/><text x="448" y="20">हाल के वर्ष (कृषि)</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block">महत्वपूर्ण समष्टि सुधार व तथ्य</strong>
+                    <p>• <strong>राजकोषीय घाटा (1990–91):</strong> GDP का <strong>~10%</strong>।<br>• <strong>एंटी-डंपिंग शुल्क <span class="hi-term">(Anti-Dumping Duty)</span>:</strong> घरेलू उद्योगों की रक्षा करता है।<br>• <strong>उदारीकरण के बाद पहला निजी बैंक:</strong> <span class="quiz-item">HDFC बैंक</span>।<br>• <strong>वाशिंगटन सहमति (1989):</strong> जॉन विलियमसन (IMF और विश्व बैंक के आर्थिक सिद्धांत)।<br>• विकासशील देशों हेतु FDI का प्रमुख लाभ: <strong>प्रौद्योगिकी और रोजगार तक पहुँच</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block">निजी क्षेत्र की वृद्धि एवं LERMS</strong>
+                    <p>• प्रतिस्पर्धा/दक्षता में वृद्धि; <strong>ISI</strong> से <strong>EOI <span class="hi-term">(निर्यात-उन्मुख औद्योगीकरण)</span></strong> की ओर बदलाव; पूंजी, तकनीक, सेवाओं व <strong>BPO</strong> क्षेत्र का उदय।<br>• भारत ने <strong>प्रबंधित अस्थायी विनिमय दर <span class="hi-term">(Managed Floating)</span></strong> अपनाई।<br>• <strong>LERMS</strong> (उदारीकृत विनिमय दर प्रबंधन प्रणाली): दोहरी विनिमय दर व्यवस्था — <strong class="quiz-item">मार्च 1992</strong> में शुरू, <strong>मार्च 1993</strong> में एकीकृत।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1.5">
+                    <strong class="text-dark block">संयुक्त क्षेत्र <span class="hi-term">(Joint Sector)</span></strong>
+                    <p>सार्वजनिक क्षेत्र (सरकार) और निजी क्षेत्र के बीच साझेदारी। <strong class="quiz-item">दत्त समिति (1969 — सुबिमल दत्त समिति)</strong> ने इसकी सिफारिश की थी, जिसे <strong>1973 की औद्योगिक नीति</strong> में औपचारिक रूप से अपनाया गया।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अपना ज्ञान परखें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">अतिरिक्त नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • आर्थिक नीतियाँ एवं 1991 के सुधार हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">4 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. बैंकिंग पर्यवेक्षण पर बेसल समिति (BCBS / BIS) का मुख्यालय कहाँ स्थित है?", options: ["जिनेवा", "बेसल, स्विट्जरलैंड", "पेरिस", "वाशिंगटन डी.सी."], answer: 1, exp: "अंतर्राष्ट्रीय निपटान बैंक (BIS) का मुख्यालय बेसल, स्विट्जरलैंड में है।" },
+            { q: "2. बेसल III (RBI मानक) के अंतर्गत 2.5% CCB सहित कुल प्रभावी CRAR है:", options: ["8.0%", "9.0%", "10.5%", "11.5%"], answer: 3, exp: "RBI: 9% CRAR + 2.5% CCB = 11.5% (BCBS वैश्विक आधार रेखा: 8% + 2.5% = 10.5%)।" },
+            { q: "3. D-SIBs (SBI, HDFC, ICICI) के लिए RBI का न्यूनतम उत्तोलन अनुपात है:", options: ["2%", "3%", "3.5%", "4%"], answer: 3, exp: "D-SIBs = 4%; अन्य बैंक = 3.5%; BCBS आधार रेखा = 3%।" },
+            { q: "4. LCR (>100%) बैंकों को ___ के गंभीर तनाव परिदृश्य में टिके रहने हेतु सक्षम बनाता है:", options: ["7 दिन", "30 दिन", "90 दिन", "1 वर्ष"], answer: 1, exp: "LCR = 30-दिन का तनाव (HQLA); NSFR = 1 वर्ष का स्थिर वित्तपोषण।" },
+            { q: "5. पहला औद्योगिक नीति संकल्प (1948) किसके नेतृत्व में लाया गया?", options: ["जे. एल. नेहरू", "डॉ. श्यामा प्रसाद मुखर्जी", "पी. सी. महालनोबिस", "मोरारजी देसाई"], answer: 1, exp: "डॉ. श्यामा प्रसाद मुखर्जी (उद्योग एवं आपूर्ति मंत्री) — मिश्रित अर्थव्यवस्था व लाइसेंस राज की शुरुआत।" },
+            { q: "6. किस औद्योगिक नीति संकल्प को 'भारत का आर्थिक संविधान' कहा जाता है?", options: ["IPR 1948", "IPR 1956", "IPR 1977", "IPR 1991"], answer: 1, exp: "दूसरा IPR (1956) — 3 अनुसूचियाँ (A:17, B:12, C:अन्य); उद्देश्य: समानता के साथ संवृद्धि।" },
+            { q: "7. 1956 में अपनाया गया 'कमांडिंग हाइट्स सिद्धांत' किसने गढ़ा था?", options: ["कार्ल मार्क्स", "व्लादिमीर लेनिन (1922)", "एडम स्मिथ", "जे. एम. कीन्स"], answer: 1, exp: "व्लादिमीर लेनिन (1922) — भारी उद्योग व बुनियादी ढाँचे पर राज्य का नियंत्रण।" },
+            { q: "8. कर्वे समिति (1955) किससे संबंधित थी?", options: ["भारी इस्पात संयंत्र", "ग्राम और लघु उद्योग", "बैंक विलय", "प्रत्यक्ष कर"], answer: 1, exp: "दत्तात्रेय गोपाल कर्वे समिति (1955) ने दूसरी पंचवर्षीय योजना में SSI व ग्रामीण औद्योगीकरण को समर्थन दिया।" },
+            { q: "9. कुल महारत्न CPSEs की संख्या और उनकी एकल परियोजना निवेश सीमा क्या है?", options: ["10; ₹1,000 करोड़", "14; ₹5,000 करोड़ (या 15% NW)", "26; ₹1,000 करोड़", "58; ₹500 करोड़"], answer: 1, exp: "महारत्न (14): ₹5,000 करोड़ या 15% NW। नवरत्न (26): ₹1,000 करोड़ या 15% NW।" },
+            { q: "10. किस IPR में 'अति लघु इकाई' (₹1 लाख से कम निवेश) की अवधारणा आई?", options: ["IPR 1948", "IPR 1956", "तीसरा IPR 1977", "चौथा IPR 1980"], answer: 2, exp: "तीसरा IPR 1977 (मोरारजी देसाई) = ₹1 लाख; चौथा IPR 1980 = बढ़ाकर ₹2 लाख।" },
+            { q: "11. MRTP अधिनियम (1969) को किस अधिनियम द्वारा प्रतिस्थापित किया गया?", options: ["FEMA 1999", "प्रतिस्पर्धा अधिनियम 2002", "IBC 2016", "FRBM 2003"], answer: 1, exp: "MRTP अधिनियम, 1969 को प्रतिस्पर्धा अधिनियम, 2002 द्वारा प्रतिस्थापित किया गया।" },
+            { q: "12. 1991 संकट में ~$605 मिलियन जुटाने हेतु लगभग कितना सोना गिरवी रखा गया?", options: ["10 टन", "25 टन", "67 टन (20t UBS + 46.91t BoE/BoJ)", "150 टन"], answer: 2, exp: "मई 1991: 20t UBS (~$200M); जुलाई 1991: 46.91t BoE/BoJ ($405M)।" },
+            { q: "13. नई औद्योगिक नीति (LPG सुधार) किस तिथि को प्रस्तुत की गई?", options: ["1 जनवरी 1991", "1 जुलाई 1991", "24 जुलाई 1991", "15 अगस्त 1991"], answer: 2, exp: "24 जुलाई 1991 (PM पी. वी. नरसिम्हा राव व वित्त मंत्री डॉ. मनमोहन सिंह)।" },
+            { q: "14. जुलाई 1991 में दो चरणों में रुपये का संचयी अवमूल्यन लगभग कितना था?", options: ["5%", "18%–19% (₹21 → ₹26/USD)", "36.5%", "50%"], answer: 1, exp: "1 जुलाई (~9%) + 3 जुलाई (~11%) ≈ 18%–19%। (1966 का अवमूल्यन 36.5% था!)" },
+            { q: "15. 6 जून 1966 को भारत ने रुपये का कितना अवमूल्यन किया था?", options: ["10%", "18.5%", "36.5% (₹4.76 → ₹7.50/USD)", "45%"], answer: 2, exp: "इंदिरा गांधी के नेतृत्व में 1965 युद्ध, सूखे व सहायता निलंबन के बाद किया गया।" },
+            { q: "16. वित्त मंत्रालय का कौन सा विभाग PSU विनिवेश का प्रबंधन करता है?", options: ["नीति आयोग", "दीपम (DIPAM)", "नाबार्ड", "SEBI"], answer: 1, exp: "DIPAM (निवेश और लोक परिसंपत्ति प्रबंधन विभाग — पूर्व में विनिवेश विभाग)।" },
+            { q: "17. जब सरकार >51% हिस्सेदारी व प्रबंधन नियंत्रण रखती है, तो इसे कहते हैं:", options: ["बहुमत विनिवेश", "अल्पांश विनिवेश", "पूर्ण निजीकरण", "रणनीतिक बिक्री"], answer: 1, exp: "अल्पांश = >51% अपने पास; बहुमत = <51%; पूर्ण निजीकरण = 100% बिक्री।" },
+            { q: "18. दोहरी विनिमय दर प्रणाली (LERMS) भारत में कब शुरू की गई?", options: ["मार्च 1991", "मार्च 1992 (एकीकृत मार्च 1993)", "जुलाई 1994", "अप्रैल 1999"], answer: 1, exp: "LERMS रुपये को स्थिर व्यवस्था से बाजार-निर्धारित विनिमय दर की ओर ले गया।" },
+            { q: "19. 1991 के उदारीकरण के बाद स्थापित पहला निजी क्षेत्र का बैंक कौन सा था?", options: ["ICICI बैंक", "HDFC बैंक", "कोटक महिंद्रा", "एक्सिस बैंक"], answer: 1, exp: "HDFC बैंक उदारीकरण के बाद पहला निजी क्षेत्र का बैंक था।" },
+            { q: "20. 'संयुक्त क्षेत्र' (Joint Sector) की सिफारिश किस समिति ने की थी?", options: ["कर्वे समिति", "दत्त समिति (1969, नीति 1973)", "तारापोर समिति", "नरसिंहम समिति"], answer: 1, exp: "सुबिमल दत्त समिति (1969) ने सिफारिश की जिसे 1973 की औद्योगिक नीति में अपनाया गया।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_policies_1991_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Economic_Policies_1991_Reforms_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>

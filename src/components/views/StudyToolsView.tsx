@@ -2098,6 +2098,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 13 • Master Notes',
     chapterTag: 'Economics Masterclass',
     htmlFile: '/study-tools-ga/economics/economic_policies_1991_reforms.html',
+    htmlFileHi: '/study-tools-ga/economics/economic_policies_1991_reforms_hi.html',
     isInteractiveMasterChapter: true,
     quizAnchor: '#quick-quiz',
     keyPoints: [
