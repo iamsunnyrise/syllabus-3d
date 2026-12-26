@@ -1857,6 +1857,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 02 • Master Notes',
     chapterTag: 'Economics Masterclass',
     htmlFile: '/study-tools-ga/economics/microeconomics.html',
+    htmlFileHi: '/study-tools-ga/economics/microeconomics_hi.html',
     isInteractiveMasterChapter: true,
     quizAnchor: '#quick-quiz',
     keyPoints: [

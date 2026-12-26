@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>व्यष्टि अर्थशास्त्र (Microeconomics) - हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.65rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.6rem 1rem;
+            font-weight: 800;
+            font-size: 0.84rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.35;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.45rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.45rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-chart-area"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 02</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">व्यष्टि अर्थशास्त्र <span class="text-gold text-sm font-semibold">(Microeconomics)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/microeconomics.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="PPC, IC, गिफेन, लोच खोजें..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        व्यष्टि <span class="text-gold underline decoration-olive">अर्थशास्त्र</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        केंद्रीय समस्या व <strong class="text-gold">उत्पादन संभावना वक्र <span class="hi-term">(PPC / PPF)</span></strong> से लेकर अवसर लागत <span class="hi-term">(Opportunity Cost)</span>, उपयोगिता विश्लेषण <span class="hi-term">(MU, MP, MC, MR)</span>, <strong class="text-gold">उदासीनता वक्र <span class="hi-term">(Indifference Curve — चाय व समोसा)</span></strong>, समोत्पाद वक्र <span class="hi-term">(Isoquant)</span> व बजट रेखा, माँग का नियम, गिफेन/वेबलेन अपवाद, आपूर्ति–संतुलन, <strong class="text-gold">मूल्य लोच के सभी 5 वक्र</strong>, आय लोच व <strong class="text-gold">पारस्परिक मूल्य लोच <span class="hi-term">(Cross-Price Elasticity)</span></strong> तक — मुख्य अंग्रेज़ी शब्दों और HD वेक्टर आरेखों के साथ!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> वेक्टर ग्राफ़</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> लोच वक्र</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>EN Terms</strong> ब्रैकेट में</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ प्रश्न</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-14 h-14 mx-auto mb-2.5 rounded-full bg-dark text-gold flex items-center justify-center text-2xl border-2 border-olive">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dark">अध्याय 02 • व्यष्टि</h3>
+                    <p class="text-xs text-olive font-bold mt-0.5">वक्र, माँग, आपूर्ति व लोच</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold mb-3">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">PPC आकार</span><span class="font-extrabold">अवतल (↑MRT)</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">IC आकार</span><span class="font-extrabold">उत्तल (↓MRS)</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">इकाई e<sub>d</sub></span><span class="font-extrabold">अतिपरवलय (=1)</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">हिक्स व एलन</span><span class="font-extrabold">वर्ष 1934</span></div>
+                    </div>
+                    <a href="/study-tools-ga/economics/microeconomics.html" onclick="return switchLanguage(event, 'en', this.href)" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-language"></i> English Notes पर जाएँ →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब (Quick Navigation)</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 20 आरेख + 20 प्रश्न</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">PPC / PPF व अवसर लागत</h3><p class="text-olive mt-1">दुर्लभता, MRT सूत्र व PPF खिसकाव ग्राफ़</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">उपयोगिता व सीमांत वक्र</h3><p class="text-olive mt-1">गणना/क्रमवाचक, MU, MR + MP व MC ग्राफ़</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">उदासीनता वक्र (IC)</h3><p class="text-olive mt-1">DMU, MRS व चाय–समोसा उत्तल वक्र</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">समोत्पाद व बजट रेखा</h3><p class="text-olive mt-1">MRTS मैप (q=275/375/450) व P→V रेखा</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">माँग, खिसकाव व अपवाद</h3><p class="text-olive mt-1">D₀, दायाँ/बायाँ खिसकाव, गिफेन, वेबलेन</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">आपूर्ति व बाज़ार संतुलन</h3><p class="text-olive mt-1">धनात्मक आपूर्ति वक्र व संतुलन ग्राफ़</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">मूल्य लोच (5 वक्र)</h3><p class="text-olive mt-1">e=∞, e&gt;1, e&lt;1, e=0 व आयताकार अतिपरवलय</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">आय व पारस्परिक लोच</h3><p class="text-olive mt-1">3 आय वक्र + पेप्सी/कोक पारस्परिक ग्राफ़</p></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर, आरेख-आधारित प्रश्न व अंग्रेज़ी शब्दों सहित स्पष्टीकरण</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold shrink-0"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: PPC / PPF व अवसर लागत -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01–02 • केंद्रीय समस्या व अवसर लागत</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">उत्पादन संभावना वक्र <span class="hi-term">(PPC / PPF)</span> एवं अवसर लागत</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start text-xs sm:text-sm">
+                <div class="lg:col-span-6 space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                        <strong class="block text-dark text-sm mb-1">अर्थशास्त्र की केंद्रीय समस्या <span class="hi-term">(Central Problem)</span></strong>
+                        <p>अर्थशास्त्र की मूलभूत समस्या <strong>सीमित संसाधनों <span class="hi-term">(Limited Resources)</span></strong> और <strong>असीमित मानवीय आवश्यकताओं <span class="hi-term">(Unlimited Wants)</span></strong> के बीच टकराव से उत्पन्न होती है।</p>
+                        <p class="mt-1">• <strong>दुर्लभता/कमी <span class="hi-term">(Scarcity)</span>:</strong> संसाधन (धन, भूमि, श्रम, समय) सीमित हैं।</p>
+                        <p>• <strong>चयन/विकल्प <span class="hi-term">(Choice)</span>:</strong> चूँकि संसाधन सीमित हैं, इसलिए कोई भी अर्थव्यवस्था सब कुछ उत्पादित नहीं कर सकती; उसे चुनना पड़ता है कि संसाधनों का प्रभावी आवंटन <span class="hi-term">(Allocation)</span> कैसे किया जाए।</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                        <strong class="block text-dark text-sm mb-1">PPC / PPF परिभाषा एवं बजट प्रतिबंध <span class="hi-term">(Budget Constraint)</span></strong>
+                        <p>एक वक्र जो यह मानते हुए कि उपलब्ध संसाधनों और प्रौद्योगिकी का <strong>पूर्ण और कुशल उपयोग</strong> किया जा रहा है, दो वस्तुओं के उन सभी <strong>अधिकतम संभव संयोजनों</strong> को दर्शाता है जिनका एक अर्थव्यवस्था उत्पादन कर सकती है। इसे <strong>उत्पादन संभावना सीमा <span class="hi-term">(PPF)</span></strong> भी कहते हैं।</p>
+                        <div class="mt-2 p-2.5 rounded-lg bg-gold/20 border border-olive/40 font-semibold text-xs">
+                            <strong>उदाहरण (₹6000 बजट):</strong> विकल्प A = 6 जोड़ी जूते (₹6000) व 0 जींस | विकल्प B = 6 जोड़ी जींस (₹6000) व 0 जूते। <strong>व्यतिक्रमी संबंध <span class="hi-term">(Inverse Relationship)</span>:</strong> एक उत्पाद पर व्यय बढ़ने पर दूसरे के लिए उपलब्ध धन कम होता है।
+                        </div>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl space-y-2">
+                        <strong class="block text-dark text-sm">ग्राफ़ की विशेषताएँ व सीमांत रूपांतरण दर <span class="hi-term">(MRT)</span></strong>
+                        <p>• <strong>समझौता <span class="hi-term">(Trade-off)</span>:</strong> दो वस्तुओं (जैसे जूते और जींस) के बीच समझौते को दर्शाता है।</p>
+                        <p>• <strong>ढलान <span class="hi-term">(Slope)</span>:</strong> <strong class="quiz-item">नीचे की ओर झुका हुआ (ऋणात्मक ढाल / Negative Slope)</strong> — एक वस्तु बढ़ाने पर दूसरी कम करनी पड़ती है।</p>
+                        <p>• <strong>आकार <span class="hi-term">(Shape)</span>:</strong> <strong class="quiz-item">मूल बिंदु की ओर अवतल (Concave to Origin)</strong> — बढ़ती हुई <strong>MRT</strong> के कारण (दूसरी वस्तु की 1 अतिरिक्त इकाई पाने के लिए पहली का अधिक त्याग)।</p>
+                        <div class="pt-1">
+                            <div class="eco-formula">
+                                <span>MRT =</span>
+                                <span class="eco-frac">
+                                    <span class="eco-frac-num">&Delta; त्यागी गई इकाइयाँ (वस्तु Y)</span>
+                                    <span class="eco-frac-den">&Delta; प्राप्त की गई इकाइयाँ (वस्तु X)</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DIAGRAM 1: PPC / PPF CURVE -->
+                <div class="lg:col-span-6 space-y-3">
+                    <div class="eco-diagram-card">
+                        <span class="eco-diagram-title"><i class="fa-solid fa-chart-line text-gold"></i> आरेख 01 • PPC / PPF व बाहर की ओर खिसकाव (Shift)</span>
+                        <svg viewBox="0 0 460 300" class="eco-diagram-svg" role="img" aria-label="उत्पादन संभावना वक्र जिस पर बिंदु A, B, C, अंदर बिंदु X और बाहर बिंदु Y व बाहर की ओर खिसकाव दिखाया गया है">
+                            <rect x="0" y="0" width="460" height="300" rx="10" fill="#FFFDF8"/>
+                            <g stroke="#E2D1B3" stroke-width="1" stroke-dasharray="3,4">
+                                <line x1="65" y1="80" x2="385" y2="80"/>
+                                <line x1="65" y1="130" x2="385" y2="130"/>
+                                <line x1="65" y1="180" x2="385" y2="180"/>
+                                <line x1="150" y1="40" x2="150" y2="245"/>
+                                <line x1="230" y1="40" x2="230" y2="245"/>
+                                <line x1="310" y1="40" x2="310" y2="245"/>
+                            </g>
+                            <path d="M65,92 Q210,95 305,245 L65,245 Z" fill="#E1A837" opacity="0.14"/>
+                            <line x1="65" y1="245" x2="415" y2="245" stroke="#38370D" stroke-width="2.5"/>
+                            <polygon points="415,245 405,240 405,250" fill="#38370D"/>
+                            <line x1="65" y1="245" x2="65" y2="28" stroke="#38370D" stroke-width="2.5"/>
+                            <polygon points="65,28 60,38 70,38" fill="#38370D"/>
+                            <g stroke="#8D7A02" stroke-width="1.2" stroke-dasharray="4,3">
+                                <line x1="65" y1="180" x2="168" y2="180"/>
+                                <line x1="168" y1="180" x2="168" y2="245"/>
+                                <line x1="168" y1="108" x2="168" y2="180"/>
+                                <line x1="65" y1="108" x2="168" y2="108"/>
+                            </g>
+                            <path d="M65,92 Q212,95 305,245" fill="none" stroke="#38370D" stroke-width="3.2"/>
+                            <path d="M65,58 Q255,62 355,245" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-dasharray="6,4"/>
+                            <g stroke="#1D4ED8" stroke-width="1.8" fill="none">
+                                <line x1="128" y1="88" x2="146" y2="68"/>
+                                <polygon points="148,66 139,69 146,75" fill="#1D4ED8"/>
+                                <line x1="292" y1="205" x2="320" y2="195"/>
+                                <polygon points="323,194 313,192 316,200" fill="#1D4ED8"/>
+                            </g>
+                            <circle cx="168" cy="108" r="5.5" fill="#38370D" stroke="#FAEED9" stroke-width="1.5"/>
+                            <text x="176" y="102" font-size="12" font-weight="800" fill="#38370D">A</text>
+                            <circle cx="222" cy="144" r="5.5" fill="#38370D" stroke="#FAEED9" stroke-width="1.5"/>
+                            <text x="232" y="140" font-size="12" font-weight="800" fill="#38370D">B</text>
+                            <circle cx="272" cy="196" r="5.5" fill="#38370D" stroke="#FAEED9" stroke-width="1.5"/>
+                            <text x="281" y="191" font-size="12" font-weight="800" fill="#38370D">C</text>
+                            <circle cx="168" cy="180" r="6" fill="#0F766E" stroke="#FFFDF8" stroke-width="2"/>
+                            <text x="178" y="177" font-size="11" font-weight="800" fill="#0F766E">X (अल्प-उपयोग)</text>
+                            <circle cx="282" cy="112" r="6" fill="#B91C1C" stroke="#FFFDF8" stroke-width="2"/>
+                            <text x="292" y="110" font-size="11" font-weight="800" fill="#B91C1C">Y (अप्राप्य)</text>
+                            <text x="255" y="42" font-size="10.5" font-weight="800" fill="#1D4ED8">PPF बाहर खिसकता हुआ</text>
+                            <text x="255" y="55" font-size="9.2" font-weight="600" fill="#1D4ED8">(अधिक संसाधन / तकनीक)</text>
+                            <text x="240" y="272" text-anchor="middle" font-size="12" font-weight="800" fill="#38370D">उत्पाद B: जींस →</text>
+                            <text x="22" y="140" transform="rotate(-90 22 140)" text-anchor="middle" font-size="12" font-weight="800" fill="#38370D">उत्पाद A: जूते →</text>
+                            <text x="54" y="259" font-size="11" font-weight="700" fill="#655602">O</text>
+                        </svg>
+                        <div class="grid grid-cols-3 gap-2 mt-2 text-[11px] font-bold">
+                            <div class="p-2 rounded bg-dark text-gold text-center">वक्र पर (A,B,C)<br><span class="text-cream font-semibold">पूर्ण ₹6000 उपयोग</span></div>
+                            <div class="p-2 rounded bg-gold/25 text-dark border border-olive text-center">अंदर / नीचे (X)<br><span class="text-olive font-semibold">अल्प-उपयोग (₹4000)</span></div>
+                            <div class="p-2 rounded bg-cream text-dark border border-dark text-center">बाहर / ऊपर (Y)<br><span class="text-olive font-semibold">अप्राप्य (₹7000)</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- अवसर लागत -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark md:col-span-2">
+                    <strong class="block text-dark text-sm mb-1"><i class="fa-solid fa-code-branch text-olive mr-1.5"></i>अवसर लागत <span class="hi-term">(Opportunity Cost)</span></strong>
+                    <p>चयन करते समय त्यागे गए (छोड़े गए) <strong class="quiz-item">अगले सर्वश्रेष्ठ विकल्प का मूल्य (Next Best Alternative Foregone)</strong>।</p>
+                    <p class="mt-1.5"><strong>1.</strong> यदि आप जूतों के बजाय <strong>जींस</strong> खरीदते हैं → जो <strong>जूते</strong> नहीं खरीदे, वे अवसर लागत हैं।<br><strong>2.</strong> यदि आप बैंकिंग की नौकरी के बजाय <strong>SSC परीक्षा</strong> की तैयारी करते हैं → <strong>बैंकिंग की नौकरी</strong> अवसर लागत है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/25 border-2 border-gold">
+                    <strong class="block text-dark text-sm mb-1">मुफ़्त वस्तुएँ <span class="hi-term">(Free Goods)</span></strong>
+                    <p><strong class="quiz-item">हवा (Air) और सूर्य का प्रकाश (Sunlight)</strong> जैसी वस्तुओं की कोई अवसर लागत नहीं होती क्योंकि ये प्रकृति में प्रचुर व दुर्लभ नहीं होतीं।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: उपयोगिता विश्लेषण व MP / MC वक्र -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02 • संतुष्टि मापन एवं सीमांत अवधारणाएँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">उपयोगिता विश्लेषण <span class="hi-term">(Utility)</span>, MU, MP, MC व MR</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start text-xs sm:text-sm">
+                <div class="lg:col-span-6 space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                        <strong class="block text-dark text-sm mb-1">उपयोगिता एवं इसके 2 माप प्रकार</strong>
+                        <p class="mb-2"><strong>उपयोगिता <span class="hi-term">(Utility)</span>:</strong> किसी वस्तु या सेवा के उपभोग से प्राप्त संतुष्टि <span class="hi-term">(Satisfaction)</span> या लाभ।</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <div class="p-2.5 rounded-lg bg-gold/20 border border-olive/50"><strong>1. गणनावाचक उपयोगिता <span class="hi-term">(Cardinal)</span></strong><br><span class="text-xs">संतुष्टि को <strong class="quiz-item">संख्यात्मक मानों (मात्रात्मक / Quantitative)</strong> में मापा जाता है। कम यथार्थवादी।</span></div>
+                            <div class="p-2.5 rounded-lg bg-dark text-cream border border-gold"><strong class="text-gold">2. क्रमवाचक उपयोगिता <span class="text-cream/80 font-semibold">(Ordinal)</span></strong><br><span class="text-xs">संतुष्टि को <strong class="quiz-item text-gold">क्रम दिया जाता है (गुणात्मक / मनोवैज्ञानिक)</strong>। अधिक यथार्थवादी।</span></div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block">सीमांत उपयोगिता <span class="hi-term">(MU)</span></strong>किसी वस्तु/सेवा की <strong>एक अतिरिक्त इकाई</strong> खरीदने से प्राप्त अतिरिक्त संतुष्टि या लाभ।</div>
+                        <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block">सीमांत उत्पाद <span class="hi-term">(MP)</span></strong>उत्पादन के एक कारक (आमतौर पर <strong>श्रम</strong>) की एक अतिरिक्त इकाई लगाने से मिला अतिरिक्त उत्पादन।</div>
+                        <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold"><strong class="text-dark block">सीमांत लागत <span class="hi-term">(MC)</span></strong><strong>एक अतिरिक्त इकाई</strong> का उत्पादन करने से <strong>कुल लागत</strong> में होने वाला परिवर्तन।</div>
+                        <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block">सीमांत राजस्व <span class="hi-term">(MR)</span></strong><strong>एक अतिरिक्त इकाई</strong> बेचने से प्राप्त होने वाली अतिरिक्त आय <span class="hi-term">(Revenue)</span>।</div>
+                    </div>
+                </div>
+                <!-- DIAGRAMS 2 & 3: MP & MC CURVES -->
+                <div class="lg:col-span-6 eco-diagram-card space-y-3">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-wave-square text-gold"></i> आरेख 02 व 03 • सीमांत उत्पाद (MP) व सीमांत लागत (MC)</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="p-2 rounded-lg border border-olive/40 bg-cream/40">
+                            <svg viewBox="0 0 220 155" class="eco-diagram-svg" role="img" aria-label="श्रम के सापेक्ष सीमांत उत्पाद का उल्टा-यू आकार का वक्र">
+                                <line x1="36" y1="125" x2="205" y2="125" stroke="#38370D" stroke-width="2"/>
+                                <line x1="36" y1="125" x2="36" y2="18" stroke="#38370D" stroke-width="2"/>
+                                <path d="M44,82 Q98,12 188,120" fill="none" stroke="#B91C1C" stroke-width="2.8"/>
+                                <circle cx="101" cy="48" r="3.5" fill="#B91C1C"/>
+                                <text x="108" y="42" font-size="9" font-weight="800" fill="#B91C1C">शिखर MP</text>
+                                <text x="172" y="106" font-size="10.5" font-weight="800" fill="#B91C1C">MP</text>
+                                <text x="115" y="143" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">श्रम (Labor) →</text>
+                                <text x="15" y="72" transform="rotate(-90 15 72)" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">सीमांत उत्पाद</text>
+                            </svg>
+                            <p class="text-[11px] font-bold text-center text-olive mt-1">ग्राफ़ (a): MP बढ़कर शिखर पर पहुँचता, फिर घटता है</p>
+                        </div>
+                        <div class="p-2 rounded-lg border border-olive/40 bg-cream/40">
+                            <svg viewBox="0 0 220 155" class="eco-diagram-svg" role="img" aria-label="मात्रा के सापेक्ष सीमांत लागत का U आकार का वक्र">
+                                <line x1="36" y1="125" x2="205" y2="125" stroke="#38370D" stroke-width="2"/>
+                                <line x1="36" y1="125" x2="36" y2="18" stroke="#38370D" stroke-width="2"/>
+                                <path d="M46,66 Q88,142 190,26" fill="none" stroke="#1D4ED8" stroke-width="2.8"/>
+                                <circle cx="96" cy="100" r="3.5" fill="#1D4ED8"/>
+                                <text x="66" y="116" font-size="9" font-weight="800" fill="#1D4ED8">न्यूनतम MC</text>
+                                <text x="174" y="42" font-size="10.5" font-weight="800" fill="#1D4ED8">MC</text>
+                                <text x="115" y="143" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">मात्रा (Qty) →</text>
+                                <text x="15" y="72" transform="rotate(-90 15 72)" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">सीमांत लागत</text>
+                            </svg>
+                            <p class="text-[11px] font-bold text-center text-olive mt-1">ग्राफ़ (b): U-आकार का MC वक्र</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: ह्रासमान सीमांत उपयोगिता व उदासीनता वक्र -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03 • DMU, उदासीनता वक्र व MRS</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">उदासीनता वक्र <span class="hi-term">(Indifference Curve — "चाय और समोसा")</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-gold/20 border-l-4 border-l-dark mb-5 text-xs sm:text-sm">
+                <strong class="text-dark">ह्रासमान सीमांत उपयोगिता का नियम <span class="hi-term">(Law of Diminishing Marginal Utility — DMU)</span>:</strong> अन्य सभी कारक स्थिर रहने पर, जैसे-जैसे कोई व्यक्ति किसी वस्तु की अधिक इकाइयों का उपभोग करता है, प्रत्येक अतिरिक्त इकाई से मिलने वाली अतिरिक्त संतुष्टि (उपयोगिता) <strong>धीरे-धीरे कम होती जाती है</strong>। <strong>गोलगप्पा / पानीपुरी उदाहरण:</strong> पहला गोलगप्पा सर्वाधिक आनंद देता है; 10वें तक संतुष्टि काफी घट जाती है।
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start text-xs sm:text-sm">
+                <div class="lg:col-span-6 space-y-3">
+                    <div class="sub-card p-4 rounded-xl">
+                        <strong class="block text-dark text-sm mb-1">उदासीनता वक्र <span class="hi-term">(Indifference Curve — IC)</span> की विशेषताएँ</strong>
+                        <p class="mb-2">दो वस्तुओं के विभिन्न संयोजन जो उपभोक्ता को <strong>समान स्तर की संतुष्टि या खुशी</strong> प्रदान करते हैं (जैसे बिंदु A: 1 भोजन + 12 कपड़े तथा बिंदु B: 2 भोजन + 6 कपड़े — एक ही तटस्थता वक्र पर स्थित)।</p>
+                        <ul class="space-y-1">
+                            <li>• <strong>आकार:</strong> <strong class="quiz-item">मूल बिंदु की ओर उत्तल (Convex to Origin — आयताकार अतिपरवलय / Rectangular Hyperbola)</strong>।</li>
+                            <li>• <strong>ढलान:</strong> <strong class="quiz-item">सीमांत प्रतिस्थापन दर (MRS — Marginal Rate of Substitution)</strong> द्वारा निर्धारित।</li>
+                            <li>• <strong>कोई प्रतिच्छेदन नहीं:</strong> <strong class="quiz-item">दो उदासीनता वक्र (ICs) कभी एक-दूसरे को नहीं काटते</strong>।</li>
+                        </ul>
+                        <div class="mt-3">
+                            <div class="eco-formula">
+                                <span>MRS =</span>
+                                <span class="eco-frac">
+                                    <span class="eco-frac-num">&Delta; त्याग (Sacrifice)</span>
+                                    <span class="eco-frac-den">&Delta; लाभ (Gain)</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                        <table class="w-full text-left border-collapse text-xs">
+                            <thead class="bg-dark text-gold">
+                                <tr><th class="p-2.5">कॉम्बो</th><th class="p-2.5 border-l border-olive/40">चाय</th><th class="p-2.5 border-l border-olive/40">समोसे</th><th class="p-2.5 border-l border-olive/40">त्यागे गए समोसे (MRS)</th></tr>
+                            </thead>
+                            <tbody class="divide-y divide-olive/40 font-semibold">
+                                <tr class="bg-cream"><td class="p-2.5 font-extrabold">A</td><td class="p-2.5 border-l border-olive/30">1</td><td class="p-2.5 border-l border-olive/30">12</td><td class="p-2.5 border-l border-olive/30 text-olive">प्रारंभिक बिंदु</td></tr>
+                                <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">B</td><td class="p-2.5 border-l border-olive/30">2</td><td class="p-2.5 border-l border-olive/30">6</td><td class="p-2.5 border-l border-olive/30 font-extrabold">−6 समोसे (6:1)</td></tr>
+                                <tr class="bg-cream"><td class="p-2.5 font-extrabold">C</td><td class="p-2.5 border-l border-olive/30">3</td><td class="p-2.5 border-l border-olive/30">4</td><td class="p-2.5 border-l border-olive/30 font-extrabold">−2 समोसे (2:1)</td></tr>
+                                <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">D</td><td class="p-2.5 border-l border-olive/30">4</td><td class="p-2.5 border-l border-olive/30">3</td><td class="p-2.5 border-l border-olive/30 font-extrabold">−1 समोसा (1:1)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs font-bold text-olive italic">निष्कर्ष: घटती हुई MRS (6 → 2 → 1) ही वह कारण है जिससे उदासीनता वक्र अंदर की ओर मुड़ा (उत्तल / Convex) होता है।</p>
+                </div>
+                <!-- DIAGRAM 4: INDIFFERENCE CURVE -->
+                <div class="lg:col-span-6 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-mug-hot text-gold"></i> आरेख 04 • उदासीनता वक्र (चाय और समोसा)</span>
+                    <svg viewBox="0 0 420 290" class="eco-diagram-svg" role="img" aria-label="चाय और समोसा के संयोजनों A(1,12), B(2,6), C(3,4), D(4,3) का उत्तल उदासीनता वक्र">
+                        <rect x="0" y="0" width="420" height="290" rx="10" fill="#FFFDF8"/>
+                        <line x1="65" y1="240" x2="395" y2="240" stroke="#38370D" stroke-width="2.4"/>
+                        <polygon points="395,240 385,235 385,245" fill="#38370D"/>
+                        <line x1="65" y1="240" x2="65" y2="26" stroke="#38370D" stroke-width="2.4"/>
+                        <polygon points="65,26 60,36 70,36" fill="#38370D"/>
+                        <g font-size="11" font-weight="700" fill="#655602" text-anchor="end">
+                            <text x="56" y="52">12</text><text x="56" y="84">10</text><text x="56" y="116">8</text><text x="56" y="148">6</text><text x="56" y="180">4</text><text x="56" y="196">3</text><text x="56" y="212">2</text><text x="56" y="244">0</text>
+                        </g>
+                        <g font-size="11" font-weight="700" fill="#655602" text-anchor="middle">
+                            <text x="113" y="256">1</text><text x="161" y="256">2</text><text x="209" y="256">3</text><text x="257" y="256">4</text><text x="305" y="256">5</text><text x="353" y="256">6</text>
+                        </g>
+                        <g stroke="#8D7A02" stroke-width="1.2" stroke-dasharray="4,3">
+                            <line x1="65" y1="48" x2="113" y2="48"/><line x1="113" y1="48" x2="113" y2="240"/>
+                            <line x1="65" y1="144" x2="161" y2="144"/><line x1="161" y1="144" x2="161" y2="240"/>
+                            <line x1="65" y1="176" x2="209" y2="176"/><line x1="209" y1="176" x2="209" y2="240"/>
+                            <line x1="65" y1="192" x2="257" y2="192"/><line x1="257" y1="192" x2="257" y2="240"/>
+                        </g>
+                        <path d="M104,30 C118,92 135,128 161,144 C185,162 200,172 209,176 C225,184 242,189 257,192 C292,200 326,205 358,208" fill="none" stroke="#38370D" stroke-width="3.2"/>
+                        <circle cx="113" cy="48" r="5.5" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/><text x="122" y="51" font-size="11.5" font-weight="800" fill="#38370D">A (1, 12)</text>
+                        <circle cx="161" cy="144" r="5.5" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/><text x="170" y="142" font-size="11.5" font-weight="800" fill="#38370D">B (2, 6)</text>
+                        <circle cx="209" cy="176" r="5.5" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/><text x="217" y="172" font-size="11.5" font-weight="800" fill="#38370D">C (3, 4)</text>
+                        <circle cx="257" cy="192" r="5.5" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/><text x="264" y="187" font-size="11.5" font-weight="800" fill="#38370D">D (4, 3)</text>
+                        <text x="364" y="212" font-size="12" font-weight="800" fill="#38370D">IC</text>
+                        <rect x="200" y="88" width="164" height="36" rx="8" fill="#FAEED9" stroke="#E1A837" stroke-width="1.8"/>
+                        <text x="282" y="105" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">मूल बिंदु पर उत्तल</text>
+                        <text x="282" y="118" text-anchor="middle" font-size="9.5" font-weight="700" fill="#655602">(अंदर की ओर मुड़ा • ↓MRS)</text>
+                        <line x1="210" y1="124" x2="178" y2="148" stroke="#E1A837" stroke-width="1.8"/>
+                        <text x="225" y="278" text-anchor="middle" font-size="12" font-weight="800" fill="#B91C1C">चाय (Chai) →</text>
+                        <text x="20" y="138" transform="rotate(-90 20 138)" text-anchor="middle" font-size="12" font-weight="800" fill="#B91C1C">समोसा (Samosa) →</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: समोत्पाद वक्र व बजट रेखा -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04 • आगत संयोजन व आय प्रतिबंध</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">समोत्पाद वक्र <span class="hi-term">(Isoquant Curve)</span> एवं बजट रेखा <span class="hi-term">(Budget Line)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 text-xs sm:text-sm">
+                <!-- DIAGRAM 5: ISOQUANT CURVE -->
+                <div class="eco-diagram-card flex flex-col justify-between gap-3">
+                    <div>
+                        <span class="eco-diagram-title"><i class="fa-solid fa-layer-group text-gold"></i> आरेख 05 • समोत्पाद वक्र मैप (Isoquant Map)</span>
+                        <p class="mt-1"><strong>iso</strong> = समान | <strong>quant</strong> = मात्रा। आगतों (<strong>श्रम व पूँजी / Labor &amp; Capital</strong>) के उन संयोजनों को दर्शाता है जो उत्पादन की <strong>समान मात्रा</strong> देते हैं। ढलान = <strong class="quiz-item">MRTS (तकनीकी प्रतिस्थापन की सीमांत दर)</strong>।</p>
+                    </div>
+                    <svg viewBox="0 0 380 235" class="eco-diagram-svg" role="img" aria-label="पूँजी और श्रम के लिए समोत्पाद वक्र मात्रा 275, 375 और 450">
+                        <rect x="0" y="0" width="380" height="235" rx="8" fill="#FFFDF8"/>
+                        <g stroke="#E2D1B3" stroke-width="1" stroke-dasharray="3,3">
+                            <line x1="58" y1="62" x2="315" y2="62"/><line x1="58" y1="92" x2="315" y2="92"/><line x1="58" y1="122" x2="315" y2="122"/><line x1="58" y1="152" x2="315" y2="152"/>
+                            <line x1="108" y1="30" x2="108" y2="188"/><line x1="158" y1="30" x2="158" y2="188"/><line x1="208" y1="30" x2="208" y2="188"/><line x1="258" y1="30" x2="258" y2="188"/>
+                        </g>
+                        <line x1="58" y1="188" x2="355" y2="188" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="58" y1="188" x2="58" y2="20" stroke="#38370D" stroke-width="2.2"/>
+                        <g font-size="10" font-weight="700" fill="#655602" text-anchor="end">
+                            <text x="51" y="65">50</text><text x="51" y="95">40</text><text x="51" y="125">30</text><text x="51" y="155">20</text><text x="51" y="180">10</text>
+                        </g>
+                        <g font-size="10" font-weight="700" fill="#655602" text-anchor="middle">
+                            <text x="108" y="203">10</text><text x="158" y="203">20</text><text x="208" y="203">30</text><text x="258" y="203">40</text><text x="308" y="203">50</text>
+                        </g>
+                        <path d="M84,60 Q116,138 258,176" fill="none" stroke="#B91C1C" stroke-width="2.6"/>
+                        <text x="262" y="179" font-size="10" font-weight="800" fill="#B91C1C">मात्रा = 275</text>
+                        <path d="M108,38 Q154,132 308,154" fill="none" stroke="#047857" stroke-width="2.6"/>
+                        <text x="312" y="157" font-size="10" font-weight="800" fill="#047857">मात्रा = 375</text>
+                        <path d="M142,26 Q190,118 320,126" fill="none" stroke="#1D4ED8" stroke-width="2.6"/>
+                        <text x="324" y="129" font-size="10" font-weight="800" fill="#1D4ED8">मात्रा = 450</text>
+                        <text x="210" y="222" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">श्रम प्रति वर्ष (Labor) →</text>
+                        <text x="18" y="110" transform="rotate(-90 18 110)" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">पूँजी प्रति वर्ष (Capital) →</text>
+                    </svg>
+                </div>
+
+                <!-- DIAGRAM 6: BUDGET LINE -->
+                <div class="eco-diagram-card flex flex-col justify-between gap-3">
+                    <div>
+                        <span class="eco-diagram-title"><i class="fa-solid fa-wallet text-gold"></i> आरेख 06 • बजट रेखा (Budget Line)</span>
+                        <p class="mt-1">दो वस्तुओं (<strong>वस्तु A और वस्तु B</strong>) के सभी संभावित संयोजन जिन्हें एक उपभोक्ता एक <strong>निश्चित आय</strong> के साथ खरीद सकता है। सीधी नीचे झुकने वाली रेखा।</p>
+                    </div>
+                    <svg viewBox="0 0 380 235" class="eco-diagram-svg" role="img" aria-label="बजट रेखा जिस पर संयोजन P(0,12) से V(6,0) तक दिखाए गए हैं">
+                        <rect x="0" y="0" width="380" height="235" rx="8" fill="#FFFDF8"/>
+                        <polygon points="62,38 302,190 62,190" fill="#E1A837" opacity="0.14"/>
+                        <line x1="62" y1="190" x2="345" y2="190" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="345,190 336,185 336,195" fill="#38370D"/>
+                        <line x1="62" y1="190" x2="62" y2="20" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="62,20 57,29 67,29" fill="#38370D"/>
+                        <g font-size="10" font-weight="700" fill="#655602" text-anchor="end">
+                            <text x="54" y="42">12</text><text x="54" y="67">10</text><text x="54" y="92">8</text><text x="54" y="118">6</text><text x="54" y="143">4</text><text x="54" y="168">2</text><text x="54" y="193">0</text>
+                        </g>
+                        <g font-size="10" font-weight="700" fill="#655602" text-anchor="middle">
+                            <text x="102" y="205">1</text><text x="142" y="205">2</text><text x="182" y="205">3</text><text x="222" y="205">4</text><text x="262" y="205">5</text><text x="302" y="205">6</text>
+                        </g>
+                        <line x1="62" y1="38" x2="302" y2="190" stroke="#B91C1C" stroke-width="3"/>
+                        <g fill="#38370D">
+                            <circle cx="62" cy="38" r="4.5"/><circle cx="102" cy="63.3" r="4.5"/><circle cx="142" cy="88.7" r="4.5"/>
+                            <circle cx="182" cy="114" r="4.5"/><circle cx="222" cy="139.3" r="4.5"/><circle cx="262" cy="164.7" r="4.5"/><circle cx="302" cy="190" r="4.5"/>
+                        </g>
+                        <g font-size="9.5" font-weight="700" fill="#38370D">
+                            <text x="70" y="39">संयोजन P (0,12)</text>
+                            <text x="110" y="64">संयोजन Q (1,10)</text>
+                            <text x="150" y="89">संयोजन R (2,8)</text>
+                            <text x="190" y="114">संयोजन S (3,6)</text>
+                            <text x="230" y="139">संयोजन T (4,4)</text>
+                            <text x="270" y="164">संयोजन U (5,2)</text>
+                            <text x="308" y="184">V (6,0)</text>
+                        </g>
+                        <text x="108" y="152" font-size="11" font-weight="800" fill="#8D7A02">बजट रेखा</text>
+                        <text x="200" y="224" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">वस्तु B →</text>
+                        <text x="18" y="108" transform="rotate(-90 18 108)" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">वस्तु A →</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: माँग का नियम, खिसकाव, अपवाद व AD -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04–05 • इच्छा + क्षमता, खिसकाव व अपवाद</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">माँग का सिद्धांत <span class="hi-term">(Theory of Demand)</span>, नियम व खिसकाव</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start text-xs sm:text-sm mb-5">
+                <div class="lg:col-span-6 space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                        <strong class="block text-dark text-sm mb-1">माँग का सिद्धांत एवं माँग का नियम</strong>
+                        <p><strong>माँग <span class="hi-term">(Demand)</span>:</strong> किसी वस्तु या सेवा की वह मात्रा जिसे उपभोक्ता एक विशिष्ट समयावधि में निश्चित कीमत पर खरीदने के <strong>इच्छुक और सक्षम</strong> हों (<strong>इच्छा + क्षमता</strong> / <em>Willingness + Ability</em>)।</p>
+                        <p class="mt-1.5"><strong>माँग का नियम <span class="hi-term">(Law of Demand)</span>:</strong> कीमत और माँगी गई मात्रा के बीच <strong class="quiz-item">विपरीत संबंध (Inverse Relationship)</strong> — कीमत↑ तो माँग↓, अन्य बातें समान रहने पर <em>(Ceteris Paribus)</em>। केवल तब सत्य जब:</p>
+                        <ol class="list-decimal list-inside mt-1 space-y-0.5 font-semibold text-olive">
+                            <li>आय स्थिर हो <span class="hi-term">(Income constant)</span>।</li>
+                            <li>अन्य संबंधित वस्तुओं की कीमत स्थिर हो।</li>
+                            <li>रुचियों और प्राथमिकताओं में कोई परिवर्तन न हो।</li>
+                        </ol>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold">
+                        <strong class="block text-dark text-sm mb-1">माँग वक्र में संचलन बनाम खिसकाव <span class="hi-term">(Movement vs Shift)</span></strong>
+                        <p><strong>1. वक्र के साथ संचलन <span class="hi-term">(Movement)</span>:</strong> जब उत्पाद की <strong>अपनी कीमत</strong> में परिवर्तन होता है।</p>
+                        <p class="mt-1"><strong>2. वक्र में खिसकाव <span class="hi-term">(Shift)</span>:</strong> जब कीमत के अलावा अन्य कारक (आय, प्राथमिकताएँ, संबंधित वस्तुओं की कीमतें) बदलें — <strong>दाईं ओर</strong> = माँग में वृद्धि; <strong>बाईं ओर</strong> = माँग में कमी।</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 7: LAW OF DEMAND -->
+                <div class="lg:col-span-6 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-arrow-trend-down text-gold"></i> आरेख 07 • माँग का नियम वक्र (D₀)</span>
+                    <svg viewBox="0 0 430 225" class="eco-diagram-svg" role="img" aria-label="कीमत और माँग के बीच विपरीत संबंध दिखाने वाला ऋणात्मक ढलान माँग वक्र D0">
+                        <rect x="0" y="0" width="430" height="225" rx="8" fill="#FFFDF8"/>
+                        <line x1="62" y1="180" x2="295" y2="180" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="295,180 286,175 286,185" fill="#38370D"/>
+                        <line x1="62" y1="180" x2="62" y2="22" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="62,22 57,31 67,31" fill="#38370D"/>
+                        <line x1="48" y1="68" x2="48" y2="122" stroke="#B91C1C" stroke-width="2.2"/>
+                        <polygon points="48,125 44,117 52,117" fill="#B91C1C"/>
+                        <line x1="128" y1="192" x2="205" y2="192" stroke="#047857" stroke-width="2.2"/>
+                        <polygon points="208,192 200,188 200,196" fill="#047857"/>
+                        <g stroke="#8D7A02" stroke-width="1.2" stroke-dasharray="4,3">
+                            <line x1="62" y1="64" x2="124" y2="64"/><line x1="124" y1="64" x2="124" y2="180"/>
+                            <line x1="62" y1="126" x2="210" y2="126"/><line x1="210" y1="126" x2="210" y2="180"/>
+                        </g>
+                        <line x1="92" y1="42" x2="245" y2="152" stroke="#38370D" stroke-width="3"/>
+                        <text x="250" y="156" font-size="12" font-weight="800" fill="#38370D">D₀</text>
+                        <circle cx="124" cy="64" r="5" fill="#B91C1C"/><text x="131" y="59" font-size="11" font-weight="800" fill="#B91C1C">A</text>
+                        <circle cx="210" cy="126" r="5" fill="#B91C1C"/><text x="218" y="122" font-size="11" font-weight="800" fill="#B91C1C">B</text>
+                        <text x="38" y="68" text-anchor="end" font-size="11" font-weight="800" fill="#38370D">20</text>
+                        <text x="38" y="130" text-anchor="end" font-size="11" font-weight="800" fill="#38370D">10</text>
+                        <text x="124" y="206" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">100</text>
+                        <text x="210" y="206" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">200</text>
+                        <text x="175" y="220" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">माँगी गई मात्रा →</text>
+                        <text x="16" y="102" transform="rotate(-90 16 102)" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">कीमत ($) →</text>
+                        <rect x="274" y="34" width="144" height="58" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.6"/>
+                        <text x="346" y="52" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">ऋणात्मक ढलान वक्र</text>
+                        <text x="346" y="67" text-anchor="middle" font-size="9.2" font-weight="700" fill="#655602">अन्य कारक स्थिर</text>
+                        <text x="346" y="80" text-anchor="middle" font-size="9.2" font-weight="800" fill="#B91C1C">(CETERIS PARIBUS)</text>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- DIAGRAM 8: RIGHTWARD & LEFTWARD SHIFTS -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-arrow-right text-gold"></i> आरेख 08a • दाईं ओर खिसकाव (माँग में वृद्धि)</span>
+                    <svg viewBox="0 0 320 140" class="eco-diagram-svg" role="img" aria-label="माँग वक्र का दाईं ओर खिसकाव जो माँग में वृद्धि दर्शाता है">
+                        <line x1="45" y1="115" x2="290" y2="115" stroke="#38370D" stroke-width="2"/>
+                        <line x1="45" y1="115" x2="45" y2="15" stroke="#38370D" stroke-width="2"/>
+                        <line x1="85" y1="24" x2="180" y2="108" stroke="#38370D" stroke-width="2.6"/>
+                        <text x="184" y="110" font-size="10" font-weight="800" fill="#38370D">D₁</text>
+                        <line x1="145" y1="24" x2="240" y2="108" stroke="#047857" stroke-width="2.8"/>
+                        <text x="244" y="110" font-size="10" font-weight="800" fill="#047857">D₂</text>
+                        <line x1="140" y1="62" x2="182" y2="62" stroke="#047857" stroke-width="2.4"/>
+                        <polygon points="186,62 177,57 177,67" fill="#047857"/>
+                        <text x="168" y="132" text-anchor="middle" font-size="10.8" font-weight="800" fill="#047857">माँग में वृद्धि (दाईं ओर खिसकाव)</text>
+                    </svg>
+                </div>
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-arrow-left text-gold"></i> आरेख 08b • बाईं ओर खिसकाव (माँग में कमी)</span>
+                    <svg viewBox="0 0 320 140" class="eco-diagram-svg" role="img" aria-label="माँग वक्र का बाईं ओर खिसकाव जो माँग में कमी दर्शाता है">
+                        <line x1="45" y1="115" x2="290" y2="115" stroke="#38370D" stroke-width="2"/>
+                        <line x1="45" y1="115" x2="45" y2="15" stroke="#38370D" stroke-width="2"/>
+                        <line x1="145" y1="24" x2="240" y2="108" stroke="#38370D" stroke-width="2.6"/>
+                        <text x="244" y="110" font-size="10" font-weight="800" fill="#38370D">D₁</text>
+                        <line x1="85" y1="24" x2="180" y2="108" stroke="#B91C1C" stroke-width="2.8"/>
+                        <text x="184" y="110" font-size="10" font-weight="800" fill="#B91C1C">D₂</text>
+                        <line x1="184" y1="62" x2="142" y2="62" stroke="#B91C1C" stroke-width="2.4"/>
+                        <polygon points="138,62 147,57 147,67" fill="#B91C1C"/>
+                        <text x="168" y="132" text-anchor="middle" font-size="10.8" font-weight="800" fill="#B91C1C">माँग में कमी (बाईं ओर खिसकाव)</text>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- अपवाद + हिक्स व एलन + Ex Ante AD -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <strong class="block text-dark text-sm mb-1">माँग के नियम के अपवाद <span class="hi-term">(Exceptions)</span></strong>
+                    <p>• <strong class="quiz-item">गिफेन वस्तुएँ (Giffen Goods):</strong> निम्न-आय वाले, गैर-विलासिता आवश्यक उत्पाद (जैसे चावल या रोटी)। कीमत बढ़ने पर माँग <strong>बढ़ती है</strong> व घटने पर घटती है।</p>
+                    <p class="mt-1.5">• <strong class="quiz-item">वेबलेन वस्तुएँ (Veblen Goods — Snob Effect):</strong> रुतबे/दिखावे से जुड़ी विलासिता वस्तुएँ (iPhone, मर्सिडीज़/Mercedes) — उच्च कीमत इन्हें दिखावे हेतु अधिक वांछनीय बनाती है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="block text-dark text-sm mb-1">कीमत प्रभाव ढाँचा <span class="hi-term">(1934)</span></strong>
+                    <p class="font-extrabold text-dark mb-1">कीमत प्रभाव = प्रतिस्थापन प्रभाव + आय प्रभाव</p>
+                    <p>स्पष्ट करता है कि कीमत बदलने पर कुल माँगी गई मात्रा कैसे बदलती है। इसे अंग्रेज़ी अर्थशास्त्र में 1934 में <strong class="quiz-item">जॉन हिक्स (John Hicks) और आर. जी. डी. एलन (R. G. D. Allen)</strong> ने प्रसिद्ध किया।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <strong class="block text-dark text-sm mb-1">प्रत्याशित <span class="hi-term">(Ex Ante)</span> समग्र माँग व संतुलन</strong>
+                    <p><strong>AD = C + I</strong> (इच्छित उपभोग + इच्छित निवेश)।</p>
+                    <p class="mt-1">• <strong>AD = AS:</strong> संतुलन की स्थिति।<br>• <strong>AD &gt; AS:</strong> निर्माता उत्पादन बढ़ाते हैं।<br>• <strong>AD &lt; AS:</strong> माल का भंडार (इन्वेंट्री) जमा → उत्पादन कम करते हैं।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: आपूर्ति व बाज़ार संतुलन -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05–06 • सीधा संबंध व बाज़ार समाशोधन कीमत</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">आपूर्ति वक्र <span class="hi-term">(Supply Curve)</span> एवं बाज़ार संतुलन <span class="hi-term">(Equilibrium)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 text-xs sm:text-sm">
+                <!-- DIAGRAM 9: SUPPLY CURVE -->
+                <div class="eco-diagram-card space-y-2.5">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-arrow-trend-up text-gold"></i> आरेख 09 • धनात्मक ढाल वाला आपूर्ति वक्र</span>
+                    <p><strong>आपूर्ति <span class="hi-term">(Supply)</span>:</strong> वह मात्रा जिसे उत्पादक एक निश्चित अवधि में दी गई कीमत पर देने को इच्छुक व सक्षम हों। <strong>मूल्य↑ → आपूर्ति↑</strong> (उत्पादक लाभ अधिकतम करना चाहते हैं)।</p>
+                    <svg viewBox="0 0 360 205" class="eco-diagram-svg" role="img" aria-label="कीमत और आपूर्ति की मात्रा के बीच सीधा संबंध दर्शाने वाला धनात्मक ढाल आपूर्ति वक्र">
+                        <rect x="0" y="0" width="360" height="205" rx="8" fill="#FFFDF8"/>
+                        <line x1="55" y1="168" x2="325" y2="168" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="325,168 316,163 316,173" fill="#38370D"/>
+                        <line x1="55" y1="168" x2="55" y2="20" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="55,20 50,29 60,29" fill="#38370D"/>
+                        <line x1="90" y1="145" x2="275" y2="35" stroke="#1D4ED8" stroke-width="3.2"/>
+                        <polygon points="278,33 266,34 272,44" fill="#1D4ED8"/>
+                        <text x="190" y="72" font-size="11" font-weight="800" fill="#1D4ED8">आपूर्ति वक्र (SS)</text>
+                        <rect x="196" y="108" width="140" height="40" rx="6" fill="#FAEED9" stroke="#E1A837" stroke-width="1.4"/>
+                        <text x="266" y="125" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">धनात्मक ढाल</text>
+                        <text x="266" y="139" text-anchor="middle" font-size="9.5" font-weight="700" fill="#655602">सीधा संबंध: मूल्य↑ ⇒ आपूर्ति↑</text>
+                        <text x="192" y="190" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">आपूर्ति मात्रा →</text>
+                        <text x="18" y="96" transform="rotate(-90 18 96)" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">कीमत →</text>
+                    </svg>
+                </div>
+
+                <!-- DIAGRAM 10: EQUILIBRIUM -->
+                <div class="eco-diagram-card space-y-2.5">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-crosshairs text-gold"></i> आरेख 10 • माँग और आपूर्ति संतुलन वक्र</span>
+                    <p>वह बिंदु जहाँ <strong>माँग = आपूर्ति</strong> हो। यह <strong class="quiz-item">संतुलन कीमत (बाज़ार समाशोधन कीमत / Market Clearing Price)</strong> तय करता है। बाहरी कारक बदलने पर संतुलन खिसक जाता है (माँग घटने पर बाईं ओर, बढ़ने पर दाईं ओर)।</p>
+                    <svg viewBox="0 0 360 205" class="eco-diagram-svg" role="img" aria-label="माँग व आपूर्ति वक्रों के कटान बिंदु पर संतुलन कीमत और संतुलन मात्रा">
+                        <rect x="0" y="0" width="360" height="205" rx="8" fill="#FFFDF8"/>
+                        <line x1="55" y1="168" x2="325" y2="168" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="55" y1="168" x2="55" y2="20" stroke="#38370D" stroke-width="2.2"/>
+                        <g stroke="#8D7A02" stroke-width="1.3" stroke-dasharray="4,3">
+                            <line x1="55" y1="95" x2="185" y2="95"/>
+                            <line x1="185" y1="95" x2="185" y2="168"/>
+                        </g>
+                        <line x1="95" y1="32" x2="275" y2="158" stroke="#B91C1C" stroke-width="3"/>
+                        <line x1="95" y1="158" x2="275" y2="32" stroke="#047857" stroke-width="3"/>
+                        <circle cx="185" cy="95" r="6" fill="#E1A837" stroke="#38370D" stroke-width="2"/>
+                        <text x="196" y="99" font-size="11" font-weight="800" fill="#38370D">संतुलन (E)</text>
+                        <text x="278" y="34" font-size="10.2" font-weight="800" fill="#047857">आपूर्ति वक्र</text>
+                        <text x="278" y="160" font-size="10.2" font-weight="800" fill="#B91C1C">माँग वक्र</text>
+                        <text x="48" y="98" text-anchor="end" font-size="9.5" font-weight="800" fill="#38370D">संतुलन कीमत</text>
+                        <text x="185" y="182" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Q* (संतुलन मात्रा)</text>
+                        <text x="192" y="196" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">मात्रा →</text>
+                        <text x="18" y="96" transform="rotate(-90 18 96)" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">कीमत →</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: मूल्य लोच (सभी 5 वक्र) -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 06–07 • सूत्र एवं लोच के 5 प्रकार</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मूल्य लोच / कीमत लोच <span class="hi-term">(Price Elasticity — 5 वक्र)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-4 sub-card p-4 rounded-xl bg-gold/20 border-2 border-gold mb-6 text-xs sm:text-sm">
+                <div class="eco-formula">
+                    <span>E<sub>d</sub> =</span>
+                    <span class="eco-frac">
+                        <span class="eco-frac-num">% माँग की गई मात्रा में बदलाव</span>
+                        <span class="eco-frac-den">% कीमत में बदलाव</span>
+                    </span>
+                </div>
+                <div class="max-w-lg font-semibold text-dark">
+                    <strong>हल किया उदाहरण:</strong> एक लक्ज़री स्पोर्ट्स कार की कीमत में <strong>5% की कमी</strong> होती है और माँगी गई मात्रा में <strong>15% की वृद्धि</strong> होती है ⇒ <code>E<sub>d</sub> = 15% / 5% = 3</code> (<strong>लोचदार / Elastic</strong>)।
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
+                <!-- 1. पूर्णतः लोचदार (e = ∞) -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title">11a • e = ∞ (पूर्णतः लोचदार / Perfectly Elastic)</span>
+                    <svg viewBox="0 0 260 155" class="eco-diagram-svg" role="img" aria-label="क्षैतिज पूर्णतः लोचदार माँग वक्र e बराबर अनंत">
+                        <line x1="40" y1="125" x2="235" y2="125" stroke="#38370D" stroke-width="2"/>
+                        <line x1="40" y1="125" x2="40" y2="18" stroke="#38370D" stroke-width="2"/>
+                        <line x1="40" y1="68" x2="220" y2="68" stroke="#B91C1C" stroke-width="3.2"/>
+                        <rect x="85" y="34" width="66" height="22" rx="4" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                        <text x="118" y="49" text-anchor="middle" font-size="11" font-weight="800" fill="#B91C1C">e = ∞</text>
+                        <text x="195" y="59" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">क्षैतिज वक्र</text>
+                        <text x="32" y="72" text-anchor="end" font-size="10" font-weight="800" fill="#38370D">P</text>
+                        <text x="223" y="72" font-size="10.5" font-weight="800" fill="#B91C1C">D</text>
+                        <text x="135" y="143" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">उत्पादन →</text>
+                        <text x="14" y="72" transform="rotate(-90 14 72)" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">कीमत →</text>
+                    </svg>
+                    <p class="mt-2 font-semibold text-dark"><strong>क्षैतिज वक्र (Horizontal).</strong> कीमत में थोड़ी वृद्धि → माँग शून्य; थोड़ी कमी → माँग अनंत। उदाहरण: विलासिता उत्पाद (सोना और कारें)।</p>
+                </div>
+                <!-- 2. सापेक्षतः लोचदार (ed > 1) -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title">11b • e<sub>d</sub> &gt; 1 (सापेक्षतः लोचदार / Rel. Elastic)</span>
+                    <svg viewBox="0 0 260 155" class="eco-diagram-svg" role="img" aria-label="चपटा नीचे झुकता सापेक्षतः लोचदार माँग वक्र ed एक से अधिक">
+                        <line x1="40" y1="125" x2="235" y2="125" stroke="#38370D" stroke-width="2"/>
+                        <line x1="40" y1="125" x2="40" y2="18" stroke="#38370D" stroke-width="2"/>
+                        <g stroke="#8D7A02" stroke-width="1" stroke-dasharray="3,3">
+                            <line x1="40" y1="58" x2="96" y2="58"/><line x1="96" y1="58" x2="96" y2="125"/>
+                            <line x1="40" y1="80" x2="165" y2="80"/><line x1="165" y1="80" x2="165" y2="125"/>
+                        </g>
+                        <line x1="60" y1="46" x2="218" y2="96" stroke="#047857" stroke-width="3"/>
+                        <rect x="155" y="25" width="60" height="22" rx="4" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                        <text x="185" y="40" text-anchor="middle" font-size="11" font-weight="800" fill="#047857">e<tspan dy="2.5" font-size="8">d</tspan><tspan dy="-2.5"> &gt; 1</tspan></text>
+                        <text x="96" y="137" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Q</text>
+                        <text x="165" y="137" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Q₁</text>
+                        <text x="32" y="61" text-anchor="end" font-size="9.5" font-weight="800" fill="#38370D">P</text>
+                        <text x="32" y="83" text-anchor="end" font-size="9.5" font-weight="800" fill="#38370D">P₁</text>
+                        <text x="14" y="72" transform="rotate(-90 14 72)" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">कीमत (₹)</text>
+                    </svg>
+                    <p class="mt-2 font-semibold text-dark"><strong>चपटा वक्र (Flatter).</strong> मूल्य में थोड़े से बदलाव से माँग में <strong>बड़ा बदलाव</strong> होता है (उपभोक्ता संवेदनशील)।</p>
+                </div>
+                <!-- 3. सापेक्षतः बेलोचदार (ed < 1) -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title">11c • e<sub>d</sub> &lt; 1 (सापेक्षतः बेलोचदार / Rel. Inelastic)</span>
+                    <svg viewBox="0 0 260 155" class="eco-diagram-svg" role="img" aria-label="तीव्र ढाल वाला सापेक्षतः बेलोचदार माँग वक्र ed एक से कम">
+                        <line x1="40" y1="125" x2="235" y2="125" stroke="#38370D" stroke-width="2"/>
+                        <line x1="40" y1="125" x2="40" y2="18" stroke="#38370D" stroke-width="2"/>
+                        <g stroke="#8D7A02" stroke-width="1" stroke-dasharray="3,3">
+                            <line x1="40" y1="42" x2="92" y2="42"/><line x1="92" y1="42" x2="92" y2="125"/>
+                            <line x1="40" y1="90" x2="122" y2="90"/><line x1="122" y1="90" x2="122" y2="125"/>
+                        </g>
+                        <line x1="78" y1="22" x2="142" y2="120" stroke="#1D4ED8" stroke-width="3"/>
+                        <rect x="155" y="34" width="60" height="22" rx="4" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                        <text x="185" y="49" text-anchor="middle" font-size="11" font-weight="800" fill="#1D4ED8">e<tspan dy="2.5" font-size="8">d</tspan><tspan dy="-2.5"> &lt; 1</tspan></text>
+                        <text x="92" y="137" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Q₁</text>
+                        <text x="122" y="137" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Q₂</text>
+                        <text x="32" y="45" text-anchor="end" font-size="9.5" font-weight="800" fill="#38370D">P₁</text>
+                        <text x="32" y="93" text-anchor="end" font-size="9.5" font-weight="800" fill="#38370D">P₂</text>
+                        <text x="14" y="72" transform="rotate(-90 14 72)" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">कीमत (₹)</text>
+                    </svg>
+                    <p class="mt-2 font-semibold text-dark"><strong>तीव्र ढाल (Steeper).</strong> माँग की तुलना में <strong>कीमत में अधिक परिवर्तन</strong> होता है (गैर-आनुपातिक परिवर्तन)।</p>
+                </div>
+                <!-- 4. पूर्णतः बेलोचदार (ed = 0) -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title">11d • e<sub>d</sub> = 0 (पूर्णतः बेलोचदार / Perf. Inelastic)</span>
+                    <svg viewBox="0 0 260 155" class="eco-diagram-svg" role="img" aria-label="लंबवत पूर्णतः बेलोचदार माँग वक्र ed बराबर शून्य">
+                        <line x1="40" y1="125" x2="235" y2="125" stroke="#38370D" stroke-width="2"/>
+                        <line x1="40" y1="125" x2="40" y2="18" stroke="#38370D" stroke-width="2"/>
+                        <line x1="108" y1="22" x2="108" y2="125" stroke="#38370D" stroke-width="3.2"/>
+                        <rect x="145" y="54" width="60" height="22" rx="4" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                        <text x="175" y="69" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">e<tspan dy="2.5" font-size="8">d</tspan><tspan dy="-2.5"> = 0</tspan></text>
+                        <text x="175" y="42" text-anchor="middle" font-size="9.5" font-weight="800" fill="#655602">लंबवत वक्र</text>
+                        <text x="108" y="139" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">स्थिर मात्रा</text>
+                        <text x="14" y="72" transform="rotate(-90 14 72)" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">कीमत (₹)</text>
+                    </svg>
+                    <p class="mt-2 font-semibold text-dark"><strong>लंबवत वक्र (Vertical).</strong> कीमत बदलने पर भी माँग की मात्रा में कोई बदलाव नहीं। उदाहरण: आवश्यक वस्तुएँ (<strong class="quiz-item">पानी, गेहूँ और चावल</strong>)।</p>
+                </div>
+                <!-- 5. इकाई लोचदार (ed = 1) आयताकार अतिपरवलय -->
+                <div class="eco-diagram-card md:col-span-2">
+                    <span class="eco-diagram-title">11e • e<sub>d</sub> = 1 (इकाई लोचदार • आयताकार अतिपरवलय)</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center">
+                        <div class="sm:col-span-7">
+                            <svg viewBox="0 0 320 155" class="eco-diagram-svg" role="img" aria-label="इकाई लोचदार माँग के लिए आयताकार अतिपरवलय वक्र ed बराबर 1">
+                                <line x1="45" y1="125" x2="295" y2="125" stroke="#38370D" stroke-width="2"/>
+                                <line x1="45" y1="125" x2="45" y2="16" stroke="#38370D" stroke-width="2"/>
+                                <g stroke="#8D7A02" stroke-width="1.1" stroke-dasharray="3,3">
+                                    <line x1="45" y1="45" x2="90" y2="45"/><line x1="90" y1="45" x2="90" y2="125"/>
+                                    <line x1="45" y1="85" x2="135" y2="85"/><line x1="135" y1="85" x2="135" y2="125"/>
+                                    <line x1="45" y1="98.3" x2="180" y2="98.3"/><line x1="180" y1="98.3" x2="180" y2="125"/>
+                                </g>
+                                <path d="M81.0,25.0 L93.0,50.0 L105.0,65.0 L117.0,75.0 L129.0,82.1 L141.0,87.5 L153.0,91.7 L165.0,95.0 L177.0,97.7 L189.0,100.0 L201.0,101.9 L213.0,103.6 L225.0,105.0 L237.0,106.3 L249.0,107.4 L261.0,108.3 L273.0,109.2" fill="none" stroke="#1D4ED8" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+                                <g fill="#1D4ED8">
+                                    <circle cx="90" cy="45" r="3.5"/>
+                                    <circle cx="135" cy="85" r="3.5"/>
+                                    <circle cx="180" cy="98.3" r="3.5"/>
+                                </g>
+                                <rect x="148" y="24" width="132" height="28" rx="6" fill="#FAEED9" stroke="#E1A837" stroke-width="1.6"/>
+                                <text x="214" y="42" text-anchor="middle" font-size="10.2" font-weight="800" fill="#1D4ED8">आयताकार अतिपरवलय</text>
+                                <rect x="225" y="66" width="56" height="22" rx="4" fill="#38370D"/>
+                                <text x="253" y="81" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">e<tspan dy="2.5" font-size="8">d</tspan><tspan dy="-2.5"> = 1</tspan></text>
+                                <text x="90" y="138" text-anchor="middle" font-size="9.5" font-weight="800">Q₂</text>
+                                <text x="135" y="138" text-anchor="middle" font-size="9.5" font-weight="800">Q</text>
+                                <text x="180" y="138" text-anchor="middle" font-size="9.5" font-weight="800">Q₁</text>
+                                <text x="38" y="48" text-anchor="end" font-size="9.5" font-weight="800">P₂</text>
+                                <text x="38" y="88" text-anchor="end" font-size="9.5" font-weight="800">P</text>
+                                <text x="38" y="101" text-anchor="end" font-size="9.5" font-weight="800">P₁</text>
+                                <text x="16" y="72" transform="rotate(-90 16 72)" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">कीमत →</text>
+                            </svg>
+                        </div>
+                        <div class="sm:col-span-5 space-y-2 text-xs">
+                            <div class="p-3 rounded-lg bg-gold/25 border border-gold font-semibold"><strong>आकार:</strong> <strong class="quiz-item">आयताकार अतिपरवलय (Rectangular Hyperbola)</strong> — कीमत बदलने पर माँग में समान आनुपातिक परिवर्तन।</div>
+                            <div class="p-3 rounded-lg bg-dark text-cream border border-gold font-semibold"><strong>SSC परीक्षा बिंदु:</strong> इस स्थिति में <strong class="quiz-item text-gold">कुल राजस्व (Total Revenue) अधिकतम होता है</strong>।</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: आय लोच व पारस्परिक मूल्य लोच -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 07–08 • विलासिता बनाम निम्न कोटि व संबंधित वस्तुएँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">आय लोच <span class="hi-term">(Income Elasticity)</span> एवं पारस्परिक मूल्य लोचता <span class="hi-term">(Cross-Price)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-5 text-xs sm:text-sm">
+                <div class="eco-formula">
+                    <span>माँग की आय लोच =</span>
+                    <span class="eco-frac">
+                        <span class="eco-frac-num">माँग की मात्रा में प्रतिशत परिवर्तन</span>
+                        <span class="eco-frac-den">आय में प्रतिशत परिवर्तन</span>
+                    </span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 flex-1 min-w-[260px]">
+                    <div class="sub-card p-3.5 rounded-xl border-2 border-dashed border-olive"><strong class="text-dark">विलासिता की वस्तुएँ <span class="hi-term">(Luxury: आय लोच &gt; 1, सकारात्मक)</span></strong><br><span class="text-xs">आय बढ़ने पर माँग आनुपातिक रूप से अधिक बढ़ती है। उदा.: लक्ज़री कारें, डिज़ाइनर कपड़े, महँगी छुट्टियाँ।</span></div>
+                    <div class="sub-card p-3.5 rounded-xl border-2 border-dashed border-dark bg-gold/15"><strong class="text-dark">निम्न कोटि की वस्तुएँ <span class="hi-term">(Inferior: आय लोच &lt; 0, ऋणात्मक)</span></strong><br><span class="text-xs">आय बढ़ने पर माँग घटती है (बेहतर गुणवत्ता की ओर रुख)। उदा.: निम्न गुणवत्ता वाले खाद्यान्न, सार्वजनिक परिवहन।</span></div>
+                </div>
+            </div>
+
+            <!-- DIAGRAM 12: 3 INCOME ELASTICITY CURVES -->
+            <div class="eco-diagram-card mb-6">
+                <span class="eco-diagram-title"><i class="fa-solid fa-chart-simple text-gold"></i> आरेख 12 • आय लोच के 3 वक्र (Income Elasticity Shapes)</span>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-1">
+                    <svg viewBox="0 0 240 150" class="eco-diagram-svg" role="img" aria-label="आय लचीली माँग का ऊपर मुड़ता वक्र">
+                        <line x1="36" y1="122" x2="215" y2="122" stroke="#38370D" stroke-width="2"/>
+                        <line x1="36" y1="122" x2="36" y2="18" stroke="#38370D" stroke-width="2"/>
+                        <path d="M36,122 Q132,112 192,24" fill="none" stroke="#047857" stroke-width="3"/>
+                        <text x="115" y="45" text-anchor="middle" font-size="11" font-weight="800" fill="#047857">आय लचीली</text>
+                        <text x="115" y="58" text-anchor="middle" font-size="9" font-weight="700" fill="#655602">(YED &gt; 1 • विलासिता)</text>
+                        <text x="125" y="140" text-anchor="middle" font-size="10.2" font-weight="800">आय (Income) →</text>
+                        <text x="14" y="72" transform="rotate(-90 14 72)" text-anchor="middle" font-size="9.5" font-weight="800">माँगी गई मात्रा</text>
+                    </svg>
+                    <svg viewBox="0 0 240 150" class="eco-diagram-svg" role="img" aria-label="आय बेलचीली माँग का अवतल बढ़ता वक्र">
+                        <line x1="36" y1="122" x2="215" y2="122" stroke="#38370D" stroke-width="2"/>
+                        <line x1="36" y1="122" x2="36" y2="18" stroke="#38370D" stroke-width="2"/>
+                        <path d="M36,122 Q86,44 202,32" fill="none" stroke="#1D4ED8" stroke-width="3"/>
+                        <text x="128" y="28" text-anchor="middle" font-size="11" font-weight="800" fill="#1D4ED8">आय बेलचीली</text>
+                        <text x="128" y="88" text-anchor="middle" font-size="9" font-weight="700" fill="#655602">(0 &lt; YED &lt; 1 • आवश्यक)</text>
+                        <text x="125" y="140" text-anchor="middle" font-size="10.2" font-weight="800">आय (Income) →</text>
+                        <text x="14" y="72" transform="rotate(-90 14 72)" text-anchor="middle" font-size="9.5" font-weight="800">माँगी गई मात्रा</text>
+                    </svg>
+                    <svg viewBox="0 0 240 150" class="eco-diagram-svg" role="img" aria-label="सकारात्मक से नकारात्मक आय लचीली उल्टा यू वक्र">
+                        <line x1="36" y1="122" x2="215" y2="122" stroke="#38370D" stroke-width="2"/>
+                        <line x1="36" y1="122" x2="36" y2="18" stroke="#38370D" stroke-width="2"/>
+                        <line x1="124" y1="48" x2="124" y2="122" stroke="#8D7A02" stroke-width="1.4" stroke-dasharray="4,3"/>
+                        <path d="M36,118 C64,62 94,48 124,48 C154,48 182,62 206,88" fill="none" stroke="#B91C1C" stroke-width="3"/>
+                        <text x="80" y="86" text-anchor="middle" font-size="9.2" font-weight="800" fill="#047857">सकारात्मक</text>
+                        <text x="80" y="98" text-anchor="middle" font-size="8.6" font-weight="700" fill="#047857">(सामान्य)</text>
+                        <text x="168" y="86" text-anchor="middle" font-size="9.2" font-weight="800" fill="#B91C1C">नकारात्मक</text>
+                        <text x="168" y="98" text-anchor="middle" font-size="8.6" font-weight="700" fill="#B91C1C">(निम्न कोटि)</text>
+                        <text x="125" y="140" text-anchor="middle" font-size="10.2" font-weight="800">आय (Income) →</text>
+                        <text x="14" y="72" transform="rotate(-90 14 72)" text-anchor="middle" font-size="9.5" font-weight="800">माँगी गई मात्रा</text>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- DIAGRAM 13: पारस्परिक मूल्य लोचता -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center text-xs sm:text-sm">
+                <div class="lg:col-span-5 space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                        <strong class="block text-dark text-sm mb-1">पारस्परिक मूल्य लोचता <span class="hi-term">(Cross-Price Elasticity)</span></strong>
+                        <p>एक आर्थिक माप जो दर्शाता है कि एक वस्तु की कीमत में परिवर्तन <strong>दूसरी वस्तु की माँग</strong> को कैसे प्रभावित करता है।</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/20">
+                        <p><strong>स्थानापन्न वस्तुएँ <span class="hi-term">(Substitutes — धनात्मक +)</span>:</strong> यदि <strong>पेप्सी (Pepsi)</strong> की कीमत में <strong>10% वृद्धि</strong> होती है ⇒ <strong>कोक (Coke)</strong> की माँग में <strong>5% वृद्धि</strong> (लाल ऊपर जाती रेखा)।</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                        <p><strong>पूरक वस्तुएँ <span class="hi-term">(Complements — ऋणात्मक −)</span>:</strong> जिनका उपभोग एक साथ किया जाता है (जैसे कार व पेट्रोल)। यदि <strong>Y की कीमत बढ़ती है</strong> ⇒ Y की मात्रा घटती है और <strong>X की मात्रा भी घटती है</strong> (नीली नीचे जाती रेखा)।</p>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-shuffle text-gold"></i> आरेख 13 • पारस्परिक मूल्य लोच वक्र (Cross-Price Curve)</span>
+                    <svg viewBox="0 0 430 210" class="eco-diagram-svg" role="img" aria-label="पारस्परिक मूल्य लोच वक्र जिसमें स्थानापन्न के लिए धनात्मक लाल रेखा और पूरक वस्तुओं के लिए ऋणात्मक नीली रेखा है">
+                        <rect x="0" y="0" width="430" height="210" rx="8" fill="#FFFDF8"/>
+                        <line x1="68" y1="168" x2="290" y2="168" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="290,168 281,163 281,173" fill="#38370D"/>
+                        <line x1="68" y1="168" x2="68" y2="20" stroke="#38370D" stroke-width="2.2"/>
+                        <polygon points="68,20 63,29 73,29" fill="#38370D"/>
+                        <g stroke="#8D7A02" stroke-width="1.1" stroke-dasharray="3,3">
+                            <line x1="68" y1="56" x2="242" y2="56"/><line x1="68" y1="138" x2="242" y2="138"/>
+                            <line x1="118" y1="56" x2="118" y2="168"/><line x1="232" y1="56" x2="232" y2="168"/>
+                        </g>
+                        <line x1="94" y1="156" x2="256" y2="38" stroke="#B91C1C" stroke-width="3"/>
+                        <line x1="94" y1="38" x2="256" y2="156" stroke="#1D4ED8" stroke-width="3"/>
+                        <text x="61" y="59" text-anchor="end" font-size="9.5" font-weight="800" fill="#38370D">P<tspan dy="2" font-size="7.5">y2</tspan><tspan dy="-2"> = $3</tspan></text>
+                        <text x="61" y="141" text-anchor="end" font-size="9.5" font-weight="800" fill="#38370D">P<tspan dy="2" font-size="7.5">y1</tspan><tspan dy="-2"> = $1</tspan></text>
+                        <text x="118" y="182" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Q<tspan dy="2" font-size="7.5">x1</tspan><tspan dy="-2"> = 1</tspan></text>
+                        <text x="232" y="182" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">Q<tspan dy="2" font-size="7.5">x2</tspan><tspan dy="-2"> = 4</tspan></text>
+                        <text x="180" y="198" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">वस्तु X की मात्रा →</text>
+                        <text x="18" y="96" transform="rotate(-90 18 96)" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">वस्तु Y की कीमत →</text>
+                        <rect x="298" y="34" width="124" height="122" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.5"/>
+                        <line x1="308" y1="54" x2="330" y2="54" stroke="#B91C1C" stroke-width="3"/>
+                        <text x="335" y="57" font-size="9.5" font-weight="800" fill="#B91C1C">धनात्मक (+)</text>
+                        <text x="308" y="72" font-size="9" font-weight="700" fill="#38370D">स्थानापन्न वस्तुएँ</text>
+                        <text x="308" y="84" font-size="8.2" font-weight="600" fill="#655602">(पेप्सी↑ → कोक↑)</text>
+                        <line x1="308" y1="100" x2="412" y2="100" stroke="#8D7A02" stroke-width="1"/>
+                        <line x1="308" y1="118" x2="330" y2="118" stroke="#1D4ED8" stroke-width="3"/>
+                        <text x="335" y="121" font-size="9.5" font-weight="800" fill="#1D4ED8">ऋणात्मक (−)</text>
+                        <text x="308" y="136" font-size="9" font-weight="700" fill="#38370D">पूरक वस्तुएँ</text>
+                        <text x="308" y="148" font-size="8.2" font-weight="600" fill="#655602">(P<tspan dy="1.8" font-size="6.8">Y</tspan><tspan dy="-1.8">↑ → मात्रा X↓)</tspan></text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">स्वयं को जाँचें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> फिर से शुरू करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">गोल्डन</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">डार्क</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • व्यष्टि अर्थशास्त्र (Microeconomics) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">20 वेक्टर ग्राफ़ • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. उत्पादन संभावना वक्र (PPC / PPF) का आकार कैसा होता है?", options: ["मूल बिंदु की ओर उत्तल (Convex)", "मूल बिंदु की ओर अवतल (Concave)", "लंबवत सीधी रेखा", "क्षैतिज रेखा"], answer: 1, exp: "बढ़ती हुई सीमांत रूपांतरण दर (MRT) के कारण PPC मूल बिंदु की ओर अवतल होता है।" },
+            { q: "2. PPC वक्र के अंदर / नीचे स्थित कोई बिंदु क्या दर्शाता है?", options: ["पूर्ण व कुशल उपयोग", "अप्राप्य उत्पादन", "संसाधनों का अल्प-उपयोग (Under-utilization)", "शून्य अवसर लागत"], answer: 2, exp: "वक्र पर = पूर्ण उपयोग (₹6000); अंदर (X) = अल्प-उपयोग (₹4000); बाहर (Y) = अप्राप्य (₹7000)।" },
+            { q: "3. PPC वक्र की ढलान (Slope) किसके द्वारा निर्धारित होती है?", options: ["MRS", "MRTS", "MRT (सीमांत रूपांतरण दर)", "मूल्य लोच"], answer: 2, exp: "PPC की ढलान = MRT (Δ त्यागी गई इकाइयाँ / Δ प्राप्त इकाइयाँ); IC की ढलान = MRS; समोत्पाद वक्र = MRTS।" },
+            { q: "4. किन वस्तुओं की कोई अवसर लागत (Opportunity Cost) नहीं होती?", options: ["गिफेन वस्तुएँ", "क्लब वस्तुएँ", "मुफ़्त वस्तुएँ (हवा, सूर्य का प्रकाश)", "वेबलेन वस्तुएँ"], answer: 2, exp: "हवा व सूर्य का प्रकाश प्रकृति में आसानी से उपलब्ध हैं व दुर्लभ नहीं होते।" },
+            { q: "5. क्रमवाचक उपयोगिता (Ordinal Utility) संतुष्टि को कैसे मापती है?", options: ["संख्यात्मक इकाइयों में (मात्रात्मक)", "क्रम देकर (गुणात्मक / मनोवैज्ञानिक)", "केवल रुपयों में", "सीमांत लागत से"], answer: 1, exp: "गणनावाचक (Cardinal) = संख्यात्मक व कम यथार्थवादी; क्रमवाचक (Ordinal) = क्रमबद्ध व अधिक यथार्थवादी।" },
+            { q: "6. श्रम की एक अतिरिक्त इकाई नियोजित करने से उत्पादित अतिरिक्त उत्पादन कहलाता है:", options: ["सीमांत उपयोगिता (MU)", "सीमांत उत्पाद (MP)", "सीमांत लागत (MC)", "सीमांत राजस्व (MR)"], answer: 1, exp: "MP (Marginal Product) किसी एक कारक की अतिरिक्त इकाई से प्राप्त अतिरिक्त उत्पादन है।" },
+            { q: "7. उदासीनता वक्र (Indifference Curve / IC) का आकार होता है:", options: ["अवतल (Concave)", "मूल बिंदु की ओर उत्तल (आयताकार अतिपरवलय)", "लंबवत", "ऊपर की ओर बढ़ता हुआ"], answer: 1, exp: "घटती MRS (जैसे 6 → 2 → 1 समोसे) के कारण IC मूल बिंदु की ओर उत्तल होता है।" },
+            { q: "8. दो उदासीनता वक्रों (ICs) के बारे में कौन सा कथन सदैव सत्य है?", options: ["संतुलन पर हमेशा काटते हैं", "कभी एक-दूसरे को नहीं काटते", "ऊपर की ओर बढ़ते हैं", "दोनों अक्षों को छूते हैं"], answer: 1, exp: "प्रमुख गुण: दो उदासीनता वक्र कभी प्रतिच्छेदन (Intersect) नहीं करते।" },
+            { q: "9. समोत्पाद वक्र (Isoquant Curve) की ढलान (Slope) क्या होती है?", options: ["MRT", "MRS", "MRTS (तकनीकी प्रतिस्थापन की सीमांत दर)", "पारस्परिक लोच"], answer: 2, exp: "iso = समान, quant = मात्रा; श्रम व पूँजी संयोजन वक्र की ढलान MRTS होती है।" },
+            { q: "10. माँग वक्र का दाईं ओर खिसकाव (Rightward Shift) क्या दर्शाता है?", options: ["उत्पाद की कीमत में वृद्धि", "माँग में वृद्धि (Increase in Demand)", "माँग में कमी", "उसी वक्र पर संचलन"], answer: 1, exp: "कीमत के अलावा अन्य कारकों से दाईं ओर खिसकाव = वृद्धि; बाईं ओर खिसकाव = कमी।" },
+            { q: "11. निम्न-आय वाले आवश्यक उत्पाद (चावल, रोटी) जिनकी कीमत बढ़ने पर माँग बढ़ती है:", options: ["वेबलेन वस्तुएँ", "गिफेन वस्तुएँ (Giffen Goods)", "सामान्य वस्तुएँ", "सार्वजनिक वस्तुएँ"], answer: 1, exp: "गिफेन वस्तुएँ गैर-विलासिता आवश्यक उत्पाद हैं जो माँग के नियम का पालन नहीं करतीं।" },
+            { q: "12. iPhone या मर्सिडीज़ जैसी दिखावे की विलासिता वस्तुएँ (स्नोब प्रभाव) कहलाती हैं:", options: ["निम्न कोटि की वस्तुएँ", "गिफेन वस्तुएँ", "वेबलेन वस्तुएँ (Veblen Goods)", "मुफ़्त वस्तुएँ"], answer: 2, exp: "उच्च कीमत वेबलेन वस्तुओं को रुतबे/दिखावे के लिए और वांछनीय बनाती है।" },
+            { q: "13. 'कीमत प्रभाव = प्रतिस्थापन प्रभाव + आय प्रभाव' का ढाँचा (1934) किसने पेश किया?", options: ["कीन्स व मार्शल", "जॉन हिक्स व आर. जी. डी. एलन", "एडम स्मिथ व कार्ल मार्क्स", "रॉबिन्स व शिलर"], answer: 1, exp: "1934 में अंग्रेज़ी भाषी अर्थशास्त्र में जॉन हिक्स और आर. जी. डी. एलन ने इसे प्रसिद्ध किया।" },
+            { q: "14. जब प्रत्याशित समग्र माँग, समग्र आपूर्ति से अधिक हो (AD > AS):", options: ["इन्वेंट्री जमा हो जाती है", "निर्माता उत्पादन बढ़ाते हैं", "कीमतें शून्य हो जाती हैं", "आपूर्ति वक्र लंबवत हो जाता है"], answer: 1, exp: "AD > AS ⇒ उत्पादन बढ़ता है; AD < AS ⇒ इन्वेंट्री जमा होती है और उत्पादन घटता है।" },
+            { q: "15. एक लक्ज़री कार की कीमत 5% घटती है व माँग 15% बढ़ती है। मूल्य लोच (E<sub>d</sub>) होगी:", options: ["0.33 (बेलोचदार)", "1 (इकाई लोचदार)", "3 (लोचदार / Elastic)", "∞ (पूर्णतः लोचदार)"], answer: 2, exp: "E<sub>d</sub> = %ΔD / %ΔP = 15% / 5% = 3 (>1, अतः लोचदार)।" },
+            { q: "16. पूर्णतः बेलोचदार माँग वक्र (e<sub>d</sub> = 0) की आकृति कैसी होती है?", options: ["क्षैतिज रेखा", "लंबवत रेखा (Vertical)", "आयताकार अतिपरवलय", "ऊपर जाती हुई रेखा"], answer: 1, exp: "पानी, गेहूँ व चावल जैसी आवश्यक वस्तुओं की माँग कीमत बदलने पर भी स्थिर रहती है।" },
+            { q: "17. इकाई लोचदार माँग (e<sub>d</sub> = 1) आयताकार अतिपरवलय होती है और इस स्थिति में:", options: ["कुल राजस्व शून्य होता है", "कुल राजस्व (Total Revenue) अधिकतम होता है", "कीमत सदैव स्थिर रहती है", "माँग शून्य होती है"], answer: 1, exp: "इकाई लोचदार माँग में कीमत व माँग का परिवर्तन आनुपातिक होता है और कुल राजस्व अधिकतम रहता है।" },
+            { q: "18. निम्न कोटि की वस्तुओं (Inferior Goods) के लिए माँग की आय लोच होती है:", options: ["1 से अधिक", "1 के बराबर", "शून्य", "0 से कम (ऋणात्मक)"], answer: 3, exp: "आय बढ़ने पर उपभोक्ता बेहतर गुणवत्ता चुनते हैं, अतः निम्न कोटि की वस्तुओं की माँग घटती है।" },
+            { q: "19. यदि पेप्सी की कीमत 10% बढ़ती है व कोक की माँग 5% बढ़ती है, तो पारस्परिक मूल्य लोच है:", options: ["ऋणात्मक (पूरक)", "धनात्मक (स्थानापन्न / Substitutes)", "शून्य (असंबंधित)", "अनंत"], answer: 1, exp: "पेप्सी और कोक स्थानापन्न वस्तुएँ हैं — एक महँगी होने पर दूसरे की माँग बढ़ती है (+)।" },
+            { q: "20. ऋणात्मक पारस्परिक मूल्य लोच (नीचे झुकती नीली रेखा) किन वस्तुओं को दर्शाती है?", options: ["स्थानापन्न वस्तुएँ", "वेबलेन वस्तुएँ", "पूरक वस्तुएँ (Complementary Goods)", "गिफेन वस्तुएँ"], answer: 2, exp: "पूरक वस्तुओं (जैसे कार व पेट्रोल) में Y की कीमत बढ़ने पर X की माँग भी घटती है (−)।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_microeconomics_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Microeconomics_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
