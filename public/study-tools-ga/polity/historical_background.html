@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Background of Indian Constitution (1600–1947) - Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-landmark"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Polity • 1600–1947 Evolution</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Historical Background</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search 1773, 1858, 1909, 1935..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Historical <span class="text-gold underline decoration-olive">Background</span> (1600–1947)
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Lecture 23 Zero-Omission Edition:</strong> Company Rule (<strong class="text-gold">1773–1858</strong>: Regulating, Pitt's India, Charter Acts 1793/1813/1833/1853, Peel Commission) se lekar Crown Rule (<strong class="text-gold">1858–1947</strong>: Council Acts 1861/1892/1909, <strong class="text-gold">GoI Acts 1919 &amp; 1935</strong>, aur <strong class="text-gold">Indian Independence Act 1947</strong>) tak har single exam fact!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>10</strong> Modules</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>13</strong> Landmark Acts</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>30</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">First-Ever Milestones</span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">1st GG Bengal: <strong>Warren Hastings</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">1st GG India: <strong>William Bentinck</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">1st Viceroy: <strong>Lord Canning</strong></div>
+                    </div>
+                    <a href="#sec-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> Attempt 30 MCQs
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">Quick Navigation Hub</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> Topics at a Glance</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">10 Modules • 4 Diagrams • 30 MCQs</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">EIC &amp; 1773 Act</strong><p class="text-olive mt-1">1600, 1611, 1613 &amp; SC 1774</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">1781, 1784 &amp; 1793</strong><p class="text-olive mt-1">Settlement &amp; Dual Control</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">Charter Act 1813</strong><p class="text-olive mt-1">Tea/China, ₹1L &amp; Missions</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">1833 &amp; 1853 Acts</strong><p class="text-olive mt-1">St. Helena, ICS &amp; Tagore</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">1858 &amp; Peel Comm.</strong><p class="text-olive mt-1">Crown Rule &amp; Army Reform</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">1861 &amp; 1892 Acts</strong><p class="text-olive mt-1">Portfolio, Ord. &amp; Budget</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">1909 Morley-Minto</strong><p class="text-olive mt-1">S.P. Sinha &amp; Sep. Electorate</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">1919 Mont-Ford</strong><p class="text-olive mt-1">Dyarchy &amp; CPSC (1926)</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">GoI Act, 1935</strong><p class="text-olive mt-1">RBI, 1937 Ct &amp; 3 Lists</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-gold">1947 Act &amp; 30 MCQs</strong><p class="text-cream/80 mt-1">June 3rd Plan + Quiz</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: EIC ARRIVAL & REGULATING ACT 1773 -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 2–3 • Company Rule Begins</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">East India Company (1600–1765) &amp; Regulating Act, 1773</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 01: DESIGNATION LADDER -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-arrow-trend-up text-gold"></i> Diagram 01 • Evolution of India's Top Executive Office</span>
+                <svg viewBox="0 0 680 86" class="pol-diagram-svg" role="img" aria-label="1773 Governor General of Bengal Warren Hastings; 1833 Governor General of India William Bentinck; 1858 Viceroy Lord Canning; 1947 Governor General Mountbatten and C Rajagopalachari">
+                    <rect x="0" y="0" width="680" height="86" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="12" width="156" height="62" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="90" y="30" font-size="6.8" font-weight="800" fill="#0369A1">1773 • GG OF BENGAL</text><text x="90" y="47" font-size="7.2" font-weight="800" fill="#38370D">Warren Hastings</text><text x="90" y="61" font-size="5.6" fill="#655602">Last Gov + 1st GG Bengal</text>
+                        <rect x="178" y="12" width="156" height="62" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="256" y="30" font-size="6.8" font-weight="800" fill="#047857">1833 • GG OF INDIA</text><text x="256" y="47" font-size="7.2" font-weight="800" fill="#38370D">Lord William Bentinck</text><text x="256" y="61" font-size="5.6" fill="#655602">Centralized legislation</text>
+                        <rect x="344" y="12" width="156" height="62" rx="7" fill="#FEF3C7" stroke="#B45309"/><text x="422" y="30" font-size="6.8" font-weight="800" fill="#92400E">1858 • VICEROY</text><text x="422" y="47" font-size="7.2" font-weight="800" fill="#38370D">Lord Canning</text><text x="422" y="61" font-size="5.6" fill="#655602">Direct Crown Rule</text>
+                        <rect x="510" y="12" width="158" height="62" rx="7" fill="#38370D" stroke="#E1A837"/><text x="589" y="30" font-size="6.8" font-weight="800" fill="#FDE68A">1947 • GG (FREE INDIA)</text><text x="589" y="46" font-size="6.7" font-weight="800" fill="#86EFAC">Mountbatten (1st)</text><text x="589" y="61" font-size="5.8" fill="#FAEED9">C. Rajagopalachari (Indian)</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1">
+                    <p>• <strong>31 Dec 1600:</strong> <strong>Queen Elizabeth I</strong> Royal Charter → monopoly east of <strong>'Cape of Good Hope'</strong>.</p>
+                    <p>• <strong>1608:</strong> Arrived Surat • <strong>1611:</strong> 1st <em>temporary</em> factory at <strong>Masulipatnam</strong> • <strong>1613:</strong> 1st <em>permanent</em> factory at <strong>Surat</strong> (permission of <strong>Jahangir</strong>).</p>
+                    <p>• Private trade, bribes &amp; economic plight prompted British Parliament intervention.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1">
+                    <strong class="text-dark block">Regulating Act, 1773</strong>
+                    <p>• Governor of Bengal → <strong>GG of Bengal</strong> (<strong>Warren Hastings</strong>); Bombay &amp; Madras made subordinate. <strong>4-member Executive Council</strong>.</p>
+                    <p>• <strong>SC at Calcutta (1774):</strong> 1 CJ (<strong class="quiz-item">Sir Elijah Impey</strong>) + 3 judges <em>(vs post-indep. 1st CJI: <strong>Harilal Kania</strong>)</em>.</p>
+                    <p>• Prohibited bribes/gifts from Indians • <strong>Court of Directors (24 members)</strong> reports revenue, civil &amp; military affairs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: 1781, 1784 & 1793 ACTS -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • Dual Government</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Amending Act (1781), Pitt's India Act (1784) &amp; Charter Act (1793)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 02: DUAL CONTROL 1784 -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-code-fork text-gold"></i> Diagram 02 • Pitt's India Act, 1784 — Dual Control ("Half Loaf / Half Roti System")</span>
+                <svg viewBox="0 0 680 80" class="pol-diagram-svg" role="img" aria-label="Dual Control under Pitt's India Act 1784: Court of Directors commercial functions; Board of Control administrative and political functions">
+                    <rect x="0" y="0" width="680" height="80" rx="8" fill="#FFFDF8"/>
+                    <rect x="210" y="8" width="260" height="20" rx="10" fill="#38370D"/><text x="340" y="21" text-anchor="middle" font-size="7.4" font-weight="800" fill="#FDE68A">PITT'S INDIA ACT, 1784 (William Pitt the Younger)</text>
+                    <path d="M340,28 V36 H173 V42 M340,36 H507 V42" stroke="#8D7A02" stroke-width="1.6" fill="none"/>
+                    <g text-anchor="middle">
+                        <rect x="16" y="42" width="314" height="28" rx="6" fill="#E0F2FE" stroke="#0369A1"/><text x="173" y="60" font-size="6.9" font-weight="800" fill="#0369A1">Court of Directors → Commercial Functions</text>
+                        <rect x="350" y="42" width="314" height="28" rx="6" fill="#DCFCE7" stroke="#047857"/><text x="507" y="60" font-size="6.9" font-weight="800" fill="#047857">Board of Control (Parliament) → Admin Functions</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Amending Act, 1781 (<span class="quiz-item">Act of Settlement</span>):</strong> Fixed defects of 1773 Act; exempted GG &amp; Council from SC jurisdiction.</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Pitt's India Act, 1784:</strong> 1st termed <strong>"British possessions in India"</strong>. Exec. Council reduced <strong>4 → 3</strong>. <strong>Half Loaf System</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Charter Act, 1793:</strong> Trade monopoly +<strong>20 yrs</strong>. C-in-C excluded unless appointed. Board of Control paid from <strong>Indian revenues</strong>.</div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: CHARTER ACT 1813 -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 3–4 • Free Trade &amp; Education</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Charter Act, 1813 &amp; Christian Missionaries</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1">
+                    <p>• Ended EIC trade monopoly <strong>EXCEPT <span class="quiz-item">tea &amp; trade with China</span></strong>.</p>
+                    <p>• Crown sovereignty asserted • <strong class="quiz-item">₹1 lakh</strong> allocated for Indian education • Local govts allowed to tax &amp; punish defaulters.</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark space-y-1">
+                    <p>• Permitted <strong>Christian missionaries</strong> into India.<br>• <strong>1st Missionary Org:</strong> <strong>Serampore Mission (1800)</strong> by <strong>William Carey</strong>.<br>• <strong>1st Christian Missionary in India:</strong> <strong>Thomas Apostle</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: CHARTER ACTS 1833 & 1853 -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 4–5 • Centralization Peak</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Charter Act, 1833 (St. Helena Act) &amp; Charter Act, 1853</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">Charter Act, 1833 ("Saint Helena Act")</strong>
+                    <p>• Ended ALL commercial activities (lost China trade too) → purely administrative body.</p>
+                    <p>• GG of Bengal → <strong>GG of India (Lord William Bentinck)</strong>. Bombay &amp; Madras deprived of legislative powers.</p>
+                    <p>• <strong>Law Commission</strong> created; <strong>1st Law Member: <span class="quiz-item">Thomas Babington Macaulay</span></strong>. <em>(Post-indep. 1st 1955: <strong>M.C. Setalvad</strong> • 23rd April 2025: <strong>Justice Dinesh Maheshwari</strong>.)</em> Attempted open competition (failed then).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">Charter Act, 1853</strong>
+                    <p>• Separated legislative &amp; administrative functions; <strong>6 Legislative Councilors</strong> (<strong>4</strong> from local govts: <strong>Madras, Bombay, Bengal &amp; Agra</strong> — local representation!).</p>
+                    <p>• Introduced <strong>open competition for ICS</strong>. Extended Company rule <em>without specified duration</em>.</p>
+                    <p class="p-2 rounded bg-gold/20 border border-dark font-bold"><strong>Satyendranath Tagore:</strong> 1st Indian to pass ICS (<strong class="quiz-item">1863</strong>).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: GOI ACT 1858 & PEEL COMMISSION -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 5 • British Crown Rule (1858–1947)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Government of India Act, 1858 &amp; Peel Commission</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1"><strong>GoI Act, 1858 ("Queen's Proclamation" / "Act for Good Govt.")</strong><p>• Abolished EIC, Board of Control &amp; Court of Directors → power to <strong>British Crown</strong>.<br>• GG of India → <strong>Viceroy (Lord Canning)</strong>.<br>• Created <strong>Secretary of State for India</strong> + <strong>15-member Council</strong>.</p></div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 border border-dark space-y-1"><strong>Peel Commission (1858)</strong><p>Chaired by <strong class="quiz-item">Jonathan Peel</strong> post-1857 Revolt to reorganize Indian Army — main rec.: <strong>reduce proportion of Indian soldiers</strong>.</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: INDIAN COUNCILS ACTS 1861 & 1892 -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 5–6 • Decentralization &amp; Elections</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Indian Councils Acts: 1861 &amp; 1892</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 space-y-1.5">
+                    <strong class="text-dark block">Indian Councils Act, 1861</strong>
+                    <p>• In <strong>1862</strong>, Canning nominated 3 Indians: <strong class="quiz-item">Raja of Benaras, Maharaja of Patiala &amp; Sir Dinkar Rao</strong>.</p>
+                    <p>• Initiated <strong>decentralisation</strong> (restored Bombay &amp; Madras). New councils: <strong>Bengal, NW Provinces &amp; Punjab</strong>.</p>
+                    <p>• Recognized <strong>'Portfolio' system</strong> (Canning, <strong>1859</strong> — cabinet-style dept. heads: Home, Military, Law, Revenue, Finance, PWD).</p>
+                    <p>• Empowered Viceroy to issue <strong>ordinances</strong> (life: <strong>6 months</strong>).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1.5">
+                    <strong class="text-dark block">Indian Councils Act, 1892</strong>
+                    <p>• Introduced <strong>indirect elections</strong>. Central additional members: <strong>10–16</strong> (Provincial: 20 Bengal/Madras, 8 Bombay, 15 NWP &amp; Oudh).</p>
+                    <p>• Right to <strong>discuss budget</strong> + ask questions with <strong>6 days' notice</strong>.</p>
+                    <p>• <strong>Limitations:</strong> <strong>NO voting on budget</strong> • <strong>NO supplementary questions</strong> • Official majority retained.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: INDIAN COUNCILS ACT 1909 -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 6–7 • Morley-Minto Reforms</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Indian Councils Act, 1909 (Communal Electorate)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 text-xs sm:text-sm space-y-1"><strong>Morley (Sec. of State) – Minto (Viceroy):</strong> Central Council expanded <strong>16 → 60</strong> (official maj. Centre / non-official maj. Provinces). <strong>1st Indian in Exec. Council:</strong> <strong class="quiz-item">Satyendra Prasad Sinha</strong> (Law Member). <strong>Separate Electorate for Muslims</strong> — <strong>Lord Minto = 'Father of Communal Electorate'</strong>. Allowed <strong>supplementary questions</strong> &amp; budget resolutions; separate rep. for presidency corporations, chambers of commerce, universities &amp; zamindars.</p>
+        </section>
+
+        <!-- MODULE 08: GOI ACT 1919 -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 7 • Montagu-Chelmsford Reforms</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Government of India Act, 1919 (Provincial Dyarchy)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 03: DYARCHY 1919 -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-split text-gold"></i> Diagram 03 • Provincial Dyarchy (GoI Act, 1919)</span>
+                <svg viewBox="0 0 680 86" class="pol-diagram-svg" role="img" aria-label="Transferred Subjects public health education local self government agriculture answerable to provincial council; Reserved Subjects police justice prison land revenue finance not answerable">
+                    <rect x="0" y="0" width="680" height="86" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="318" height="62" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/><text x="173" y="29" font-size="7.6" font-weight="800" fill="#047857">TRANSFERRED SUBJECTS (Ministers)</text><text x="173" y="45" font-size="6.1" font-weight="600" fill="#38370D">Public Health • Education • Local Self-Govt • Agri</text><text x="173" y="61" font-size="6.3" font-weight="800" fill="#047857">Answerable to Provincial Leg. Council</text>
+                        <rect x="348" y="12" width="318" height="62" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/><text x="507" y="29" font-size="7.6" font-weight="800" fill="#B91C1C">RESERVED SUBJECTS (Exec. Council)</text><text x="507" y="45" font-size="6.1" font-weight="600" fill="#38370D">Police • Justice • Prison • Land Revenue • Finance</text><text x="507" y="61" font-size="6.3" font-weight="800" fill="#B91C1C">NOT Answerable to Provincial Leg. Council</text>
+                    </g>
+                </svg>
+            </div>
+            <p class="sub-card p-3.5 rounded-xl border border-olive text-xs sm:text-sm"><strong>1st time Bicameralism &amp; Direct Elections</strong> (Council of State + Legislative Assembly) • <strong>3 of 6</strong> Exec. Council members Indian (excl. C-in-C) • Sec. of State paid by <strong>British Exchequer</strong> • <strong>High Commissioner for India in London</strong> • <strong>CPSC (1926; 1st Chair: <span class="quiz-item">Ross Barker</span>)</strong> • Separated provincial budget • Separate Electorate extended to <strong>Sikhs, Indian Christians, Anglo-Indians &amp; Europeans</strong>.</p>
+        </section>
+
+        <!-- MODULE 09: GOI ACT 1935 -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 8 • Blueprint of Constitution</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Government of India Act, 1935</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 04: 1935 THREE LISTS -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-list-check text-gold"></i> Diagram 04 • GoI Act, 1935 — Three Lists &amp; Residuary Power</span>
+                <svg viewBox="0 0 680 76" class="pol-diagram-svg" role="img" aria-label="Federal List 59 items, Provincial List 54 items, Concurrent List 36 items, Residuary powers to Viceroy">
+                    <rect x="0" y="0" width="680" height="76" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="12" width="156" height="52" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="90" y="32" font-size="7.2" font-weight="800" fill="#0369A1">FEDERAL LIST</text><text x="90" y="50" font-size="9.2" font-weight="800" fill="#38370D">59 Items</text>
+                        <rect x="178" y="12" width="156" height="52" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="256" y="32" font-size="7.2" font-weight="800" fill="#047857">PROVINCIAL LIST</text><text x="256" y="50" font-size="9.2" font-weight="800" fill="#38370D">54 Items</text>
+                        <rect x="344" y="12" width="156" height="52" rx="7" fill="#FEF3C7" stroke="#B45309"/><text x="422" y="32" font-size="7.2" font-weight="800" fill="#92400E">CONCURRENT LIST</text><text x="422" y="50" font-size="9.2" font-weight="800" fill="#38370D">36 Items</text>
+                        <rect x="510" y="12" width="158" height="52" rx="7" fill="#38370D" stroke="#E1A837"/><text x="589" y="32" font-size="7" font-weight="800" fill="#FDE68A">RESIDUARY POWERS</text><text x="589" y="50" font-size="8" font-weight="800" fill="#86EFAC">Viceroy (GG)</text>
+                    </g>
+                </svg>
+            </div>
+            <p class="sub-card p-3.5 rounded-xl border border-olive text-xs sm:text-sm">Abolished provincial dyarchy → <strong>Provincial autonomy</strong> &amp; <strong>Dyarchy at Centre</strong> • All India Federation • <strong>Bicameralism in 6/11 provinces</strong> (Bengal, Bombay, Madras, Bihar, Assam, UP) • Reserved seats (SCs, women, labours) • <strong>14%</strong> franchise • <strong>RBI</strong>, FPSC/PPSC/JPSC, <strong>Federal Court (1937)</strong>, <strong>Federal Railway Authority</strong> &amp; Auditor-General • <strong>Burma (Myanmar)</strong> separated • Abolished 15-member council • Created <strong>Sindh &amp; Orissa</strong>.</p>
+        </section>
+
+        <!-- MODULE 10: INDIAN INDEPENDENCE ACT 1947 -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 8–9 • Partition &amp; Sovereignty</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Indian Independence Act, 1947 (June 3rd / Mountbatten Plan)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm space-y-1.5">
+                <p>• Ended British rule at midnight <strong>14–15 Aug 1947</strong>; two dominions (<strong>India &amp; Pakistan</strong>, right to secede from Commonwealth). Known as <strong>Partition / Mountbatten / June 3rd Plan</strong>.</p>
+                <p>• Abolished <strong>Viceroy</strong> → constitutional GG; abolished <strong>Sec. of State for India</strong> (→ Commonwealth Affairs); lapse of <strong>British paramountcy</strong> (princely states free to join India, Pakistan, or remain independent); dropped title <strong class="text-gold">'Emperor of India'</strong>.</p>
+                <p>• <strong>1st GG of Independent India:</strong> <strong class="text-gold quiz-item">Mountbatten</strong> • <strong>1st &amp; Last Indian GG:</strong> <strong class="text-gold quiz-item">C. Rajagopalachari</strong>.</p>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="sec-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (30 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Polity • Historical Background (1600–1947) Master Notes</span>
+            <span class="text-cream/70">10 Modules • 4 Vector Diagrams • 30 PYQ MCQs</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. EIC's first temporary factory (1611) & first permanent factory (1613) were at:", options: ["Surat & Masulipatnam", "Masulipatnam & Surat", "Calcutta & Madras", "Bombay & Surat"], answer: 1, exp: "Charter 31 Dec 1600 (Elizabeth I); arrived 1608 Surat; Jahangir permitted 1613 Surat." },
+            { q: "2. First Governor-General of Bengal & first Chief Justice of SC Calcutta (1774):", options: ["Lord Canning & H.J. Kania", "Warren Hastings & Sir Elijah Impey", "William Bentinck & Elijah Impey", "Warren Hastings & H.J. Kania"], answer: 1, exp: "Regulating Act, 1773 (1 CJ + 3 judges)." },
+            { q: "3. Which Act is also known as the 'Act of Settlement'?", options: ["Regulating Act, 1773", "Amending Act, 1781", "Pitt's India Act, 1784", "Charter Act, 1793"], answer: 1, exp: "Exempted GG & Council from SC jurisdiction." },
+            { q: "4. Pitt's India Act (1784) introduced 'Half Loaf System' — Court of Directors vs Board of Control:", options: ["Both commercial", "Commercial vs Administrative", "Administrative vs Commercial", "Both military"], answer: 1, exp: "1st termed 'British possessions in India'; Exec. Council 4 → 3." },
+            { q: "5. Under Charter Act 1793, the Board of Control was paid out of:", options: ["British Exchequer", "Indian revenues", "EIC dividends", "Crown treasury"], answer: 1, exp: "Extended trade monopoly by 20 years." },
+            { q: "6. Charter Act 1813 ended EIC's Indian monopoly EXCEPT for:", options: ["Silk & Indigo", "Tea & trade with China", "Spices & Opium", "Cotton & China"], answer: 1, exp: "Also allocated ₹1 lakh for Indian education." },
+            { q: "7. Founder of Serampore Mission (1800) & 1st Christian Missionary in India:", options: ["William Carey & Thomas Apostle", "Macaulay & Carey", "Ross Barker & Thomas", "William Bentinck & Carey"], answer: 0, exp: "Missionaries permitted by Charter Act, 1813." },
+            { q: "8. Which Charter Act is known as the 'Saint Helena Act'?", options: ["1793", "1813", "1833", "1853"], answer: 2, exp: "Ended ALL commercial activities of EIC." },
+            { q: "9. First Governor-General of India & first Law Member of Exec. Council (1833 Act):", options: ["Warren Hastings & M.C. Setalvad", "Lord William Bentinck & Thomas Babington Macaulay", "Lord Canning & Macaulay", "Bentinck & S.P. Sinha"], answer: 1, exp: "Post-indep. 1st Law Comm. (1955) = M.C. Setalvad; 23rd = Justice Dinesh Maheshwari." },
+            { q: "10. First Indian to pass the Indian Civil Service (ICS) exam (1863):", options: ["Satyendra Prasad Sinha", "Satyendranath Tagore", "C. Rajagopalachari", "Sir Dinkar Rao"], answer: 1, exp: "Open competition introduced by Charter Act, 1853." },
+            { q: "11. Under Charter Act 1853, 4 of the 6 Legislative Councilors came from:", options: ["Madras, Bombay, Bengal, Agra", "Punjab, Sindh, Orissa, Assam", "Delhi, Madras, Bihar, Agra", "Bombay, UP, Bengal, Punjab"], answer: 0, exp: "First local representation in Legislative Council." },
+            { q: "12. Which Act abolished EIC, Board of Control & Court of Directors and created the Viceroy?", options: ["Charter Act, 1853", "GoI Act, 1858", "Indian Council Act, 1861", "GoI Act, 1919"], answer: 1, exp: "'Queen's Proclamation' / 'Act for the Good Government of India'; Lord Canning = 1st Viceroy." },
+            { q: "13. Peel Commission (1858, chair Jonathan Peel) was formed to:", options: ["Codify Indian law", "Reorganize the Indian Army", "Set up universities", "Divide Bengal"], answer: 1, exp: "Recommended reducing the proportion of Indian soldiers post-1857." },
+            { q: "14. Which 3 Indians did Lord Canning nominate in 1862 under the 1861 Act?", options: ["Raja of Benaras, Maharaja of Patiala, Sir Dinkar Rao", "Tagore, Sinha, Rajagopalachari", "Tilak, Gokhale, Naoroji", "Nehru, Patel, Azad"], answer: 0, exp: "Also recognized the Portfolio System (1859) & Viceroy ordinance (6 mos)." },
+            { q: "15. Indian Councils Act, 1892 granted members the right to discuss the budget WITH:", options: ["Voting rights", "NO voting & NO supplementary questions", "Supplementary questions", "Veto power"], answer: 1, exp: "6 days' notice for public-interest questions; indirect elections introduced." },
+            { q: "16. First Indian to join the Viceroy's Executive Council (1909 Act, Law Member):", options: ["Satyendranath Tagore", "Satyendra Prasad Sinha", "Sir Dinkar Rao", "M.C. Setalvad"], answer: 1, exp: "Morley-Minto Reforms; Central Council 16 → 60." },
+            { q: "17. Who is called the 'Father of Communal Electorate' in India?", options: ["Lord Morley", "Lord Minto", "Lord Chelmsford", "Lord Curzon"], answer: 1, exp: "Separate electorate for Muslims under 1909 Act." },
+            { q: "18. Under GoI Act 1919, Provincial Dyarchy split subjects into Transferred & Reserved; which was Transferred?", options: ["Police & Prison", "Land Revenue & Finance", "Public Health, Education & Local Self-Govt", "Administration of Justice"], answer: 2, exp: "Transferred = answerable to provincial legislative council." },
+            { q: "19. Central Public Service Commission (1926, under 1919 Act) — 1st Chairman:", options: ["Jonathan Peel", "Ross Barker", "Elijah Impey", "Macaulay"], answer: 1, exp: "GoI Act 1919 also introduced bicameralism & direct elections." },
+            { q: "20. Secretary of State's salary began to be paid out of the British Exchequer under:", options: ["1793 Act", "1858 Act", "1909 Act", "GoI Act, 1919"], answer: 3, exp: "Also created High Commissioner for India in London." },
+            { q: "21. GoI Act 1919 extended separate electorate to:", options: ["Sikhs, Indian Christians, Anglo-Indians & Europeans", "Muslims only", "Women & Labour", "SCs only"], answer: 0, exp: "Expanded beyond 1909 Muslims-only." },
+            { q: "22. GoI Act 1935 abolished dyarchy in Provinces and introduced dyarchy at:", options: ["Districts", "Centre", "Princely States", "Burma"], answer: 1, exp: "Provided provincial autonomy." },
+            { q: "23. How many of the 11 provinces became bicameral under GoI Act 1935?", options: ["4", "5", "6 (Bengal, Bombay, Madras, Bihar, Assam, UP)", "8"], answer: 2, exp: "Only 14% of total population got voting rights." },
+            { q: "24. Under GoI Act 1935, item counts in Federal, Provincial & Concurrent Lists:", options: ["59, 54, 36", "97, 66, 47", "60, 50, 40", "54, 59, 36"], answer: 0, exp: "Residuary powers vested in Viceroy (GG)." },
+            { q: "25. Which two new provinces were created & which country separated under GoI Act 1935?", options: ["Sindh/Orissa & Burma", "Punjab/Bengal & Ceylon", "Assam/Bihar & Nepal", "Goa/Sindh & Burma"], answer: 0, exp: "Also est. RBI, Federal Court (1937), FPSC/PPSC/JPSC & Federal Railway Authority." },
+            { q: "26. Indian Independence Act, 1947 is also known as:", options: ["Cripps Plan", "Mountbatten / June 3rd Plan", "Cabinet Mission", "August Offer"], answer: 1, exp: "Ended British rule at midnight 14–15 August 1947." },
+            { q: "27. Office of Secretary of State for India (1947 Act) was transferred to:", options: ["Prime Minister", "Sec. of State for Commonwealth Affairs", "Viceroy", "Dominion Cabinet"], answer: 1, exp: "Office of Viceroy abolished; 'Emperor of India' title dropped." },
+            { q: "28. First Governor-General of Independent India:", options: ["C. Rajagopalachari", "Mountbatten", "Lord Canning", "Lord Wavell"], answer: 1, exp: "C. Rajagopalachari was the 1st & last Indian GG." },
+            { q: "29. Which Act granted the power to issue ordinances (6-month life) to the Viceroy?", options: ["1858 Act", "Indian Council Act, 1861", "1892 Act", "1909 Act"], answer: 1, exp: "During emergency without council concurrence." },
+            { q: "30. Match: 1773 (Bengal) → 1833 (India) → 1858 (Viceroy):", options: ["Hastings, Bentinck, Canning", "Bentinck, Hastings, Canning", "Canning, Bentinck, Hastings", "Hastings, Canning, Mountbatten"], answer: 0, exp: "Key chronological ladder for SSC Polity." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_historical_background_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#sec-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Historical_Background_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

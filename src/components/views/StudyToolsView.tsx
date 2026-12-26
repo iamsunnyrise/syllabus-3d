@@ -1466,6 +1466,60 @@ const GA_TOPICS: GaTopic[] = [
     summaryNote: 'Lecture 20 Complete: 10 Modules, 4 Diagrams, 30 MCQs — Art 245–279 & 302, FEOA 2018, Water Disputes 1956, Inter-State Council (1990), Rajmannar/Sarkaria/Punchhi, 41% Vertical Devolution & 5 Zonal Councils + NEC (1971).'
   },
   {
+    id: 'ga-polity-bodies',
+    subject: 'Polity',
+    title: 'Constitutional & Non-Constitutional Bodies',
+    badge: 'Chapter 15 • Master Notes',
+    chapterTag: 'Polity Masterclass',
+    htmlFile: '/study-tools-ga/polity/constitutional_non_constitutional_bodies.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#sec-quiz',
+    keyPoints: [
+      { label: '01. ECI (Art 324–329) & Services (308–314)', detail: 'Est. 26 Jan 1950; EPIC 1993; 61st CAA (21→18); 19th CAA; Sukumar Sen (1st) & Gyanesh Kumar (26th). Art 312 AIS (IAS/IPS/IFoS; RS 2/3); 28th CAA 1972 (312A & repealed 314).' },
+      { label: '02. UPSC / SPSC / JPSC (Art 315–323)', detail: 'UPSC 6/65 (CFI); SPSC 6/62 (Gov appt, Pres removal); JPSC statutory (PB Reorg 1966, reports to Govs). Art 317 removal via SC enquiry.' },
+      { label: '03. 16th FC (2026–31), GST & SC/ST/BC', detail: 'Art 280–281: Arvind Panagariya (42.5% Income, 17.5% Pop., 10% Area/Demo/Forest/GDP, Tax/Fiscal 0% removed!). GST Council (279A, 33 members, 3/4 vote). NCSC 338, NCST 338A (89th CAA), NCBC 338B (102nd CAA).' },
+      { label: '04. CAG (148–151, 279), AG & Statutory', detail: 'V. Narahari Rao (1st), K. Sanjay Murthy (current); CGA compiles Centre. AG (76), SG, Adv. Gen. (165). NHRC/SHRC (1993, 3/70, V. Ramasubramanian), CIC (2005), CVC (1964/2003, 4/65), Lokpal (2013/2014, A.M. Khanwilkar), Lokayukta (MH 1971).' },
+      { label: '05. NCW, UGC, NIA, CBI, Law Comm., NITI & ED', detail: 'NCW (1992, Vijaya Kishor Rahatkar), UGC (1956), NIA (2008), CBI (1963, DSPE 1946), 23rd Law Comm. (Dinesh Maheshwari), NITI Aayog (1 Jan 2015, Suman Bery & B.V.R. Subrahmanyam), ED (FEMA 1999, PMLA 2002, FEOA 2018).' }
+    ],
+    summaryNote: 'Lecture 21 Complete: 12 Modules, 4 Diagrams, 30 MCQs — ECI, UPSC/SPSC/JPSC, 16th FC (Feb 2026), GST 279A, NCSC/NCST/NCBC, CAG/CGA, NHRC/CIC/CVC/Lokpal (slide typo flagged!), NCW/UGC/NIA, CBI, Law Comm., NITI Aayog & ED.'
+  },
+  {
+    id: 'ga-polity-emergency-uts',
+    subject: 'Polity',
+    title: 'Emergency, Official Language, UTs & Tribal Areas',
+    badge: 'Chapter 16 • Master Notes',
+    chapterTag: 'Polity Masterclass',
+    htmlFile: '/study-tools-ga/polity/emergency_language_uts.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#sec-quiz',
+    keyPoints: [
+      { label: '01. Emergency Basics (Part XVIII • 352–360)', detail: 'Weimar Germany + GoI Act 1935. 3 grounds (Armed Rebellion, 44th CAA). 1962/1971/1975 (25 June Samvidhan Hatya Diwas). Operation Gibraltar (1965), Tashkent (1966), Shimla (2 July 1972), Bangladesh PM Tarique Rahman (17 Feb 2026).' },
+      { label: '02. Art 352–353 & Art 358 vs 359', detail: '1 mo special majority, indefinite; LS simple maj. revokes. Minerva Mills (1980). Art 358: Art 19 (NO Armed Rebellion). Art 359: Art 20 & 21 NEVER suspended!' },
+      { label: '03. Art 356, S.R. Bommai (1994) & Art 360', detail: '2 mos simple majority, max 3 yrs; Art 365. Bommai (9-judge bench, floor test). PB 1951 (1st), MN (11 most), UP (10), CG & TS (0). Art 360 Financial: never imposed!' },
+      { label: '04. Official Language (Part XVII • 343–351)', detail: 'Hindi Devanagari; Official Languages Act 1963; 1st Comm. B.G. Kher (1955); Art 348 English courts; 350A & 350B (7th CAA 1956); 351 Hindi.' },
+      { label: '05. UTs (239–242) & Part X (244 & 244A)', detail: '239A (14th CAA 1962), 239AA/AB Delhi (69th CAA; land/police/public order), 239B (27th CAA 1971 — slide slip fixed!), 242 Coorg repealed. 5th Sch vs 6th Sch (AMTM) & 244A Assam.' }
+    ],
+    summaryNote: 'Lecture 22 Complete: 11 Modules, 4 Diagrams, 30 MCQs — Art 352–360, Tashkent/Shimla/Tarique Rahman (2026), Minerva Mills & Bommai, Part XVII (343–351), UTs (239–242, 239B fixed!) & 5th/6th Schedules (AMTM).'
+  },
+  {
+    id: 'ga-polity-historical-background',
+    subject: 'Polity',
+    title: 'Historical Background (1600–1947)',
+    badge: 'Chapter 17 • Master Notes',
+    chapterTag: 'Polity Masterclass',
+    htmlFile: '/study-tools-ga/polity/historical_background.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#sec-quiz',
+    keyPoints: [
+      { label: '01. EIC & 1773–1793 Acts', detail: 'Charter 1600; Masulipatnam 1611, Surat 1613 (Jahangir). 1773: Warren Hastings, SC Calcutta 1774 (Elijah Impey). 1781 Settlement. 1784 Pitt\'s India (Dual Control). 1793 (+20 yrs).' },
+      { label: '02. Charter Acts: 1813, 1833 & 1853', detail: '1813: tea/China kept, ₹1L edu, William Carey (1800) & Thomas Apostle. 1833 St. Helena: William Bentinck, Macaulay. 1853: open ICS (Satyendranath Tagore 1863).' },
+      { label: '03. Crown Rule: 1858, Peel, 1861 & 1892', detail: '1858: Canning 1st Viceroy, Sec. of State (15-member). Peel Comm. (1858). 1861: 3 Indians (1862), Portfolio (1859), 6-mo ordinance. 1892: indirect elections, budget talk (no vote/supp.).' },
+      { label: '04. 1909 Morley-Minto & 1919 Mont-Ford', detail: '1909: 16→60, S.P. Sinha, Minto communal electorate. 1919: Provincial Dyarchy, bicameralism, CPSC 1926 (Ross Barker), High Comm. London, sep. electorate extended.' },
+      { label: '05. GoI Act 1935 & Independence Act 1947', detail: '1935: 6/11 bicameral, 14% vote, RBI, Federal Ct 1937, Burma sep., lists 59/54/36, Sindh/Orissa. 1947 June 3rd Plan: Mountbatten (1st GG), C. Rajagopalachari (1st Indian GG).' }
+    ],
+    summaryNote: 'Lecture 23 Complete: 10 Modules, 4 Diagrams, 30 MCQs — 1600–1947 full ladder (Hastings → Bentinck → Canning → Mountbatten → Rajagopalachari), Peel Comm., CPSC 1926 & GoI Act 1935.'
+  },
+  {
     id: 'ga1',
     subject: 'Polity',
     title: 'Most Repeated Constitutional Articles',

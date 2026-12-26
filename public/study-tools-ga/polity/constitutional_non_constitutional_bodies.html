@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constitutional, Statutory &amp; Executive Bodies - Complete Hinglish Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-building-shield"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Polity • Watchdogs &amp; Agencies</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Constitutional &amp; Non-Constitutional Bodies</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search ECI, UPSC, 16th FC, NITI, ED..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Constitutional &amp; <span class="text-gold underline decoration-olive">Non-Constitutional</span> Bodies
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Lecture 21 Zero-Omission Edition:</strong> <strong class="text-gold">ECI (324–329)</strong>, Services &amp; <strong class="text-gold">UPSC / SPSC / JPSC (308–323)</strong>, <strong class="text-gold">16th Finance Commission (2026–31)</strong>, <strong class="text-gold">GST Council (279A)</strong>, <strong class="text-gold">NCSC / NCST / NCBC</strong>, <strong class="text-gold">CAG (148–151, 279)</strong>, AG/SG/Adv. Gen., <strong class="text-gold">NHRC / SHRC, CIC, CVC, Lokpal &amp; Lokayukta, NCW, UGC, NIA</strong>, <strong class="text-gold">CBI, Law Commission, NITI Aayog &amp; ED</strong>!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>12</strong> Modules</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20+</strong> Bodies Covered</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>30</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">Latest Officeholders</span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">CEC: <strong>Gyanesh Kumar (26th)</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">CAG: <strong>K. Sanjay Murthy</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">16th FC: <strong>Arvind Panagariya</strong></div>
+                    </div>
+                    <a href="#sec-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> Attempt 30 MCQs
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">Quick Navigation Hub</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> Topics at a Glance</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">12 Modules • 4 Diagrams • 30 MCQs</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">3 Types &amp; ECI (324–329)</strong><p class="text-olive mt-1">EPIC 1993, 61st CAA</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">Services (308–314)</strong><p class="text-olive mt-1">AIS, 28th CAA &amp; RS 2/3</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">UPSC / SPSC / JPSC</strong><p class="text-olive mt-1">Art 315–323 &amp; Removal</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">Finance Comm. (280–281)</strong><p class="text-olive mt-1">16th FC &amp; Feb 2026 Report</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">GST Council (279A)</strong><p class="text-olive mt-1">33 Members &amp; 3/4 Vote</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">NCSC, NCST &amp; NCBC</strong><p class="text-olive mt-1">65th, 89th &amp; 102nd CAA</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">CAG (148–151) &amp; AG</strong><p class="text-olive mt-1">CGA, Art 76 &amp; Art 165</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">NHRC &amp; SHRC (1993)</strong><p class="text-olive mt-1">6-Member Panels &amp; 70 Yrs</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">CIC, CVC &amp; Lokpal</strong><p class="text-olive mt-1">2005, 2003 &amp; 2013 Acts</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-dark">NCW, UGC &amp; NIA</strong><p class="text-olive mt-1">1992, 1956 &amp; 2008 Acts</p></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">11</span><strong class="text-dark">CBI &amp; Law Commission</strong><p class="text-olive mt-1">DSPE 1946 &amp; 23rd Chair</p></button>
+                <button onclick="jumpToTopic('topic-12')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">12</span><strong class="text-gold">NITI Aayog &amp; ED + 30 MCQs</strong><p class="text-cream/80 mt-1">FEMA, PMLA &amp; FEOA 2018</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: 3 BODY TYPES & ELECTION COMMISSION (324–329) -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 2–3 • Classification &amp; Part XV</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">3 Types of Bodies &amp; Election Commission of India (Art 324–329)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 01: 3 TYPES OF BODIES -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> Diagram 01 • Classification of Indian Public Bodies</span>
+                <svg viewBox="0 0 680 86" class="pol-diagram-svg" role="img" aria-label="Constitutional Bodies mentioned in Articles; Statutory Bodies created by Act of Parliament; Non-Statutory Executive Bodies created by executive resolution">
+                    <rect x="0" y="0" width="680" height="86" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="62" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="118" y="31" font-size="7.6" font-weight="800" fill="#FDE68A">CONSTITUTIONAL BODY</text><text x="118" y="47" font-size="6.4" fill="#FAEED9">Mentioned in Constitution Article</text><text x="118" y="61" font-size="5.8" font-weight="700" fill="#86EFAC">ECI • UPSC • FC • GST • CAG • AG</text>
+                        <rect x="236" y="12" width="208" height="62" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/><text x="340" y="31" font-size="7.6" font-weight="800" fill="#0369A1">STATUTORY BODY</text><text x="340" y="47" font-size="6.4" fill="#38370D">Created by Act of Parliament / Law</text><text x="340" y="61" font-size="5.8" font-weight="700" fill="#0369A1">NHRC • CIC • CVC • Lokpal • UGC • NIA</text>
+                        <rect x="458" y="12" width="208" height="62" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/><text x="562" y="31" font-size="7.6" font-weight="800" fill="#047857">NON-STATUTORY / EXECUTIVE</text><text x="562" y="47" font-size="6.4" fill="#38370D">Executive resolution / proposal</text><text x="562" y="61" font-size="5.8" font-weight="700" fill="#047857">CBI • Law Comm. • NITI Aayog • ED</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm mb-3">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>Part XV (Art 324–329):</strong> Permanent, independent body; est. <strong class="quiz-item">January 26, 1950</strong>. Conducts LS, RS, LA, LC, President &amp; VP elections <em>(NOT Panchayat / Municipality!)</em>. <strong>EPIC (Voter Photo ID):</strong> <strong class="quiz-item">1993</strong>.</p>
+                    <p>• <strong>Structure:</strong> <strong>CEC + 2 ECs</strong> (single-member originally; multi-member 1st in <strong>1989</strong>; permanent since <strong>1 Oct 1993</strong>). <strong>Equal powers</strong> — NO veto for CEC; majority decides!</p>
+                    <p>• <strong>61st CAA (1988):</strong> Voting age reduced <strong>21 → 18 yrs</strong>. • <strong>Salary:</strong> Same as SC Judge. • <strong>1st CEC:</strong> <strong>Sukumar Sen</strong> • <strong>Current (26th):</strong> <strong class="quiz-item">Gyanesh Kumar</strong>.</p>
+                    <p>• <strong>Tenure:</strong> CEC <strong>6 yrs / 65 yrs</strong> | Other ECs <strong>6 yrs / 62 yrs</strong> *(2023 Act harmonized to 65)*. No reappointment to same post. Removed by President (CEC like SC judge; ECs on CEC rec.).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <p>• <strong>Art 324:</strong> Superintendence, direction &amp; control (<strong>19th CAA, 1966</strong> abolished election tribunals).</p>
+                    <p>• <strong>Art 325:</strong> No exclusion from electoral roll on religion, race, caste, or sex.</p>
+                    <p>• <strong>Art 326:</strong> <strong>Adult suffrage</strong> for LS &amp; State Assemblies; Representation of the People Act.</p>
+                    <p>• <strong>Art 327:</strong> Parliament's law power on Legislature elections. • <strong>Art 328:</strong> State Legislature's law power.</p>
+                    <p>• <strong>Art 329:</strong> Bars court interference in electoral matters.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: PART XIV CH I — SERVICES (ART 308–314) -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 3–4 • Part XIV, Chapter I</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Services Under Union &amp; States (Art 308–314)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>Art 308:</strong> Defines "State" for Part XIV. • <strong>Art 309:</strong> Recruitment &amp; service conditions. • <strong>Art 310:</strong> Tenure of office. • <strong>Art 311:</strong> Dismissal, removal, or reduction in rank of civil servants.</p>
+                    <p>• <strong>Art 313:</strong> Transitional provisions. • <strong>Art 314:</strong> Completely <strong>repealed by <span class="quiz-item">28th CAA, 1972</span></strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold space-y-1.5">
+                    <strong class="text-gold block">Article 312 — All India Services (Unitary Feature)</strong>
+                    <p>• <strong>3 Operational AIS:</strong> <strong>IAS, IPS &amp; IFoS</strong>. • <strong>Art 312A</strong> (<strong>28th CAA, 1972</strong>): Parliament may vary/revoke service conditions.</p>
+                    <p>• <strong>Creating New AIS (e.g., All India Judicial Service):</strong> Initiated <strong>ONLY by Rajya Sabha</strong> (National Interest resolution, <strong>≥ 2/3rd present &amp; voting</strong>) → Parliament passes ordinary law.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: UPSC, SPSC & JPSC (ART 315–323) -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 4–6 • Part XIV, Chapter II</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Public Service Commissions: UPSC, SPSC &amp; JPSC (Art 315–323)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark space-y-1"><strong>UPSC (Constitutional)</strong><p><em>"Watchdog of the Merit System"</em>. Expenses charged on <strong>CFI</strong>. Term: <strong class="quiz-item">6 yrs / 65 yrs</strong>. 1/2 members: ≥10 yrs govt office. Member can later become UPSC/SPSC Chairman (e.g., <strong>Dr. Manoj Soni, Prof. Pradeep Kumar Joshi</strong>). Report → <strong>President → Parliament</strong>.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700 space-y-1"><strong>SPSC (Constitutional)</strong><p>Term: <strong class="quiz-item">6 yrs / 62 yrs</strong>. Appointed by <strong>Governor</strong>, removed ONLY by <strong>President</strong>. 1/2 members: ≥10 yrs govt office. Report → <strong>Governor → State Leg.</strong></p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-600 space-y-1"><strong>JPSC (Statutory!)</strong><p>e.g., <strong>Punjab Reorganisation Act, 1966</strong> (PB &amp; HR). Term: <strong>6 yrs / 62 yrs</strong>. Appointed &amp; removed by <strong>President</strong>; report submitted to <strong>Governors</strong> of respective states!</p></div>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark text-xs sm:text-sm space-y-1">
+                <p><strong>Art 315–323:</strong> <strong>315</strong> PSC for Union/States • <strong>316</strong> Appt &amp; term • <strong>317</strong> Removal/suspension (President if <em>insolvent, office of profit, infirmity of mind/body, or misbehaviour via SC enquiry</em>) • <strong>318</strong> Service regulations • <strong>319</strong> Post-retirement bar • <strong>320</strong> Functions • <strong>321</strong> Extend functions • <strong>322</strong> Expenses • <strong>323</strong> Reports.</p>
+            </div>
+        </section>
+
+        <!-- MODULE 04: FINANCE COMMISSION (ART 280–281) -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 6–8 • Quasi-Judicial Body</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Finance Commission (Art 280–281) &amp; 16th FC Report (Feb 2026)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>Art 280:</strong> Quasi-judicial • Chairman + <strong>4 members</strong> (every 5 yrs by President; Parliament decides quals; <strong>eligible for reappointment</strong>). <em>"Balancing Wheel of Fiscal Federalism"</em>. Recommendations <strong>NOT binding</strong>.</p>
+                    <p>• <strong>Quals:</strong> Chair = public affairs; Members = HC judge/qual., govt finance/accounts, finance/admin, or economics. • <strong>Art 281:</strong> Report laid before Parliament by President (State FC: <strong>Art 243I &amp; 243Y</strong> → Governor).</p>
+                    <p>• <strong>Vertical Devolution:</strong> 14th FC = <strong>42%</strong> → 15th FC = <strong class="quiz-item">41%</strong> (1% cut for J&amp;K &amp; Ladakh UTs).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">Key Chairpersons &amp; 16th FC (2026–31) Members</strong>
+                    <p>• <strong>1st (1951):</strong> K. C. Neogy • <strong>14th:</strong> Y. V. Reddy • <strong>15th:</strong> N. K. Singh • <strong>16th (2026–31):</strong> <strong class="quiz-item">Dr. Arvind Panagariya</strong>.</p>
+                    <p>• <strong>16th FC Members:</strong> <strong>Ajay Narayan Jha • Annie George Mathew • Manoj Panda • Soumya Kanti Ghosh (Part-time)</strong>.</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 02: 16TH FC HORIZONTAL DEVOLUTION -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-chart-pie text-gold"></i> Diagram 02 • 16th FC Horizontal Devolution Weights (Feb 2026 Report • Total 100%)</span>
+                <svg viewBox="0 0 680 96" class="pol-diagram-svg" role="img" aria-label="16th Finance Commission Horizontal Devolution: Income Distance 42.5%, Population 2011 17.5%, Area 10%, Demographic Performance 10%, Forest and Ecology 10%, Contribution to GDP 10%, Tax and Fiscal Efforts 0% removed">
+                    <rect x="0" y="0" width="680" height="96" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="10" y="14" width="122" height="68" rx="7" fill="#38370D" stroke="#E1A837"/><text x="71" y="38" font-size="11" font-weight="800" fill="#86EFAC">42.5%</text><text x="71" y="55" font-size="6.4" font-weight="700" fill="#FDE68A">Income Distance</text><text x="71" y="69" font-size="5.5" fill="#FAEED9">Largest share</text>
+                        <rect x="137" y="14" width="96" height="68" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="185" y="38" font-size="10.5" font-weight="800" fill="#0369A1">17.5%</text><text x="185" y="55" font-size="6.2" font-weight="700" fill="#38370D">Population</text><text x="185" y="69" font-size="5.5" fill="#655602">(2011 Census)</text>
+                        <rect x="238" y="14" width="84" height="68" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="280" y="38" font-size="10.5" font-weight="800" fill="#047857">10%</text><text x="280" y="56" font-size="6.5" font-weight="700" fill="#38370D">Area</text>
+                        <rect x="327" y="14" width="84" height="68" rx="7" fill="#FEF3C7" stroke="#B45309"/><text x="369" y="38" font-size="10.5" font-weight="800" fill="#92400E">10%</text><text x="369" y="54" font-size="5.7" font-weight="700" fill="#38370D">Demographic</text><text x="369" y="65" font-size="5.7" font-weight="700" fill="#38370D">Performance</text>
+                        <rect x="416" y="14" width="84" height="68" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="458" y="38" font-size="10.5" font-weight="800" fill="#047857">10%</text><text x="458" y="54" font-size="5.8" font-weight="700" fill="#38370D">Forest &amp;</text><text x="458" y="65" font-size="5.8" font-weight="700" fill="#38370D">Ecology</text>
+                        <rect x="505" y="14" width="84" height="68" rx="7" fill="#F3E8FF" stroke="#7C3AED"/><text x="547" y="38" font-size="10.5" font-weight="800" fill="#7C3AED">10%</text><text x="547" y="54" font-size="5.7" font-weight="700" fill="#38370D">Contribution</text><text x="547" y="65" font-size="5.7" font-weight="700" fill="#38370D">to GDP</text>
+                        <rect x="594" y="14" width="76" height="68" rx="7" fill="#FEE2E2" stroke="#B91C1C"/><text x="632" y="38" font-size="10" font-weight="800" fill="#B91C1C">0%</text><text x="632" y="54" font-size="5.5" font-weight="700" fill="#B91C1C">Tax &amp; Fiscal</text><text x="632" y="66" font-size="5.4" font-weight="800" fill="#B91C1C">Removed!</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 05: GST COUNCIL (ART 279A) -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 8 • Indirect Tax Body</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">GST Council (Article 279A • 101st CAA, 2016)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1">
+                    <p>• Total: <strong class="quiz-item">33 Members</strong> — <strong>2 Centre</strong> (FM <strong>Nirmala Sitharaman</strong> [Chairperson] + MoS Finance <strong>Pankaj Chaudhary</strong>) + <strong>31 States/UTs</strong> (28 States + DL, PY, J&amp;K).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-2 border-dark space-y-1">
+                    <p>• Decision majority: <strong class="quiz-item">3/4 (75%) weighted votes</strong> present &amp; voting.<br>• Weightage: <strong>Centre = 1/3</strong> | <strong>All States combined = 2/3</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: NCSC, NCST & NCBC -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 8–9 • Social Justice Commissions</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">NCSC (338), NCST (338A) &amp; NCBC (338B)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">NCSC (Art 338) &amp; NCST (Art 338A)</strong>
+                    <p>• Originally single Special Officer. <strong>65th CAA (1990):</strong> multi-member. <strong class="quiz-item">89th CAA (2003):</strong> bifurcated into NCSC (338) &amp; NCST (338A).</p>
+                    <p>• <strong>5 members</strong> (Chair + Vice-Chair + 3; appt. President) • Tenure: <strong>3 yrs</strong> • <strong>Civil Court powers</strong> &amp; <em>Suo Moto Cognizance</em>. <strong>Art 338(10):</strong> NCSC also safeguards <strong>Anglo-Indian</strong> community.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">NCBC (Art 338B — 102nd CAA, 2018)</strong>
+                    <p>• Est. <strong>1993</strong> (statutory, after <strong>Mandal Case, 1992</strong>) → Constitutional status via <strong class="quiz-item">102nd CAA, 2018</strong>.</p>
+                    <p>• <strong>5 members</strong> (Chair + Vice-Chair + 3; appt. President) • Tenure: <strong>3 yrs</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: CAG (148–151, 279) & AG/ADV. GEN. -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 9–11 • Audit &amp; Law Officers</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">CAG (Art 148–151, 279), Attorney-General (76) &amp; Advocate General (165)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>CAG (Part V Ch V, 148–151):</strong> Single-member; <em>"Guardian of Public Finance"</em>; Ambedkar: <em>"most important officer under Constitution"</em>; guide to <strong>PAC</strong>. Term: <strong>6 yrs / 65 yrs</strong>. No govt reappointment; removed like SC judge.</p>
+                    <p>• <strong>1st CAG:</strong> <strong>V. Narahari Rao</strong> • <strong>Current:</strong> <strong class="quiz-item">K. Sanjay Murthy</strong>.</p>
+                    <p>• Compiles <strong>State</strong> accounts ONLY (<strong>42nd CAA: CGA</strong> handles Central accounts!). <strong>Art 148</strong> office • <strong>149</strong> duties (audits CFI/State/UT) • <strong>150</strong> form • <strong>151(1)</strong> Union→Pres / <strong>151(2)</strong> State→Gov • <strong>279</strong> net proceeds certificate (final!).</p>
+                </div>
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Attorney-General (Art 76):</strong> Highest Law Officer of India • appt. President • SC Judge qual. • assisted by <strong>Solicitor General</strong> (non-constitutional).</div>
+                    <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Advocate General (Art 165):</strong> State legal advisor • appt. Governor • HC Judge qual.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: NHRC & SHRC (STATUTORY, 1993) -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 11 • Statutory Bodies (PHRA, 1993)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">NHRC &amp; SHRC (Protection of Human Rights Act, 1993)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 space-y-1.5">
+                    <strong class="text-dark block">NHRC — "Watchdog of Human Rights"</strong>
+                    <p>• Chair (Retd. CJI / SC Judge) + <strong>5 full-time members</strong>. Term: <strong class="quiz-item">3 yrs / 70 yrs</strong> (reappointment eligible). Current Chair: <strong class="quiz-item">Justice V. Ramasubramanian</strong>.</p>
+                    <p>• <strong>6-Member Panel (appt. President):</strong> PM • LS Speaker • RS Dy Chairman • Union Home Minister • LoP (LS) • LoP (RS).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">SHRC — State Human Rights Commission</strong>
+                    <p>• Chair (Retd. CJ / HC Judge) + <strong>2 members</strong> <em>(slide notes 2/3)</em>. Term: <strong>3 yrs / 70 yrs</strong> (reappointment eligible; barred from further Centre/State employment).</p>
+                    <p>• <strong>6-Member Panel (appt. Governor):</strong> CM • State Home Min. • LA Speaker • LoP (LA) • LC Chairman • LoP (LC). <strong>Removed ONLY by <span class="quiz-item">President</span></strong> (NOT Governor!).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: CIC, CVC, LOKPAL & LOKAYUKTA -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 12–13 • Transparency &amp; Anti-Corruption</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">CIC (2005), CVC (2003), Lokpal &amp; Lokayukta (2013)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 03: STATUTORY TENURES -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-clock text-gold"></i> Diagram 03 • Key Anti-Corruption &amp; Watchdog Tenures</span>
+                <svg viewBox="0 0 680 86" class="pol-diagram-svg" role="img" aria-label="NHRC SHRC 3 yrs 70 yrs; CIC 5 or amended 3 yrs 65 yrs; CVC 4 yrs 65 yrs; Lokpal 5 yrs 70 yrs; Lokayukta 5 yrs 65 yrs">
+                    <rect x="0" y="0" width="680" height="86" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="10" y="12" width="126" height="62" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="73" y="32" font-size="7.4" font-weight="800" fill="#0369A1">NHRC / SHRC</text><text x="73" y="50" font-size="8.4" font-weight="800" fill="#38370D">3 Yrs / 70</text><text x="73" y="64" font-size="5.8" fill="#655602">PHRA, 1993</text>
+                        <rect x="143" y="12" width="126" height="62" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="206" y="32" font-size="7.4" font-weight="800" fill="#047857">CIC</text><text x="206" y="50" font-size="8.4" font-weight="800" fill="#38370D">5* Yrs / 65</text><text x="206" y="64" font-size="5.8" fill="#655602">RTI Act, 2005</text>
+                        <rect x="276" y="12" width="126" height="62" rx="7" fill="#FEF3C7" stroke="#B45309"/><text x="339" y="32" font-size="7.4" font-weight="800" fill="#92400E">CVC</text><text x="339" y="50" font-size="8.4" font-weight="800" fill="#38370D">4 Yrs / 65</text><text x="339" y="64" font-size="5.8" fill="#655602">CVC Act, 2003</text>
+                        <rect x="409" y="12" width="126" height="62" rx="7" fill="#38370D" stroke="#E1A837"/><text x="472" y="32" font-size="7.4" font-weight="800" fill="#FDE68A">LOKPAL</text><text x="472" y="50" font-size="8.4" font-weight="800" fill="#86EFAC">5 Yrs / 70</text><text x="472" y="64" font-size="5.8" fill="#FAEED9">Act 2013 • 2014</text>
+                        <rect x="542" y="12" width="128" height="62" rx="7" fill="#F3E8FF" stroke="#7C3AED"/><text x="606" y="32" font-size="7.4" font-weight="800" fill="#7C3AED">LOKAYUKTA</text><text x="606" y="50" font-size="8.4" font-weight="800" fill="#38370D">5 Yrs / 65</text><text x="606" y="64" font-size="5.8" fill="#655602">MH 1st (1971)</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1"><strong>CIC (RTI Act, 2005)</strong><p>Tenure: <strong>5 yrs (amended — 2019 Act empowers Centre, now 3 yrs) / 65 yrs</strong>; NO reappointment. Covers President, SC &amp; govt-funded NGOs. Info deadline: <strong>30 days</strong>.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1"><strong>CVC (1964 → Stat. 2003)</strong><p><strong>Santhanam Committee</strong> (1964 exec. res. → <strong>CVC Act, 2003</strong>). <strong>3-member</strong> (CVC + max 2). Panel: <strong>PM, Home Min., LoP (LS)</strong>. <em>Supervisory only — NO police powers!</em></p></div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1"><strong>Lokpal &amp; Lokayukta (Act 2013)</strong><p>In force <strong>16 Jan 2014</strong>. Term coined by <strong>L.M. Singhvi (1963)</strong> (Swedish Ombudsman). Motto: <em>"Empower citizens, expose corruption"</em>. <strong>NO suo motu</strong>; prelim inquiry <strong>90 days</strong>. Chair + max 8 (50% judicial, 50% SC/ST/OBC/Min./Women). 5-member panel: PM, LS Speaker, LoP LS, CJI/SC Judge, Eminent Jurist. 1st: <strong>Pinaki Chandra Ghose (2019)</strong> • Current: <strong class="quiz-item">Ajay Manikrao Khanwilkar</strong>. <strong>Lokayukta:</strong> 1st <strong>Maharashtra (1971)</strong>; non-binding.</p></div>
+            </div>
+            <p class="p-2.5 mt-3 rounded-lg bg-gold/20 border border-dark text-xs font-semibold"><strong>Slide Error Flagged (p.13 graphic):</strong> One infographic box wrongly copied NCBC text (<em>"1993 / Article 338B / 102nd CAA"</em>) into Lokpal — <strong>Lokpal is a Statutory Body</strong> under the <strong>2013 Act</strong>, NOT constitutional!</p>
+        </section>
+
+        <!-- MODULE 10: NCW, UGC & NIA -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 14 • Specialized Statutory Bodies</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">NCW (1992), UGC (1956) &amp; NIA (2008)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-purple-700"><strong>NCW (Women)</strong><p>Est. <strong>31 Jan 1992</strong> (<strong>NCW Act, 1990</strong>). Current (9th) Chair: <strong class="quiz-item">Vijaya Kishor Rahatkar</strong>.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700"><strong>UGC (Higher Ed.)</strong><p>Statutory, est. <strong>1956</strong> (Ministry of Education). HQ: <strong>New Delhi</strong> + <strong>6 regional centers</strong>.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-red-700"><strong>NIA (Terrorism)</strong><p><strong>NIA Act, 2008</strong> (post-Mumbai attacks); <strong>MHA</strong>; head: <strong>DG</strong>. Special Courts (Sessions). Transfer: <em>within State → <strong>HC</strong> | across States → <strong>SC</strong></em>. Appeals → <strong>HC</strong>.</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: CBI & LAW COMMISSION -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 14–15 • Executive Bodies</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">CBI (1963) vs CVC &amp; Law Commission of India</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">CBI (Central Bureau of Investigation)</strong>
+                    <p>• Est. <strong>1963</strong> (exec. resolution, <strong>Santhanam Committee</strong>); powers from <strong class="quiz-item">DSPE Act, 1946</strong>. <strong>Full police powers</strong> (search, seizure, arrest — unlike CVC!). Case noted: <em>2008 Aarushi–Hemraj Murder Case</em>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1.5">
+                    <strong class="text-dark block">Law Commission of India (Executive Advisory)</strong>
+                    <p>• Pre-indep. 1st (<strong>1834</strong>): <strong>Lord Macaulay</strong> • Post-indep. 1st (<strong>1955</strong>): <strong>M. C. Setalvad</strong> • Tenure: <strong>3 yrs</strong>.<br>• <strong>23rd Law Comm. Chair:</strong> <strong class="quiz-item">Justice (Retd.) Dinesh Maheshwari</strong> (UCC research, repealing obsolete laws, judicial reforms).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 12: NITI AAYOG & ED -->
+        <section id="topic-12" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">12</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 15–16 • Think Tank &amp; Financial Agency</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">NITI Aayog (2015) &amp; Enforcement Directorate (ED)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 04: ED 3 LAWS -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-gavel text-gold"></i> Diagram 04 • Enforcement Directorate (Dept. of Revenue, Finance Min.) — 3 Laws</span>
+                <svg viewBox="0 0 680 86" class="pol-diagram-svg" role="img" aria-label="ED enforces FEMA 1999 civil law, PMLA 2002 criminal money laundering law, and FEOA 2018 fugitive economic offenders property confiscation law">
+                    <rect x="0" y="0" width="680" height="86" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="62" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/><text x="118" y="31" font-size="8" font-weight="800" fill="#0369A1">FEMA, 1999</text><text x="118" y="47" font-size="6.3" font-weight="700" fill="#38370D">Civil Law • Forex Violations</text><text x="118" y="61" font-size="5.6" fill="#655602">Foreign Exchange Management</text>
+                        <rect x="236" y="12" width="208" height="62" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/><text x="340" y="31" font-size="8" font-weight="800" fill="#B91C1C">PMLA, 2002</text><text x="340" y="47" font-size="6.3" font-weight="700" fill="#38370D">Criminal Law • Money Laundering</text><text x="340" y="61" font-size="5.6" fill="#655602">Black → Legal Money</text>
+                        <rect x="458" y="12" width="208" height="62" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="562" y="31" font-size="8" font-weight="800" fill="#FDE68A">FEOA, 2018 (NOT 2008!)</text><text x="562" y="47" font-size="6.3" font-weight="700" fill="#86EFAC">Confiscate Fugitive Property</text><text x="562" y="61" font-size="5.6" fill="#FAEED9">e.g., Vijay Mallya, Nirav Modi</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm space-y-1.5">
+                <strong class="text-gold block">NITI Aayog (National Institution for Transforming India)</strong>
+                <p>• Formed <strong class="text-gold quiz-item">1 January 2015</strong> (replaced Planning Commission; Executive Think Tank; <em>"Bottom-Up" &amp; Cooperative Federalism</em>).<br>
+                • <strong>Chair:</strong> PM • <strong>Vice Chair (Cabinet Min. rank):</strong> <strong class="text-gold">Suman K. Bery</strong> • <strong>CEO (Sec. to GoI rank):</strong> <strong class="text-gold">B.V.R. Subrahmanyam</strong> (both appt. by PM).<br>
+                • <strong>Governing Council:</strong> CMs of all States &amp; UTs w/ legislature + Lt. Governors of other UTs.<br>
+                • <strong>3 Indices Published:</strong> (1) <strong>SDG India Index</strong> • (2) <strong>National Multidimensional Poverty Index</strong> • (3) <strong>India Innovation Index</strong>.</p>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="sec-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (30 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Polity • Constitutional, Statutory &amp; Executive Bodies Master Notes</span>
+            <span class="text-cream/70">12 Modules • 4 Vector Diagrams • 30 PYQ MCQs</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. Election Commission of India (Art 324–329) was established on & Voter ID (EPIC) introduced in:", options: ["26 Jan 1950 & 1993", "26 Nov 1949 & 1989", "1 Oct 1993 & 1995", "15 Aug 1947 & 1993"], answer: 0, exp: "Est. 26 Jan 1950; EPIC 1993; permanently multi-member since 1 Oct 1993." },
+            { q: "2. Which Amendment reduced voting age from 21 to 18 years?", options: ["19th CAA, 1966", "42nd CAA, 1976", "61st CAA, 1988", "89th CAA, 2003"], answer: 2, exp: "61st Amendment Act, 1988." },
+            { q: "3. First Chief Election Commissioner vs Current (26th) CEC:", options: ["Sukumar Sen & Gyanesh Kumar", "V. Narahari Rao & K. Sanjay Murthy", "K.C. Neogy & Arvind Panagariya", "Sukumar Sen & K. Sanjay Murthy"], answer: 0, exp: "Sukumar Sen (1st) & Gyanesh Kumar (26th)." },
+            { q: "4. Which Amendment abolished election tribunals under Article 324?", options: ["15th CAA, 1963", "19th CAA, 1966", "28th CAA, 1972", "61st CAA, 1988"], answer: 1, exp: "19th Constitutional Amendment Act, 1966." },
+            { q: "5. Article 314 was completely repealed & Article 312A added by which Amendment?", options: ["19th CAA, 1966", "28th CAA, 1972", "42nd CAA, 1976", "80th CAA, 2000"], answer: 1, exp: "28th CAA, 1972." },
+            { q: "6. Creating a new All India Service (Art 312) can ONLY be initiated by:", options: ["Lok Sabha", "Rajya Sabha (2/3rd P&V)", "President", "Supreme Court"], answer: 1, exp: "Then Parliament passes an ordinary law." },
+            { q: "7. Which Public Service Commission is STATUTORY (not constitutional)?", options: ["UPSC", "SPSC", "JPSC", "All three"], answer: 2, exp: "e.g., Punjab Reorganisation Act, 1966; JPSC submits report to Governors." },
+            { q: "8. Term of UPSC vs SPSC Chairman & Members:", options: ["6/65 & 6/62", "5/65 & 5/62", "6/62 & 6/65", "4/65 & 4/62"], answer: 0, exp: "UPSC = 6 yrs or 65 yrs; SPSC = 6 yrs or 62 yrs." },
+            { q: "9. Who called the CAG 'the most important officer under the Constitution'?", options: ["Jawaharlal Nehru", "Dr. B. R. Ambedkar", "Sardar Patel", "Rajendra Prasad"], answer: 1, exp: "Part V Ch V (148–151); guide to PAC." },
+            { q: "10. First CAG vs Current CAG of India:", options: ["V. Narahari Rao & K. Sanjay Murthy", "M.C. Setalvad & Gyanesh Kumar", "K.C. Neogy & K. Sanjay Murthy", "V. Narahari Rao & Arvind Panagariya"], answer: 0, exp: "V. Narahari Rao (1st); K. Sanjay Murthy (current)." },
+            { q: "11. Under the 42nd CAA arrangement, who compiles Central Government accounts today?", options: ["CAG", "CGA (Controller General of Accounts)", "RBI", "Finance Commission"], answer: 1, exp: "CAG still compiles State accounts only." },
+            { q: "12. Which Article empowers CAG to certify 'net proceeds' of any tax (final)?", options: ["Article 149", "Article 151", "Article 279", "Article 280"], answer: 2, exp: "Art 279 certificate is final." },
+            { q: "13. Chairperson of the 16th Finance Commission (2026–31):", options: ["K.C. Neogy", "Y.V. Reddy", "N.K. Singh", "Dr. Arvind Panagariya"], answer: 3, exp: "1st K.C. Neogy (1951), 14th Y.V. Reddy, 15th N.K. Singh, 16th Arvind Panagariya." },
+            { q: "14. In the 16th FC Horizontal Devolution report (Feb 2026), which criterion became ZERO (removed)?", options: ["Area", "Forest & Ecology", "Tax & Fiscal Efforts", "Contribution to GDP"], answer: 2, exp: "Income Distance 42.5%, Pop. 17.5%, Area/Demo/Forest/GDP 10% each, Tax/Fiscal = 0%." },
+            { q: "15. Total members of the GST Council (Art 279A) & decision majority:", options: ["31 & 2/3", "33 & 3/4 (75%) weighted votes", "33 & simple majority", "29 & 3/4"], answer: 1, exp: "2 Centre (1/3 weight) + 31 States/UTs (2/3 weight)." },
+            { q: "16. Which Amendment bifurcated SC/ST Commission into NCSC (338) & NCST (338A)?", options: ["65th CAA (1990)", "89th CAA (2003)", "101st CAA (2016)", "102nd CAA (2018)"], answer: 1, exp: "65th made multi-member; 89th bifurcated; 102nd gave 338B NCBC constitutional status." },
+            { q: "17. Which Commission also safeguards the 'Anglo-Indian' community (Art 338(10))?", options: ["NCSC", "NCST", "NCBC", "NHRC"], answer: 0, exp: "NCSC holds Civil Court & suo motu powers." },
+            { q: "18. Tenure of NHRC & SHRC Chairperson/Members (and who removes SHRC?):", options: ["5/65 • Governor", "3/70 • President", "4/65 • CJI", "3/70 • Governor"], answer: 1, exp: "PHRA 1993; NHRC current chair = Justice V. Ramasubramanian." },
+            { q: "19. Central Information Commission (CIC) was set up under which Act (info deadline)?", options: ["RTI Act, 2005 (30 days)", "CVC Act, 2003 (15 days)", "Lokpal Act, 2013 (90 days)", "PHRA, 1993 (30 days)"], answer: 0, exp: "No reappointment; covers President, SC & govt-funded NGOs." },
+            { q: "20. CVC (est. 1964, statutory 2003) was formed on whose recommendation?", options: ["Sarkaria Committee", "Santhanam Committee", "Swaran Singh Committee", "Mandal Commission"], answer: 1, exp: "Tenure: 4 yrs / 65 yrs; NO police powers." },
+            { q: "21. Who coined the term 'Lokpal' (1963)?", options: ["Pinaki Chandra Ghose", "L. M. Singhvi", "K. Santhanam", "M. C. Setalvad"], answer: 1, exp: "1st Lokpal = Pinaki Chandra Ghose (2019); Current = Ajay Manikrao Khanwilkar." },
+            { q: "22. First state to establish a Lokayukta (1971):", options: ["Rajasthan", "Maharashtra", "Tamil Nadu", "Kerala"], answer: 1, exp: "Tenure: 5 yrs / 65 yrs; recommendations non-binding." },
+            { q: "23. Lokpal preliminary inquiry timeline (and can it take suo motu action?):", options: ["30 days • Yes", "90 days • NO suo motu", "60 days • Yes", "180 days • NO"], answer: 1, exp: "Motto: 'Empower citizens, expose corruption'." },
+            { q: "24. Current (9th) Chairperson of NCW (est. 31 Jan 1992, Act 1990):", options: ["Rekha Sharma", "Vijaya Kishor Rahatkar", "Leila Seth", "B.V. Nagarathna"], answer: 1, exp: "Statutory body." },
+            { q: "25. In NIA (2008 Act, MHA) cases, transferring a case ACROSS States is done by:", options: ["High Court", "Supreme Court", "DG, NIA", "Home Minister"], answer: 1, exp: "Within State = HC; between States = SC; appeals = HC." },
+            { q: "26. CBI (est. 1963) derives its legal powers from which Act?", options: ["CVC Act, 2003", "DSPE Act, 1946", "NIA Act, 2008", "PMLA, 2002"], answer: 1, exp: "Delhi Special Police Establishment Act, 1946; full police powers." },
+            { q: "27. Chairperson of the 23rd Law Commission of India (and 1st pre-indep. 1834):", options: ["Dinesh Maheshwari & Lord Macaulay", "M.C. Setalvad & Dinesh Maheshwari", "A.M. Khanwilkar & Macaulay", "Gyanesh Kumar & Setalvad"], answer: 0, exp: "Post-indep. 1st (1955) = M.C. Setalvad; tenure = 3 yrs." },
+            { q: "28. NITI Aayog Vice-Chair & CEO (formed 1 Jan 2015):", options: ["Suman K. Bery & B.V.R. Subrahmanyam", "Arvind Panagariya & Suman K. Bery", "B.V.R. Subrahmanyam & Suman K. Bery", "N.K. Singh & Pankaj Chaudhary"], answer: 0, exp: "Vice-Chair = Cabinet Min. rank; CEO = Secretary to GoI rank." },
+            { q: "29. Which of these is NOT an index published by NITI Aayog?", options: ["SDG India Index", "National Multidimensional Poverty Index", "India Innovation Index", "Global Hunger Index"], answer: 3, exp: "All 3 domestic indices are published by NITI Aayog." },
+            { q: "30. In which year was the Fugitive Economic Offenders Act (enforced by ED) passed?", options: ["1999", "2002", "2008", "2018"], answer: 3, exp: "FEMA 1999 (civil), PMLA 2002 (criminal), FEOA 2018 (NOT 2008!)." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_bodies_master_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#sec-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Constitutional_Bodies_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>
