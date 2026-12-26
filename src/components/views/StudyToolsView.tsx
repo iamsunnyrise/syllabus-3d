@@ -1768,6 +1768,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/post_gupta_dynasties.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/post-gupta-dynasties.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01–02. Pushyabhuti, Harsha & Hiuen Tsang', detail: 'Thanesar → Kannauj (606–647 AD), Sakalottarapathanatha, defeated by Pulakeshin II (Narmada 618 AD). Hiuen Tsang (Si-Yu-Ki), Ratnavali/Nagananda/Priyadarsika, Banabhatta (Harshacharita), Banskhera (628 CE).' },
@@ -1788,6 +1789,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/temple_architecture.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/temple-architecture.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01–02. Nagara, Khajuraho, Bhumija & Mitaoli', detail: 'Amalaka, Kalasha, Urushringa, Jagati. Kandariya Mahadeva (Vidyadhara, 84 spires), Lakshmana (complete Panchayatana). Bhumija (Samarangana Sutradhara, star-shaped). Chausath Yogini (Devapala, Old Parliament).' },
@@ -1808,6 +1810,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/tripartite_and_cholas.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/tripartite-and-cholas.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01–02. Tripartite, Palas & Senas', detail: '8th–10th c. CE for Kannauj (Palas, Pratiharas, Rashtrakutas). Gopala (Odantapuri), Dharmapala (Vikramshila, Somapura, Uttarapath Swami), Devapala (5 villages/Balaputradeva). Senas: Vijayasena, Ballala Sena (Kulinism), Jayadeva (Gita Govinda), Bakhtiyar Khilji (1204).' },
