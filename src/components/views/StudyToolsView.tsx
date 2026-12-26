@@ -2054,6 +2054,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 11 • Master Notes',
     chapterTag: 'Economics Masterclass',
     htmlFile: '/study-tools-ga/economics/balance_of_payments.html',
+    htmlFileHi: '/study-tools-ga/economics/balance_of_payments_hi.html',
     isInteractiveMasterChapter: true,
     quizAnchor: '#quick-quiz',
     keyPoints: [

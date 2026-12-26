@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>भुगतान संतुलन (Balance of Payments — BoP, FDI/FPI, विदेशी मुद्रा भंडार, IMF, विनिमय दर व FATF) हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 11</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">भुगतान संतुलन <span class="text-gold text-sm font-semibold">(Balance of Payments)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/balance_of_payments.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="BoP, FDI, SDR, IMF, FATF..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        भुगतान <span class="text-gold underline decoration-olive">संतुलन</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">चालू एवं पूँजीगत खाता</strong>, विप्रेषण (भारत #1), <strong class="text-gold">FDI (≥10%) बनाम FPI (&lt;10%, हॉट मनी)</strong>, रक्षा/बीमा सीमाएँ व प्रतिबंधित क्षेत्र, दोहरा घाटा व 1991 BoP संकट, विदेशी मुद्रा भंडार (FCA/स्वर्ण/SDR/RTP), <strong class="text-gold">IMF व ब्रेटन वुड्स (1944)</strong>, नोस्ट्रो/वोस्ट्रो, स्थिर बनाम तैरती दर, <strong class="text-gold">FERA→FEMA, तारापोर व LERMS</strong>, NEER/REER, BEPS, राउंड ट्रिपिंग व <strong class="text-gold">FATF / धन शोधन</strong> तक!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">विप्रेषण: <strong>भारत #1</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">IMF मतदान: <strong>रैंक #8</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ प्रश्न</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-14 h-14 mx-auto mb-2.5 rounded-full bg-dark text-gold flex items-center justify-center text-2xl border-2 border-olive">
+                        <i class="fa-solid fa-right-left"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dark">अध्याय 11 • बाह्य क्षेत्र</h3>
+                    <p class="text-xs text-olive font-bold mt-0.5">BoP एवं विदेशी मुद्रा</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold mb-3">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">FDI नियम</span><span class="font-extrabold">≥ 10% इक्विटी</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">CA परिवर्त.</span><span class="font-extrabold">1994 (अनु. VIII)</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">FEMA अधि.</span><span class="font-extrabold">1999 (नागरिक)</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">FATF मुख्यालय</span><span class="font-extrabold">पेरिस (1989)</span></div>
+                    </div>
+                    <a href="/study-tools-ga/economics/balance_of_payments.html" onclick="return switchLanguage(event, 'en', this.href)" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-language"></i> English Notes पर जाएँ →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब (Quick Navigation)</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 4 आरेख + 20 प्रश्न</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">BoP संरचना व चालू खाता</h3><p class="text-olive mt-1">संरचना आरेख, विप्रेषण #1 व शीर्ष 5 देश</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">पूँजी खाता: FDI बनाम FPI</h3><p class="text-olive mt-1">सीमाएँ, प्रतिबंधित क्षेत्र व FDI लाभ आरेख</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">घाटे व 1991 BoP संकट</h3><p class="text-olive mt-1">CAD, व्यापार घाटा, दोहरा घाटा व LPG सुधार</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">मुद्रा भंडार एवं SDR</h3><p class="text-olive mt-1">FCA, स्वर्ण, कागज़ी सोना व 5 मुद्रा टोकरी</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">IMF, विश्व बैंक व नोस्ट्रो</h3><p class="text-olive mt-1">ब्रेटन वुड्स, रिपोर्ट, वाशिंगटन सहमति, वोस्ट्रो</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">विनिमय दर व FERA→FEMA</h3><p class="text-olive mt-1">स्थिर बनाम तैरती, तारापोर व समयरेखा आरेख</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">NEER, REER व मुद्रा प्रकार</h3><p class="text-olive mt-1">कठोर, सुलभ, हॉट, हीटेड, सस्ती, महंगी</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">BEPS, FATF व धन शोधन</h3><p class="text-olive mt-1">राउंड ट्रिपिंग, काली सूची व 3 चरण आरेख</p></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर, चालू/पूँजी, FDI/FPI, SDR, IMF, FERA/FEMA व FATF</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold shrink-0"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: BoP संरचना, चालू खाता व विप्रेषण -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01–02 • सीमा-पार खाते</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">भुगतान संतुलन <span class="hi-term">(BoP)</span>, चालू खाता एवं विप्रेषण <span class="hi-term">(Remittances)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-4"><strong>परिभाषा:</strong> भुगतान संतुलन (BoP) एक निश्चित अवधि (आमतौर पर एक वर्ष) के दौरान एक देश और शेष विश्व के बीच सभी वित्तीय लेनदेन (आयात, निर्यात, निवेश) का एक व्यवस्थित अभिलेख है।</p>
+            <!-- DIAGRAM 01: BALANCE OF PAYMENTS TREE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> आरेख 01 • भुगतान संतुलन (BoP) संरचना — चालू बनाम पूँजीगत खाता</span>
+                <svg viewBox="0 0 680 166" class="eco-diagram-svg" role="img" aria-label="भुगतान संतुलन संरचना: चालू खाता (वस्तुओं का व्यापार, सेवाओं का व्यापार, हस्तांतरण भुगतान) और पूंजीगत खाता (विदेशी निवेश FDI FPI, बाह्य सहायता जमा ऋण, अन्य प्रवाह)">
+                    <rect x="0" y="0" width="680" height="166" rx="8" fill="#FFFDF8"/>
+                    <rect x="218" y="10" width="244" height="28" rx="8" fill="#38370D"/>
+                    <text x="340" y="28" text-anchor="middle" font-size="10.8" font-weight="800" fill="#FDE68A">भुगतान संतुलन (BoP)</text>
+                    <path d="M340,38 V50 H176 V60 M340,50 H504 V60" stroke="#8D7A02" stroke-width="2.2" fill="none"/>
+
+                    <rect x="40" y="60" width="272" height="26" rx="6" fill="#B91C1C"/>
+                    <text x="176" y="77" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">चालू खाता (आय एवं व्यय)</text>
+                    <rect x="368" y="60" width="272" height="26" rx="6" fill="#0F766E"/>
+                    <text x="504" y="77" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">पूँजीगत खाता (संपत्ति एवं ऋण)</text>
+
+                    <rect x="40" y="92" width="272" height="62" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/>
+                    <g font-size="8.8" font-weight="700" fill="#38370D">
+                        <text x="56" y="111">1. वस्तुओं का व्यापार / दृश्य वस्तुएँ (मूर्त)</text>
+                        <text x="56" y="128">2. सेवाओं का व्यापार / अदृश्य वस्तुएँ (अमूर्त)</text>
+                        <text x="56" y="145">3. हस्तांतरण भुगतान (एकतरफा हस्तांतरण)</text>
+                    </g>
+
+                    <rect x="368" y="92" width="272" height="62" rx="8" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.4"/>
+                    <g font-size="8.8" font-weight="700" fill="#38370D">
+                        <text x="384" y="111">1. विदेशी निवेश (FDI, FPI आदि)</text>
+                        <text x="384" y="128">2. बाह्य सहायता, जमा और ऋण</text>
+                        <text x="384" y="145">3. अन्य पूँजी प्रवाह</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start text-xs sm:text-sm">
+                <div class="space-y-3">
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark"><strong class="text-dark block">1. दृश्य वस्तुएँ (मूर्त) एवं 2. अदृश्य वस्तुएँ (अमूर्त)</strong><p>• <strong>दृश्य (छुआ व देखा जा सके):</strong> चाय, कॉफ़ी, मशीनरी आदि।<br>• <strong>अदृश्य (सेवाएँ):</strong> शिपिंग, बैंकिंग, आईटी (IT) सेवाएँ, टेली-कॉलिंग।</p></div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-gold bg-gold/15"><strong class="text-dark block">3. हस्तांतरण भुगतान <span class="hi-term">(Transfer Payments)</span> एवं वित्तप्रेषण</strong><p>एकतरफा भुगतान जिनके बदले वर्तमान में कोई वस्तु/सेवा नहीं दी जाती (विप्रेषण, विदेशी सहायता, अनुदान, उपहार, पेंशन, छात्रवृत्ति)।<br>• <strong>आवक वित्तप्रेषण (Inward — प्रवासी भारतीय → भारत):</strong> विदेशी मुद्रा अंतर्वाह, भंडार मज़बूत।<br>• <strong>जावक वित्तप्रेषण (Outward — भारत → विदेश):</strong> विदेशी मुद्रा बहिर्वाह।</p></div>
+                    <div class="p-2.5 rounded-lg bg-dark text-gold font-bold text-xs">वैश्विक प्रेषण रैंकिंग: <span class="quiz-item">शीर्ष #1 भारत</span> &nbsp;|&nbsp; द्वितीय #2 मेक्सिको</div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                        <thead><tr class="bg-dark text-gold"><th class="p-2 text-center">रैंक</th><th class="p-2 text-left">स्रोत देश (Source Country)</th><th class="p-2 text-center">कुल विप्रेषण (%)</th></tr></thead>
+                        <tbody class="divide-y divide-olive/30 font-semibold">
+                            <tr class="bg-gold/25"><td class="p-2 text-center font-extrabold">1</td><td class="p-2 font-extrabold">संयुक्त राज्य अमेरिका (USA)</td><td class="p-2 text-center font-extrabold">27.70%</td></tr>
+                            <tr><td class="p-2 text-center">2</td><td class="p-2">संयुक्त अरब अमीरात (UAE)</td><td class="p-2 text-center">19.20%</td></tr>
+                            <tr><td class="p-2 text-center">3</td><td class="p-2">यूनाइटेड किंगडम (UK)</td><td class="p-2 text-center">10.80%</td></tr>
+                            <tr><td class="p-2 text-center">4</td><td class="p-2">सऊदी अरब (Saudi Arabia)</td><td class="p-2 text-center">6.70%</td></tr>
+                            <tr><td class="p-2 text-center">5</td><td class="p-2">सिंगापुर (Singapore)</td><td class="p-2 text-center">6.60%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: पूँजीगत खाता: FDI बनाम FPI/FII -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02–03 • विदेशी निवेश नियम</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">पूँजी खाता: FDI बनाम FPI/FII एवं क्षेत्रीय सीमाएँ</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-3">यह खाता भूमि, संपत्ति व शेयरों जैसी वित्तीय व गैर-वित्तीय परिसंपत्तियों के पूँजीगत लेनदेन का लेखा-जोखा करता है। दीर्घकालिक विकास हेतु <strong>FDI को FPI से बेहतर और स्थिर</strong> माना जाता है।</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-emerald-700 space-y-1.5">
+                    <strong class="text-dark block text-sm">1. प्रत्यक्ष विदेशी निवेश <span class="hi-term">(FDI)</span></strong>
+                    <p>• भौतिक परिसंपत्तियों में <strong>दीर्घकालिक निवेश</strong>; प्रायः कम से कम <strong class="quiz-item">10% इक्विटी स्वामित्व</strong>।</p>
+                    <p>• <strong>उदाहरण:</strong> वॉलमार्ट द्वारा फ्लिपकार्ट का अधिग्रहण।</p>
+                    <p class="p-2 rounded bg-gold/25 border border-olive/50 text-xs"><strong>बहिर्गामी FDI (OFDI):</strong> 2008 में <strong>टाटा मोटर्स</strong> ने फोर्ड से <strong>जगुआर लैंड रोवर (JLR)</strong> का ~$2.3 अरब अमेरिकी डॉलर में अधिग्रहण किया।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700 space-y-1.5">
+                    <strong class="text-dark block text-sm">2. विदेशी पोर्टफोलियो निवेश <span class="hi-term">(FPI / FII)</span></strong>
+                    <p>• वित्तीय परिसंपत्तियों में <strong>अल्पकालिक निवेश</strong>; प्रायः <strong class="quiz-item">10% से कम इक्विटी</strong> (स्टॉक/शेयर, बॉन्ड, म्यूचुअल फंड, NRI जमा)।</p>
+                    <p>• अक्सर <strong class="quiz-item">"हॉट मनी"</strong> कहा जाता है — अत्यधिक अस्थिर, बाज़ार डगमगाने पर निवेशक तेज़ी से बाहर निकल सकते हैं।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">FDI मार्ग, सीमाएँ एवं प्रतिबंध (DPIIT नीति)</strong>
+                    <p>• <strong>2 मार्ग:</strong> <em>स्वचालित मार्ग</em> (सरकारी अनुमोदन नहीं) व <em>सरकारी मार्ग</em> (अनिवार्य अनुमोदन)।</p>
+                    <p>• <strong>रक्षा क्षेत्र:</strong> स्वचालित मार्ग से <strong class="quiz-item">74% तक</strong> (74% से अधिक 100% तक सरकारी मार्ग)।</p>
+                    <p>• <strong>बीमा क्षेत्र:</strong> अब स्वचालित मार्ग से <strong class="quiz-item">100% तक</strong>।</p>
+                    <p>• <strong>पूर्णतः प्रतिबंधित क्षेत्र (Prohibited):</strong> लॉटरी व्यवसाय, जुआ और सट्टेबाज़ी, चिट फंड, निधि कंपनी, हस्तांतरणीय विकास अधिकारों (<strong>TDR</strong>) का व्यापार आदि।</p>
+                </div>
+                <!-- DIAGRAM 02: ADVANTAGES OF FDI -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-star text-gold"></i> आरेख 02 • प्रत्यक्ष विदेशी निवेश (FDI) के प्रमुख लाभ</span>
+                    <svg viewBox="0 0 420 176" class="eco-diagram-svg" role="img" aria-label="FDI के 7 लाभ: पूंजी प्रवाह में सुधार, निर्यात में वृद्धि, विनिमय दर में स्थिरता, मानव संसाधन विकास, पिछड़े क्षेत्रों का विकास, रोजगार और आर्थिक विकास में वृद्धि, आर्थिक विकास को प्रोत्साहन">
+                        <rect x="0" y="0" width="420" height="176" rx="8" fill="#FFFDF8"/>
+                        <rect x="128" y="10" width="164" height="28" rx="14" fill="#38370D"/>
+                        <text x="210" y="28" text-anchor="middle" font-size="9.5" font-weight="800" fill="#FDE68A">1. पूँजी प्रवाह में सुधार</text>
+
+                        <rect x="18" y="48" width="178" height="28" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                        <text x="107" y="66" text-anchor="middle" font-size="8.6" font-weight="800" fill="#047857">2. निर्यात में वृद्धि</text>
+                        <rect x="224" y="48" width="178" height="28" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="313" y="66" text-anchor="middle" font-size="8.6" font-weight="800" fill="#0369A1">3. विनिमय दर में स्थिरता</text>
+
+                        <rect x="18" y="88" width="178" height="28" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                        <text x="107" y="106" text-anchor="middle" font-size="8.4" font-weight="800" fill="#92400E">4. मानव संसाधन विकास</text>
+                        <rect x="224" y="88" width="178" height="28" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.4"/>
+                        <text x="313" y="106" text-anchor="middle" font-size="8.2" font-weight="800" fill="#5B21B6">5. पिछड़े क्षेत्रों का विकास</text>
+
+                        <rect x="18" y="128" width="178" height="36" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.4"/>
+                        <text x="107" y="144" text-anchor="middle" font-size="8.2" font-weight="800" fill="#38370D">6. रोज़गार और आर्थिक</text>
+                        <text x="107" y="157" text-anchor="middle" font-size="7.9" font-weight="700" fill="#655602">विकास में वृद्धि</text>
+
+                        <rect x="224" y="128" width="178" height="36" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/>
+                        <text x="313" y="144" text-anchor="middle" font-size="8.2" font-weight="800" fill="#B91C1C">7. आर्थिक विकास</text>
+                        <text x="313" y="157" text-anchor="middle" font-size="7.9" font-weight="700" fill="#38370D">को प्रोत्साहन</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: घाटे और 1991 के आर्थिक सुधार -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03–04 • बाह्य असंतुलन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">CAD, व्यापार घाटा, दोहरा घाटा <span class="hi-term">(Twin Deficit)</span> एवं 1991 BoP संकट</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700"><strong class="text-dark block mb-1">चालू खाता घाटा <span class="hi-term">(CAD)</span></strong><p>निर्यात की तुलना में अधिक आयात (बाहर जाने वाला धन &gt; आने वाला धन)। घटक: व्यापार संतुलन, विदेशी आय, सहायता व चालू हस्तांतरण।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block mb-1">व्यापार घाटा <span class="hi-term">(Trade Deficit)</span></strong><p>आयात का कुल मूल्य &gt; निर्यात (प्रतिकूल व्यापार संतुलन)।<br><strong>व्यापार संतुलन = निर्यात − आयात</strong></p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark bg-gold/15"><strong class="text-dark block mb-1">दोहरा घाटा <span class="hi-term">(Twin Deficit)</span></strong><p>एक साथ <strong class="quiz-item">CAD + राजकोषीय घाटा</strong> (कुल व्यय − उधार छोड़कर कुल प्राप्तियाँ)।</p></div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark text-xs sm:text-sm">
+                <strong class="text-dark block text-sm mb-1">1991 भुगतान संतुलन संकट (मुद्रा संकट) एवं LPG मॉडल</strong>
+                <p>1990–91 तक भारत के पास आवश्यक आयात हेतु केवल <strong class="quiz-item">दो सप्ताह (पंद्रह दिन)</strong> की विदेशी मुद्रा बची थी। उस समय <strong>प्रधानमंत्री: पी. वी. नरसिम्ह राव</strong> और <strong>वित्त मंत्री: डॉ. मनमोहन सिंह</strong> ने व्यापक आर्थिक सुधारों की शुरुआत की, जिसे <strong>LPG मॉडल</strong> कहा गया।</p>
+            </div>
+        </section>
+
+        <!-- MODULE 04: विदेशी मुद्रा भंडार एवं SDR टोकरी -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04 • बाह्य झटकों से सुरक्षा कवच</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">विदेशी मुद्रा भंडार <span class="hi-term">(Forex Reserves)</span> एवं SDR मुद्रा टोकरी</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-700"><strong class="text-dark block mb-1">1. विदेशी मुद्रा परिसंपत्तियाँ</strong><p>निर्यात व विदेशी निवेश से संचित (डॉलर, यूरो, येन आदि)।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600"><strong class="text-dark block mb-1">2. स्वर्ण भंडार</strong><p>सोने की वैश्विक स्वीकार्यता और सुरक्षा।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive bg-gold/15"><strong class="text-dark block mb-1">3. विशेष आहरण अधिकार (SDR)</strong><p>इसे <strong class="quiz-item">"कागज़ी सोना" (Paper Gold)</strong> भी कहा जाता है।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">4. IMF में आरक्षित अंश (RTP)</strong><p>जितनी अधिक अनुदान सीमा (कोटा), उतनी अधिक मतदान शक्ति।</p></div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-dark text-gold font-bold text-xs sm:text-sm text-center">
+                5-मुद्रा SDR टोकरी: अमेरिकी डॉलर &nbsp;•&nbsp; यूरो &nbsp;•&nbsp; येन (जापान) &nbsp;•&nbsp; युआन (चीन) &nbsp;•&nbsp; पाउंड (ब्रिटेन)
+            </div>
+        </section>
+
+        <!-- MODULE 05: IMF, विश्व बैंक, ब्रेटन वुड्स व नोस्ट्रो/वोस्ट्रो -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04–05 • वैश्विक वित्तीय ढाँचा</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">IMF, विश्व बैंक, ब्रेटन वुड्स एवं नोस्ट्रो/वोस्ट्रो खाते</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">ब्रेटन वुड्स सम्मेलन (1944)</strong>
+                    <p>• IMF व विश्व बैंक मुख्यालय: <strong class="quiz-item">वाशिंगटन डी.सी.</strong></p>
+                    <p>• <strong>44 देश, 730 प्रतिनिधि</strong> (संयुक्त राष्ट्र मौद्रिक एवं वित्तीय सम्मेलन) → <strong>IMF व विश्व बैंक ("जुड़वाँ संगठन")</strong> तथा <strong>IBRD</strong> की स्थापना।</p>
+                    <p>• <strong>1971</strong> में अमेरिका द्वारा स्वर्ण परिवर्तनीयता निलंबित करने पर ब्रेटन वुड्स प्रणाली ध्वस्त हुई।</p>
+                    <p>• <strong>मतदान शक्ति में भारत:</strong> <strong class="quiz-item">8वें स्थान</strong> पर।</p>
+                    <p>• <strong>IMF के शीर्ष 5 कर्ज़दार:</strong> 1. अर्जेंटीना, 2. मिस्र, 3. यूक्रेन, 4. पाकिस्तान, 5. इक्वाडोर।</p>
+                </div>
+                <div class="space-y-3">
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark"><strong class="text-dark block">IMF की 4 प्रमुख रिपोर्ट</strong><p><em>विश्व आर्थिक आउटलुक</em> • <em>वैश्विक वित्तीय स्थिरता रिपोर्ट</em> • <em>राजकोषीय मॉनिटर</em> • <em>बाह्य क्षेत्र रिपोर्ट</em></p></div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-gold bg-gold/15"><strong class="text-dark block">वाशिंगटन सहमति (1989)</strong><p>अर्थशास्त्री <strong>जॉन विलियमसन</strong> द्वारा <strong>10 मुक्त-बाज़ार नीति नुस्खे</strong> (लैटिन अमेरिका): निजीकरण, अविनियमन, व्यापार उदारीकरण व राजकोषीय अनुशासन।</p></div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive"><strong class="text-dark block">नोस्ट्रो <span class="hi-term">(Nostro)</span> एवं वोस्ट्रो <span class="hi-term">(Vostro)</span> खाते</strong><p>• <strong>नोस्ट्रो ("हमारा"):</strong> घरेलू बैंक द्वारा विदेशी बैंक में विदेशी मुद्रा खाता — <em>"हमारा पैसा आपके बैंक में"</em>।<br>• <strong>वोस्ट्रो ("आपका"):</strong> विदेशी बैंक द्वारा घरेलू बैंक में घरेलू मुद्रा खाता — <em>"आपका पैसा हमारे बैंक में"</em>।</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: विनिमय दर, परिवर्तनीयता, FERA→FEMA एवं विकास समयरेखा -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05–06 • मुद्रा मूल्यांकन व कानून</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">विनिमय दर प्रणाली, परिवर्तनीयता एवं FERA→FEMA</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="overflow-x-auto mb-4">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">मापदंड</th><th class="p-2 text-left">स्थिर विनिमय दर (Fixed)</th><th class="p-2 text-left">तैरती विनिमय दर (Floating)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2 font-bold">अर्थ</td><td class="p-2">केंद्रीय बैंक / सरकार द्वारा निर्धारित दर</td><td class="p-2">बाज़ार परिवर्तनों के संदर्भ में बदलने वाली दर</td></tr>
+                        <tr><td class="p-2 font-bold">द्वारा नियंत्रित</td><td class="p-2">केंद्र सरकार या केंद्रीय बैंक</td><td class="p-2">बाज़ार की माँग और आपूर्ति की शक्तियाँ</td></tr>
+                        <tr><td class="p-2 font-bold">परिवर्तन</td><td class="p-2">बढ़ना: <strong>पुनर्मूल्यांकन</strong> | घटना: <strong>अवमूल्यन</strong></td><td class="p-2">बढ़ना: <strong>मूल्यवृद्धि</strong> | घटना: <strong>मूल्यह्रास</strong>*</td></tr>
+                        <tr><td class="p-2 font-bold">सट्टेबाज़ी</td><td class="p-2">नीति बदलाव की संभावना पर</td><td class="p-2">प्रणाली का अभिन्न अंग, सामान्य रूप से होती है</td></tr>
+                    </tbody>
+                </table>
+                <p class="text-[11px] font-semibold text-olive mt-1">*<strong>मूल्यह्रास</strong> में <strong>निर्यातकों को लाभ</strong> होता है। स्थिर प्रणाली में <strong>अवमूल्यन</strong> तब अधिक फायदेमंद होता है जब निर्यात/आयात की माँग लोचदार (Elastic) हो।</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark"><strong class="text-dark block mb-1">रुपये की परिवर्तनीयता</strong><p>• <strong>चालू खाता:</strong> <span class="quiz-item">1994 (IMF अनुच्छेद VIII)</span> से <strong>पूर्ण परिवर्तनीय</strong>।<br>• <strong>पूँजी खाता:</strong> <strong>आंशिक</strong> (RBI द्वारा विनियमित)।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive"><strong class="text-dark block mb-1">तारापोर समिति (CAC)</strong><p>गठन <strong>1997</strong> (पुनः समीक्षा <strong>2006</strong>), अध्यक्ष: <strong>एस. एस. तारापोर</strong> — कम राजकोषीय घाटा, नियंत्रित मुद्रास्फीति व कम NPA शर्तों पर चरणबद्ध रूपरेखा।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15"><strong class="text-dark block mb-1">FERA (1973) → FEMA (1999)</strong><p>• <strong>FERA 1973:</strong> कठोर नीतियाँ; <span class="quiz-item">आपराधिक अपराध</span>।<br>• <strong>FEMA 1999:</strong> उपयोगकर्ता-अनुकूल; <span class="quiz-item">नागरिक अपराध</span>।</p></div>
+            </div>
+            <!-- DIAGRAM 03: EVOLUTION OF EXCHANGE RATE REGIME IN INDIA -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-timeline text-gold"></i> आरेख 03 • भारत में विनिमय दर प्रणाली का विकास (1928–1993)</span>
+                <svg viewBox="0 0 680 128" class="eco-diagram-svg" role="img" aria-label="भारत में विनिमय दर प्रणाली: 1928-1948 ब्रिटिश पाउंड स्टर्लिंग से संबद्ध, 1948 के बाद IMF प्रणाली, सितंबर 1975 मुद्राओं की टोकरी से संबद्ध, 1992 LERMS दोहरी विनिमय दर, 1993 बाजार निर्धारित तैरती विनिमय दर">
+                    <rect x="0" y="0" width="680" height="128" rx="8" fill="#FFFDF8"/>
+                    <line x1="70" y1="64" x2="610" y2="64" stroke="#8D7A02" stroke-width="3"/>
+                    <rect x="14" y="16" width="120" height="96" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                    <text x="74" y="34" text-anchor="middle" font-size="9.4" font-weight="800" fill="#B91C1C">1928–1948</text>
+                    <text x="74" y="55" text-anchor="middle" font-size="7.8" font-weight="700" fill="#38370D">ब्रिटिश पाउंड</text>
+                    <text x="74" y="70" text-anchor="middle" font-size="7.8" font-weight="800" fill="#38370D">स्टर्लिंग (£) से संबद्ध</text>
+
+                    <rect x="147" y="16" width="120" height="96" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                    <text x="207" y="34" text-anchor="middle" font-size="9" font-weight="800" fill="#B45309">1948 के बाद</text>
+                    <text x="207" y="53" text-anchor="middle" font-size="7.5" font-weight="700" fill="#38370D">IMF / ब्रेटन वुड्स:</text>
+                    <text x="207" y="68" text-anchor="middle" font-size="7.6" font-weight="800" fill="#38370D">पाउंड व स्वर्ण/$</text>
+                    <text x="207" y="83" text-anchor="middle" font-size="7.2" font-weight="600" fill="#92400E">से संबद्ध</text>
+
+                    <rect x="280" y="16" width="120" height="96" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <text x="340" y="34" text-anchor="middle" font-size="9.8" font-weight="800" fill="#047857">सितंबर 1975</text>
+                    <text x="340" y="54" text-anchor="middle" font-size="7.6" font-weight="700" fill="#38370D">पाउंड से अलग कर</text>
+                    <text x="340" y="69" text-anchor="middle" font-size="7.6" font-weight="800" fill="#047857">मुद्राओं की टोकरी</text>
+                    <text x="340" y="84" text-anchor="middle" font-size="7.1" font-weight="600" fill="#38370D">(Basket) से संबद्ध</text>
+
+                    <rect x="413" y="16" width="120" height="96" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                    <text x="473" y="34" text-anchor="middle" font-size="10" font-weight="800" fill="#0369A1">1992</text>
+                    <text x="473" y="53" text-anchor="middle" font-size="8.2" font-weight="800" fill="#0369A1">LERMS</text>
+                    <text x="473" y="68" text-anchor="middle" font-size="7.4" font-weight="700" fill="#38370D">दोहरी विनिमय दर</text>
+                    <text x="473" y="83" text-anchor="middle" font-size="7.1" font-weight="600" fill="#655602">(सरकार + बाज़ार)</text>
+
+                    <rect x="546" y="16" width="120" height="96" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="2"/>
+                    <text x="606" y="34" text-anchor="middle" font-size="10" font-weight="800" fill="#FDE68A">1993</text>
+                    <text x="606" y="54" text-anchor="middle" font-size="7.7" font-weight="800" fill="#FAEED9">बाज़ार निर्धारित</text>
+                    <text x="606" y="69" text-anchor="middle" font-size="7.7" font-weight="800" fill="#FDE68A">तैरती विनिमय दर</text>
+                    <text x="606" y="84" text-anchor="middle" font-size="7.1" font-weight="600" fill="#E1A837">(माँग व आपूर्ति)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 07: NEER, REER एवं मुद्रा के 6 प्रकार -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 07 • प्रतिस्पर्धात्मकता व शब्दावली</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">NEER, REER एवं मुद्रा के 6 प्रकार</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark"><strong class="text-dark block">नाममात्र प्रभावी विनिमय दर <span class="hi-term">(NEER)</span></strong><p>व्यापार भार के आधार पर विदेशी मुद्राओं की टोकरी के मुकाबले घरेलू मुद्रा का भारित औसत; <strong>मुद्रास्फीति के लिए समायोजित नहीं</strong>।</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15"><strong class="text-dark block">वास्तविक प्रभावी विनिमय दर <span class="hi-term">(REER)</span></strong><p><strong class="quiz-item">मुद्रास्फीति (मूल्य अंतर) के लिए समायोजित</strong> NEER — वास्तविक बाहरी मूल्य व प्रतिस्पर्धात्मकता दर्शाता है।</p></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">कठोर मुद्रा <span class="hi-term">(Hard)</span></strong><p>स्थिर व व्यापक स्वीकृत (उदा. USD, यूरो)।</p></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">सुलभ मुद्रा <span class="hi-term">(Soft)</span></strong><p>कमज़ोर व अस्थिर; वैश्विक स्वीकार्यता सीमित।</p></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">हॉट / गर्म मुद्रा <span class="hi-term">(Hot)</span></strong><p>ब्याज/विनिमय लाभ हेतु तेज़ अल्पकालिक प्रवाह।</p></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">हीटेड मुद्रा <span class="hi-term">(Heated)</span></strong><p>विदेशी मुद्रा बाज़ार में भारी माँग या सट्टेबाज़ी के अधीन।</p></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">सस्ती मुद्रा <span class="hi-term">(Cheap Money)</span></strong><p>मूल्यह्रासित मुद्रा / कम ब्याज दर पर आसानी से उपलब्ध ऋण।</p></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-olive"><strong class="text-dark block">महंगी मुद्रा <span class="hi-term">(Dear Money)</span></strong><p>मूल्यवृद्ध मुद्रा / उच्च ब्याज दर पर कठिनाई से उपलब्ध ऋण।</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: BEPS, राउंड ट्रिपिंग, FATF व धन शोधन -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 07–08 • टैक्स हेवन व धन शोधन निरोधक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">BEPS, राउंड ट्रिपिंग, FATF एवं धन शोधन के 3 चरण</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block">BEPS, राउंड ट्रिपिंग एवं शेल कंपनी</strong>
+                    <p>• <strong>आधार क्षरण (Base Erosion):</strong> ऑडिट ट्रेल तोड़कर उच्च-कर क्षेत्र में कर योग्य लाभ कम करना।<br>• <strong>लाभ हस्तांतरण (Profit Shifting):</strong> उस लाभ को कम/शून्य कर वाले क्षेत्रों (<em>केमैन द्वीप समूह, बहामास</em>) में स्थानांतरित करना।<br>• <strong>राउंड ट्रिपिंग:</strong> घरेलू काला धन विदेश भेजकर शेल कंपनी/टैक्स हेवन द्वारा <strong>FDI</strong> के रूप में वैध दिखाकर वापस लाना।<br>• <strong>शेल कंपनी:</strong> बिना वास्तविक संचालन के केवल कागज़ों पर मौजूद इकाई।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block">वित्तीय कार्रवाई कार्य बल <span class="hi-term">(FATF)</span></strong>
+                    <p>• मुख्यालय: <strong class="quiz-item">पेरिस, फ़्रांस</strong> | स्थापना: <strong>जुलाई, 1989</strong>।<br>• धन शोधन व आतंकवादी वित्तपोषण से मुकाबला करने हेतु वैश्विक मानक निर्धारक।<br>• <strong>काली सूची (कार्रवाई का आह्वान):</strong> <strong class="quiz-item">उत्तर कोरिया, ईरान और म्यांमार</strong>।<br>• <strong>ग्रे-सूची (बढ़ी हुई निगरानी):</strong> रणनीतिक कमियाँ सुधारने हेतु सक्रिय क्षेत्राधिकार।</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 04: 3 STAGES OF MONEY LAUNDERING -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-arrows-rotate text-gold"></i> आरेख 04 • धन शोधन के तीन चरण (Stages of Money Laundering)</span>
+                <svg viewBox="0 0 680 132" class="eco-diagram-svg" role="img" aria-label="धन शोधन के तीन चरण: 1 प्लेसमेंट अवैध धन वित्तीय प्रणाली में डालना, 2 लेयरिंग स्रोत छुपाना व अलग करना, 3 एकीकरण अर्थव्यवस्था में वैध रूप से मिलाना">
+                    <rect x="0" y="0" width="680" height="132" rx="8" fill="#FFFDF8"/>
+                    <rect x="24" y="18" width="186" height="96" rx="12" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2"/>
+                    <circle cx="50" cy="40" r="12" fill="#B91C1C"/><text x="50" y="44" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">1</text>
+                    <text x="128" y="44" text-anchor="middle" font-size="10.4" font-weight="800" fill="#B91C1C">प्लेसमेंट (Placement)</text>
+                    <text x="117" y="72" text-anchor="middle" font-size="8.4" font-weight="700" fill="#38370D">अवैध धन को वित्तीय</text>
+                    <text x="117" y="88" text-anchor="middle" font-size="8.4" font-weight="700" fill="#38370D">प्रणाली में डालता है</text>
+
+                    <path d="M214,66 H242 M234,58 L244,66 L234,74" stroke="#38370D" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+
+                    <rect x="247" y="18" width="186" height="96" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+                    <circle cx="273" cy="40" r="12" fill="#475569"/><text x="273" y="44" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">2</text>
+                    <text x="351" y="44" text-anchor="middle" font-size="10.4" font-weight="800" fill="#334155">लेयरिंग (Layering)</text>
+                    <text x="340" y="72" text-anchor="middle" font-size="8.3" font-weight="700" fill="#38370D">धन के स्रोत को छुपाना;</text>
+                    <text x="340" y="88" text-anchor="middle" font-size="8.3" font-weight="700" fill="#38370D">मूल स्रोत से अलग करना</text>
+
+                    <path d="M437,66 H465 M457,58 L467,66 L457,74" stroke="#38370D" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+
+                    <rect x="470" y="18" width="186" height="96" rx="12" fill="#E0F2FE" stroke="#0369A1" stroke-width="2"/>
+                    <circle cx="496" cy="40" r="12" fill="#0369A1"/><text x="496" y="44" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">3</text>
+                    <text x="574" y="44" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0369A1">एकीकरण (Integration)</text>
+                    <text x="563" y="72" text-anchor="middle" font-size="8.2" font-weight="700" fill="#38370D">पूरी तरह अर्थव्यवस्था में</text>
+                    <text x="563" y="88" text-anchor="middle" font-size="8.2" font-weight="700" fill="#38370D">वैध रूप से वापस लाना</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अपना ज्ञान परखें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">अतिरिक्त नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • भुगतान संतुलन (Balance of Payments) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">4 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. भुगतान संतुलन का कौन सा खाता वस्तुएँ, सेवाएँ और हस्तांतरण भुगतान दर्ज करता है?", options: ["पूँजीगत खाता", "चालू खाता", "राजकोषीय खाता", "आरक्षित खाता"], answer: 1, exp: "चालू खाता = दृश्य वस्तुएँ + अदृश्य सेवाएँ + एकतरफा हस्तांतरण भुगतान (विप्रेषण, अनुदान)।" },
+            { q: "2. भारत के आवक वित्तप्रेषण में किस देश का हिस्सा सर्वाधिक (27.70%) है?", options: ["UAE", "USA", "UK", "सऊदी अरब"], answer: 1, exp: "1. USA (27.70%), 2. UAE (19.20%), 3. UK (10.80%), 4. सऊदी अरब (6.70%), 5. सिंगापुर (6.60%)।" },
+            { q: "3. प्रत्यक्ष विदेशी निवेश (FDI) में सामान्यतः कम से कम कितनी इक्विटी हिस्सेदारी होती है?", options: ["1%", "5%", "10%", "51%"], answer: 2, exp: "FDI = दीर्घकालिक भौतिक निवेश, ≥10% इक्विटी। FPI/FII = अल्पकालिक वित्तीय निवेश, <10% इक्विटी।" },
+            { q: "4. 2008 में टाटा मोटर्स द्वारा जगुआर लैंड रोवर (JLR) का अधिग्रहण उदाहरण है:", options: ["FPI", "बहिर्गामी FDI (OFDI)", "हॉट मनी", "राउंड ट्रिपिंग"], answer: 1, exp: "भारतीय कंपनी द्वारा विदेश में भौतिक निवेश ($2.3 अरब) = बहिर्गामी FDI (OFDI)।" },
+            { q: "5. भारत के रक्षा और बीमा क्षेत्र में स्वचालित मार्ग से FDI सीमा क्रमशः है:", options: ["49% और 74%", "74% और 100%", "100% और 49%", "26% और 74%"], answer: 1, exp: "रक्षा: स्वचालित 74% तक (74–100% सरकारी मार्ग)। बीमा: स्वचालित 100% तक।" },
+            { q: "6. DPIIT नीति के अंतर्गत किस क्षेत्र में FDI पूर्णतः प्रतिबंधित है?", options: ["बीमा", "IT सेवाएँ", "लॉटरी, जुआ और चिट फंड", "विनिर्माण"], answer: 2, exp: "प्रतिबंधित: लॉटरी, जुआ/सट्टेबाज़ी, चिट फंड, निधि कंपनी व TDR व्यापार।" },
+            { q: "7. चालू खाता घाटा (CAD) और राजकोषीय घाटा एक साथ होना कहलाता है:", options: ["व्यापार अधिशेष", "दोहरा घाटा (Twin Deficit)", "दोहरी गणना", "स्फीतिजनित मंदी"], answer: 1, exp: "दोहरा घाटा = CAD + राजकोषीय घाटा।" },
+            { q: "8. 1991 के BoP संकट के दौरान भारत के पास कितनी विदेशी मुद्रा बची थी?", options: ["2 दिन", "दो सप्ताह (15 दिन)", "6 महीने", "2 वर्ष"], answer: 1, exp: "1990–91: केवल दो सप्ताह की मुद्रा; PM नरसिम्ह राव व वित्त मंत्री डॉ. मनमोहन सिंह ने LPG सुधार शुरू किए।" },
+            { q: "9. विदेशी मुद्रा भंडार के किस घटक को 'कागज़ी सोना' (Paper Gold) कहा जाता है?", options: ["FCA", "स्वर्ण भंडार", "विशेष आहरण अधिकार (SDR)", "RTP"], answer: 2, exp: "SDR = कागज़ी सोना। 5 मुद्राएँ: डॉलर, यूरो, येन, युआन, पाउंड।" },
+            { q: "10. निम्न में से कौन सी मुद्रा IMF की SDR टोकरी में शामिल नहीं है?", options: ["चीनी युआन", "जापानी येन", "भारतीय रुपया", "ब्रिटिश पाउंड"], answer: 2, exp: "SDR टोकरी: अमेरिकी डॉलर, यूरो, येन (जापान), युआन (चीन), पाउंड (ब्रिटेन)।" },
+            { q: "11. IMF और विश्व बैंक ('जुड़वाँ संगठन') किस 1944 के सम्मेलन से बने?", options: ["जिनेवा शिखर सम्मेलन", "ब्रेटन वुड्स सम्मेलन", "पेरिस समझौता", "दोहा दौर"], answer: 1, exp: "ब्रेटन वुड्स (1944): 44 देश, 730 प्रतिनिधि; मुख्यालय वाशिंगटन डी.सी.; 1971 में ध्वस्त।" },
+            { q: "12. IMF में मतदान शक्ति के मामले में भारत का स्थान क्या है?", options: ["तीसरा", "पाँचवाँ", "आठवाँ", "बारहवाँ"], answer: 2, exp: "IMF मतदान शक्ति में भारत 8वें स्थान पर है।" },
+            { q: "13. 1989 में 10-सूत्रीय 'वाशिंगटन सहमति' किस अर्थशास्त्री ने दी?", options: ["जे. एम. कीन्स", "जॉन विलियमसन", "एडम स्मिथ", "साइमन कुज़्नेट्स"], answer: 1, exp: "जॉन विलियमसन (1989) — निजीकरण, अविनियमन, व्यापार उदारीकरण व राजकोषीय अनुशासन।" },
+            { q: "14. घरेलू बैंक द्वारा विदेशी बैंक में विदेशी मुद्रा में रखा गया खाता कहलाता है:", options: ["पूँजीगत खाता", "नोस्ट्रो खाता (हमारा पैसा आपके बैंक में)", "वोस्ट्रो खाता", "SDR खाता"], answer: 1, exp: "नोस्ट्रो = हमारा पैसा आपके बैंक में; वोस्ट्रो = आपका पैसा हमारे बैंक में।" },
+            { q: "15. तैरती विनिमय दर प्रणाली में बाज़ार के कारण मुद्रा मूल्य घटना कहलाता है:", options: ["अवमूल्यन", "मूल्यह्रास (निर्यातकों को लाभ)", "पुनर्मूल्यांकन", "मूल्यवृद्धि"], answer: 1, exp: "तैरती दर: मूल्यवृद्धि/मूल्यह्रास (बाज़ार); स्थिर दर: पुनर्मूल्यांकन/अवमूल्यन (सरकार)।" },
+            { q: "16. भारत ने IMF अनुच्छेद VIII के तहत पूर्ण चालू खाता परिवर्तनीयता कब अपनाई?", options: ["1991", "1994", "1999", "2006"], answer: 1, exp: "पूर्ण चालू खाता परिवर्तनीयता = 1994 (IMF अनुच्छेद VIII)। पूँजी खाता आंशिक परिवर्तनीय है।" },
+            { q: "17. किस अधिनियम ने विदेशी मुद्रा उल्लंघनों को आपराधिक से नागरिक अपराध बना दिया?", options: ["FERA 1973", "FEMA 1999", "SARFAESI 2002", "IBC 2016"], answer: 1, exp: "FERA (1973) = आपराधिक अपराध; FEMA (1999) द्वारा प्रतिस्थापित = नागरिक अपराध।" },
+            { q: "18. कौन सा सूचकांक NEER को मुद्रास्फीति (मूल्य अंतर) के लिए समायोजित करता है?", options: ["CDR", "REER", "BoT", "SLR"], answer: 1, exp: "वास्तविक प्रभावी विनिमय दर (REER) = मुद्रास्फीति के लिए समायोजित NEER।" },
+            { q: "19. FATF का मुख्यालय कहाँ है और किन देशों को काली सूची में रखा गया है?", options: ["जिनेवा; चीन व अमेरिका", "पेरिस (1989); उत्तर कोरिया, ईरान व म्यांमार", "वाशिंगटन; जापान व यूके", "लंदन; भारत व ब्राज़ील"], answer: 1, exp: "FATF मुख्यालय पेरिस, फ़्रांस (जुलाई 1989)। काली सूची: उत्तर कोरिया, ईरान, म्यांमार।" },
+            { q: "20. धन शोधन (Money Laundering) के तीन चरणों का सही क्रम क्या है?", options: ["लेयरिंग → प्लेसमेंट → एकीकरण", "प्लेसमेंट → लेयरिंग → एकीकरण", "एकीकरण → लेयरिंग → प्लेसमेंट", "प्लेसमेंट → एकीकरण → लेयरिंग"], answer: 1, exp: "1. प्लेसमेंट (अवैध धन डालना) → 2. लेयरिंग (स्रोत छुपाना) → 3. एकीकरण (वैध रूप से लौटाना)।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_balance_of_payments_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Balance_of_Payments_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
