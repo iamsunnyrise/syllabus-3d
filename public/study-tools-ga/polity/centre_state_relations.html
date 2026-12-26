@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centre-State Relations, Commissions &amp; Zonal Councils (Part XI–XIII) - Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-handshake"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Polity • Parts XI, XII &amp; XIII</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Centre-State Relations</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search Sarkaria, 263, 270, Zonal..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Centre-State <span class="text-gold underline decoration-olive">Relations</span> &amp; Zonal Councils
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Lecture 20 Zero-Omission Edition:</strong> Quasi-federal model (<strong class="text-gold">Canada</strong>), <strong class="text-gold">Legislative (Art 245–255)</strong>, <strong class="text-gold">Administrative (Art 256–263)</strong>, Inter-State Water Disputes &amp; <strong class="text-gold">Inter-State Council (1990)</strong>, <strong class="text-gold">Sarkaria, Punchhi &amp; Rajmannar</strong> Commissions, <strong class="text-gold">Financial Relations (Art 264–279, GST 269A, Vertical 41% / Horizontal)</strong>, <strong class="text-gold">Art 302 (Part XIII)</strong> &amp; <strong class="text-gold">5 Zonal Councils + NEC (1971)</strong>!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>10</strong> Modules</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Parts <strong>XI / XII / XIII</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>30</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">High-Yield Anchors</span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">Federalism Model: <strong>Canada</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">Inter-State Council: <strong>28 May 1990</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">Divisible Pool: <strong>41% to States</strong></div>
+                    </div>
+                    <a href="#sec-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> Attempt 30 MCQs
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">Quick Navigation Hub</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> Topics at a Glance</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">10 Modules • 4 Diagrams • 30 MCQs</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">3 Pillars Overview</strong><p class="text-olive mt-1">Canada &amp; Art 245–247</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">Art 248–255</strong><p class="text-olive mt-1">Residuary, 249 &amp; 254</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">Art 256–258</strong><p class="text-olive mt-1">CAA, Railways &amp; Confer</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">Art 259–262</strong><p class="text-olive mt-1">Water Disputes (1956)</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">Inter-State Council</strong><p class="text-olive mt-1">Art 263 • 28 May 1990</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">3 Commissions</strong><p class="text-olive mt-1">Rajmannar, Sarkaria, Punchhi</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">Art 264–269A</strong><p class="text-olive mt-1">Tax, Funds &amp; GST 101st</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">Art 270–279 &amp; 302</strong><p class="text-olive mt-1">41% Pool, Cess &amp; Trade</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">5 Zonal Councils</strong><p class="text-olive mt-1">1956 Act • Home Minister</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-gold">NEC (1971) &amp; 30 MCQs</strong><p class="text-cream/80 mt-1">Shillong HQ + Practice Quiz</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: OVERVIEW & ART 245–247 -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 2 • Legislative Relations (Part XI)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Quasi-Federal Framework &amp; Articles 245–247</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark mb-4 text-xs sm:text-sm font-semibold">India's <strong>quasi-federal structure</strong> balances a strong Centre with autonomous States. <strong>Federal system with a strong Centre</strong> is borrowed from the <strong class="quiz-item">Constitution of Canada</strong>.</p>
+            <!-- DIAGRAM 01: 3 PILLARS -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-columns text-gold"></i> Diagram 01 • Three Pillars of Centre-State Relations</span>
+                <svg viewBox="0 0 680 94" class="pol-diagram-svg" role="img" aria-label="Legislative Relations Part XI Art 245 to 255; Administrative Relations Part XI Art 256 to 263; Financial Relations Part XII Art 268 to 293">
+                    <rect x="0" y="0" width="680" height="94" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="70" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/><text x="118" y="30" font-size="7.2" font-weight="800" fill="#0369A1">PART XI • LEGISLATIVE</text><text x="118" y="47" font-size="9.5" font-weight="800" fill="#38370D">Art 245–255</text><text x="118" y="65" font-size="6.3" fill="#655602">Division of law-making powers</text>
+                        <rect x="236" y="12" width="208" height="70" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/><text x="340" y="30" font-size="7.2" font-weight="800" fill="#047857">PART XI • ADMINISTRATIVE</text><text x="340" y="47" font-size="9.5" font-weight="800" fill="#38370D">Art 256–263</text><text x="340" y="65" font-size="6.3" fill="#655602">Implementation &amp; coordination</text>
+                        <rect x="458" y="12" width="208" height="70" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="562" y="30" font-size="7.2" font-weight="800" fill="#FDE68A">PART XII • FINANCIAL</text><text x="562" y="47" font-size="9.5" font-weight="800" fill="#86EFAC">Art 268–293</text><text x="562" y="65" font-size="6.3" fill="#FAEED9">Tax sharing &amp; transfers</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark space-y-1">
+                    <p>• <strong>Art 245(1) [Legislative Extent]:</strong> Parliament makes laws for whole/part of India; State Legislature only for its state/part thereof.</p>
+                    <p>• <strong>Art 245(2) [Extra-territorial Power]:</strong> Parliament's laws apply even to Indian citizens/property <strong>abroad</strong> — e.g., <strong class="quiz-item">Fugitive Economic Offenders Act, 2018</strong>.</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive space-y-1">
+                    <p>• <strong>Art 246:</strong> Seventh Schedule — <strong>Union, State &amp; Concurrent Lists</strong>.</p>
+                    <p>• <strong>Art 246A (GST):</strong> Both Parliament &amp; State Legislatures make laws on GST; <strong>inter-state GST</strong> falls under <strong>Parliament's exclusive power</strong> <em>(clarifying slide summary)</em>.</p>
+                    <p>• <strong>Art 247:</strong> Parliament may establish certain <strong>additional courts</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: ART 248–255 -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 3–4 • Parliamentary Supremacy</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Articles 248–255: Residuary Powers, State List Exceptions &amp; Repugnancy</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>Art 248 (Residuary Powers):</strong> Parliament has exclusive power (incl. taxation) on subjects NOT in Concurrent or State Lists.</p>
+                    <p>• <strong>Art 249 (National Interest):</strong> <strong>Rajya Sabha</strong> resolution by <strong class="quiz-item">2/3rd present &amp; voting</strong> → Parliament legislates on State List. Valid max <strong>1 year</strong> (extendable 1 yr at a time).</p>
+                    <p>• <strong>Art 250 (Emergency):</strong> Parliament legislates on State List during Emergency; ceases <strong class="quiz-item">6 months</strong> after Emergency ends.</p>
+                    <p>• <strong>Art 251:</strong> Conflict with Art 249/250 law → <strong>Parliament law prevails</strong>; State law void to extent of inconsistency.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1.5">
+                    <p>• <strong>Art 252:</strong> <strong>Two or more states</strong> request → Parliament legislates on State List.</p>
+                    <p>• <strong>Art 253:</strong> Implement <strong>international agreements / treaties</strong>.</p>
+                    <p>• <strong>Art 254 (Doctrine of Repugnancy):</strong> Concurrent List conflict → Centre prevails; EXCEPTION <strong>254(2):</strong> State law reserved by Governor (<strong>Art 200</strong>) &amp; assented by President (<strong>Art 201</strong>) prevails in that state (though Parliament can still override it later!).</p>
+                    <p>• <strong>Art 255:</strong> Missing prior recommendation (e.g., <strong>Art 3</strong> bill, <strong>Money Bill 109/110</strong>) does NOT invalidate law if <strong>subsequent assent</strong> is obtained.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: ART 256–258 -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 4 • Administrative Relations (Part XI)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Articles 256–258: State Compliance, Highways/Railways &amp; Conferring Powers</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700 space-y-1"><strong>Art 256 (Obligation):</strong> States must ensure compliance with Parliamentary laws (e.g., <strong>Citizenship Amendment Act — CAA</strong>; states cannot reject).</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-600 space-y-1"><strong>Art 257 (Union Control):</strong> Executive directions for <strong>National Highways</strong> (national/military communication) &amp; <strong>Protection of Railways</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-700 space-y-1"><strong>Art 258 (Confer Union Powers):</strong><br>• <strong>258(1) By Agreement:</strong> President + State consent (voluntary).<br>• <strong>258(2) By Law:</strong> Parliament imposes duties (passports, immigration, central taxes) — <strong>NO state consent needed</strong>.</div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: ART 259–262 -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 5 • Waters &amp; Recognition</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Articles 259–262: Full Faith, Repeal &amp; Inter-State River Water Disputes</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Art 259 (Repealed):</strong> Part B States armed forces (Hyderabad/Mysore) — repealed by <strong class="quiz-item">7th CAA, 1956</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Art 260:</strong> GoI may undertake functions in <strong>territories outside India</strong> by agreement (e.g., maritime courts).</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Art 261:</strong> Public acts, records &amp; judicial proceedings recognized throughout India.</div>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-gold/15 border-2 border-dark text-xs sm:text-sm space-y-1">
+                <strong class="text-dark block">Article 262 — Inter-State River Water Disputes</strong>
+                <p>• <strong>262(1):</strong> Parliament law for adjudication. • <strong>262(2):</strong> May <strong>exclude SC &amp; all courts</strong> (SC still intervenes on appeals/implementation questions). Tribunals established by <strong>President</strong>.</p>
+                <p>• <strong>2 Laws (1956):</strong> (1) <strong class="quiz-item">Inter-State River Water Disputes Act, 1956</strong> (e.g., <strong>Cauvery</strong> &amp; <strong>Krishna</strong> Water Dispute Tribunals); (2) <strong>River Boards Act, 1956</strong> (rarely operationalized).</p>
+            </div>
+        </section>
+
+        <!-- MODULE 05: INTER-STATE COUNCIL (ART 263) -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 5–6 • Constitutional Body</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Article 263: Inter-State Council (Est. May 28, 1990)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark mb-4 text-xs sm:text-sm font-semibold"><strong>Constitutional Body (Art 263):</strong> Permanent Inter-State Council set up on <strong class="quiz-item">May 28, 1990</strong> via Presidential Order on recommendation of the <strong>Sarkaria Commission</strong>.</p>
+            <!-- DIAGRAM 02: INTER-STATE COUNCIL COMPOSITION -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-users-rectangle text-gold"></i> Diagram 02 • Composition of Inter-State Council</span>
+                <svg viewBox="0 0 680 108" class="pol-diagram-svg" role="img" aria-label="Chairman Prime Minister; Members: CMs of all States, CMs of UTs with Assemblies, Administrators of UTs without Assemblies, Six Union Cabinet Rank Ministers nominated by PM">
+                    <rect x="0" y="0" width="680" height="108" rx="8" fill="#FFFDF8"/>
+                    <rect x="210" y="10" width="260" height="24" rx="12" fill="#38370D" stroke="#E1A837" stroke-width="1.4"/><text x="340" y="26" text-anchor="middle" font-size="8.2" font-weight="800" fill="#FDE68A">CHAIRMAN: PRIME MINISTER</text>
+                    <path d="M340,34 V44 H90 V52 M340,44 H256 V52 M340,44 H424 V52 M340,44 H590 V52" stroke="#8D7A02" stroke-width="1.6" fill="none"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="52" width="156" height="44" rx="7" fill="#FEE2E2" stroke="#B91C1C"/><text x="90" y="72" font-size="6.8" font-weight="800" fill="#B91C1C">Chief Ministers</text><text x="90" y="85" font-size="6.2" fill="#38370D">of all States</text>
+                        <rect x="178" y="52" width="156" height="44" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="256" y="72" font-size="6.8" font-weight="800" fill="#0369A1">Chief Ministers</text><text x="256" y="85" font-size="6" fill="#38370D">UTs with Assemblies</text>
+                        <rect x="344" y="52" width="156" height="44" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="422" y="72" font-size="6.8" font-weight="800" fill="#047857">Administrators</text><text x="422" y="85" font-size="6" fill="#38370D">UTs without Assemblies</text>
+                        <rect x="510" y="52" width="158" height="44" rx="7" fill="#F3E8FF" stroke="#7C3AED"/><text x="589" y="70" font-size="6.8" font-weight="800" fill="#7C3AED">6 Union Cabinet</text><text x="589" y="82" font-size="6" fill="#38370D">Rank Ministers (PM nom.)</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 06: 3 COMMISSIONS -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 6 • Reform Commissions</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Rajmannar (1969), Sarkaria (1983) &amp; Punchhi (2007) Commissions</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600 space-y-1"><strong>Rajmannar Commission (1969)</strong><p>Set up by <strong>Tamil Nadu Government</strong> to examine Centre-State relations.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1"><strong>Sarkaria Commission (1983)</strong><p>• Strengthen <strong>cooperative federalism</strong>; strong Centre + State autonomy.<br>• Recommended <strong>Inter-State Council (1990)</strong>.<br>• <strong class="quiz-item">Article 356</strong> sparingly as last resort.<br>• Neutral Governor • Continue All India Services • Consult States on Concurrent List.</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-emerald-700 space-y-1"><strong>Punchhi Commission (2007)</strong><p>• Better federal balance.<br>• Governor: <strong>fixed tenure</strong>, impartial constitutional authority.<br>• Bill reserved for President → disposed within <strong class="quiz-item">6 months</strong>.</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: FINANCIAL RELATIONS ART 264–269A -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 7 • Part XII (Financial Relations)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Articles 264–269A: Tax Authority, Funds, Duties &amp; Inter-State GST</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>Art 264:</strong> Interpretation (Part XII scope).</p>
+                    <p>• <strong>Art 265:</strong> <strong>NO tax levied or collected except by authority of law.</strong> <em>Electricity exception:</em> State CANNOT tax electricity consumed by (1) <strong>Centre</strong> or (2) <strong>Railways</strong>.</p>
+                    <p>• <strong>Terms:</strong> <em>Levy</em> = impose • <em>Collect</em> = collection • <em>Application</em> = distribution.</p>
+                    <p>• <strong>Art 266:</strong> Consolidated Funds &amp; Public Accounts. • <strong>Art 267:</strong> Contingency Fund (President/Governor).</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <p>• <strong>Art 268:</strong> Levied by <strong>Union</strong>, collected &amp; appropriated by <strong>States</strong> (stamp duties, excise on medicinal/toilet preparations; except UTs).</p>
+                    <p>• <strong>Art 269:</strong> Levied &amp; collected by <strong>Union</strong>, <strong>assigned to States</strong> (inter-state sale/purchase &amp; consignment of goods, other than newspapers).</p>
+                    <p class="p-2 rounded bg-gold/20 border border-dark font-bold"><strong>Art 269A (GST on inter-State trade):</strong> Added by <strong class="quiz-item">101st CAA, 2016</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: ART 270–279 & PART XIII ART 302 -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 8–9 • Devolution, Cess &amp; Trade</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Articles 270–279 (Devolution &amp; Surcharge) &amp; Art 302 (Part XIII)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 03: VERTICAL VS HORIZONTAL DEVOLUTION -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-chart-bar text-gold"></i> Diagram 03 • Art 270 Finance Commission Devolution Mechanisms</span>
+                <svg viewBox="0 0 680 96" class="pol-diagram-svg" role="img" aria-label="Vertical Devolution Centre to all States collectively 41 percent divisible pool; Horizontal Devolution among individual States using weighted multi-variable formula">
+                    <rect x="0" y="0" width="680" height="96" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="318" height="72" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="173" y="30" font-size="8" font-weight="800" fill="#FDE68A">VERTICAL DEVOLUTION</text><text x="173" y="46" font-size="6.8" fill="#FAEED9">Centre → all States collectively</text><text x="173" y="61" font-size="8.8" font-weight="800" fill="#86EFAC">41% Central Divisible Pool</text><text x="173" y="75" font-size="6" fill="#FAEED9">Fixes vertical fiscal imbalance</text>
+                        <rect x="348" y="12" width="318" height="72" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/><text x="507" y="30" font-size="8" font-weight="800" fill="#0369A1">HORIZONTAL DEVOLUTION</text><text x="507" y="46" font-size="6.8" fill="#38370D">Among individual States from pool</text><text x="507" y="60" font-size="6.6" font-weight="800" fill="#0369A1">Weighted Multi-Variable Formula</text><text x="507" y="75" font-size="6" fill="#655602">Size • Population • Poverty • Capacity</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1">
+                    <p>• <strong>Art 270:</strong> Union taxes (income tax, corporate tax) distributed by <strong>Finance Commission</strong> (every 5 yrs) via Presidential order.</p>
+                    <p>• <strong>Art 271 (Surcharge &amp; Cess):</strong> <em>"Tax on a tax"</em>; earmarked (health, education, disaster); <strong>NOT shared with States</strong>.</p>
+                    <p>• <strong>Art 272:</strong> Repealed by <strong class="quiz-item">80th CAA (2000)</strong>.</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1">
+                    <p>• <strong>Art 273:</strong> Grants-in-aid from CFI <em>(temporary; jute export duty lieu)</em>. • <strong>Art 276:</strong> Taxes on professions, trades, etc.</p>
+                    <p>• <strong>Art 279 (Net Proceeds):</strong> Total tax revenue minus cost of collection. <em>(Slide slip corrected: printed "Article 276" twice; net proceeds is <strong>Article 279</strong>.)</em></p>
+                    <p>• <strong>Art 302 (Part XIII):</strong> Parliament restricts trade, commerce &amp; <strong>"intercourse"</strong> (free commercial movement of goods/people/services).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: 5 ZONAL COUNCILS -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 9 • Statutory Bodies</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Zonal Councils (States Reorganisation Act, 1956)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark mb-4 text-xs sm:text-sm font-semibold"><strong>Statutory (NOT Constitutional) Bodies</strong> under <strong>States Reorganisation Act, 1956</strong> • Chairman: <strong class="quiz-item">Union Home Minister</strong> • Vice Chairman: <strong>CMs by rotation (1 year each)</strong>.</p>
+            <!-- DIAGRAM 04: 5 ZONES + NEC -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-map-location-dot text-gold"></i> Diagram 04 • 5 Zonal Councils (1956) &amp; North Eastern Council (1971)</span>
+                <svg viewBox="0 0 680 108" class="pol-diagram-svg" role="img" aria-label="Six Councils: Northern New Delhi, Southern Chennai, Central Prayagraj, Eastern Kolkata, Western Mumbai, North Eastern Shillong">
+                    <rect x="0" y="0" width="680" height="108" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="10" y="12" width="106" height="84" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="63" y="30" font-size="7" font-weight="800" fill="#0369A1">NORTHERN</text><text x="63" y="45" font-size="6.8" font-weight="800" fill="#38370D">HQ: New Delhi</text><text x="63" y="61" font-size="5.5" fill="#655602">HR, HP, PB, RJ</text><text x="63" y="73" font-size="5.5" fill="#655602">CH, DL, J&amp;K</text><text x="63" y="85" font-size="5.5" fill="#655602">Ladakh</text>
+                        <rect x="121" y="12" width="106" height="84" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="174" y="30" font-size="7" font-weight="800" fill="#047857">SOUTHERN</text><text x="174" y="45" font-size="6.8" font-weight="800" fill="#38370D">HQ: Chennai</text><text x="174" y="61" font-size="5.5" fill="#655602">AP, KA, KL, TN</text><text x="174" y="73" font-size="5.5" fill="#655602">TS, A&amp;N, LD</text><text x="174" y="85" font-size="5.5" fill="#655602">Puducherry</text>
+                        <rect x="232" y="12" width="106" height="84" rx="7" fill="#FEF3C7" stroke="#B45309"/><text x="285" y="30" font-size="7" font-weight="800" fill="#92400E">CENTRAL</text><text x="285" y="45" font-size="6.8" font-weight="800" fill="#38370D">HQ: Prayagraj</text><text x="285" y="62" font-size="5.7" fill="#655602">Chhattisgarh</text><text x="285" y="74" font-size="5.7" fill="#655602">MP, UP</text><text x="285" y="86" font-size="5.7" fill="#655602">Uttarakhand</text>
+                        <rect x="343" y="12" width="106" height="84" rx="7" fill="#FEE2E2" stroke="#B91C1C"/><text x="396" y="30" font-size="7" font-weight="800" fill="#B91C1C">EASTERN</text><text x="396" y="45" font-size="6.8" font-weight="800" fill="#38370D">HQ: Kolkata</text><text x="396" y="61" font-size="5.6" fill="#655602">BR, JH, OD, WB</text><text x="396" y="76" font-size="5.5" font-weight="800" fill="#B91C1C">(No Sikkim!)</text>
+                        <rect x="454" y="12" width="106" height="84" rx="7" fill="#F3E8FF" stroke="#7C3AED"/><text x="507" y="30" font-size="7" font-weight="800" fill="#7C3AED">WESTERN</text><text x="507" y="45" font-size="6.8" font-weight="800" fill="#38370D">HQ: Mumbai</text><text x="507" y="61" font-size="5.6" fill="#655602">Goa, Gujarat</text><text x="507" y="73" font-size="5.6" fill="#655602">Maharashtra</text><text x="507" y="85" font-size="5.4" fill="#655602">DNH &amp; DD</text>
+                        <rect x="565" y="12" width="105" height="84" rx="7" fill="#38370D" stroke="#E1A837" stroke-width="1.4"/><text x="617" y="29" font-size="6.8" font-weight="800" fill="#FDE68A">NEC (1971)</text><text x="617" y="44" font-size="6.6" font-weight="800" fill="#86EFAC">HQ: Shillong</text><text x="617" y="59" font-size="5.3" fill="#FAEED9">AR, AS, MN, ML</text><text x="617" y="71" font-size="5.3" fill="#FAEED9">MZ, NL, TR</text><text x="617" y="84" font-size="5.6" font-weight="800" fill="#FDE68A">+ Sikkim (8)</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 10: NEC (1971) DETAIL -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 9 • North Eastern Council</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">North Eastern Council Act, 1971 &amp; Full Member List</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm space-y-1.5">
+                <p>• Established separately by the <strong class="text-gold quiz-item">North Eastern Council Act, 1971</strong> (statutory body; HQ: <strong class="text-gold">Shillong</strong>).</p>
+                <p>• <strong>8 Member States:</strong> Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, <strong class="text-gold">Sikkim</strong> <em>(NOT in Eastern Zonal Council!)</em> &amp; Tripura.</p>
+                <p class="text-cream/85 text-xs"><em><strong>Quick Comparison:</strong> <strong>Inter-State Council (Art 263)</strong> = Constitutional • Chaired by <strong>PM</strong> | <strong>Zonal Councils (1956 Act)</strong> = Statutory • Chaired by <strong>Union Home Minister</strong>.</em></p>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="sec-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (30 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Polity • Centre-State Relations &amp; Zonal Councils Master Notes</span>
+            <span class="text-cream/70">10 Modules • 4 Vector Diagrams • 30 PYQ MCQs</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. India's federal system with a strong Centre is borrowed from which Constitution?", options: ["USA", "Canada", "Australia", "UK"], answer: 1, exp: "Canada — quasi-federal structure with strong Union." },
+            { q: "2. Which Parts cover Legislative, Administrative & Financial relations respectively?", options: ["XI, XI, XII", "XI, XII, XIII", "X, XI, XII", "XII, XII, XIII"], answer: 0, exp: "Legislative (245–255, XI), Administrative (256–263, XI), Financial (268–293, XII)." },
+            { q: "3. Which clause grants Parliament 'Extra-territorial Power' (e.g., Fugitive Economic Offenders Act, 2018)?", options: ["Article 245(1)", "Article 245(2)", "Article 246A", "Article 247"], answer: 1, exp: "Art 245(2) covers Indian citizens/properties located abroad." },
+            { q: "4. Residuary legislative powers (including taxation) belong exclusively to Parliament under:", options: ["Article 246", "Article 247", "Article 248", "Article 249"], answer: 2, exp: "Matters not in State or Concurrent Lists." },
+            { q: "5. Under Article 249, Rajya Sabha must pass a resolution by what majority (valid for max 1 year)?", options: ["Simple majority", "2/3rd present & voting", "3/4th total", "Absolute majority"], answer: 1, exp: "Extendable for 1 year at a time." },
+            { q: "6. A Parliamentary law on State List under Article 250 remains effective after Emergency ends for max:", options: ["6 weeks", "3 months", "6 months", "1 year"], answer: 2, exp: "Automatically becomes inoperative after 6 months." },
+            { q: "7. Which Article empowers Parliament to enact laws to give effect to international agreements?", options: ["Article 251", "Article 252", "Article 253", "Article 254"], answer: 2, exp: "Art 252 = 2+ states request; Art 253 = international treaties." },
+            { q: "8. Under Article 254(2) [Doctrine of Repugnancy], a State Concurrent List law prevails over Central law if:", options: ["CM approves", "Reserved (Art 200) & assented by President (Art 201)", "HC approves", "Rajya Sabha passes"], answer: 1, exp: "Parliament can still override it later by a new law." },
+            { q: "9. Missing prior recommendation (e.g., Art 3 bill or Money Bill) is cured by subsequent assent under:", options: ["Article 253", "Article 254", "Article 255", "Article 256"], answer: 2, exp: "Procedural flaw does not invalidate the Act if subsequent assent is obtained." },
+            { q: "10. States cannot reject implementing parliamentary laws like CAA due to which Article?", options: ["Article 256", "Article 257", "Article 258", "Article 260"], answer: 0, exp: "Art 256 = compliance obligation; Art 257 = highways & protection of railways." },
+            { q: "11. Under Article 258(2), Parliament imposing central-law duties on state officers requires:", options: ["CM consent", "Governor consent", "NO state consent", "SC approval"], answer: 2, exp: "258(1) by Agreement needs consent; 258(2) by Law does NOT." },
+            { q: "12. Article 259 (Part B States armed forces) was repealed by which Constitutional Amendment?", options: ["7th CAA, 1956", "42nd CAA, 1976", "44th CAA, 1978", "80th CAA, 2000"], answer: 0, exp: "Abolished Part A/B state distinction." },
+            { q: "13. Under Article 262(2), Parliament may exclude SC jurisdiction over which disputes?", options: ["Tax disputes", "Inter-State river water disputes", "Boundary disputes", "Election disputes"], answer: 1, exp: "Inter-State River Water Disputes Act, 1956 & River Boards Act, 1956." },
+            { q: "14. When was the permanent Inter-State Council (Article 263) set up & on whose recommendation?", options: ["1969 • Rajmannar", "28 May 1990 • Sarkaria", "2007 • Punchhi", "1956 • States Reorg."], answer: 1, exp: "Constitutional body under Art 263; chaired by Prime Minister." },
+            { q: "15. How many Union Cabinet rank Ministers (nominated by PM) sit in the Inter-State Council?", options: ["4", "5", "6", "8"], answer: 2, exp: "PM + all State CMs + UT CMs (with Assembly) + UT Administrators + 6 Cabinet Ministers." },
+            { q: "16. Which Commission (1969) was set up specifically by the Tamil Nadu Government?", options: ["Sarkaria", "Punchhi", "Rajmannar", "Swaran Singh"], answer: 2, exp: "Rajmannar Commission (1969)." },
+            { q: "17. Which Commission recommended a fixed tenure for Governor & 6-month limit on reserved bills?", options: ["Sarkaria (1983)", "Punchhi (2007)", "Rajmannar (1969)", "Balwant Rai Mehta"], answer: 1, exp: "Punchhi Commission (2007)." },
+            { q: "18. Under Article 265 ('no tax except by authority of law'), States CANNOT tax electricity consumed by:", options: ["Private homes", "Centre & Railways", "State PSUs", "Factories"], answer: 1, exp: "Constitutional exception for Union & Railway electricity consumption." },
+            { q: "19. Duties levied by Union but collected & appropriated by States (stamp duties, medicinal excise):", options: ["Article 268", "Article 269", "Article 270", "Article 271"], answer: 0, exp: "Art 268 (except UTs)." },
+            { q: "20. Article 269A (GST on inter-State trade) was added by which Amendment?", options: ["97th CAA, 2011", "99th CAA, 2014", "100th CAA, 2015", "101st CAA, 2016"], answer: 3, exp: "101st Constitutional Amendment Act, 2016." },
+            { q: "21. Under Vertical Devolution (Article 270), what % of the central divisible pool goes to States?", options: ["32%", "41%", "45%", "50%"], answer: 1, exp: "41% collectively to States; Horizontal splits among individual States." },
+            { q: "22. Cess & Surcharge (Article 271) are shared with State Governments?", options: ["Yes, 41%", "Yes, 50%", "NO, neither is shared", "Only Cess"], answer: 2, exp: "Both are 'tax on a tax' levied by Centre for earmarked public purposes." },
+            { q: "23. Article 272 was repealed by which Constitutional Amendment?", options: ["7th CAA", "43rd CAA", "80th CAA", "101st CAA"], answer: 2, exp: "80th CAA (2000)." },
+            { q: "24. Which Article defines the calculation of 'net proceeds' (total revenue minus collection cost)?", options: ["Article 271", "Article 273", "Article 276", "Article 279"], answer: 3, exp: "Art 276 = taxes on professions/trades; Art 279 = net proceeds." },
+            { q: "25. Which Part XIII Article empowers Parliament to impose restrictions on trade, commerce & intercourse?", options: ["Article 269A", "Article 279", "Article 302", "Article 356"], answer: 2, exp: "Article 302." },
+            { q: "26. Zonal Councils are ___ bodies established under which Act?", options: ["Constitutional • Art 263", "Statutory • States Reorganisation Act, 1956", "Advisory • 1971 Act", "Judicial • 1968 Act"], answer: 1, exp: "5 Zonal Councils under 1956 Act; NOT constitutional." },
+            { q: "27. Who serves as the Chairman of every Zonal Council (and who is Vice Chairman)?", options: ["PM • Governor", "Union Home Minister • CMs by rotation (1 yr)", "President • CM", "Finance Minister • Chief Sec."], answer: 1, exp: "Inter-State Council = PM; Zonal Councils = Union Home Minister." },
+            { q: "28. Where is the Headquarters of the Central Zonal Council?", options: ["New Delhi", "Bhopal", "Prayagraj", "Lucknow"], answer: 2, exp: "CG, MP, UP, Uttarakhand." },
+            { q: "29. Sikkim is a member of which Council (HQ: Shillong)?", options: ["Eastern Zonal Council", "North Eastern Council (1971 Act)", "Central Zonal Council", "Northern Zonal Council"], answer: 1, exp: "Eastern = BR, JH, OD, WB only; Sikkim is in NEC (8 states)." },
+            { q: "30. Dadra & Nagar Haveli and Daman & Diu fall under which Zonal Council?", options: ["Northern (Delhi)", "Southern (Chennai)", "Western (Mumbai)", "Central (Prayagraj)"], answer: 2, exp: "Western = Goa, Gujarat, Maharashtra, DNH & DD." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_centre_state_relations_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#sec-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Centre_State_Relations_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

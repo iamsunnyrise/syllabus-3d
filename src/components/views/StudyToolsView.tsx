@@ -1448,6 +1448,24 @@ const GA_TOPICS: GaTopic[] = [
     summaryNote: 'Lecture 19 Complete: 11 Modules, 4 Diagrams, 30 MCQs — 6 PRI Committees, 73rd/74th/97th CAAs, Gram Nyayalaya, PESA 1996, full A–O trick, Ripon 1882, 8 ULGs, 243ZD/ZE & Co-operatives.'
   },
   {
+    id: 'ga-polity-centre-state',
+    subject: 'Polity',
+    title: 'Centre-State Relations & Zonal Councils',
+    badge: 'Chapter 14 • Master Notes',
+    chapterTag: 'Polity Masterclass',
+    htmlFile: '/study-tools-ga/polity/centre_state_relations.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#sec-quiz',
+    keyPoints: [
+      { label: '01. Legislative Relations (Part XI • 245–255)', detail: 'Canada strong-Centre model. Art 245(2) extra-territorial (FEOA 2018). 246A GST, 248 residuary, 249 RS 2/3 (1 yr), 250 Emergency (6 mos), 252–253, 254(2) Repugnancy, 255 subsequent assent.' },
+      { label: '02. Administrative & Water (Part XI • 256–262)', detail: '256 compliance (CAA), 257 highways/railways, 258(1) agreement vs 258(2) law (no consent). 259 repealed (7th CAA). 260–261. 262 Inter-State River Water Disputes Act 1956 (Cauvery, Krishna) & River Boards Act 1956.' },
+      { label: '03. Inter-State Council (263) & 3 Commissions', detail: 'Est. 28 May 1990 (PM + CMs + Admins + 6 Cabinet Min.). Rajmannar (1969 TN), Sarkaria (1983, Art 356 sparingly) & Punchhi (2007, 6-mo reserved bill limit).' },
+      { label: '04. Financial (Part XII • 264–279) & Art 302', detail: '265 no tax w/o law (Centre/Railways elec. exempt), 266–267 Funds, 268/269/269A (101st CAA), 270 Vertical 41% & Horizontal, 271 Cess/Surcharge (not shared), 272 repealed (80th CAA), 279 net proceeds, 302 trade.' },
+      { label: '05. 5 Zonal Councils (1956) & NEC (1971)', detail: 'Statutory (Home Minister chair; CM rotating 1 yr). Northern (Delhi), Southern (Chennai), Central (Prayagraj), Eastern (Kolkata — no Sikkim!), Western (Mumbai) & NEC (Shillong, 1971 Act, 8 states incl. Sikkim).' }
+    ],
+    summaryNote: 'Lecture 20 Complete: 10 Modules, 4 Diagrams, 30 MCQs — Art 245–279 & 302, FEOA 2018, Water Disputes 1956, Inter-State Council (1990), Rajmannar/Sarkaria/Punchhi, 41% Vertical Devolution & 5 Zonal Councils + NEC (1971).'
+  },
+  {
     id: 'ga1',
     subject: 'Polity',
     title: 'Most Repeated Constitutional Articles',
