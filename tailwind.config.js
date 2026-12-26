@@ -15,6 +15,9 @@ export default {
       '2xl': '1536px',
     },
     extend: {
+      opacity: {
+        '12': '0.12',
+      },
       colors: {
         // 🎨 Elite 8-Color Dynamic Palette System:
         // 1. #992BFF - Electric Purple
