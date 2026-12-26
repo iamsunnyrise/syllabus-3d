@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मौलिक अधिकार (भाग III: अनुच्छेद 12–35) — हिन्दी मास्टर नोट्स (Fundamental Rights)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय राजव्यवस्था • भाग III (अनुच्छेद 12–35)</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">मौलिक अधिकार <span class="text-gold text-sm font-semibold">(Fundamental Rights)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/polity/fundamentals.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="SAAMRO, रिट, AMU, 2026..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        मौलिक <span class="text-gold underline decoration-olive">अधिकार</span> (भाग III)
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">तीनों भाग (Part 1, 2 एवं 3) संपूर्ण संस्करण:</strong> अनुच्छेद <strong class="text-gold">12 से 35</strong>, अधित्याग/पृथक्करणीयता/आच्छादन सिद्धांत, <strong class="text-gold">शंकरी प्रसाद → केशवानंद भारती</strong>, <strong class="text-gold">SAAMRO व BNSS 163</strong>, स्वर्ण त्रिभुज (<strong class="text-gold">14, 19, 21</strong>), आर. सी. कूपर, <strong class="text-gold">हरीश राणा (2026)</strong>, सक्रिय बनाम निष्क्रिय इच्छामृत्यु, <strong class="text-gold">सबरीमाला, शायरा बानो, शिरूर मठ व AMU (2024 उत्पत्ति परीक्षण)</strong>, अनुच्छेद 31A/B/C, <strong class="text-gold">सभी 5 रिट</strong> एवं अनु. 33–35!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>12</strong> पूर्ण मॉड्यूल</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">केवल नागरिक: <strong>15,16,19,29,30</strong></div>
+                        <a href="/study-tools-ga/polity/fundamentals.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3 py-1.5 rounded-lg bg-gold text-dark font-extrabold border border-cream hover:bg-cream transition"><i class="fa-solid fa-language mr-1"></i> Read in English →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">प्रमुख त्रिक</span>
+                    <div class="space-y-2 text-xs font-bold mb-3">
+                        <div class="p-2 rounded-lg bg-gold/25 border border-olive"><span class="text-[10px] uppercase text-olive block">स्वर्ण त्रिभुज (Golden Triangle)</span>अनुच्छेद 14 • 19 • 21</div>
+                        <div class="p-2 rounded-lg bg-gold/25 border border-olive"><span class="text-[10px] uppercase text-olive block">कभी निलंबित नहीं</span>अनुच्छेद 20 एवं 21</div>
+                    </div>
+                    <a href="#quick-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> 30 प्रश्न हल करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित नेविगेशन हब</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2">
+                        <i class="fa-solid fa-compass text-gold"></i> एक नज़र में विषय <span class="text-sm text-olive font-bold">(Topics at a Glance)</span>
+                    </h2>
+                </div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">12 मॉड्यूल • 4 आरेख • 30 MCQs</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">आधार, अनु. 12–13</strong><p class="text-olive mt-1">अधित्याग, आच्छादन व चंपकम</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">संशोधन चतुष्टय</strong><p class="text-olive mt-1">1951 → 1964 → 1967 → 1973</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">अनु. 14 व अनु. 15</strong><p class="text-olive mt-1">डायसी, अनवर अली व 103वां</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">अनु. 16, PIL, 17–18</strong><p class="text-olive mt-1">मंडल, साहनी व बालाजी राघवन</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">अनु. 19 (SAAMRO)</strong><p class="text-olive mt-1">BNSS 163, राज नारायण व 66A</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">अनु. 20 व अनु. 21</strong><p class="text-olive mt-1">रतन लाल, मकबूल व जापान</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">अनु. 21 वाद व 21A</strong><p class="text-olive mt-1">कूपर, इच्छामृत्यु व 2026</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">अनु. 22 (गिरफ्तारी)</strong><p class="text-olive mt-1">22(1–7), MISA व UAPA 1967</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">अनु. 23–24 शोषण</strong><p class="text-olive mt-1">SITA/1986, बंधुआ व बाल श्रम</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-dark">अनु. 25–28 धर्म</strong><p class="text-olive mt-1">सबरीमाला, तलाक व शिरूर मठ</p></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">11</span><strong class="text-dark">अनु. 29–31 व AMU</strong><p class="text-olive mt-1">सेंट स्टीफंस व उत्पत्ति परीक्षण</p></button>
+                <button onclick="jumpToTopic('topic-12')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">12</span><strong class="text-gold">अनु. 32–35 व 5 रिट</strong><p class="text-cream/80 mt-1">SC बनाम HC, 50वां CA व सैन्य</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: BASICS, ART 12, ART 13 & CHAMPAKAM -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग 1 • आधार एवं न्यायिक समीक्षा</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">विशेषताएँ, अनुच्छेद 12, अनुच्छेद 13 एवं चंपकम दोरईराजन</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 01: 6 FUNDAMENTAL RIGHTS -->
+            <div class="pol-diagram-card mb-5">
+                <span class="pol-diagram-title"><i class="fa-solid fa-layer-group text-gold"></i> आरेख 01 • संविधान के छह मौलिक अधिकार (मूलतः 7 → 44वां संशोधन 1978)</span>
+                <svg viewBox="0 0 700 124" class="pol-diagram-svg" role="img" aria-label="छह मौलिक अधिकार: समानता 14-18, स्वतंत्रता 19-22, शोषण के विरुद्ध 23-24, धार्मिक स्वतंत्रता 25-28, सांस्कृतिक और शैक्षिक 29-30, संवैधानिक उपचार 32">
+                    <rect x="0" y="0" width="700" height="124" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="16" width="106" height="90" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/><text x="65" y="42" font-size="8.6" font-weight="800" fill="#0369A1">समानता का</text><text x="65" y="56" font-size="8.6" font-weight="800" fill="#0369A1">अधिकार</text><text x="65" y="75" font-size="6.8" font-weight="600" fill="#38370D">(Equality)</text><text x="65" y="95" font-size="10.2" font-weight="800" fill="#38370D">अनु. 14–18</text>
+                        <rect x="126" y="16" width="106" height="90" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/><text x="179" y="42" font-size="8.6" font-weight="800" fill="#92400E">स्वतंत्रता का</text><text x="179" y="56" font-size="8.6" font-weight="800" fill="#92400E">अधिकार</text><text x="179" y="75" font-size="6.8" font-weight="600" fill="#38370D">(Freedom)</text><text x="179" y="95" font-size="10.2" font-weight="800" fill="#38370D">अनु. 19–22</text>
+                        <rect x="240" y="16" width="106" height="90" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/><text x="293" y="42" font-size="8.3" font-weight="800" fill="#B91C1C">शोषण के विरुद्ध</text><text x="293" y="56" font-size="8.3" font-weight="800" fill="#B91C1C">अधिकार</text><text x="293" y="75" font-size="6.8" font-weight="600" fill="#38370D">(Exploitation)</text><text x="293" y="95" font-size="10.2" font-weight="800" fill="#38370D">अनु. 23–24</text>
+                        <rect x="354" y="16" width="106" height="90" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/><text x="407" y="42" font-size="8.3" font-weight="800" fill="#047857">धार्मिक स्वतंत्रता</text><text x="407" y="56" font-size="8.3" font-weight="800" fill="#047857">का अधिकार</text><text x="407" y="75" font-size="6.8" font-weight="600" fill="#38370D">(Religion)</text><text x="407" y="95" font-size="10.2" font-weight="800" fill="#38370D">अनु. 25–28</text>
+                        <rect x="468" y="16" width="106" height="90" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.4"/><text x="521" y="42" font-size="8.1" font-weight="800" fill="#7C3AED">सांस्कृतिक एवं</text><text x="521" y="56" font-size="8.1" font-weight="800" fill="#7C3AED">शैक्षिक अधिकार</text><text x="521" y="75" font-size="6.8" font-weight="600" fill="#38370D">(Minority)</text><text x="521" y="95" font-size="10.2" font-weight="800" fill="#38370D">अनु. 29–30</text>
+                        <rect x="582" y="16" width="106" height="90" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/><text x="635" y="42" font-size="8.3" font-weight="800" fill="#FDE68A">संवैधानिक</text><text x="635" y="56" font-size="8.3" font-weight="800" fill="#FDE68A">उपचार (5 रिट)</text><text x="635" y="75" font-size="6.8" font-weight="600" fill="#FAEED9">(Remedies)</text><text x="635" y="95" font-size="10.2" font-weight="800" fill="#FDE68A">अनु. 32</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1">
+                    <strong class="text-dark block">प्रमुख विशेषताएँ एवं महत्वपूर्ण बिंदु</strong>
+                    <p>• कानूनी रूप से प्रवर्तनीय व <strong>न्याययोग्य <span class="hi-term">(Justiciable)</span></strong> (उल्लंघन होने पर सीधे SC भी जा सकते हैं)।</p>
+                    <p>• <strong>पूर्ण नहीं हैं</strong> (सीमाएँ हैं) • <strong>'अनुलंघनीय <span class="hi-term">(Sacrosanct)</span>' या स्थायी नहीं</strong>।</p>
+                    <p>• आपातकाल में कम किए जा सकते हैं (<strong>अनुच्छेद 20 व 21 कभी निलंबित नहीं</strong>)।</p>
+                    <p>• स्रोत: <strong>संयुक्त राज्य अमेरिका के 'अधिकार पत्र' <span class="hi-term">(Bill of Rights)</span></strong>; भाग III (<strong>अनु. 12–35</strong>); <strong>राजनीतिक लोकतंत्र</strong> लागू करते हैं।</p>
+                    <p>• उपनाम: <strong class="quiz-item">'संविधान की अंतरात्मा'</strong> और <strong class="quiz-item">'भारत का अधिकार पत्र' (Magna Carta of India)</strong>।</p>
+                    <p>• <strong>7 → 6:</strong> 'संपत्ति का अधिकार' <strong>1978 में 44वें संशोधन</strong> से भाग III से हटाया गया → अब <strong>भाग XII, अनुच्छेद 300A</strong> के तहत कानूनी / <strong>संवैधानिक अधिकार</strong>।</p>
+                    <p>• <strong class="quiz-item">अधित्याग का सिद्धांत <span class="hi-term">(Doctrine of Waiver)</span>:</strong> किसी ज्ञात कानूनी अधिकार या दावे को स्वेच्छा से छोड़ देना।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 12 — 'राज्य' की परिभाषा</strong>
+                    <p>• भारत सरकार और संसद; प्रत्येक राज्य की सरकार और विधानमंडल; भारत क्षेत्र के भीतर या भारत सरकार नियंत्रण के अधीन सभी <strong>स्थानीय प्राधिकारी (पंचायतें व नगरपालिकाएँ)</strong> या <strong>अन्य प्राधिकारी</strong>।</p>
+                    <p class="p-2 rounded bg-gold/25 border border-olive font-bold text-xs">अपवाद: <span class="quiz-item">BCCI और NCERT</span> राज्य की परिभाषा के अंतर्गत <strong>नहीं</strong> आते हैं।</p>
+                    <strong class="text-dark block pt-1">अनुच्छेद 13 — असंगत / अल्पीकरण करने वाली विधियाँ</strong>
+                    <p>• <strong>पृथक्करणीयता <span class="hi-term">(Severability)</span>:</strong> पूरे कानून के बजाय केवल आपत्तिजनक विशिष्ट भाग को रद्द करना।</p>
+                    <p>• <strong>आच्छादन <span class="hi-term">(Eclipse)</span>:</strong> कानून प्रारंभ से शून्य (<em>void ab initio</em>) नहीं, बल्कि अस्थायी रूप से ग्रहण लगा हुआ।</p>
+                    <p>• <strong>13(1) [संविधान-पूर्व]:</strong> 1950 से पहले के कानून निष्क्रिय (ग्रहण लगा हुआ); संशोधन से पुनर्जीवित संभव। <strong>13(2) [संविधान-पश्चात]:</strong> 1950 के बाद के असंगत कानून जन्म से ही मृत, पुनर्जीवित नहीं। <strong>13(3):</strong> विधि = अध्यादेश, आदेश, उप-विधि, नियम, विनियम, अधिसूचना। <strong>13(4):</strong> अनु. 368 संशोधनों पर लागू नहीं (<strong>24वां संशोधन, 1971</strong> — इंदिरा गांधी कार्यकाल)।</p>
+                    <p class="text-xs font-bold">• <span class="quiz-item">मारबरी बनाम मैडिसन (1803):</span> अमेरिकी SC का ऐतिहासिक निर्णय जिसने पहली बार <strong>न्यायिक समीक्षा <span class="hi-term">(Judicial Review)</span></strong> का सिद्धांत स्थापित किया।</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-gold/15 border-2 border-dark text-xs sm:text-sm space-y-1">
+                <strong class="text-dark block">मद्रास राज्य बनाम श्रीमती चंपकम दोरईराजन (<span class="quiz-item">9 अप्रैल, 1951</span>)</strong>
+                <p>• मद्रास सरकार के <strong>सांप्रदायिक शासनादेश (Communal G.O.)</strong> जाति कोटा के कारण मेडिकल कॉलेज में प्रवेश से इनकार। मद्रास HC के बाद राज्य ने SC में अपील की।</p>
+                <p>• SC: <strong>अनुच्छेद 15(1) व 29(2)</strong> का उल्लंघन; गैर-न्यायोचित <strong>DPSP प्रवर्तनीय मौलिक अधिकारों के अधीनस्थ</strong> → आरक्षण रद्द। <strong>परिणाम:</strong> <strong>प्रथम संविधान संशोधन (1951)</strong> द्वारा <strong>अनुच्छेद 15(4)</strong> (SC/ST/पिछड़े वर्ग) जोड़ा गया।</p>
+            </div>
+        </section>
+
+        <!-- MODULE 02: AMENDABILITY QUARTET -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग 1 • संशोधन शक्ति (1951–1973)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मौलिक अधिकारों में संशोधन का क्रम (4 ऐतिहासिक मामले)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 02: AMENDABILITY TIMELINE -->
+            <div class="pol-diagram-card mb-5">
+                <span class="pol-diagram-title"><i class="fa-solid fa-gavel text-gold"></i> आरेख 02 • अनुच्छेद 368 बनाम मौलिक अधिकार विकास</span>
+                <svg viewBox="0 0 700 130" class="pol-diagram-svg" role="img" aria-label="1951 शंकरी प्रसाद, 1964 सज्जन सिंह, 1967 गोलकनाथ, 1973 केशवानंद भारती मूल ढांचा सिद्धांत">
+                    <rect x="0" y="0" width="700" height="130" rx="8" fill="#FFFDF8"/>
+                    <line x1="65" y1="56" x2="635" y2="56" stroke="#38370D" stroke-width="3"/>
+                    <g text-anchor="middle">
+                        <circle cx="92" cy="56" r="9" fill="#047857" stroke="#FFFDF8" stroke-width="2"/><text x="92" y="34" font-size="9.8" font-weight="800" fill="#047857">1951</text><text x="92" y="84" font-size="8.4" font-weight="800" fill="#38370D">शंकरी प्रसाद</text><text x="92" y="98" font-size="7.2" font-weight="600" fill="#655602">1st CA • अनु. 31A/B</text><text x="92" y="112" font-size="7.2" font-weight="700" fill="#047857">संशोधन संभव</text>
+                        <circle cx="264" cy="56" r="9" fill="#0369A1" stroke="#FFFDF8" stroke-width="2"/><text x="264" y="34" font-size="9.8" font-weight="800" fill="#0369A1">1964 (3:2)</text><text x="264" y="84" font-size="8.4" font-weight="800" fill="#38370D">सज्जन सिंह</text><text x="264" y="98" font-size="7.2" font-weight="600" fill="#655602">17वां CA बरकरार</text><text x="264" y="112" font-size="7.2" font-weight="700" fill="#0369A1">पूर्ण शक्ति (368)</text>
+                        <circle cx="436" cy="56" r="9" fill="#B91C1C" stroke="#FFFDF8" stroke-width="2"/><text x="436" y="34" font-size="9.8" font-weight="800" fill="#B91C1C">1967 (6:5)</text><text x="436" y="84" font-size="8.4" font-weight="800" fill="#38370D">आई. सी. गोलकनाथ</text><text x="436" y="98" font-size="7.2" font-weight="600" fill="#655602">बनाम पंजाब राज्य</text><text x="436" y="112" font-size="7.2" font-weight="700" fill="#B91C1C">कम नहीं कर सकती</text>
+                        <circle cx="608" cy="56" r="9" fill="#38370D" stroke="#E1A837" stroke-width="2.5"/><text x="608" y="34" font-size="9.8" font-weight="800" fill="#38370D">1973</text><text x="608" y="84" font-size="8.4" font-weight="800" fill="#38370D">केशवानंद भारती</text><text x="608" y="98" font-size="7.2" font-weight="600" fill="#655602">24/25/29वां CA</text><text x="608" y="112" font-size="7.2" font-weight="700" fill="#B45309">मूल ढांचा सिद्धांत!</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700"><strong>1. श्री शंकरी प्रसाद सिंह देव बनाम भारत संघ (1951):</strong> याचिकाकर्ता <strong>पश्चिम बंगाल के जमींदार</strong>। <strong>प्रथम संशोधन (1951)</strong> (<strong>अनु. 31A, 31B व 9वीं अनुसूची</strong>) को चुनौती दी (शिकायत: अनु. 19(1)(f) व 31 सीमित)। SC: संसद अनु. 368 के तहत मौलिक अधिकार सहित किसी भी भाग में संशोधन कर सकती है।</div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700"><strong>2. सज्जन सिंह बनाम राजस्थान राज्य (1964):</strong> <strong><span class="quiz-item">3:2 बहुमत</span></strong> से <strong>17वां संशोधन (1964)</strong> बरकरार — अनु. 368 के तहत पूर्ण शक्ति।</div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700"><strong>3. आई. सी. गोलकनाथ बनाम पंजाब राज्य (1967):</strong> <strong><span class="quiz-item">6:5 बहुमत</span></strong> से निर्णय — संसद भाग III के किसी मौलिक अधिकार को <strong>कम या सीमित नहीं</strong> कर सकती।</div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark bg-gold/15"><strong>4. केशवानंद भारती बनाम केरल राज्य (1973):</strong> केरल भूमि सुधार अधिनियम व <strong>24वें, 25वें, 29वें संशोधन</strong> को चुनौती (अनु. 14, 19(1)(f), 25, 26)। SC: अनु. 368 से संशोधन संभव, बशर्ते <strong class="quiz-item">'मूल ढांचा' <span class="hi-term">(Basic Structure)</span></strong> नष्ट न हो।</div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: RIGHT TO EQUALITY — ART 14 & 15 -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">समानता का अधिकार (भाग 1)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 14 (समानता) एवं अनुच्छेद 15 (भेदभाव का निषेध)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-700 space-y-2">
+                    <strong class="text-dark block">अनुच्छेद 14 — कानून के समक्ष समानता और समान संरक्षण</strong>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs border-collapse bg-cream rounded-lg overflow-hidden border border-olive">
+                            <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">कानून के समक्ष समानता</th><th class="p-2 text-left">कानून का समान संरक्षण</th></tr></thead>
+                            <tbody class="divide-y divide-olive/30 font-semibold">
+                                <tr><td class="p-2">ब्रिटेन से ली गई <strong>नकारात्मक</strong> अवधारणा</td><td class="p-2">अमेरिका से ली गई <strong>सकारात्मक</strong> अवधारणा</td></tr>
+                                <tr><td class="p-2">कानून की नजर में सभी के साथ समान व्यवहार</td><td class="p-2">समान लोगों के साथ समान व्यवहार (समता)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>• <strong>ए. वी. डायसी:</strong> 'विधि से ऊपर कोई नहीं' — कानून के शासन का मौलिक सिद्धांत।</p>
+                    <p>• <strong>अपवाद:</strong> राष्ट्रपति, विधायक/सांसद, राज्यपाल, विदेशी गणमान्य व्यक्ति।</p>
+                    <p>• <strong class="quiz-item">अनवर अली सरकार मामला (1952):</strong> अनु. 14 के तहत <strong>'तार्किक वर्गीकरण' <span class="hi-term">(Reasonable Classification)</span></strong> परीक्षण की नींव रखी।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600 space-y-1">
+                    <strong class="text-dark block">अनुच्छेद 15 — भेदभाव का निषेध</strong>
+                    <p>• <strong>15(1):</strong> केवल <strong>धर्म, मूलवंश, जाति, लिंग, जन्म स्थान</strong> के आधार पर कोई भेदभाव नहीं।</p>
+                    <p>• <strong>15(2):</strong> (a) दुकानों, सार्वजनिक भोजनालयों, होटलों व मनोरंजन स्थलों तक पहुँच; (b) कुओं, तालाबों, स्नानघाटों, सड़कों व स्थलों का उपयोग (राज्य निधि से संचालित)।</p>
+                    <p>• <strong>15(3):</strong> <strong>महिलाओं और बच्चों</strong> हेतु विशेष प्रावधान (उदा. मेट्रो में आरक्षित सीटें)।</p>
+                    <p>• <strong>15(4):</strong> SC/ST उन्नति (<strong class="quiz-item">प्रथम संशोधन, 1951</strong> — <em>चंपकम दोरईराजन</em>)।</p>
+                    <p>• <strong>15(5):</strong> शैक्षणिक संस्थानों में SEBC/SC/ST आरक्षण (<strong class="quiz-item">93वां संशोधन, 2005</strong>)।</p>
+                    <p>• <strong>15(6):</strong> आर्थिक रूप से कमजोर वर्ग <strong>(EWS) हेतु 10% तक</strong> आरक्षण (<strong class="quiz-item">103वां संशोधन, 2019</strong>)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: ART 16, COMMISSIONS, PIL, ART 17 & 18 -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">समानता का अधिकार (भाग 2)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 16, मंडल/इंदिरा साहनी, PIL, अनुच्छेद 17 एवं 18</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1">
+                    <strong class="text-dark block">अनुच्छेद 16 — सार्वजनिक रोजगार में अवसर की समानता</strong>
+                    <p>• <strong>16(1):</strong> समान अवसर। <strong>16(2):</strong> <strong>7 आधार:</strong> धर्म, मूलवंश, जाति, लिंग, <strong>वंश</strong>, जन्म स्थान, <strong>निवास</strong>।</p>
+                    <p>• <strong>16(3):</strong> संसद स्थानीय रोजगार हेतु क्षेत्र के निवासियों को प्राथमिकता दे सकती है।</p>
+                    <p>• <strong>16(4):</strong> अपर्याप्त प्रतिनिधित्व वाले पिछड़े वर्गों हेतु आरक्षण।</p>
+                    <p>• <strong>16(4A) (<span class="quiz-item">77वां संशोधन, 1995</span>):</strong> SC/ST को पदोन्नति में परिणामी वरिष्ठता के साथ आरक्षण।</p>
+                    <p>• <strong>16(4B) (<span class="quiz-item">81वां संशोधन, 2000</span>):</strong> <strong>अग्रनयन का सिद्धांत <span class="hi-term">(Carry Forward)</span></strong> — खाली आरक्षित रिक्तियाँ आगे ले जाना।</p>
+                    <p>• <strong>16(5):</strong> धार्मिक संस्थानों में उसी धर्म के कर्मचारी। <strong>16(6):</strong> लोक नियोजन में अधिकतम <strong>10% EWS</strong>।</p>
+                </div>
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1">
+                        <strong class="text-dark block">अनुच्छेद 16(4) के अधीन आयोग एवं वाद</strong>
+                        <p>• <strong>कालेलकर आयोग (1953):</strong> प्रथम पिछड़ा वर्ग आयोग (<strong>काका कालेलकर</strong>)।<br>
+                        • <strong>मंडल आयोग (1979):</strong> दूसरा पिछड़ा वर्ग आयोग (<strong>बी. पी. मंडल</strong>), <strong>OBC को 27% आरक्षण</strong>; 1990 में <strong>PM वी. पी. सिंह</strong> द्वारा लागू (वामपंथी CPI/CPM व दक्षिणपंथी BJP के बाहरी समर्थन वाली सरकार)।<br>
+                        • <strong>इंदिरा साहनी मामला (1992 — मंडल मामला):</strong> 27% OBC बरकरार, <strong>50% कुल सीमा</strong>, आरक्षण केवल प्रवेश स्तर पर (पदोन्नति में नहीं), तब का 10% EWS रद्द, और <strong>क्रीमी लेयर</strong> (OBC के संपन्न व उन्नत सदस्य) बाहर।</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl bg-dark text-gold font-semibold"><strong>जनहित याचिका (PIL):</strong> <strong>USA</strong> से ली गई • भारत में जनक: <strong class="quiz-item">न्यायमूर्ति पी. एन. भगवती</strong> • पहला रिपोर्ट किया गया मामला: <strong><em>हुसैनारा खातून बनाम बिहार राज्य</em> (1979)</strong>।</div>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1"><strong class="text-dark block">अनुच्छेद 17 — अस्पृश्यता का उन्मूलन</strong><p><strong>राज्य व निजी व्यक्ति दोनों</strong> पर प्रतिबंध। संविधान में 'अस्पृश्यता' शब्द <strong>परिभाषित नहीं</strong>। 1976 में <em>अस्पृश्यता (अपराध) अधिनियम 1955</em> को <strong class="quiz-item">नागरिक अधिकार संरक्षण अधिनियम 1955</strong> द्वारा प्रतिस्थापित किया गया।</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1"><strong class="text-dark block">अनुच्छेद 18 — उपाधियों का उन्मूलन</strong><p><strong>सैन्य या शैक्षणिक</strong> उपाधि छोड़कर अन्य नहीं (जैसे महाराजा, राय बहादुर)। नागरिक विदेशी उपाधि स्वीकार नहीं करेगा; लाभ का पद धारण करने वाला व्यक्ति <strong>राष्ट्रपति की सहमति</strong> के बिना नहीं। नागरिक पुरस्कार <strong>अलंकरण हैं, उपाधि नहीं</strong> (<em><span class="quiz-item">बालाजी राघवन बनाम भारत संघ</span>, 1996</em>)।</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: ARTICLE 19 — SAAMRO, BNSS 163 & JUDGMENTS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">स्वतंत्रता का अधिकार (भाग 1)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 19 ("SAAMRO"), BNSS 163 एवं प्रमुख निर्णय</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                        <thead><tr class="bg-dark text-gold"><th class="p-2 text-center w-12">ट्रिक</th><th class="p-2 text-center w-14">धारा</th><th class="p-2 text-left">19(1) विवरण (लोकतंत्र की पहचान)</th></tr></thead>
+                        <tbody class="divide-y divide-olive/30 font-semibold">
+                            <tr><td class="p-2 text-center font-extrabold">S</td><td class="p-2 text-center font-bold">(a)</td><td class="p-2">वाक् (Speech) एवं अभिव्यक्ति की स्वतंत्रता</td></tr>
+                            <tr><td class="p-2 text-center font-extrabold">A</td><td class="p-2 text-center font-bold">(b)</td><td class="p-2">शांतिपूर्वक और बिना हथियार (Arms) एकत्र होना</td></tr>
+                            <tr><td class="p-2 text-center font-extrabold">A</td><td class="p-2 text-center font-bold">(c)</td><td class="p-2">संघ, संगठन (Associations) या सहकारी समितियाँ (<em>97वां CA</em>)</td></tr>
+                            <tr><td class="p-2 text-center font-extrabold">M</td><td class="p-2 text-center font-bold">(d)</td><td class="p-2">भारत के पूरे क्षेत्र में स्वतंत्र घूमना (Move freely)</td></tr>
+                            <tr><td class="p-2 text-center font-extrabold">R</td><td class="p-2 text-center font-bold">(e)</td><td class="p-2">किसी भी भाग में निवास करना (Reside) और बसना</td></tr>
+                            <tr><td class="p-2 text-center font-extrabold">O</td><td class="p-2 text-center font-bold">(g)</td><td class="p-2">कोई भी पेशा (Occupation), व्यापार या कारोबार करना</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="mt-2 text-xs font-bold">• <em>19(1)(f) संपत्ति का अधिकार 44वें संशोधन (1978) से हटा।</em> <strong>विरोध प्रदर्शन = अंतर्निहित अधिकार</strong>, पर <strong>हड़ताल करने का अधिकार मौलिक अधिकार नहीं</strong> (कानूनी/वैधानिक अधिकार)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1.5">
+                    <strong class="text-dark block">19(2) युक्तियुक्त प्रतिबंध एवं 19(1)(b) निर्बंधन</strong>
+                    <p>• आधार: सार्वजनिक व्यवस्था, शालीनता, नैतिकता, संप्रभुता, अखंडता, मानहानि, <strong>न्यायालय की अवमानना</strong> (आदेशों की जानबूझकर अवहेलना/अनादर), <strong>विदेशी राज्य के साथ मैत्रीपूर्ण संबंध</strong> (जैसे रूस/जापान के राष्ट्राध्यक्ष)।</p>
+                    <p>• <strong>19(1)(b) निर्बंधन:</strong> <strong class="quiz-item">BNSS की धारा 163</strong> <em>(पूर्व में CrPC 144)</em> — <strong>5 या अधिक</strong> लोगों के जमावड़े / गैरकानूनी जमावड़े पर प्रतिबंध।</p>
+                    <p>• <strong>छिपे अधिकार:</strong> इंटरनेट का अधिकार (<em>अनुराधा भसीन बनाम भारत संघ, 2020</em>), सूचना का अधिकार (<em>राज नारायण बनाम UP, 1975</em>; <strong>RTI अधिनियम 2005 — सामान्य अनुरोध 30 दिन</strong>)।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border border-olive space-y-1"><strong>रोमेश थापर बनाम मद्रास राज्य:</strong> <em>'द क्रॉस रोड्स' (The Cross Roads)</em> पत्रिका पर प्रतिबंध → SC: <strong>प्रेस की स्वतंत्रता अनु. 19(1)(a) में अंतर्निहित</strong>। <strong>1st CA 1951:</strong> <strong>'लोक व्यवस्था' (Public Order)</strong> के आधार पर युक्तियुक्त निर्बंधन जोड़ा गया।</div>
+                <div class="sub-card p-4 rounded-xl border border-olive space-y-1"><strong>राज नारायण बनाम UP (1975):</strong> 1971 रायबरेली चुनाव (RPA 1951)। <strong>12 जून 1975:</strong> इलाहाबाद HC जस्टिस <strong>जगमोहन लाल सिन्हा</strong> — चुनाव शून्य + <strong>6 वर्ष अयोग्य</strong>। <strong>24 जून 1975:</strong> SC द्वारा <strong>'सशर्त रोक' (Conditional Stay)</strong> (PM बनी रहें, सदन में मतदान नहीं)।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark"><strong>श्रेया सिंघल बनाम भारत संघ (2015):</strong> <strong class="quiz-item">IT अधिनियम की धारा 66A</strong> को अनु. 19(1)(a) के उल्लंघन पर रद्द किया।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark"><strong>PUCL बनाम भारत संघ (2004):</strong> मतदाताओं को उम्मीदवारों की पृष्ठभूमि जानने / सूचना का अधिकार अनु. 19(1)(क) का हिस्सा।</div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: ARTICLE 20 & ARTICLE 21 BASICS -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">स्वतंत्रता का अधिकार (भाग 2)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 20 (दोषसिद्धि संरक्षण) एवं अनुच्छेद 21 आधार</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700 space-y-1"><strong class="text-dark block">20(1) पूर्वव्यापी कानून नहीं <span class="hi-term">(Ex-post facto)</span></strong><p>केवल <strong>दांडिक (आपराधिक) विधियों</strong> पर लागू (सिविल या कर विधियों पर नहीं)। <em><strong class="quiz-item">रतन लाल केस:</strong></em> <strong>लाभकारी कानून</strong> (जैसे <em>प्रोबेशन ऑफ ऑफेंडर्स एक्ट</em>) पुरानी तारीख से लागू हो सकते हैं!</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600 space-y-1"><strong class="text-dark block">20(2) दोहरा दंड नहीं <span class="hi-term">(No Double Jeopardy)</span></strong><p>एक अपराध हेतु दो बार दंड नहीं। <em><strong class="quiz-item">मकबूल हुसैन बनाम बॉम्बे:</strong></em> कस्टम विभाग द्वारा सोना ज़ब्त करना <strong>'न्यायिक दंड' नहीं</strong> → अदालत में मुकदमा मान्य!</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-700 space-y-1"><strong class="text-dark block">20(3) आत्म-दोषारोपण नहीं</strong><p>स्वयं के विरुद्ध गवाही हेतु बाध्य नहीं। परंतु पूछने पर <strong>रक्त का नमूना या अंगूठे का निशान</strong> देना होगा।</p></div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark text-xs sm:text-sm">
+                <strong>अनुच्छेद 21 (जीवन और व्यक्तिगत स्वतंत्रता):</strong> <strong>कानून द्वारा स्थापित प्रक्रिया</strong> के बिना वंचित नहीं (<strong class="quiz-item">जापानी संविधान से</strong>)। <strong>घोषित 7 प्रमुख अधिकार:</strong> (1) सोने का अधिकार, (2) ध्वनि प्रदूषण से मुक्ति, (3) आश्रय, (4) निजता, (5) 14 वर्ष तक निःशुल्क शिक्षा, (6) अच्छे स्वास्थ्य, (7) <strong>सार्वजनिक फांसी के विरुद्ध अधिकार</strong>। • <strong>अनुच्छेद 20 व 21 कभी निलंबित नहीं।</strong> • <strong>स्वर्ण त्रिभुज = अनुच्छेद 14, 19, 21।</strong>
+            </div>
+        </section>
+
+        <!-- MODULE 07: ART 21 CASES, EUTHANASIA, HARISH RANA 2026 & ART 21A -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">व्याख्या, इच्छामृत्यु व शिक्षा</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 21 वाद, हरीश राणा (2026) एवं अनुच्छेद 21(A)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 03: GOLDEN TRIANGLE & ART 21 -->
+            <div class="pol-diagram-card mb-5">
+                <span class="pol-diagram-title"><i class="fa-solid fa-triangle-exclamation text-gold"></i> आरेख 03 • अनुच्छेद 21 विस्तार समयरेखा (1950 → 2026)</span>
+                <svg viewBox="0 0 700 126" class="pol-diagram-svg" role="img" aria-label="1950 ए के गोपालन से 1970 आर सी कूपर से 1978 मेनका गांधी से 2017 पुट्टस्वामी से 2026 हरीश राणा तक">
+                    <rect x="0" y="0" width="700" height="126" rx="8" fill="#FFFDF8"/>
+                    <line x1="60" y1="54" x2="640" y2="54" stroke="#38370D" stroke-width="2.8"/>
+                    <g text-anchor="middle">
+                        <circle cx="82" cy="54" r="8" fill="#B91C1C" stroke="#FFFDF8" stroke-width="2"/><text x="82" y="34" font-size="9.2" font-weight="800" fill="#B91C1C">1950</text><text x="82" y="79" font-size="8.2" font-weight="800" fill="#38370D">ए. के. गोपालन</text><text x="82" y="93" font-size="7" font-weight="600" fill="#655602">संकीर्ण (जापान)</text>
+                        <circle cx="216" cy="54" r="8" fill="#B45309" stroke="#FFFDF8" stroke-width="2"/><text x="216" y="34" font-size="9.2" font-weight="800" fill="#B45309">1970 (10:1)</text><text x="216" y="79" font-size="8.2" font-weight="800" fill="#38370D">आर. सी. कूपर</text><text x="216" y="93" font-size="7" font-weight="600" fill="#655602">14 बैंक राष्ट्रीयकरण</text>
+                        <circle cx="350" cy="54" r="8" fill="#047857" stroke="#FFFDF8" stroke-width="2"/><text x="350" y="34" font-size="9.2" font-weight="800" fill="#047857">1978</text><text x="350" y="79" font-size="8.2" font-weight="800" fill="#38370D">मेनका गांधी</text><text x="350" y="93" font-size="7" font-weight="600" fill="#655602">उचित प्रक्रिया (USA)</text>
+                        <circle cx="484" cy="54" r="8" fill="#0369A1" stroke="#FFFDF8" stroke-width="2"/><text x="484" y="34" font-size="9.2" font-weight="800" fill="#0369A1">2017</text><text x="484" y="79" font-size="8.2" font-weight="800" fill="#38370D">के. एस. पुट्टस्वामी</text><text x="484" y="93" font-size="7" font-weight="600" fill="#655602">निजता का अधिकार</text>
+                        <circle cx="618" cy="54" r="8" fill="#38370D" stroke="#E1A837" stroke-width="2.2"/><text x="618" y="34" font-size="9.2" font-weight="800" fill="#38370D">2026</text><text x="618" y="79" font-size="8.2" font-weight="800" fill="#38370D">हरीश राणा</text><text x="618" y="93" font-size="7" font-weight="600" fill="#655602">सम्मान से मृत्यु</text>
+                    </g>
+                    <text x="350" y="114" text-anchor="middle" font-size="7.8" font-weight="800" fill="#8D7A02">स्वर्ण त्रिभुज (GOLDEN TRIANGLE):  अनुच्छेद 14  •  अनुच्छेद 19  •  अनुच्छेद 21</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border border-olive space-y-1"><strong>आर. सी. कूपर (1970 — बैंक राष्ट्रीयकरण):</strong> 1969 में 14 निजी वाणिज्यिक बैंकों का राष्ट्रीयकरण। सेंट्रल बैंक ऑफ इंडिया के शेयरधारक रुस्तम कावासजी कूपर की याचिका। SC (1970): 1969 अधिनियम असंवैधानिक (10:1, प्रभाव परीक्षण); 25वें CA (1971) द्वारा 'मुआवज़ा' → 'राशि' किया गया।</div>
+                <div class="sub-card p-4 rounded-xl border border-olive space-y-1"><strong>मेनका गांधी (1978), पुट्टस्वामी (2017) व एम. सी. मेहता:</strong> गोपालन का संकीर्ण रुख पलटा → अमेरिकी <strong>'कानून की उचित प्रक्रिया'</strong> / नैसर्गिक न्याय (विदेश यात्रा, स्वास्थ्य, आश्रय, त्वरित सुनवाई, सूचना, नींद, बिजली, गोपनीयता)। <em>पुट्टस्वामी ("गोपनीयता का पितामह")</em> ने निजता को अभिन्न अंग माना (<em>खड़क सिंह 1962 का रुख बदला</em>)। <strong>एम. सी. मेहता:</strong> प्रदूषण मुक्त वातावरण व <strong>पूर्ण दायित्व सिद्धांत (1987)</strong>।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark"><strong>जोसेफ शाइन बनाम भारत संघ (2018):</strong> व्यभिचार (Adultery) अपराध मुक्त; <strong>IPC धारा 497</strong> रद्द।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark"><strong>नवतेज सिंह जोहर (2018):</strong> <strong>IPC धारा 377</strong> आंशिक रूप से रद्द; समलैंगिकता अपराध मुक्त (LGBTQ+ गरिमा व निजता)।</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1">
+                    <strong class="text-dark block">मरने के अधिकार पर बहस व अन्य अनु. 21 वाद</strong>
+                    <p>• <em>मारुति श्रीपति दुबल (1978)</em> व <em>पी. रथिनम (1994)</em>: मरने का अधिकार जीवन का हिस्सा → <strong><em>ज्ञान कौर (1996)</em></strong> में खारिज।<br>
+                    • <em>अरुणा रामचंद्र शानबाग (2011)</em>: निष्क्रिय इच्छामृत्यु वैध।<br>
+                    • <em>कॉमन कॉज (2018)</em>: निष्क्रिय इच्छामृत्यु एवं <strong>लिविंग विल</strong> मान्य।<br>
+                    • <strong class="quiz-item">हरीश राणा बनाम भारत संघ (2026):</strong> स्थायी अचेतन मरीज — <strong>सम्मान के साथ मरने का अधिकार</strong> (न्यायमूर्ति <strong>जे. बी. पारदीवाला</strong> व <strong>के. वी. विश्वनाथन</strong>)।<br>
+                    • <em>ओल्गा टेलिस (1985):</em> आजीविका • <em>हुसैनारा खातून (1979):</em> त्वरित सुनवाई।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">सक्रिय बनाम निष्क्रिय इच्छामृत्यु <span class="hi-term">(Euthanasia)</span></strong>
+                    <p>• <strong>सक्रिय इच्छामृत्यु <span class="hi-term">(Active)</span>:</strong> डॉक्टर द्वारा जानबूझकर घातक इंजेक्शन (Lethal Injection) देना → भारत में <strong>पूरी तरह अवैध (Illegal)</strong>; <strong>BNS</strong> के तहत हत्या या आत्महत्या के लिए उकसाने का अपराध।</p>
+                    <p>• <strong>निष्क्रिय इच्छामृत्यु <span class="hi-term">(Passive)</span>:</strong> <strong>PVS (परमानेंट वेजिटेटिव स्टेट)</strong> मरीज से वेंटिलेटर/ऑक्सीजन/फीडिंग ट्यूब (Life Support) हटाना → भारत में <strong>वैध (Legal)</strong>।</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm">
+                <strong class="text-gold">अनुच्छेद 21(A) — शिक्षा का अधिकार:</strong> <strong class="text-gold quiz-item">86वें संविधान संशोधन अधिनियम, 2002</strong> द्वारा जोड़ा गया (<strong>6 से 14 वर्ष</strong> के बच्चों हेतु मुफ्त और अनिवार्य शिक्षा; पहले <strong>DPSP अनुच्छेद 45</strong> में)। पूर्व विस्तार: <em>मोहिनी जैन बनाम कर्नाटक (1992)</em> एवं <em>उन्नीकृष्णन बनाम आंध्र प्रदेश (1993)</em>।
+            </div>
+        </section>
+
+        <!-- MODULE 08: ARTICLE 22 — ARREST, DETENTION & UAPA -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग 3 • अनुच्छेद 22</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">गिरफ्तारी और निरोध से संरक्षण, न्यायिक हिरासत एवं UAPA</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1">
+                    <p>• <strong>22(1):</strong> अपनी पसंद के कानूनी व्यवसायी से परामर्श व बचाव का अधिकार।</p>
+                    <p>• <strong>22(2):</strong> <strong>24 घंटे के भीतर (यात्रा समय छोड़कर)</strong> निकटतम मजिस्ट्रेट के सामने पेश।</p>
+                    <p>• <strong>22(3):</strong> खंड (1) व (2) <strong>शत्रु अन्यदेशीय (Enemy Aliens)</strong> और <strong>निवारक निरोध</strong> पर लागू नहीं।</p>
+                    <p>• <strong>22(4):</strong> निवारक निरोध <strong class="quiz-item">तीन महीने</strong> से अधिक नहीं (सलाहकार बोर्ड की अनुमति के बिना)।</p>
+                    <p>• <strong>22(5):</strong> निरोध के आधारों की सूचना व प्रतिवेदन देने का अवसर।</p>
+                    <p>• <strong>22(7):</strong> संसद परिस्थितियाँ व अधिकतम अवधि तय कर सकती है (उदा. <strong>MISA — मीसा, 1971</strong>)।</p>
+                </div>
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>दंडात्मक निरोध</strong> <em>(अपराध के बाद ट्रायल/दंड)</em> बनाम <strong>निवारक निरोध</strong> <em>(संभावित अपराध रोकने हेतु केवल संदेह पर)</em>। • <strong>अनु. 20</strong> = दोषसिद्धि संरक्षण बनाम <strong>अनु. 22</strong> = गिरफ्तारी व निरोध संरक्षण।</div>
+                    <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>न्यायिक हिरासत <span class="hi-term">(Judicial Custody)</span>:</strong> आरोपी को अदालत के आदेश से मजिस्ट्रेट की देखरेख में जेल में रखा जाता है; पूछताछ हेतु अदालत की अनुमति आवश्यक।</div>
+                    <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark"><strong>UAPA, 1967:</strong> गैर-कानूनी गतिविधियां (रोकथाम) अधिनियम। <em>उमर खालिद व शरजील इमाम</em> की गिरफ्तारी दंडात्मक निरोध (UAPA 1967) के अधीन हुई → 3 माह की अभिरक्षा का नियम लागू नहीं।</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: ART 23–24 EXPLOITATION -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">शोषण के विरुद्ध अधिकार</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 23 (मानव तस्करी/बेगार) एवं अनुच्छेद 24 (बाल श्रम)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1"><strong class="text-dark block">अनुच्छेद 23 — मानव तस्करी व जबरन श्रम (बेगार) का निषेध</strong><p>• <strong>अपवाद:</strong> राज्य अनिवार्य सेवा हेतु बाध्य कर सकता है (उदा. युद्ध के दौरान)।<br>• प्रमुख कानून: <strong>बंधुआ मजदूरी (उन्मूलन) अधिनियम, 1976</strong>; <strong>न्यूनतम मजदूरी अधिनियम, 1948</strong>; <strong>महिलाओं और बच्चों का अनैतिक व्यापार (रोकथाम) अधिनियम, 1956</strong> (मूल रूप से <strong>SITA</strong>; दायरा व्यापक करने हेतु <strong>1986</strong> में नाम बदला व संशोधन हुआ)।</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1"><strong class="text-dark block">अनुच्छेद 24 — खतरनाक स्थानों पर बाल श्रम प्रतिबंध</strong><p>• <strong>14 वर्ष से कम आयु</strong> के बच्चों को कारखानों, खदानों या खतरनाक व्यवसायों में नियोजित नहीं किया जाएगा <em>(स्कूल समय के अलावा सुरक्षित स्थानों पर काम कर सकते हैं)</em>।<br>• <strong>बाल एवं किशोर श्रम (निषेध और विनियमन) अधिनियम, 1986</strong>।</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 10: ART 25–28 RELIGION -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">धार्मिक स्वतंत्रता का अधिकार</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 25–28 एवं सबरीमाला, शिरूर मठ, शायरा बानो</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1"><strong class="text-dark block">अनुच्छेद 25 — 4 मूल स्वतंत्रताएँ</strong><p><strong>25(1):</strong> <strong>सार्वजनिक व्यवस्था, नैतिकता व स्वास्थ्य</strong> के अधीन। <strong>25(2):</strong> राज्य धार्मिक प्रथाओं को विनियमित कर सकता है।<br>• <strong>अंतःकरण <span class="hi-term">(Conscience)</span>:</strong> आंतरिक/आध्यात्मिक संबंध। • <strong>मानना <span class="hi-term">(Profess)</span>:</strong> सार्वजनिक स्वीकारोक्ति। • <strong>आचरण <span class="hi-term">(Practice)</span>:</strong> पूजा-पाठ व रीति-रिवाज। • <strong>प्रचार <span class="hi-term">(Propagate)</span>:</strong> शिक्षाओं का प्रसार (<strong>बलपूर्वक/प्रलोभन धर्मांतरण शामिल नहीं</strong>)।</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 space-y-1"><strong class="text-dark block">अनुच्छेद 26, 27 एवं 28</strong><p>• <strong>अनु. 26 (सामूहिक स्वतंत्रता):</strong> (a) धार्मिक संस्थाओं की स्थापना व रखरखाव; (b) अपने मामलों का प्रबंधन स्वयं करना; (c) चल/अचल संपत्ति का स्वामित्व व अधिग्रहण; (d) कानून के अनुसार संपत्ति का प्रबंधन।<br>• <strong>अनु. 27:</strong> केवल <strong>कर (Tax)</strong> लगाने पर प्रतिबंध, <strong>शुल्क (Fee)</strong> पर नहीं।<br>• <strong>अनु. 28:</strong> राज्य द्वारा पूर्णतः वित्तपोषित संस्थान में कोई धार्मिक शिक्षा नहीं।</p></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border border-olive"><strong>सबरीमाला निर्णय (2018):</strong> <strong>10–50 वर्ष</strong> की महिलाओं के प्रवेश पर प्रतिबंध रद्द (<strong>4:1 बहुमत</strong>, अनु. 14 व 25)। असहमति: <strong>न्यायमूर्ति इंदु मल्होत्रा</strong>। <strong>9-न्यायाधीश पीठ</strong> को संदर्भित।</div>
+                <div class="sub-card p-4 rounded-xl border border-olive"><strong>शायरा बानो मामला (2017):</strong> 'तीन तलाक' इस्लाम का अनिवार्य/मूल हिस्सा नहीं, इसलिए अनु. 25 का संरक्षण नहीं मिला (3:2 बहुमत, 22 अगस्त 2017)।</div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15"><strong>शिरूर मठ मामला (1954):</strong> <strong class="quiz-item">अनिवार्य धार्मिक प्रथा सिद्धांत (ERP)</strong> का जन्म — निर्णय धर्म के ही सिद्धांतों व ग्रंथों के आधार पर।</div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: ART 29–30, AMU 2024 & ART 31 -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">सांस्कृतिक/शैक्षिक व संपत्ति</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 29–30, AMU (2024 उत्पत्ति परीक्षण) एवं अनुच्छेद 31</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-purple-700 space-y-1">
+                    <strong class="text-dark block">अनुच्छेद 29 एवं अनुच्छेद 30</strong>
+                    <p>• <strong>29(1):</strong> अपनी विशिष्ट <strong>भाषा, लिपि या संस्कृति</strong> संरक्षित करने का अधिकार। <strong>29(2):</strong> शैक्षणिक भेदभाव विरुद्ध संरक्षण। <em>(केवल अल्पसंख्यकों तक सीमित नहीं!)</em></p>
+                    <p>• <strong>30:</strong> विशेष रूप से <strong>धार्मिक</strong> (6: मुस्लिम, ईसाई, सिख, बौद्ध, जैन, पारसी) एवं <strong>भाषाई अल्पसंख्यकों</strong> (जैसे दिल्ली में तमिल, महाराष्ट्र में कन्नड़) हेतु। संविधान में <strong>'अल्पसंख्यक' परिभाषित नहीं</strong>।</p>
+                    <p>• <strong><em>सेंट स्टीफंस कॉलेज बनाम DU (1992):</em></strong> अल्पसंख्यक संस्थान अपने समुदाय हेतु अधिकतम <strong>50% सीटें</strong> आरक्षित कर सकता है; शेष 50% सामान्य मेरिट पर।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15 space-y-1">
+                    <strong class="text-dark block">अलीगढ़ मुस्लिम विश्वविद्यालय (AMU: 1967 → 2024)</strong>
+                    <p>• <strong>1875:</strong> <strong>सर सैयद अहमद खान</strong> ने <em>मुहम्मदन एंग्लो-ओरिएंटल (MAO) कॉलेज</em> की नींव रखी।<br>
+                    • <strong>1967 (<em>एस. अज़ीज़ बाशा</em>):</strong> 5-न्यायाधीश पीठ — ब्रिटिश 1920 अधिनियम द्वारा स्थापित होने से अल्पसंख्यक संस्थान नहीं। <strong>1981 संशोधन</strong> → <strong>2005 इलाहाबाद HC</strong> द्वारा निरस्त।<br>
+                    • <strong>2024 निर्णय (<span class="quiz-item">4:3, 7-न्यायाधीश पीठ, CJI डी. वाई. चंद्रचूड़</span>):</strong> 1967 का निर्णय पलटा; कानून द्वारा निगमित होने से अल्पसंख्यक स्वरूप नहीं खोता। <strong class="quiz-item">'उत्पत्ति परीक्षण' (Genesis Test)</strong> दिया और अंतिम 50% कोटे हेतु <strong>3-न्यायाधीश पीठ</strong> को भेजा।</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark text-xs sm:text-sm">
+                <strong>अनुच्छेद 31 (संपत्ति → <span class="quiz-item">अनु. 300A</span>, 44वां संशोधन 1978):</strong>
+                <strong>31(A) (1st CA 1951):</strong> भूमि सुधार कानूनों को अनु. 14 व 19 की चुनौती से रक्षा। &nbsp;|&nbsp;
+                <strong>31(B) (1st CA 1951):</strong> <strong>9वीं अनुसूची</strong> के कानूनों को मान्यता। &nbsp;|&nbsp;
+                <strong>31C (25वां CA 1971):</strong> <strong>अनु. 39(b) व 39(c)</strong> DPSP लागू करने वाले कानूनों की रक्षा।
+            </div>
+        </section>
+
+        <!-- MODULE 12: ART 32–35, 5 WRITS & EXCLUSIVE LISTS -->
+        <section id="topic-12" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">12</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">संवैधानिक उपचार (अनु. 32–35)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 32 बनाम 226, सभी 5 रिट एवं अनुच्छेद 33–35</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="overflow-x-auto mb-4">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">सर्वोच्च न्यायालय (अनुच्छेद 32 — "हृदय और आत्मा")</th><th class="p-2 text-left">उच्च न्यायालय (अनुच्छेद 226)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2">मौलिक अधिकार उल्लंघन पर रिट जारी करने से <strong>इनकार नहीं</strong> कर सकता।</td><td class="p-2">इनकार कर सकता है; अनु. 226 के तहत रिट स्वयं मौलिक अधिकार नहीं।</td></tr>
+                        <tr><td class="p-2">केवल <strong>मौलिक अधिकारों</strong> के प्रवर्तन हेतु।</td><td class="p-2">मौलिक + <strong>अन्य कानूनी/विधिक अधिकारों</strong> हेतु (अधिक व्यापक)।</td></tr>
+                        <tr><td class="p-2">क्षेत्राधिकार: <strong>संपूर्ण भारत</strong> (अनु. 32(4) केवल आपातकाल अनु. 358/359 में निलंबित)।</td><td class="p-2">राज्य के भीतर + <strong>अनु. 226(2)</strong> जहाँ वाद-कारण उत्पन्न हो।</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- DIAGRAM 04: 5 WRITS MATRIX -->
+            <div class="pol-diagram-card mb-5">
+                <span class="pol-diagram-title"><i class="fa-solid fa-scroll text-gold"></i> आरेख 04 • पाँच संवैधानिक रिट त्वरित मैट्रिक्स (Five Writs)</span>
+                <svg viewBox="0 0 700 132" class="pol-diagram-svg" role="img" aria-label="पांच संवैधानिक रिट: बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण, अधिकार पृच्छा">
+                    <rect x="0" y="0" width="700" height="132" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="14" width="128" height="104" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/><text x="76" y="34" font-size="8.4" font-weight="800" fill="#0369A1">बंदी प्रत्यक्षीकरण</text><text x="76" y="49" font-size="6.9" font-weight="700" fill="#38370D">"सशरीर प्रस्तुत करना"</text><text x="76" y="68" font-size="6.7" font-weight="600" fill="#0369A1">सरकारी + निजी व्यक्ति</text><text x="76" y="84" font-size="6.5" font-weight="600" fill="#655602">अवैध हिरासत के विरुद्ध</text><text x="76" y="100" font-size="6.3" font-weight="700" fill="#38370D">ADM जबलपुर केस</text>
+                        <rect x="149" y="14" width="128" height="104" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/><text x="213" y="34" font-size="8.4" font-weight="800" fill="#047857">परमादेश (Mandamus)</text><text x="213" y="49" font-size="6.9" font-weight="700" fill="#38370D">"हम आदेश देते हैं"</text><text x="213" y="68" font-size="6.7" font-weight="600" fill="#047857">अनिवार्य कर्तव्य पालन</text><text x="213" y="84" font-size="6.4" font-weight="600" fill="#655602">राष्ट्रपति/राज्यपाल नहीं</text><text x="213" y="100" font-size="6.3" font-weight="700" fill="#38370D">निजी व्यक्ति पर नहीं</text>
+                        <rect x="286" y="14" width="128" height="104" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/><text x="350" y="34" font-size="8.4" font-weight="800" fill="#B91C1C">प्रतिषेध (Prohibition)</text><text x="350" y="49" font-size="6.9" font-weight="700" fill="#38370D">"निषेध करना"</text><text x="350" y="68" font-size="6.7" font-weight="600" fill="#B91C1C">निचली अदालत रोकना</text><text x="350" y="84" font-size="6.5" font-weight="600" fill="#655602">न्यायिक व अर्ध-न्यायिक</text><text x="350" y="100" font-size="6.3" font-weight="700" fill="#38370D">प्रशासनिक/विधायी नहीं</text>
+                        <rect x="423" y="14" width="128" height="104" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/><text x="487" y="34" font-size="8.4" font-weight="800" fill="#92400E">उत्प्रेषण (Certiorari)</text><text x="487" y="49" font-size="6.9" font-weight="700" fill="#38370D">"प्रमाणित किया जाना"</text><text x="487" y="68" font-size="6.7" font-weight="600" fill="#92400E">स्थानांतरित / आदेश रद्द</text><text x="487" y="84" font-size="6.4" font-weight="600" fill="#655602">1991: + प्रशासनिक निकाय</text><text x="487" y="100" font-size="6.3" font-weight="700" fill="#38370D">निजी/विधायी पर नहीं</text>
+                        <rect x="560" y="14" width="128" height="104" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="624" y="34" font-size="8.4" font-weight="800" fill="#FDE68A">अधिकार पृच्छा</text><text x="624" y="49" font-size="6.9" font-weight="700" fill="#FAEED9">"किस अधिकार से"</text><text x="624" y="68" font-size="6.7" font-weight="600" fill="#86EFAC">सार्वजनिक पद चुनौती</text><text x="624" y="84" font-size="6.4" font-weight="600" fill="#FAEED9">कोई भी नागरिक दायर</text><text x="624" y="100" font-size="6.3" font-weight="700" fill="#FDE68A">निजी/मंत्री पद नहीं</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनुच्छेद 33 (50वां संशोधन, 1984):</strong> सशस्त्र बलों, पुलिस और खुफिया एजेंसियों के सदस्यों के मौलिक अधिकारों को प्रतिबंधित करने का संसद को अधिकार।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनुच्छेद 34 (सैन्य शासन — यूके से):</strong> किसी क्षेत्र में सैन्य शासन लागू होने पर मौलिक अधिकारों पर प्रतिबंध।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-dark text-gold border border-gold"><strong>अनु. 35 व विशेष सूची:</strong> संसद को विशेष विधायी शक्ति: <strong>16(3), 17, 23, 32(3), 33, 34</strong>। <strong>केवल भारतीय नागरिकों को:</strong> <strong class="quiz-item">अनु. 15, 16, 19, 29, 30</strong>।</div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अपनी तैयारी जाँचें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (30 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नया नोट</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">एक्सपोर्ट</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय राजव्यवस्था • मौलिक अधिकार (अनु. 12–35) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">12 मॉड्यूल • 4 वेक्टर आरेख • 30 PYQ MCQs</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. अनुच्छेद 12 में 'राज्य' की परिभाषा के अंतर्गत कौन-से निकाय नहीं आते?", options: ["पंचायतें व नगरपालिकाएँ", "संसद व राज्य विधानमंडल", "BCCI एवं NCERT", "सार्वजनिक क्षेत्र के बैंक"], answer: 2, exp: "BCCI और NCERT अनुच्छेद 12 के तहत 'राज्य' की परिभाषा में नहीं आते।" },
+            { q: "2. किस अमेरिकी SC मामले ने पहली बार न्यायिक समीक्षा (Judicial Review) का सिद्धांत स्थापित किया?", options: ["रो बनाम वेड", "मारबरी बनाम मैडिसन (1803)", "ब्राउन बनाम बोर्ड", "मिरांडा बनाम एरिज़ोना"], answer: 1, exp: "मारबरी बनाम मैडिसन (1803) ने पहली बार न्यायिक समीक्षा स्थापित की।" },
+            { q: "3. कौन-सा खंड कहता है कि अनु. 13 अनुच्छेद 368 के संशोधनों पर लागू नहीं होगा (24वां CA 1971)?", options: ["13(1)", "13(2)", "13(3)", "13(4)"], answer: 3, exp: "13(1)=संविधान-पूर्व आच्छादन; 13(2)=संविधान-पश्चात शून्य; 13(4)=24वां संशोधन 1971।" },
+            { q: "4. चंपकम दोरईराजन (9 अप्रैल 1951) के निर्णय के बाद कौन-सा संशोधन लाया गया?", options: ["1st CA 1951 (अनु. 15(4))", "7वां CA 1956", "24वां CA 1971", "44वां CA 1978"], answer: 0, exp: "अनु. 15(1) व 29(2) का उल्लंघन; संसद ने प्रथम संशोधन (1951) से अनु. 15(4) जोड़ा।" },
+            { q: "5. सज्जन सिंह (1964) एवं गोलकनाथ (1967) में बहुमत अनुपात क्रमशः था:", options: ["5:4 व 7:6", "3:2 व 6:5", "4:3 व 10:1", "3:2 व 4:1"], answer: 1, exp: "सज्जन सिंह (1964) = 3:2 बहुमत; गोलकनाथ (1967) = 6:5 बहुमत।" },
+            { q: "6. अनवर अली सरकार मामला (1952) ने अनु. 14 के तहत किस परीक्षण की नींव रखी?", options: ["उत्पत्ति परीक्षण", "प्रभाव परीक्षण", "तार्किक वर्गीकरण परीक्षण", "ERP सिद्धांत"], answer: 2, exp: "अनवर अली सरकार (1952) = अनु. 14 में 'तार्किक वर्गीकरण' परीक्षण।" },
+            { q: "7. अनुच्छेद 15(6) एवं 16(6) में 10% EWS आरक्षण किस संशोधन से जोड़ा गया?", options: ["77वां CA 1995", "81वां CA 2000", "93वां CA 2005", "103वां CA 2019"], answer: 3, exp: "93वां=15(5); 77वां=16(4A); 81वां=16(4B) अग्रनयन; 103वां=10% EWS।" },
+            { q: "8. दूसरा पिछड़ा वर्ग आयोग (1979) जिसने 27% OBC आरक्षण सुझाया, उसके अध्यक्ष थे:", options: ["काका कालेलकर", "बी. पी. मंडल", "फ़ज़ल अली", "एस. के. धर"], answer: 1, exp: "1st=कालेलकर (1953); 2nd=मंडल (1979), 1990 में PM वी. पी. सिंह द्वारा लागू।" },
+            { q: "9. भारत में जनहित याचिका (PIL) के जनक कौन हैं? (प्रथम मामला: हुसैनारा खातून, 1979)", options: ["जस्टिस डी. वाई. चंद्रचूड़", "न्यायमूर्ति पी. एन. भगवती", "जस्टिस इंदु मल्होत्रा", "जस्टिस एच. आर. खन्ना"], answer: 1, exp: "PIL USA से ली गई; भारत में जनक = न्यायमूर्ति पी. एन. भगवती।" },
+            { q: "10. अस्पृश्यता (अपराध) अधिनियम 1955 को नागरिक अधिकार संरक्षण अधिनियम से कब प्रतिस्थापित किया गया?", options: ["1964", "1976", "1986", "1996"], answer: 1, exp: "अनु. 17 के तहत 1976 में प्रतिस्थापित किया गया।" },
+            { q: "11. नागरिक पुरस्कार अलंकरण हैं, उपाधि नहीं — यह किस मामले में कहा गया?", options: ["बालाजी राघवन (1996)", "ओल्गा टेलिस (1985)", "PUCL (2004)", "श्रेया सिंघल (2015)"], answer: 0, exp: "बालाजी राघवन बनाम भारत संघ (1996) — अनुच्छेद 18।" },
+            { q: "12. रोमेश थापर बनाम मद्रास राज्य मामले में किस पत्रिका पर प्रतिबंध लगा था?", options: ["केसरी", "द क्रॉस रोड्स (Cross Roads)", "यंग इंडिया", "हरिजन"], answer: 1, exp: "SC ने माना प्रेस की स्वतंत्रता अनु. 19(1)(a) में अंतर्निहित है; 1st CA 1951 से लोक व्यवस्था जोड़ा गया।" },
+            { q: "13. BNSS की कौन-सी धारा (पूर्व CrPC 144) 5 या अधिक लोगों के जमावड़े पर रोक लगाती है?", options: ["धारा 66A", "धारा 163", "धारा 377", "धारा 497"], answer: 1, exp: "BNSS की धारा 163 (अनु. 19(1)(b) पर निर्बंधन)।" },
+            { q: "14. 12 जून 1975 को इंदिरा गांधी के 1971 रायबरेली चुनाव को किस जज ने शून्य घोषित किया?", options: ["जस्टिस पी. एन. भगवती", "जस्टिस जगमोहन लाल सिन्हा", "जस्टिस जे. बी. पारदीवाला", "जस्टिस के. वी. विश्वनाथन"], answer: 1, exp: "इलाहाबाद HC; 6 वर्ष अयोग्य। 24 जून 1975 को SC ने सशर्त रोक लगाई।" },
+            { q: "15. श्रेया सिंघल बनाम भारत संघ (2015) ने IT अधिनियम की किस धारा को रद्द किया?", options: ["धारा 66A", "धारा 69A", "धारा 79", "धारा 9(1-A)"], answer: 0, exp: "IT अधिनियम धारा 66A अनु. 19(1)(a) के उल्लंघन पर असंवैधानिक घोषित।" },
+            { q: "16. रतन लाल केस के अनुसार अनुच्छेद 20(1) में पूर्वव्यापी कानून कब लागू हो सकता है?", options: ["नया अपराध बनाए", "दंड बढ़ाए", "आरोपी के लिए लाभकारी हो", "शत्रु अन्यदेशीय पर"], answer: 2, exp: "लाभकारी कानून (जैसे प्रोबेशन ऑफ ऑफेंडर्स एक्ट) पुरानी तारीख से लागू हो सकता है।" },
+            { q: "17. मकबूल हुसैन मामले में कस्टम विभाग द्वारा सोना ज़ब्त करना क्या नहीं माना गया?", options: ["अपराध", "न्यायिक दंड", "वैध कार्रवाई", "अनु. 21 का विषय"], answer: 1, exp: "कस्टम कार्रवाई न्यायिक दंड नहीं है, अतः अदालत में मुकदमा अनु. 20(2) का उल्लंघन नहीं।" },
+            { q: "18. आर. सी. कूपर (1970, बैंक राष्ट्रीयकरण) के बाद किस वर्ष SC ने 1969 अधिनियम रद्द किया?", options: ["1969", "1970", "1975", "1978"], answer: 1, exp: "1970 में कूपर के पक्ष में फैसला; 1969 में 14 बैंकों का राष्ट्रीयकरण हुआ था।" },
+            { q: "19. एम. सी. मेहता ने किस वर्ष 'पूर्ण दायित्व का सिद्धांत' (Absolute Liability) दिया?", options: ["1978", "1985", "1987", "1996"], answer: 2, exp: "1987 में अनु. 21 के तहत प्रदूषण मुक्त वातावरण व पूर्ण दायित्व सिद्धांत।" },
+            { q: "20. जोसेफ शाइन (2018) व नवतेज सिंह जोहर (2018) ने किन IPC धाराओं को रद्द किया?", options: ["377 व 497", "497 व 377", "144 व 66A", "309 व 498A"], answer: 1, exp: "जोसेफ शाइन = धारा 497 (व्यभिचार); नवतेज जोहर = आंशिक धारा 377।" },
+            { q: "21. किस 5-न्यायाधीश पीठ मामले ने पी. रथिनम (1994) के फैसले को पलट दिया?", options: ["ओल्गा टेलिस (1985)", "ज्ञान कौर बनाम पंजाब (1996)", "अरुणा शानबाग (2011)", "कॉमन कॉज (2018)"], answer: 1, exp: "ज्ञान कौर (1996): जीवन के अधिकार में मरने का अधिकार शामिल नहीं।" },
+            { q: "22. हरीश राणा बनाम भारत संघ (2026) में निष्क्रिय इच्छामृत्यु की अनुमति किन जजों ने दी?", options: ["चंद्रचूड़ व मल्होत्रा", "जे. बी. पारदीवाला व के. वी. विश्वनाथन", "भगवती व सिन्हा", "बाशा व साहनी"], answer: 1, exp: "न्यायमूर्ति जे. बी. पारदीवाला व न्यायमूर्ति के. वी. विश्वनाथन द्वारा निर्णय।" },
+            { q: "23. 86वें CA (2002) से पूर्व शिक्षा का अधिकार किन दो वादों से अनु. 21 में जुड़ा?", options: ["गोपालन व मेनका", "मोहिनी जैन (1992) व उन्नीकृष्णन (1993)", "PUCL व भसीन", "रतन लाल व मकबूल"], answer: 1, exp: "अनु. 21A पहले DPSP के अनु. 45 में था; 6 से 14 वर्ष मुफ्त व अनिवार्य शिक्षा।" },
+            { q: "24. अनुच्छेद 22(4) में निवारक निरोध बिना सलाहकार बोर्ड के अधिकतम कितने माह?", options: ["1 माह", "2 माह", "3 माह", "6 माह"], answer: 2, exp: "अधिकतम 3 महीने; 22(1–2) शत्रु अन्यदेशीय व निवारक निरोध पर लागू नहीं।" },
+            { q: "25. अनैतिक व्यापार (रोकथाम) अधिनियम 1956 (मूल SITA) का नाम किस वर्ष बदला गया?", options: ["1976", "1986", "1991", "2002"], answer: 1, exp: "1986 में SITA का नाम बदलकर संशोधित किया गया (अनु. 23); बाल श्रम अधिनियम भी 1986।" },
+            { q: "26. 'अनिवार्य धार्मिक प्रथा सिद्धांत' (ERP Doctrine) किस मामले से जन्मा?", options: ["सबरीमाला", "शायरा बानो", "शिरूर मठ (1954)", "सेंट स्टीफंस"], answer: 2, exp: "शिरूर मठ (1954) = ERP का जन्म; शायरा बानो (2017) = ERP का अनुप्रयोग।" },
+            { q: "27. कौन-सा अनुच्छेद धर्म प्रचार हेतु 'कर' (Tax) लगाने पर रोक लगाता है, 'शुल्क' (Fee) पर नहीं?", options: ["अनुच्छेद 25", "अनुच्छेद 26", "अनुच्छेद 27", "अनुच्छेद 28"], answer: 2, exp: "अनुच्छेद 27 कर पर प्रतिबंध लगाता है; अनु. 28 पूर्णतः राज्य वित्तपोषित संस्थानों में धार्मिक शिक्षा पर।" },
+            { q: "28. 2024 की 7-न्यायाधीश पीठ (4:3) ने AMU मामले में 1967 बाशा निर्णय पलटकर कौन-सा परीक्षण दिया?", options: ["प्रभाव परीक्षण", "तार्किक वर्गीकरण", "उत्पत्ति परीक्षण (Genesis Test)", "मूल ढांचा"], answer: 2, exp: "CJI डी. वाई. चंद्रचूड़ की पीठ ने उत्पत्ति परीक्षण दिया और 3-न्यायाधीश पीठ को मामला भेजा।" },
+            { q: "29. 1991 के SC निर्णय से कौन-सी रिट प्रशासनिक निकायों के विरुद्ध भी जारी हो सकती है?", options: ["प्रतिषेध", "उत्प्रेषण (Certiorari)", "अधिकार पृच्छा", "परमादेश"], answer: 1, exp: "उत्प्रेषण (1991 SC निर्णय) प्रशासनिक निकायों पर भी लागू; प्रतिषेध नहीं।" },
+            { q: "30. कौन-से मौलिक अधिकार केवल भारतीय नागरिकों को उपलब्ध हैं (विदेशियों को नहीं)?", options: ["14, 20, 21, 25", "15, 16, 19, 29, 30", "17, 18, 23, 24", "21A, 22, 26, 32"], answer: 1, exp: "केवल नागरिक: अनु. 15, 16, 19, 29, 30। संसद की विशेष शक्ति: 16(3), 17, 23, 32(3), 33, 34।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_fundamental_rights_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Fundamental_Rights_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>

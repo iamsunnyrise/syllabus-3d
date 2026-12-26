@@ -1279,6 +1279,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 05 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/fundamentals.html',
+    htmlFileHi: '/study-tools-ga/polity/fundamentals_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/fundamentals.jpg',
     quizAnchor: '#quick-quiz',
