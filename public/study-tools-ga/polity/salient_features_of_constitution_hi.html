@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>संविधान की प्रमुख विशेषताएँ — हिन्दी मास्टर नोट्स (Salient Features of Constitution)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय राजव्यवस्था • अध्याय 02</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">प्रमुख विशेषताएँ <span class="text-gold text-sm font-semibold">(Salient Features)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/polity/salient_features_of_constitution.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="अनुसूचियाँ, 42वां, नेसेट, TEARS..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        संविधान की <span class="text-gold underline decoration-olive">प्रमुख विशेषताएँ</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        395 → 448 अनुच्छेद, <strong class="text-gold">जोड़े गए 4 भाग (IV-A, IX-A, IX-B, XIV-A)</strong> व 7वां भाग निरस्त, लिखित बनाम अलिखित (UK, इज़राइल/नेसेट), <strong class="text-gold">संघवाद (कनाडा)</strong> एवं 4 विद्वानों की टिप्पणियाँ, संघीय बनाम एकात्मक विशेषताएँ, <strong class="text-gold">सरकार के 3 अंग</strong>, <strong class="text-gold">सभी 12 अनुसूचियाँ</strong> (बोडो परिषद 46, 5 परिस्थितियाँ, अनुच्छेद 254(1), 42वां संशोधन, आई. आर. कोएल्हो 2007) एवं <strong class="text-gold">"TEARS OF OLD PM"</strong>!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">अनुसूचियाँ: <strong>1 से 12</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">भाषाएँ: <strong>14 → 22</strong></div>
+                        <a href="/study-tools-ga/polity/salient_features_of_constitution.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3 py-1.5 rounded-lg bg-gold text-dark font-extrabold border border-cream hover:bg-cream transition"><i class="fa-solid fa-language mr-1"></i> Read in English →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-scroll"></i>
+                    </div>
+                    <h3 class="font-extrabold text-lg text-dark">अध्याय 02 • राजव्यवस्था</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">संरचना एवं अनुसूचियाँ</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">संघ सूची</span><span class="text-sm font-extrabold">97 → 100</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">राज्य सूची</span><span class="text-sm font-extrabold">66 → 61</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">समवर्ती सूची</span><span class="text-sm font-extrabold">47 → 52</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">कुल भाग</span><span class="text-sm font-extrabold">22 → 25</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में विषय <span class="text-sm text-olive font-bold">(Topics at a Glance)</span></h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 3 आरेख + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">सबसे लंबा व 4 जोड़े गए भाग</h3><p class="text-xs text-olive mt-1">395→448, लिखित/अलिखित व नेसेट</p></div></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">संघवाद व विद्वान टिप्पणियाँ</h3><p class="text-xs text-olive mt-1">त्रिस्तरीय सरकार आरेख + 4 कथन</p></div></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">संघीय बनाम एकात्मक व 3 अंग</h3><p class="text-xs text-olive mt-1">7-पंक्ति तालिका, UK/USA व आरेख</p></div></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">अनुसूची 1–6 एवं ADC</h3><p class="text-xs text-olive mt-1">TAC (20), ATM² व बोडो परिषद (46)</p></div></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">अनुसूची 7: संघ/राज्य व 5 शर्तें</h3><p class="text-xs text-olive mt-1">अनुच्छेद 249, 250, 252, 253 व 356</p></div></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">समवर्ती, 42वां व अवशिष्ट सूची</h3><p class="text-xs text-olive mt-1">अनुच्छेद 254(1) व 5 हस्तांतरित विषय</p></div></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">अनुसूची 8–12 व कोएल्हो मामला</h3><p class="text-xs text-olive mt-1">21वां/71वां/92वां/96वां, 29 व 18 विषय</p></div></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><div><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">TEARS OF OLD PM मास्टर ग्रिड</h3><p class="text-xs text-olive mt-1">12-टाइल SVG + त्वरित पुनरावृत्ति सूची</p></div></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न — हिन्दी + मुख्य अंग्रेज़ी शब्द)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर, जोड़े गए भाग, संघवाद टिप्पणियाँ, अनुसूचियाँ 1–12 व संशोधन</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: LENGTHIEST, 4 ADDED PARTS & WRITTEN VS UNWRITTEN -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">मूल पहचान <span class="hi-term">(Core Identity)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">सबसे लंबा लिखित संविधान एवं जोड़े गए 4 भाग</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark mb-4 text-xs sm:text-sm space-y-1.5">
+                <p>• भारतीय संविधान विश्व का <strong>सबसे लंबा लिखित संविधान <span class="hi-term">(Lengthiest Written Constitution)</span></strong> है।</p>
+                <p>• <strong>मूल संविधान में (1950):</strong> <strong>395 अनुच्छेद, 22 भाग, 8 अनुसूचियाँ</strong> &nbsp;|&nbsp; <strong>वर्तमान में:</strong> <strong>448 अनुच्छेद, 25 भाग, 12 अनुसूचियाँ</strong>।</p>
+                <p>• <strong>लचीलापन और कठोरता का मिश्रण <span class="hi-term">(Mix of Rigidity &amp; Flexibility)</span>:</strong> भारतीय संविधान के कुछ हिस्सों को <em>साधारण बहुमत (Simple Majority)</em> द्वारा संशोधित किया जा सकता है (लचीला) और कुछ के लिए <em>विशेष बहुमत (Special Majority)</em> की आवश्यकता होती है (कठोर)।</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">संशोधनों (CA) से जोड़े गए 4 भाग <span class="hi-term">(4 Added Parts)</span></strong>
+                    <p>• <strong>भाग IV-A:</strong> मौलिक कर्तव्य <span class="hi-term">(Fundamental Duties)</span> — <span class="quiz-item">42वां संशोधन अधिनियम, 1976</span><br>
+                    • <strong>भाग IX-A:</strong> नगरपालिकाएं <span class="hi-term">(Municipalities)</span> — <span class="quiz-item">74वां संशोधन अधिनियम, 1992</span><br>
+                    • <strong>भाग IX-B:</strong> सहकारी समितियां <span class="hi-term">(Co-operative Societies)</span> — <span class="quiz-item">97वां संशोधन अधिनियम, 2011</span><br>
+                    • <strong>भाग XIV-A:</strong> अधिकरण <span class="hi-term">(Tribunals)</span> — <span class="quiz-item">42वां संशोधन अधिनियम, 1976</span></p>
+                    <p class="p-2 rounded bg-gold/25 border border-olive/50 text-xs font-bold">निरस्त भाग: <strong>7वें संविधान संशोधन (CA) 1956</strong> द्वारा <strong>7वां भाग</strong> निरस्त कर दिया गया।</p>
+                </div>
+                <div class="space-y-3">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                            <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">लिखित संविधान (Written)</th><th class="p-2 text-left">अलिखित संविधान (Unwritten)</th></tr></thead>
+                            <tbody class="divide-y divide-olive/30 font-semibold">
+                                <tr><td class="p-2">व्यवस्थित रूप में संकलित और संरचित</td><td class="p-2">संरचित नहीं</td></tr>
+                                <tr><td class="p-2">औपचारिक रूप से गठित</td><td class="p-2">औपचारिक रूप से गठित नहीं</td></tr>
+                                <tr><td class="p-2">संशोधन करना आसान नहीं</td><td class="p-2">संशोधन करना आसान</td></tr>
+                                <tr><td class="p-2 font-bold">उदाहरण: भारत</td><td class="p-2 font-bold">उदाहरण: ब्रिटेन (UK), इज़राइल</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="p-2.5 rounded-lg bg-dark text-gold text-xs font-bold">अतिरिक्त तथ्य: इज़राइल की संसद का नाम <span class="quiz-item">नेसेट / कनेसेट <span class="hi-term">(Knesset)</span></span> है, जो एक <strong>एकसदनीय विधायिका <span class="hi-term">(Unicameral Legislature)</span></strong> है।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: FEDERALISM & SCHOLAR QUOTES -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">एक से अधिक स्तर की सरकार <span class="hi-term">(Federalism)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">संघवाद एवं भारतीय अर्ध-संघवाद पर टिप्पणियाँ</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 01: THREE-TIER GOVERNMENT -->
+            <div class="pol-diagram-card mb-5">
+                <span class="pol-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> आरेख 01 • भारत में त्रिस्तरीय सरकार (Three-Tier Government)</span>
+                <svg viewBox="0 0 700 138" class="pol-diagram-svg" role="img" aria-label="भारत में त्रिस्तरीय सरकार: संघ या केंद्र, राज्य, और स्थानीय निकाय पंचायत या नगर निगम">
+                    <rect x="0" y="0" width="700" height="138" rx="8" fill="#FFFDF8"/>
+                    <rect x="180" y="10" width="340" height="30" rx="8" fill="#38370D"/>
+                    <text x="350" y="30" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">भारत में त्रिस्तरीय सरकार मौजूद है</text>
+                    <path d="M350,40 V55 H115 V68 M350,55 V68 M350,55 H578 V68" stroke="#B91C1C" stroke-width="2.2" fill="none"/>
+
+                    <rect x="20" y="68" width="190" height="58" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+                    <text x="115" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#0369A1">संघ / केंद्र (Union)</text>
+                    <text x="115" y="111" text-anchor="middle" font-size="8.4" font-weight="600" fill="#38370D">भारत की संसद (Parliament)</text>
+
+                    <rect x="255" y="68" width="190" height="58" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+                    <text x="350" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">राज्य (States)</text>
+                    <text x="350" y="111" text-anchor="middle" font-size="8.4" font-weight="600" fill="#38370D">राज्य विधानमंडल (Legislature)</text>
+
+                    <rect x="476" y="68" width="204" height="58" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                    <text x="578" y="92" text-anchor="middle" font-size="10.8" font-weight="800" fill="#047857">स्थानीय निकाय (Local)</text>
+                    <text x="578" y="111" text-anchor="middle" font-size="8.4" font-weight="700" fill="#38370D">पंचायत या नगर निगम</text>
+                </svg>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-4">• संघीय व्यवस्था के तहत, राज्य केवल संघीय सरकार के प्रतिनिधि नहीं होते, बल्कि वे <strong>संविधान से भी अपनी अधिकारिता प्राप्त करते हैं</strong>। भारत में <strong>मजबूत केंद्र / एकात्मक प्रकृति वाली संघात्मक व्यवस्था</strong> है (स्रोत: <strong class="quiz-item">कनाडा <span class="hi-term">(Canada)</span></strong>)।</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dashed border-olive"><strong class="text-dark block">अर्ध-संघवाद <span class="hi-term">(Quasi Federal)</span></strong><span class="font-bold text-olive">— के. सी. व्हेयर द्वारा</span></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dashed border-olive"><strong class="text-dark block">सौदेबाजी-संघवाद <span class="hi-term">(Bargaining)</span></strong><span class="font-bold text-olive">— मॉरिस जोंस द्वारा</span></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dashed border-dark bg-gold/15"><strong class="text-dark block">सहकारी संघवाद <span class="hi-term">(Cooperative)</span></strong><span class="font-bold text-olive">— ग्रैनविल ऑस्टिन द्वारा</span></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dashed border-olive"><strong class="text-dark block">केंद्रीकरण की प्रवृत्ति वाला संघवाद</strong><span class="font-bold text-olive">— आइवर जेनिंग्स द्वारा</span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: FEDERAL VS UNITARY & 3 ORGANS OF GOVT -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">शक्ति संतुलन <span class="hi-term">(Balance of Power)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">संघीय बनाम एकात्मक विशेषताएँ एवं सरकार के 3 अंग</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="overflow-x-auto mb-5">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">संघीय विशेषताएँ (Federal — 7)</th><th class="p-2 text-left">एकात्मक विशेषताएँ (Unitary — 7)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2">लिखित संविधान (Written Constitution)</td><td class="p-2">एकल संविधान (Single Constitution)</td></tr>
+                        <tr><td class="p-2">संविधान की सर्वोच्चता (Supremacy)</td><td class="p-2">एकल नागरिकता (Single Citizenship)</td></tr>
+                        <tr><td class="p-2">संविधान की कठोरता (Rigidity)</td><td class="p-2">संविधान का लचीलापन (Flexibility)</td></tr>
+                        <tr><td class="p-2">पृथक राज्य सेवाएँ (Separate State Services)</td><td class="p-2">अखिल भारतीय सेवाएँ (All India Services)</td></tr>
+                        <tr><td class="p-2">द्विसदनवाद (Bicameralism)</td><td class="p-2">आपातकालीन प्रावधान (Emergency)</td></tr>
+                        <tr><td class="p-2">दोहरी सरकार (Dual Government)</td><td class="p-2">केंद्र द्वारा राज्यपालों की नियुक्ति</td></tr>
+                        <tr><td class="p-2">स्वतंत्र न्यायपालिका (Independent Judiciary)</td><td class="p-2">एकीकृत न्यायपालिका (Integrated Judiciary)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold mb-4">• भारत में <strong>संसदीय शासन प्रणाली <span class="hi-term">(Parliamentary Form)</span></strong> (<strong class="quiz-item">यूके / UK से ली गई</strong>) है — <strong>शक्तियों का कोई सख्त विभाजन नहीं</strong>। <em>(बनाम <strong>U.S.A.:</strong> शक्तियों का कठोर पृथक्करण)</em></p>
+            <!-- DIAGRAM 02: 3 ORGANS OF GOVERNMENT -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-scale-balanced text-gold"></i> आरेख 02 • सरकार के 3 अंग (Three Organs of Government)</span>
+                <svg viewBox="0 0 700 132" class="pol-diagram-svg" role="img" aria-label="सरकार के तीन अंग: विधायिका कानून बनाती है, कार्यपालिका कानून लागू करती है, न्यायपालिका कानूनों की समीक्षा करती है">
+                    <rect x="0" y="0" width="700" height="132" rx="8" fill="#FFFDF8"/>
+                    <rect x="220" y="10" width="260" height="28" rx="14" fill="#38370D"/>
+                    <text x="350" y="29" text-anchor="middle" font-size="10.8" font-weight="800" fill="#FDE68A">सरकार के 3 अंग</text>
+                    <path d="M350,38 V52 H122 V64 M350,52 V64 M350,52 H578 V64" stroke="#B91C1C" stroke-width="2" fill="none"/>
+
+                    <rect x="20" y="64" width="204" height="56" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.5" stroke-dasharray="4 3"/>
+                    <text x="122" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">विधायिका (Legislative)</text>
+                    <text x="122" y="107" text-anchor="middle" font-size="8.8" font-weight="700" fill="#655602">कानून बनाती है</text>
+
+                    <rect x="248" y="64" width="204" height="56" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5" stroke-dasharray="4 3"/>
+                    <text x="350" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">कार्यपालिका (Executive)</text>
+                    <text x="350" y="107" text-anchor="middle" font-size="8.8" font-weight="700" fill="#38370D">कानूनों को लागू करती है</text>
+
+                    <rect x="476" y="64" width="204" height="56" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5" stroke-dasharray="4 3"/>
+                    <text x="578" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#047857">न्यायपालिका (Judiciary)</text>
+                    <text x="578" y="107" text-anchor="middle" font-size="8.8" font-weight="700" fill="#38370D">कानूनों की समीक्षा करती है</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 04: SCHEDULES 1 TO 6 -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">प्रथम छह अनुसूचियाँ <span class="hi-term">(First Six Schedules)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुसूची 1 से 6, अनुसूचित क्षेत्र एवं ADC</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark"><strong>अनुसूची 1:</strong> राज्यों और केंद्र शासित प्रदेशों के नाम और उनकी क्षेत्रीय अधिकारिता।</div>
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive"><strong>अनुसूची 2:</strong> परिलब्धियाँ और भत्ते <span class="hi-term">(Emoluments)</span> — राष्ट्रपति, उपराष्ट्रपति, राज्यपाल, अध्यक्ष + उपाध्यक्ष (लोकसभा + विधानसभा), सभापति + उपसभापति (राज्यसभा + विधान परिषद), न्यायाधीश (सर्वोच्च + उच्च न्यायालय), नियंत्रक और महालेखा परीक्षक (CAG)।</div>
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive"><strong>अनुसूची 3:</strong> शपथ और प्रतिज्ञान <span class="hi-term">(Oaths &amp; Affirmations)</span> (संघ + राज्य) — मंत्री, सांसद, विधायक, न्यायाधीश, CAG।</div>
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark"><strong>अनुसूची 4:</strong> राज्यसभा में सीटों का आवंटन।</div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">अनुसूची 5 — अनुसूचित क्षेत्र एवं अनुसूचित जनजातियाँ</strong>
+                    <p>• <strong>जनजातीय सलाहकार परिषद <span class="hi-term">(TAC)</span>:</strong> <strong class="quiz-item">20 सदस्यों तक</strong> (<strong>3/4 सदस्य ST विधायकों में से</strong>) — केवल संबंधित राज्य के राज्यपाल को सलाह देती है।<br>• <strong>राष्ट्रपति</strong> के पास <strong class="quiz-item">अनुच्छेद 244(1)</strong> के तहत क्षेत्रों को <strong>"अनुसूचित क्षेत्र"</strong> घोषित करने का अधिकार है।<br>• <strong>10 राज्य:</strong> आंध्र प्रदेश, छत्तीसगढ़, महाराष्ट्र, झारखंड, मध्य प्रदेश, गुजरात, हिमाचल प्रदेश, ओडिशा, राजस्थान, तेलंगाना।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">अनुसूची 6 — ट्रिक: <span class="quiz-item">"ATM without Money"</span> (मणिपुर नहीं है!)</strong>
+                    <p>• 4 राज्य: <strong>असम, त्रिपुरा, मेघालय, मिजोरम</strong> के जनजातीय क्षेत्रों का प्रशासन।<br>• <strong>स्वायत्त जिला परिषद <span class="hi-term">(ADC)</span>:</strong> राज्यपाल द्वारा <strong>5 वर्ष</strong> हेतु; विधायी, न्यायिक, वित्तीय व कार्यकारी शक्तियाँ (भूमि, वन व ग्राम प्रशासन)। राज्यपाल सीमाओं व नामों में परिवर्तन कर सकते हैं।<br>• <strong>सदस्य संख्या:</strong> अधिकतम <strong>30 सदस्य</strong> (<strong>26 निर्वाचित + अधिकतम 4 मनोनीत</strong>)।<br>• <strong>अपवाद:</strong> <strong class="quiz-item">बोडो प्रादेशिक परिषद (BTC) = 46 सदस्य</strong> (<strong>40 निर्वाचित + 6 मनोनीत</strong>)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: SCHEDULE 7 — UNION, STATE & 5 SCENARIOS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">शक्तियों का विभाजन <span class="hi-term">(Division of Powers)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुसूची 7: संघ सूची, राज्य सूची एवं 5 परिस्थितियाँ</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-700 space-y-1.5">
+                    <strong class="text-dark block">संघ सूची <span class="hi-term">(Union List)</span> — प्रारंभ में 97, वर्तमान में <span class="quiz-item">100</span> विषय</strong>
+                    <p>रक्षा, हथियार और गोला-बारूद, परमाणु ऊर्जा, नागरिकता, वायुमार्ग, अंतर्राज्यीय व्यापार और वाणिज्य, बैंकिंग, विदेशी मामले, श्रम और खनन, जनगणना।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600 space-y-1.5">
+                    <strong class="text-dark block">राज्य सूची <span class="hi-term">(State List)</span> — प्रारंभ में 66, वर्तमान में <span class="quiz-item">61</span> विषय</strong>
+                    <p>सार्वजनिक व्यवस्था, स्थानीय सरकार, स्वास्थ्य, तीर्थयात्रा, मद्यपान, कृषि, मत्स्य पालन, सट्टा और जुआ, सहकारी समितियां, भूमि, लॉटरी।</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark text-xs sm:text-sm space-y-1.5">
+                <strong class="text-dark block text-sm">5 परिस्थितियाँ जिनमें संसद/संघ राज्य सूची के विषयों पर कानून बना सकता है</strong>
+                <p>1. <strong>राष्ट्रीय आपातकाल (<span class="quiz-item">अनुच्छेद 250</span>):</strong> कानून आपातकाल समाप्त होने के <strong>6 महीने</strong> बाद तक वैध रहता है।<br>
+                2. <strong>राष्ट्रपति शासन (<span class="quiz-item">अनुच्छेद 356</span>):</strong> संसद द्वारा बनाया कानून तब तक लागू रहता है जब तक सक्षम राज्य विधानमंडल या अन्य प्राधिकारी उसे बदल, संशोधित या निरस्त न कर दे।<br>
+                3. <strong>दो या अधिक राज्य विधानमंडल अनुरोध करें (<span class="quiz-item">अनुच्छेद 252</span>):</strong> प्रस्ताव पारित होने पर संसद को कानून बनाने की शक्ति मिलती है।<br>
+                4. <strong>अंतर्राष्ट्रीय संधि लागू करने के लिए (<span class="quiz-item">अनुच्छेद 253</span>)।</strong><br>
+                5. <strong>राज्यसभा राष्ट्रीय हित में विशेष बहुमत द्वारा (<span class="quiz-item">अनुच्छेद 249</span>):</strong> ऐसा प्रस्ताव <strong>1 वर्ष + समाप्ति के 6 महीने</strong> बाद तक वैध रहता है।</p>
+            </div>
+        </section>
+
+        <!-- MODULE 06: CONCURRENT LIST, REPUGNANCY & 42ND CAA -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">साझा व अवशिष्ट शक्तियाँ <span class="hi-term">(Shared &amp; Residuary Powers)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">समवर्ती सूची, असंगति का सिद्धांत व 42वां संशोधन</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">समवर्ती सूची <span class="hi-term">(Concurrent List)</span> — प्रारंभ में 47, वर्तमान में <span class="quiz-item">52</span> विषय</strong>
+                    <p>• राज्य व केंद्र दोनों कानून बना सकते हैं; टकराव पर केंद्र का कानून प्रभावी — <strong>अपवाद (केवल 1 मामला):</strong> जब राज्य के विधेयक को <strong>राष्ट्रपति की स्वीकृति</strong> प्राप्त हो (संसद बाद में नया कानून पारित कर इसे निरस्त कर सकती है)।</p>
+                    <p>• <strong>असंगति का सिद्धांत <span class="hi-term">(Doctrine of Repugnancy)</span> [<span class="quiz-item">अनुच्छेद 254(1)</span>]:</strong> राज्य व केंद्रीय कानून में टकराव होने पर केंद्रीय कानून प्रभावी होता है।</p>
+                    <p>• <strong>प्रमुख विषय:</strong> विवाह और तलाक, आपराधिक कानून, आपराधिक प्रक्रिया संहिता (CrPC), दिवाला और दिवालियापन, व्यापार और श्रम विवाद, बिजली, शिक्षा, बाट और माप।</p>
+                </div>
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong>अवशिष्ट सूची <span class="hi-term">(Residuary List)</span>:</strong> वे विषय जो संघ/राज्य/समवर्ती सूची में शामिल नहीं हैं → कानून बनाने का अधिकार <strong>संसद</strong> के पास।</div>
+                    <div class="sub-card p-3.5 rounded-xl border-2 border-dark bg-gold/15 space-y-1">
+                        <strong class="text-dark block">42वें संशोधन (1976) द्वारा स्थानांतरित 5 विषय</strong>
+                        <p class="text-xs font-semibold">राज्य सूची → समवर्ती सूची:<br>1. <strong>शिक्षा</strong> (विश्वविद्यालय, तकनीकी व व्यावसायिक सहित)<br>2. <strong>वन</strong> &nbsp;|&nbsp; 3. <strong>बाट और माप</strong><br>4. <strong>वन्य जीवों और पक्षियों का संरक्षण</strong><br>5. <strong>न्याय प्रशासन</strong> (सर्वोच्च न्यायालय और उच्च न्यायालयों को छोड़कर सभी न्यायालयों का गठन एवं संगठन)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: SCHEDULES 8 TO 12 -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाषाएँ, भूमि सुधार व स्थानीय निकाय <span class="hi-term">(Sch. 8–12)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुसूची 8 से 12 एवं आई. आर. कोएल्हो मामला (2007)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 mb-4 text-xs sm:text-sm space-y-1.5">
+                <strong class="text-dark block text-sm">अनुसूची 8 — आधिकारिक भाषाएँ (मूलतः 14 → वर्तमान में <span class="quiz-item">22</span>)</strong>
+                <p>• <strong>21वां CAA, 1967:</strong> <strong>सिंधी</strong> जोड़ी गई<br>• <strong>71वां CAA, 1992:</strong> <strong>कोंकणी, मणिपुरी, नेपाली</strong> (<em>ट्रिक: KMN</em>)<br>• <strong>92वां CAA, 2003:</strong> <strong>बोडो, डोंगरी, मैथिली, संथाली</strong> (<em>ट्रिक: BDSM</em>)<br>• <strong>96वां CAA, 2011:</strong> <strong>'उड़िया' → 'ओडिया'</strong> नाम बदला गया</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block">अनुसूची 9 (प्रथम संविधान संशोधन, 1951)</strong>
+                    <p>भूमि सुधार और ज़मींदारी प्रणाली से संबंधित प्रावधान।</p>
+                    <p class="p-2 rounded bg-dark text-gold text-xs"><strong>आई. आर. कोएल्हो मामला (2007):</strong> सर्वोच्च न्यायालय ने निर्णय दिया कि <strong>24 अप्रैल, 1973</strong> (<em>केशवानंद भारती फैसले की तारीख</em>) के बाद शामिल कानून यदि संविधान के <strong>मूल ढांचे <span class="hi-term">(Basic Structure)</span></strong> का उल्लंघन करते हैं, तो <strong>न्यायिक समीक्षा <span class="hi-term">(Judicial Review)</span></strong> के अधीन हैं।</p>
+                </div>
+                <div class="space-y-2.5">
+                    <div class="sub-card p-3 rounded-xl border-l-4 border-l-red-700"><strong>अनुसूची 10 (52वां संशोधन, 1985):</strong> दलबदल के आधार पर सांसदों और विधायकों की अयोग्यता <span class="hi-term">(Anti-Defection)</span>।</div>
+                    <div class="sub-card p-3 rounded-xl border-l-4 border-l-emerald-700"><strong>अनुसूची 11 (73वां संशोधन, 1992):</strong> पंचायत — <strong class="quiz-item">29 कार्यात्मक विषय</strong>।</div>
+                    <div class="sub-card p-3 rounded-xl border-l-4 border-l-blue-700"><strong>अनुसूची 12 (74वां संशोधन, 1992):</strong> नगरपालिकाएँ — <strong class="quiz-item">18 कार्यात्मक विषय</strong>।</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: MASTER TRICK TEARS OF OLD PM -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित स्मरण ग्रिड <span class="hi-term">(Instant Memory Grid)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मास्टर ट्रिक: "TEARS OF OLD PM"</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 03: TEARS OF OLD PM 12-TILE SVG -->
+            <div class="pol-diagram-card mb-5">
+                <span class="pol-diagram-title"><i class="fa-solid fa-table-cells text-gold"></i> आरेख 03 • 12 अनुसूचियाँ ट्रिक ग्रिड — "TEARS OF OLD PM"</span>
+                <svg viewBox="0 0 700 170" class="pol-diagram-svg" role="img" aria-label="TEARS OF OLD PM: भारतीय संविधान की सभी 12 अनुसूचियों की ट्रिक ग्रिड">
+                    <rect x="0" y="0" width="700" height="170" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="13" y="14" width="106" height="66" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/><text x="66" y="34" font-size="14" font-weight="800" fill="#B91C1C">T (1)</text><text x="66" y="54" font-size="8.6" font-weight="800" fill="#38370D">क्षेत्र (Territory)</text><text x="66" y="68" font-size="7.2" font-weight="600" fill="#655602">राज्य एवं UT</text>
+                        <rect x="126" y="14" width="106" height="66" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/><text x="179" y="34" font-size="14" font-weight="800" fill="#B45309">E (2)</text><text x="179" y="54" font-size="8.3" font-weight="800" fill="#38370D">वेतन व भत्ते</text><text x="179" y="68" font-size="7.1" font-weight="600" fill="#655602">(Emoluments)</text>
+                        <rect x="239" y="14" width="106" height="66" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/><text x="292" y="34" font-size="14" font-weight="800" fill="#047857">A (3)</text><text x="292" y="54" font-size="8.3" font-weight="800" fill="#38370D">शपथ व प्रतिज्ञान</text><text x="292" y="68" font-size="7.1" font-weight="600" fill="#655602">(Affirmation)</text>
+                        <rect x="352" y="14" width="106" height="66" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/><text x="405" y="34" font-size="14" font-weight="800" fill="#0369A1">R (4)</text><text x="405" y="54" font-size="8.4" font-weight="800" fill="#38370D">राज्यसभा सीटें</text><text x="405" y="68" font-size="7.1" font-weight="600" fill="#655602">(Rajya Sabha)</text>
+                        <rect x="465" y="14" width="106" height="66" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.4"/><text x="518" y="34" font-size="14" font-weight="800" fill="#7C3AED">S (5)</text><text x="518" y="54" font-size="8.2" font-weight="800" fill="#38370D">अनुसूचित क्षेत्र</text><text x="518" y="68" font-size="7.1" font-weight="600" fill="#655602">(10 राज्य • ST)</text>
+                        <rect x="578" y="14" width="108" height="66" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.4"/><text x="632" y="34" font-size="14" font-weight="800" fill="#8D7A02">O (6)</text><text x="632" y="54" font-size="8" font-weight="800" fill="#38370D">अन्य जनजातीय</text><text x="632" y="68" font-size="7.1" font-weight="600" fill="#655602">ATM² (मणिपुर नहीं)</text>
+
+                        <rect x="13" y="90" width="106" height="66" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/><text x="66" y="110" font-size="14" font-weight="800" fill="#0369A1">F (7)</text><text x="66" y="130" font-size="8.3" font-weight="800" fill="#38370D">संघीय सूचियाँ</text><text x="66" y="144" font-size="7.1" font-weight="600" fill="#655602">(Federal Lists)</text>
+                        <rect x="126" y="90" width="106" height="66" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/><text x="179" y="110" font-size="14" font-weight="800" fill="#047857">O (8)</text><text x="179" y="130" font-size="8.1" font-weight="800" fill="#38370D">आधिकारिक भाषाएँ</text><text x="179" y="144" font-size="7.1" font-weight="600" fill="#655602">14 → 22 भाषाएँ</text>
+                        <rect x="239" y="90" width="106" height="66" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/><text x="292" y="110" font-size="14" font-weight="800" fill="#B45309">L (9)</text><text x="292" y="130" font-size="8.3" font-weight="800" fill="#38370D">भूमि सुधार</text><text x="292" y="144" font-size="7.1" font-weight="600" fill="#655602">1st CAA (1951)</text>
+                        <rect x="352" y="90" width="106" height="66" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/><text x="405" y="110" font-size="14" font-weight="800" fill="#B91C1C">D (10)</text><text x="405" y="130" font-size="8.5" font-weight="800" fill="#38370D">दलबदल कानून</text><text x="405" y="144" font-size="7.1" font-weight="600" fill="#655602">52वां CAA (1985)</text>
+                        <rect x="465" y="90" width="106" height="66" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/><text x="518" y="110" font-size="14" font-weight="800" fill="#FDE68A">P (11)</text><text x="518" y="130" font-size="8.5" font-weight="800" fill="#FAEED9">पंचायतें</text><text x="518" y="144" font-size="7.1" font-weight="600" fill="#86EFAC">73वां • 29 विषय</text>
+                        <rect x="578" y="90" width="108" height="66" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/><text x="632" y="110" font-size="14" font-weight="800" fill="#FDE68A">M (12)</text><text x="632" y="130" font-size="8.4" font-weight="800" fill="#FAEED9">नगरपालिकाएँ</text><text x="632" y="144" font-size="7.1" font-weight="600" fill="#86EFAC">74वां • 18 विषय</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1.5 text-xs sm:text-sm">
+                <p><strong>T – पहली अनुसूची:</strong> राज्यक्षेत्र और राज्य (राज्यों व केंद्र शासित प्रदेशों के नाम)</p>
+                <p><strong>F – सातवीं अनुसूची:</strong> संघीय सूचियाँ (संघ, राज्य एवं समवर्ती सूची)</p>
+                <p><strong>E – दूसरी अनुसूची:</strong> संवैधानिक प्राधिकारियों की उपलब्धियाँ, वेतन व भत्ते</p>
+                <p><strong>O – आठवीं अनुसूची:</strong> आधिकारिक भाषाएँ (22 मान्यता प्राप्त भाषाएँ)</p>
+                <p><strong>A – तीसरी अनुसूची:</strong> मंत्रियों, न्यायाधीशों व सांसदों के शपथ/प्रतिज्ञान प्रारूप</p>
+                <p><strong>L – नौवीं अनुसूची:</strong> भूमि सुधार एवं अधिनियमों का विधिमान्यकरण (1st CAA)</p>
+                <p><strong>R – चौथी अनुसूची:</strong> राज्यसभा में सीटों का आवंटन (राज्य व UT)</p>
+                <p><strong>D – दसवीं अनुसूची:</strong> दल-बदल विरोधी कानून (52वां संशोधन)</p>
+                <p><strong>S – पांचवीं अनुसूची:</strong> अनुसूचित क्षेत्रों एवं ST का प्रशासन</p>
+                <p><strong>P – ग्यारहवीं अनुसूची:</strong> पंचायती राज (73वां संशोधन, 29 विषय)</p>
+                <p><strong>O – छठी अनुसूची:</strong> असम, मेघालय, त्रिपुरा व मिजोरम के जनजातीय क्षेत्र</p>
+                <p><strong>M – बारहवीं अनुसूची:</strong> शहरी स्थानीय निकाय / नगरपालिकाएँ (74वां संशोधन, 18 विषय)</p>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अपनी तैयारी जाँचें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नया नोट</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">एक्सपोर्ट</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय राजव्यवस्था • संविधान की प्रमुख विशेषताएँ हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">3 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. 7वें संविधान संशोधन अधिनियम, 1956 द्वारा संविधान का कौन-सा भाग निरस्त (Repealed) किया गया?", options: ["भाग IV-A", "भाग VII", "भाग IX-B", "भाग XIV-A"], answer: 1, exp: "भाग VII निरस्त (7वां CAA 1956)। जोड़े गए: IV-A (42वां), IX-A (74वां), IX-B (97वां), XIV-A (42वां)।" },
+            { q: "2. भाग IX-B (सहकारी समितियाँ / Co-operative Societies) किस संशोधन द्वारा जोड़ा गया?", options: ["42वां CAA 1976", "73वां CAA 1992", "74वां CAA 1992", "97वां CAA 2011"], answer: 3, exp: "97वें संविधान संशोधन अधिनियम, 2011 द्वारा भाग IX-B जोड़ा गया।" },
+            { q: "3. 'नेसेट' (Knesset) किस अलिखित संविधान वाले देश की एकसदनीय संसद है?", options: ["ब्रिटेन (UK)", "इज़राइल (Israel)", "कनाडा", "अमेरिका (USA)"], answer: 1, exp: "ब्रिटेन व इज़राइल में अलिखित संविधान है; नेसेट इज़राइल की एकसदनीय विधायिका है।" },
+            { q: "4. भारतीय संघवाद को 'अर्ध-संघवाद' (Quasi Federal) किसने कहा?", options: ["ग्रैनविल ऑस्टिन", "के. सी. व्हेयर (K. C. Wheare)", "मॉरिस जोंस", "आइवर जेनिंग्स"], answer: 1, exp: "व्हेयर = अर्ध-संघवाद | मॉरिस जोंस = सौदेबाजी | ऑस्टिन = सहकारी | जेनिंग्स = केंद्रीकरण की प्रवृत्ति।" },
+            { q: "5. 'सौदेबाजी-संघवाद' (Bargaining Federalism) शब्द किस विद्वान ने दिया?", options: ["के. सी. व्हेयर", "मॉरिस जोंस", "ग्रैनविल ऑस्टिन", "बी. आर. अंबेडकर"], answer: 1, exp: "मॉरिस जोंस = सौदेबाजी-संघवाद; ग्रैनविल ऑस्टिन = सहकारी संघवाद।" },
+            { q: "6. निम्न में से कौन-सी एक 'एकात्मक' (Unitary) विशेषता है (संघीय नहीं)?", options: ["द्विसदनवाद", "दोहरी सरकार", "अखिल भारतीय सेवाएँ व एकीकृत न्यायपालिका", "स्वतंत्र न्यायपालिका"], answer: 2, exp: "एकात्मक: एकल संविधान, एकल नागरिकता, लचीलापन, अखिल भारतीय सेवाएँ, आपातकाल, राज्यपाल नियुक्ति, एकीकृत न्यायपालिका।" },
+            { q: "7. भारत की मजबूत केंद्र वाली संघात्मक व्यवस्था किस देश से ली गई है?", options: ["अमेरिका (USA)", "कनाडा (Canada)", "ब्रिटेन (UK)", "ऑस्ट्रेलिया"], answer: 1, exp: "मजबूत केंद्र वाला संघवाद = कनाडा; संसदीय शासन प्रणाली = ब्रिटेन (UK)।" },
+            { q: "8. 5वीं अनुसूची [अनुच्छेद 244(1)] के तहत जनजातीय सलाहकार परिषद में अधिकतम ___ सदस्य होते हैं:", options: ["12", "20 (3/4 ST विधायक)", "30", "46"], answer: 1, exp: "TAC = 20 सदस्यों तक (3/4 ST विधायकों में से), केवल राज्यपाल को सलाह; 10 राज्य शामिल।" },
+            { q: "9. 6ठी अनुसूची ('ATM without Money') में कौन-सा राज्य शामिल नहीं है?", options: ["असम", "त्रिपुरा", "मणिपुर", "मिजोरम"], answer: 2, exp: "6ठी अनुसूची = असम, त्रिपुरा, मेघालय, मिजोरम। मणिपुर शामिल नहीं है!" },
+            { q: "10. बोडो प्रादेशिक परिषद (BTC — 6ठी अनुसूची अपवाद) में कुल कितने सदस्य होते हैं?", options: ["20", "30 (26+4)", "46 (40 निर्वाचित + 6 मनोनीत)", "52"], answer: 2, exp: "सामान्य ADC = 30 (26+4)। अपवाद: बोडो प्रादेशिक परिषद = 46 (40 निर्वाचित + 6 मनोनीत)।" },
+            { q: "11. राज्यसभा के विशेष बहुमत प्रस्ताव से संसद राज्य सूची पर किस अनुच्छेद के तहत कानून बना सकती है?", options: ["अनुच्छेद 249", "अनुच्छेद 250", "अनुच्छेद 252", "अनुच्छेद 253"], answer: 0, exp: "249 = राज्यसभा (1 वर्ष + 6 माह) | 250 = राष्ट्रीय आपातकाल | 252 = 2+ राज्य | 253 = अंतर्राष्ट्रीय संधि।" },
+            { q: "12. राष्ट्रपति शासन (अनुच्छेद 356) के दौरान संसद द्वारा राज्य सूची पर बनाया कानून कब तक लागू रहता है?", options: ["तुरंत समाप्त हो जाता है", "जब तक राज्य विधानमंडल उसे बदल/संशोधित/निरस्त न कर दे", "हमेशा संघ सूची बन जाता है", "सर्वोच्च न्यायालय की अनुमति तक"], answer: 1, exp: "अनुच्छेद 356 का कानून तब तक प्रभावी रहता है जब तक सक्षम राज्य विधानमंडल बदल या निरस्त न कर दे।" },
+            { q: "13. अनुसूची 7 में संघ, राज्य एवं समवर्ती सूची में वर्तमान विषयों की संख्या है:", options: ["97 / 66 / 47", "100 / 61 / 52", "100 / 66 / 47", "98 / 60 / 50"], answer: 1, exp: "संघ: 97 → 100 | राज्य: 66 → 61 | समवर्ती: 47 → 52।" },
+            { q: "14. 'असंगति का सिद्धांत' (Doctrine of Repugnancy) किस अनुच्छेद में वर्णित है?", options: ["अनुच्छेद 244(1)", "अनुच्छेद 249", "अनुच्छेद 254(1)", "अनुच्छेद 356"], answer: 2, exp: "अनुच्छेद 254(1): समवर्ती सूची में टकराव होने पर केंद्रीय कानून प्रभावी होता है।" },
+            { q: "15. 42वें संशोधन (1976) से कौन-सा विषय राज्य से समवर्ती सूची में स्थानांतरित नहीं हुआ?", options: ["शिक्षा", "वन", "बाट और माप", "कृषि"], answer: 3, exp: "5 हस्तांतरित विषय: शिक्षा, वन, बाट और माप, वन्य जीव व पक्षी संरक्षण, न्याय प्रशासन (SC/HC छोड़कर)।" },
+            { q: "16. बोडो, डोंगरी, मैथिली व संथाली (BDSM) को 8वीं अनुसूची में किस संशोधन ने जोड़ा?", options: ["21वां CAA 1967", "71वां CAA 1992", "92वां CAA 2003", "96वां CAA 2011"], answer: 2, exp: "21वां = सिंधी | 71वां = KMN | 92वां = BDSM | 96वां = उड़िया → ओडिया।" },
+            { q: "17. किस मामले में कहा गया कि 24 अप्रैल 1973 के बाद 9वीं अनुसूची के कानून न्यायिक समीक्षा के अधीन हैं?", options: ["गोलकनाथ मामला", "आई. आर. कोएल्हो मामला (2007)", "एस. आर. बोम्मई", "मिनर्वा मिल्स"], answer: 1, exp: "आई. आर. कोएल्हो (2007): केशवानंद भारती तिथि के बाद मूल ढांचे का उल्लंघन करने पर समीक्षा संभव।" },
+            { q: "18. 10वीं अनुसूची (दलबदल विरोधी कानून) किस संविधान संशोधन द्वारा जोड़ी गई?", options: ["पहला CAA 1951", "42वां CAA 1976", "52वां CAA 1985", "73वां CAA 1992"], answer: 2, exp: "9वीं = 1st CAA 1951 | 10वीं = 52वां CAA 1985 | 11वीं = 73वां (29) | 12वीं = 74वां (18)।" },
+            { q: "19. 11वीं अनुसूची (पंचायत) और 12वीं अनुसूची (नगरपालिका) में क्रमशः कितने कार्यात्मक विषय हैं?", options: ["18 व 29", "29 व 18", "22 व 14", "20 व 10"], answer: 1, exp: "11वीं अनुसूची (पंचायत) = 29 विषय; 12वीं अनुसूची (नगरपालिका) = 18 विषय।" },
+            { q: "20. 'TEARS OF OLD PM' ट्रिक में अक्षर 'R' (चौथी अनुसूची) का अर्थ क्या है?", options: ["समानता का अधिकार", "राज्यसभा में सीटों का आवंटन", "अवशिष्ट शक्तियाँ", "निरस्त भाग"], answer: 1, exp: "T-क्षेत्र, E-वेतन/भत्ते, A-शपथ/प्रतिज्ञान, R-राज्यसभा सीट आवंटन।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_salient_features_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Salient_Features_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>

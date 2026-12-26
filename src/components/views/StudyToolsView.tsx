@@ -1210,6 +1210,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 02 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/salient_features_of_constitution.html',
+    htmlFileHi: '/study-tools-ga/polity/salient_features_of_constitution_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/salient-features.jpg',
     quizAnchor: '#quick-quiz',
