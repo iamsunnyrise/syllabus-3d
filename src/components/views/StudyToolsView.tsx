@@ -1862,6 +1862,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/microeconomics.html',
     htmlFileHi: '/study-tools-ga/economics/microeconomics_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/microeconomics.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. PPC / PPF & Opportunity Cost', detail: 'Concave to origin (increasing MRT = ΔY sacrificed / ΔX gained). On curve = full ₹6000; Inside (X) = under-used (₹4000); Outside (Y) = unattainable (₹7000). Free goods (air, sunlight) have zero opportunity cost.' },
@@ -1884,6 +1885,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/microeconomics_part_2.html',
     htmlFileHi: '/study-tools-ga/economics/microeconomics_part_2_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/microeconomics-part-2.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Cross-Price, MP, MC & MR', detail: 'Substitutes (competitive demand, + slope: Tea/Coffee, Pepsi/Coke) vs Complements (joint demand, − slope: Tea/Sugar, Car/Petrol). Includes MP (negative zone), MC (U-shaped) & MR.' },
@@ -1906,6 +1908,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/national_income_part_1.html',
     htmlFileHi: '/study-tools-ga/economics/national_income_part_1_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/national-income-part-1.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Definition & Key Pioneers', detail: 'Macroeconomic concept (total goods/services by residents in a year). 1st concept: Dadabhai Naoroji. National Income Committee (1949): P.C. Mahalanobis. Scientific method + 2-sector (Agricultural, Corporate): V.K.R.V. Rao.' },
@@ -1927,6 +1930,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/national_income_part_2.html',
     htmlFileHi: '/study-tools-ga/economics/national_income_part_2_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/national-income-part-2.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. 3 Problems & Goods Tree', detail: 'What (resource allocation), How (labor vs capital intensive), For Whom (price/planning/mixed). Final (Consumer Durable/Non-Durable + Capital) vs Intermediate (book paper vs printing machine; tea personal vs hotel).' },
@@ -1949,6 +1953,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/budget_and_taxation.html',
     htmlFileHi: '/study-tools-ga/economics/budget_and_taxation_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/budget-and-taxation.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Budget Basics & Articles', detail: 'Art 112 (AFS), Art 114 (Appropriation Bill), Art 117 (Finance Bill). 1st: R.K. Shanmukham Chetty; 2nd: John Mathai. Morarji Desai (10, record); Nirmala Sitharaman (9, 1st full-time woman FM). Railway merger: 1921 Acworth separated, 2016 Bibek Debroy merged (2017–18).' },
@@ -1971,6 +1976,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/inflation_and_unemployment.html',
     htmlFileHi: '/study-tools-ga/economics/inflation_and_unemployment_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/inflation-and-unemployment.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Basics & Fisher MV=PT', detail: 'Debtors (borrowers) BENEFIT, Creditors (lenders) LOSE. Real Rate = Nominal − Inflation. Irving Fisher: Money Illusion & MV = PT. Seigniorage = Face Value − Cost of Production. Oct 2026 CPI: 6.09%.' },
@@ -1993,6 +1999,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/banking_system_part_1.html',
     htmlFileHi: '/study-tools-ga/economics/banking_system_part_1_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/banking-system-part-1.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. RBI History & Central Board', detail: 'Hilton Young (1926), RBI Act 1934, operations 1 Apr 1935 (Calcutta), HQ Mumbai 1937, Nationalised 1 Jan 1949 (Act 1948). 1st Gov: Osborne Smith; 1st Indian: C.D. Deshmukh; Current (PDF): Sanjay Malhotra. Board = 21 members (1+4+10+2+4). Ombudsman (1995) & RB-IOS (2021).' },
@@ -2015,6 +2022,7 @@ const GA_TOPICS: GaTopic[] = [
     htmlFile: '/study-tools-ga/economics/banking_system_part_2.html',
     htmlFileHi: '/study-tools-ga/economics/banking_system_part_2_hi.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/banking-system-part-2.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Liquidity, Banks & Spread', detail: 'Liquidity order: Cash > Gold > Cheque > Bond; Demand Deposit > Term Deposit. Deposit = Bank Liability (Saving 3–4%, FD 6–7%); Loan = Bank Asset. Spread = Lending Rate − Deposit Rate (9% − 4% = 5%).' },
