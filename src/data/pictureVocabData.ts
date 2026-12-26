@@ -40,7 +40,7 @@ export const PICTURE_VOCAB_WORDS: PictureVocabWord[] = [
       "Reassure"
     ],
     "example": "His sharp comment abashed the young intern in front of the whole team.",
-    "imageUrl": "/picture-vocab/01-abash.webp",
+    "imageUrl": "/picture-vocab/01-abash.jpg",
     "accentColor": "indigo"
   },
   {
