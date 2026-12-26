@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Government: Panchayati Raj, Municipalities &amp; Co-operative Societies - Master Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + Click here to add your extra note</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-city"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">Indian Polity • Parts IX, IXA &amp; IXB</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">Local Government</h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="Search PESA, Ripon, 243ZD, 97th..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 Click-to-Note: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>My Notes</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">Self-Test: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="Print Notes"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>Click-to-Note Mode ON:</strong> Kisi bhi box, point ya diagram card par click karke apna Extra Note jod sakte hain!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">Exit Mode ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        Local Government <span class="text-gold underline decoration-olive">PRI, ULB &amp; Co-ops</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">Lecture 19 Zero-Omission Edition:</strong> Gandhi's <strong class="text-gold">Gram Swaraj &amp; Art 40</strong>, all <strong>6 Committees</strong> (Balwant Rai Mehta to Gadgil), <strong class="text-gold">73rd CAA 1992 (Part IX • 243–243O • 11th Sch)</strong>, Gram Nyayalaya vs Nyaya Panchayat, <strong class="text-gold">PESA Act 1996</strong>, full <strong class="text-gold">A–O Memory Trick</strong>, <strong class="text-gold">74th CAA 1992 (Part IXA • 243P–243ZG • 12th Sch)</strong>, 8 ULG Types &amp; <strong class="text-gold">97th CAA 2011 (Co-operatives 243ZH–243ZT)</strong>!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>11</strong> Modules</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> Vector Diagrams</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">Parts <strong>IX / IXA / IXB</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>30</strong> SSC PYQ MCQs</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">High-Yield Facts</span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">73rd CAA: <strong>24 Apr 1993</strong> (29 items)</div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">74th CAA: <strong>12th Sch</strong> (18 items)</div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">97th CAA: <strong>2011</strong> (243ZH–ZT)</div>
+                    </div>
+                    <a href="#sec-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> Attempt 30 MCQs
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">Quick Navigation Hub</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> Topics at a Glance</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">11 Modules • 4 Diagrams • 30 MCQs</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">Vision &amp; 6 Committees</strong><p class="text-olive mt-1">Art 40, Balwant to Gadgil</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">73rd CAA &amp; 243–243B</strong><p class="text-olive mt-1">11th Sch, 24 Apr 1993</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">3-Tier &amp; Village Courts</strong><p class="text-olive mt-1">Gram Nyayalaya vs Nyaya</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">Art 243C–243G</strong><p class="text-olive mt-1">6-Mo Rule &amp; Min Age 21</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">Art 243H–243M &amp; PESA</strong><p class="text-olive mt-1">SEC, Exempted &amp; 1996 Act</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">243N–O &amp; A–O Trick</strong><p class="text-olive mt-1">Mandatory vs Voluntary</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">Municipalities (74th)</strong><p class="text-olive mt-1">Madras 1687, Ripon 1882</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">8 ULGs &amp; 3 Types</strong><p class="text-olive mt-1">Corp., Council &amp; Nagar</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">Art 243P–243ZG</strong><p class="text-olive mt-1">243ZD (4/5) &amp; 243ZE (2/3)</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-dark">Co-operatives (97th)</strong><p class="text-olive mt-1">243ZH–ZT, Amul &amp; 1 Yr</p></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition sm:col-span-2 lg:col-span-2"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">11</span><strong class="text-gold">Quick Compare &amp; 30 SSC PYQ MCQs</strong><p class="text-cream/80 mt-1">PRI vs ULB vs Co-ops Master Revision + Interactive Quiz</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: VISION, ART 40 & 6 COMMITTEES -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 2–3 • Evolution of PRIs</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Gram Swaraj, Article 40 &amp; Six Panchayati Raj Committees</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <p class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark mb-4 text-xs sm:text-sm font-semibold"><strong>Local Self-Government Vision:</strong> Based on <strong>Mahatma Gandhi's 'Gram Swaraj'</strong> &amp; democratic decentralization. Constitutional seed placed under <strong class="quiz-item">Article 40 (DPSP)</strong> for organizing Gram Panchayats.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700 space-y-1"><strong>1. Balwant Rai Mehta (1957)</strong><p>Recommended <strong>3-tier system</strong>: Gram Panchayat (Village) • Panchayat Samiti (Block) • Zila Parishad (District).<br><strong>Implemented:</strong> <strong class="quiz-item">Nagaur, Rajasthan (2 Oct 1959)</strong> → <strong>Andhra Pradesh (11 Oct 1959)</strong>.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-600 space-y-1"><strong>2. Ashok Mehta (1977)</strong><p>Proposed <strong>2-tier system</strong>: (1) <strong>Zila Parishad</strong> (main unit); (2) <strong>Mandal Panchayat</strong>.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-purple-700 space-y-1"><strong>3. G.V.K. Rao (1985)</strong><p>Reviewed Constitution re: Panchayats &amp; Municipalities; proposed <strong>Zila Parishad</strong> as <strong>nodal agency for development</strong>.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-700 space-y-1"><strong>4. L. M. Singhvi (1986)</strong><p><strong>1st to recommend constitutional status</strong> for PRIs; financial autonomy; <strong>Gram Sabha</strong> = <em>embodiment of direct democracy</em>; <strong>Nyaya Panchayats</strong> for village clusters.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-red-700 space-y-1"><strong>5. Thungon Committee (1988)</strong><p>Chaired by <strong>P. K. Thungon</strong> (sub-committee of Consultative Committee of Parliament) — strengthen PRIs &amp; grant constitutional status.</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark space-y-1"><strong>6. Gadgil Committee (1988)</strong><p>Rural development role; <strong>all 3 levels directly elected</strong>; fixed <strong>5-yr term</strong>; reservation for <strong>SC, ST &amp; Women</strong>.</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: 73RD CAA 1992 & ART 243–243B -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 3 • Constitutionalization</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">73rd Constitutional Amendment Act, 1992 &amp; Art 243–243B</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold mb-4 text-xs sm:text-sm grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div>• Inserted <strong class="text-gold">Part IX (Articles 243–243O)</strong> — mandatory PRIs.<br>• Added <strong class="text-gold">Schedule 11</strong> with <strong class="text-gold quiz-item">29 functional items</strong>.</div>
+                <div>• Enforced on: <strong class="text-gold quiz-item">April 24, 1993</strong> (<em>National Panchayati Raj Day</em>).<br>• Prime Minister at the time: <strong class="text-gold">P. V. Narasimha Rao</strong>.</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Art 243 (Definitions):</strong> <em>Gram Sabha</em> = persons registered in electoral rolls of a village inside Panchayat area.</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Art 243A (Gram Sabha):</strong> Powers as State Legislature provides. Mandatory: <strong class="quiz-item">at least 2 meetings/year</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Art 243B (Constitution):</strong> 3-tier system; <em>intermediate level NOT constituted</em> if state pop. <strong class="quiz-item">≤ 20 lakhs</strong>.</div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: 3-TIER DIAGRAM, GRAM NYAYALAYA & NYAYA PANCHAYAT -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 4 • Rural Structure &amp; Justice</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">3-Tier Panchayati Raj, Gram Nyayalayas (2008) &amp; Nyaya Panchayat</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 01: 3-TIER SYSTEM -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> Diagram 01 • 3-Tier Panchayati Raj System Hierarchy</span>
+                <svg viewBox="0 0 680 124" class="pol-diagram-svg" role="img" aria-label="3-Tier System: Village level Gram Panchayat containing Gram Sabha Gram Panchayat Nyaya Panchayat; Block Intermediate level Panchayat Samiti; District level Zila Parishad">
+                    <rect x="0" y="0" width="680" height="124" rx="8" fill="#FFFDF8"/>
+                    <rect x="255" y="8" width="170" height="22" rx="11" fill="#38370D"/><text x="340" y="23" text-anchor="middle" font-size="8.2" font-weight="800" fill="#FDE68A">3-TIER SYSTEM (Art 243B)</text>
+                    <path d="M340,30 V39 H155 V46 M340,39 V46 M340,39 H545 V46" stroke="#8D7A02" stroke-width="1.6" fill="none"/>
+                    <g text-anchor="middle">
+                        <rect x="70" y="46" width="170" height="22" rx="5" fill="#FEF3C7" stroke="#B45309"/><text x="155" y="61" font-size="7.4" font-weight="800" fill="#92400E">Village Level • Gram Panchayat</text>
+                        <rect x="255" y="46" width="170" height="22" rx="5" fill="#E0F2FE" stroke="#0369A1"/><text x="340" y="61" font-size="7.4" font-weight="800" fill="#0369A1">Block (Inter.) • Panchayat Samiti</text>
+                        <rect x="460" y="46" width="170" height="22" rx="5" fill="#DCFCE7" stroke="#047857"/><text x="545" y="61" font-size="7.4" font-weight="800" fill="#047857">District Level • Zila Parishad</text>
+                        <path d="M155,68 V79 M64,79 H246 M64,79 V86 M155,79 V86 M246,79 V86" stroke="#B45309" stroke-width="1.3" fill="none"/>
+                        <rect x="18" y="86" width="92" height="28" rx="5" fill="#FAEED9" stroke="#8D7A02"/><text x="64" y="104" font-size="6.8" font-weight="800" fill="#38370D">Gram Sabha</text>
+                        <rect x="115" y="86" width="80" height="28" rx="5" fill="#FAEED9" stroke="#8D7A02"/><text x="155" y="104" font-size="6.8" font-weight="800" fill="#38370D">Gram Panch.</text>
+                        <rect x="200" y="86" width="92" height="28" rx="5" fill="#FAEED9" stroke="#8D7A02"/><text x="246" y="104" font-size="6.8" font-weight="800" fill="#38370D">Nyaya Panch.</text>
+                        <rect x="330" y="86" width="300" height="28" rx="5" fill="#38370D" stroke="#E1A837"/><text x="480" y="104" font-size="6.9" font-weight="700" fill="#FDE68A">Intermediate excluded if State pop. ≤ 20 lakhs</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 space-y-1"><strong>Gram Nyayalayas (Act 2008 • eff. 2 Oct 2009)</strong><p>• <strong>Formal court</strong> (part of judicial system); presided by <strong class="quiz-item">Nyayadhikari</strong> (judicial officer).<br>• Tries <strong>civil + criminal</strong> cases; affordable/speedy rural justice.<br>• Appeals: Criminal → <strong>Court of Session</strong> | Civil → <strong>District Court</strong>.</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1"><strong>Nyaya Panchayat</strong><p>• Traditional / local village-level body under <strong>state laws</strong> (varies by state).<br>• Local people (not necessarily legally trained); minor civil &amp; petty criminal disputes.<br>• Focus: <strong>informal justice, quick settlement</strong>.</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: ART 243C–243G + DISSOLUTION EXAMPLE -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Pages 4–5 • Term &amp; Disqualifications</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Articles 243C–243G: Elections, Reservation, 6-Month Rule &amp; Min Age 21</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Art 243C (Composition):</strong> All seats filled by <strong>direct election</strong>. Village chairpersons per state law; intermediate &amp; district chairpersons elected <strong>indirectly</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Art 243D (Reservation):</strong> <strong>SC/ST</strong> proportional to population • <strong class="quiz-item">1/3rd seats for women</strong>.</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Art 243F (Disqualifications):</strong> State law; convicted / insolvent. <strong>Cannot disqualify if age ≥ 21 yrs</strong> (min age = <strong class="quiz-item">21 years</strong>). Decided by State-designated authority.</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>Art 243G (Powers &amp; Authority):</strong> State Legislature endows powers for institutions of self-government.</div>
+            </div>
+            <!-- DIAGRAM 02: ART 243E DISSOLUTION TIMELINE -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-calendar-days text-gold"></i> Diagram 02 • Article 243E — 5-Yr Term &amp; Dissolution Example (State Govt Dissolves)</span>
+                <svg viewBox="0 0 680 112" class="pol-diagram-svg" role="img" aria-label="Article 243E example term 1 Jan 2020 to 1 Jan 2025: dissolved 20 Nov 2024 less than 6 months left so election not mandatory; dissolved 1 Jan 2024 more than 6 months left so new Panchayat serves 1 year remainder">
+                    <rect x="0" y="0" width="680" height="112" rx="8" fill="#FFFDF8"/>
+                    <rect x="24" y="10" width="632" height="16" rx="8" fill="#38370D"/>
+                    <text x="48" y="21" font-size="6.8" font-weight="800" fill="#FDE68A">1 Jan 2020</text>
+                    <text x="340" y="21" text-anchor="middle" font-size="6.8" font-weight="700" fill="#86EFAC">Original 5-Year Term (Power of Dissolution: State Government)</text>
+                    <text x="632" y="21" text-anchor="end" font-size="6.8" font-weight="800" fill="#FDE68A">1 Jan 2025</text>
+                    <g text-anchor="middle">
+                        <rect x="24" y="38" width="186" height="30" rx="6" fill="#FEE2E2" stroke="#B91C1C"/><text x="117" y="57" font-size="7.2" font-weight="800" fill="#B91C1C">Dissolved: 20 Nov 2024</text>
+                        <path d="M210,53 H240" stroke="#B91C1C" stroke-width="1.6"/>
+                        <rect x="240" y="38" width="194" height="30" rx="6" fill="#FEF3C7" stroke="#B45309"/><text x="337" y="57" font-size="7.2" font-weight="800" fill="#92400E">&lt; 6 Months Remaining</text>
+                        <path d="M434,53 H464" stroke="#B45309" stroke-width="1.6"/>
+                        <rect x="464" y="38" width="192" height="30" rx="6" fill="#FAEED9" stroke="#8D7A02"/><text x="560" y="57" font-size="7.2" font-weight="800" fill="#38370D">Election NOT Mandatory</text>
+
+                        <rect x="24" y="75" width="186" height="30" rx="6" fill="#E0F2FE" stroke="#0369A1"/><text x="117" y="94" font-size="7.2" font-weight="800" fill="#0369A1">Dissolved: 1 Jan 2024</text>
+                        <path d="M210,90 H240" stroke="#0369A1" stroke-width="1.6"/>
+                        <rect x="240" y="75" width="194" height="30" rx="6" fill="#DCFCE7" stroke="#047857"/><text x="337" y="94" font-size="7.2" font-weight="800" fill="#047857">&gt; 6 Months Remaining</text>
+                        <path d="M434,90 H464" stroke="#047857" stroke-width="1.6"/>
+                        <rect x="464" y="75" width="192" height="30" rx="6" fill="#38370D" stroke="#E1A837"/><text x="560" y="94" font-size="6.8" font-weight="800" fill="#86EFAC">Serves Remainder Only (1 Yr)</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 05: ART 243H–243M & PESA ACT 1996 -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 6 • Finance, SEC &amp; Scheduled Areas</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Articles 243H–243M &amp; The PESA Act, 1996</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>Art 243H (Taxes):</strong> Levy, collect &amp; appropriate taxes, duties, tolls, fees + grants-in-aid.</p>
+                    <p>• <strong>Art 243I (State Finance Commission):</strong> Constituted by <strong>Governor</strong>; report laid before State Legislature.</p>
+                    <p>• <strong>Art 243J (Audit):</strong> Audit of Panchayat accounts.</p>
+                    <p>• <strong>Art 243K (Elections):</strong> <strong>State Election Commission</strong>. SEC appointed by <strong>Governor</strong> (service/tenure by Governor); <strong>removed like an HC judge &amp; by the <span class="quiz-item">President</span></strong>.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1.5">
+                    <p>• <strong>Art 243L (Application to UTs):</strong> Part IX applies with modifications/exceptions.</p>
+                    <p>• <strong>Art 243M (Exempted Areas):</strong> Does <strong>NOT</strong> apply to:<br>
+                    (a) <strong class="quiz-item">Nagaland, Meghalaya, Mizoram</strong> (no PRI here);<br>
+                    (b) <strong>Hill areas of Manipur</strong> (District Councils exist).</p>
+                    <div class="p-2.5 rounded bg-gold/20 border border-dark text-xs space-y-0.5">
+                        <strong>PESA Act, 1996</strong> (<em>Extension to Fifth Schedule Areas</em>):<br>
+                        1. <strong>ST Reservation ≥ <span class="quiz-item">50%</span></strong> (not less than half) • 2. <strong>All chairpersons</strong> reserved for STs • 3. <strong>Mining permissions</strong> must come from <strong>Gram Sabha</strong>.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: ART 243N–243O & A–O TRICK -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 7 • Memory Trick Table</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Articles 243N–243O, Mandatory vs Voluntary &amp; A–O Trick</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>Art 243N:</strong> Continuance of existing laws &amp; Panchayats (smooth transition).</div>
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>Art 243O:</strong> Bar to court interference in electoral matters (constituencies/seats).</div>
+                <div class="sub-card p-3 rounded-xl bg-gold/20 border-2 border-dark"><strong>Mandatory:</strong> SC/ST &amp; 1/3rd women.<br><strong>Voluntary:</strong> <strong>OBC reservation</strong>.</div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">Article</th><th class="p-2 text-left">Trick</th><th class="p-2 text-left">Meaning</th><th class="p-2 text-left">Article</th><th class="p-2 text-left">Trick</th><th class="p-2 text-left">Meaning</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-1.5">243</td><td class="p-1.5">Definition</td><td class="p-1.5">Definitions</td><td class="p-1.5">243H</td><td class="p-1.5">House-tax</td><td class="p-1.5">Taxes</td></tr>
+                        <tr><td class="p-1.5">243A</td><td class="p-1.5">Assembly</td><td class="p-1.5">Gram Sabha</td><td class="p-1.5">243I</td><td class="p-1.5">Income</td><td class="p-1.5">Finance Comm.</td></tr>
+                        <tr><td class="p-1.5">243B</td><td class="p-1.5">Banana</td><td class="p-1.5">Constitute karna</td><td class="p-1.5">243J</td><td class="p-1.5">Jaanch</td><td class="p-1.5">Audit of accounts</td></tr>
+                        <tr><td class="p-1.5">243C</td><td class="p-1.5">Composition</td><td class="p-1.5">Composition</td><td class="p-1.5">243K</td><td class="p-1.5">Kiske elections</td><td class="p-1.5">Panchayat Elections</td></tr>
+                        <tr><td class="p-1.5">243D</td><td class="p-1.5">Dalit</td><td class="p-1.5">Reservation</td><td class="p-1.5">243L</td><td class="p-1.5">Lt. Gov in UTs</td><td class="p-1.5">Application to UTs</td></tr>
+                        <tr><td class="p-1.5">243E</td><td class="p-1.5">Duration (5th ltr)</td><td class="p-1.5">Duration 5 yrs</td><td class="p-1.5">243M</td><td class="p-1.5">Modifications</td><td class="p-1.5">Exempted areas</td></tr>
+                        <tr><td class="p-1.5">243F</td><td class="p-1.5">Fail</td><td class="p-1.5">Disqualify</td><td class="p-1.5">243N</td><td class="p-1.5">Continuance</td><td class="p-1.5">Existing laws</td></tr>
+                        <tr><td class="p-1.5">243G</td><td class="p-1.5">Goli khake power aa gyi</td><td class="p-1.5">Powers &amp; Authority</td><td class="p-1.5">243O</td><td class="p-1.5">Bar</td><td class="p-1.5">Bar on courts</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 07: MUNICIPALITIES (74TH CAA) & HISTORY -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 8 • Urban Local Bodies</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Municipalities (74th CAA, 1992) &amp; Colonial Milestones</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• Introduced by <strong>74th CA, 1992</strong> → <strong class="quiz-item">Part IXA (Art 243P–243ZG)</strong>.</p>
+                    <p>• Added <strong>12th Schedule</strong> containing <strong class="quiz-item">18 functional items</strong>.</p>
+                    <p>• All seats directly elected; elections by <strong>State Election Commission</strong>. <strong>Municipal Commissioner</strong> implements decisions of corporations, councils &amp; standing committees.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1.5">
+                    <p>• <strong>1st Municipal Corporation:</strong> <strong class="quiz-item">Madras (1687–1688)</strong>.</p>
+                    <p>• <strong>1726:</strong> Municipal Corporations in <strong>Calcutta &amp; Bombay</strong>.</p>
+                    <p>• <strong>1870:</strong> <strong>Lord Mayo</strong> — Financial Decentralisation resolution.</p>
+                    <p>• <strong>1882:</strong> <strong>Lord Ripon's Resolution</strong> — <em>'Magna Carta of Local Self-Government'</em>. Ripon = <strong>'Father of Local Self-Government'</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: 8 ULG TYPES & 3 MUNICIPALITY TYPES -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 8 • Urban Classification</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">8 Types of Urban Local Government &amp; 3 Types of Municipalities</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 03: 3 MUNICIPALITY TYPES -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-building-columns text-gold"></i> Diagram 03 • 3 Types of Municipalities (Political vs Admin Head)</span>
+                <svg viewBox="0 0 680 104" class="pol-diagram-svg" role="img" aria-label="Municipal Corporation Mayor and Municipal Commissioner; Municipal Council Chairman and Chief Officer; Nagar Panchayat Chairperson and Executive Officer">
+                    <rect x="0" y="0" width="680" height="104" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="80" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="118" y="31" font-size="8" font-weight="800" fill="#FDE68A">01. MUNICIPAL CORPORATION</text><text x="118" y="45" font-size="6.4" fill="#FAEED9">Larger Urban (Indore, Mumbai)</text><text x="118" y="61" font-size="7" font-weight="800" fill="#86EFAC">Head: Mayor</text><text x="118" y="76" font-size="6.5" font-weight="700" fill="#FAEED9">Admin: Municipal Commissioner</text>
+                        <rect x="236" y="12" width="208" height="80" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/><text x="340" y="31" font-size="8" font-weight="800" fill="#0369A1">02. MUNICIPAL COUNCIL</text><text x="340" y="45" font-size="6.4" fill="#38370D">Small Urban (Chhindwara, Shimla)</text><text x="340" y="61" font-size="7" font-weight="800" fill="#0369A1">Head: Chairman</text><text x="340" y="76" font-size="6.5" font-weight="700" fill="#38370D">Admin: Chief Officer</text>
+                        <rect x="458" y="12" width="208" height="80" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/><text x="562" y="31" font-size="8" font-weight="800" fill="#047857">03. NAGAR PANCHAYAT</text><text x="562" y="45" font-size="6.4" fill="#38370D">Transitional Area (Kalyanpur)</text><text x="562" y="61" font-size="7" font-weight="800" fill="#047857">Head: Chairperson</text><text x="562" y="76" font-size="6.5" font-weight="700" fill="#38370D">Admin: Executive Officer</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark text-xs sm:text-sm font-semibold">
+                <strong>8 Types of Urban Local Government:</strong> 1. Municipal Corporation • 2. Municipality • 3. Notified Area Committee • 4. Cantonment Board (Military) • 5. Township • 6. Town Area Committee • 7. Port Trust • 8. Special Purpose Agency.
+            </div>
+        </section>
+
+        <!-- MODULE 09: ART 243P–243ZG -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 9 • Complete Part IXA</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Articles Related to Municipalities (Art 243P–243ZG)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">Article</th><th class="p-2 text-left">Provision</th><th class="p-2 text-left">Article</th><th class="p-2 text-left">Provision</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-1.5 font-extrabold">243P</td><td class="p-1.5">Definitions</td><td class="p-1.5 font-extrabold">243Y</td><td class="p-1.5">Finance Commission</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243Q</td><td class="p-1.5">Constitution of Municipalities</td><td class="p-1.5 font-extrabold">243Z</td><td class="p-1.5">Audit of accounts</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243R</td><td class="p-1.5">Composition</td><td class="p-1.5 font-extrabold">243ZA</td><td class="p-1.5">Elections to Municipalities</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243S</td><td class="p-1.5">Wards Committees, etc.</td><td class="p-1.5 font-extrabold">243ZB</td><td class="p-1.5">Application to UTs</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243T</td><td class="p-1.5">Reservation of seats</td><td class="p-1.5 font-extrabold">243ZC</td><td class="p-1.5">Part not to apply to certain areas</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243U</td><td class="p-1.5">Duration</td><td class="p-1.5 font-extrabold bg-gold/25">243ZD</td><td class="p-1.5 bg-gold/25"><strong>District Planning Comm. (<span class="quiz-item">4/5th</span> elected)</strong></td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243V</td><td class="p-1.5">Disqualifications</td><td class="p-1.5 font-extrabold bg-gold/25">243ZE</td><td class="p-1.5 bg-gold/25"><strong>Metropolitan Planning Comm. (<span class="quiz-item">2/3rd</span> elected)</strong></td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243W</td><td class="p-1.5">Powers, authority &amp; responsibilities</td><td class="p-1.5 font-extrabold">243ZF</td><td class="p-1.5">Continuance of existing laws</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243X</td><td class="p-1.5">Taxes &amp; Funds</td><td class="p-1.5 font-extrabold">243ZG</td><td class="p-1.5">Bar to court interference in elections</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 10: CO-OPERATIVE SOCIETIES (97TH CAA, PART IXB) -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Page 9 • Part IXB</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">The Co-operative Societies (Art 243ZH–243ZT • 97th CAA, 2011)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• Inserted by <strong class="quiz-item">97th Constitutional Amendment Act, 2011</strong> — grants constitutional status &amp; protection.</p>
+                    <p>• <strong>Examples:</strong> <strong class="quiz-item">Amul, IFFCO, Lijjat Papad</strong>.</p>
+                    <p>• <strong>Art 243ZH:</strong> Interpretation &amp; definitions.</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <p>• <strong>Art 243ZM (Audit):</strong> Audit report of an <strong>apex co-operative society</strong> must be laid before the <strong>State Legislature</strong>.</p>
+                    <p>• <strong>Art 243ZT (Continuance):</strong> Inconsistent state co-operative law remains in force for <strong class="quiz-item">maximum 1 year</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: MASTER COMPARISON SVG -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">Instant Revision</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">Master Snapshot: Part IX vs Part IXA vs Part IXB</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> Top</a>
+            </div>
+            <!-- DIAGRAM 04: 3 PARTS COMPARISON -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-scale-balanced text-gold"></i> Diagram 04 • Parts IX, IXA &amp; IXB at a Glance</span>
+                <svg viewBox="0 0 680 100" class="pol-diagram-svg" role="img" aria-label="Part IX Panchayats 73rd CAA 1992 11th Schedule 29 items; Part IXA Municipalities 74th CAA 1992 12th Schedule 18 items; Part IXB Co-operatives 97th CAA 2011 243ZH to 243ZT">
+                    <rect x="0" y="0" width="680" height="100" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="76" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/><text x="118" y="31" font-size="8" font-weight="800" fill="#047857">PART IX • PANCHAYATS</text><text x="118" y="47" font-size="6.8" font-weight="700" fill="#38370D">73rd CAA, 1992 • 243–243O</text><text x="118" y="61" font-size="6.8" font-weight="800" fill="#047857">11th Schedule • 29 Items</text><text x="118" y="76" font-size="6.2" fill="#655602">Enforced: 24 April 1993</text>
+                        <rect x="236" y="12" width="208" height="76" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/><text x="340" y="31" font-size="8" font-weight="800" fill="#0369A1">PART IXA • MUNICIPALITIES</text><text x="340" y="47" font-size="6.8" font-weight="700" fill="#38370D">74th CAA, 1992 • 243P–243ZG</text><text x="340" y="61" font-size="6.8" font-weight="800" fill="#0369A1">12th Schedule • 18 Items</text><text x="340" y="76" font-size="6.2" fill="#655602">243ZD: 4/5th • 243ZE: 2/3rd</text>
+                        <rect x="458" y="12" width="208" height="76" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="562" y="31" font-size="8" font-weight="800" fill="#FDE68A">PART IXB • CO-OPERATIVES</text><text x="562" y="47" font-size="6.8" font-weight="700" fill="#FAEED9">97th CAA, 2011 • 243ZH–243ZT</text><text x="562" y="61" font-size="6.8" font-weight="800" fill="#86EFAC">243ZM Audit • 243ZT 1 Yr</text><text x="562" y="76" font-size="6.2" fill="#FAEED9">Amul • IFFCO • Lijjat Papad</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="sec-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">Test Your Knowledge</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> Interactive SSC PYQ Practice Quiz (30 Questions)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">Score: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> Reset Quiz</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">Add Extra Note</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>Top</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">My Extra Study Notes</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ Add Note</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">Export</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">Add Your Extra Note</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="Tag..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="Yahan apna extra note likhein..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">Kripya note likhein!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">Golden</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">Dark</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">Cream</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">Cancel</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">Indian Polity • Local Government (Parts IX, IXA &amp; IXB) Master Notes</span>
+            <span class="text-cream/70">11 Modules • 4 Vector Diagrams • 30 PYQ MCQs</span>
+        </div>
+    </footer>
+
+    <script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'Self-Test: ON' : 'Self-Test: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. Which DPSP Article directs the formation of Gram Panchayats (Gandhi's 'Gram Swaraj')?", options: ["Article 38", "Article 40", "Article 44", "Article 50"], answer: 1, exp: "Article 40 embodies Mahatma Gandhi's vision of Gram Swaraj." },
+            { q: "2. Balwant Rai Mehta Committee (1957) recommended how many tiers of Panchayati Raj?", options: ["2-tier", "3-tier", "4-tier", "1-tier"], answer: 1, exp: "Gram Panchayat, Panchayat Samiti & Zila Parishad." },
+            { q: "3. Which state first implemented Panchayati Raj at Nagaur on October 2, 1959?", options: ["Andhra Pradesh", "Gujarat", "Rajasthan", "Maharashtra"], answer: 2, exp: "Rajasthan (2 Oct 1959), followed by Andhra Pradesh (11 Oct 1959)." },
+            { q: "4. Which committee proposed a 2-tier Panchayati Raj System (Zila Parishad & Mandal Panchayat)?", options: ["Balwant Rai Mehta", "Ashok Mehta (1977)", "G.V.K. Rao (1985)", "L.M. Singhvi (1986)"], answer: 1, exp: "Ashok Mehta Committee (1977) proposed Zila Parishad + Mandal Panchayat." },
+            { q: "5. Which committee proposed Zila Parishad as the 'nodal agency for development'?", options: ["G.V.K. Rao (1985)", "Thungon (1988)", "Gadgil (1988)", "Ashok Mehta (1977)"], answer: 0, exp: "G.V.K. Rao Committee (1985)." },
+            { q: "6. First committee to recommend constitutional status for PRIs (called Gram Sabha 'direct democracy'):", options: ["Balwant Rai Mehta", "Ashok Mehta", "L. M. Singhvi (1986)", "G.V.K. Rao"], answer: 2, exp: "L.M. Singhvi (1986) also recommended Nyaya Panchayats for village clusters." },
+            { q: "7. The 73rd CAA (1992) inserted Part IX, added Schedule ___ with ___ items, and was enforced on:", options: ["11th • 29 items • 24 Apr 1993", "12th • 18 items • 24 Apr 1993", "11th • 18 items • 2 Oct 1993", "10th • 29 items • 1 Jan 1994"], answer: 0, exp: "National Panchayati Raj Day = April 24; PM was P.V. Narasimha Rao." },
+            { q: "8. Minimum mandatory Gram Sabha meetings every year (Article 243A):", options: ["1", "2", "3", "4"], answer: 1, exp: "At least two meetings every year." },
+            { q: "9. Intermediate-level Panchayat is NOT constituted in a state whose population does not exceed:", options: ["10 lakhs", "15 lakhs", "20 lakhs", "25 lakhs"], answer: 2, exp: "Article 243B: ≤ 20 lakhs population." },
+            { q: "10. Gram Nyayalayas Act 2008 came into effect on ___ and is presided over by a:", options: ["2 Oct 2009 • Nyayadhikari", "24 Apr 1993 • Magistrate", "1 Jan 2008 • Sarpanch", "15 Aug 2009 • District Judge"], answer: 0, exp: "Formal court; criminal appeal → Court of Session; civil appeal → District Court." },
+            { q: "11. Under Article 243C, chairpersons at intermediate and district levels are elected:", options: ["Directly", "Indirectly", "Nominated by Governor", "By Gram Sabha"], answer: 1, exp: "All seats are directly elected; village chairpersons per state law." },
+            { q: "12. If a Panchayat is dissolved with 1 year remaining, the newly elected Panchayat serves for:", options: ["Fresh 5 years", "Remainder only (1 year)", "6 months", "2.5 years"], answer: 1, exp: "Article 243E; if < 6 months remain, election is NOT mandatory." },
+            { q: "13. Minimum age to contest Panchayat elections (cannot be disqualified if age ≥ ___ under Art 243F):", options: ["18 years", "21 years", "25 years", "30 years"], answer: 1, exp: "21 years." },
+            { q: "14. Who appoints the State Election Commissioner (Art 243K) and who removes him?", options: ["Both Governor", "Appointed by Governor, removed by President", "Both President", "CM & Governor"], answer: 1, exp: "Removed in same manner & grounds as a High Court judge." },
+            { q: "15. Which 3 states are completely exempted from Part IX under Article 243M?", options: ["Nagaland, Meghalaya, Mizoram", "Assam, Tripura, Sikkim", "Manipur, Goa, Sikkim", "Nagaland, Assam, Arunachal"], answer: 0, exp: "Also exempted: Hill areas of Manipur (District Councils)." },
+            { q: "16. Under the PESA Act, 1996 (Fifth Schedule Areas), minimum ST reservation is:", options: ["25%", "33%", "50% (not less than half)", "100%"], answer: 2, exp: "All chairperson seats reserved for STs; mining permission from Gram Sabha." },
+            { q: "17. Which provision under Part IX is VOLUNTARY (not mandatory)?", options: ["SC/ST reservation", "1/3rd women reservation", "OBC reservation", "5-year term"], answer: 2, exp: "Mandatory: SC/ST & 1/3rd women; Voluntary: OBC reservation." },
+            { q: "18. In the A–O trick, Article 243J ('Jaanch') deals with:", options: ["Taxes", "Finance Commission", "Audit of accounts", "Disqualification"], answer: 2, exp: "243H Taxes, 243I Finance Comm., 243J Audit, 243K Elections." },
+            { q: "19. The 74th CAA (1992) added Part IXA (243P–243ZG) and 12th Schedule with how many items?", options: ["18 items", "22 items", "29 items", "15 items"], answer: 0, exp: "11th Schedule = 29 items (PRI); 12th Schedule = 18 items (Municipalities)." },
+            { q: "20. First Municipal Corporation in India was set up at:", options: ["Bombay (1726)", "Calcutta (1726)", "Madras (1687–88)", "Delhi (1862)"], answer: 2, exp: "Madras 1687–88; Calcutta & Bombay in 1726." },
+            { q: "21. Whose resolution of 1882 is called the 'Magna Carta of Local Self-Government'?", options: ["Lord Mayo", "Lord Ripon", "Lord Curzon", "Lord Dalhousie"], answer: 1, exp: "Lord Ripon = 'Father of Local Self-Government'; Lord Mayo (1870) = Financial Decentralisation." },
+            { q: "22. Political & Administrative heads of a Municipal Corporation are respectively:", options: ["Chairman & Chief Officer", "Mayor & Municipal Commissioner", "Chairperson & Executive Officer", "Governor & Secretary"], answer: 1, exp: "Council: Chairman/Chief Officer; Nagar Panchayat: Chairperson/Executive Officer." },
+            { q: "23. Nagar Panchayat is constituted for which type of urban area?", options: ["Larger urban area", "Small urban area", "Transitional area", "Military area"], answer: 2, exp: "e.g., Kalyanpur; larger = Corporation; small = Council." },
+            { q: "24. How many types of Urban Local Governments exist in India?", options: ["3", "5", "6", "8"], answer: 3, exp: "Corp., Municipality, Notified Area, Cantonment Board, Township, Town Area, Port Trust, Special Purpose Agency." },
+            { q: "25. Under Article 243ZD (District Planning Committee), what fraction of members are elected?", options: ["2/3rd", "4/5th", "1/2", "3/4th"], answer: 1, exp: "4/5th from elected members of District Panchayat & Municipality." },
+            { q: "26. Under Article 243ZE (Metropolitan Planning Committee), what fraction are elected?", options: ["4/5th", "2/3rd", "1/3rd", "3/5th"], answer: 1, exp: "2/3rd from elected members of municipalities." },
+            { q: "27. Which Constitutional Amendment gave constitutional status to Co-operative Societies?", options: ["73rd CAA, 1992", "74th CAA, 1992", "97th CAA, 2011", "86th CAA, 2002"], answer: 2, exp: "Inserted Part IXB (Art 243ZH–243ZT); examples: Amul, IFFCO, Lijjat Papad." },
+            { q: "28. Under Article 243ZM, audit report of an apex co-operative society is laid before:", options: ["Parliament", "State Legislature", "CAG only", "Governor alone"], answer: 1, exp: "Ensures accountability & transparency of high-tier cooperatives." },
+            { q: "29. Under Article 243ZT, an inconsistent state co-operative law stays in force for max:", options: ["6 months", "1 year", "2 years", "5 years"], answer: 1, exp: "Maximum 1 year after the 97th Constitutional Amendment Act, 2011." },
+            { q: "30. Which Article bars courts from interfering in Municipality electoral matters?", options: ["Article 243O", "Article 243ZG", "Article 243ZT", "Article 243ZF"], answer: 1, exp: "Panchayats = Art 243O; Municipalities = Art 243ZG." }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `Score: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `Score: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_local_government_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#sec-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ Note';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 Click-to-Note: ON' : '📝 Click-to-Note: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'Exit Note Mode' : 'Add Extra Note';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"General Note"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'Edit Note' : 'Add Extra Note';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ Exam Point';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 Note';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'General';
+            const ts = new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">Edit</button> <button onclick="deleteStudentNote('${n.id}')">Del</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">Abhi koi extra note nahi hai.</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">Jump</button><button onclick="deleteStudentNote('${n.id}')">Delete</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Local_Government_My_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'Sure?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); };
+    </script>
+</body>
+</html>

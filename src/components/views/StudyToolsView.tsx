@@ -1430,6 +1430,24 @@ const GA_TOPICS: GaTopic[] = [
     summaryNote: 'Lectures 17 & 18 Complete: 12 Modules, 4 Diagrams, 30 MCQs — ADM Jabalpur, Sapru Comm., V. Ramaswami, Quadri 3 Reviews, 25 HCs, 233A/Sec. 366 CrPC, Family Courts 1984, Permanent Lok Adalat (₹1 Cr), PIL, CAT (323A) & Curative Petition (2002).'
   },
   {
+    id: 'ga-polity-local-government',
+    subject: 'Polity',
+    title: 'Local Government (Panchayati Raj, Municipalities & Co-ops)',
+    badge: 'Chapter 13 • Master Notes',
+    chapterTag: 'Polity Masterclass',
+    htmlFile: '/study-tools-ga/polity/local_government.html',
+    isInteractiveMasterChapter: true,
+    quizAnchor: '#sec-quiz',
+    keyPoints: [
+      { label: '01. Vision (Art 40) & 6 PRI Committees', detail: 'Gandhi\'s Gram Swaraj. Balwant Rai Mehta (1957, 3-tier; Nagaur 2 Oct 1959, AP 11 Oct 1959), Ashok Mehta (1977, 2-tier), G.V.K. Rao (1985), L.M. Singhvi (1986, constitutional status), Thungon (1988) & Gadgil (1988).' },
+      { label: '02. 73rd CAA 1992 (Part IX • 243–243O)', detail: '11th Schedule (29 items), enforced 24 Apr 1993 (P.V. Narasimha Rao). Art 243A (2 meetings/yr), 243B (≤20L no intermediate), 243C–D (1/3rd women), 243E (6-mo rule, remainder), 243F (min age 21).' },
+      { label: '03. Village Courts, Art 243H–M & PESA 1996', detail: 'Gram Nyayalayas Act 2008 (eff. 2 Oct 2009; Nyayadhikari) vs Nyaya Panchayat. 243K SEC (Gov appt, Pres removal). 243M exempt: Nagaland, Meghalaya, Mizoram & Manipur hills. PESA 1996 (5th Sch; ST ≥50%, Gram Sabha mining nod).' },
+      { label: '04. 74th CAA 1992 (Part IXA • 243P–243ZG)', detail: '12th Schedule (18 items). Madras 1687–88, Calcutta/Bombay 1726, Mayo 1870, Ripon 1882 (Magna Carta). 8 ULG types; 3 types (Corp./Council/Nagar Panchayat). 243ZD (4/5th) & 243ZE (2/3rd).' },
+      { label: '05. Co-operative Societies (97th CAA, 2011)', detail: 'Part IXB (Art 243ZH–243ZT). Amul, IFFCO, Lijjat Papad. Art 243ZM (apex audit before State Legislature); Art 243ZT (inconsistent state law max 1 year).' }
+    ],
+    summaryNote: 'Lecture 19 Complete: 11 Modules, 4 Diagrams, 30 MCQs — 6 PRI Committees, 73rd/74th/97th CAAs, Gram Nyayalaya, PESA 1996, full A–O trick, Ripon 1882, 8 ULGs, 243ZD/ZE & Co-operatives.'
+  },
+  {
     id: 'ga1',
     subject: 'Polity',
     title: 'Most Repeated Constitutional Articles',
