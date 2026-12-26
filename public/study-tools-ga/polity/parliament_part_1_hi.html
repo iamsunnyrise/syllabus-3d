@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>संसद भाग-1 (अनुच्छेद 79–106) — हिन्दी मास्टर नोट्स (Parliament Part-1)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय राजव्यवस्था • भाग V (अनुच्छेद 79–106)</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">संसद (भाग-1) <span class="text-gold text-sm font-semibold">(Parliament)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/polity/parliament_part_1.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="बिमल पटेल, ज्ञान द्वार, व्हिप, 105..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट नोट्स"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>नोट मोड चालू है:</strong> किसी भी बॉक्स, बिंदु या चित्र कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ सकते हैं!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">मोड बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        संसद <span class="text-gold underline decoration-olive">भाग-1</span> (अनुच्छेद 79–106)
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        नया संसद भवन (<strong class="text-gold">बिमल पटेल • टाटा प्रोजेक्ट्स • ज्ञान/शक्ति/कर्म द्वार • मोर/कमल</strong>), सभी <strong class="text-gold">30 RS एवं 36 LS सीट संख्या</strong>, परिसीमन, 12वीं लोकसभा (13म 4दि), <strong class="text-gold">पहला अविश्वास प्रस्ताव (अगस्त 1963 — जे. बी. कृपलानी)</strong>, प्रश्नों के रंग, पदाधिकारी (<strong class="text-gold">अनु. 89–98</strong>), कैबिनेट सचिवालय, <strong class="text-gold">कोरम 1/10</strong>, RPA धारा 8, व्हिप, <strong class="text-gold">किहोतो होलोहन</strong>, ₹500/दिन व <strong class="text-gold">विशेषाधिकार (अनु. 105 बनाम 361)</strong>!
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>12</strong> मॉड्यूल</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">RS <strong>233</strong> • LS <strong>543</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>30</strong> SSC PYQ प्रश्न</div>
+                        <a href="/study-tools-ga/polity/parliament_part_1.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark border border-cream font-extrabold hover:bg-cream transition inline-flex items-center gap-1.5"><i class="fa-solid fa-language"></i> Read in English →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">प्रमुख संख्याएँ <span class="hi-term">(Quick Numbers)</span></span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">RS अधिकतम: <strong>250</strong> • वर्तमान: <strong>245 (233+12)</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">LS अधिकतम: <strong>550</strong> • वर्तमान: <strong>543</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">आयु: <strong>LS 25 • RS 30</strong> • कोरम: <strong>1/10</strong></div>
+                    </div>
+                    <a href="#quiz-section" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> 30 MCQ अभ्यास शुरू करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित नेविगेशन हब <span class="hi-term">(Quick Hub)</span></span><h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> एक नज़र में सभी विषय</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">12 मॉड्यूल • 4 आरेख • 30 MCQ</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">अनु. 79 व नया भवन</strong><p class="text-olive mt-1">बिमल पटेल, 3 द्वार व विषय</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">अनु. 80: राज्यसभा</strong><p class="text-olive mt-1">LISAS, खुला मतदान व 30 सीटें</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">अनु. 81: लोकसभा</strong><p class="text-olive mt-1">104वां CA, रंग व 36 सीटें</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">अनु. 82–84: कार्यकाल</strong><p class="text-olive mt-1">परिसीमन, 12वीं LS व 2003</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">अनु. 85: सत्र व प्रस्ताव</strong><p class="text-olive mt-1">50-MP, निंदा व अविश्वास (1963)</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">प्रश्न व अनु. 86–88</strong><p class="text-olive mt-1">हरा/सफेद/गुलाबी व AG मत</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">RS पदाधिकारी (89–92)</strong><p class="text-olive mt-1">हरिवंश व 6 सदस्यों का पैनल</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">LS पदाधिकारी (93–98)</strong><p class="text-olive mt-1">IPG, 10 पैनल व कैबिनेट सचिव.</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">अनु. 99–101: शपथ/कोरम</strong><p class="text-olive mt-1">महताब, सोमनाथ व 60 दिन</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-dark">अनु. 102 व RPA धारा 8</strong><p class="text-olive mt-1">8(1–3) व 10वीं अनुसूची</p></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">11</span><strong class="text-dark">व्हिप, अनु. 103 व किहोतो</strong><p class="text-olive mt-1">15 दिन, 2/3 व EC राय</p></button>
+                <button onclick="jumpToTopic('topic-12')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">12</span><strong class="text-gold">अनु. 104–106 व क्विज़</strong><p class="text-cream/80 mt-1">₹500, 40 दिन व अनु. 361</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: ART 79 & NEW PARLIAMENT BUILDING -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग V • संसद का गठन (अनुच्छेद 79–122)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 79, दोनों सदन एवं नया संसद भवन</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 01: PARLIAMENT STRUCTURE -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-landmark text-gold"></i> आरेख 01 • भारत की संसद (अनुच्छेद 79 — वेस्टमिंस्टर मॉडल, ब्रिटेन)</span>
+                <svg viewBox="0 0 700 108" class="pol-diagram-svg" role="img" aria-label="संसद के तीन अंग: राष्ट्रपति, राज्यसभा उच्च सदन 3 अप्रैल 1952, लोकसभा निम्न सदन 17 अप्रैल 1952">
+                    <rect x="0" y="0" width="700" height="108" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="14" width="212" height="80" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                        <text x="120" y="36" font-size="9.4" font-weight="800" fill="#FDE68A">1. राष्ट्रपति (President)</text>
+                        <text x="120" y="56" font-size="7.6" font-weight="700" fill="#FAEED9">संसद का अभिन्न अंग</text>
+                        <text x="120" y="76" font-size="7.2" font-weight="600" fill="#86EFAC">अनु. 111: हस्ताक्षर बिना कानून नहीं</text>
+
+                        <rect x="244" y="14" width="212" height="80" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="350" y="36" font-size="9.2" font-weight="800" fill="#B91C1C">2. राज्यसभा (उच्च सदन)</text>
+                        <text x="350" y="55" font-size="7.5" font-weight="700" fill="#38370D">स्थायी सदन • वरिष्ठों का सदन</text>
+                        <text x="350" y="75" font-size="7.2" font-weight="700" fill="#B91C1C">गठन: 3 अप्रैल 1952 • बैठक: 13 मई</text>
+
+                        <rect x="474" y="14" width="212" height="80" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="580" y="36" font-size="9.2" font-weight="800" fill="#047857">3. लोकसभा (निम्न सदन)</text>
+                        <text x="580" y="55" font-size="7.5" font-weight="700" fill="#38370D">जनता का सदन • प्रत्यक्ष चुनाव</text>
+                        <text x="580" y="75" font-size="7.2" font-weight="700" fill="#047857">गठन: 17 अप्रैल 1952 • बैठक: 13 मई</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>हिन्दी नाम <span class="quiz-item">1954</span> में अपनाए गए:</strong> <em>लोकसभा</em> (जनता का सदन) व <em>राज्यसभा</em> (राज्यों की परिषद)।</p>
+                    <p>• <strong>गठन:</strong> राज्यसभा — <strong>3 अप्रैल, 1952</strong>; लोकसभा — <strong>17 अप्रैल, 1952</strong>। • <strong>दोनों की पहली बैठक: 13 मई, 1952</strong>।</p>
+                    <p>• राज्यसभा राज्यों का प्रतिनिधित्व करती है; लोकसभा सीधे जनता द्वारा (आम चुनाव) चुनी जाती है। <strong>संसदीय प्रणाली: ब्रिटेन (वेस्टमिंस्टर मॉडल)</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 border-2 border-dark space-y-1.5">
+                    <strong class="text-dark block">नया संसद भवन, नई दिल्ली (सेंट्रल विस्टा पुनर्विकास परियोजना)</strong>
+                    <p>• <strong>त्रिकोणीय, 4-मंजिला</strong> • उद्घाटन: <strong class="quiz-item">28 मई, 2023</strong> • वास्तुकार: <strong class="quiz-item">बिमल पटेल</strong> • निर्माण: <strong>टाटा प्रोजेक्ट्स लिमिटेड</strong>।</p>
+                    <p>• <strong>तीन मुख्य द्वार:</strong> <strong>ज्ञान द्वार</strong> <span class="hi-term">(Gyan Dwar)</span>, <strong>शक्ति द्वार</strong> <span class="hi-term">(Shakti Dwar)</span> और <strong>कर्म द्वार</strong> <span class="hi-term">(Karma Dwar)</span>। <em>(दिशा व प्रतीक: गज द्वार—उत्तर, अश्व द्वार—दक्षिण, गरुड़ द्वार—पूर्व)</em></p>
+                    <p>• <strong>आंतरिक विषय:</strong> लोकसभा = <strong class="quiz-item">मोर (Peacock)</strong> &nbsp;|&nbsp; राज्यसभा = <strong class="quiz-item">कमल (Lotus)</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: ART 80 — RAJYA SABHA & 30 SEAT COUNTS -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">उच्च सदन संरचना व राज्यवार सीटें</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 80: राज्यसभा संरचना एवं सभी 30 सीट संख्या</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-red-700"><strong>अधिकतम सदस्य: 250</strong> = <strong>238 निर्वाचित</strong> + <strong>12 राष्ट्रपति द्वारा मनोनीत</strong> (<strong class="quiz-item">LISAS:</strong> साहित्य, विज्ञान, कला, समाज सेवा)।</div>
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive"><strong>वर्तमान: 245</strong> (<strong>233 निर्वाचित</strong> [28 राज्य + 3 UT: दिल्ली, पुडुचेरी, जम्मू-कश्मीर] + 12 मनोनीत); <strong>5 सीटें पाक अधिकृत कश्मीर (PoK), अक्साई चिन आदि के लिए रिक्त</strong>। अप्रत्यक्ष PR+STV, असमान प्रतिनिधित्व, क्रॉस-वोटिंग रोकने हेतु <strong class="quiz-item">खुली मतदान प्रणाली</strong>। <strong>चुनाव:</strong> दक्षिण अफ्रीका • <strong>नामांकन:</strong> आयरलैंड।</div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">राज्य / UT (RS)</th><th class="p-2">सीटें</th><th class="p-2 text-left">राज्य / UT (RS)</th><th class="p-2">सीटें</th><th class="p-2 text-left">राज्य / UT (RS)</th><th class="p-2">सीटें</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-1.5">उत्तर प्रदेश</td><td class="p-1.5 text-center font-bold">31</td><td class="p-1.5">ओडिशा</td><td class="p-1.5 text-center font-bold">10</td><td class="p-1.5">अरुणाचल प्रदेश</td><td class="p-1.5 text-center font-bold">1</td></tr>
+                        <tr><td class="p-1.5">महाराष्ट्र</td><td class="p-1.5 text-center font-bold">19</td><td class="p-1.5">राजस्थान</td><td class="p-1.5 text-center font-bold">10</td><td class="p-1.5">गोवा</td><td class="p-1.5 text-center font-bold">1</td></tr>
+                        <tr><td class="p-1.5">तमिलनाडु</td><td class="p-1.5 text-center font-bold">18</td><td class="p-1.5">केरल</td><td class="p-1.5 text-center font-bold">9</td><td class="p-1.5">मणिपुर</td><td class="p-1.5 text-center font-bold">1</td></tr>
+                        <tr><td class="p-1.5">पश्चिम बंगाल</td><td class="p-1.5 text-center font-bold">16</td><td class="p-1.5">असम</td><td class="p-1.5 text-center font-bold">7</td><td class="p-1.5">मेघालय</td><td class="p-1.5 text-center font-bold">1</td></tr>
+                        <tr><td class="p-1.5">बिहार</td><td class="p-1.5 text-center font-bold">16</td><td class="p-1.5">पंजाब</td><td class="p-1.5 text-center font-bold">7</td><td class="p-1.5">मिज़ोरम</td><td class="p-1.5 text-center font-bold">1</td></tr>
+                        <tr><td class="p-1.5">कर्नाटक</td><td class="p-1.5 text-center font-bold">12</td><td class="p-1.5">तेलंगाना</td><td class="p-1.5 text-center font-bold">7</td><td class="p-1.5">नागालैंड</td><td class="p-1.5 text-center font-bold">1</td></tr>
+                        <tr><td class="p-1.5">आंध्र प्रदेश</td><td class="p-1.5 text-center font-bold">11</td><td class="p-1.5">झारखंड</td><td class="p-1.5 text-center font-bold">6</td><td class="p-1.5">सिक्किम</td><td class="p-1.5 text-center font-bold">1</td></tr>
+                        <tr><td class="p-1.5">गुजरात</td><td class="p-1.5 text-center font-bold">11</td><td class="p-1.5">छत्तीसगढ़</td><td class="p-1.5 text-center font-bold">5</td><td class="p-1.5">त्रिपुरा</td><td class="p-1.5 text-center font-bold">1</td></tr>
+                        <tr><td class="p-1.5">मध्य प्रदेश</td><td class="p-1.5 text-center font-bold">11</td><td class="p-1.5">हरियाणा</td><td class="p-1.5 text-center font-bold">5</td><td class="p-1.5">पुडुचेरी (UT)</td><td class="p-1.5 text-center font-bold">1</td></tr>
+                        <tr class="bg-gold/15"><td class="p-1.5">जम्मू व कश्मीर (UT)</td><td class="p-1.5 text-center font-bold">4</td><td class="p-1.5">हिमाचल प्रदेश</td><td class="p-1.5 text-center font-bold">3</td><td class="p-1.5">उत्तराखंड / दिल्ली (UT)</td><td class="p-1.5 text-center font-bold">3 / 3</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 03: ART 81 — LOK SABHA & 36 SEAT COUNTS -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">जनता का सदन संरचना व रंग प्रतीक</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 81: लोकसभा, सदन के रंग एवं सभी 36 सीट संख्या</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-emerald-700"><strong>अधिकतम: 550</strong> (530 राज्य + 20 केंद्र शासित प्रदेश; कोई मनोनीत सदस्य नहीं)। <strong>वर्तमान: 543 निर्वाचित।</strong> <strong>लोकसभा*</strong> के 2 आंग्ल-भारतीय (<strong>अनु. 331</strong>) <strong class="quiz-item">104वें संविधान संशोधन, 2019</strong> द्वारा हटाए गए। अंतर-राज्यीय व अंतः-राज्यीय समानता। <span class="hi-term">(*PDF मुद्रण त्रुटि सुधार: “राज्य सभा” → सही “लोकसभा”)</span></div>
+                <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-red-700"><strong>सदन के रंगों का प्रतीक:</strong> <strong class="text-emerald-800">हरा (लोकसभा)</strong> = कृषि भूमि एवं ज़मीनी स्तर का प्रतिनिधित्व। <strong class="text-red-800">लाल (राज्यसभा)</strong> = राजसी गरिमा एवं स्वतंत्रता सेनानियों का बलिदान।</div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">राज्य / UT (LS)</th><th class="p-2">सीटें</th><th class="p-2 text-left">राज्य / UT (LS)</th><th class="p-2">सीटें</th><th class="p-2 text-left">राज्य / UT (LS)</th><th class="p-2">सीटें</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-1.5">उत्तर प्रदेश</td><td class="p-1.5 text-center font-bold">80</td><td class="p-1.5">तेलंगाना</td><td class="p-1.5 text-center font-bold">17</td><td class="p-1.5">गोवा</td><td class="p-1.5 text-center font-bold">2</td></tr>
+                        <tr><td class="p-1.5">महाराष्ट्र</td><td class="p-1.5 text-center font-bold">48</td><td class="p-1.5">झारखंड</td><td class="p-1.5 text-center font-bold">14</td><td class="p-1.5">मणिपुर</td><td class="p-1.5 text-center font-bold">2</td></tr>
+                        <tr><td class="p-1.5">पश्चिम बंगाल</td><td class="p-1.5 text-center font-bold">42</td><td class="p-1.5">असम</td><td class="p-1.5 text-center font-bold">14</td><td class="p-1.5">मेघालय</td><td class="p-1.5 text-center font-bold">2</td></tr>
+                        <tr><td class="p-1.5">बिहार</td><td class="p-1.5 text-center font-bold">40</td><td class="p-1.5">पंजाब</td><td class="p-1.5 text-center font-bold">13</td><td class="p-1.5">त्रिपुरा</td><td class="p-1.5 text-center font-bold">2</td></tr>
+                        <tr><td class="p-1.5">तमिलनाडु</td><td class="p-1.5 text-center font-bold">39</td><td class="p-1.5">छत्तीसगढ़</td><td class="p-1.5 text-center font-bold">11</td><td class="p-1.5">दादरा व नगर हवेली एवं दमन-दीव</td><td class="p-1.5 text-center font-bold">2</td></tr>
+                        <tr><td class="p-1.5">मध्य प्रदेश</td><td class="p-1.5 text-center font-bold">29</td><td class="p-1.5">हरियाणा</td><td class="p-1.5 text-center font-bold">10</td><td class="p-1.5">मिज़ोरम / नागालैंड</td><td class="p-1.5 text-center font-bold">1 / 1</td></tr>
+                        <tr><td class="p-1.5">कर्नाटक</td><td class="p-1.5 text-center font-bold">28</td><td class="p-1.5">दिल्ली (NCR)</td><td class="p-1.5 text-center font-bold">7</td><td class="p-1.5">सिक्किम / अंडमान-निकोबार</td><td class="p-1.5 text-center font-bold">1 / 1</td></tr>
+                        <tr><td class="p-1.5">गुजरात</td><td class="p-1.5 text-center font-bold">26</td><td class="p-1.5">जम्मू व कश्मीर</td><td class="p-1.5 text-center font-bold">5</td><td class="p-1.5">चंडीगढ़ / लक्षद्वीप</td><td class="p-1.5 text-center font-bold">1 / 1</td></tr>
+                        <tr><td class="p-1.5">आंध्र प्रदेश</td><td class="p-1.5 text-center font-bold">25</td><td class="p-1.5">उत्तराखंड</td><td class="p-1.5 text-center font-bold">5</td><td class="p-1.5">पुडुचेरी / लद्दाख</td><td class="p-1.5 text-center font-bold">1 / 1</td></tr>
+                        <tr class="bg-gold/15"><td class="p-1.5">राजस्थान</td><td class="p-1.5 text-center font-bold">25</td><td class="p-1.5">ओडिशा / केरल</td><td class="p-1.5 text-center font-bold">21 / 20</td><td class="p-1.5">हिमाचल / अरुणाचल</td><td class="p-1.5 text-center font-bold">4 / 2</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 04: ART 82–84 (DELIMITATION, DURATION & QUALIFICATION) -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पुनर्समायोजन, कार्यकाल व योग्यता</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 82, 83 एवं 84: परिसीमन, अवधि एवं अर्हताएँ</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-700 space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 82 — परिसीमन <span class="hi-term">(Delimitation)</span></strong>
+                    <p>प्रत्येक जनगणना (10 वर्ष) बाद सीमाओं का पुनर्निर्धारण (ECI परामर्श से राष्ट्रपति द्वारा आयोग नियुक्त)। <strong>4 बार गठित: 1952, 1962, 1972, 2002</strong>।<br>• <strong>42वां संशोधन (1976):</strong> 1971 जनगणना आधार 2000 तक स्थिर।<br>• <strong class="quiz-item">84वां संशोधन (2001):</strong> रोक <strong>2026</strong> तक बढ़ाई।<br>• <strong>87वां संशोधन (2003):</strong> 2001 जनगणना अनुसार मामूली समायोजन।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600 space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 83 — सदनों की अवधि</strong>
+                    <p>• <strong>राज्यसभा:</strong> स्थायी; 1/3 सदस्य हर 2 साल में सेवानिवृत्त; <strong>6 वर्ष कार्यकाल</strong>।<br>• <strong>लोकसभा:</strong> <strong>5 वर्ष</strong>; आपातकाल में एक बार में +1 वर्ष विस्तार; आपातकाल समाप्ति के 6 माह भीतर चुनाव। <strong>42वां CA → 6 वर्ष</strong>; <strong>44वां CA → 5 वर्ष बहाल</strong>।<br>• <strong>12वीं लोकसभा (सबसे छोटा कार्यकाल):</strong> <strong class="quiz-item">13 महीने 4 दिन</strong> (10 मार्च 1998 – 26 अप्रैल 1999)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 84 — योग्यताएँ</strong>
+                    <p>• भारत का नागरिक; न्यूनतम आयु <strong>राज्यसभा 30 वर्ष</strong>, <strong>लोकसभा 25 वर्ष</strong>; मतदाता सूची में नाम हो।<br>• <strong>RPA 1951:</strong> <em>विकृत चित्त (Unsound mind)</em> व <em>अनुन्मोचित दिवालिया (Undischarged insolvent)</em> अयोग्य।<br>• <strong>2003 परिवर्तन:</strong> राज्यसभा उम्मीदवार हेतु उसी राज्य का मतदाता होना अब आवश्यक नहीं।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: ART 85 (SESSIONS, TERMS, MOTIONS & CENSURE vs NC) -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">संसदीय सत्र, प्रस्ताव व अविश्वास</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 85: सत्र, प्रस्ताव एवं निंदा बनाम अविश्वास प्रस्ताव</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p><strong>3 सत्र (राष्ट्रपति द्वारा आहूत):</strong> बजट (<em>फरवरी–अप्रैल अंत/मई प्रथम</em> — सबसे लंबा), मानसून (<em>जुलाई–अगस्त/सितंबर</em>), शीतकालीन (<em>नवंबर–दिसंबर</em> — सबसे छोटा)। <strong>दो सत्रों में अधिकतम अंतराल: 6 माह</strong>।</p>
+                    <p>• <strong>सत्रावसान</strong> (राष्ट्रपति द्वारा समाप्त) • <strong>विघटन</strong> (केवल लोकसभा की औपचारिक समाप्ति) • <strong>स्थगन</strong> (पीठासीन अधिकारी द्वारा अस्थायी विराम) • <strong>अनिश्चित काल स्थगन <span class="hi-term">(Adjournment Sine Die)</span></strong> (अगली तारीख बिना)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <p>• <strong>स्थगन प्रस्ताव:</strong> अतिआवश्यक सार्वजनिक महत्व; <strong class="quiz-item">50 सदस्यों का समर्थन</strong> (केवल लोकसभा में)।</p>
+                    <p>• <strong>समापन प्रस्ताव <span class="hi-term">(Closure Motion)</span>:</strong> बहस संक्षिप्त करना (संविधान में उल्लिखित नहीं)।</p>
+                    <p>• <strong>ध्यानाकर्षण प्रस्ताव <span class="hi-term">(Call Attention)</span>:</strong> सार्वजनिक महत्व पर मंत्री का ध्यान खींचना।</p>
+                    <p>• <strong>औचित्य का प्रश्न <span class="hi-term">(Point of Order)</span>:</strong> नियम उल्लंघन; <strong>कोई बहस नहीं</strong>।</p>
+                </div>
+            </div>
+            <div class="overflow-x-auto mb-3.5">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">निंदा प्रस्ताव <span class="hi-term">(Censure Motion)</span></th><th class="p-2 text-left">अविश्वास प्रस्ताव <span class="hi-term">(No-Confidence Motion)</span></th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2">कारण बताना आवश्यक है</td><td class="p-2">कोई कारण आवश्यक नहीं (<strong>कम-से-कम 50 सदस्यों के हस्ताक्षर</strong>)</td></tr>
+                        <tr><td class="p-2">व्यक्ति, समूह या पूरी परिषद के खिलाफ</td><td class="p-2">केवल संपूर्ण मंत्रिपरिषद के विरुद्ध</td></tr>
+                        <tr><td class="p-2">विशिष्ट नीतियों/कार्रवाइयों को लक्षित</td><td class="p-2">लोकसभा में बहुमत विश्वास के परीक्षण हेतु</td></tr>
+                        <tr><td class="p-2">पारित होने पर त्यागपत्र आवश्यक नहीं</td><td class="p-2">पारित होने पर <strong>त्यागपत्र अनिवार्य</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl bg-gold/15 border-2 border-dark text-xs sm:text-sm">
+                <strong>पहला अविश्वास प्रस्ताव (केवल लोकसभा में आ सकता है):</strong> <strong>अगस्त 1963</strong> (तीसरी लोकसभा के दौरान) तत्कालीन प्रधानमंत्री <strong>जवाहरलाल नेहरू</strong> सरकार के विरुद्ध विपक्षी सांसद <strong class="quiz-item">आचार्य जे. बी. कृपलानी</strong> द्वारा पेश किया गया।
+            </div>
+        </section>
+
+        <!-- MODULE 06: QUESTIONS, ROUTINE & ART 86–88 -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">सत्र दिनचर्या, प्रश्न व विशेष अभिभाषण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">प्रश्नों के रंग, दिनचर्या एवं अनुच्छेद 86–88</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 02: DAILY ROUTINE -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-clock text-gold"></i> आरेख 02 • दैनिक सत्र दिनचर्या एवं प्रश्नों के पृष्ठ रंग</span>
+                <svg viewBox="0 0 700 104" class="pol-diagram-svg" role="img" aria-label="11 से 12 प्रश्नकाल, 12 से 1 शून्यकाल, तारांकित हरे पृष्ठ, अतारांकित सफेद पृष्ठ, अल्प सूचना गुलाबी पृष्ठ">
+                    <rect x="0" y="0" width="700" height="104" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="16" width="152" height="72" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
+                        <text x="88" y="38" font-size="8.2" font-weight="800" fill="#0369A1">11:00 AM – 12:00 PM</text>
+                        <text x="88" y="57" font-size="9.2" font-weight="800" fill="#38370D">प्रश्नकाल</text>
+                        <text x="88" y="75" font-size="7" font-weight="600" fill="#655602">प्रतिदिन 11 AM प्रारंभ</text>
+
+                        <rect x="174" y="16" width="156" height="72" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                        <text x="252" y="38" font-size="8.2" font-weight="800" fill="#92400E">12:00 PM – 1:00 PM</text>
+                        <text x="252" y="57" font-size="9.2" font-weight="800" fill="#38370D">शून्यकाल</text>
+                        <text x="252" y="75" font-size="7" font-weight="600" fill="#655602">अनौपचारिक • पूर्व सूचना नहीं</text>
+
+                        <rect x="342" y="16" width="110" height="72" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="397" y="38" font-size="8.6" font-weight="800" fill="#047857">तारांकित</text>
+                        <text x="397" y="56" font-size="7.2" font-weight="700" fill="#38370D">मौखिक + पूरक</text>
+                        <text x="397" y="74" font-size="7.4" font-weight="800" fill="#047857">हरे पृष्ठ</text>
+
+                        <rect x="460" y="16" width="110" height="72" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+                        <text x="515" y="38" font-size="8.6" font-weight="800" fill="#374151">अतारांकित</text>
+                        <text x="515" y="56" font-size="7.2" font-weight="700" fill="#38370D">लिखित उत्तर</text>
+                        <text x="515" y="74" font-size="7.4" font-weight="800" fill="#374151">सफेद पृष्ठ</text>
+
+                        <rect x="578" y="16" width="110" height="72" rx="8" fill="#FCE7F3" stroke="#BE185D" stroke-width="1.5"/>
+                        <text x="633" y="38" font-size="8.6" font-weight="800" fill="#BE185D">अल्प सूचना</text>
+                        <text x="633" y="56" font-size="7.2" font-weight="700" fill="#38370D">10 दिन पूर्व सूचना</text>
+                        <text x="633" y="74" font-size="7.4" font-weight="800" fill="#BE185D">हल्के गुलाबी</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl"><strong>अनु. 86:</strong> राष्ट्रपति किसी एक या दोनों सदनों को संयुक्त संबोधित व लंबित विधेयकों पर संदेश भेज सकते हैं। <em>(गैर-सरकारी सदस्यों से भी प्रश्न पूछे जा सकते हैं।)</em></div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>अनु. 87:</strong> प्रत्येक आम चुनाव के प्रथम सत्र व प्रत्येक <strong>वित्तीय वर्ष (1 अप्रैल – 31 मार्च)</strong> के प्रथम सत्र में विशेष अभिभाषण → <strong>धन्यवाद प्रस्ताव</strong>।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15 border-dark"><strong>अनु. 88:</strong> मंत्री व AG किसी भी सदन में बोल सकते हैं (<strong>AG को मताधिकार नहीं</strong>)। यदि PM राज्यसभा सदस्य हैं तो वे लोकसभा में <strong>अविश्वास प्रस्ताव पर मतदान नहीं</strong> कर सकते!</div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: RS OFFICERS (ART 89–92) -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">संसद के पदाधिकारी — राज्यसभा</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">राज्यसभा के सभापति व उपसभापति <span class="hi-term">(अनुच्छेद 89–92)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1.5">
+                    <p>• <strong>अनु. 89:</strong> <strong>सभापति</strong> = उपराष्ट्रपति (पदेन, <strong>RS सदस्य नहीं</strong>)। <strong>उपसभापति</strong> = राज्यसभा द्वारा निर्वाचित व RS सदस्य।</p>
+                    <p>• <strong>अनु. 90:</strong> उपसभापति त्यागपत्र सभापति को; निष्कासन <strong>प्रभावी बहुमत</strong> से। वर्तमान उपसभापति: <strong class="quiz-item">हरिवंश नारायण सिंह</strong> (लगातार <strong>तीसरी बार निर्विरोध निर्वाचित</strong>)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>अनु. 91:</strong> दोनों पद रिक्त → राष्ट्रपति किसी भी RS सदस्य को चुन सकते हैं। दोनों अनुपस्थित → <strong>उपसभाध्यक्षों का पैनल</strong> (<strong class="quiz-item">अधिकतम 6 सदस्य</strong>, सभापति द्वारा नामित; संविधान में उल्लिखित नहीं)।</p>
+                    <p>• <strong>अनु. 92:</strong> निष्कासन प्रस्ताव के दौरान पीठासीन नहीं। <strong>सभापति:</strong> प्रथमतः मत नहीं, केवल टाई पर <strong>निर्णायक मत (casting vote)</strong>। <strong>उपसभापति:</strong> प्रथमतः मत + पीठासीन होने पर निर्णायक मत।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: LS OFFICERS (ART 93–98) & CABINET SECRETARIAT -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">संसद के पदाधिकारी — लोकसभा व सचिवालय</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">लोकसभा अध्यक्ष/उपाध्यक्ष (अनु. 93–98) व कैबिनेट सचिवालय</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <p>• <strong>अनु. 93:</strong> साधारण बहुमत चुनाव। प्रथम अध्यक्ष: <strong>जी. वी. मावलंकर</strong> • प्रथम उपाध्यक्ष: <strong>एम. ए. अय्यंगार</strong> • प्रथम महिला अध्यक्ष: <strong class="quiz-item">मीरा कुमार</strong> • <strong>2019 से कोई उपाध्यक्ष नियुक्त नहीं।</strong> अध्यक्ष <strong>भारतीय संसदीय समूह (IPG)</strong> के पदेन अध्यक्ष व विशेषाधिकार प्रश्न पर <em>suo motu</em> संदर्भ शक्ति।</p>
+                    <p>• <strong>अनु. 94:</strong> आपसी त्यागपत्र; <strong>प्रभावी बहुमत</strong> से निष्कासन; LS विघटन बाद भी नवनिर्वाचित बैठक तक पद पर बने रहते हैं। चुनाव तिथि: अध्यक्ष → <strong>राष्ट्रपति</strong>; उपाध्यक्ष → <strong>अध्यक्ष</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <p>• <strong>अनु. 95:</strong> उपाध्यक्ष, अध्यक्ष के <strong>अधीनस्थ नहीं</strong> होते। दोनों अनुपस्थित → <strong>सभापतियों का पैनल</strong> (<strong class="quiz-item">अधिकतम 10 सदस्य</strong>, अध्यक्ष द्वारा नामित)।</p>
+                    <p>• <strong>अनु. 96:</strong> निष्कासन के दौरान पीठासीन नहीं; अध्यक्ष को प्रथमतः मतदान अधिकार रहता है, किंतु <strong>निर्णायक मत नहीं</strong>।</p>
+                    <p>• <strong>अनु. 97:</strong> वेतन संसद द्वारा निर्धारित। • <strong>अनु. 98:</strong> अलग सचिवालय (अध्यक्ष/सभापति की सलाह पर राष्ट्रपति द्वारा)।</p>
+                    <p class="p-2 rounded bg-gold/20 text-xs font-bold"><strong>कैबिनेट सचिवालय के 5 कार्य:</strong> अंतर-मंत्रालयी समन्वय • प्रमुख संकट प्रबंधन • नीति कार्यान्वयन निगरानी • कार्यवृत्त (मिनट्स) दर्ज करना • कार्यसूची (एजेंडा) व्यवस्थित करना।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: ART 99–101 (PRO-TEM, VOTING, QUORUM & VACATION) -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">शपथ, मतदान, गणपूर्ति व रिक्त स्थान</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 99–101: प्रोटेम स्पीकर, कोरम एवं सीट रिक्त होना</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 03: VOTING SPLIT -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-check-to-slot text-gold"></i> आरेख 03 • संसदीय मतदान प्रणाली (अनुच्छेद 100)</span>
+                <svg viewBox="0 0 700 106" class="pol-diagram-svg" role="img" aria-label="संसद में मतदान: प्रथम दृष्टया ध्वनि या वास्तविक मतदान और टाई होने पर निर्णायक मत">
+                    <rect x="0" y="0" width="700" height="106" rx="8" fill="#FFFDF8"/>
+                    <rect x="256" y="10" width="188" height="26" rx="13" fill="#38370D"/><text x="350" y="27" text-anchor="middle" font-size="9.4" font-weight="800" fill="#FDE68A">मतदान (अनुच्छेद 100)</text>
+                    <path d="M350,36 V48 H200 V56 M350,48 H516 V56" stroke="#8D7A02" stroke-width="2" fill="none"/>
+                    <g text-anchor="middle">
+                        <rect x="24" y="56" width="166" height="40" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/><text x="107" y="74" font-size="8.6" font-weight="800" fill="#0369A1">ध्वनि मतदान</text><text x="107" y="88" font-size="7" font-weight="600" fill="#38370D">प्रथम चरण (हाँ / नहीं)</text>
+                        <rect x="206" y="56" width="166" height="40" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/><text x="289" y="74" font-size="8.6" font-weight="800" fill="#047857">वास्तविक मतदान</text><text x="289" y="88" font-size="7" font-weight="600" fill="#38370D">प्रथम दृष्टया / सामान्य</text>
+                        <rect x="388" y="56" width="286" height="40" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/><text x="531" y="74" font-size="8.8" font-weight="800" fill="#92400E">निर्णायक मत (टाई होने पर ही)</text><text x="531" y="88" font-size="7.2" font-weight="600" fill="#38370D">अध्यक्ष / सभापति द्वारा • कोरम: कुल का 1/10</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl"><strong>अनु. 99 (शपथ व प्रोटेम स्पीकर):</strong> 18वीं LS प्रोटेम स्पीकर: <strong>भर्तृहरि महताब</strong> (द्रौपदी मुर्मू द्वारा नियुक्त)। <strong>सोमनाथ चटर्जी:</strong> LS अध्यक्ष हेतु सर्वसम्मति से चुने गए पहले प्रोटेम स्पीकर।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>अनु. 100 (गणपूर्ति/कोरम):</strong> <strong>100(3)</strong> न्यूनतम <strong class="quiz-item">कुल सदस्य संख्या का 1/10वां भाग</strong>। <strong>100(4)</strong> कोरम न होने पर पीठासीन अधिकारी द्वारा स्थगित।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>अनु. 101 (सीट रिक्त होना):</strong> <strong>101(1)</strong> दोनों सदन नहीं • <strong>101(2)</strong> राज्य+संसद नहीं • <strong>101(3a)</strong> अनु. 102 • <strong>101(3b)</strong> त्यागपत्र • <strong>101(4)</strong> बिना अनुमति <strong class="quiz-item">60 दिन अनुपस्थिति</strong>।</div>
+            </div>
+        </section>
+
+        <!-- MODULE 10: ART 102 & RPA 1951 (SEC 8) -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">सदस्यता के लिए निर्हताएँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 102 एवं जन प्रतिनिधित्व अधिनियम (RPA 1951, धारा 8)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">अनु. 102(1) एवं 102(2) (10वीं अनुसूची — दलबदल)</strong>
+                    <p><strong>102(1):</strong> (a) लाभ का पद • (b) विकृत चित्त • (c) अनुन्मोचित दिवालिया • (d) भारत का नागरिक नहीं / विदेशी निष्ठा • (e) संसद के कानून द्वारा अयोग्य।<br>
+                    <strong>102(2) दलबदल:</strong> निर्दलीय का दल में शामिल होना • मनोनीत का <strong>6 माह बाद</strong> शामिल होना • व्हिप विरुद्ध मतदान • स्वेच्छा से दल त्याग।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 border-2 border-dark space-y-1.5">
+                    <strong class="text-dark block">जन प्रतिनिधित्व अधिनियम (RPA), 1951 — धारा 8</strong>
+                    <p>• <strong class="quiz-item">धारा 8(1):</strong> विशिष्ट अपराध — जुर्माने पर दोषसिद्धि से <strong>6 वर्ष</strong>, कारावास पर दोषसिद्धि व <strong>रिहाई के बाद 6 वर्ष</strong>।<br>
+                    • <strong class="quiz-item">धारा 8(2):</strong> जमाखोरी, मुनाफाखोरी, खाद्य अपमिश्रण, दहेज — न्यूनतम <strong>6 माह जेल</strong>।<br>
+                    • <strong class="quiz-item">धारा 8(3):</strong> अन्य किसी अपराध में <strong>2+ वर्ष कारावास</strong> → रिहाई के बाद <strong>6 साल अयोग्यता</strong>।<br>
+                    • <strong>निवारक निरोध <span class="hi-term">(Preventive Detention)</span> पर लागू नहीं।</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: WHIP, ART 103 & KIHOTO HOLLOHAN -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">सचेतक, निर्णय प्राधिकारी व न्यायिक समीक्षा</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">व्हिप (Whip), अनुच्छेद 103 एवं किहोतो होलोहन वाद</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 04: DISQUALIFICATION AUTHORITIES -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-gavel text-gold"></i> आरेख 04 • सांसद अयोग्यता का अंतिम निर्णय कौन करता है?</span>
+                <svg viewBox="0 0 700 104" class="pol-diagram-svg" role="img" aria-label="अनुच्छेद 103 राष्ट्रपति चुनाव आयोग की राय से बनाम 10वीं अनुसूची अध्यक्ष का निर्णय किहोतो होलोहन में न्यायिक समीक्षा के अधीन">
+                    <rect x="0" y="0" width="700" height="104" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="14" width="328" height="76" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="178" y="36" font-size="9.4" font-weight="800" fill="#0369A1">अनु. 103 (गैर-दलबदल निर्हता)</text>
+                        <text x="178" y="56" font-size="8" font-weight="700" fill="#38370D">राष्ट्रपति का निर्णय अंतिम होगा</text>
+                        <text x="178" y="75" font-size="7.4" font-weight="700" fill="#0369A1">निर्वाचन आयोग (EC) की राय अनिवार्य</text>
+
+                        <rect x="358" y="14" width="328" height="76" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6"/>
+                        <text x="522" y="36" font-size="9.2" font-weight="800" fill="#FDE68A">10वीं अनुसूची (दलबदल / व्हिप)</text>
+                        <text x="522" y="56" font-size="8" font-weight="700" fill="#FAEED9">अध्यक्ष (Speaker) का निर्णय अंतिम</text>
+                        <text x="522" y="75" font-size="7.4" font-weight="700" fill="#86EFAC">न्यायिक समीक्षा संभव (किहोतो होलोहन वाद)</text>
+                    </g>
+                </svg>
+            </div>
+            <p class="sub-card p-4 rounded-xl border-l-4 border-l-olive text-xs sm:text-sm">
+                <strong>व्हिप (सचेतक):</strong> राजनीतिक दल द्वारा विशेष मतदान निर्देश। विरुद्ध मतदान / अनुपस्थित रहना या बिना अनुमति लगातार 60 दिन गैरहाजिर रहना व <strong class="quiz-item">15 दिनों के भीतर माफ (condone)</strong> न होना अयोग्यता लाता है। <strong>अपवाद:</strong> <strong class="quiz-item">2/3 सदस्यों का विलय</strong> (<strong>91वां संविधान संशोधन अधिनियम, 2003</strong>* — <span class="hi-term">*PDF मुद्रण त्रुटि सुधार: “9वां” → सही “91वां”</span>)।
+            </p>
+        </section>
+
+        <!-- MODULE 12: ART 104, 105 (vs ART 361) & ART 106 -->
+        <section id="topic-12" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">12</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">दंड, विशेषाधिकार व वेतन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 104, 105 (बनाम अनु. 361) एवं अनुच्छेद 106</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-red-700"><strong>अनुच्छेद 104 (दंड/जुर्माना):</strong> अयोग्य जानते हुए या अनु. 99 शपथ पूर्व सदन में बैठने/मतदान करने पर <strong class="quiz-item">₹500 प्रतिदिन</strong> जुर्माना।</div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-700"><strong>अनुच्छेद 105 (विशेषाधिकार):</strong> <strong>105(1)</strong> वाक्-स्वतंत्रता • <strong>105(2)</strong> न्यायालय में चुनौती नहीं • <strong>105(3)</strong> सत्र दौरान व <strong class="quiz-item">40 दिन पहले एवं बाद</strong> तक केवल दीवानी गिरफ्तारी से छूट (आपराधिक/निवारक निरोध नहीं)। <em>राष्ट्रपति को आपराधिक छूट <strong>अनु. 361</strong> के तहत!</em></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-emerald-700"><strong>अनुच्छेद 106 (वेतन व भत्ते):</strong> संसद विधि (कानून) द्वारा दोनों सदनों के सदस्यों के वेतन व भत्ते तय करती है।</div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="quiz-section" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">ज्ञान परीक्षण</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास प्रश्नोत्तरी (30 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर जाएँ</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग लिखें..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">डार्क</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय राजव्यवस्था • संसद भाग-1 (अनुच्छेद 79–106) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">12 मॉड्यूल • 4 वेक्टर आरेख • 30 PYQ प्रश्न</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. 1952 में राज्यसभा और लोकसभा का गठन क्रमशः किन तिथियों को हुआ था?", options: ["17 अप्रैल व 3 अप्रैल", "3 अप्रैल व 17 अप्रैल", "13 मई व 26 जनवरी", "26 नवंबर व 13 मई"], answer: 1, exp: "राज्यसभा = 3 अप्रैल 1952; लोकसभा = 17 अप्रैल 1952; दोनों की प्रथम बैठक = 13 मई 1952।" },
+            { q: "2. 28 मई 2023 को उद्घाटित नए संसद भवन (टाटा प्रोजेक्ट्स) के वास्तुकार कौन हैं?", options: ["एडविन लुटियंस", "बिमल पटेल", "हफीज कॉन्ट्रैक्टर", "बी. वी. दोशी"], answer: 1, exp: "वास्तुकार बिमल पटेल (सेंट्रल विस्टा पुनर्विकास परियोजना)।" },
+            { q: "3. नए संसद भवन के तीन मुख्य द्वारों का सही नाम क्या है?", options: ["ज्ञान, शक्ति एवं कर्म द्वार", "शांति, न्याय एवं धर्म द्वार", "सत्य, अहिंसा एवं एकता द्वार", "धर्म, अर्थ एवं मोक्ष द्वार"], answer: 0, exp: "ज्ञान द्वार, शक्ति द्वार व कर्म द्वार (दिशा प्रतीक: गज उत्तर, अश्व दक्षिण, गरुड़ पूर्व)।" },
+            { q: "4. नए लोकसभा व राज्यसभा कक्षों के आंतरिक विषय (Themes) क्रमशः हैं:", options: ["कमल व मोर", "मोर व कमल", "सिंह व बाघ", "बरगद व कमल"], answer: 1, exp: "लोकसभा = मोर (Peacock) | राज्यसभा = कमल (Lotus)।" },
+            { q: "5. राज्यसभा सदस्यों का चुनाव व नामांकन किन देशों से लिया गया है?", options: ["आयरलैंड व दक्षिण अफ्रीका", "दक्षिण अफ्रीका व आयरलैंड", "ब्रिटेन व अमेरिका", "कनाडा व आयरलैंड"], answer: 1, exp: "चुनाव = दक्षिण अफ्रीका (खुला मतदान, PR+STV) | नामांकन = आयरलैंड (LISAS)।" },
+            { q: "6. राज्यसभा की वर्तमान कुल 245 सीटों में कितनी सीटें निर्वाचित हैं (12 मनोनीत सहित)?", options: ["238", "233", "250", "240"], answer: 1, exp: "233 निर्वाचित (28 राज्य + दिल्ली, पुडुचेरी, J&K) + 12 मनोनीत = 245 (5 सीटें PoK/अक्साई चिन रिक्त)।" },
+            { q: "7. किस संशोधन ने लोकसभा में 2 आंग्ल-भारतीयों (अनु. 331) का नामांकन हटाया?", options: ["91वां CA 2003", "101वां CA 2016", "103वां CA 2019", "104वां CA 2019"], answer: 3, exp: "104वां संविधान संशोधन अधिनियम, 2019 द्वारा अनुच्छेद 331 प्रावधान समाप्त।" },
+            { q: "8. सर्वाधिक लोकसभा सीटों वाले शीर्ष 4 राज्यों का क्रम है:", options: ["UP 80, MH 48, WB 42, BR 40", "UP 80, BR 42, MH 48, TN 39", "UP 80, MP 29, MH 48, WB 42", "UP 80, WB 48, MH 42, BR 40"], answer: 0, exp: "UP 80 > MH 48 > WB 42 > BR 40 > TN 39।" },
+            { q: "9. राज्यसभा में लाल रंग के कालीन का प्रतीक है:", options: ["कृषि व ज़मीनी स्तर", "राजसी गरिमा व स्वतंत्रता सेनानियों का बलिदान", "औद्योगिक विकास", "न्यायिक स्वतंत्रता"], answer: 1, exp: "हरा (LS) = कृषि/ज़मीनी स्तर | लाल (RS) = राजसी गरिमा व बलिदान।" },
+            { q: "10. किस संशोधन ने परिसीमन आयोग पर लगी रोक को वर्ष 2026 तक बढ़ाया?", options: ["42वां CA 1976", "84वां CA 2001", "87वां CA 2003", "91वां CA 2003"], answer: 1, exp: "42वां = 2000 तक; 84वां = 2026 तक; 87वां = 2001 जनगणना समायोजन।" },
+            { q: "11. भारतीय इतिहास में सबसे छोटा कार्यकाल (13 महीने 4 दिन) किस लोकसभा का रहा?", options: ["9वीं LS", "11वीं LS", "12वीं LS", "13वीं LS"], answer: 2, exp: "12वीं लोकसभा (10 मार्च 1998 से 26 अप्रैल 1999)।" },
+            { q: "12. स्थगन प्रस्ताव (Adjournment Motion) स्वीकार करने हेतु कितने सदस्यों का समर्थन चाहिए?", options: ["25", "50", "100", "कुल का 1/10"], answer: 1, exp: "कम से कम 50 सदस्यों का समर्थन (केवल लोकसभा में)।" },
+            { q: "13. किस संसदीय प्रक्रिया/प्रस्ताव पर किसी बहस की अनुमति नहीं होती?", options: ["स्थगन प्रस्ताव", "ध्यानाकर्षण प्रस्ताव", "औचित्य का प्रश्न (Point of Order)", "समापन प्रस्ताव"], answer: 2, exp: "औचित्य का प्रश्न (नियम उल्लंघन) पर बहस नहीं होती।" },
+            { q: "14. पहला अविश्वास प्रस्ताव (अगस्त 1963) नेहरू सरकार के खिलाफ किसने पेश किया?", options: ["राम मनोहर लोहिया", "आचार्य जे. बी. कृपलानी", "अटल बिहारी वाजपेयी", "मोरारजी देसाई"], answer: 1, exp: "तीसरी लोकसभा के दौरान आचार्य जे. बी. कृपलानी ने प्रस्तुत किया था।" },
+            { q: "15. तारांकित, अतारांकित व अल्प सूचना प्रश्न किन रंग के पृष्ठों पर छपते हैं?", options: ["हरा, सफेद, हल्का गुलाबी", "सफेद, हरा, पीला", "गुलाबी, हरा, सफेद", "हरा, पीला, सफेद"], answer: 0, exp: "तारांकित=हरा (मौखिक), अतारांकित=सफेद (लिखित), अल्प सूचना=हल्का गुलाबी (10 दिन)।" },
+            { q: "16. संसद में शून्यकाल (Zero Hour) का सामान्य समय क्या होता है?", options: ["10–11 AM", "11 AM–12 PM", "12–1 PM", "2–3 PM"], answer: 2, exp: "11–12 प्रश्नकाल | 12–1 शून्यकाल (अनौपचारिक, बिना पूर्व सूचना)।" },
+            { q: "17. अनुच्छेद 88 के अनुसार यदि भारत के PM राज्यसभा के सदस्य हैं तो वे:", options: ["LS में बोल नहीं सकते", "LS में अविश्वास प्रस्ताव पर मतदान नहीं कर सकते", "दो वोट देते हैं", "अध्यक्ष बनते हैं"], answer: 1, exp: "मंत्री केवल उसी सदन में मतदान कर सकते हैं जिसके वे सदस्य हैं; AG को मताधिकार नहीं।" },
+            { q: "18. लगातार तीसरी बार निर्विरोध निर्वाचित राज्यसभा के वर्तमान उपसभापति कौन हैं?", options: ["पी. टी. उषा", "हरिवंश नारायण सिंह", "भर्तृहरि महताब", "ओम बिरला"], answer: 1, exp: "हरिवंश नारायण सिंह (अनु. 90 प्रभावी बहुमत से निष्कासन)।" },
+            { q: "19. राज्यसभा उपसभाध्यक्ष पैनल (अनु. 91) व लोकसभा सभापति पैनल (अनु. 95) की अधिकतम संख्या:", options: ["6 और 10", "10 और 6", "5 और 15", "8 और 8"], answer: 0, exp: "RS पैनल = अधिकतम 6 | LS पैनल = अधिकतम 10।" },
+            { q: "20. LS अध्यक्ष और उपाध्यक्ष के चुनाव की तिथि क्रमशः कौन निर्धारित करता है (अनु. 94)?", options: ["अध्यक्ष व राष्ट्रपति", "राष्ट्रपति व अध्यक्ष", "PM व राष्ट्रपति", "EC व अध्यक्ष"], answer: 1, exp: "अध्यक्ष = राष्ट्रपति | उपाध्यक्ष = अध्यक्ष।" },
+            { q: "21. लोकसभा अध्यक्ष निम्न में से किस समूह के पदेन अध्यक्ष होते हैं?", options: ["NDMA", "भारतीय संसदीय समूह (IPG)", "अंतर-राज्यीय परिषद", "NALSA"], answer: 1, exp: "IPG (नोट: 2019 से कोई लोकसभा उपाध्यक्ष नियुक्त नहीं है)।" },
+            { q: "22. अनुच्छेद 96 के तहत अपने निष्कासन प्रस्ताव के दौरान लोकसभा अध्यक्ष:", options: ["केवल निर्णायक मत देते हैं", "प्रथमतः मत देते हैं, निर्णायक मत नहीं", "उपस्थित नहीं हो सकते", "तुरंत इस्तीफा देते हैं"], answer: 1, exp: "प्रथमतः मतदान अधिकार रहता है, पर निर्णायक मत नहीं और पीठासीन नहीं।" },
+            { q: "23. 18वीं लोकसभा के लिए राष्ट्रपति द्रौपदी मुर्मू द्वारा नियुक्त प्रोटेम स्पीकर कौन रहे?", options: ["सोमनाथ चटर्जी", "भर्तृहरि महताब", "जी. वी. मावलंकर", "मीरा कुमार"], answer: 1, exp: "भर्तृहरि महताब (सोमनाथ चटर्जी: सर्वसम्मति से अध्यक्ष चुने जाने वाले पहले प्रोटेम स्पीकर)।" },
+            { q: "24. संसद की कार्यवाही संचालित करने हेतु न्यूनतम गणपूर्ति/कोरम (अनु. 100(3)):", options: ["1/4", "कुल सदस्य संख्या का 1/10", "1/3", "50 सदस्य"], answer: 1, exp: "1/10वां भाग; न होने पर स्थगित (अनु. 100(4))।" },
+            { q: "25. बिना अनुमति लगातार कितने दिनों की अनुपस्थिति पर सीट रिक्त घोषित की जा सकती है (अनु. 101(4))?", options: ["30 दिन", "40 दिन", "60 दिन", "90 दिन"], answer: 2, exp: "60 दिन (सत्रावसान व लगातार 4 से अधिक स्थगन दिन छोड़कर)।" },
+            { q: "26. RPA 1951 धारा 8(3) में 2+ वर्ष कारावास पर रिहाई के बाद अयोग्यता की अवधि:", options: ["2 वर्ष", "3 वर्ष", "5 वर्ष", "6 वर्ष"], answer: 3, exp: "रिहाई के बाद 6 वर्ष (निवारक निरोध पर लागू नहीं)।" },
+            { q: "27. व्हिप उल्लंघन पर कितने दिन में दल द्वारा माफ (condone) न होने पर अयोग्यता होती है?", options: ["7 दिन", "10 दिन", "15 दिन", "30 दिन"], answer: 2, exp: "15 दिन; अपवाद: 2/3 विलय (91वां CA 2003)।" },
+            { q: "28. अनुच्छेद 103 के अंतर्गत गैर-दलबदल अयोग्यता पर राष्ट्रपति किसकी राय लेते हैं?", options: ["सर्वोच्च न्यायालय", "महान्यायवादी", "निर्वाचन आयोग (EC)", "लोकसभा अध्यक्ष"], answer: 2, exp: "अनु. 103(2): EC की राय अनिवार्य। दलबदल = अध्यक्ष (किहोतो होलोहन न्यायिक समीक्षा)।" },
+            { q: "29. अयोग्य होते हुए या शपथ पूर्व मतदान/बैठने पर अनु. 104 के तहत प्रतिदिन जुर्माना:", options: ["₹100/दिन", "₹500/दिन", "₹1,000/दिन", "₹5,000/दिन"], answer: 1, exp: "₹500 प्रतिदिन जुर्माना।" },
+            { q: "30. सांसदों को दीवानी गिरफ्तारी से छूट (अनु. 105(3)) व राष्ट्रपति का आपराधिक संरक्षण अनुच्छेद:", options: ["40 दिन व अनु. 361", "60 दिन व अनु. 105", "15 दिन व अनु. 352", "30 दिन व अनु. 103"], answer: 0, exp: "सत्र के 40 दिन पहले व बाद तक (केवल दीवानी); राष्ट्रपति को अनु. 361।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_parliament_part1_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#quiz-section') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Parliament_Part1_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
