@@ -59,7 +59,7 @@ export interface RoadmapChapterMeta {
 }
 
 interface SubjectRoadmapProps<T extends RoadmapChapterItem> {
-  subjectKey: 'economics' | 'polity';
+  subjectKey: 'economics' | 'polity' | 'history';
   storageKey: string;
   kicker: string;
   heading: string;

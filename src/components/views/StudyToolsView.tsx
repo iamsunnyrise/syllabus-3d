@@ -63,6 +63,7 @@ import {
 import { AppView } from '../layout/Sidebar';
 import { EconomicsRoadmap } from './EconomicsRoadmap';
 import { PolityRoadmap } from './PolityRoadmap';
+import { HistoryRoadmap } from './HistoryRoadmap';
 import { soundManager } from '../../utils/soundEffects';
 import { haptics } from '../../utils/haptics';
 import { preloadImages, HIGH_FETCH_PRIORITY_ATTR } from '../../utils/imagePreloader';
@@ -5543,7 +5544,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
               </span>
             </div>
             <div className="flex items-center gap-2 flex-wrap">
-              {(gaSubject === 'Economics' || gaSubject === 'Polity') && (
+              {(gaSubject === 'Economics' || gaSubject === 'Polity' || gaSubject === 'History') && (
                 <div
                   role="group"
                   aria-label={`${gaSubject} layout view`}
@@ -5560,7 +5561,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       economicsLayout === 'roadmap'
                         ? gaSubject === 'Polity'
                           ? 'bg-[#B45309] text-white shadow-xs'
-                          : 'bg-[#067382] text-white shadow-xs'
+                          : gaSubject === 'History'
+                            ? 'bg-[#9A3412] text-white shadow-xs'
+                            : 'bg-[#067382] text-white shadow-xs'
                         : 'text-slate-600 dark:text-zinc-300 hover:text-slate-900 dark:hover:text-white'
                     }`}
                   >
@@ -5578,7 +5581,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       economicsLayout === 'grid'
                         ? gaSubject === 'Polity'
                           ? 'bg-[#B45309] text-white shadow-xs'
-                          : 'bg-[#067382] text-white shadow-xs'
+                          : gaSubject === 'History'
+                            ? 'bg-[#9A3412] text-white shadow-xs'
+                            : 'bg-[#067382] text-white shadow-xs'
                         : 'text-slate-600 dark:text-zinc-300 hover:text-slate-900 dark:hover:text-white'
                     }`}
                   >
@@ -5876,8 +5881,37 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   />
                 )}
 
+                {/* History Serpentine Step-by-Step Roadmap */}
+                {gaSubject === 'History' && economicsLayout === 'roadmap' && posterTopics.length > 0 && (
+                  <HistoryRoadmap
+                    topics={posterTopics}
+                    expandedId={expandedGaId}
+                    onToggleExpand={(id) => setExpandedGaId(expandedGaId === id ? null : id)}
+                    onOpenNotes={(topic, lang) => {
+                      if (!topic.htmlFile) {
+                        setExpandedGaId(topic.id);
+                        setGaRecallIds(prev => ({ ...prev, [topic.id]: false }));
+                        return;
+                      }
+                      setIframeLoading(true);
+                      setInteractiveGaModal({
+                        url: topic.htmlFile,
+                        urlHi: topic.htmlFileHi,
+                        lang,
+                        sectionHash: '',
+                        title: topic.title,
+                        quizAnchor: topic.quizAnchor,
+                        practiceHtmlFile: topic.practiceHtmlFile,
+                        mode: 'notes',
+                      });
+                    }}
+                    onOpenPractice={(topic) => openGaModal(topic, 'practice')}
+                    renderExpanded={(topic) => renderExpandedDetails(topic, true)}
+                  />
+                )}
+
                 {/* Flagship Poster Cards Grid for Polity, History & Economics (Grid mode / All) */}
-                {!((gaSubject === 'Economics' || gaSubject === 'Polity') && economicsLayout === 'roadmap') && posterTopics.length > 0 && (
+                {!((gaSubject === 'Economics' || gaSubject === 'Polity' || gaSubject === 'History') && economicsLayout === 'roadmap') && posterTopics.length > 0 && (
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-5 gap-y-6 items-start">
                     {posterTopics.map((topic, idx) => {
                       const isExpanded = expandedGaId === topic.id;

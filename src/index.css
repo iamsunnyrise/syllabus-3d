@@ -6921,6 +6921,63 @@ html.dark .eco-roadmap-shell[data-subject="polity"] .eco-mastery-ring-fill {
   box-shadow: 0 6px 16px -6px rgba(180, 83, 9, 0.55);
 }
 
+/* History Heritage Palette Overrides */
+.eco-roadmap-shell[data-subject="history"] {
+  background:
+    radial-gradient(circle at 16% 6%, rgba(194, 94, 10, 0.11), transparent 36%),
+    radial-gradient(circle at 84% 26%, rgba(185, 28, 74, 0.08), transparent 38%),
+    radial-gradient(circle at 22% 72%, rgba(109, 40, 217, 0.08), transparent 38%),
+    radial-gradient(rgba(120, 72, 24, 0.06) 1px, transparent 1px),
+    linear-gradient(180deg, #FFF9F2 0%, #FFFFFF 100%);
+  background-size: auto, auto, auto, 24px 24px, auto;
+}
+
+html.warm-cream .eco-roadmap-shell[data-subject="history"] {
+  background:
+    radial-gradient(circle at 16% 6%, rgba(194, 94, 10, 0.14), transparent 36%),
+    radial-gradient(circle at 84% 26%, rgba(109, 40, 217, 0.08), transparent 38%),
+    radial-gradient(rgba(120, 88, 36, 0.095) 1px, transparent 1px),
+    linear-gradient(180deg, #FAF0DD 0%, #FDF7EA 100%);
+  background-size: auto, auto, 24px 24px, auto;
+}
+
+html.dark .eco-roadmap-shell[data-subject="history"] {
+  background:
+    radial-gradient(circle at 14% 4%, rgba(194, 94, 10, 0.18), transparent 34%),
+    radial-gradient(circle at 88% 30%, rgba(185, 28, 74, 0.13), transparent 36%),
+    radial-gradient(circle at 20% 66%, rgba(109, 40, 217, 0.16), transparent 36%),
+    radial-gradient(circle at 82% 86%, rgba(14, 116, 144, 0.13), transparent 36%),
+    radial-gradient(rgba(148, 163, 184, 0.085) 1px, transparent 1px),
+    linear-gradient(180deg, #141016 0%, #0C0B10 100%);
+  background-size: auto, auto, auto, auto, 26px 26px, auto;
+}
+
+.eco-roadmap-shell[data-subject="history"] .eco-roadmap-kicker {
+  color: #9A3412;
+}
+
+html.dark .eco-roadmap-shell[data-subject="history"] .eco-roadmap-kicker {
+  color: #FDBA74;
+}
+
+.eco-roadmap-shell[data-subject="history"] .eco-mastery-ring-fill {
+  stroke: #C2410C;
+}
+
+html.dark .eco-roadmap-shell[data-subject="history"] .eco-mastery-ring-fill {
+  stroke: #FB923C;
+}
+
+.eco-roadmap-shell[data-subject="history"] .eco-continue-btn {
+  background: linear-gradient(135deg, #C25E0A 0%, #6D28D9 100%);
+  box-shadow: 0 8px 20px -8px rgba(154, 52, 18, 0.65);
+}
+
+.eco-roadmap-shell[data-subject="history"] .eco-phase-tab.is-active {
+  background: var(--tab-accent, #9A3412);
+  box-shadow: 0 6px 16px -6px rgba(154, 52, 18, 0.55);
+}
+
 .eco-roadmap-ambient {
   position: absolute;
   inset: 0;
