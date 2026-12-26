@@ -61,6 +61,7 @@ import {
   ClipboardCheck
 } from 'lucide-react';
 import { AppView } from '../layout/Sidebar';
+import { EconomicsRoadmap } from './EconomicsRoadmap';
 import { soundManager } from '../../utils/soundEffects';
 import { haptics } from '../../utils/haptics';
 import { preloadImages, HIGH_FETCH_PRIORITY_ATTR } from '../../utils/imagePreloader';
@@ -2574,6 +2575,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   // -------------------------------------------------------------
   const [gaSearch, setGaSearch] = useState('');
   const [gaSubject, setGaSubject] = useState<string>('All');
+  const [economicsLayout, setEconomicsLayout] = useState<'roadmap' | 'grid'>('roadmap');
   const [historySubCategory, setHistorySubCategory] = useState<'All' | 'Ancient History' | 'Medieval History' | 'Modern History'>('All');
   const [expandedGaId, setExpandedGaId] = useState<string | null>(null);
   const [gaRecallIds, setGaRecallIds] = useState<Record<string, boolean>>({});
@@ -5539,20 +5541,62 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 {gaSubject === 'History' && historySubCategory !== 'All' ? ` • ${historySubCategory}` : ''}
               </span>
             </div>
-            {(gaSubject !== 'All' || historySubCategory !== 'All' || gaSearch.trim()) && (
-              <button
-                type="button"
-                onClick={() => {
-                  soundManager.playClick();
-                  setGaSubject('All');
-                  setHistorySubCategory('All');
-                  setGaSearch('');
-                }}
-                className="wc-eyebrow text-xs font-bold text-[#C2410C] dark:text-amber-400 hover:underline cursor-pointer"
-              >
-                Reset filters
-              </button>
-            )}
+            <div className="flex items-center gap-2 flex-wrap">
+              {gaSubject === 'Economics' && (
+                <div
+                  role="group"
+                  aria-label="Economics layout view"
+                  className="inline-flex items-center p-0.5 rounded-xl bg-slate-100 dark:bg-white/[0.06] border border-slate-200/80 dark:border-white/[0.10]"
+                >
+                  <button
+                    type="button"
+                    onClick={() => {
+                      soundManager.playClick();
+                      setEconomicsLayout('roadmap');
+                    }}
+                    aria-pressed={economicsLayout === 'roadmap'}
+                    className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${
+                      economicsLayout === 'roadmap'
+                        ? 'bg-[#067382] text-white shadow-xs'
+                        : 'text-slate-600 dark:text-zinc-300 hover:text-slate-900 dark:hover:text-white'
+                    }`}
+                  >
+                    <Layers className="w-3 h-3" />
+                    <span>Roadmap</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      soundManager.playClick();
+                      setEconomicsLayout('grid');
+                    }}
+                    aria-pressed={economicsLayout === 'grid'}
+                    className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${
+                      economicsLayout === 'grid'
+                        ? 'bg-[#067382] text-white shadow-xs'
+                        : 'text-slate-600 dark:text-zinc-300 hover:text-slate-900 dark:hover:text-white'
+                    }`}
+                  >
+                    <Grid className="w-3 h-3" />
+                    <span>Grid</span>
+                  </button>
+                </div>
+              )}
+              {(gaSubject !== 'All' || historySubCategory !== 'All' || gaSearch.trim()) && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    soundManager.playClick();
+                    setGaSubject('All');
+                    setHistorySubCategory('All');
+                    setGaSearch('');
+                  }}
+                  className="wc-eyebrow text-xs font-bold text-[#C2410C] dark:text-amber-400 hover:underline cursor-pointer"
+                >
+                  Reset filters
+                </button>
+              )}
+            </div>
           </div>
 
           {/* GA Chapter Library: Poster Cards (Polity & History) + Classic Cards (Other Subjects) */}
@@ -5769,8 +5813,37 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
 
             return (
               <div className="space-y-6">
-                {/* Flagship Poster Cards Grid for Polity & History */}
-                {posterTopics.length > 0 && (
+                {/* Economics Serpentine Step-by-Step Roadmap */}
+                {gaSubject === 'Economics' && economicsLayout === 'roadmap' && posterTopics.length > 0 && (
+                  <EconomicsRoadmap
+                    topics={posterTopics}
+                    expandedId={expandedGaId}
+                    onToggleExpand={(id) => setExpandedGaId(expandedGaId === id ? null : id)}
+                    onOpenNotes={(topic, lang) => {
+                      if (!topic.htmlFile) {
+                        setExpandedGaId(topic.id);
+                        setGaRecallIds(prev => ({ ...prev, [topic.id]: false }));
+                        return;
+                      }
+                      setIframeLoading(true);
+                      setInteractiveGaModal({
+                        url: topic.htmlFile,
+                        urlHi: topic.htmlFileHi,
+                        lang,
+                        sectionHash: '',
+                        title: topic.title,
+                        quizAnchor: topic.quizAnchor,
+                        practiceHtmlFile: topic.practiceHtmlFile,
+                        mode: 'notes',
+                      });
+                    }}
+                    onOpenPractice={(topic) => openGaModal(topic, 'practice')}
+                    renderExpanded={(topic) => renderExpandedDetails(topic, true)}
+                  />
+                )}
+
+                {/* Flagship Poster Cards Grid for Polity, History & Economics (Grid mode / All) */}
+                {!(gaSubject === 'Economics' && economicsLayout === 'roadmap') && posterTopics.length > 0 && (
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-5 gap-y-6 items-start">
                     {posterTopics.map((topic, idx) => {
                       const isExpanded = expandedGaId === topic.id;
