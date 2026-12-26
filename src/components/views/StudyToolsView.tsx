@@ -1966,6 +1966,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 07 • Master Notes',
     chapterTag: 'Economics Masterclass',
     htmlFile: '/study-tools-ga/economics/inflation_and_unemployment.html',
+    htmlFileHi: '/study-tools-ga/economics/inflation_and_unemployment_hi.html',
     isInteractiveMasterChapter: true,
     quizAnchor: '#quick-quiz',
     keyPoints: [

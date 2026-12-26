@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मुद्रास्फीति और बेरोज़गारी (Inflation &amp; Unemployment) - हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.83rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.3;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.45rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.45rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 07</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">मुद्रास्फीति और बेरोज़गारी <span class="text-gold text-sm font-semibold">(Inflation &amp; Unemployment)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/inflation_and_unemployment.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="WPI, CPI, फिलिप्स, प्रच्छन्न..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        मुद्रास्फीति और <span class="text-gold underline decoration-olive">बेरोज़गारी</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        फिशर का <strong class="text-gold">MV = PT</strong> व मुद्रा भ्रम <span class="hi-term">(Money Illusion)</span>, दर के आधार पर 5 प्रकार, माँग जनित बनाम लागत प्रेरित, <strong class="text-gold">सिकुड़न मुद्रास्फीति (2L → 1.75L)</strong>, अवस्फीति <span class="hi-term">(Disinflation)</span> एवं अपस्फीति <span class="hi-term">(Deflation)</span>, <strong class="text-gold">फिलिप्स वक्र व स्फीतिजनित मंदी (Stagflation)</strong>, WPI/CPI (4 प्रकार), MPFA (4 ± 2%), <strong class="text-gold">प्रमुख उद्योग भारांक (आधार 2022–23)</strong>, NSO बेरोज़गारी दृष्टिकोण एवं 8 प्रकार तक!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">MPFA: <strong>4 ± 2%</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">IIP आधार: <strong>2022–23</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ प्रश्न</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-14 h-14 mx-auto mb-2.5 rounded-full bg-dark text-gold flex items-center justify-center text-2xl border-2 border-olive">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dark">अध्याय 07 • मूल्य एवं श्रम</h3>
+                    <p class="text-xs text-olive font-bold mt-0.5">मुद्रास्फीति एवं श्रम बाज़ार</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold mb-3">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">RBI लक्ष्य</span><span class="font-extrabold">CPI 4±2%</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">अक्टू. 2026 CPI</span><span class="font-extrabold">6.09%</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">WPI आधार</span><span class="font-extrabold">2022–23</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">मुख्य श्रमिक</span><span class="font-extrabold">&gt; 183 दिन</span></div>
+                    </div>
+                    <a href="/study-tools-ga/economics/inflation_and_unemployment.html" onclick="return switchLanguage(event, 'en', this.href)" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-language"></i> English Notes पर जाएँ →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब (Quick Navigation)</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 5 आरेख + 20 प्रश्न</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">मूल बातें व फिशर (MV=PT)</h3><p class="text-olive mt-1">उधारकर्ता/ऋणदाता, वास्तविक ब्याज दर, सीग्नियोरेज</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">दर के अनुसार 5 प्रकार</h3><p class="text-olive mt-1">रेंगती, चलती, दौड़ती, उद्रेकित, अत्यधिक</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">कारण एवं सिकुड़न मुद्रास्फीति</h3><p class="text-olive mt-1">माँग जनित बनाम लागत प्रेरित + 2L→1.75L आरेख</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">अवस्फीति व अपस्फीति</h3><p class="text-olive mt-1">लक्ष्य, चरण आरेख व गिरावट चक्र</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">फिलिप्स वक्र व स्फीतिजनित मंदी</h3><p class="text-olive mt-1">B(3%,5.5%) / A(6%,2.5%) व Stagflation आरेख</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">WPI, CPI, PPI एवं MPFA</h3><p class="text-olive mt-1">4 CPI प्रकार तालिका, मूल मुद्रास्फीति व IIP</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">प्रमुख उद्योग भारांक</h3><p class="text-olive mt-1">क्षैतिज बार चार्ट (आधार 2022–23, 9 उद्योग)</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">बेरोज़गारी एवं 8 प्रकार</h3><p class="text-olive mt-1">NSO PS+SS/CWS/CDS + सीमांत बनाम मुख्य</p></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर, WPI/CPI, फिलिप्स वक्र, प्रमुख उद्योग भारांक व प्रच्छन्न बेरोज़गारी</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold shrink-0"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: मुद्रास्फीति की मूल बातें, उधारकर्ता/ऋणदाता व फिशर -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01–02 • मूल अवधारणाएँ एवं मुद्रा का मूल्य</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मुद्रास्फीति की मूल बातें <span class="hi-term">(Inflation Basics)</span>, उधारकर्ता/ऋणदाता एवं फिशर का सिद्धांत</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">मुद्रास्फीति क्या है? <span class="hi-term">(Inflation)</span></strong>
+                    <p>• किसी अर्थव्यवस्था में निश्चित अवधि के दौरान वस्तुओं और सेवाओं के सामान्य मूल्य स्तर में लगातार वृद्धि।</p>
+                    <p>• <strong>क्रय शक्ति <span class="hi-term">(Purchasing Power)</span>:</strong> कीमतें बढ़ने पर मुद्रा की क्रय शक्ति घटती है (प्रत्येक इकाई से पहले की तुलना में कम वस्तुएँ खरीदी जा सकती हैं)।</p>
+                    <p>• <strong>मुद्रा का मूल्य:</strong> मुद्रास्फीति मुद्रा के वास्तविक मूल्य को कम कर देती है।</p>
+                    <p>• <strong>अक्टूबर 2026 आँकड़े:</strong> भारत की खुदरा मुद्रास्फीति (CPI) <span class="quiz-item">6.09%</span> हो गई।</p>
+                    <p>• <strong>मुद्रास्फीति अंतर <span class="hi-term">(Inflationary Gap)</span>:</strong> जब माँग आपूर्ति से अधिक हो जाती है; वास्तविक जीडीपी संभावित जीडीपी से अधिक होती है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">उधारकर्ताओं और ऋणदाताओं पर प्रभाव</strong>
+                    <p class="text-xs text-olive font-semibold">उदाहरण: ₹ 10,000 निश्चित ब्याज दर पर उधार लेकर 1 वर्ष बाद चुकाने पर:</p>
+                    <p>• <strong>देयक (उधारकर्ता) <span class="hi-term">(Debtors / Borrowers)</span>:</strong> <strong class="quiz-item text-emerald-700">लाभ (Benefit)</strong> — वे कम क्रय शक्ति वाले पैसों से ऋण चुकाते हैं।</p>
+                    <p>• <strong>स्रोता (ऋणदाता) <span class="hi-term">(Creditors / Lenders)</span>:</strong> <strong class="quiz-item text-red-700">हानि (Loss)</strong> — लौटाया गया पैसा उस समय की तुलना में कम खरीदता है।</p>
+                    <p>• <strong>उपाय:</strong> ऋणदाताओं को हानि से बचाने के लिए <strong>वास्तविक ब्याज दर</strong> वसूलनी चाहिए।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">इरविंग फिशर के सिद्धांत <span class="hi-term">(Irving Fisher)</span></strong>
+                    <p>• इरविंग फिशर ने <strong class="quiz-item">मुद्रा भ्रम (Money Illusion)</strong> की संकल्पना दी।</p>
+                    <p>• <strong>मात्रा सिद्धांत <span class="hi-term">(Quantity Theory of Money)</span>:</strong> मुद्रा आपूर्ति, मुद्रा की गति, मूल्य स्तर तथा लेनदेन के बीच संबंध बताता है।</p>
+                    <div class="eco-formula text-xs my-1">MV = PT</div>
+                    <p class="text-xs"><strong>M</strong> = मुद्रा की आपूर्ति | <strong>V</strong> = मुद्रा की गति | <strong>P</strong> = मूल्य स्तर | <strong>T</strong> = लेनदेन। (यदि <strong>V</strong> व <strong>T</strong> स्थिर हों, तो ↑M से ↑P होगा!)</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive flex flex-col justify-between gap-2.5">
+                    <strong class="text-dark text-sm">प्रमुख मौद्रिक सूत्र <span class="hi-term">(Key Monetary Formulas)</span></strong>
+                    <div class="eco-formula">वास्तविक ब्याज दर = नाममात्र ब्याज दर − मुद्रास्फीति</div>
+                    <div class="eco-formula">सीग्नियोरेज (मुद्रास्फीति कर) = अंकित मूल्य − उत्पादन लागत</div>
+                    <p class="text-xs text-olive font-semibold"><strong>सीग्नियोरेज <span class="hi-term">(Seigniorage)</span>:</strong> करेंसी छापने/जारी करने से केंद्रीय बैंक द्वारा अर्जित लाभ।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">सरकार असीमित मुद्रा क्यों नहीं छापती?</strong>
+                    <p>• असीमित छपाई से मुद्रा की आपूर्ति (Money Supply) बढ़ती है → समग्र माँग (AD) बढ़ती है जबकि समग्र आपूर्ति (AS) सीमित रहती है।</p>
+                    <p>• यह असंतुलन माँग-प्रेरित मुद्रास्फीति (Demand-pull Inflation) को जन्म देता है, जो अंततः <span class="quiz-item">ज़िम्बाब्वे (2008)</span> और वेनेजुएला की तरह <strong>अति-मुद्रास्फीति (Hyperinflation)</strong> बन सकती है व क्रय शक्ति नष्ट कर देती है।</p>
+                    <p>• अर्थशास्त्र में मुद्रास्फीति (Inflation) और बेरोज़गारी (Unemployment) के बीच सामान्यतः <strong>विपरीत या विलोम संबंध (Inverse Relationship)</strong> होता है।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: दर के आधार पर मुद्रास्फीति के 5 प्रकार -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02 • गति एवं तीव्रता पैमाना</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">दर के आधार पर मुद्रास्फीति के 5 प्रकार <span class="hi-term">(Types by Rate)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-600 bg-emerald-50/40">
+                    <span class="px-2 py-0.5 rounded bg-emerald-700 text-white font-extrabold">1. रेंगती <span class="text-emerald-100">(Creeping)</span></span>
+                    <p class="text-lg font-extrabold text-dark mt-2">3–4%</p>
+                    <p class="mt-1 font-semibold">हल्की और आर्थिक विकास के लिए स्वस्थ मानी जाती है — खाने में <strong>'नमक' की तरह</strong> आवश्यक।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-600 bg-blue-50/40">
+                    <span class="px-2 py-0.5 rounded bg-blue-700 text-white font-extrabold">2. चलती <span class="text-blue-100">(Walking)</span></span>
+                    <p class="text-lg font-extrabold text-dark mt-2">4–10%</p>
+                    <p class="mt-1 font-semibold">सरकार के लिए कीमतें नियंत्रित करने का <strong>चेतावनी संकेत</strong>।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-500 bg-amber-50/50">
+                    <span class="px-2 py-0.5 rounded bg-amber-600 text-white font-extrabold">3. दौड़ती <span class="text-amber-100">(Running)</span></span>
+                    <p class="text-lg font-extrabold text-dark mt-2">10–20%</p>
+                    <p class="mt-1 font-semibold">उच्च महंगाई जो <strong>मज़बूत मौद्रिक हस्तक्षेप</strong> की माँग करती है।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-orange-600 bg-orange-50/50">
+                    <span class="px-2 py-0.5 rounded bg-orange-700 text-white font-extrabold">4. उद्रेकित <span class="text-orange-100">(Galloping)</span></span>
+                    <p class="text-lg font-extrabold text-dark mt-2">20–100%</p>
+                    <p class="mt-1 font-semibold">बहुत उच्च महंगाई; मुद्रा का मूल्य <strong>तेज़ी से गिरता</strong> है।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-red-700 bg-red-50/50">
+                    <span class="px-2 py-0.5 rounded bg-red-700 text-white font-extrabold">5. अत्यधिक <span class="text-red-100">(Hyper)</span></span>
+                    <p class="text-lg font-extrabold text-red-700 mt-2">&gt; 100%</p>
+                    <p class="mt-1 font-semibold">अनियंत्रित रूप से बढ़ती है (<strong>वेनेजुएला, ज़िम्बाब्वे</strong>); मुद्रा लगभग बेअसर।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: माँग जनित बनाम लागत प्रेरित व सिकुड़न मुद्रास्फीति -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02–03 • कारण एवं विशेष रूप</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">माँग जनित, लागत प्रेरित एवं 4 विशेष मुद्रास्फीतियाँ <span class="hi-term">(Causes &amp; Forms)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="overflow-x-auto mb-5">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">आयाम <span class="text-cream/80 font-semibold">(Dimension)</span></th><th class="p-2.5 text-left">माँग जनित मुद्रास्फीति <span class="text-cream/80 font-semibold">(Demand-Pull)</span></th><th class="p-2.5 text-left">लागत प्रेरित मुद्रास्फीति <span class="text-cream/80 font-semibold">(Cost-Push)</span></th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-bold">पक्ष (Side)</td><td class="p-2.5">माँग पक्ष मुद्रास्फीति (माँग में वृद्धि के कारण)</td><td class="p-2.5">आपूर्ति पक्ष मुद्रास्फीति (उत्पादन लागत में वृद्धि के कारण)</td></tr>
+                        <tr><td class="p-2.5 font-bold">प्रमुख कारण</td><td class="p-2.5">मज़बूत आर्थिक वृद्धि, सरकारी खर्च में वृद्धि या निर्यात में वृद्धि</td><td class="p-2.5">मज़दूरी, कच्चे माल की कीमतों या अप्रत्यक्ष करों में वृद्धि</td></tr>
+                        <tr><td class="p-2.5 font-bold">अवधि (Duration)</td><td class="p-2.5">यह अल्पकालिक हो सकती है</td><td class="p-2.5">यह दीर्घकालिक हो सकती है</td></tr>
+                        <tr><td class="p-2.5 font-bold">प्रसिद्ध कथन</td><td class="p-2.5 text-emerald-700 font-extrabold">"बहुत अधिक धन का, बहुत कम वस्तुओं के पीछे भागना"</td><td class="p-2.5 text-red-700 font-extrabold">उत्पादन और इनपुट लागत के किसी भी कारक की लागत में वृद्धि</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-dark">
+                        <strong class="text-dark block">1. सिकुड़न मुद्रास्फीति <span class="hi-term">(Shrinkflation)</span></strong>
+                        <p>जहाँ किसी उत्पाद की कीमत समान रहती है (<strong>$5</strong>) लेकिन उत्पाद की मात्रा या आकार कम कर दिया जाता है (<strong>2 लीटर → 1.75 लीटर</strong>), जिससे प्रति इकाई कीमत बढ़ जाती है।</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-olive">
+                        <strong class="text-dark block">2. अड़चन मुद्रास्फीति <span class="hi-term">(Bottleneck Inflation)</span></strong>
+                        <p>उत्पादन या वितरण प्रक्रिया के किसी विशेष चरण में आपूर्ति प्रतिबंधित हो जाती है, जिससे कमी तथा कीमतों में वृद्धि होती है।</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                        <strong class="text-dark block">3. तिरछी मुद्रास्फीति <span class="hi-term">(Skewflation)</span></strong>
+                        <p>आवश्यक वस्तुओं (विशेषकर <strong>खाद्य पदार्थों</strong>) की कीमतें तेज़ी से बढ़ती हैं, जबकि गैर-आवश्यक वस्तुओं की कीमतें स्थिर या धीमी रहती हैं।</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl border-l-4 border-l-red-700">
+                        <strong class="text-dark block">4. आयातित मुद्रास्फीति <span class="hi-term">(Imported Inflation)</span></strong>
+                        <p>आयातित वस्तुओं/कच्चे माल की कीमत बढ़ने पर घरेलू मूल्य स्तर बढ़ता है — उदा. <strong>कच्चे तेल (Crude Oil)</strong> का आयात: पेट्रोल-डीज़ल महंगा → परिवहन लागत बढ़ती है → सब्ज़ियाँ, अनाज, कपड़े सभी महंगे।</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 01: SHRINKFLATION SVG -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-bottle-water text-gold"></i> आरेख 01 • सिकुड़न मुद्रास्फीति (2L → 1.75L, समान मूल्य $5)</span>
+                    <svg viewBox="0 0 380 215" class="eco-diagram-svg" role="img" aria-label="सिकुड़न मुद्रास्फीति आरेख: 2 लीटर बोतल 5 डॉलर से घटकर 1.75 लीटर बोतल 5 डॉलर होने पर प्रति इकाई कीमत बढ़ती है">
+                        <rect x="0" y="0" width="380" height="215" rx="8" fill="#FFFDF8"/>
+                        <!-- BEFORE -->
+                        <rect x="26" y="18" width="124" height="176" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="1.6"/>
+                        <text x="88" y="36" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">पहले (BEFORE)</text>
+                        <rect x="76" y="46" width="24" height="12" rx="3" fill="#38370D"/>
+                        <rect x="58" y="58" width="60" height="92" rx="10" fill="#0F766E" stroke="#38370D" stroke-width="1.8"/>
+                        <rect x="64" y="88" width="48" height="32" rx="4" fill="#FDE68A"/>
+                        <text x="88" y="108" text-anchor="middle" font-size="11.5" font-weight="800" fill="#38370D">2.0 L</text>
+                        <rect x="52" y="158" width="72" height="26" rx="13" fill="#38370D"/>
+                        <text x="88" y="175" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">$5.00</text>
+                        <!-- ARROW -->
+                        <path d="M162,108 H212 M202,98 L216,108 L202,118" stroke="#B91C1C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <text x="190" y="88" text-anchor="middle" font-size="8.6" font-weight="800" fill="#B91C1C">−12.5%</text>
+                        <text x="190" y="136" text-anchor="middle" font-size="8.2" font-weight="700" fill="#655602">समान कीमत</text>
+                        <!-- AFTER -->
+                        <rect x="230" y="18" width="124" height="176" rx="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+                        <text x="292" y="36" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B91C1C">बाद में (AFTER)</text>
+                        <rect x="280" y="60" width="24" height="12" rx="3" fill="#38370D"/>
+                        <rect x="266" y="72" width="52" height="78" rx="9" fill="#B91C1C" stroke="#38370D" stroke-width="1.8"/>
+                        <rect x="271" y="96" width="42" height="30" rx="4" fill="#FDE68A"/>
+                        <text x="292" y="115" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">1.75 L</text>
+                        <rect x="256" y="158" width="72" height="26" rx="13" fill="#38370D"/>
+                        <text x="292" y="175" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">$5.00</text>
+                        <text x="190" y="206" text-anchor="middle" font-size="8.5" font-weight="800" fill="#38370D">प्रति लीटर: $2.50/L → $2.86/L (छिपी हुई महंगाई!)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: अवस्फीति, अपस्फीति व मुद्रास्फीति लक्ष्य -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03–04 • कीमतों की गतिशीलता</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अवस्फीति <span class="hi-term">(Disinflation)</span>, अपस्फीति <span class="hi-term">(Deflation)</span> एवं मुद्रास्फीति लक्ष्य</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                        <strong class="text-dark block">मुद्रास्फीतिक अंतराल <span class="hi-term">(Inflationary Gap)</span> एवं लक्ष्य <span class="hi-term">(Inflation Target)</span></strong>
+                        <p>• <strong>मुद्रास्फीतिक अंतराल:</strong> पूर्ण रोज़गार स्तर पर कुल आपूर्ति पर कुल माँग की अधिकता, जिससे कीमतों पर ऊपर की ओर दबाव पड़ता है।</p>
+                        <p class="mt-1">• <strong>मुद्रास्फीति लक्ष्य:</strong> वह विशिष्ट दर जिसे केंद्रीय बैंक मूल्य स्थिरता सुनिश्चित करने के लिए मौद्रिक नीति द्वारा बनाए रखना चाहता है।</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 bg-blue-50/40">
+                        <strong class="text-dark block">1. अवस्फीति <span class="hi-term">(Disinflation — धीमी गति)</span></strong>
+                        <p>मुद्रास्फीति की <strong>दर में कमी</strong>, जबकि कीमतें <em>अभी भी बढ़ रही होती हैं</em> (सकारात्मक मुद्रास्फीति)! उदा.: वर्ष 1: <strong>10%</strong> → वर्ष 2: <strong>8%</strong> → वर्ष 3: <strong>5%</strong>।</p>
+                        <p class="mt-1"><strong>कारण:</strong> सख्त मौद्रिक नीति के माध्यम से मुद्रा आपूर्ति में मंदी।</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 bg-red-50/40">
+                        <strong class="text-dark block">2. अपस्फीति <span class="hi-term">(Deflation — "नकारात्मक मुद्रास्फीति")</span></strong>
+                        <p>वस्तुओं और सेवाओं की कीमत में सामान्य <strong>कमी</strong>। पैसे की क्रय शक्ति बढ़ती है, लेकिन यह सिकुड़ती अर्थव्यवस्था का संकेत है।</p>
+                        <p class="mt-1"><strong>नकारात्मक चक्र:</strong> उपभोक्ता खरीद में देरी करते हैं → माँग कम होती है → उत्पादन कम → नौकरी का नुकसान। (कारण: धन की आपूर्ति, निवेश या उत्पादन में कमी।)</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 02: DISINFLATION STEP GRAPHIC -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-arrow-trend-down text-gold"></i> आरेख 02 • अवस्फीति चरण चार्ट (10% → 8% → 7% → 5%)</span>
+                    <svg viewBox="0 0 380 215" class="eco-diagram-svg" role="img" aria-label="अवस्फीति बार चार्ट जिसमें मुद्रास्फीति की दर 10 प्रतिशत से घटकर 8 प्रतिशत, 7 प्रतिशत और 5 प्रतिशत होती है लेकिन सभी दरें धनात्मक रहती हैं">
+                        <rect x="0" y="0" width="380" height="215" rx="8" fill="#FFFDF8"/>
+                        <line x1="52" y1="172" x2="348" y2="172" stroke="#38370D" stroke-width="2"/>
+                        <line x1="52" y1="172" x2="52" y2="26" stroke="#38370D" stroke-width="2"/>
+                        <!-- Bars (10%=120px tall) -->
+                        <rect x="78" y="52" width="44" height="120" rx="5" fill="#B91C1C"/>
+                        <text x="100" y="45" text-anchor="middle" font-size="10.5" font-weight="800" fill="#B91C1C">10%</text>
+                        <rect x="146" y="76" width="44" height="96" rx="5" fill="#D97706"/>
+                        <text x="168" y="69" text-anchor="middle" font-size="10.5" font-weight="800" fill="#D97706">8%</text>
+                        <rect x="214" y="88" width="44" height="84" rx="5" fill="#0F766E"/>
+                        <text x="236" y="81" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0F766E">7%</text>
+                        <rect x="282" y="112" width="44" height="60" rx="5" fill="#047857"/>
+                        <text x="304" y="105" text-anchor="middle" font-size="10.5" font-weight="800" fill="#047857">5%</text>
+                        <!-- Trend Arrow -->
+                        <path d="M100,38 L304,98" stroke="#38370D" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+                        <!-- Labels -->
+                        <text x="100" y="187" text-anchor="middle" font-size="8.8" font-weight="700" fill="#38370D">चरण 1</text>
+                        <text x="168" y="187" text-anchor="middle" font-size="8.8" font-weight="700" fill="#38370D">चरण 2</text>
+                        <text x="236" y="187" text-anchor="middle" font-size="8.8" font-weight="700" fill="#38370D">चरण 3</text>
+                        <text x="304" y="187" text-anchor="middle" font-size="8.8" font-weight="700" fill="#38370D">चरण 4</text>
+                        <text x="200" y="205" text-anchor="middle" font-size="8.6" font-weight="800" fill="#047857">सभी दरें &gt; 0%: कीमतें अभी भी बढ़ रही हैं, गति धीमी है!</text>
+                        <text x="18" y="100" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D" transform="rotate(-90 18 100)">मुद्रास्फीति दर (%)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: फिलिप्स वक्र एवं मुद्रास्फीतिजनित मंदी (STAGFLATION) -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04 • समष्टि व्यापार-ऑफ़ व अपवाद</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">फिलिप्स वक्र <span class="hi-term">(Phillips Curve)</span> एवं स्फीतिजनित मंदी <span class="hi-term">(Stagflation)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                <!-- DIAGRAM 03: PHILLIPS CURVE (matching PDF p.5 labels: B at 3%, 5.5% and A at 6%, 2.5%) -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-wave-square text-gold"></i> आरेख 03 • फिलिप्स वक्र (विपरीत संबंध)</span>
+                    <svg viewBox="0 0 380 232" class="eco-diagram-svg" role="img" aria-label="फिलिप्स वक्र: Y अक्ष पर मुद्रास्फीति दर और X अक्ष पर बेरोज़गारी दर; बिंदु B (3% बेरोज़गारी, 5.5% मुद्रास्फीति) और बिंदु A (6% बेरोज़गारी, 2.5% मुद्रास्फीति)">
+                        <rect x="0" y="0" width="380" height="232" rx="8" fill="#FFFDF8"/>
+                        <line x1="56" y1="186" x2="345" y2="186" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="56" y1="186" x2="56" y2="24" stroke="#38370D" stroke-width="2.2"/>
+                        <!-- Curve passing near B(120,72) and A(240,138) -->
+                        <path d="M92,36 C116,96 184,132 318,162" fill="none" stroke="#1D4ED8" stroke-width="3.2"/>
+                        <!-- Point B (3% unemp, 5.5% infl) -->
+                        <line x1="56" y1="72" x2="120" y2="72" stroke="#B91C1C" stroke-width="1.3" stroke-dasharray="4 3"/>
+                        <line x1="120" y1="72" x2="120" y2="186" stroke="#B91C1C" stroke-width="1.3" stroke-dasharray="4 3"/>
+                        <circle cx="120" cy="72" r="6" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/>
+                        <rect x="136" y="42" width="128" height="36" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+                        <text x="200" y="57" text-anchor="middle" font-size="8.6" font-weight="800" fill="#B91C1C">B (3%, 5.5%)</text>
+                        <text x="200" y="71" text-anchor="middle" font-size="7.9" font-weight="700" fill="#38370D">उच्च मुद्रास्फीति • कम बेरोज़गारी</text>
+                        <text x="48" y="75" text-anchor="end" font-size="8.3" font-weight="800" fill="#38370D">5.5%</text>
+                        <text x="120" y="201" text-anchor="middle" font-size="8.5" font-weight="800" fill="#38370D">3%</text>
+                        <!-- Point A (6% unemp, 2.5% infl) -->
+                        <line x1="56" y1="138" x2="240" y2="138" stroke="#047857" stroke-width="1.3" stroke-dasharray="4 3"/>
+                        <line x1="240" y1="138" x2="240" y2="186" stroke="#047857" stroke-width="1.3" stroke-dasharray="4 3"/>
+                        <circle cx="240" cy="138" r="6" fill="#047857" stroke="#FFFDF8" stroke-width="1.5"/>
+                        <rect x="218" y="92" width="128" height="36" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.2"/>
+                        <text x="282" y="107" text-anchor="middle" font-size="8.6" font-weight="800" fill="#047857">A (6%, 2.5%)</text>
+                        <text x="282" y="121" text-anchor="middle" font-size="7.9" font-weight="700" fill="#38370D">कम मुद्रास्फीति • उच्च बेरोज़गारी</text>
+                        <text x="48" y="141" text-anchor="end" font-size="8.3" font-weight="800" fill="#38370D">2.5%</text>
+                        <text x="240" y="201" text-anchor="middle" font-size="8.5" font-weight="800" fill="#38370D">6%</text>
+                        <text x="200" y="222" text-anchor="middle" font-size="9.2" font-weight="800" fill="#38370D">बेरोज़गारी दर (%)</text>
+                        <text x="16" y="106" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D" transform="rotate(-90 16 106)">मुद्रास्फीति दर (%)</text>
+                    </svg>
+                    <p class="text-[11px] font-semibold text-olive mt-2"><strong>नियम:</strong> उच्च मुद्रास्फीति = निम्न बेरोज़गारी (बिंदु <strong>B</strong>) | निम्न मुद्रास्फीति = उच्च बेरोज़गारी (बिंदु <strong>A</strong>)।</p>
+                </div>
+                <!-- DIAGRAM 04: STAGFLATION BOX -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-triangle-exclamation text-gold"></i> आरेख 04 • मुद्रास्फीतिजनित मंदी (फिलिप्स वक्र का अपवाद!)</span>
+                    <svg viewBox="0 0 380 232" class="eco-diagram-svg" role="img" aria-label="स्फीतिजनित मंदी आरेख: स्थिरता और मुद्रास्फीति का योग जिससे GDP नीचे, मांग नीचे, बेरोज़गारी ऊपर और मुद्रास्फीति ऊपर जाती है">
+                        <rect x="0" y="0" width="380" height="232" rx="8" fill="#FFFDF8"/>
+                        <rect x="18" y="16" width="344" height="36" rx="8" fill="#38370D"/>
+                        <text x="190" y="39" text-anchor="middle" font-size="12.5" font-weight="800" fill="#FDE68A">स्फीतिजनित मंदी (STAGFLATION)</text>
+                        <rect x="28" y="66" width="144" height="34" rx="7" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="100" y="87" text-anchor="middle" font-size="10" font-weight="800" fill="#B91C1C">स्थिरता (Stagnation)</text>
+                        <text x="190" y="89" text-anchor="middle" font-size="16" font-weight="800" fill="#38370D">+</text>
+                        <rect x="208" y="66" width="144" height="34" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="280" y="87" text-anchor="middle" font-size="10" font-weight="800" fill="#92400E">मुद्रास्फीति (Inflation ↑)</text>
+                        <!-- 4 Indicator Cards -->
+                        <rect x="22" y="118" width="160" height="45" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="102" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#B91C1C">जीडीपी (GDP) ↓</text>
+                        <text x="102" y="154" text-anchor="middle" font-size="8.2" font-weight="600" fill="#38370D">आर्थिक विकास धीमा</text>
+                        <rect x="198" y="118" width="160" height="45" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="278" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#B91C1C">माँग (Demand) ↓</text>
+                        <text x="278" y="154" text-anchor="middle" font-size="8.2" font-weight="600" fill="#38370D">मंदी की प्रवृत्ति</text>
+                        <rect x="22" y="173" width="160" height="45" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="102" y="193" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">बेरोज़गारी ↑</text>
+                        <text x="102" y="209" text-anchor="middle" font-size="8.2" font-weight="600" fill="#38370D">उच्च बेरोज़गारी स्तर</text>
+                        <rect x="198" y="173" width="160" height="45" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="278" y="193" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">मुद्रास्फीति ↑</text>
+                        <text x="278" y="209" text-anchor="middle" font-size="8.2" font-weight="600" fill="#38370D">कीमतें लगातार बढ़ना</text>
+                    </svg>
+                    <p class="text-[11px] font-semibold text-olive mt-2"><strong>परीक्षा बिंदु:</strong> <strong>स्फीतिजनित मंदी = स्थिरता + मुद्रास्फीति</strong> — यह <span class="quiz-item">फिलिप्स वक्र का विरोध</span> करती है (उच्च मुद्रास्फीति व उच्च बेरोज़गारी साथ होती हैं)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: मुद्रास्फीति की माप (WPI, CPI, PPI, MPFA, मूल मुद्रास्फीति व IIP) -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05–07 • सूचकांक एवं RBI लक्ष्य निर्धारण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">WPI, CPI (4 प्रकार), PPI, MPFA, मूल मुद्रास्फीति <span class="hi-term">(Core)</span> एवं IIP</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="flex flex-wrap gap-3 mb-5">
+                <div class="eco-formula">जीडीपी अपस्फीतिकारक = <span class="eco-frac"><span class="eco-frac-num">नाममात्र जीडीपी</span><span class="eco-frac-den">वास्तविक जीडीपी</span></span> × 100</div>
+                <div class="eco-formula">मुद्रास्फीति दर = <span class="eco-frac"><span class="eco-frac-num">चालू वर्ष का सूचकांक − पिछले वर्ष का सूचकांक</span><span class="eco-frac-den">पिछले वर्ष का सूचकांक</span></span> × 100</div>
+                <div class="eco-formula">मूल्य सूचकांक = <span class="eco-frac"><span class="eco-frac-num">चालू वर्ष में बाज़ार टोकरी की लागत</span><span class="eco-frac-den">आधार वर्ष में बाज़ार टोकरी की लागत</span></span> × 100</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">थोक मूल्य सूचकांक <span class="hi-term">(WPI — Wholesale Price Index)</span></strong>
+                    <p>• थोक स्तर पर कॉर्पोरेशनों के बीच व्यापार होने वाली वस्तुओं की कीमतें ट्रैक करता है; <strong class="quiz-item text-red-700">सेवाएँ शामिल नहीं</strong> (केवल वस्तुएँ)।</p>
+                    <p>• प्रकाशन निकाय: आर्थिक सलाहकार कार्यालय <strong>(OEA)</strong>, <strong>वाणिज्य और उद्योग मंत्रालय</strong>।</p>
+                    <p>• आधार वर्ष: <strong class="quiz-item">2022–2023</strong> (पूर्व में: 2011–12) | मासिक (प्रत्येक माह के <strong>14वें दिन</strong>)।</p>
+                    <p>• <strong>भारांक वितरण (योग = 100%):</strong> विनिर्मित उत्पाद <strong>63.13%</strong> (सर्वाधिक) | प्राथमिक वस्तुएँ <strong>22.76%</strong> | ईंधन और शक्ति <strong>14.11%</strong>।</p>
+                    <p class="text-[11px] font-semibold text-olive">सूत्र: 100 × (वर्तमान वर्ष में निश्चित वस्तुओं की टोकरी / आधार वर्ष में टोकरी)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">उपभोक्ता मूल्य सूचकांक <span class="hi-term">(CPI — Consumer Price Index)</span></strong>
+                    <p>• खुदरा/उपभोक्ता स्तर (जीवन यापन की लागत); <strong class="quiz-item text-emerald-700">सेवाएँ शामिल</strong> (शिक्षा, चिकित्सा देखभाल, परिवहन)।</p>
+                    <p>• प्रकाशन संस्था: राष्ट्रीय सांख्यिकी कार्यालय <strong>(NSO — MoSPI)</strong> | मासिक (आमतौर पर <strong>12वें दिन</strong>)।</p>
+                    <p>• आधार वर्ष: <strong>2023–24</strong>* | <strong>RBI</strong> मुद्रास्फीति लक्ष्य निर्धारण हेतु <strong>संयुक्त CPI (CPI Combined)</strong> का उपयोग करता है।</p>
+                    <p>• <strong>भारांक वितरण:</strong> खाद्य और पेय पदार्थ <strong>45.8%</strong> (सर्वाधिक) | आवास <strong>10%</strong> | ईंधन और बिजली <strong>6.8%</strong> (+ सेवाएँ)।</p>
+                    <p class="text-[11px] font-semibold text-olive">सूत्र: 100 × (वर्तमान वर्ष में वस्तुओं एवं सेवाओं की टोकरी / आधार वर्ष में टोकरी)।</p>
+                </div>
+            </div>
+            <div class="overflow-x-auto mb-5">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">सीपीआई (CPI) के प्रकार</th><th class="p-2.5 text-left">लक्षित समूह</th><th class="p-2.5 text-left">प्रकाशक</th><th class="p-2.5 text-center">आधार वर्ष</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-extrabold">CPI–IW</td><td class="p-2.5">औद्योगिक श्रमिक (Industrial Workers)</td><td class="p-2.5">श्रम ब्यूरो (श्रम मंत्रालय)</td><td class="p-2.5 text-center">2016</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">CPI–AL</td><td class="p-2.5">कृषि श्रमिक (Agricultural Labourers)</td><td class="p-2.5">श्रम ब्यूरो (श्रम मंत्रालय)</td><td class="p-2.5 text-center">1986–87 (2019)</td></tr>
+                        <tr><td class="p-2.5 font-extrabold">CPI–RL</td><td class="p-2.5">ग्रामीण श्रमिक (Rural Labourers)</td><td class="p-2.5">श्रम ब्यूरो (श्रम मंत्रालय)</td><td class="p-2.5 text-center">1986–87 (2019)</td></tr>
+                        <tr class="bg-gold/25"><td class="p-2.5 font-extrabold">CPI–Combined (संयुक्त)</td><td class="p-2.5">ग्रामीण + शहरी (सामान्य)</td><td class="p-2.5">राष्ट्रीय सांख्यिकी कार्यालय — NSO (MoSPI)</td><td class="p-2.5 text-center font-extrabold">2012 (2024)*</td></tr>
+                    </tbody>
+                </table>
+                <p class="text-[11px] font-semibold text-olive mt-1">*नोट: सारांश तालिका में CPI (संयुक्त) का आधार वर्ष <strong>2012 (2024)</strong> दिया गया है, जबकि मुख्य CPI अनुभाग में अद्यतन आधार वर्ष <strong>2023–24</strong> उल्लिखित है।</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">उत्पादक मूल्य सूचकांक <span class="hi-term">(PPI)</span></strong>
+                    <p>विक्रेता के दृष्टिकोण से करों व वितरण से पहले <strong>"कारखाने के द्वार"</strong> पर मूल्य परिवर्तन मापता है। <strong>अग्रणी संकेतक</strong> (कच्चे माल, मध्यवर्ती व तैयार उत्पाद)।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block mb-1">मौद्रिक नीति रूपरेखा समझौता <span class="hi-term">(MPFA)</span></strong>
+                    <p>हस्ताक्षर: <strong>फरवरी 2015</strong> (सरकार और RBI के बीच)। CPI मुद्रास्फीति लक्ष्य: <strong class="quiz-item">4 ± 2% (2%–6%)</strong>।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block mb-1">मूल मुद्रास्फीति <span class="hi-term">(Core Inflation)</span></strong>
+                    <p>अस्थिर खाद्य और ऊर्जा कीमतों को बाहर रखा जाता है। सूत्र: <strong>मूल मुद्रास्फीति = शीर्षक मुद्रास्फीति − अस्थिर मुद्रास्फीति</strong> (CPI द्वारा)।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">औद्योगिक उत्पादन सूचकांक <span class="hi-term">(IIP)</span></strong>
+                    <p>उत्पादन में <strong>मात्रा/वृद्धि</strong> मापता है (उत्पादन, खनन, बिजली)। प्रकाशक: <strong>NSO (MoSPI)</strong> | आधार वर्ष: <strong class="quiz-item">2022–23</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: प्रमुख उद्योगों के भारांक (CORE INDUSTRIES, BASE 2022–23) -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 07 • IIP भारांक वितरण (आधार वर्ष 2022–23)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">प्रमुख उद्योग <span class="hi-term">(Core Industries — IIP का ~40.27% भाग)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 05: CORE INDUSTRIES HORIZONTAL BAR CHART -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-bars-progress text-gold"></i> आरेख 05 • 9 प्रमुख उद्योगों की सूची — भारांक क्रम में (आधार वर्ष 2022–23)</span>
+                <svg viewBox="0 0 660 284" class="eco-diagram-svg" role="img" aria-label="प्रमुख उद्योग भारांक बार चार्ट (आधार 2022-23): विद्युत 30.9%, रिफाइनरी उत्पाद 22.5%, इस्पात 17.5%, कच्चा तेल 7.4%, कोयला 5.5%, लौह अयस्क नया जोड़ा गया 4.9%, सीमेंट 4.4%, प्राकृतिक गैस 3.8%, उर्वरक 2.7%">
+                    <rect x="0" y="0" width="660" height="284" rx="8" fill="#FFFDF8"/>
+                    <text x="330" y="20" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">परंपरागत रूप से "आठ मुख्य उद्योग" — अद्यतन सूची में 9 उद्योग (लौह अयस्क नया जोड़ा गया)</text>
+                    <!-- Max scale: 30.9% = 346.1px (1% = 11.2px), bar starts at x=220 -->
+                    <g font-size="9.8" font-weight="700" fill="#38370D">
+                        <text x="210" y="48" text-anchor="end">1. विद्युत (उच्चतम भारांक)</text>
+                        <rect x="220" y="35" width="346.1" height="19" rx="4" fill="#1D4ED8"/>
+                        <text x="573" y="48" font-weight="800" fill="#1D4ED8">30.9%</text>
+
+                        <text x="210" y="75" text-anchor="end">2. रिफाइनरी उत्पाद</text>
+                        <rect x="220" y="62" width="252.0" height="19" rx="4" fill="#0F766E"/>
+                        <text x="479" y="75" font-weight="800" fill="#0F766E">22.5%</text>
+
+                        <text x="210" y="102" text-anchor="end">3. इस्पात (Steel)</text>
+                        <rect x="220" y="89" width="196.0" height="19" rx="4" fill="#B45309"/>
+                        <text x="423" y="102" font-weight="800" fill="#B45309">17.5%</text>
+
+                        <text x="210" y="129" text-anchor="end">4. कच्चा तेल (Crude Oil)</text>
+                        <rect x="220" y="116" width="82.9" height="19" rx="4" fill="#38370D"/>
+                        <text x="310" y="129" font-weight="800" fill="#38370D">7.4%</text>
+
+                        <text x="210" y="156" text-anchor="end">5. कोयला (Coal)</text>
+                        <rect x="220" y="143" width="61.6" height="19" rx="4" fill="#475569"/>
+                        <text x="289" y="156" font-weight="800" fill="#475569">5.5%</text>
+
+                        <text x="210" y="183" text-anchor="end" fill="#047857">6. लौह अयस्क (नया जोड़ा गया)</text>
+                        <rect x="220" y="170" width="54.9" height="19" rx="4" fill="#047857"/>
+                        <text x="282" y="183" font-weight="800" fill="#047857">4.9%</text>
+
+                        <text x="210" y="210" text-anchor="end">7. सीमेंट (Cement)</text>
+                        <rect x="220" y="197" width="49.3" height="19" rx="4" fill="#7C3AED"/>
+                        <text x="276" y="210" font-weight="800" fill="#7C3AED">4.4%</text>
+
+                        <text x="210" y="237" text-anchor="end">8. प्राकृतिक गैस (Natural Gas)</text>
+                        <rect x="220" y="224" width="42.6" height="19" rx="4" fill="#B91C1C"/>
+                        <text x="270" y="237" font-weight="800" fill="#B91C1C">3.8%</text>
+
+                        <text x="210" y="264" text-anchor="end">9. उर्वरक (Fertilizers)</text>
+                        <rect x="220" y="251" width="30.2" height="19" rx="4" fill="#8D7A02"/>
+                        <text x="257" y="264" font-weight="800" fill="#8D7A02">2.7%</text>
+                    </g>
+                    <line x1="220" y1="30" x2="220" y2="274" stroke="#38370D" stroke-width="1.8"/>
+                </svg>
+                <p class="text-[11px] font-semibold text-olive mt-2"><strong>नोट:</strong> रिफाइनरी उत्पाद आयातित कच्चे तेल पर अत्यधिक निर्भर है। दर्शाए गए पूर्णांकित भारांकों का योग = <strong>99.6%</strong> (कुल IIP का लगभग <strong>40.27%</strong>; इन उद्योगों को अर्थव्यवस्था की रीढ़ माना जाता है)।</p>
+            </div>
+        </section>
+
+        <!-- MODULE 08: बेरोज़गारी मापन, 8 प्रकार व श्रमिक वर्गीकरण -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 07–09 • श्रम बल एवं वर्गीकरण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">बेरोज़गारी मापन <span class="hi-term">(NSO)</span>, 8 प्रकार एवं श्रमिक श्रेणियाँ</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm font-semibold text-olive mb-4"><strong>बेरोज़गारी:</strong> वह स्थिति जब कोई व्यक्ति सक्रिय रूप से नौकरी की तलाश करता है लेकिन काम पाने में असमर्थ होता है। भारत में आँकड़े <strong>राष्ट्रीय सांख्यिकी कार्यालय (NSO)</strong> द्वारा तीन दृष्टिकोणों से एकत्र किए जाते हैं:</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">1. सामान्य स्थिति दृष्टिकोण <span class="hi-term">(Usual Status — 365 दिन)</span></strong>
+                    <p>दीर्घकालिक/पुरानी बेरोज़गारी की पहचान: <strong>प्रधान स्थिति (PS)</strong> (365 दिनों में अधिकांश समय) + <strong>सहायक स्थिति (SS)</strong> (कम से कम <strong>30 दिनों</strong> की अतिरिक्त आर्थिक गतिविधि) ⇒ <strong>PS + SS</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block mb-1">2. वर्तमान साप्ताहिक स्थिति <span class="hi-term">(CWS)</span></strong>
+                    <p><strong>7-दिवसीय संदर्भ सप्ताह:</strong> यदि किसी 1 दिन में कम से कम <strong class="quiz-item">1 घंटे</strong> के लिए काम पाने में सक्षम → <strong>नियोजित</strong> माना जाता है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block mb-1">3. वर्तमान दैनिक स्थिति <span class="hi-term">(CDS)</span></strong>
+                    <p>बेरोज़गारी की तीव्रता (7-दिवसीय सप्ताह के प्रत्येक दिन पर): <strong>&gt; 4 घंटे</strong> = 100% संलग्न | <strong>1–4 घंटे</strong> = 50% संलग्न | <strong>&lt; 1 घंटा</strong> = बेरोज़गार।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-5 text-xs font-bold">
+                <div class="p-3 rounded-xl bg-dark text-gold text-center">LFPR (श्रम बल भागीदारी दर) = जनसंख्या में श्रम बल (काम करने वाले/उपलब्ध) का %</div>
+                <div class="p-3 rounded-xl bg-dark text-gold text-center">WPR (श्रमिक जनसंख्या अनुपात) = जनसंख्या में नियोजित व्यक्तियों का %</div>
+                <div class="p-3 rounded-xl bg-dark text-gold text-center">UR (बेरोज़गारी दर) = श्रम बल में शामिल व्यक्तियों में से बेरोज़गारों का %</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-5 text-xs">
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">1. संरचनात्मक <span class="hi-term">(Structural)</span></strong><p>कार्यबल और उपलब्ध नौकरियों के आवश्यक <strong>कौशल में असंगति</strong> (उदा. AI/उन्नत मशीनरी द्वारा मैन्युअल श्रम का प्रतिस्थापन)।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">2. शिक्षित <span class="hi-term">(Educated)</span></strong><p>स्नातक/स्नातकोत्तर डिग्रीधारकों को व्यावहारिक कौशल की कमी से उपयुक्त रोज़गार न मिलना (मुख्यतः शहरी भारत; उदा. इंजीनियरिंग स्नातक)।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">3. प्रतिरोधात्मक/घर्षणात्मक <span class="hi-term">(Frictional)</span></strong><p>अल्पकालिक, खोज/स्वैच्छिक बेरोज़गारी (उदा. बेहतर अवसर या <strong>CGL</strong> जैसी परीक्षा की तैयारी हेतु इस्तीफ़ा देना)।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-dark bg-gold/20"><strong class="text-dark block mb-1">4. प्रच्छन्न / छिपी हुई <span class="hi-term">(Disguised) ★</span></strong><p>आवश्यक से अधिक लोग कार्यरत; अतिरिक्त श्रमिकों की <strong class="quiz-item">सीमांत उत्पादकता शून्य (MP = 0)</strong> (उदा. 3 लोगों के खेत में 5 सदस्य; ग्रामीण कृषि में आम)।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">5. चक्रीय / आर्थिक <span class="hi-term">(Cyclical)</span></strong><p>व्यापार चक्रों (तेज़ी-मंदी) से उत्पन्न — मंदी में छंटनी व सुधार में वापसी (उदा. <strong>महान मंदी, कोविड-19</strong>; पूँजीवादी/शहरी क्षेत्र)।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">6. मौसमी <span class="hi-term">(Seasonal)</span></strong><p>वर्ष के विशिष्ट समय में काम (ग्रामीण कृषि गैर-बुवाई/कटाई काल; <strong>दीवाली</strong> आतिशबाज़ी व <strong>होली</strong> रंग विक्रेता)।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">7. शास्त्रीय / वास्तविक मज़दूरी <span class="hi-term">(Classical)</span></strong><p>मज़दूरी (संघ/न्यूनतम मज़दूरी कानून द्वारा) बाज़ार समाशोधन स्तर से ऊपर रखने से नियोक्ता कम श्रमिक रखते हैं।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-2 border-olive"><strong class="text-dark block mb-1">8. प्राकृतिक <span class="hi-term">(Natural)</span></strong><p>बेरोज़गारी का न्यूनतम स्तर जिसे स्वस्थ अर्थव्यवस्था मुद्रास्फीति पैदा किए बिना बनाए रख सकती है (घर्षणात्मक + संरचनात्मक)।</p></div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">श्रमिक श्रेणी</th><th class="p-2.5 text-left">रोज़गार अवधि</th><th class="p-2.5 text-left">उदाहरण</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-extrabold">सीमांत श्रमिक <span class="hi-term">(Marginal Worker)</span></td><td class="p-2.5"><strong class="quiz-item">6 महीने या 183 दिनों से कम</strong></td><td class="p-2.5">भूमिहीन कृषि मज़दूर और कम वेतन वाले उद्योगों में काम करने वाले लोग</td></tr>
+                        <tr class="bg-gold/20"><td class="p-2.5 font-extrabold">मुख्य श्रमिक <span class="hi-term">(Main Worker)</span></td><td class="p-2.5"><strong class="quiz-item">6 महीने या 183 दिनों से अधिक</strong></td><td class="p-2.5">निर्माण श्रमिक, मौसमी कर्मचारी, स्वतंत्र ठेकेदार</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अपना ज्ञान परखें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">अतिरिक्त नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • मुद्रास्फीति और बेरोज़गारी (Inflation &amp; Unemployment) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">5 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. उच्च मुद्रास्फीति के दौरान किसे लाभ (Benefit) होता है?", options: ["ऋणदाता (Creditors)", "उधारकर्ता (Debtors)", "निश्चित वेतन वाले पेंशनभोगी", "बॉन्ड धारक"], answer: 1, exp: "उधारकर्ता (देयक) कम क्रय शक्ति वाले पैसों से ऋण चुकाते हैं, इसलिए उन्हें लाभ व ऋणदाता को हानि होती है।" },
+            { q: "2. वास्तविक ब्याज दर (Real Interest Rate) का सही सूत्र क्या है?", options: ["नाममात्र + मुद्रास्फीति", "नाममात्र − मुद्रास्फीति", "मुद्रास्फीति / नाममात्र", "जीडीपी − मुद्रास्फीति"], answer: 1, exp: "वास्तविक ब्याज दर = नाममात्र ब्याज दर − मुद्रास्फीति।" },
+            { q: "3. 'मुद्रा का मात्रा सिद्धांत' (MV = PT) और 'मुद्रा भ्रम' की संकल्पना किसने दी?", options: ["जे. एम. कीन्स", "इरविंग फिशर", "एडम स्मिथ", "ए. डब्ल्यू. फिलिप्स"], answer: 1, exp: "इरविंग फिशर ने मुद्रा भ्रम (Money Illusion) तथा MV = PT समीकरण दिया।" },
+            { q: "4. करेंसी छापने/जारी करने से केंद्रीय बैंक द्वारा अर्जित लाभ कहलाता है:", options: ["क्राउडिंग आउट", "सीग्नियोरेज (मुद्रास्फीति कर)", "अवस्फीति", "तिरछी मुद्रास्फीति"], answer: 1, exp: "सीग्नियोरेज (Seigniorage) = अंकित मूल्य − उत्पादन लागत।" },
+            { q: "5. कौन सी मुद्रास्फीति दर (3–4%) खाने में 'नमक' की तरह हल्की व स्वस्थ मानी जाती है?", options: ["चलती मुद्रास्फीति", "दौड़ती मुद्रास्फीति", "रेंगती मुद्रास्फीति", "उद्रेकित मुद्रास्फीति"], answer: 2, exp: "रेंगती (3–4%) स्वस्थ; चलती (4–10%) चेतावनी; दौड़ती (10–20%); उद्रेकित (20–100%); अत्यधिक (>100%)।" },
+            { q: "6. \"बहुत अधिक धन का, बहुत कम वस्तुओं के पीछे भागना\" किसे दर्शाता है?", options: ["लागत प्रेरित मुद्रास्फीति", "माँग जनित मुद्रास्फीति", "अपस्फीति", "अवस्फीति"], answer: 1, exp: "माँग जनित (Demand-Pull) मुद्रास्फीति माँग पक्ष से उत्पन्न होती है (तेज़ वृद्धि, सरकारी खर्च, निर्यात)।" },
+            { q: "7. एक बोतल की कीमत $5 ही रहे लेकिन उसकी मात्रा 2L से घटकर 1.75L हो जाए, तो यह है:", options: ["तिरछी मुद्रास्फीति", "अड़चन मुद्रास्फीति", "सिकुड़न मुद्रास्फीति (Shrinkflation)", "आयातित मुद्रास्फीति"], answer: 2, exp: "सिकुड़न मुद्रास्फीति में कीमत समान रहती है लेकिन मात्रा/आकार घटने से प्रति इकाई कीमत बढ़ जाती है।" },
+            { q: "8. आवश्यक खाद्य पदार्थों की कीमतें तेज़ी से बढ़ें जबकि गैर-आवश्यक वस्तुएँ स्थिर रहें, यह है:", options: ["तिरछी मुद्रास्फीति (Skewflation)", "स्फीतिजनित मंदी", "अपस्फीति", "अति-मुद्रास्फीति"], answer: 0, exp: "तिरछी मुद्रास्फीति में कुछ क्षेत्रों (विशेषतः खाद्य) में तेज़ वृद्धि और बाकी में स्थिरता होती है।" },
+            { q: "9. मुद्रास्फीति की दर 10% → 8% → 7% → 5% (कीमतें अभी भी बढ़ रही हों) कहलाती है:", options: ["अपस्फीति (Deflation)", "अवस्फीति (Disinflation)", "स्फीतिजनित मंदी", "अति-मुद्रास्फीति"], answer: 1, exp: "अवस्फीति = मुद्रास्फीति की दर में कमी (धनात्मक)। अपस्फीति = नकारात्मक मुद्रास्फीति।" },
+            { q: "10. फिलिप्स वक्र (Phillips Curve) क्या दर्शाता है?", options: ["कर दर बनाम राजस्व", "मुद्रास्फीति व बेरोज़गारी में विपरीत संबंध", "GDP बनाम निर्यात", "मुद्रा आपूर्ति बनाम बॉन्ड"], answer: 1, exp: "बिंदु B (3%, 5.5%) = उच्च मुद्रास्फीति व कम बेरोज़गारी; बिंदु A (6%, 2.5%) = कम मुद्रास्फीति व उच्च बेरोज़गारी।" },
+            { q: "11. कौन सी स्थिति फिलिप्स वक्र का विरोध करती है (उच्च मुद्रास्फीति + उच्च बेरोज़गारी + निम्न GDP)?", options: ["रेंगती मुद्रास्फीति", "अवस्फीति", "स्फीतिजनित मंदी (Stagflation)", "अपस्फीति"], answer: 2, exp: "स्फीतिजनित मंदी = स्थिरता + मुद्रास्फीति (GDP↓, माँग↓, बेरोज़गारी↑, मुद्रास्फीति↑)।" },
+            { q: "12. कौन सा सूचकांक सेवाओं को शामिल नहीं करता और OEA (वाणिज्य एवं उद्योग मंत्रालय) जारी करता है?", options: ["CPI (संयुक्त)", "WPI", "GDP अपस्फीतिकारक", "IIP"], answer: 1, exp: "WPI केवल वस्तुओं को मापता है (सेवाएँ शामिल नहीं)। आधार वर्ष 2022–23; माह के 14वें दिन प्रकाशित।" },
+            { q: "13. WPI भारांक वितरण में सर्वाधिक हिस्सा (63.13%) किस समूह का है?", options: ["प्राथमिक वस्तुएँ", "ईंधन और शक्ति", "विनिर्मित उत्पाद", "सेवाएँ"], answer: 2, exp: "WPI: विनिर्मित उत्पाद 63.13% | प्राथमिक वस्तुएँ 22.76% | ईंधन और शक्ति 14.11%।" },
+            { q: "14. CPI भारांक में किस मद का हिस्सा सर्वाधिक (45.8%) है?", options: ["आवास", "ईंधन और बिजली", "खाद्य और पेय पदार्थ", "शिक्षा"], answer: 2, exp: "CPI: खाद्य और पेय पदार्थ 45.8% (सर्वाधिक), आवास 10%, ईंधन और बिजली 6.8%।" },
+            { q: "15. फरवरी 2015 के MPFA समझौते के तहत RBI का CPI मुद्रास्फीति लक्ष्य है:", options: ["2 ± 1%", "4 ± 2% (2%–6%)", "6 ± 2%", "5% स्थिर"], answer: 1, exp: "मौद्रिक नीति रूपरेखा समझौता (फरवरी 2015) RBI को 4 ± 2% CPI लक्ष्य देता है।" },
+            { q: "16. मूल मुद्रास्फीति (Core Inflation) किन दो अस्थिर श्रेणियों को बाहर रखती है?", options: ["वस्त्र और शिक्षा", "खाद्य और ऊर्जा", "आवास और किराया", "इस्पात और सीमेंट"], answer: 1, exp: "मूल मुद्रास्फीति = शीर्षक मुद्रास्फीति − अस्थिर मुद्रास्फीति (खाद्य व ऊर्जा)।" },
+            { q: "17. अद्यतन 9 प्रमुख उद्योग सूची (आधार 2022–23) में सर्वाधिक भारांक (30.9%) किसका है?", options: ["रिफाइनरी उत्पाद", "इस्पात", "विद्युत", "कच्चा तेल"], answer: 2, exp: "विद्युत 30.9% (उच्चतम), रिफाइनरी उत्पाद 22.5%, इस्पात 17.5%, लौह अयस्क (नया) 4.9%।" },
+            { q: "18. NSO की वर्तमान साप्ताहिक स्थिति (CWS) में 'नियोजित' माने जाने की न्यूनतम शर्त क्या है?", options: ["7 दिनों में किसी 1 दिन ≥ 1 घंटा कार्य", "प्रतिदिन 4 घंटे कार्य", "वर्ष में 30 दिन कार्य", "वर्ष में 183 दिन कार्य"], answer: 0, exp: "CWS: 7-दिवसीय सप्ताह में किसी 1 दिन कम से कम 1 घंटा कार्य = नियोजित।" },
+            { q: "19. 3 लोगों की ज़रूरत वाले खेत में 5 सदस्य काम कर रहे हों (सीमांत उत्पादकता शून्य), यह है:", options: ["मौसमी बेरोज़गारी", "प्रच्छन्न / छिपी हुई बेरोज़गारी", "चक्रीय बेरोज़गारी", "घर्षणात्मक बेरोज़गारी"], answer: 1, exp: "प्रच्छन्न बेरोज़गारी में अतिरिक्त श्रमिकों की सीमांत उत्पादकता शून्य (MP = 0) होती है।" },
+            { q: "20. 'मुख्य श्रमिक' (Main Worker) कितने समय तक नियोजित होता है?", options: ["30 दिनों से कम", "6 महीने (183 दिन) से कम", "6 महीने (183 दिन) से अधिक", "सप्ताह में केवल 1 घंटा"], answer: 2, exp: "मुख्य श्रमिक > 6 महीने (183 दिन); सीमांत श्रमिक < 6 महीने (183 दिन)।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_inflation_unemployment_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Inflation_and_Unemployment_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
