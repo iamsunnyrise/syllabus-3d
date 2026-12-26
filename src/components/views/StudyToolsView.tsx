@@ -1557,7 +1557,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/stone_age.html',
     isInteractiveMasterChapter: true,
-    coverImage: '/ga-covers/stone-age.jpg',
+    coverImage: '/ga-covers/stone-age.jpg?v=2',
     quizAnchor: '#quick-quiz',
     practiceHtmlFile: '/study-tools-ga/history/stone-age-mock/index.html',
     keyPoints: [
@@ -1584,7 +1584,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/indus_valley_civilization.html',
     isInteractiveMasterChapter: true,
-    coverImage: '/ga-covers/indus-valley-civilization.jpg',
+    coverImage: '/ga-covers/indus-valley-civilization.jpg?v=2',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Phases, ASI & 4 Boundaries', detail: '2500–1750 BCE (Bronze Age). Named by John Marshall. Harappa (1921, Dayaram Sahni) & Mohenjodaro (1922, R.D. Banerjee — Oasis of Sindh). ASI 1st Chair: Alexander Cunningham; 1st Female Director: Debala Mitra. Boundaries: N-Manda, S-Daimabad, E-Alamgirpur, W-Sutkagendor.' },
@@ -1610,6 +1610,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/vedic_age.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/vedic-age.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Origin, Boghazkoi & Vedas', detail: '1500–500 BCE (Iron Age). Early Vedic (1500–1000 BCE, pastoral); Later Vedic (1000–600 BCE). Boghazkoi Inscription (Türkiye) mentions Indra & Varun. Tilak: "The Arctic Home in the Vedas". Veda = "Vid" (to know); Shruti & Apaurusheya; 4 parts: Samhita, Brahmanas, Aranyakas, Upanishads.' },
@@ -1635,6 +1636,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/jainism_and_buddhism.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/jainism-buddhism.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Reasons for Origin', detail: 'Opposition to Brahmanical dominance, agrarian economy & punch-marked coins (Vaishyas), rejection of birth-based Varna, Ahimsa, Kshatriya leadership, Nastika philosophy, no supreme creator God.' },
@@ -1660,6 +1662,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/mahajanapada_and_magadha.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/mahajanapada-magadha.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Origin & Sources', detail: 'Aryans → Tribes → Jana → Janapadas → Mahajanapadas. Panini\'s Ashtadhyayi (Sanskrit grammar, 600–300 BC). Anguttara Nikaya (16), Digha Nikaya (12), Bhagavati Sutra (Monarchical vs Republic).' },
@@ -1681,6 +1684,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/maurya_empire.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/maurya-empire.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. 5 Sources', detail: 'Arthashastra (15 Adhikaranas: 5 Tantra, 8 Avapa, 2 misc; Machiavelli comparison), Mudrarakshasa (Gupta era — NOT contemporary), Indica, Buddhist texts, Kumrahar/Bulandibagh (L.A. Waddell).' },
@@ -1702,6 +1706,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/post_maurya_empire.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/post-maurya-empire.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Shunga & Kanva', detail: 'Pushyamitra Shunga (185 BCE), Agnimitra (Malavikagnimitra), Patanjali Mahabhashya (2 Ashvamedhas, Ayodhya/Dhanadeva), Bharhut (Dhanabhuti). Vasudeva Kanva ("Shungabhritya").' },
@@ -1722,6 +1727,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/sangam_age.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/sangam-age.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Megalithic (Iron) Age', detail: '2500–500 BC; South India skipped Bronze Age → Iron/Megalithic Age. Dolmen (graves), Menhir, BRW pottery; pastoral community knew agriculture but did not practise it.' },
@@ -1742,6 +1748,7 @@ const GA_TOPICS: GaTopic[] = [
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/gupta_dynasty.html',
     isInteractiveMasterChapter: true,
+    coverImage: '/ga-covers/gupta-dynasty.jpg',
     quizAnchor: '#quick-quiz',
     keyPoints: [
       { label: '01. Origin & Chandragupta I', detail: '320–543 AD ("Golden Age"), Founder: Sri Gupta (son Ghatotkacha), Sanskrit official language. Chandragupta I (real founder, Maharajadhiraja, Kumaradevi, Gupta Era 319/320 AD, Dinar gold coins).' },
