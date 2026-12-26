@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>राष्ट्रीय आय भाग-1 (National Income Part-1) - हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.6rem 1rem;
+            font-weight: 800;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 04</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">राष्ट्रीय आय भाग-1 <span class="text-gold text-sm font-semibold">(NI Part-1)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/national_income_part_1.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="नौरोजी, GVA, चक्रीय प्रवाह खोजें..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        राष्ट्रीय <span class="text-gold underline decoration-olive">आय (भाग-1)</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">दादाभाई नौरोजी</strong> (धन निष्कासन सिद्धांत), पी. सी. महालनोबिस समिति (1949) और <strong class="text-gold">वी. के. आर. वी. राव (1931–32)</strong> से लेकर <strong class="text-gold">आय का चक्रीय प्रवाह <span class="hi-term">(Circular Flow)</span></strong>, रिसाव बनाम प्रविष्टि <span class="hi-term">(Leakage vs Injection)</span>, वास्तविक/मौद्रिक प्रवाह, 2/3/4-क्षेत्रीय मॉडल, <strong class="text-gold">कपास-से-शर्ट मूल्य वर्धन व GVA <span class="hi-term">(CSO 2015)</span></strong>, व्यय विधि <span class="hi-term">(C+I+G+X−M)</span> और आय विधि तक — मुख्य अंग्रेज़ी शब्दों के साथ!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> गणना विधियाँ</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>EN Terms</strong> ब्रैकेट में</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ प्रश्न</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-14 h-14 mx-auto mb-2.5 rounded-full bg-dark text-gold flex items-center justify-center text-2xl border-2 border-olive">
+                        <i class="fa-solid fa-arrows-spin"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dark">अध्याय 04 • राष्ट्रीय आय-1</h3>
+                    <p class="text-xs text-olive font-bold mt-0.5">चक्रीय प्रवाह एवं 3 विधियाँ</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold mb-3">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">प्रथम आकलन</span><span class="font-extrabold">नौरोजी</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">समिति 1949</span><span class="font-extrabold">महालनोबिस</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">वैज्ञानिक (31–32)</span><span class="font-extrabold">V.K.R.V. राव</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">CSO GVA</span><span class="font-extrabold">वर्ष 2015</span></div>
+                    </div>
+                    <a href="/study-tools-ga/economics/national_income_part_1.html" onclick="return switchLanguage(event, 'en', this.href)" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-language"></i> English Notes पर जाएँ →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब (Quick Navigation)</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">7 मॉड्यूल • 5 आरेख + 20 प्रश्न</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">परिभाषा व प्रमुख अर्थशास्त्री</h3><p class="text-olive mt-1">नौरोजी, महालनोबिस (1949), राव (1931–32)</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">आय का चक्रीय प्रवाह</h3><p class="text-olive mt-1">कारक तालिका व परिवार↔फ़र्म आरेख</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">रिसाव, प्रविष्टि व प्रवाह</h3><p class="text-olive mt-1">S/T/M बनाम I/G/X + वास्तविक/मौद्रिक</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">2 / 3 / 4-क्षेत्रीय मॉडल</h3><p class="text-olive mt-1">बंद बनाम खुली अर्थव्यवस्था आरेख</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">1. मूल्य वर्धित व GVA</h3><p class="text-olive mt-1">कपास-से-शर्ट (₹800) व CSO 2015</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">2. व्यय विधि (GDP)</h3><p class="text-olive mt-1">GDP = C + I + G + (X − M) घटक</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">3. आय विधि व समग्र आरेख</h3><p class="text-olive mt-1">मुआवजा, परिचालन अधिशेष, मिश्रित आय</p></button>
+                <button onclick="jumpToTopic('quick-quiz')" class="text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all"><span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold text-xs inline-flex items-center justify-center mb-2">★</span><h3 class="font-bold text-sm">20 SSC PYQ क्विज़</h3><p class="text-cream/80 mt-1">लाइव स्कोर व हिन्दी स्पष्टीकरण</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: परिभाषा व प्रमुख अर्थशास्त्री -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01 • आधारभूत तथ्य एवं ऐतिहासिक पड़ाव</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">राष्ट्रीय आय की परिभाषा <span class="hi-term">(National Income)</span> एवं प्रमुख अर्थशास्त्री</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-gold/20 border-l-4 border-l-dark mb-5 text-xs sm:text-sm">
+                <strong>परिभाषा:</strong> राष्ट्रीय आय किसी देश के <strong>सामान्य निवासियों <span class="hi-term">(Normal Residents)</span></strong> द्वारा एक विशेष समयावधि (आमतौर पर एक <strong>वित्तीय वर्ष / Financial Year</strong>) में उत्पादित सभी <strong>अंतिम <span class="hi-term">(Final)</span> वस्तुओं और सेवाओं</strong> के कुल मौद्रिक मूल्य को दर्शाती है। यह एक <strong class="quiz-item">"समष्टि (मैक्रो) आर्थिक" अवधारणा (Macroeconomic Concept)</strong> है।
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-dark">
+                    <span class="px-2 py-0.5 rounded bg-dark text-gold text-[10px] font-bold uppercase">प्रथम आकलन</span>
+                    <h3 class="font-extrabold text-lg text-dark mt-2">दादाभाई नौरोजी <span class="hi-term">(Dadabhai Naoroji)</span></h3>
+                    <p class="mt-1">अपनी ऐतिहासिक पुस्तक <strong>'पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया' <span class="hi-term">(Poverty and Un-British Rule in India)</span></strong> में <strong class="quiz-item">'धन निष्कासन सिद्धांत' (Drain of Wealth Theory — संपदा का दोहन)</strong> दिया और भारत में सर्वप्रथम 'राष्ट्रीय आय' व प्रति व्यक्ति आय का आर्थिक आकलन प्रस्तुत किया।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <span class="px-2 py-0.5 rounded bg-olive text-cream text-[10px] font-bold uppercase">1949 समिति</span>
+                    <h3 class="font-extrabold text-lg text-dark mt-2">पी. सी. महालनोबिस <span class="hi-term">(P. C. Mahalanobis)</span></h3>
+                    <p class="mt-1"><strong class="quiz-item">राष्ट्रीय आय समिति (1949)</strong> की अध्यक्षता की।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-t-4 border-t-olive">
+                    <span class="px-2 py-0.5 rounded bg-dark text-gold text-[10px] font-bold uppercase">वैज्ञानिक दृष्टिकोण (1931–32)</span>
+                    <h3 class="font-extrabold text-lg text-dark mt-2">वी. के. आर. वी. राव <span class="hi-term">(V. K. R. V. Rao)</span></h3>
+                    <p class="mt-1"><strong>1931–32</strong> में राष्ट्रीय आय गणना हेतु सर्वप्रथम <strong class="quiz-item">वैज्ञानिक दृष्टिकोण (Scientific Approach)</strong> का उपयोग किया। उन्होंने <strong>द्वि-क्षेत्रीय अर्थव्यवस्था वर्गीकरण</strong> भी दिया:</p>
+                    <ol class="list-decimal list-inside mt-1.5 font-semibold text-olive">
+                        <li>कृषि क्षेत्र <span class="hi-term">(Agricultural Sector)</span></li>
+                        <li>निगमित क्षेत्र / गैर-कृषि क्षेत्र <span class="hi-term">(Corporate Sector)</span></li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: आय का चक्रीय प्रवाह -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01 • निरंतर प्रवाह मॉडल</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">आय का चक्रीय प्रवाह <span class="hi-term">(Circular Flow of Income)</span> व कारक भुगतान</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start text-xs sm:text-sm">
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                        <p>अर्थव्यवस्था में वस्तुओं, सेवाओं, संसाधनों और धन के <strong>निरंतर प्रवाह</strong> को दर्शाता है (व्यवसायों व परिवारों के बीच):</p>
+                        <ul class="space-y-1 mt-1">
+                            <li>• <strong>परिवार <span class="hi-term">(Households)</span>:</strong> भूमि, श्रम, पूँजी व उद्यमिता के मालिक — कारक आय (लगान, मज़दूरी, ब्याज, लाभ) के बदले फ़र्मों को प्रदान करते हैं।</li>
+                            <li>• <strong>फ़र्में <span class="hi-term">(Firms)</span>:</strong> इन संसाधनों से वस्तुएँ व सेवाएँ बनाकर परिवारों को बेचती हैं।</li>
+                            <li>• परिवार वस्तुएँ खरीदने हेतु पैसा खर्च करते हैं (<strong>व्यय / Expenditure</strong>)।</li>
+                            <li>• फ़र्में प्रयुक्त संसाधनों के लिए परिवारों को भुगतान करती हैं (<strong>आय / Income</strong>)।</li>
+                        </ul>
+                    </div>
+                    <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                            <thead class="bg-dark text-gold">
+                                <tr><th class="p-3">उत्पादन के कारक <span class="text-cream/80 text-xs">(Factors)</span></th><th class="p-3 border-l border-olive/40">कारक भुगतान <span class="text-cream/80 text-xs">(Payment)</span></th></tr>
+                            </thead>
+                            <tbody class="divide-y divide-olive/40 font-semibold">
+                                <tr class="bg-cream"><td class="p-3">• भूमि <span class="hi-term">(Land)</span></td><td class="p-3 border-l border-olive/30 font-extrabold text-dark"><span class="quiz-item">किराया / लगान (Rent)</span></td></tr>
+                                <tr class="bg-gold/15"><td class="p-3">• श्रम <span class="hi-term">(Labour)</span></td><td class="p-3 border-l border-olive/30 font-extrabold text-dark"><span class="quiz-item">वेतन / मज़दूरी (Wages)</span></td></tr>
+                                <tr class="bg-cream"><td class="p-3">• पूँजी <span class="hi-term">(Capital)</span></td><td class="p-3 border-l border-olive/30 font-extrabold text-dark"><span class="quiz-item">ब्याज (Interest)</span></td></tr>
+                                <tr class="bg-gold/15"><td class="p-3">• उद्यमी <span class="hi-term">(Entrepreneurs)</span></td><td class="p-3 border-l border-olive/30 font-extrabold text-dark"><span class="quiz-item">लाभ (Profit)</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <!-- DIAGRAM 1: CIRCULAR FLOW OF INCOME -->
+                <div class="lg:col-span-7 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-arrows-spin text-gold"></i> आरेख 01 • आय का चक्रीय प्रवाह (उत्पाद, व्यय व आय विधि चक्र)</span>
+                    <svg viewBox="0 0 480 280" class="eco-diagram-svg" role="img" aria-label="परिवार और फ़र्म को उत्पाद विधि, व्यय विधि और आय विधि चक्रों से जोड़ने वाला चक्रीय प्रवाह आरेख">
+                        <rect x="0" y="0" width="480" height="280" rx="10" fill="#FFFDF8"/>
+                        <path d="M352,102 Q240,12 128,102" fill="none" stroke="#38370D" stroke-width="4"/>
+                        <polygon points="122,107 135,104 128,94" fill="#38370D"/>
+                        <rect x="172" y="20" width="136" height="24" rx="12" fill="#38370D"/>
+                        <text x="240" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">उत्पाद विधि (Product)</text>
+                        <text x="240" y="64" text-anchor="middle" font-size="10.2" font-weight="700" fill="#38370D">वस्तुएँ और सेवाएँ</text>
+
+                        <path d="M138,118 Q240,74 342,118" fill="none" stroke="#B91C1C" stroke-width="3.2"/>
+                        <polygon points="348,121 335,121 340,111" fill="#B91C1C"/>
+                        <text x="240" y="96" text-anchor="middle" font-size="10.2" font-weight="800" fill="#B91C1C">व्यय विधि (Expenditure)</text>
+                        <text x="240" y="112" text-anchor="middle" font-size="9.5" font-weight="700" fill="#655602">उपभोक्ता व्यय (₹)</text>
+
+                        <path d="M342,162 Q240,206 138,162" fill="none" stroke="#047857" stroke-width="3.2"/>
+                        <polygon points="132,159 145,159 140,169" fill="#047857"/>
+                        <text x="240" y="177" text-anchor="middle" font-size="9.2" font-weight="800" fill="#047857">मज़दूरी, लगान (किराया), ब्याज व लाभांश</text>
+
+                        <path d="M128,178 Q240,268 352,178" fill="none" stroke="#38370D" stroke-width="4"/>
+                        <polygon points="358,173 345,176 352,186" fill="#38370D"/>
+                        <text x="240" y="216" text-anchor="middle" font-size="10.2" font-weight="700" fill="#38370D">उत्पादन के कारक</text>
+                        <rect x="172" y="232" width="136" height="24" rx="12" fill="#E1A837" stroke="#38370D" stroke-width="1.5"/>
+                        <text x="240" y="248" text-anchor="middle" font-size="11" font-weight="800" fill="#38370D">आय विधि (Income)</text>
+
+                        <g transform="translate(22,108)">
+                            <rect x="0" y="16" width="102" height="50" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="2.4"/>
+                            <polygon points="-6,18 51,-10 108,18" fill="#8D7A02" stroke="#38370D" stroke-width="2"/>
+                            <rect x="18" y="34" width="22" height="32" rx="2" fill="#38370D"/>
+                            <rect x="54" y="34" width="28" height="18" rx="2" fill="#FFFDF8" stroke="#38370D" stroke-width="1.5"/>
+                            <text x="51" y="83" text-anchor="middle" font-size="10.8" font-weight="800" fill="#38370D">परिवार (गृहस्थ)</text>
+                        </g>
+
+                        <g transform="translate(356,108)">
+                            <rect x="0" y="8" width="102" height="58" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="2.4"/>
+                            <rect x="14" y="20" width="16" height="12" fill="#8D7A02"/><rect x="43" y="20" width="16" height="12" fill="#8D7A02"/><rect x="72" y="20" width="16" height="12" fill="#8D7A02"/>
+                            <rect x="14" y="40" width="16" height="12" fill="#38370D"/><rect x="43" y="40" width="16" height="12" fill="#38370D"/><rect x="72" y="40" width="16" height="12" fill="#38370D"/>
+                            <rect x="12" y="-8" width="14" height="16" fill="#38370D"/><rect x="36" y="-8" width="14" height="16" fill="#38370D"/>
+                            <text x="51" y="83" text-anchor="middle" font-size="10.8" font-weight="800" fill="#38370D">फ़र्म (इकाइयाँ)</text>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: रिसाव, प्रविष्टि व वास्तविक/मौद्रिक प्रवाह -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01–02 • बाहर जाता बनाम अंदर आता धन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">रिसाव <span class="hi-term">(Leakages)</span>, प्रविष्टि <span class="hi-term">(Injections)</span>, वास्तविक व मौद्रिक प्रवाह</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 2: LEAKAGES VS INJECTIONS -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-scale-balanced text-gold"></i> आरेख 02 • रिसाव (धन बाहर / OUT) बनाम प्रविष्टि (धन अंदर / IN)</span>
+                <svg viewBox="0 0 640 165" class="eco-diagram-svg" role="img" aria-label="रिसाव बचत कर आयात बनाम प्रविष्टि निवेश सरकारी व्यय निर्यात संतुलन आरेख">
+                    <rect x="0" y="0" width="640" height="165" rx="8" fill="#FFFDF8"/>
+                    <rect x="14" y="20" width="196" height="126" rx="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2"/>
+                    <text x="112" y="42" text-anchor="middle" font-size="11" font-weight="800" fill="#B91C1C">रिसाव / Leakages (बाहर)</text>
+                    <text x="112" y="68" text-anchor="middle" font-size="10.8" font-weight="700" fill="#38370D">1. बचत (Savings — S)</text>
+                    <text x="112" y="92" text-anchor="middle" font-size="10.8" font-weight="700" fill="#38370D">2. कर (Taxes — T)</text>
+                    <text x="112" y="116" text-anchor="middle" font-size="10.8" font-weight="700" fill="#38370D">3. आयात (Imports — M)</text>
+                    <text x="112" y="136" text-anchor="middle" font-size="9" font-weight="700" fill="#B91C1C">आर्थिक वृद्धि धीमी करता है</text>
+                    <line x1="252" y1="83" x2="216" y2="83" stroke="#B91C1C" stroke-width="3.2"/>
+                    <polygon points="212,83 222,77 222,89" fill="#B91C1C"/>
+                    <circle cx="320" cy="83" r="56" fill="#38370D" stroke="#E1A837" stroke-width="4"/>
+                    <text x="320" y="75" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">चक्रीय प्रवाह</text>
+                    <text x="320" y="91" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FAEED9">संतुलन:</text>
+                    <text x="320" y="106" text-anchor="middle" font-size="8.8" font-weight="800" fill="#86EFAC">S+T+M = I+G+X</text>
+                    <line x1="428" y1="83" x2="386" y2="83" stroke="#047857" stroke-width="3.2"/>
+                    <polygon points="382,83 392,77 392,89" fill="#047857"/>
+                    <rect x="430" y="20" width="196" height="126" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="2"/>
+                    <text x="528" y="42" text-anchor="middle" font-size="11" font-weight="800" fill="#047857">प्रविष्टि / Injections (अंदर)</text>
+                    <text x="528" y="68" text-anchor="middle" font-size="10.8" font-weight="700" fill="#38370D">1. निवेश (Investment — I)</text>
+                    <text x="528" y="92" text-anchor="middle" font-size="10.8" font-weight="700" fill="#38370D">2. सरकारी व्यय (G)</text>
+                    <text x="528" y="116" text-anchor="middle" font-size="10.8" font-weight="700" fill="#38370D">3. निर्यात (Exports — X)</text>
+                    <text x="528" y="136" text-anchor="middle" font-size="9" font-weight="700" fill="#047857">आर्थिक गतिविधियाँ बढ़ाता है</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <strong class="block text-dark text-sm mb-1">रिसाव <span class="hi-term">(Leakage — अर्थव्यवस्था से बाहर जा रहा धन)</span></strong>
+                    <p>• <strong>बचत <span class="hi-term">(Savings)</span>:</strong> जब परिवार आय खर्च करने के बजाय बचाते हैं।<br>• <strong>कर <span class="hi-term">(Taxes)</span>:</strong> जब लोग सरकार को कर का भुगतान करते हैं।<br>• <strong>आयात <span class="hi-term">(Imports)</span>:</strong> जब लोग विदेशी वस्तुएँ और सेवाएँ खरीदते हैं।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                    <strong class="block text-dark text-sm mb-1">प्रविष्टि <span class="hi-term">(Injection — अर्थव्यवस्था में धन का प्रवेश)</span></strong>
+                    <p>• <strong>निवेश <span class="hi-term">(Investment)</span>:</strong> जब व्यवसाय मशीनरी या इमारतों जैसी पूँजीगत वस्तुओं पर खर्च करते हैं।<br>• <strong>सरकारी व्यय <span class="hi-term">(Govt. Spending)</span>:</strong> बुनियादी ढाँचे, शिक्षा या रक्षा पर सार्वजनिक व्यय।<br>• <strong>निर्यात <span class="hi-term">(Exports)</span>:</strong> घरेलू वस्तुओं की विदेशी बिक्री से देश में धन का आगमन।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="block text-dark text-sm mb-1">वास्तविक प्रवाह <span class="hi-term">(Real Flow)</span></strong>
+                    <p>अर्थव्यवस्था में परिवारों और फ़र्मों के बीच <strong>वस्तुओं, सेवाओं और उत्पादन के कारकों</strong> (भूमि, श्रम, पूँजी, उद्यमिता) की गति।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-gold bg-gold/15">
+                    <strong class="block text-dark text-sm mb-1">मौद्रिक प्रवाह <span class="hi-term">(Money Flow)</span></strong>
+                    <p>वस्तुओं, सेवाओं और उत्पादन के कारकों के बदले परिवारों और फ़र्मों के बीच <strong>धन (भुगतान)</strong> की गति।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: अर्थव्यवस्था के मॉडल -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02 • बंद बनाम खुली अर्थव्यवस्था</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">द्वि-क्षेत्रीय, त्रि-क्षेत्रीय व चतुर्थ-क्षेत्रीय मॉडल <span class="hi-term">(Economic Models)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-cubes text-gold"></i> आरेख 03 • अर्थव्यवस्था के 3 क्षेत्रीय मॉडल</span>
+                <svg viewBox="0 0 640 140" class="eco-diagram-svg" role="img" aria-label="द्वि-क्षेत्रीय, त्रि-क्षेत्रीय और चतुर्थ-क्षेत्रीय खुली अर्थव्यवस्था मॉडल की तुलना">
+                    <rect x="0" y="0" width="640" height="140" rx="8" fill="#FFFDF8"/>
+                    <rect x="14" y="16" width="186" height="108" rx="10" fill="#FAEED9" stroke="#8D7A02" stroke-width="2"/>
+                    <rect x="14" y="16" width="186" height="28" rx="8" fill="#38370D"/>
+                    <text x="107" y="34" text-anchor="middle" font-size="10.8" font-weight="800" fill="#FDE68A">द्वि-क्षेत्रीय मॉडल (2-Sector)</text>
+                    <text x="107" y="64" text-anchor="middle" font-size="10.5" font-weight="800" fill="#38370D">परिवार + फ़र्म</text>
+                    <text x="107" y="88" text-anchor="middle" font-size="9.5" font-weight="600" fill="#655602">सबसे सरल बंद मॉडल</text>
+                    <text x="107" y="106" text-anchor="middle" font-size="8.8" font-weight="700" fill="#8D7A02">(सरकार व विदेशी व्यापार नहीं)</text>
+                    <text x="213" y="76" text-anchor="middle" font-size="18" font-weight="800" fill="#38370D">→</text>
+                    <rect x="227" y="16" width="186" height="108" rx="10" fill="#FAEED9" stroke="#8D7A02" stroke-width="2"/>
+                    <rect x="227" y="16" width="186" height="28" rx="8" fill="#8D7A02"/>
+                    <text x="320" y="34" text-anchor="middle" font-size="10.8" font-weight="800" fill="#FFFDF8">त्रि-क्षेत्रीय मॉडल (3-Sector)</text>
+                    <text x="320" y="62" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">परिवार + फ़र्म</text>
+                    <text x="320" y="80" text-anchor="middle" font-size="10.2" font-weight="800" fill="#B91C1C">+ सरकारी क्षेत्र</text>
+                    <text x="320" y="105" text-anchor="middle" font-size="8.8" font-weight="700" fill="#655602">(कर एवं सरकारी व्यय शामिल)</text>
+                    <text x="426" y="76" text-anchor="middle" font-size="18" font-weight="800" fill="#38370D">→</text>
+                    <rect x="440" y="16" width="186" height="108" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="2"/>
+                    <rect x="440" y="16" width="186" height="28" rx="8" fill="#047857"/>
+                    <text x="533" y="34" text-anchor="middle" font-size="10.2" font-weight="800" fill="#FFFDF8">चतुर्थ-क्षेत्रीय (खुली अर्थव्यवस्था)</text>
+                    <text x="533" y="60" text-anchor="middle" font-size="9.8" font-weight="800" fill="#38370D">परिवार + फ़र्म + सरकार</text>
+                    <text x="533" y="80" text-anchor="middle" font-size="10.2" font-weight="800" fill="#047857">+ विदेशी व्यापार (X − M)</text>
+                    <text x="533" y="105" text-anchor="middle" font-size="8.8" font-weight="700" fill="#047857">(वास्तविक Open Economy)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 05: विधि 1 - मूल्य वर्धित व GVA -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02–03 • विधि 1: उत्पादन / निर्गत विधि</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मूल्य वर्धित विधि <span class="hi-term">(Value Added)</span>, कपास-से-शर्ट व GVA</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-4">यह उत्पादन के प्रत्येक चरण पर किसी उत्पाद या सेवा के मूल्य की गणना करने का तरीका है। इसे <strong>उत्पादन विधि / निर्गत विधि <span class="hi-term">(Production / Output Method)</span></strong> भी कहते हैं। <strong>सकल मूल्य वर्धन <span class="hi-term">(GVA)</span></strong> वह मूल्य है जो उत्पादक उन वस्तुओं व सेवाओं में जोड़ते हैं जिन्हें वे खरीदते और बेचते हैं।</p>
+            <div class="flex flex-wrap items-center gap-3 mb-5">
+                <div class="eco-formula">मूल्य वर्धित = कुल उत्पादन का मूल्य − मध्यवर्ती उपभोग (आगत)</div>
+                <div class="eco-formula bg-olive border-dark">GVA = GVA<sub>1</sub> + GVA<sub>2</sub> + GVA<sub>3</sub> + … + GVA<sub>n</sub></div>
+                <span class="px-3 py-2 rounded-lg bg-gold/30 border-2 border-dark text-xs font-extrabold text-dark">केंद्रीय सांख्यिकी कार्यालय (<strong class="quiz-item">CSO, 2015</strong>) द्वारा अपनाया गया</span>
+            </div>
+            <!-- DIAGRAM 4: COTTON TO SHIRT VALUE CHAIN -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-shirt text-gold"></i> आरेख 04 • दोहरी गणना से बचाव (कपास-से-शर्ट श्रृंखला)</span>
+                <svg viewBox="0 0 640 128" class="eco-diagram-svg" role="img" aria-label="कपास 100 से धागा 200 से कपड़ा 400 से कमीज़ 800 मूल्य श्रृंखला जिसमें सही मूल्य वृद्धि योग 800 है">
+                    <rect x="0" y="0" width="640" height="128" rx="8" fill="#FFFDF8"/>
+                    <g font-weight="800" text-anchor="middle">
+                        <rect x="12" y="18" width="126" height="72" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2"/>
+                        <text x="75" y="40" font-size="11.5" fill="#38370D">कपास (Cotton)</text>
+                        <text x="75" y="58" font-size="9.5" fill="#655602">उत्पादन: ₹100 | आगत: ₹0</text>
+                        <rect x="26" y="66" width="98" height="18" rx="9" fill="#047857"/>
+                        <text x="75" y="79" font-size="9.2" fill="#FFFDF8">मूल्य वृद्धि = ₹100</text>
+
+                        <text x="152" y="58" font-size="16" fill="#8D7A02">→</text>
+
+                        <rect x="166" y="18" width="126" height="72" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2"/>
+                        <text x="229" y="40" font-size="11.5" fill="#38370D">धागा (Yarn)</text>
+                        <text x="229" y="58" font-size="9.5" fill="#655602">उत्पादन: ₹200 | आगत: ₹100</text>
+                        <rect x="180" y="66" width="98" height="18" rx="9" fill="#047857"/>
+                        <text x="229" y="79" font-size="9.2" fill="#FFFDF8">मूल्य वृद्धि = ₹100</text>
+
+                        <text x="306" y="58" font-size="16" fill="#8D7A02">→</text>
+
+                        <rect x="320" y="18" width="126" height="72" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2"/>
+                        <text x="383" y="40" font-size="11.5" fill="#38370D">कपड़ा (Fabric)</text>
+                        <text x="383" y="58" font-size="9.5" fill="#655602">उत्पादन: ₹400 | आगत: ₹200</text>
+                        <rect x="334" y="66" width="98" height="18" rx="9" fill="#047857"/>
+                        <text x="383" y="79" font-size="9.2" fill="#FFFDF8">मूल्य वृद्धि = ₹200</text>
+
+                        <text x="460" y="58" font-size="16" fill="#8D7A02">→</text>
+
+                        <rect x="474" y="18" width="152" height="72" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2.5"/>
+                        <text x="550" y="40" font-size="11.5" fill="#FDE68A">कमीज़ (Final Shirt)</text>
+                        <text x="550" y="58" font-size="9.5" fill="#FAEED9">उत्पादन: ₹800 | आगत: ₹400</text>
+                        <rect x="498" y="66" width="104" height="18" rx="9" fill="#E1A837"/>
+                        <text x="550" y="79" font-size="9.2" fill="#38370D">मूल्य वृद्धि = ₹400</text>
+                    </g>
+                    <rect x="12" y="98" width="302" height="22" rx="6" fill="#FEE2E2" stroke="#B91C1C"/>
+                    <text x="163" y="113" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B91C1C">❌ गलत योग: 100+200+400+800 = ₹1,500 (दोहरी गणना)</text>
+                    <rect x="326" y="98" width="300" height="22" rx="6" fill="#DCFCE7" stroke="#047857"/>
+                    <text x="476" y="113" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">✅ सही गणना: 100+100+200+400 = ₹800</text>
+                </svg>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-dark text-xs sm:text-sm">
+                <table class="w-full text-left border-collapse">
+                    <thead class="bg-dark text-gold"><tr><th class="p-3">चरण <span class="text-cream/80 text-xs">(Stage)</span></th><th class="p-3 border-l border-olive/40">उत्पादन (₹)</th><th class="p-3 border-l border-olive/40">आगत / मध्यवर्ती उपभोग (₹)</th><th class="p-3 border-l border-olive/40">मूल्य वृद्धि (₹)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-semibold">
+                        <tr class="bg-cream"><td class="p-3 font-extrabold">कपास</td><td class="p-3 border-l border-olive/30">100</td><td class="p-3 border-l border-olive/30">0</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark">100</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-extrabold">धागा</td><td class="p-3 border-l border-olive/30">200</td><td class="p-3 border-l border-olive/30">100</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark">100</td></tr>
+                        <tr class="bg-cream"><td class="p-3 font-extrabold">कपड़ा</td><td class="p-3 border-l border-olive/30">400</td><td class="p-3 border-l border-olive/30">200</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark">200</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-extrabold">कमीज़</td><td class="p-3 border-l border-olive/30">800</td><td class="p-3 border-l border-olive/30">400</td><td class="p-3 border-l border-olive/30 font-extrabold text-dark">400</td></tr>
+                        <tr class="bg-dark text-gold font-extrabold"><td class="p-3" colspan="3">कुल मूल्य वृद्धि (= अंतिम कमीज़ का मूल्य)</td><td class="p-3 border-l border-olive/40">₹800</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 06: विधि 2 - व्यय विधि -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03 • विधि 2: सबसे सामान्य विधि</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">व्यय विधि <span class="hi-term">(Expenditure Method — GDP सूत्र)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-4">यह देश की GDP को अर्थव्यवस्था में वस्तुओं और सेवाओं पर किए गए <strong>कुल व्यय को जोड़कर</strong> मापने की सबसे सामान्य विधि है।</p>
+            <div class="eco-formula mb-5 text-sm sm:text-base">
+                GDP = उपभोग (<span class="text-gold">C</span>) + निवेश (<span class="text-gold">I</span>) + सरकारी खर्च (<span class="text-gold">G</span>) + शुद्ध निर्यात (<span class="text-gold">X − M</span>)
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark"><h3 class="font-extrabold text-dark text-sm mb-1">C — उपभोग व्यय <span class="hi-term">(Consumption)</span></h3><p>परिवारों द्वारा वस्तुओं और सेवाओं पर किया जाने वाला खर्च।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive"><h3 class="font-extrabold text-dark text-sm mb-1">I — निवेश व्यय <span class="hi-term">(Investment)</span></h3><p>व्यवसायों द्वारा पूँजीगत वस्तुओं (<strong>मशीनरी, बुनियादी ढाँचा</strong>) पर किया जाने वाला खर्च।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold"><h3 class="font-extrabold text-dark text-sm mb-1">G — सरकारी खर्च <span class="hi-term">(Govt. Spending)</span></h3><p>वस्तुओं व सेवाओं पर सार्वजनिक व्यय (जैसे <strong>रक्षा, सड़कें, वेतन</strong>)।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark bg-gold/15"><h3 class="font-extrabold text-dark text-sm mb-1">X − M — शुद्ध निर्यात <span class="hi-term">(Net Exports)</span></h3><p><strong>X (निर्यात):</strong> घरेलू वस्तुओं पर विदेशियों का खर्च।<br><strong>M (आयात):</strong> विदेशी वस्तुओं पर निवासियों का खर्च (इसे <strong>घटाया जाता है</strong> क्योंकि पैसा अर्थव्यवस्था से बाहर जाता है)।</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: विधि 3 - आय विधि + समग्र आरेख -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03 • विधि 3: कारक आय</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">आय विधि <span class="hi-term">(Income Method)</span> एवं तीनों विधियों का समग्र आरेख</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="eco-formula mb-5 text-sm sm:text-base">
+                राष्ट्रीय आय = <span class="text-gold">कर्मचारियों का मुआवजा</span> + <span class="text-gold">परिचालन अधिशेष</span> + <span class="text-gold">मिश्रित आय</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm mb-6">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">a. कर्मचारियों को मुआवजा <span class="hi-term">(CoE)</span></h3>
+                    <p>श्रमिकों को उनकी उत्पादक सेवाओं के लिए दिए गए कुल <strong>वेतन या भत्ते <span class="hi-term">(Wages &amp; Allowances)</span></strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">b. परिचालन अधिशेष <span class="hi-term">(Operating Surplus)</span></h3>
+                    <p>कर्मचारियों के मुआवजे (वेतन) की कटौती के बाद व्यवसायों द्वारा अर्जित <strong class="quiz-item">लाभ, लगान और ब्याज (Profit, Rent &amp; Interest)</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                    <h3 class="font-extrabold text-dark text-sm mb-1">c. मिश्रित आय <span class="hi-term">(Mixed Income)</span></h3>
+                    <p>स्व-नियोजित व्यक्तियों व अनिगमित व्यवसायों द्वारा अर्जित आय (जहाँ श्रम और पूँजी को अलग नहीं किया जा सकता)। <strong>उदा.:</strong> <strong class="quiz-item">एक डॉक्टर द्वारा अपना खुद का क्लिनिक चलाना</strong>।</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 5: 3 METHODS CONVERGENCE MAP -->
+            <div class="eco-diagram-card">
+                <span class="eco-diagram-title"><i class="fa-solid fa-code-merge text-gold"></i> आरेख 05 • तीनों विधियाँ एक ही राष्ट्रीय आय पर मिलती हैं</span>
+                <svg viewBox="0 0 640 132" class="eco-diagram-svg" role="img" aria-label="मूल्य वर्धित, व्यय और आय विधि तीनों एक ही राष्ट्रीय आय पर मिलती हैं">
+                    <rect x="0" y="0" width="640" height="132" rx="8" fill="#FFFDF8"/>
+                    <rect x="14" y="12" width="198" height="32" rx="7" fill="#FAEED9" stroke="#38370D" stroke-width="1.8"/>
+                    <text x="113" y="32" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">1. मूल्य वर्धित (उत्पादन − आगत)</text>
+                    <rect x="14" y="50" width="198" height="32" rx="7" fill="#FAEED9" stroke="#38370D" stroke-width="1.8"/>
+                    <text x="113" y="70" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">2. व्यय विधि (C+I+G+X−M)</text>
+                    <rect x="14" y="88" width="198" height="32" rx="7" fill="#FAEED9" stroke="#38370D" stroke-width="1.8"/>
+                    <text x="113" y="108" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">3. आय विधि (CoE + OS + MI)</text>
+                    <path d="M212,28 H258 V66 H300 M212,66 H300 M212,104 H258 V66" stroke="#8D7A02" stroke-width="2.6" fill="none"/>
+                    <polygon points="306,66 296,60 296,72" fill="#8D7A02"/>
+                    <rect x="308" y="34" width="318" height="64" rx="12" fill="#38370D" stroke="#E1A837" stroke-width="3"/>
+                    <text x="467" y="61" text-anchor="middle" font-size="13.5" font-weight="800" fill="#FDE68A">समान राष्ट्रीय आय / GDP</text>
+                    <text x="467" y="81" text-anchor="middle" font-size="9.8" font-weight="700" fill="#FAEED9">उत्पाद = व्यय = आय (चक्रीय तादात्म्य)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">स्वयं को जाँचें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> फिर से शुरू करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">गोल्डन</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">डार्क</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • राष्ट्रीय आय भाग-1 (National Income Part-1) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">5 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. भारत में सर्वप्रथम 'राष्ट्रीय आय' का आर्थिक आकलन किसने प्रस्तुत किया?", options: ["वी. के. आर. वी. राव", "दादाभाई नौरोजी", "पी. सी. महालनोबिस", "आर. सी. दत्त"], answer: 1, exp: "दादाभाई नौरोजी ने 'पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया' में धन निष्कासन सिद्धांत और प्रथम राष्ट्रीय आय आकलन दिया।" },
+            { q: "2. 1949 में गठित राष्ट्रीय आय समिति (National Income Committee) के अध्यक्ष कौन थे?", options: ["दादाभाई नौरोजी", "पी. सी. महालनोबिस", "वी. के. आर. वी. राव", "मनमोहन सिंह"], answer: 1, exp: "पी. सी. महालनोबिस ने राष्ट्रीय आय समिति (1949) की अध्यक्षता की।" },
+            { q: "3. 1931–32 में सर्वप्रथम वैज्ञानिक दृष्टिकोण से राष्ट्रीय आय की गणना किसने की?", options: ["पी. सी. महालनोबिस", "एडम स्मिथ", "वी. के. आर. वी. राव", "जे. एम. कीन्स"], answer: 2, exp: "वी. के. आर. वी. राव ने 1931–32 में वैज्ञानिक दृष्टिकोण अपनाया व द्वि-क्षेत्रीय (कृषि व निगमित) वर्गीकरण दिया।" },
+            { q: "4. राष्ट्रीय आय (National Income) कैसी अवधारणा है?", options: ["व्यष्टि आर्थिक (Micro)", "समष्टि आर्थिक (Macro)", "केवल फ़र्म स्तर की", "केवल स्टॉक अवधारणा"], answer: 1, exp: "यह पूरे देश के सामान्य निवासियों के एक वित्तीय वर्ष के अंतिम उत्पादन का मौद्रिक मूल्य है → समष्टि (मैक्रो)।" },
+            { q: "5. उत्पादन के कारक 'पूँजी' (Capital) के लिए कौन सा कारक भुगतान मिलता है?", options: ["किराया / लगान", "वेतन / मज़दूरी", "ब्याज (Interest)", "लाभ"], answer: 2, exp: "भूमि→किराया, श्रम→मज़दूरी, पूँजी→ब्याज, उद्यमी→लाभ।" },
+            { q: "6. निम्न में से कौन चक्रीय प्रवाह से 'रिसाव' (Leakage) नहीं है?", options: ["बचत (Savings)", "कर (Taxes)", "आयात (Imports)", "निर्यात (Exports)"], answer: 3, exp: "रिसाव = बचत, कर, आयात। निर्यात अर्थव्यवस्था में धन लाने वाली प्रविष्टि (Injection) है!" },
+            { q: "7. निम्न में से कौन अर्थव्यवस्था में 'प्रविष्टि' (Injection) है?", options: ["कर", "बचत", "सरकारी व्यय (Govt. Spending)", "आयात"], answer: 2, exp: "प्रविष्टियाँ = निवेश (I), सरकारी व्यय (G) और निर्यात (X)।" },
+            { q: "8. परिवारों व फ़र्मों के बीच वस्तुओं, सेवाओं व कारकों की गति क्या कहलाती है?", options: ["मौद्रिक प्रवाह", "वास्तविक प्रवाह (Real Flow)", "राजकोषीय प्रवाह", "रिसाव"], answer: 1, exp: "वास्तविक प्रवाह = वस्तु, सेवा व उत्पादन कारक। मौद्रिक प्रवाह = धन का भुगतान।" },
+            { q: "9. किस मॉडल को 'खुली अर्थव्यवस्था' (Open Economy) कहा जाता है?", options: ["द्वि-क्षेत्रीय मॉडल", "त्रि-क्षेत्रीय मॉडल", "चतुर्थ-क्षेत्रीय मॉडल (4-Sector)", "एक-क्षेत्रीय मॉडल"], answer: 2, exp: "चतुर्थ-क्षेत्रीय मॉडल में परिवार, फ़र्म, सरकार व विदेशी व्यापार (X − M) शामिल हैं।" },
+            { q: "10. मूल्य वर्धित (Value Added) का सही सूत्र क्या है?", options: ["कुल उत्पादन + आगत", "कुल उत्पादन का मूल्य − मध्यवर्ती उपभोग (आगत)", "वेतन + लाभ", "C + I + G"], answer: 1, exp: "दोहरी गणना से बचने हेतु मध्यवर्ती उपभोग (आगत) को घटाया जाता है।" },
+            { q: "11. कपास-से-शर्ट श्रृंखला (100→200→400→800) में सही कुल मूल्य वृद्धि कितनी है?", options: ["₹1,500", "₹800", "₹700", "₹400"], answer: 1, exp: "100 + 100 + 200 + 400 = ₹800 (= अंतिम कमीज़ का मूल्य); ₹1,500 दोहरी गणना है।" },
+            { q: "12. केंद्रीय सांख्यिकी कार्यालय (CSO) ने GVA को किस वर्ष अपनाया?", options: ["2011", "2014", "2015", "2019"], answer: 2, exp: "CSO ने वर्ष 2015 में सकल मूल्य वर्धन (Gross Value Added) को अपनाया।" },
+            { q: "13. GDP मापने की सबसे सामान्य विधि कौन सी है?", options: ["आय विधि", "व्यय विधि (Expenditure Method)", "लॉटरी विधि", "कर विधि"], answer: 1, exp: "व्यय विधि: GDP = C + I + G + (X − M)।" },
+            { q: "14. GDP = C + I + G + (X − M) में आयात (M) को क्यों घटाया जाता है?", options: ["आयात मुफ़्त होते हैं", "पैसा अर्थव्यवस्था से बाहर चला जाता है", "आयात वेतन के बराबर होता है", "कर नहीं लगता"], answer: 1, exp: "विदेशी वस्तुएँ खरीदने पर देश का धन बाहर जाता है।" },
+            { q: "15. व्यवसायों द्वारा मशीनरी व बुनियादी ढाँचे पर खर्च किस घटक में आता है?", options: ["C (उपभोग)", "I (निवेश व्यय)", "G (सरकारी खर्च)", "X (निर्यात)"], answer: 1, exp: "पूँजीगत वस्तुओं पर व्यवसायों का व्यय निवेश (I) है।" },
+            { q: "16. आय विधि में 'परिचालन अधिशेष' (Operating Surplus) किसका योग है?", options: ["वेतन + भत्ते", "लाभ + लगान + ब्याज", "निर्यात − आयात", "उत्पादन − आगत"], answer: 1, exp: "कर्मचारियों का मुआवजा घटाने के बाद व्यवसायों द्वारा अर्जित लाभ, लगान और ब्याज।" },
+            { q: "17. अपना खुद का क्लिनिक चलाने वाले डॉक्टर की आय क्या कहलाती है?", options: ["परिचालन अधिशेष", "कर्मचारियों का मुआवजा", "मिश्रित आय (Mixed Income)", "हस्तांतरण आय"], answer: 2, exp: "स्व-नियोजित व्यक्ति जहाँ श्रम व पूँजी अलग नहीं की जा सकती → मिश्रित आय।" },
+            { q: "18. श्रमिकों को दिए गए कुल वेतन व भत्ते कहलाते हैं:", options: ["परिचालन अधिशेष", "मिश्रित आय", "कर्मचारियों को मुआवजा (CoE)", "शुद्ध निर्यात"], answer: 2, exp: "Compensation of Employees (कर्मचारियों का मुआवजा)।" },
+            { q: "19. रक्षा, सड़कों और सरकारी वेतन पर सार्वजनिक व्यय किसमें शामिल है?", options: ["C", "I", "G (सरकारी खर्च)", "M"], answer: 2, exp: "सरकारी खर्च (G) में रक्षा, सड़कें, वेतन आदि आते हैं।" },
+            { q: "20. उत्पादन का कौन सा कारक प्रतिफल में 'लाभ' (Profit) प्राप्त करता है?", options: ["भूमि", "श्रम", "पूँजी", "उद्यमी (Entrepreneurs)"], answer: 3, exp: "उद्यमी जोखिम लेता है और प्रतिफल में लाभ अर्जित करता है।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_national_income_p1_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'National_Income_Part1_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
