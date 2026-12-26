@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>बजट और कराधान (Budget &amp; Taxation) - हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.83rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 06</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">बजट और कराधान <span class="text-gold text-sm font-semibold">(Budget &amp; Tax)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/budget_and_taxation.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="अनुच्छेद 112, GST, लाफर, FRBM..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        बजट और <span class="text-gold underline decoration-olive">कराधान</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">अनुच्छेद 112</strong> वार्षिक वित्तीय विवरण, संचित निधि <span class="hi-term">(CFI)</span> भारित बनाम मतदान योग्य व्यय, राजस्व एवं पूँजीगत वृक्ष, <strong class="text-gold">नई कर व्यवस्था स्लैब (₹12.75 लाख कर-मुक्त)</strong>, लाफर वक्र, <strong class="text-gold">GST (101वाँ संशोधन, 4 स्लैब)</strong>, रुपया कहाँ से आता है / कहाँ जाता है डोनट चार्ट, <strong class="text-gold">16वाँ वित्त आयोग (41% ऊर्ध्वाधर)</strong>, 5 घाटा सूत्र, FRBM (एन. के. सिंह), WMA, क्राउडिंग इन/आउट व ऑपरेशन ट्विस्ट तक!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">GST: <strong>101वाँ संशोधन</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">16वाँ वित्त आयोग: <strong>41%</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ प्रश्न</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-14 h-14 mx-auto mb-2.5 rounded-full bg-dark text-gold flex items-center justify-center text-2xl border-2 border-olive">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dark">अध्याय 06 • राजकोषीय</h3>
+                    <p class="text-xs text-olive font-bold mt-0.5">केंद्रीय बजट व कर प्रणाली</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold mb-3">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">AFS अनुच्छेद</span><span class="font-extrabold">अनु. 112</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">GST परिषद</span><span class="font-extrabold">अनु. 279A</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">16वाँ FC अध्यक्ष</span><span class="font-extrabold">पनगढ़िया</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">FD BE 26–27</span><span class="font-extrabold">4.3% GDP</span></div>
+                    </div>
+                    <a href="/study-tools-ga/economics/budget_and_taxation.html" onclick="return switchLanguage(event, 'en', this.href)" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-language"></i> English Notes पर जाएँ →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब (Quick Navigation)</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 4 आरेख + 20 प्रश्न</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">बजट की मूल बातें व अनुच्छेद</h3><p class="text-olive mt-1">अनु. 112/114/117, रिकॉर्ड, रेल विलय</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">राजस्व और पूँजीगत वृक्ष</h3><p class="text-olive mt-1">व्यक्तिगत तुलना व सरकारी बजट आरेख</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">कराधान प्रणाली व लाफर वक्र</h3><p class="text-olive mt-1">प्रत्यक्ष/अप्रत्यक्ष, नई कर व्यवस्था स्लैब</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">GST, 4 स्लैब व अन्य कर</h3><p class="text-olive mt-1">101वाँ CAA, 0/5/18/40%, उपकर/पिगूवियन</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">रुपया आता व जाता है</h3><p class="text-olive mt-1">2 सटीक 100% वेक्टर डोनट चार्ट</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">16वाँ वित्त आयोग व समितियाँ</h3><p class="text-olive mt-1">15वाँ बनाम 16वाँ तालिका, समेकन</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">घाटे की वित्त व्यवस्था व 5 सूत्र</h3><p class="text-olive mt-1">बजटीय, राजस्व, प्रभावी, राजकोषीय, प्राथमिक</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">FRBM, WMA व ऑपरेशन ट्विस्ट</h3><p class="text-olive mt-1">एन. के. सिंह तालिका, क्राउडिंग इन/आउट</p></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर, अनुच्छेद, GST, 16वाँ FC व घाटा सूत्र प्रश्न</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold shrink-0"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: बजट की मूल बातें व संवैधानिक अनुच्छेद -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01–02 • संवैधानिक ढाँचा एवं प्रमुख रिकॉर्ड</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">बजट की मूल बातें <span class="hi-term">(Budget Basics)</span>, अनुच्छेद एवं प्रमुख तथ्य</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">संवैधानिक अनुच्छेद <span class="hi-term">(Articles)</span></strong>
+                    <p>• बजट एक निर्दिष्ट अवधि के दौरान <strong>राजस्व और व्यय का अनुमान</strong> है।</p>
+                    <p>• <strong class="quiz-item">अनुच्छेद 112:</strong> संसद में <strong>वार्षिक वित्तीय विवरण (Annual Financial Statement — AFS)</strong> प्रस्तुत करना।</p>
+                    <p>• <strong class="quiz-item">अनुच्छेद 114:</strong> विनियोग विधेयक <span class="hi-term">(Appropriation Bill)</span>।</p>
+                    <p>• <strong class="quiz-item">अनुच्छेद 117:</strong> वित्त विधेयक <span class="hi-term">(Finance Bill)</span>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">तैयारकर्ता व प्रस्तुतकर्ता</strong>
+                    <p>• <strong>भारत के राष्ट्रपति:</strong> दोनों सदनों में AFS प्रस्तुत कराने के लिए उत्तरदायी।</p>
+                    <p>• <strong>तैयार करने वाला निकाय:</strong> वित्त मंत्रालय के तहत <strong>आर्थिक कार्य विभाग (DEA)</strong>।</p>
+                    <p>• <strong>प्रस्तुति:</strong> राष्ट्रपति के नाम पर <strong>वित्त मंत्री</strong> द्वारा।</p>
+                    <p>• <strong>पहला बजट:</strong> <span class="quiz-item">आर. के. षण्मुखम चेट्टी</span> | <strong>दूसरा:</strong> जॉन मथाई।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">हलवा समारोह व आर्थिक सर्वेक्षण</strong>
+                    <p>• <strong>हलवा समारोह:</strong> बजट मुद्रण प्रक्रिया की शुरुआत का पारंपरिक कार्यक्रम; गोपनीयता हेतु अधिकारियों को <strong>"क्वारंटाइन" (पृथक)</strong> किया जाता है।</p>
+                    <p>• <strong>आर्थिक सर्वेक्षण:</strong> DEA के आर्थिक प्रभाग द्वारा <strong>मुख्य आर्थिक सलाहकार</strong> के मार्गदर्शन में (बजट से 1 दिन पूर्व पेश)।</p>
+                    <p>• <strong>वर्तमान मुख्य आर्थिक सलाहकार:</strong> <span class="quiz-item">डॉ. वी. अनंत नागेश्वरन</span>।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">भारत की संचित निधि <span class="hi-term">(CFI)</span> के व्यय — 2 भाग</strong>
+                    <p>• <strong>संचित निधि पर भारित व्यय (Charged on CFI):</strong> राष्ट्रपति, न्यायाधीशों के वेतन व भत्ते → <strong class="quiz-item">गैर-मतदान योग्य (Non-votable)</strong>, केवल चर्चा।</p>
+                    <p>• <strong>संचित निधि से किए जाने वाले व्यय (Made from CFI):</strong> <strong class="quiz-item">मतदान योग्य (Votable)</strong>; लोकसभा में <strong>अनुदान की माँगों (Demands for Grants)</strong> के रूप में प्रस्तुत।</p>
+                    <hr class="border-olive/30 my-2">
+                    <p>• <strong>लैंगिक संवेदनशील बजट (Gender Budget):</strong> <span class="quiz-item">2005–06</span>।</p>
+                    <p>• <strong>बाल बजटिंग (Child Budgeting):</strong> <span class="quiz-item">2008–09</span>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">सबसे अधिक बार बजट प्रस्तुतकर्ता (शीर्ष 5)</strong>
+                    <p>1. <strong>मोरारजी देसाई:</strong> <span class="quiz-item">10 बजट</span> (रिकॉर्ड धारक; <strong>लगातार 6 बार</strong>)<br>
+                    2. <strong>पी. चिदंबरम:</strong> <strong>9 बजट</strong><br>
+                    3. <strong>निर्मला सीतारमण:</strong> <strong>9 बजट</strong> (<strong>लगातार 9 बजट सहित</strong>; पहली पूर्णकालिक महिला वित्त मंत्री)<br>
+                    4. <strong>प्रणब मुखर्जी:</strong> 8 &nbsp;|&nbsp; 5. <strong>यशवंत सिन्हा:</strong> 8</p>
+                    <p class="p-2 rounded bg-gold/25 border border-olive/50 text-xs font-semibold"><strong>इंदिरा गांधी:</strong> भारत की पहली महिला वित्त मंत्री (अस्थायी प्रभार)।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive">
+                    <strong class="text-dark block mb-1">रेलवे और आम बजट</strong>
+                    <p>• <strong>1921:</strong> <span class="quiz-item">एकवर्थ समिति (Acworth)</span> — अलग करने की सिफ़ारिश।<br>• <strong>2016:</strong> <span class="quiz-item">बिबेक देबरॉय समिति</span> — विलय की सिफ़ारिश।<br>• विलय लागू: <strong>2017–18 वित्तीय वर्ष</strong> से।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15">
+                    <strong class="text-dark block mb-1">बजट के 3 कार्य</strong>
+                    <p><strong>1. आवंटन कार्य (Allocation):</strong> सार्वजनिक/निजी वस्तुएँ व बुनियादी ढाँचा।<br><strong>2. पुनर्वितरण कार्य (Redistribution):</strong> प्रगतिशील कर व कल्याण द्वारा असमानता घटाना।<br><strong>3. स्थिरीकरण कार्य (Stabilisation):</strong> मंदी (व्यय↑) व मुद्रास्फीति (व्यय↓) नियंत्रण।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive">
+                    <strong class="text-dark block mb-1">परिसंपत्ति व देयता (संक्षिप्त)</strong>
+                    <p>• <strong>परिसंपत्ति (Asset):</strong> आर्थिक मूल्य वाला संसाधन (भविष्य में लाभ — उदा.: सोना, संपत्ति)।<br>• <strong>देयता (Liability):</strong> अन्य पक्ष के प्रति ऋण/कर्तव्य (उदा.: ऋण का भुगतान)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: राजस्व और पूँजीगत बजट वृक्ष -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02–04 • प्राप्तियाँ एवं व्यय संरचना</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">राजस्व बनाम पूँजीगत बजट <span class="hi-term">(Revenue vs Capital Tree)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 01: GOVT BUDGET HIERARCHY TREE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> आरेख 01 • सरकारी बजट संरचना एवं परिसंपत्ति/देयता प्रभाव</span>
+                <svg viewBox="0 0 680 232" class="eco-diagram-svg" role="img" aria-label="सरकारी बजट वृक्ष: राजस्व (प्राप्तियाँ और व्यय) तथा पूँजीगत (प्राप्तियाँ और व्यय) एवं परिसंपत्ति देयता प्रभाव">
+                    <rect x="0" y="0" width="680" height="232" rx="8" fill="#FFFDF8"/>
+                    <rect x="240" y="10" width="200" height="30" rx="8" fill="#38370D"/>
+                    <text x="340" y="29" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FDE68A">सरकारी बजट (Budget)</text>
+                    <path d="M340,40 V54 H172 V68 M340,54 H508 V68" stroke="#8D7A02" stroke-width="2.2" fill="none"/>
+
+                    <rect x="52" y="68" width="240" height="32" rx="6" fill="#E1A837" stroke="#38370D" stroke-width="1.6"/>
+                    <text x="172" y="83" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">1. राजस्व (आवर्ती / बार-बार)</text>
+                    <text x="172" y="95" text-anchor="middle" font-size="8" font-weight="700" fill="#655602">परिसंपत्ति: × | देनदारियाँ: ×</text>
+
+                    <rect x="388" y="68" width="240" height="32" rx="6" fill="#0F766E" stroke="#38370D" stroke-width="1.6"/>
+                    <text x="508" y="83" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">2. पूँजीगत (विरल / कभी-कभी)</text>
+                    <text x="508" y="95" text-anchor="middle" font-size="8" font-weight="700" fill="#CCFBF1">संपत्ति व देयता में परिवर्तन होता है</text>
+
+                    <path d="M172,100 V114 H88 V126 M172,114 H256 V126" stroke="#8D7A02" stroke-width="1.8" fill="none"/>
+                    <path d="M508,100 V114 H424 V126 M508,114 H592 V126" stroke="#0F766E" stroke-width="1.8" fill="none"/>
+
+                    <rect x="12" y="126" width="152" height="94" rx="7" fill="#FAEED9" stroke="#38370D" stroke-width="1.5"/>
+                    <text x="88" y="142" text-anchor="middle" font-size="9" font-weight="800" fill="#38370D">A. राजस्व प्राप्तियाँ</text>
+                    <text x="88" y="154" text-anchor="middle" font-size="7.5" font-weight="700" fill="#047857">गैर-प्रतिदेय; कोई दावा नहीं</text>
+                    <line x1="24" y1="160" x2="152" y2="160" stroke="#8D7A02" stroke-width="1"/>
+                    <text x="20" y="174" font-size="7.8" font-weight="800" fill="#38370D">• कर:</text>
+                    <text x="48" y="174" font-size="7.5" font-weight="600" fill="#655602">प्रत्यक्ष व अप्रत्यक्ष</text>
+                    <text x="20" y="187" font-size="7.8" font-weight="800" fill="#38370D">• गैर-कर:</text>
+                    <text x="60" y="187" font-size="7.4" font-weight="600" fill="#655602">ब्याज, लाभ/लाभांश,</text>
+                    <text x="20" y="199" font-size="7.4" font-weight="600" fill="#655602">फीस/जुर्माना, चालान,</text>
+                    <text x="20" y="211" font-size="7.4" font-weight="600" fill="#655602">PSU कमाई, रेलवे टिकट</text>
+
+                    <rect x="176" y="126" width="160" height="94" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                    <text x="256" y="142" text-anchor="middle" font-size="9" font-weight="800" fill="#92400E">B. राजस्व व्यय</text>
+                    <text x="256" y="154" text-anchor="middle" font-size="7.5" font-weight="700" fill="#B45309">संपत्ति × | देयता में कमी ×</text>
+                    <line x1="188" y1="160" x2="324" y2="160" stroke="#B45309" stroke-width="1"/>
+                    <text x="184" y="174" font-size="7.6" font-weight="600" fill="#38370D">• वेतन / मज़दूरी / पेंशन</text>
+                    <text x="184" y="186" font-size="7.6" font-weight="600" fill="#38370D">• सब्सिडी, अनुदान</text>
+                    <text x="184" y="198" font-size="7.6" font-weight="700" fill="#B91C1C">• ब्याज भुगतान (सबसे बड़ा</text>
+                    <text x="190" y="210" font-size="7.3" font-weight="600" fill="#655602">गैर-योजनागत व्यय), रखरखाव</text>
+
+                    <rect x="348" y="126" width="152" height="94" rx="7" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                    <text x="424" y="142" text-anchor="middle" font-size="9" font-weight="800" fill="#B91C1C">A. पूँजीगत प्राप्तियाँ</text>
+                    <text x="424" y="154" text-anchor="middle" font-size="7.6" font-weight="800" fill="#B91C1C">परिसंपत्ति − | देनदारियाँ +</text>
+                    <line x1="360" y1="160" x2="488" y2="160" stroke="#B91C1C" stroke-width="1"/>
+                    <text x="356" y="176" font-size="7.6" font-weight="700" fill="#38370D">• संपत्ति की बिक्री</text>
+                    <text x="364" y="188" font-size="7.4" font-weight="600" fill="#655602">(विनिवेश) → परिसंपत्ति −</text>
+                    <text x="356" y="202" font-size="7.6" font-weight="700" fill="#38370D">• ऋण / उधारी लेना</text>
+                    <text x="364" y="213" font-size="7.4" font-weight="600" fill="#655602">→ देनदारियाँ +</text>
+
+                    <rect x="512" y="126" width="156" height="94" rx="7" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                    <text x="590" y="142" text-anchor="middle" font-size="9" font-weight="800" fill="#047857">B. पूँजीगत व्यय</text>
+                    <text x="590" y="154" text-anchor="middle" font-size="7.6" font-weight="800" fill="#047857">परिसंपत्ति + | देनदारियाँ −</text>
+                    <line x1="524" y1="160" x2="656" y2="160" stroke="#047857" stroke-width="1"/>
+                    <text x="520" y="175" font-size="7.5" font-weight="600" fill="#38370D">• सड़क, कॉलेज, अस्पताल</text>
+                    <text x="520" y="187" font-size="7.5" font-weight="600" fill="#38370D">• PSU, विकासात्मक कार्य</text>
+                    <text x="520" y="199" font-size="7.5" font-weight="600" fill="#38370D">• ऋण देना (संपत्ति +)</text>
+                    <text x="520" y="211" font-size="7.5" font-weight="600" fill="#38370D">• ऋण पुनर्भुगतान (देयता −)</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="text-dark block mb-2">व्यक्तिगत बजट तुलना (आसान ट्रिक!)</strong>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs border-collapse">
+                            <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">प्रकार</th><th class="p-2 text-left">राजस्व (आवर्ती)</th><th class="p-2 text-left">पूँजीगत (विरल)</th></tr></thead>
+                            <tbody class="divide-y divide-olive/30">
+                                <tr><td class="p-2 font-bold">प्राप्तियाँ</td><td class="p-2">वेतन, किराया, ब्याज, बोनस</td><td class="p-2">संपत्ति/वाहन बिक्री, ऋण लेना</td></tr>
+                                <tr><td class="p-2 font-bold">व्यय/खर्च</td><td class="p-2">राशन, ब्याज/EMI, बिजली बिल</td><td class="p-2">ऋण देना/चुकाना, कार/सोना खरीदना</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15">
+                    <strong class="text-dark block mb-1">राजस्व व्यय के हटाए गए उप-प्रकार</strong>
+                    <p>सरकार ने इन्हें अब हटा दिया है:</p>
+                    <p class="mt-1">• <strong>योजनागत राजस्व व्यय (Plan):</strong> सरकारी अनुदान / वित्तीय सहायता।<br>• <strong>गैर-योजनागत राजस्व व्यय (Non-Plan):</strong> वेतन/पेंशन, <strong>ब्याज भुगतान (सबसे बड़ा घटक)</strong>, अवसंरचना रखरखाव।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: भारत में कराधान प्रणाली व लाफर वक्र -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04–05 • प्रत्यक्ष, अप्रत्यक्ष व अनुकूलतम दर</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">कराधान प्रणाली, नई कर व्यवस्था व लाफर वक्र <span class="hi-term">(Laffer Curve)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">प्रत्यक्ष कर <span class="hi-term">(Direct Tax — प्रगतिशील)</span></strong>
+                    <p>• सीधे सरकार को देय; <strong class="quiz-item">किसी और पर स्थानांतरित नहीं किया जा सकता</strong>।</p>
+                    <p>• <strong>प्रगतिशील (Progressive):</strong> सीमांत कर दर &gt; औसत कर दर।</p>
+                    <p>• भारतीय आबादी का केवल <strong>2–3%</strong> हिस्सा ही प्रत्यक्ष कर (मुख्यतः आयकर) देता है।</p>
+                    <p>• <strong>उदाहरण:</strong> आयकर, उपहार कर, पूँजीगत लाभ कर, निगम कर।</p>
+                    <p class="p-2 rounded bg-gold/25 border border-olive/50 text-xs"><strong>कागज़ी कर (Paper Tax):</strong> केवल कागज़ों पर, नगण्य राजस्व — उदा.: संपत्ति कर, उपहार कर, संपदा शुल्क (अब लागू नहीं)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">अप्रत्यक्ष कर <span class="hi-term">(Indirect Tax — प्रतिगामी / अनुपाती)</span></strong>
+                    <p>• अप्रत्यक्ष रूप से देय; <strong class="quiz-item">किसी और पर स्थानांतरित किया जा सकता है</strong>।</p>
+                    <p>• <strong>प्रकृति:</strong> प्रतिगामी / अनुपाती <span class="hi-term">(Regressive / Proportional)</span>।</p>
+                    <p>• <strong>उदाहरण:</strong> GST, उत्पाद शुल्क (पेट्रोल, डीज़ल, विमानन टरबाइन ईंधन), सीमा शुल्क।</p>
+                    <p class="p-2.5 rounded bg-dark text-gold font-bold text-xs">⚠ GST निम्न पर लागू नहीं है: पेट्रोल और शराब।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="text-dark block text-sm mb-2">नई कर व्यवस्था — आयकर स्लैब <span class="hi-term">(New Tax Regime)</span></strong>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs border-collapse">
+                            <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">वार्षिक आय स्लैब</th><th class="p-2 text-center">कर दर</th></tr></thead>
+                            <tbody class="divide-y divide-olive/30 font-semibold">
+                                <tr><td class="p-2">0 से ₹4 लाख तक</td><td class="p-2 text-center font-extrabold text-emerald-700">शून्य (Nil)</td></tr>
+                                <tr><td class="p-2">₹4 लाख – ₹8 लाख</td><td class="p-2 text-center">5%</td></tr>
+                                <tr><td class="p-2">₹8 लाख – ₹12 लाख</td><td class="p-2 text-center">10%</td></tr>
+                                <tr><td class="p-2">₹12 लाख – ₹16 लाख</td><td class="p-2 text-center">15%</td></tr>
+                                <tr><td class="p-2">₹16 लाख – ₹20 लाख</td><td class="p-2 text-center">20%</td></tr>
+                                <tr><td class="p-2">₹20 लाख – ₹24 लाख</td><td class="p-2 text-center">25%</td></tr>
+                                <tr><td class="p-2">₹24 लाख से अधिक</td><td class="p-2 text-center font-extrabold">30%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="mt-3 p-2.5 rounded-lg bg-gold/25 border border-olive text-xs font-bold space-y-1">
+                        <p>• <strong>छूट (धारा 87A):</strong> <span class="quiz-item">₹12 लाख</span> तक वार्षिक आय पर कोई टैक्स नहीं।</p>
+                        <p>• <strong>मानक कटौती (Standard Deduction):</strong> वेतनभोगियों हेतु <span class="quiz-item">₹75,000</span> ⇒ <strong>₹12.75 लाख</strong> तक कर-मुक्त!</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 02: LAFFER CURVE -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-chart-line text-gold"></i> आरेख 02 • घंटी के आकार का लाफर वक्र (Laffer Curve)</span>
+                    <svg viewBox="0 0 380 230" class="eco-diagram-svg" role="img" aria-label="घंटी के आकार का लाफर वक्र जो कर दर प्रतिशत और कर राजस्व के बीच संबंध दर्शाता है">
+                        <rect x="0" y="0" width="380" height="230" rx="8" fill="#FFFDF8"/>
+                        <line x1="56" y1="190" x2="345" y2="190" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="56" y1="190" x2="56" y2="26" stroke="#38370D" stroke-width="2.2"/>
+                        <path d="M56,190 C92,190 128,42 198,42 C268,42 304,190 338,190" fill="none" stroke="#1D4ED8" stroke-width="3.2"/>
+                        <path d="M56,190 C92,190 128,42 198,42 L198,190 Z" fill="#DCFCE7" fill-opacity="0.55"/>
+                        <path d="M198,42 C268,42 304,190 338,190 L198,190 Z" fill="#FEE2E2" fill-opacity="0.55"/>
+                        <line x1="198" y1="42" x2="198" y2="190" stroke="#B91C1C" stroke-width="1.8" stroke-dasharray="5 4"/>
+                        <circle cx="198" cy="42" r="5" fill="#B91C1C" stroke="#FFFDF8" stroke-width="1.5"/>
+                        <text x="198" y="32" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B91C1C">अधिकतम कर राजस्व</text>
+                        <text x="198" y="206" text-anchor="middle" font-size="8.8" font-weight="800" fill="#38370D">T* (अनुकूलतम दर)</text>
+                        <text x="56" y="206" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">0</text>
+                        <text x="338" y="206" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">1 (100%)</text>
+                        <text x="130" y="156" text-anchor="middle" font-size="8.2" font-weight="800" fill="#047857">सामान्य क्षेत्र</text>
+                        <text x="130" y="168" text-anchor="middle" font-size="7.4" font-weight="600" fill="#047857">दर ↑ ⇒ राजस्व ↑</text>
+                        <text x="266" y="156" text-anchor="middle" font-size="8.2" font-weight="800" fill="#B91C1C">निषेधात्मक क्षेत्र</text>
+                        <text x="266" y="168" text-anchor="middle" font-size="7.4" font-weight="600" fill="#B91C1C">दर ↑ ⇒ राजस्व ↓</text>
+                        <text x="200" y="222" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D">कर दर (%)</text>
+                        <text x="18" y="110" text-anchor="middle" font-size="9.5" font-weight="800" fill="#38370D" transform="rotate(-90 18 110)">कर राजस्व</text>
+                    </svg>
+                    <p class="text-[11px] font-semibold text-olive mt-2"><strong>मुख्य निष्कर्ष:</strong> एक निश्चित बिंदु के बाद कर बढ़ाने से निवेश, खपत और कार्य प्रोत्साहन घटता है — जिससे <strong>कुल कर राजस्व कम हो जाता है</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: GST, 4 स्लैब व विशेष कर -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05–06 • एक राष्ट्र, एक कर</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">वस्तु एवं सेवा कर <span class="hi-term">(GST)</span>, 4 स्लैब एवं विशेष कर</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">GST आधार एवं लागू तिथि</strong>
+                    <p>• <strong class="quiz-item">101वाँ संविधान संशोधन</strong>।<br>• लागू: <strong class="quiz-item">1 जुलाई 2017</strong> से।<br>• <strong>अनुच्छेद 246A:</strong> संसद व राज्य विधानमंडल दोनों GST पर कानून बना सकते हैं।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block mb-1">GST परिषद <span class="hi-term">(अनुच्छेद 279A)</span></strong>
+                    <p>• संवैधानिक निकाय (<strong class="quiz-item">अनुच्छेद 279A</strong>)।<br>• कुल <strong>33 सदस्य</strong>: <strong>2 केंद्र + 31 राज्य/केंद्रशासित प्रदेश</strong>।<br>• अध्यक्ष: <strong>केंद्रीय वित्त मंत्री</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block mb-1">कर विभाजन नियम</strong>
+                    <p>• <strong>अंतःराज्यीय (Intra-state):</strong> <strong>CGST + SGST</strong> समान विभाजन (उदा.: 18% = 9% + 9%)।<br>• <strong>अंतर-राज्यीय (Inter-state):</strong> <strong>IGST</strong> (एकीकृत GST)।</p>
+                </div>
+            </div>
+            <div class="overflow-x-auto mb-5">
+                <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2.5 text-left">GST स्लैब</th><th class="p-2.5 text-left">श्रेणी</th><th class="p-2.5 text-left">प्रमुख उदाहरण</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-2.5 font-extrabold text-emerald-700">0% (शून्य)</td><td class="p-2.5">आवश्यक वस्तुएँ/सेवाएँ</td><td class="p-2.5">ताजे फल व सब्ज़ियाँ, बिना ब्रांड दूध, ब्रेड, जीवन रक्षक दवाएँ, मुद्रित पुस्तकें, व्यक्तिगत स्वास्थ्य एवं जीवन बीमा।</td></tr>
+                        <tr><td class="p-2.5 font-extrabold text-blue-700">5% (मेरिट)</td><td class="p-2.5">जन उपभोग वस्तुएँ</td><td class="p-2.5">पैकेटबंद डेयरी (मक्खन, घी, पनीर), दैनिक प्रसाधन (साबुन, टूथपेस्ट, शैम्पू), सामान्य दवाएँ, ट्रैक्टर, <strong>₹2,500</strong> तक परिधान/जूते।</td></tr>
+                        <tr><td class="p-2.5 font-extrabold text-amber-700">18% (मानक)</td><td class="p-2.5">मानक वस्तुएँ/सेवाएँ</td><td class="p-2.5">टिकाऊ उपभोक्ता वस्तुएँ (AC, टीवी, फ्रिज), छोटी कारें, दोपहिया वाहन, सीमेंट, मोबाइल फ़ोन, अधिकांश IT/वित्तीय/पेशेवर सेवाएँ।</td></tr>
+                        <tr><td class="p-2.5 font-extrabold text-red-700">40% (डी-मेरिट)</td><td class="p-2.5">विलासिता / "सिन" वस्तुएँ</td><td class="p-2.5">लक्ज़री मोटरवाहन, <strong>350cc</strong> से ऊपर मोटरसाइकिलें, तंबाकू, पान मसाला, वातित/मीठे पेय, ऑनलाइन धन आधारित गेमिंग या जुआ।</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="text-dark block mb-1">कैस्केडिंग कर <span class="hi-term">(कर पर कर)</span></strong>
+                    <p>पहले से चुकाए गए कर के क्रेडिट के बिना हर स्तर पर कर पर कर लगना, जिससे अंतिम मूल्य बढ़ जाता है (GST इसे समाप्त करता है)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dark bg-gold/15">
+                    <strong class="text-dark block mb-1">अधिभार <span class="hi-term">(Surcharge)</span> बनाम उपकर <span class="hi-term">(Cess)</span></strong>
+                    <p>• <strong>अधिभार:</strong> निश्चित आय सीमा से ऊपर आयकर पर अतिरिक्त कर।<br>• <strong>उपकर:</strong> विशिष्ट उद्देश्य हेतु कर देयता पर कर।<br>• <strong class="quiz-item">दोनों केंद्र द्वारा लगाए जाते हैं और राज्यों से साझा नहीं होते!</strong></p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-olive">
+                    <strong class="text-dark block mb-1">पिगूवियन कर <span class="hi-term">(Pigouvian Tax)</span></strong>
+                    <p><strong>नकारात्मक बाह्यताओं</strong> (प्रदूषण/हानिकारक प्रभाव) पैदा करने वाली गतिविधियों पर लगाया गया कर।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: रुपया कहाँ से आता है और कहाँ जाता है -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 06 • केंद्रीय बजट दृश्य विभाजन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">रुपया कहाँ से आता है एवं रुपया कहाँ जाता है <span class="hi-term">(100%)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                <!-- DIAGRAM 03: रुपया कहाँ से आता है -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-chart-pie text-gold"></i> आरेख 03 • रुपया कहाँ से आता है (100%)</span>
+                    <svg viewBox="0 0 470 230" class="eco-diagram-svg" role="img" aria-label="रुपया कहाँ से आता है डोनट चार्ट: उधार 24%, आयकर 21%, निगम कर 18%, GST 15%, गैर-कर 10%, उत्पाद शुल्क 6%, सीमा शुल्क 4%, ऋण-रहित पूँजीगत 2%">
+                        <rect x="0" y="0" width="470" height="230" rx="8" fill="#FFFDF8"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#1D4ED8" stroke-width="40" stroke-dasharray="111.59 353.37" stroke-dashoffset="0.00" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#047857" stroke-width="40" stroke-dasharray="97.64 367.32" stroke-dashoffset="-111.59" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#B45309" stroke-width="40" stroke-dasharray="83.69 381.26" stroke-dashoffset="-209.23" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#0F766E" stroke-width="40" stroke-dasharray="69.74 395.21" stroke-dashoffset="-292.92" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#7C3AED" stroke-width="40" stroke-dasharray="46.50 418.46" stroke-dashoffset="-362.67" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#B91C1C" stroke-width="40" stroke-dasharray="27.90 437.06" stroke-dashoffset="-409.16" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#475569" stroke-width="40" stroke-dasharray="18.60 446.36" stroke-dashoffset="-437.06" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#8D7A02" stroke-width="40" stroke-dasharray="9.30 455.66" stroke-dashoffset="-455.66" transform="rotate(-90 115 115)"/>
+                        <text x="165.7" y="64.6" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">24%</text>
+                        <text x="176.2" y="160.1" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">21%</text>
+                        <text x="96.6" y="190.2" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">18%</text>
+                        <text x="43.9" y="139.1" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">15%</text>
+                        <text x="50.2" y="82.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">10%</text>
+                        <text x="75.3" y="56.0" text-anchor="middle" font-size="8.6" font-weight="800" fill="#FFFFFF">6%</text>
+                        <circle cx="115" cy="115" r="48" fill="#FFFDF8"/>
+                        <text x="115" y="111" text-anchor="middle" font-size="11.5" font-weight="800" fill="#38370D">₹1 आए</text>
+                        <text x="115" y="126" text-anchor="middle" font-size="8.8" font-weight="700" fill="#655602">100 पैसे</text>
+                        <g font-size="9.1" font-weight="700" fill="#38370D">
+                            <rect x="234" y="28" width="11" height="11" rx="2" fill="#1D4ED8"/><text x="252" y="37.5">उधार और अन्य देयताएँ — 24%</text>
+                            <rect x="234" y="51" width="11" height="11" rx="2" fill="#047857"/><text x="252" y="60.5">आयकर — 21%</text>
+                            <rect x="234" y="74" width="11" height="11" rx="2" fill="#B45309"/><text x="252" y="83.5">निगम कर — 18%</text>
+                            <rect x="234" y="97" width="11" height="11" rx="2" fill="#0F766E"/><text x="252" y="106.5">GST और अन्य कर — 15%</text>
+                            <rect x="234" y="120" width="11" height="11" rx="2" fill="#7C3AED"/><text x="252" y="129.5">गैर-कर राजस्व — 10%</text>
+                            <rect x="234" y="143" width="11" height="11" rx="2" fill="#B91C1C"/><text x="252" y="152.5">केंद्रीय उत्पाद शुल्क — 6%</text>
+                            <rect x="234" y="166" width="11" height="11" rx="2" fill="#475569"/><text x="252" y="175.5">सीमा शुल्क — 4%</text>
+                            <rect x="234" y="189" width="11" height="11" rx="2" fill="#8D7A02"/><text x="252" y="198.5">ऋण-रहित पूँजीगत प्राप्तियाँ — 2%</text>
+                        </g>
+                    </svg>
+                </div>
+                <!-- DIAGRAM 04: रुपया कहाँ जाता है -->
+                <div class="eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-chart-pie text-gold"></i> आरेख 04 • रुपया कहाँ जाता है (100%)</span>
+                    <svg viewBox="0 0 470 230" class="eco-diagram-svg" role="img" aria-label="रुपया कहाँ जाता है डोनट चार्ट: राज्यों का हिस्सा 22%, ब्याज भुगतान 20%, केंद्रीय क्षेत्र योजनाएँ 17%, रक्षा 11%, केंद्र प्रायोजित 8%, वित्त आयोग 7%, अन्य 7%, सब्सिडी 6%, नागरिक पेंशन 2%">
+                        <rect x="0" y="0" width="470" height="230" rx="8" fill="#FFFDF8"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#1D4ED8" stroke-width="40" stroke-dasharray="102.29 362.67" stroke-dashoffset="0.00" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#B91C1C" stroke-width="40" stroke-dasharray="92.99 371.96" stroke-dashoffset="-102.29" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#047857" stroke-width="40" stroke-dasharray="79.04 385.91" stroke-dashoffset="-195.28" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#38370D" stroke-width="40" stroke-dasharray="51.15 413.81" stroke-dashoffset="-274.32" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#0F766E" stroke-width="40" stroke-dasharray="37.20 427.76" stroke-dashoffset="-325.47" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#B45309" stroke-width="40" stroke-dasharray="32.55 432.41" stroke-dashoffset="-362.67" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#7C3AED" stroke-width="40" stroke-dasharray="32.55 432.41" stroke-dashoffset="-395.21" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#D97706" stroke-width="40" stroke-dasharray="27.90 437.06" stroke-dashoffset="-427.76" transform="rotate(-90 115 115)"/>
+                        <circle cx="115" cy="115" r="74" fill="none" stroke="#475569" stroke-width="40" stroke-dasharray="9.30 455.66" stroke-dashoffset="-455.66" transform="rotate(-90 115 115)"/>
+                        <text x="162.2" y="61.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">22%</text>
+                        <text x="182.0" y="150.0" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">20%</text>
+                        <text x="112.7" y="192.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">17%</text>
+                        <text x="56.5" y="163.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FFFFFF">11%</text>
+                        <text x="41.1" y="123.1" text-anchor="middle" font-size="8.6" font-weight="800" fill="#FFFFFF">8%</text>
+                        <text x="47.1" y="89.1" text-anchor="middle" font-size="8.4" font-weight="800" fill="#FFFFFF">7%</text>
+                        <text x="66.1" y="63.0" text-anchor="middle" font-size="8.4" font-weight="800" fill="#FFFFFF">7%</text>
+                        <text x="92.1" y="48.1" text-anchor="middle" font-size="8.2" font-weight="800" fill="#FFFFFF">6%</text>
+                        <circle cx="115" cy="115" r="48" fill="#FFFDF8"/>
+                        <text x="115" y="111" text-anchor="middle" font-size="11.5" font-weight="800" fill="#38370D">₹1 जाए</text>
+                        <text x="115" y="126" text-anchor="middle" font-size="8.8" font-weight="700" fill="#655602">100 पैसे</text>
+                        <g font-size="8.8" font-weight="700" fill="#38370D">
+                            <rect x="234" y="20" width="11" height="11" rx="2" fill="#1D4ED8"/><text x="252" y="29.5">करों में राज्यों का हिस्सा — 22%</text>
+                            <rect x="234" y="42" width="11" height="11" rx="2" fill="#B91C1C"/><text x="252" y="51.5">ब्याज भुगतान — 20%</text>
+                            <rect x="234" y="64" width="11" height="11" rx="2" fill="#047857"/><text x="252" y="73.5">केंद्रीय क्षेत्र की योजनाएँ — 17%</text>
+                            <rect x="234" y="86" width="11" height="11" rx="2" fill="#38370D"/><text x="252" y="95.5">रक्षा — 11%</text>
+                            <rect x="234" y="108" width="11" height="11" rx="2" fill="#0F766E"/><text x="252" y="117.5">केंद्र प्रायोजित योजनाएँ — 8%</text>
+                            <rect x="234" y="130" width="11" height="11" rx="2" fill="#B45309"/><text x="252" y="139.5">वित्त आयोग व अन्य हस्तांतरण — 7%</text>
+                            <rect x="234" y="152" width="11" height="11" rx="2" fill="#7C3AED"/><text x="252" y="161.5">अन्य व्यय — 7%</text>
+                            <rect x="234" y="174" width="11" height="11" rx="2" fill="#D97706"/><text x="252" y="183.5">प्रमुख सब्सिडी — 6%</text>
+                            <rect x="234" y="196" width="11" height="11" rx="2" fill="#475569"/><text x="252" y="205.5">नागरिक पेंशन — 2%</text>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: 16वाँ वित्त आयोग, समेकन व समितियाँ -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 06–08 • केंद्र-राज्य कर वितरण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">16वाँ वित्त आयोग <span class="hi-term">(Finance Commission)</span>, राजकोषीय समेकन व समितियाँ</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block text-sm">वित्त आयोग <span class="hi-term">(अनुच्छेद 280)</span></strong>
+                    <p>• संवैधानिक निकाय — राष्ट्रपति द्वारा <strong>प्रत्येक 5 वर्ष</strong> में गठित।</p>
+                    <p>• <strong>16वाँ वित्त आयोग:</strong> गठन <strong>31 दिसंबर 2023</strong> (<strong>अनु. 280(1)</strong>); सिफ़ारिशें: <strong>1 अप्रैल 2026 – 31 मार्च 2031</strong>।</p>
+                    <p>• अध्यक्ष: <strong class="quiz-item">अरविंद पनगढ़िया</strong> (<strong>1 अध्यक्ष + 4 सदस्य</strong>; अध्यक्ष पुनर्नियुक्त हो सकता है)।</p>
+                    <p>• <strong>ऊर्ध्वाधर हस्तांतरण (Vertical):</strong> <strong class="quiz-item">41%</strong> हिस्सा सभी राज्यों के लिए सामूहिक रूप से।</p>
+                    <p>• <strong>सहायता अनुदान:</strong> <strong class="quiz-item">अनुच्छेद 275</strong> (संचित निधि से) + पंचायतों/नगरपालिकाओं हेतु सुधार।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                    <strong class="text-dark block text-sm">राजकोषीय समेकन व बाह्यताएँ</strong>
+                    <p>• <strong>ऋण-जीडीपी अनुपात लक्ष्य:</strong> <span class="quiz-item">2030 तक 50 ± 1%</span>।</p>
+                    <p>• अनुमानित ऋण-जीडीपी: <strong>55.6%</strong> (BE 2026–27) बनाम <strong>56.1%</strong> (RE 2025–26)।</p>
+                    <p>• <strong>राजकोषीय घाटा:</strong> RE 2025–26 में <strong>4.4%</strong> → BE 2026–27 में <strong>4.3%</strong> अनुमानित।</p>
+                    <p>• <strong>बाह्यताएँ (Externalities):</strong> असंबद्ध तीसरे पक्ष को अप्रत्यक्ष लागत/लाभ (सकारात्मक या नकारात्मक)।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs sm:text-sm border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                        <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">क्षैतिज हस्तांतरण मापदंड</th><th class="p-2 text-center">15वाँ FC (21–26)</th><th class="p-2 text-center">16वाँ FC (26–31)</th></tr></thead>
+                        <tbody class="divide-y divide-olive/30 font-semibold">
+                            <tr><td class="p-2">आय की दूरी</td><td class="p-2 text-center">45%</td><td class="p-2 text-center font-extrabold">42.50%</td></tr>
+                            <tr><td class="p-2">जनसंख्या (2011)</td><td class="p-2 text-center">15%</td><td class="p-2 text-center font-extrabold">17.50%</td></tr>
+                            <tr><td class="p-2">जनसांख्यिकीय प्रदर्शन</td><td class="p-2 text-center">12.50%</td><td class="p-2 text-center">10%</td></tr>
+                            <tr><td class="p-2">क्षेत्रफल</td><td class="p-2 text-center">15%</td><td class="p-2 text-center">10%</td></tr>
+                            <tr><td class="p-2">वन (व पारिस्थितिकी)</td><td class="p-2 text-center">10%</td><td class="p-2 text-center">10%</td></tr>
+                            <tr><td class="p-2">कर और राजकोषीय प्रयास</td><td class="p-2 text-center">2.50%</td><td class="p-2 text-center">—</td></tr>
+                            <tr class="bg-gold/30"><td class="p-2 font-extrabold">जीडीपी में योगदान (नया!)</td><td class="p-2 text-center">—</td><td class="p-2 text-center font-extrabold text-emerald-700">10%</td></tr>
+                            <tr class="bg-dark text-gold font-extrabold"><td class="p-2">कुल</td><td class="p-2 text-center">100%</td><td class="p-2 text-center">100%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-3.5 rounded-xl border-2 border-olive">
+                        <strong class="text-dark block">राजा चेलैया समिति (1991)</strong>
+                        <p>कर प्रणाली सुधार: व्यक्तिगत/कॉर्पोरेट कर दरें घटाना, अनावश्यक छूट हटाना, कैस्केडिंग से बचाव हेतु <strong>मोडवैट (MODVAT)</strong> विस्तार व सीमा शुल्क में क्रमिक कमी।</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl border-2 border-olive">
+                        <strong class="text-dark block">केलकर समिति (2002–03)</strong>
+                        <p>उदारीकरण के बाद भारत में <strong>प्रत्यक्ष करों का सरलीकरण</strong>।</p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl border-2 border-dark bg-gold/15">
+                        <strong class="text-dark block">केलकर समिति (2015)</strong>
+                        <p>बुनियादी ढाँचा परियोजनाओं में दक्षता व पारदर्शिता हेतु <strong>पीपीपी (PPP) मॉडल</strong> में सुधार।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: घाटे की वित्त व्यवस्था व 5 सूत्र -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 08–09 • लोक वित्त समीकरण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">घाटे की वित्त व्यवस्था <span class="hi-term">(Deficit Financing)</span> एवं 5 घाटा सूत्र</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <strong class="text-dark block text-sm mb-1">घाटे की वित्त व्यवस्था <span class="hi-term">(जे. एम. कीन्स द्वारा)</span></strong>
+                    <p>जब सरकारी व्यय राजस्व से अधिक हो जाए और अंतर को <strong>नई मुद्रा बनाकर या धन उधार लेकर</strong> पूरा किया जाए।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                    <strong class="text-dark block text-sm mb-1">ऋण वित्तपोषण बनाम इक्विटी वित्तपोषण</strong>
+                    <p>• <strong>ऋण वित्तपोषण (Debt):</strong> बैंक ऋण / बांड (ब्याज सहित चुकाना अनिवार्य)।<br>• <strong>इक्विटी वित्तपोषण (Equity):</strong> शेयर जारी करना (लाभांश हिस्सा; पूँजी चुकाने का दायित्व नहीं)।</p>
+                </div>
+            </div>
+            <div class="space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-cream border-2 border-olive">
+                    <strong class="text-sm text-dark">1. बजटीय घाटा <span class="hi-term">(Budgetary Deficit)</span></strong>
+                    <div class="eco-formula">कुल व्यय − कुल प्राप्ति</div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-cream border-2 border-olive">
+                    <strong class="text-sm text-dark">2. राजस्व घाटा <span class="hi-term">(Revenue Deficit)</span></strong>
+                    <div class="eco-formula">राजस्व व्यय − राजस्व प्राप्ति</div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-cream border-2 border-olive">
+                    <strong class="text-sm text-dark">3. प्रभावी राजस्व घाटा <span class="hi-term">(Effective RD)</span></strong>
+                    <div class="eco-formula">राजस्व घाटा − विकास कार्यों के लिए दी गई अनुदान राशि</div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-gold/20 border-2 border-dark">
+                    <div><strong class="text-sm text-dark block">4. राजकोषीय घाटा <span class="hi-term">(Fiscal Deficit)</span></strong><span class="text-xs text-olive font-bold">सरकार की कुल ऋण आवश्यकता</span></div>
+                    <div class="eco-formula">कुल व्यय − (राजस्व प्राप्ति + गैर-ऋण पूँजीगत प्राप्ति)</div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-cream border-2 border-olive">
+                    <div><strong class="text-sm text-dark block">5. प्राथमिक घाटा <span class="hi-term">(Primary Deficit)</span></strong><span class="text-xs text-olive font-bold">पिछले ब्याज भुगतान को छोड़कर घाटा</span></div>
+                    <div class="eco-formula">राजकोषीय घाटा − ब्याज भुगतान</div>
+                </div>
+            </div>
+            <p class="mt-3 text-xs font-bold text-olive">नोट: राजकोषीय घाटा = <code>कुल व्यय − [कुल प्राप्ति − ऋण सृजित करने वाली पूँजीगत प्राप्ति (ऋण/उधारी)]</code></p>
+        </section>
+
+        <!-- MODULE 08: FRBM, WMA, क्राउडिंग इन/आउट व ऑपरेशन ट्विस्ट -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 09–10 • अनुशासन व मौद्रिक उपकरण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">FRBM अधिनियम, WMA, क्राउडिंग इन/आउट व ऑपरेशन ट्विस्ट</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-olive space-y-1.5">
+                    <strong class="text-dark block text-sm">FRBM अधिनियम, 2003 व एन. के. सिंह समिति (मई 2016)</strong>
+                    <p>• <strong>FRBM 2003:</strong> राजकोषीय घाटे को GDP के लगभग <strong>3%</strong> तक सीमित करना व सार्वजनिक ऋण प्रबंधन।</p>
+                    <p>• <strong>ऋण-GDP लक्ष्य:</strong> कुल सार्वजनिक ऋण <strong class="quiz-item">GDP का 60% (केंद्र 40% + राज्य 20%)</strong>।</p>
+                    <p>• <strong>राजकोषीय घाटा लक्ष्य:</strong> 2023 तक <strong>2.5%</strong>।</p>
+                    <p>• <strong>बचाव खंड (Escape Clause):</strong> युद्ध, राष्ट्रीय सुरक्षा, आपदा या मंदी में <strong class="quiz-item">0.5%</strong> तक विचलन की अनुमति।</p>
+                    <p>• स्वतंत्र <strong>राजकोषीय परिषद</strong> की सिफ़ारिश व <strong>3 विवरण:</strong> मध्यावधि राजकोषीय नीति (3-वर्षीय रोलिंग लक्ष्य), राजकोषीय नीति रणनीति विवरण व समष्टि-आर्थिक रूपरेखा विवरण।</p>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs border-collapse bg-cream rounded-xl overflow-hidden border-2 border-olive">
+                        <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">वर्ष</th><th class="p-2 text-center">राजकोषीय घाटा</th><th class="p-2 text-center">राजस्व घाटा</th><th class="p-2 text-center">ऋण</th></tr></thead>
+                        <tbody class="divide-y divide-olive/30 font-semibold text-center">
+                            <tr><td class="p-2 text-left font-bold">2017–18</td><td class="p-2">3.00%</td><td class="p-2">2.10%</td><td class="p-2">47.30%</td></tr>
+                            <tr><td class="p-2 text-left font-bold">2018–19</td><td class="p-2">3.00%</td><td class="p-2">1.80%</td><td class="p-2">45.50%</td></tr>
+                            <tr><td class="p-2 text-left font-bold">2019–20</td><td class="p-2">3.00%</td><td class="p-2">1.60%</td><td class="p-2">43.70%</td></tr>
+                            <tr><td class="p-2 text-left font-bold">2020–21</td><td class="p-2">2.80%</td><td class="p-2">1.30%</td><td class="p-2">42.00%</td></tr>
+                            <tr><td class="p-2 text-left font-bold">2021–22</td><td class="p-2">2.60%</td><td class="p-2">1.10%</td><td class="p-2">40.30%</td></tr>
+                            <tr class="bg-gold/30 font-extrabold"><td class="p-2 text-left">2022–23</td><td class="p-2">2.50%</td><td class="p-2">0.80%</td><td class="p-2">38.70%</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="text-[11px] font-semibold text-olive mt-1">घाटा और ऋण लक्ष्य (जीडीपी का %)।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">अर्थोपाय अग्रिम (WMA, 1997)</strong>
+                    <p>RBI द्वारा केंद्र सरकार को प्राप्तियों व व्यय में <strong>अस्थायी विसंगति</strong> (नकदी प्रवाह कमी) प्रबंधन हेतु सुविधा — स्थायी स्रोत नहीं।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block mb-1">क्राउडिंग इन बनाम क्राउडिंग आउट</strong>
+                    <p><strong>क्राउडिंग इन (Crowding In):</strong> सरकारी निवेश निजी निवेश को <em>प्रोत्साहित</em> करता है।<br><strong>क्राउडिंग आउट (Crowding Out):</strong> सरकारी उधारी ब्याज दरें बढ़ाकर निजी निवेश को <em>कम</em> करती है।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block mb-1">बजट का वर्गीकरण (3 प्रकार)</strong>
+                    <p>• <strong>संतुलित:</strong> प्राप्ति = व्यय<br>• <strong>अधिशेष:</strong> प्राप्ति &gt; व्यय<br>• <strong>घाटे का:</strong> व्यय &gt; प्राप्ति</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block mb-1">ऑपरेशन ट्विस्ट <span class="hi-term">(Operation Twist)</span></strong>
+                    <p>RBI एक साथ <strong>दीर्घकालिक प्रतिभूतियाँ खरीदता</strong> (कीमत↑, प्रतिफल↓, ऋण सस्ते) व <strong>अल्पकालिक प्रतिभूतियाँ बेचता</strong> है।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">स्वयं को जाँचें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> फिर से शुरू करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">गोल्डन</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">डार्क</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • बजट और कराधान (Budget &amp; Taxation) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">4 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. 'वार्षिक वित्तीय विवरण' (केंद्रीय बजट) किस अनुच्छेद के अंतर्गत आता है?", options: ["अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 114", "अनुच्छेद 117"], answer: 1, exp: "अनुच्छेद 112 = वार्षिक वित्तीय विवरण (AFS); अनु. 114 = विनियोग विधेयक; अनु. 117 = वित्त विधेयक।" },
+            { q: "2. भारत का पहला बजट किसने प्रस्तुत किया था?", options: ["जॉन मथाई", "आर. के. षण्मुखम चेट्टी", "मोरारजी देसाई", "सी. डी. देशमुख"], answer: 1, exp: "पहला बजट = आर. के. षण्मुखम चेट्टी; दूसरा बजट = जॉन मथाई।" },
+            { q: "3. भारत की संचित निधि पर 'भारित व्यय' (Charged Expenditure) कैसा होता है?", options: ["लोकसभा में मतदान योग्य", "गैर-मतदान योग्य (केवल चर्चा)", "केवल राज्यसभा द्वारा पारित", "लेखापरीक्षा से मुक्त"], answer: 1, exp: "राष्ट्रपति/न्यायाधीशों के वेतन गैर-मतदान योग्य हैं; 'संचित निधि से व्यय' मतदान योग्य होता है।" },
+            { q: "4. रेलवे बजट को आम बजट में विलय (2017–18 से लागू) करने की सिफ़ारिश किस समिति ने की?", options: ["एकवर्थ समिति (1921)", "बिबेक देबरॉय समिति (2016)", "केलकर समिति (2015)", "चेलैया समिति (1991)"], answer: 1, exp: "1921 में एकवर्थ ने अलग किया; 2016 में बिबेक देबरॉय ने विलय की सिफ़ारिश की।" },
+            { q: "5. सर्वाधिक 10 बार केंद्रीय बजट पेश करने का रिकॉर्ड किसके नाम है?", options: ["पी. चिदंबरम", "प्रणब मुखर्जी", "मोरारजी देसाई", "निर्मला सीतारमण"], answer: 2, exp: "मोरारजी देसाई = 10 बजट (लगातार 6 बार)। निर्मला सीतारमण = लगातार सर्वाधिक (9) बजट।" },
+            { q: "6. निम्न में से कौन सी एक 'पूँजीगत प्राप्ति' (Capital Receipt) है?", options: ["आयकर", "PSU लाभांश", "विनिवेश / ऋण लेना", "जुर्माना व फीस"], answer: 2, exp: "पूँजीगत प्राप्तियाँ या तो संपत्ति घटाती हैं (विनिवेश) या देयताएँ बढ़ाती हैं (उधारी)।" },
+            { q: "7. गैर-योजनागत राजस्व व्यय का सबसे बड़ा घटक कौन सा है?", options: ["सब्सिडी", "ब्याज भुगतान", "रक्षा पेंशन", "रेलवे टिकट"], answer: 1, exp: "ब्याज भुगतान सबसे बड़ा घटक है (रुपया जाता है में 20%)।" },
+            { q: "8. नई कर व्यवस्था के तहत वेतनभोगी कर्मचारियों के लिए कितनी आय कर-मुक्त है?", options: ["₹7 लाख", "₹10 लाख", "₹12.75 लाख", "₹15 लाख"], answer: 2, exp: "धारा 87A छूट से ₹12 लाख + ₹75,000 मानक कटौती = ₹12.75 लाख कर-मुक्त।" },
+            { q: "9. घंटी के आकार का लाफर वक्र (Laffer Curve) किसके बीच संबंध दर्शाता है?", options: ["मुद्रास्फीति बनाम बेरोज़गारी", "कर दर बनाम कर राजस्व", "आय बनाम असमानता", "GDP बनाम निर्यात"], answer: 1, exp: "अनुकूलतम दर के बाद कर बढ़ाने पर कुल कर राजस्व कम हो जाता है।" },
+            { q: "10. GST को किस संविधान संशोधन द्वारा लागू किया गया?", options: ["99वाँ संशोधन", "100वाँ संशोधन", "101वाँ संशोधन (1 जुलाई 2017)", "103वाँ संशोधन"], answer: 2, exp: "101वाँ संविधान संशोधन; GST परिषद अनु. 279A (33 सदस्य: 2 केंद्र + 31 राज्य/UT)।" },
+            { q: "11. निम्न में से किस पर GST लागू नहीं होता?", options: ["मोबाइल फ़ोन व टीवी", "सीमेंट व ट्रैक्टर", "पेट्रोल और शराब", "पैकेटबंद डेयरी"], answer: 2, exp: "पेट्रोल और शराब को GST के दायरे से बाहर रखा गया है।" },
+            { q: "12. अधिभार (Surcharge) व उपकर (Cess) के बारे में कौन सा कथन सत्य है?", options: ["राज्यों से 41% साझा होते हैं", "केंद्र द्वारा लगाए जाते हैं व राज्यों से साझा नहीं होते", "केवल पंचायतें लगाती हैं", "GST परिषद तय करती है"], answer: 1, exp: "अधिभार व उपकर केंद्र के हैं और विभाज्य पूल से बाहर रहते हैं।" },
+            { q: "13. 'रुपया कहाँ से आता है' में सर्वाधिक हिस्सा (24%) किस स्रोत का है?", options: ["आयकर", "GST", "उधार और अन्य देयताएँ", "निगम कर"], answer: 2, exp: "उधार 24%, आयकर 21%, निगम कर 18%, GST व अन्य कर 15%।" },
+            { q: "14. 16वें वित्त आयोग (2026–31) के अध्यक्ष कौन हैं?", options: ["एन. के. सिंह", "अरविंद पनगढ़िया", "वाई. वी. रेड्डी", "विजय केलकर"], answer: 1, exp: "गठन 31 दिसंबर 2023 (अनु. 280(1)), अध्यक्ष अरविंद पनगढ़िया (1+4 सदस्य), ऊर्ध्वाधर हिस्सा 41%।" },
+            { q: "15. 16वें वित्त आयोग ने क्षैतिज हस्तांतरण में कौन सा नया मापदंड (10%) जोड़ा है?", options: ["वन आवरण", "कर व राजकोषीय प्रयास", "जीडीपी में योगदान", "शहरी जनसंख्या"], answer: 2, exp: "कर व राजकोषीय प्रयास (2.5%) हटाकर 'जीडीपी में योगदान' (10%) जोड़ा गया।" },
+            { q: "16. 2030 तक केंद्र सरकार का ऋण-जीडीपी अनुपात लक्ष्य कितना है?", options: ["40%", "50 ± 1%", "60%", "70%"], answer: 1, exp: "BE 2026–27 में अनुमानित ऋण-जीडीपी 55.6% व राजकोषीय घाटा 4.3% है।" },
+            { q: "17. प्राथमिक घाटा (Primary Deficit) बराबर होता है:", options: ["कुल व्यय − कुल प्राप्ति", "राजकोषीय घाटा − ब्याज भुगतान", "राजस्व व्यय − राजस्व प्राप्ति", "GDP − GNP"], answer: 1, exp: "पिछले वर्ष के ब्याज भुगतान को राजकोषीय घाटे से घटाने पर प्राथमिक घाटा मिलता है।" },
+            { q: "18. एन. के. सिंह FRBM समीक्षा समिति (2016) में बचाव खंड (Escape Clause) सीमा क्या है?", options: ["0.2%", "0.5%", "1.5%", "3.0%"], answer: 1, exp: "युद्ध/आपदा/मंदी में GDP के 0.5% तक विचलन; कुल ऋण लक्ष्य 60% (केंद्र 40% + राज्य 20%)।" },
+            { q: "19. अर्थोपाय अग्रिम (WMA, 1997) RBI की सुविधा किस उद्देश्य के लिए है?", options: ["दीर्घकालिक ऋण", "अस्थायी नकदी प्रवाह कमी प्रबंधन", "नोट छपाई", "विदेशी मुद्रा भंडार"], answer: 1, exp: "WMA स्थायी वित्त स्रोत नहीं बल्कि अस्थायी विसंगति प्रबंधन हेतु है।" },
+            { q: "20. 'ऑपरेशन ट्विस्ट' में RBI एक साथ क्या करता है?", options: ["कर कम करता है", "दीर्घकालिक बांड खरीदता व अल्पकालिक प्रतिभूतियाँ बेचता है", "विदेशी बांड पर रोक लगाता है", "GST दरें बढ़ाता है"], answer: 1, exp: "इससे दीर्घकालिक प्रतिफल घटता है और दीर्घकालिक ऋण सस्ते हो जाते हैं।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_budget_taxation_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Budget_and_Taxation_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>

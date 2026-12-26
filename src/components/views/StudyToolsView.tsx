@@ -1944,6 +1944,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 06 • Master Notes',
     chapterTag: 'Economics Masterclass',
     htmlFile: '/study-tools-ga/economics/budget_and_taxation.html',
+    htmlFileHi: '/study-tools-ga/economics/budget_and_taxation_hi.html',
     isInteractiveMasterChapter: true,
     quizAnchor: '#quick-quiz',
     keyPoints: [
