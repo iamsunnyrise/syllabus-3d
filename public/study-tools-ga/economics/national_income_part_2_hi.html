@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>राष्ट्रीय आय भाग-2 (National Income Part-2) - हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+        .eco-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .eco-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .eco-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .eco-formula {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            background: #38370D;
+            color: #FAEED9;
+            border: 2px solid #E1A837;
+            border-radius: 0.75rem;
+            padding: 0.55rem 0.95rem;
+            font-weight: 800;
+            font-size: 0.83rem;
+        }
+        .eco-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.35;
+        }
+        .eco-frac-num {
+            border-bottom: 2px solid #E1A837;
+            padding: 0 0.4rem 0.2rem;
+            color: #FDE68A;
+        }
+        .eco-frac-den {
+            padding: 0.2rem 0.4rem 0;
+            color: #FAEED9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-landmark"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय अर्थव्यवस्था • अध्याय 05</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">राष्ट्रीय आय भाग-2 <span class="text-gold text-sm font-semibold">(NI Part-2)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/economics/national_income_part_2.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="GDP, GNP, अवस्फीतिकारक, PPP खोजें..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड ON:</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-cream leading-tight">
+                        राष्ट्रीय आय <span class="text-gold underline decoration-olive">भाग-2</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        3 बुनियादी समस्याएँ, अंतिम/मध्यवर्ती व टिकाऊ/गैर-टिकाऊ वस्तुएँ, मूल्यह्रास <span class="hi-term">(Depreciation)</span>, परिसंपत्ति/देयता, स्टॉक बनाम प्रवाह, इन्वेंट्री, <strong class="text-gold">GDP (साइमन कुज़नेट्स 1934)</strong>, हरित जीडीपी, <strong class="text-gold">GNP / NDP / NNP<sub>FC</sub></strong> रूपांतरण सेतु, MP बनाम FC, <strong class="text-gold">वास्तविक बनाम नाममात्र GDP (आधार वर्ष 2022–23)</strong>, GDP अवस्फीतिकारक, <strong class="text-gold">PPP (भारत #3)</strong>, व्यक्तिगत/प्रयोज्य आय व संभावित GDP तक — अंग्रेज़ी शब्दों के साथ!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">आधार वर्ष: <strong>2022–23</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">PPP रैंक: <strong>#3 (2026)</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>20</strong> SSC PYQ प्रश्न</div>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-14 h-14 mx-auto mb-2.5 rounded-full bg-dark text-gold flex items-center justify-center text-2xl border-2 border-olive">
+                        <i class="fa-solid fa-coins"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dark">अध्याय 05 • राष्ट्रीय आय-2</h3>
+                    <p class="text-xs text-olive font-bold mt-0.5">समग्र मापदंड एवं संकेतक</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold mb-3">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">GDP जनक</span><span class="font-extrabold">कुज़नेट्स (1934)</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">राष्ट्रीय आय</span><span class="font-extrabold">NNP<sub>FC</sub></span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">गणना संस्था</span><span class="font-extrabold">CSO / NSO</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">विश्व रैंक</span><span class="font-extrabold">#5 | PPP #3</span></div>
+                    </div>
+                    <a href="/study-tools-ga/economics/national_income_part_2.html" onclick="return switchLanguage(event, 'en', this.href)" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-language"></i> English Notes पर जाएँ →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब (Quick Navigation)</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय</h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">8 मॉड्यूल • 4 आरेख + 20 प्रश्न</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm">3 समस्याएँ व वस्तु वर्गीकरण</h3><p class="text-olive mt-1">क्या/कैसे/किसके लिए + अंतिम/मध्यवर्ती</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm">मूल्यह्रास, परिसंपत्ति व देयता</h3><p class="text-olive mt-1">कर-छूट नियम, Asset व Liability</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm">स्टॉक, प्रवाह व इन्वेंट्री</h3><p class="text-olive mt-1">स्थिर/गतिशील तालिका + फर्नीचर उदाहरण</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm">GDP, कल्याण व हरित GDP</h3><p class="text-olive mt-1">कुज़नेट्स 1934, 5 सीमाएँ व Green GDP</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm">GNP, NDP, NNP व सेतु</h3><p class="text-olive mt-1">MP बनाम FC, आधार मूल्य व रूपांतरण</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm">वास्तविक/नाममात्र व अवस्फीतिकारक</h3><p class="text-olive mt-1">पिज़्ज़ा ग्राफ़, आधार वर्ष 2022–23</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm">प्रति व्यक्ति आय व PPP</h3><p class="text-olive mt-1">$1000 बनाम ₹20,000 टोकरी आरेख</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition-all"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm">PI, प्रयोज्य, संभावित व GDCF</h3><p class="text-olive mt-1">हस्तांतरण, PM-KISAN, मंदीकारी GDP</p></button>
+            </div>
+            <div class="mt-4">
+                <button onclick="jumpToTopic('quick-quiz')" class="w-full text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold text-dark font-extrabold text-sm inline-flex items-center justify-center shrink-0">★</span>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h3>
+                            <p class="text-xs text-cream/80 mt-0.5">लाइव स्कोर काउंटर, सूत्र-आधारित प्रश्न व अंग्रेज़ी शब्दों सहित स्पष्टीकरण</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-right text-gold shrink-0"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: 3 बुनियादी समस्याएँ व वस्तु वर्गीकरण -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01–02 • दुर्लभता निर्णय व वस्तुओं के प्रकार</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">3 बुनियादी समस्याएँ एवं वस्तुओं का वर्गीकरण <span class="hi-term">(Final vs Intermediate)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-dark">
+                    <strong class="text-dark block text-sm mb-1">1. क्या उत्पादन किया जाए?</strong>
+                    <span class="text-[11px] font-bold text-olive">संसाधन आवंटन (Resource Allocation)</span>
+                    <p class="mt-1">तात्कालिक आवश्यकताओं हेतु <strong>उपभोक्ता वस्तुओं <span class="hi-term">(Consumer Goods)</span></strong> या भविष्य के विकास हेतु <strong>पूँजीगत वस्तुओं <span class="hi-term">(Capital Goods)</span></strong> का निर्णय।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-olive">
+                    <strong class="text-dark block text-sm mb-1">2. कैसे उत्पादन किया जाए?</strong>
+                    <span class="text-[11px] font-bold text-olive">तकनीक का चयन (Choice of Technique)</span>
+                    <p class="mt-1">दक्षता हेतु <strong>'श्रम-प्रधान' <span class="hi-term">(Labor-intensive)</span></strong> या <strong>'पूँजी-प्रधान' <span class="hi-term">(Capital-intensive)</span></strong> तकनीक का चुनाव।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-gold bg-gold/15">
+                    <strong class="text-dark block text-sm mb-1">3. किसके लिए उत्पादन किया जाए?</strong>
+                    <span class="text-[11px] font-bold text-olive">आय का वितरण (Income Distribution)</span>
+                    <p class="mt-1">पूँजीवादी = <strong>क्रय शक्ति (कीमत तंत्र)</strong> | समाजवादी = <strong>केंद्रीय नियोजन</strong> | मिश्रित = <strong>दोनों का समन्वय</strong>।</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 1: GOODS TAXONOMY TREE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> आरेख 01 • अर्थव्यवस्था में वस्तुओं का वर्गीकरण वृक्ष</span>
+                <svg viewBox="0 0 640 165" class="eco-diagram-svg" role="img" aria-label="वस्तुओं का वर्गीकरण वृक्ष: अंतिम वस्तुएँ (गैर-टिकाऊ, टिकाऊ, पूँजीगत) और मध्यवर्ती वस्तुएँ">
+                    <rect x="0" y="0" width="640" height="165" rx="8" fill="#FFFDF8"/>
+                    <rect x="235" y="10" width="170" height="30" rx="8" fill="#38370D"/>
+                    <text x="320" y="29" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">अर्थव्यवस्था की वस्तुएँ</text>
+                    <path d="M320,40 V54 H185 V68 M320,54 H520 V68" stroke="#8D7A02" stroke-width="2.2" fill="none"/>
+                    <rect x="75" y="68" width="220" height="28" rx="6" fill="#E1A837" stroke="#38370D" stroke-width="1.5"/>
+                    <text x="185" y="86" text-anchor="middle" font-size="10" font-weight="800" fill="#38370D">अंतिम वस्तुएँ (Final Goods)</text>
+                    <rect x="420" y="68" width="200" height="28" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                    <text x="520" y="86" text-anchor="middle" font-size="10" font-weight="800" fill="#B91C1C">मध्यवर्ती वस्तुएँ (Intermediate)</text>
+                    <path d="M185,96 V108 H85 V118 M185,108 H220 V118 M185,108 H345 V118" stroke="#8D7A02" stroke-width="1.8" fill="none"/>
+                    <rect x="14" y="118" width="142" height="40" rx="6" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                    <text x="85" y="135" text-anchor="middle" font-size="9.2" font-weight="800" fill="#38370D">गैर-टिकाऊ (Non-Durable)</text>
+                    <text x="85" y="149" text-anchor="middle" font-size="8" font-weight="600" fill="#655602">दूध, भोजन, शीतल पेय, फल</text>
+                    <rect x="164" y="118" width="114" height="40" rx="6" fill="#FAEED9" stroke="#38370D" stroke-width="1.4"/>
+                    <text x="221" y="135" text-anchor="middle" font-size="9.2" font-weight="800" fill="#38370D">टिकाऊ (Durable)</text>
+                    <text x="221" y="149" text-anchor="middle" font-size="8" font-weight="600" fill="#655602">टीवी, फ्रिज, AC, कार</text>
+                    <rect x="286" y="118" width="122" height="40" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                    <text x="347" y="135" text-anchor="middle" font-size="9.2" font-weight="800" fill="#047857">पूँजीगत (Capital)</text>
+                    <text x="347" y="149" text-anchor="middle" font-size="8" font-weight="600" fill="#38370D">मशीनरी, उपकरण (मूल रूप)</text>
+                    <rect x="424" y="118" width="194" height="40" rx="6" fill="#FFF1F2" stroke="#B91C1C" stroke-width="1.4"/>
+                    <text x="521" y="135" text-anchor="middle" font-size="9" font-weight="800" fill="#B91C1C">कच्चा माल / पुनर्विक्रय (Resale)</text>
+                    <text x="521" y="149" text-anchor="middle" font-size="8" font-weight="600" fill="#38370D">कागज़, होटल की चाय (स्वरूप खोती)</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-olive">
+                    <strong class="text-dark block mb-1">अंतिम वस्तुएँ <span class="hi-term">(Final Goods — उपभोक्ता + पूँजीगत)</span></strong>
+                    <p>• अब किसी भी आर्थिक प्रक्रिया से नहीं गुज़रतीं; प्रत्यक्ष उपभोग या पूँजी निवेश (उदा. कपड़े, भोजन, स्मार्टफोन, टी-शर्ट की मशीनें)।<br>• <strong>चाय उदाहरण:</strong> व्यक्तिगत उपभोग के लिए दुकान से खरीदी गई चाय = <strong>अंतिम वस्तु</strong>।<br>• <strong>पुस्तक मुद्रण उद्योग:</strong> <strong>'मुद्रण मशीन'</strong> = <strong>पूँजीगत वस्तु</strong> (बिना स्वरूप खोए दीर्घकाल तक सहायक)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-2 border-dashed border-dark bg-gold/15">
+                    <strong class="text-dark block mb-1">मध्यवर्ती वस्तुएँ <span class="hi-term">(Intermediate Goods)</span></strong>
+                    <p>• अर्ध-निर्मित उत्पाद जो आगे के प्रसंस्करण या पुनर्विक्रय <span class="hi-term">(Resale)</span> हेतु खरीदे जाते हैं और <strong>अपना स्वरूप खो देते हैं</strong>।<br>• <strong>चाय उदाहरण:</strong> चाय की दुकान या होटल द्वारा बेचने हेतु खरीदी गई चाय = <strong>मध्यवर्ती वस्तु</strong>।<br>• <strong>पुस्तक मुद्रण उद्योग:</strong> <strong>'कागज़'</strong> = <strong>मध्यवर्ती वस्तु</strong> (खपकर पुस्तक का हिस्सा बनता है)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: मूल्यह्रास, परिसंपत्ति व देयता -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02 • लेखांकन व कर अवधारणाएँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मूल्यह्रास <span class="hi-term">(Depreciation)</span>, परिसंपत्ति <span class="hi-term">(Asset)</span> व देयता <span class="hi-term">(Liability)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-5 rounded-xl border-2 border-gold bg-gold/15">
+                    <strong class="text-dark text-sm block mb-1.5"><i class="fa-solid fa-arrow-down-short-wide text-olive mr-1"></i>मूल्यह्रास <span class="hi-term">(Depreciation)</span></strong>
+                    <p>निरंतर उपयोग, <strong>घिसावट (टूट-फूट)</strong> या समय बीतने से <strong>पूँजीगत संपत्तियों</strong> (मशीनरी, उपकरण) के मूल्य में होने वाली सामान्य कमी।</p>
+                    <p class="mt-2 p-2.5 rounded bg-dark text-cream text-xs">• <strong>'आयकर अधिनियम'</strong> के तहत व्यापारिक आय में <strong class="quiz-item text-gold">'कर कटौती' (Tax Deduction)</strong> के रूप में दावा (कर देयता घटती है)।<br>• केवल <strong>पूँजीगत वस्तुओं (स्थायी संपत्तियों)</strong> पर ही लागू — मध्यवर्ती वस्तुएँ एक ही चक्र में खप जाती हैं।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-2 border-olive">
+                    <strong class="text-dark text-sm block mb-1.5"><i class="fa-solid fa-vault text-olive mr-1"></i>परिसंपत्ति <span class="hi-term">(Asset)</span></strong>
+                    <p>आर्थिक मूल्य <span class="hi-term">(Economic Value)</span> वाला संसाधन जिस पर किसी व्यक्ति/संस्था का स्वामित्व हो और भविष्य में <strong>'आय सृजन'</strong> या लाभ की अपेक्षा हो।</p>
+                    <p class="mt-2 text-olive font-semibold"><strong>उदा.:</strong> नकद कोष (Cash), मशीनरी, व्यावसायिक भवन (Building), और पेटेंट जैसी बौद्धिक संपदा।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-2 border-dark">
+                    <strong class="text-dark text-sm block mb-1.5"><i class="fa-solid fa-file-invoice-dollar text-olive mr-1"></i>देयता <span class="hi-term">(Liability)</span></strong>
+                    <p>वह कानूनी व वित्तीय <strong>ऋण</strong> जिसका निपटान भविष्य में धन, वस्तु या सेवाओं के हस्तांतरण द्वारा किसी अन्य पक्ष को करना अनिवार्य है।</p>
+                    <p class="mt-2 text-olive font-semibold"><strong>उदा.:</strong> बैंक ऋण, कच्चे माल के आपूर्तिकर्ताओं की बकाया राशि (लेनदार), सरकार को देय कर (टैक्स)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: स्टॉक बनाम प्रवाह व इन्वेंट्री -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03 • समय आयाम एवं व्यावसायिक भंडार</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">स्टॉक बनाम प्रवाह <span class="hi-term">(Stock vs Flow)</span> एवं इन्वेंट्री</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-xs sm:text-sm items-start">
+                <div class="lg:col-span-6 overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse">
+                        <thead class="bg-dark text-gold"><tr><th class="p-3 w-1/2">स्टॉक <span class="text-cream/80 text-xs">(Stock)</span></th><th class="p-3 border-l border-olive/40 w-1/2">प्रवाह <span class="text-cream/80 text-xs">(Flow)</span></th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-semibold">
+                            <tr class="bg-cream"><td class="p-3">प्रकृति में <strong class="quiz-item">स्थिर (Static)</strong></td><td class="p-3 border-l border-olive/30">प्रकृति में <strong class="quiz-item">गतिशील (Dynamic)</strong></td></tr>
+                            <tr class="bg-gold/15"><td class="p-3">किसी <strong>समय बिंदु</strong> पर मापी गई राशि</td><td class="p-3 border-l border-olive/30">किसी <strong>अवधि</strong> में मापी गई राशि</td></tr>
+                            <tr class="bg-cream"><td class="p-3"><strong>उदा.:</strong> संपत्ति, ऋण, <strong>भंडार (Inventory)</strong>, पूँजी, <strong>मुद्रा आपूर्ति (Money Supply)</strong></td><td class="p-3 border-l border-olive/30"><strong>उदा.:</strong> आय, व्यय, <strong>भंडार में परिवर्तन</strong>, मूल्यह्रास</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-2">
+                    <h3 class="font-extrabold text-dark text-sm">इन्वेंट्री / स्टॉक / भंडार <span class="hi-term">(Inventory)</span></h3>
+                    <p>• वे वस्तुएँ जिन्हें कोई व्यवसाय बिक्री या उत्पादन के उद्देश्य से स्टॉक में रखता है: <strong>कच्चा माल, निर्माणाधीन वस्तुएँ और तैयार माल</strong>।</p>
+                    <p>• बिक्री↑ ⇒ भंडार↓ &nbsp;|&nbsp; बिक्री↓ ⇒ भंडार↑ (<strong>नियोजित या अनियोजित</strong> दोनों हो सकती है)।</p>
+                    <p class="text-olive font-semibold"><strong>फर्नीचर कंपनी उदाहरण:</strong> गोदाम में रखी लकड़ी (कच्चा माल) + पॉलिश हेतु रखी आधी बनी कुर्सियाँ (अर्ध-निर्मित) + शोरूम में बिक्री के लिए तैयार सोफ़े = सभी <strong>'इन्वेंट्री'</strong>!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: GDP, सीमाएँ व हरित जीडीपी -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03–04 • समग्र मापदंड व कल्याण सीमाएँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">सकल घरेलू उत्पाद <span class="hi-term">(GDP)</span> एवं हरित जीडीपी <span class="hi-term">(Green GDP)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-xs sm:text-sm mb-4">
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl border-2 border-olive space-y-2">
+                    <h3 class="font-extrabold text-lg text-dark">GDP के प्रमुख नियम</h3>
+                    <p>• देश की सीमा के भीतर एक <strong>वित्तीय वर्ष (1 अप्रैल से 31 मार्च)</strong> में उत्पादित सभी <strong>अंतिम वस्तुओं और सेवाओं</strong> का कुल मूल्य।</p>
+                    <p>• <strong>पुरानी वस्तुएँ (Second-hand Goods):</strong> GDP में <strong class="quiz-item">कभी शामिल नहीं की जातीं</strong>।</p>
+                    <p>• दोहरी गणना से बचने हेतु केवल <strong>अंतिम वस्तुओं</strong> का मूल्य गिना जाता है।</p>
+                    <p>• 1934 में रूसी-अमेरिकी अर्थशास्त्री <strong class="quiz-item">"साइमन कुज़नेट्स" (Simon Kuznets)</strong> द्वारा विकसित।</p>
+                    <p class="p-2.5 rounded bg-gold/25 border border-dark font-bold">★ भारत की <strong>'घरेलू सीमा' (Domestic Territory)</strong> के भीतर कार्यरत किसी भी <strong>विदेशी कंपनी (Foreign Business)</strong> के उत्पादन को भारत के GDP में अनिवार्यतः शामिल किया जाता है!</p>
+                </div>
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl border-2 border-dark space-y-1.5">
+                    <h3 class="font-extrabold text-lg text-dark">कल्याण के माप के रूप में GDP की 5 सीमाएँ</h3>
+                    <p><strong>1. आय वितरण की अनदेखी:</strong> उच्च GDP के बावजूद कई लोग गरीब हो सकते हैं।</p>
+                    <p><strong>2. गैर-बाज़ार गतिविधियों को शामिल न करना:</strong> घरेलू काम, स्वैच्छिक सेवाएँ व देखभाल।</p>
+                    <p><strong>3. पर्यावरणीय क्षति की अनदेखी:</strong> प्रदूषण बढ़ाने वाला उत्पादन GDP बढ़ाता है पर जीवन गुणवत्ता घटाता है।</p>
+                    <p><strong>4. जीवन की गुणवत्ता के कारक नहीं:</strong> स्वास्थ्य, शिक्षा, अवकाश, सुरक्षा या खुशी।</p>
+                    <p><strong>5. भूमिगत अर्थव्यवस्था शामिल नहीं:</strong> अनौपचारिक या काले बाज़ार की गतिविधियाँ बाहर।</p>
+                </div>
+            </div>
+            <div class="eco-formula w-full justify-center text-center text-xs sm:text-sm">
+                <span>हरित जीडीपी (Green GDP)</span> = पारंपरिक GDP − (<span>पर्यावरणीय क्षरण की लागत</span> + <span>प्राकृतिक संसाधनों के दोहन का मूल्य</span>)
+            </div>
+        </section>
+
+        <!-- MODULE 05: GNP, NDP, NNP, MP बनाम FC व रूपांतरण सेतु -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04–05 • राष्ट्रीय लेखांकन के सुनहरे नियम</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">GNP, NDP, NNP, बाज़ार मूल्य बनाम कारक लागत <span class="hi-term">(MP vs FC)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <!-- DIAGRAM 2: CONVERSION BRIDGE -->
+            <div class="eco-diagram-card mb-5">
+                <span class="eco-diagram-title"><i class="fa-solid fa-bridge text-gold"></i> आरेख 02 • राष्ट्रीय आय रूपांतरण सेतु (3 चरण)</span>
+                <svg viewBox="0 0 640 130" class="eco-diagram-svg" role="img" aria-label="GDP MP से GNP MP, NNP MP और अंततः NNP FC (राष्ट्रीय आय) में बदलने का 3 चरणीय सेतु">
+                    <rect x="0" y="0" width="640" height="130" rx="8" fill="#FFFDF8"/>
+                    <rect x="12" y="34" width="118" height="62" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2.2"/>
+                    <text x="71" y="61" text-anchor="middle" font-size="13" font-weight="800" fill="#38370D">GDP<tspan dy="3" font-size="9">MP</tspan></text>
+                    <text x="71" y="80" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">राष्ट्र का क्षेत्र</text>
+
+                    <line x1="130" y1="65" x2="178" y2="65" stroke="#047857" stroke-width="2.8"/>
+                    <polygon points="182,65 173,60 173,70" fill="#047857"/>
+                    <text x="155" y="54" text-anchor="middle" font-size="8.5" font-weight="800" fill="#047857">+ NFIA</text>
+
+                    <rect x="184" y="34" width="118" height="62" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2.2"/>
+                    <text x="243" y="61" text-anchor="middle" font-size="13" font-weight="800" fill="#38370D">GNP<tspan dy="3" font-size="9">MP</tspan></text>
+                    <text x="243" y="80" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">राष्ट्र के लोग</text>
+
+                    <line x1="302" y1="65" x2="354" y2="65" stroke="#B91C1C" stroke-width="2.8"/>
+                    <polygon points="358,65 349,60 349,70" fill="#B91C1C"/>
+                    <text x="329" y="54" text-anchor="middle" font-size="8" font-weight="800" fill="#B91C1C">− मूल्यह्रास</text>
+
+                    <rect x="360" y="34" width="112" height="62" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2.2"/>
+                    <text x="416" y="61" text-anchor="middle" font-size="13" font-weight="800" fill="#38370D">NNP<tspan dy="3" font-size="9">MP</tspan></text>
+                    <text x="416" y="80" text-anchor="middle" font-size="8.5" font-weight="700" fill="#655602">शुद्ध राष्ट्रीय</text>
+
+                    <line x1="472" y1="65" x2="516" y2="65" stroke="#1D4ED8" stroke-width="2.8"/>
+                    <polygon points="520,65 511,60 511,70" fill="#1D4ED8"/>
+                    <text x="495" y="54" text-anchor="middle" font-size="8.2" font-weight="800" fill="#1D4ED8">− NIT</text>
+
+                    <rect x="522" y="26" width="106" height="78" rx="12" fill="#38370D" stroke="#E1A837" stroke-width="3"/>
+                    <text x="575" y="58" text-anchor="middle" font-size="14" font-weight="800" fill="#FDE68A">NNP<tspan dy="3" font-size="9">FC</tspan></text>
+                    <text x="575" y="76" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FAEED9">= राष्ट्रीय</text>
+                    <text x="575" y="89" text-anchor="middle" font-size="9.2" font-weight="800" fill="#FAEED9">आय (NI)</text>
+
+                    <text x="320" y="118" text-anchor="middle" font-size="9" font-weight="700" fill="#655602">सकल → शुद्ध: − मूल्यह्रास • घरेलू → राष्ट्रीय: + NFIA • MP → FC: − शुद्ध अप्रत्यक्ष कर (अप्रत्यक्ष कर − सब्सिडी)</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                    <strong class="text-dark block">सकल राष्ट्रीय उत्पाद <span class="hi-term">(GNP)</span> व NFIA</strong>
+                    <p>• देश के नागरिकों द्वारा देश व विदेश में उत्पादित सभी अंतिम वस्तुएँ व सेवाएँ।<br>• <strong>GNP = GDP + विदेशों से प्राप्त निवल कारक आय (NFIA)</strong><br>• <code>NFIA = विदेशों से कारक आय − विदेशों को कारक आय</code></p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                    <strong class="text-dark block">शुद्ध घरेलू <span class="hi-term">(NDP)</span> व शुद्ध राष्ट्रीय <span class="hi-term">(NNP)</span></strong>
+                    <p>• <strong>NDP = GDP − मूल्यह्रास</strong><br>• <strong>NNP = GNP − मूल्यह्रास</strong><br>• कारक लागत पर निवल राष्ट्रीय उत्पाद (<strong class="quiz-item">NNP<sub>FC</sub></strong>) को <strong>राष्ट्रीय आय</strong> कहा जाता है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                    <strong class="text-dark block">MP, FC, आधार मूल्य व सब्सिडी</strong>
+                    <p>• <strong>MP:</strong> अप्रत्यक्ष कर शामिल | <strong>FC:</strong> अप्रत्यक्ष कर शामिल नहीं।<br>• <strong>FC = MP − (अप्रत्यक्ष कर − सब्सिडी)</strong> = MP − शुद्ध अप्रत्यक्ष कर।<br>• <strong>आधार मूल्य (Basic Price) = FC + शुद्ध उत्पादन कर</strong> (उत्पादन कर − सब्सिडी)।<br>• <strong>सब्सिडी (अनुदान):</strong> लागत कम करने हेतु सरकारी वित्तीय सहायता/छूट।</p>
+                </div>
+            </div>
+            <div class="trick-box mt-4 p-3.5 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm">
+                <strong class="text-gold">संक्षेप ट्रिक:</strong> <strong>सकल → शुद्ध</strong> = मूल्यह्रास घटा दो &nbsp;|&nbsp; <strong>घरेलू → राष्ट्रीय</strong> = NFIA जोड़ दो &nbsp;|&nbsp; <strong>MP → FC</strong> = शुद्ध अप्रत्यक्ष कर घटा दो!
+            </div>
+        </section>
+
+        <!-- MODULE 06: वास्तविक बनाम नाममात्र GDP व अवस्फीतिकारक -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05–06 • स्थिर बनाम वर्तमान कीमतें • आधार वर्ष 2022–23</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">वास्तविक GDP <span class="hi-term">(Real)</span>, नाममात्र GDP <span class="hi-term">(Nominal)</span> व अवस्फीतिकारक <span class="hi-term">(Deflator)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start text-xs sm:text-sm mb-5">
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="overflow-x-auto rounded-xl border-2 border-dark">
+                        <table class="w-full text-left border-collapse">
+                            <thead class="bg-dark text-gold"><tr><th class="p-3 w-1/2">वास्तविक GDP <span class="text-cream/80 text-xs">(Real)</span></th><th class="p-3 border-l border-olive/40 w-1/2">नाममात्र GDP <span class="text-cream/80 text-xs">(Nominal)</span></th></tr></thead>
+                            <tbody class="divide-y divide-olive/40 font-semibold">
+                                <tr class="bg-cream"><td class="p-3">आधार वर्ष को संदर्भ लिया जाता है</td><td class="p-3 border-l border-olive/30">मुद्रास्फीति के कारण वास्तविक GDP से अधिक</td></tr>
+                                <tr class="bg-gold/15"><td class="p-3">गणना <strong class="quiz-item">स्थिर कीमतों (Constant Prices)</strong> पर</td><td class="p-3 border-l border-olive/30">गणना <strong class="quiz-item">वर्तमान कीमतों (Current Prices)</strong> पर</td></tr>
+                                <tr class="bg-cream"><td class="p-3">✅ <strong>मुद्रास्फीति समायोजित</strong></td><td class="p-3 border-l border-olive/30">❌ मुद्रास्फीति समायोजित नहीं</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="eco-formula">
+                        <span>GDP अवस्फीतिकारक =</span>
+                        <span class="eco-frac">
+                            <span class="eco-frac-num">नाममात्र GDP</span>
+                            <span class="eco-frac-den">वास्तविक GDP</span>
+                        </span>
+                        <span>× 100</span>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1">
+                        <p>• इसे <strong>"अंतर्निहित मूल्य अवस्फीति"</strong> व <strong>"मूल्य सूचकांक"</strong> भी कहा जाता है।</p>
+                        <p>• गणना: सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (<strong>MoSPI</strong>) के तहत <strong class="quiz-item">केंद्रीय सांख्यिकी कार्यालय (CSO / NSO)</strong>।</p>
+                        <p>• <strong>वर्तमान आधार वर्ष:</strong> <strong class="quiz-item">2022–2023</strong> (<strong>फरवरी 2026</strong> में आधिकारिक रूप से पिछली 2011–2012 श्रृंखला का स्थान लिया!)।</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 3: PIZZA REAL vs NOMINAL BAR CHART -->
+                <div class="lg:col-span-6 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-pizza-slice text-gold"></i> आरेख 03 • पिज़्ज़ा उदाहरण: नाममात्र बनाम वास्तविक GDP</span>
+                    <svg viewBox="0 0 420 225" class="eco-diagram-svg" role="img" aria-label="पिज़्ज़ा अर्थव्यवस्था उदाहरण: वर्ष 1 में दोनों $500k, वर्ष 2 में नाममात्र $900k (+80%) और वास्तविक $600k (+20%)">
+                        <rect x="0" y="0" width="420" height="225" rx="8" fill="#FFFDF8"/>
+                        <g stroke="#E2D1B3" stroke-width="1" stroke-dasharray="3,3">
+                            <line x1="62" y1="36" x2="395" y2="36"/><line x1="62" y1="84" x2="395" y2="84"/><line x1="62" y1="132" x2="395" y2="132"/>
+                        </g>
+                        <line x1="62" y1="180" x2="395" y2="180" stroke="#38370D" stroke-width="2.2"/>
+                        <line x1="62" y1="180" x2="62" y2="24" stroke="#38370D" stroke-width="2.2"/>
+                        <g font-size="9.5" font-weight="700" fill="#655602" text-anchor="end">
+                            <text x="55" y="39">$900k</text><text x="55" y="87">$600k</text><text x="55" y="135">$300k</text><text x="55" y="183">$0</text>
+                        </g>
+                        <rect x="92" y="100" width="52" height="80" rx="5" fill="#B91C1C"/>
+                        <text x="118" y="94" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B91C1C">$500k</text>
+                        <rect x="150" y="100" width="52" height="80" rx="5" fill="#047857"/>
+                        <text x="176" y="94" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">$500k</text>
+                        <text x="147" y="196" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">वर्ष 1 (आधार वर्ष)</text>
+                        <text x="147" y="209" text-anchor="middle" font-size="8.4" font-weight="600" fill="#655602">50,000 पिज़्ज़ा @ $10</text>
+                        <rect x="252" y="36" width="52" height="144" rx="5" fill="#B91C1C"/>
+                        <text x="278" y="30" text-anchor="middle" font-size="9.2" font-weight="800" fill="#B91C1C">$900k (+80%)</text>
+                        <rect x="310" y="84" width="52" height="96" rx="5" fill="#047857"/>
+                        <text x="336" y="78" text-anchor="middle" font-size="9.2" font-weight="800" fill="#047857">$600k (+20%)</text>
+                        <text x="307" y="196" text-anchor="middle" font-size="10.2" font-weight="800" fill="#38370D">वर्ष 2 (मुद्रास्फीति)</text>
+                        <text x="307" y="209" text-anchor="middle" font-size="8.4" font-weight="600" fill="#655602">60,000 पिज़्ज़ा @ $15 (आधार $10)</text>
+                        <rect x="76" y="24" width="12" height="10" rx="2" fill="#B91C1C"/><text x="92" y="33" font-size="9.2" font-weight="800" fill="#38370D">नाममात्र GDP</text>
+                        <rect x="76" y="40" width="12" height="10" rx="2" fill="#047857"/><text x="92" y="49" font-size="9.2" font-weight="800" fill="#38370D">वास्तविक GDP (असली वृद्धि)</text>
+                    </svg>
+                    <p class="text-[11px] font-bold text-olive text-center mt-1.5">आधार वर्ष में नाममात्र व वास्तविक GDP हमेशा बराबर होते हैं! वर्ष 2 अवस्फीतिकारक = ($900k / $600k) × 100 = 150 (अनुपात 1.5)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: प्रति व्यक्ति आय व क्रय शक्ति समता (PPP) -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 06 • वैश्विक तुलना एवं जीवन स्तर</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">प्रति व्यक्ति आय <span class="hi-term">(PCI)</span> एवं क्रय शक्ति समता <span class="hi-term">(PPP)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center text-xs sm:text-sm">
+                <div class="lg:col-span-6 space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-2">
+                        <strong class="block text-dark text-sm">प्रति व्यक्ति आय <span class="hi-term">(Per Capita Income)</span></strong>
+                        <p>एक निश्चित अवधि में किसी क्षेत्र के प्रत्येक व्यक्ति द्वारा अर्जित धन की औसत राशि।</p>
+                        <div class="eco-formula">
+                            <span>प्रति व्यक्ति आय =</span>
+                            <span class="eco-frac">
+                                <span class="eco-frac-num">राष्ट्रीय आय</span>
+                                <span class="eco-frac-den">जनसंख्या</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15 space-y-1.5">
+                        <strong class="block text-dark text-sm">क्रय शक्ति समता <span class="hi-term">(Purchasing Power Parity — 2026)</span></strong>
+                        <p>• क्रय शक्ति = <em>"वस्तुओं की एक सामान्य टोकरी"</em> (भोजन, उपयोगिताएँ, परिवहन, सेवाएँ)।</p>
+                        <p>• <strong>2026 तक:</strong> भारत की GDP विश्व में <strong class="quiz-item">5वें स्थान</strong> पर और PPP के मामले में <strong class="quiz-item">तीसरे स्थान</strong> पर है (<strong>अमेरिका व चीन</strong> के बाद)।</p>
+                        <p>• भारत हेतु विश्व बैंक का PPP रूपांतरण कारक <strong>~₹20–₹23 प्रति $1</strong> (नाममात्र बाज़ार दर ~₹82–₹87 प्रति $1 से भिन्न)।</p>
+                    </div>
+                </div>
+                <!-- DIAGRAM 4: PPP BASKET -->
+                <div class="lg:col-span-6 eco-diagram-card">
+                    <span class="eco-diagram-title"><i class="fa-solid fa-basket-shopping text-gold"></i> आरेख 04 • निरपेक्ष PPP टोकरी गणना</span>
+                    <svg viewBox="0 0 420 175" class="eco-diagram-svg" role="img" aria-label="PPP विनिमय दर तुलना: वही टोकरी USA में $1,000 और भारत में ₹20,000 यानी ₹20 प्रति $1">
+                        <rect x="0" y="0" width="420" height="175" rx="8" fill="#FFFDF8"/>
+                        <rect x="16" y="22" width="142" height="84" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2"/>
+                        <text x="87" y="46" text-anchor="middle" font-size="10.8" font-weight="800" fill="#38370D">USA की मानक टोकरी</text>
+                        <text x="87" y="72" text-anchor="middle" font-size="18" font-weight="800" fill="#1D4ED8">$1,000</text>
+                        <text x="87" y="92" text-anchor="middle" font-size="8.2" font-weight="700" fill="#655602">(भोजन, उपयोगिता, परिवहन)</text>
+
+                        <text x="210" y="70" text-anchor="middle" font-size="22" font-weight="800" fill="#8D7A02">=</text>
+
+                        <rect x="262" y="22" width="142" height="84" rx="10" fill="#DCFCE7" stroke="#047857" stroke-width="2"/>
+                        <text x="333" y="46" text-anchor="middle" font-size="10.8" font-weight="800" fill="#047857">भारत में वही टोकरी</text>
+                        <text x="333" y="72" text-anchor="middle" font-size="18" font-weight="800" fill="#047857">₹20,000</text>
+                        <text x="333" y="92" text-anchor="middle" font-size="8.2" font-weight="700" fill="#38370D">(निम्न घरेलू मूल्य स्तर)</text>
+
+                        <rect x="34" y="118" width="352" height="44" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2.5"/>
+                        <text x="210" y="138" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FDE68A">PPP विनिमय दर = ₹20,000 ÷ $1,000 = ₹20 प्रति $1</text>
+                        <text x="210" y="153" text-anchor="middle" font-size="8.8" font-weight="600" fill="#FAEED9">(USA में $1 की क्रय शक्ति भारत में ₹20 के समान)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: व्यक्तिगत आय, प्रयोज्य आय, संभावित GDP व GDCF -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 07 • पारिवारिक आय एवं उत्पादन क्षमता</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">व्यक्तिगत आय <span class="hi-term">(PI)</span>, प्रयोज्य आय <span class="hi-term">(PDI)</span>, संभावित GDP व पूँजी निर्माण</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-5 rounded-xl border-2 border-olive space-y-2">
+                    <h3 class="font-extrabold text-dark text-sm">व्यक्तिगत आय <span class="hi-term">(PI — करों से पहले कुल आय)</span></h3>
+                    <p>• <strong>PI = NI + प्राप्त आय जो अर्जित नहीं की गई − अर्जित आय जो प्राप्त नहीं हुई</strong></p>
+                    <p>• <strong>PI = NI + सरकारी हस्तांतरण + सरकार द्वारा भुगतान शुद्ध ब्याज − निगम कर − सामाजिक सुरक्षा भुगतान</strong></p>
+                    <p>• <strong>PI = NI + हस्तांतरण भुगतान − अवितरित निगम लाभ − निगम कर</strong></p>
+                    <p class="p-2.5 rounded bg-gold/25 border border-olive/50 text-xs font-semibold"><strong>हस्तांतरण भुगतान उदाहरण:</strong> सरकारी सब्सिडी, छात्रवृत्ति, पेंशन, बेरोज़गारी भत्ता या प्रत्यक्ष नकद सहायता (जैसे <strong>पीएम-किसान / PM-KISAN</strong>)।</p>
+                </div>
+                <div class="space-y-3">
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark">
+                        <strong class="text-dark block text-sm mb-1">वैयक्तिक प्रयोज्य आय <span class="hi-term">(PDI)</span></strong>
+                        <p>करों और अन्य अनिवार्य कटौतियों का भुगतान करने के बाद व्यक्ति के पास बची राशि — <strong>प्रयोज्य आय = व्यक्तिगत आय − कर</strong>।</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-gold bg-gold/15">
+                        <strong class="text-dark block text-sm mb-1">संभावित GDP व मंदीकारी GDP <span class="hi-term">(Recessionary Gap)</span></strong>
+                        <p>वह कुल उत्पादन जो संसाधनों का पूर्ण उपयोग होने पर अर्थव्यवस्था उत्पादित करेगी।</p>
+                        <p class="mt-1 font-extrabold text-dark"><strong class="quiz-item">संभावित GDP − वास्तविक GDP = मंदीकारी GDP</strong></p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive">
+                        <strong class="text-dark block text-sm mb-1">सकल घरेलू पूँजी निर्माण <span class="hi-term">(GDCF)</span></strong>
+                        <p>भौतिक संपत्ति बनाने या बढ़ाने के लिए एक निश्चित अवधि में देश के भीतर किया गया कुल निवेश (उदा.: <strong>कारखाने का निर्माण, नई मशीनरी</strong>)।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 20 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">स्वयं को जाँचें</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरैक्टिव SSC PYQ अभ्यास क्विज़ (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> फिर से शुरू करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात करें</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">गोल्डन</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">डार्क</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय अर्थव्यवस्था • राष्ट्रीय आय भाग-2 (National Income Part-2) हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">4 वेक्टर आरेख • मुख्य अंग्रेज़ी शब्दों सहित</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. 'कैसे उत्पादन किया जाए?' किस मूल आर्थिक समस्या से संबंधित है?", options: ["संसाधन आवंटन", "तकनीक का चयन (श्रम बनाम पूँजी)", "आय का वितरण", "कर संग्रह"], answer: 1, exp: "क्या = संसाधन आवंटन; कैसे = तकनीक का चयन; किसके लिए = आय का वितरण।" },
+            { q: "2. जब चाय की दुकान ग्राहकों को चाय बनाकर बेचने हेतु चायपत्ती खरीदती है, तो वह है:", options: ["अंतिम उपभोक्ता वस्तु", "पूँजीगत वस्तु", "मध्यवर्ती वस्तु (Intermediate)", "सार्वजनिक वस्तु"], answer: 2, exp: "आगे प्रसंस्करण/पुनर्विक्रय के लिए खरीदी गई वस्तु मध्यवर्ती होती है।" },
+            { q: "3. पुस्तक मुद्रण (छपाई) उद्योग में 'मुद्रण मशीन' किस प्रकार की वस्तु है?", options: ["मध्यवर्ती वस्तु", "पूँजीगत वस्तु (Capital Good)", "गैर-टिकाऊ वस्तु", "मुफ़्त वस्तु"], answer: 1, exp: "मुद्रण मशीन दीर्घकाल तक अपना मूल स्वरूप बनाए रखती है; कागज़ मध्यवर्ती वस्तु है।" },
+            { q: "4. आयकर अधिनियम के तहत मूल्यह्रास पर कर-छूट केवल किन पर लागू होती है?", options: ["मध्यवर्ती वस्तुएँ", "पूँजीगत वस्तुएँ (स्थायी संपत्तियाँ)", "गैर-टिकाऊ वस्तुएँ", "उपहार"], answer: 1, exp: "मध्यवर्ती वस्तुएँ एक ही चक्र में खप जाती हैं; मूल्यह्रास केवल स्थायी संपत्तियों पर लगता है।" },
+            { q: "5. किसी व्यवसाय के लिए निम्न में से क्या एक 'देयता' (Liability) है?", options: ["नकद कोष", "पेटेंट", "बैंक ऋण (Bank Loan)", "मशीनरी"], answer: 2, exp: "बैंक ऋण, लेनदारों की बकाया राशि व देय कर देयताएँ हैं; पेटेंट, नकद व मशीनरी परिसंपत्तियाँ हैं।" },
+            { q: "6. निम्न में से कौन सी एक 'स्टॉक' (समय बिंदु) अवधारणा है?", options: ["आय", "व्यय", "मुद्रा आपूर्ति (Money Supply)", "मूल्यह्रास"], answer: 2, exp: "स्टॉक: संपत्ति, ऋण, भंडार, पूँजी, मुद्रा आपूर्ति। प्रवाह: आय, व्यय, भंडार परिवर्तन, मूल्यह्रास।" },
+            { q: "7. 1934 में GDP की आधुनिक अवधारणा किसने विकसित की?", options: ["जे. एम. कीन्स", "साइमन कुज़नेट्स (Simon Kuznets)", "एडम स्मिथ", "पी. सी. महालनोबिस"], answer: 1, exp: "रूसी-अमेरिकी अर्थशास्त्री साइमन कुज़नेट्स ने 1934 में GDP विकसित किया।" },
+            { q: "8. GDP में निम्न में से क्या कभी शामिल नहीं किया जाता?", options: ["भारत के अंदर विदेशी कंपनी का उत्पादन", "पुरानी वस्तुएँ (Second-hand)", "नई फ़ैक्ट्री मशीनरी", "सॉफ़्टवेयर सेवाएँ"], answer: 1, exp: "पुरानी वस्तुएँ पहले ही गिनी जा चुकी होती हैं, इसलिए दोबारा GDP में नहीं जोड़ी जातीं।" },
+            { q: "9. हरित जीडीपी (Green GDP) पारंपरिक GDP से क्या घटाने पर मिलता है?", options: ["कर व सब्सिडी", "पर्यावरणीय क्षरण लागत + प्राकृतिक संसाधन दोहन", "केवल मूल्यह्रास", "केवल आयात"], answer: 1, exp: "Green GDP = पारंपरिक GDP − (पर्यावरणीय क्षरण की लागत + प्राकृतिक संसाधनों के दोहन का मूल्य)।" },
+            { q: "10. सकल (Gross) से शुद्ध (Net) में जाने के लिए हम क्या करते हैं?", options: ["NFIA जोड़ते हैं", "मूल्यह्रास घटाते हैं (− Depreciation)", "NIT घटाते हैं", "निर्यात जोड़ते हैं"], answer: 1, exp: "सकल→शुद्ध = −मूल्यह्रास; घरेलू→राष्ट्रीय = +NFIA; MP→FC = −शुद्ध अप्रत्यक्ष कर।" },
+            { q: "11. आधिकारिक रूप से किसे 'राष्ट्रीय आय' (National Income) कहा जाता है?", options: ["GDP<sub>MP</sub>", "GNP<sub>MP</sub>", "NDP<sub>FC</sub>", "कारक लागत पर NNP (NNP<sub>FC</sub>)"], answer: 3, exp: "NNP<sub>FC</sub> को राष्ट्रीय आय कहा जाता है।" },
+            { q: "12. आधार मूल्य (Basic Price) किसके बराबर होता है?", options: ["FC + शुद्ध उत्पादन कर", "MP − मूल्यह्रास", "GDP + आयात", "NNP − जनसंख्या"], answer: 0, exp: "आधार मूल्य = FC + शुद्ध उत्पादन कर (उत्पादन कर − सब्सिडी)।" },
+            { q: "13. कौन सा GDP स्थिर कीमतों पर निकाला जाता है व मुद्रास्फीति समायोजित होता है?", options: ["नाममात्र GDP", "वास्तविक GDP (Real GDP)", "वर्तमान GDP", "हरित GDP"], answer: 1, exp: "वास्तविक GDP आधार वर्ष की स्थिर कीमतों पर मापा जाता है।" },
+            { q: "14. GDP अवस्फीतिकारक (Deflator) का सूत्र है:", options: ["वास्तविक / नाममात्र × 100", "(नाममात्र GDP / वास्तविक GDP) × 100", "GNP − GDP", "राष्ट्रीय आय / जनसंख्या"], answer: 1, exp: "इसे अंतर्निहित मूल्य अवस्फीति व मूल्य सूचकांक भी कहते हैं।" },
+            { q: "15. भारत में GDP गणना का वर्तमान आधार वर्ष (फरवरी 2026 से लागू) क्या है?", options: ["2017–2018", "2020–2021", "2022–2023", "2024–2025"], answer: 2, exp: "फरवरी 2026 में 2022–2023 आधार वर्ष ने पिछली 2011–2012 श्रृंखला का स्थान लिया।" },
+            { q: "16. 2026 तक क्रय शक्ति समता (PPP) में भारत का विश्व में कौन सा स्थान है?", options: ["पहला", "दूसरा", "तीसरा (3rd)", "पाँचवाँ"], answer: 2, exp: "GDP में 5वाँ व PPP में अमेरिका व चीन के बाद तीसरा स्थान।" },
+            { q: "17. यदि एक टोकरी USA में $1,000 व भारत में ₹20,000 की हो, तो PPP विनिमय दर होगी:", options: ["₹85 प्रति $1", "₹20 प्रति $1", "₹200 प्रति $1", "₹2 प्रति $1"], answer: 1, exp: "PPP दर = ₹20,000 / $1,000 = ₹20 प्रति $1।" },
+            { q: "18. पीएम-किसान नकद सहायता, छात्रवृत्ति व पेंशन किसके उदाहरण हैं?", options: ["पूँजी निर्माण", "हस्तांतरण भुगतान (Transfer Payments)", "मूल्यह्रास", "मध्यवर्ती वस्तुएँ"], answer: 1, exp: "हस्तांतरण भुगतान बिना वर्तमान उत्पादन के दिए जाते हैं और PI में जुड़ते हैं।" },
+            { q: "19. 'संभावित GDP − वास्तविक GDP' क्या कहलाता है?", options: ["हरित GDP", "मंदीकारी GDP (Recessionary GDP)", "नाममात्र GDP", "आधार मूल्य"], answer: 1, exp: "संभावित GDP − वास्तविक GDP = मंदीकारी GDP।" },
+            { q: "20. कारखाने व नई मशीनरी जैसी भौतिक संपत्तियाँ बनाने हेतु कुल निवेश कहलाता है:", options: ["सब्सिडी", "सकल घरेलू पूँजी निर्माण (GDCF)", "व्यक्तिगत आय", "देयता"], answer: 1, exp: "GDCF = किसी अवधि में भौतिक संपत्ति बनाने या बढ़ाने हेतु कुल घरेलू निवेश।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_economics_national_income_p2_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .eco-diagram-card, main .trick-box, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'National_Income_Part2_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
