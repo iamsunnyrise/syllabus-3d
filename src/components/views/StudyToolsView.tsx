@@ -2032,6 +2032,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 10 • Master Notes',
     chapterTag: 'Economics Masterclass',
     htmlFile: '/study-tools-ga/economics/monetary_policy.html',
+    htmlFileHi: '/study-tools-ga/economics/monetary_policy_hi.html',
     isInteractiveMasterChapter: true,
     quizAnchor: '#quick-quiz',
     keyPoints: [
