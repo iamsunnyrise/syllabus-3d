@@ -1573,6 +1573,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 01 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/stone_age.html',
+    htmlFileHi: '/study-tools-ga/history/stone_age_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/stone-age.jpg?v=2',
     quizAnchor: '#quick-quiz',
