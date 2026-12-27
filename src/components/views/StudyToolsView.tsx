@@ -1493,6 +1493,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 15 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/constitutional_non_constitutional_bodies.html',
+    htmlFileHi: '/study-tools-ga/polity/constitutional_non_constitutional_bodies_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/constitutional-bodies.jpg',
     quizAnchor: '#sec-quiz',

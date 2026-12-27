@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>संवैधानिक एवं गैर-संवैधानिक निकाय — हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-building-shield"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय राजव्यवस्था • संवैधानिक एवं गैर-संवैधानिक निकाय</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">संवैधानिक एवं गैर-संवैधानिक निकाय <span class="text-gold text-sm font-semibold">(Watchdogs)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/polity/constitutional_non_constitutional_bodies.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="ECI, UPSC, 16वां FC, NITI, ED..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="नोट्स प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>नोट मोड चालू (ON):</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-cream leading-tight">
+                        संवैधानिक एवं <span class="text-gold underline decoration-olive">गैर-संवैधानिक</span> निकाय
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">सम्पूर्ण हिन्दी मास्टर नोट्स (अंग्रेजी मुख्य शब्दावली सहित):</strong> <strong class="text-gold">ECI (अनु. 324–329)</strong>, सेवाएँ एवं <strong class="text-gold">UPSC / SPSC / JPSC (308–323)</strong>, <strong class="text-gold">16वां वित्त आयोग (2026–31)</strong>, <strong class="text-gold">GST परिषद (279A)</strong>, <strong class="text-gold">NCSC / NCST / NCBC</strong>, <strong class="text-gold">CAG (148–151, 279)</strong>, महान्यायवादी व महाधिवक्ता, <strong class="text-gold">NHRC / SHRC, CIC, CVC, लोकपाल एवं लोकायुक्त, NCW, UGC, NIA</strong>, <strong class="text-gold">CBI, विधि आयोग, नीति आयोग एवं ED</strong>!
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>12</strong> मॉड्यूल</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>2</strong> तुलनात्मक तालिकाएँ</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>30</strong> SSC PYQ प्रश्न</div>
+                        <a href="/study-tools-ga/polity/constitutional_non_constitutional_bodies.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark font-extrabold border-2 border-cream hover:bg-cream transition inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-language"></i> English में पढ़ें →
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-80 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">प्रमुख वर्तमान पदाधिकारी <span class="hi-term">(Officeholders)</span></span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">CEC: <strong>ज्ञानेश कुमार (26वें)</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">CAG: <strong>के. संजय मूर्ति</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">16वां वित्त आयोग: <strong>डॉ. अरविंद पनगढ़िया</strong></div>
+                    </div>
+                    <a href="#sec-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> 30 अभ्यास प्रश्न हल करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित नेविगेशन <span class="hi-term">(Quick Navigation Hub)</span></span><h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> सभी विषय एक नज़र में</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">12 मॉड्यूल • 5 आरेख • 2 तालिकाएँ • 30 प्रश्न</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">वर्गीकरण एवं ECI (324–329)</strong><p class="text-olive mt-1">EPIC 1993, 61वां CA</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">सेवाएँ (अनु. 308–314)</strong><p class="text-olive mt-1">AIS, 28वां CA व RS 2/3</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">UPSC / SPSC / JPSC</strong><p class="text-olive mt-1">अनु. 315–323 व निष्कासन</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">वित्त आयोग (280–281)</strong><p class="text-olive mt-1">16वां FC व फरवरी 2026 रिपोर्ट</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">GST परिषद (अनु. 279A)</strong><p class="text-olive mt-1">33 सदस्य व 3/4 बहुमत</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">NCSC, NCST एवं NCBC</strong><p class="text-olive mt-1">65वां, 89वां व 102वां CA</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">CAG (148–151) एवं AG</strong><p class="text-olive mt-1">CGA, अनु. 76 व अनु. 165</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">NHRC एवं SHRC (1993)</strong><p class="text-olive mt-1">6-सदस्यीय समिति व 70 वर्ष</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">CIC, CVC एवं लोकपाल</strong><p class="text-olive mt-1">2005, 2003 व 2013 अधिनियम</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-dark">NCW, UGC एवं NIA</strong><p class="text-olive mt-1">1992, 1956 व 2008 अधिनियम</p></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">11</span><strong class="text-dark">CBI एवं विधि आयोग</strong><p class="text-olive mt-1">DSPE 1946 व 23वें अध्यक्ष</p></button>
+                <button onclick="jumpToTopic('topic-12')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">12</span><strong class="text-gold">नीति आयोग, ED + 30 MCQ</strong><p class="text-cream/80 mt-1">FEMA, PMLA व FEOA 2018</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: 3 BODY TYPES & ELECTION COMMISSION (324–329) -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">वर्गीकरण एवं भाग XV • अनुच्छेद 324–329</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">निकायों के 3 प्रकार एवं भारत निर्वाचन आयोग <span class="hi-term">(Election Commission of India)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 01: 3 TYPES OF BODIES -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> आरेख 01 • भारतीय सार्वजनिक निकायों का वर्गीकरण</span>
+                <svg viewBox="0 0 680 94" class="pol-diagram-svg" role="img" aria-label="संवैधानिक निकाय संविधान के अनुच्छेद में उल्लिखित; वैधानिक निकाय संसद के कानून द्वारा निर्मित; गैर-वैधानिक या कार्यकारी निकाय सरकारी प्रस्ताव द्वारा निर्मित">
+                    <rect x="0" y="0" width="680" height="94" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="70" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/>
+                        <text x="118" y="32" font-size="8.2" font-weight="800" fill="#FDE68A">संवैधानिक निकाय (Constitutional)</text>
+                        <text x="118" y="49" font-size="6.8" fill="#FAEED9">संविधान के किसी अनुच्छेद में उल्लेख</text>
+                        <text x="118" y="66" font-size="6.2" font-weight="700" fill="#86EFAC">ECI • UPSC • वित्त आयोग • GST • CAG • AG</text>
+
+                        <rect x="236" y="12" width="208" height="70" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="340" y="32" font-size="8.2" font-weight="800" fill="#0369A1">वैधानिक / सांविधिक (Statutory)</text>
+                        <text x="340" y="49" font-size="6.8" fill="#38370D">संसद/विधानमंडल के कानून द्वारा निर्मित</text>
+                        <text x="340" y="66" font-size="6.2" font-weight="700" fill="#0369A1">NHRC • CVC • CIC • लोकपाल • UGC • NIA</text>
+
+                        <rect x="458" y="12" width="208" height="70" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="562" y="32" font-size="8.2" font-weight="800" fill="#047857">गैर-वैधानिक / कार्यकारी (Executive)</text>
+                        <text x="562" y="49" font-size="6.8" fill="#38370D">कार्यकारी/सरकार के प्रस्ताव द्वारा निर्मित</text>
+                        <text x="562" y="66" font-size="6.2" font-weight="700" fill="#047857">नीति आयोग • विधि आयोग • CBI • ED</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>भाग XV (अनुच्छेद 324–329):</strong> स्थायी एवं स्वतंत्र निकाय; स्थापना: <strong class="quiz-item">25 जनवरी, 1950</strong> <em>(*राष्ट्रीय मतदाता दिवस; पुराने अंग्रेज़ी नोट में 26 जनवरी छपा था)</em>।</p>
+                    <p>• <strong>चुनाव क्षेत्राधिकार:</strong> लोकसभा, राज्यसभा, विधानसभा, विधान परिषद, राष्ट्रपति व उपराष्ट्रपति चुनाव — <strong>पंचायत व नगरपालिका चुनावों के लिए नहीं!</strong></p>
+                    <p>• <strong>मतदाता फोटो पहचान पत्र <span class="hi-term">(EPIC)</span>:</strong> <strong class="quiz-item">1993</strong> में शुरू। • <strong>61वां संशोधन (1988):</strong> मतदान आयु <strong>21 → 18 वर्ष</strong>।</p>
+                    <p>• <strong>संरचना:</strong> <strong>मुख्य चुनाव आयुक्त <span class="hi-term">(CEC)</span> + 2 चुनाव आयुक्त</strong> (राष्ट्रपति द्वारा निर्धारित)। मूलतः एकल-सदस्यीय; <strong>1989</strong> में पहली बार बहु-सदस्यीय व <strong>1 अक्टूबर, 1993</strong> से स्थायी रूप से बहु-सदस्यीय।</p>
+                    <p>• <strong>पदावधि व नियुक्ति:</strong> CEC व अन्य चुनाव आयुक्त: <strong>6 वर्ष या 65 वर्ष की आयु</strong> तक; नियुक्ति <strong>राष्ट्रपति</strong> द्वारा; उसी पद पर <strong>पुनर्नियुक्ति नहीं</strong>।</p>
+                    <p>• <strong>हटाना व वेतन:</strong> CEC को SC न्यायाधीश की प्रक्रिया के समान राष्ट्रपति द्वारा; अन्य ECs को CEC की सलाह पर राष्ट्रपति द्वारा। वेतन: <strong>SC न्यायाधीश के समान</strong>। कृत्यों की प्रकृति: <em>प्रशासनिक, सलाहकार व अर्ध-न्यायिक</em>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <div class="p-2.5 rounded-lg bg-gold/20 border border-dark text-xs font-bold mb-2">
+                        प्रथम CEC: <strong>सुकुमार सेन</strong> • वर्तमान CEC (26वें): <strong class="quiz-item">ज्ञानेश कुमार</strong>
+                    </div>
+                    <p>• <strong>अनुच्छेद 324:</strong> चुनावों का अधीक्षण, निर्देशन व नियंत्रण (<strong>19वां संशोधन, 1966</strong> द्वारा चुनाव न्यायाधिकरणों की व्यवस्था समाप्त)।</p>
+                    <p>• <strong>अनुच्छेद 325:</strong> धर्म, मूलवंश, जाति या लिंग के आधार पर मतदाता सूची में अयोग्यता/भेदभाव नहीं।</p>
+                    <p>• <strong>अनुच्छेद 326:</strong> <strong>वयस्क मताधिकार <span class="hi-term">(Adult Suffrage)</span></strong> पर चुनाव; जनप्रतिनिधित्व अधिनियम <span class="hi-term">(RPA)</span>।</p>
+                    <p>• <strong>अनुच्छेद 327:</strong> विधानमंडलों के चुनावों पर कानून बनाने की संसद की शक्ति। • <strong>अनुच्छेद 328:</strong> राज्य विधानमंडल की संबंधित शक्ति।</p>
+                    <p>• <strong>अनुच्छेद 329:</strong> चुनावी मामलों में <strong>न्यायालयों के हस्तक्षेप पर रोक</strong>।</p>
+                    <p class="p-2 rounded bg-olive/10 border border-olive text-xs"><strong>समान शक्तियाँ:</strong> CEC और अन्य दो ECs की शक्तियाँ बिल्कुल समान हैं; CEC के पास <strong>कोई वीटो शक्ति नहीं</strong> — मतभेद पर निर्णय केवल <strong>बहुमत <span class="hi-term">(Majority)</span></strong> से होता है।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: PART XIV CH I — SERVICES (ART 308–314) -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग XIV, अध्याय I • अनुच्छेद 308–314</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">संघ एवं राज्यों के अधीन सेवाएँ <span class="hi-term">(Services &amp; All India Services)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>अनुच्छेद 308:</strong> भाग XIV के लिए <em>“राज्य”</em> शब्द की परिभाषा।</p>
+                    <p>• <strong>अनुच्छेद 309:</strong> संघ या राज्य की सेवा करने वाले व्यक्तियों की भर्ती व सेवा की शर्तें।</p>
+                    <p>• <strong>अनुच्छेद 310:</strong> पद का कार्यकाल <span class="hi-term">(Tenure of Office)</span>।</p>
+                    <p>• <strong>अनुच्छेद 311:</strong> नागरिक क्षमताओं में नियोजित व्यक्तियों को बर्खास्त करना, पद से हटाना या रैंक में कम करना।</p>
+                    <p>• <strong>अनुच्छेद 313:</strong> संक्रमणकालीन प्रावधान <span class="hi-term">(Transitional Provisions)</span>।</p>
+                    <p>• <strong>अनुच्छेद 314:</strong> कुछ सेवाओं के मौजूदा अधिकारियों के संरक्षण हेतु — <strong class="quiz-item">28वें संशोधन अधिनियम, 1972</strong> द्वारा पूर्णतः <strong>निरस्त <span class="hi-term">(Repealed)</span></strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold space-y-1.5">
+                    <strong class="text-gold block">अनुच्छेद 312 — अखिल भारतीय सेवाएँ <span class="hi-term">(AIS • एकात्मक लक्षण)</span></strong>
+                    <p>• <strong>3 कार्यरत अखिल भारतीय सेवाएँ:</strong> <strong>IAS</strong> (भारतीय प्रशासनिक सेवा), <strong>IPS</strong> (भारतीय पुलिस सेवा) और <strong>IFoS</strong> (भारतीय वन सेवा)।</p>
+                    <p>• <strong>अनुच्छेद 312A</strong> (<strong>28वां संशोधन, 1972</strong>): कुछ सेवाओं के अधिकारियों की सेवा शर्तों में बदलाव या रद्द करने की संसद की शक्ति।</p>
+                    <p>• <strong>नई AIS के सृजन की प्रक्रिया (उदा. प्रस्तावित ‘अखिल भारतीय न्यायिक सेवा’):</strong> शुरुआत <strong>केवल राज्यसभा</strong> द्वारा — (1) <em>राष्ट्रीय हित <span class="hi-term">(National Interest)</span></em> में विशेष प्रस्ताव, (2) उपस्थित व मतदान करने वाले सदस्यों का <strong>दो-तिहाई (2/3) बहुमत</strong>, (3) इसके पश्चात् <strong>संसद द्वारा साधारण कानून</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: UPSC, SPSC & JPSC (ART 315–323) -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग XIV, अध्याय II • अनुच्छेद 315–323</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">लोक सेवा आयोग: UPSC, SPSC एवं JPSC <span class="hi-term">(Public Service Commissions)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark space-y-1.5">
+                    <strong>UPSC (संवैधानिक निकाय)</strong>
+                    <p>• <em>“योग्यता प्रणाली का प्रहरी” <span class="hi-term">(Watchdog of Merit System)</span></em>। संपूर्ण व्यय <strong>भारत की संचित निधि</strong> पर भारित।<br>• संरचना: राष्ट्रपति के विवेक पर। अर्हता: <strong>1/2 सदस्यों</strong> को ≥10 वर्ष सरकारी पद का अनुभव।<br>• कार्यकाल: <strong class="quiz-item">6 वर्ष या 65 वर्ष</strong>। सदस्य बाद में UPSC/SPSC अध्यक्ष बन सकते हैं (उदा. <em>डॉ. मनोज सोनी, प्रो. प्रदीप कुमार जोशी</em>)। रिपोर्ट → <strong>राष्ट्रपति → संसद</strong>।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700 space-y-1.5">
+                    <strong>SPSC (संवैधानिक निकाय)</strong>
+                    <p>• कार्यकाल: <strong class="quiz-item">6 वर्ष या 62 वर्ष</strong>।<br>• नियुक्ति: <strong>राज्यपाल</strong> द्वारा; किंतु पद से हटाने का अधिकार केवल <strong>राष्ट्रपति</strong> के पास।<br>• अर्हता: 1/2 सदस्यों को ≥10 वर्ष सरकारी पद। रिपोर्ट → <strong>राज्यपाल → राज्य विधानमंडल</strong>।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-600 space-y-1.5">
+                    <strong>JPSC (वैधानिक निकाय!)</strong>
+                    <p>• उदा. <strong>पंजाब पुनर्गठन अधिनियम, 1966</strong> (पंजाब व हरियाणा हेतु संयुक्त आयोग)।<br>• कार्यकाल: <strong>6 वर्ष या 62 वर्ष</strong>। नियुक्ति व पदमुक्ति दोनों <strong>राष्ट्रपति</strong> द्वारा।<br>• <strong>विशेष तथ्य:</strong> अपनी वार्षिक रिपोर्ट राष्ट्रपति को नहीं, बल्कि <strong>संबंधित राज्यों के राज्यपालों</strong> को सौंपता है!</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 02: ART 317 REMOVAL GROUNDS -->
+            <div class="pol-diagram-card mb-3">
+                <span class="pol-diagram-title"><i class="fa-solid fa-gavel text-gold"></i> आरेख 02 • अनुच्छेद 317 — राष्ट्रपति द्वारा लोक सेवा आयोग के सदस्य को हटाने के 4 आधार</span>
+                <svg viewBox="0 0 680 96" class="pol-diagram-svg" role="img" aria-label="अनुच्छेद 317 हटाने के 4 आधार: दिवालिया, लाभ का पद, मानसिक या शारीरिक अक्षमता, सर्वोच्च न्यायालय की जाँच द्वारा कदाचार">
+                    <rect x="0" y="0" width="680" height="96" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="12" width="156" height="72" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/><text x="90" y="33" font-size="8.6" font-weight="800" fill="#B91C1C">01. दिवालिया</text><text x="90" y="51" font-size="6.8" font-weight="700" fill="#38370D">दिवालिया पाया जाए</text><text x="90" y="67" font-size="6" fill="#655602">(Adjudged Insolvent)</text>
+                        <rect x="178" y="12" width="156" height="72" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/><text x="256" y="33" font-size="8.6" font-weight="800" fill="#92400E">02. लाभ का पद</text><text x="256" y="51" font-size="6.8" font-weight="700" fill="#38370D">कोई लाभ का पद धारण करे</text><text x="256" y="67" font-size="6" fill="#655602">(Office of Profit)</text>
+                        <rect x="344" y="12" width="156" height="72" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/><text x="422" y="33" font-size="8.6" font-weight="800" fill="#0369A1">03. अक्षमता</text><text x="422" y="51" font-size="6.7" font-weight="700" fill="#38370D">मानसिक/शारीरिक अक्षम</text><text x="422" y="67" font-size="6" fill="#655602">(Infirmity of Mind/Body)</text>
+                        <rect x="510" y="12" width="158" height="72" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="589" y="33" font-size="8.6" font-weight="800" fill="#FDE68A">04. कदाचार</text><text x="589" y="51" font-size="6.5" font-weight="700" fill="#FAEED9">SC जाँच बोर्ड की सिफारिश</text><text x="589" y="67" font-size="6" fill="#86EFAC">(SC Enquiry • Misbehaviour)</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark text-xs sm:text-sm">
+                <strong>अनुच्छेद 315–323 त्वरित सूची:</strong> <strong>315</strong> संघ व राज्यों हेतु लोक सेवा आयोग • <strong>316</strong> नियुक्ति व कार्यकाल • <strong>317</strong> हटाना व निलंबन • <strong>318</strong> सेवा शर्त नियम • <strong>319</strong> सेवानिवृत्ति के बाद पद धारण पर प्रतिबंध • <strong>320</strong> कार्य • <strong>321</strong> कार्यों का विस्तार • <strong>322</strong> खर्च • <strong>323</strong> वार्षिक रिपोर्ट।
+            </div>
+        </section>
+
+        <!-- MODULE 04: FINANCE COMMISSION (ART 280–281) -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">अर्ध-न्यायिक निकाय • अनुच्छेद 280–281</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">वित्त आयोग एवं 16वां वित्त आयोग रिपोर्ट (फरवरी 2026) <span class="hi-term">(Finance Commission)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>अनुच्छेद 280:</strong> अर्ध-न्यायिक <span class="hi-term">(Quasi-judicial)</span> निकाय • <strong>अध्यक्ष + 4 सदस्य</strong> (प्रत्येक 5 वर्ष में राष्ट्रपति द्वारा गठित; संसद योग्यता तय करती है; सदस्य <strong>पुनर्नियुक्ति हेतु पात्र</strong>)। <em>“राजकोषीय संघवाद के संतुलन चक्र”</em> के रूप में प्रसिद्ध। सिफारिशें <strong>बाध्यकारी नहीं</strong> हैं।</p>
+                    <p>• <strong>योग्यताएँ:</strong> अध्यक्ष = सार्वजनिक मामलों में अनुभवी; सदस्य = HC न्यायाधीश/योग्यता, सरकारी वित्त व खातों का ज्ञान, वित्तीय प्रशासन का अनुभव, या अर्थशास्त्र का विशेष ज्ञान।</p>
+                    <p>• <strong>अनुच्छेद 281:</strong> केंद्रीय वित्त आयोग की रिपोर्ट राष्ट्रपति को → संसद में प्रस्तुति। <strong>राज्य वित्त आयोग (अनु. 243-I व 243-Y):</strong> 73वें व 74वें संशोधन द्वारा → राज्यपाल → राज्य विधानमंडल।</p>
+                    <p>• <strong>ऊर्ध्वाधर वितरण <span class="hi-term">(Vertical Devolution)</span>:</strong> केंद्र व राज्यों के बीच विभाज्य करों का बंटवारा — 14वें वित्त आयोग में <strong>42%</strong> → 15वें में <strong class="quiz-item">41%</strong> (J&amp;K और लद्दाख नए UT बनने के कारण 1% कम)। <strong>क्षैतिज वितरण <span class="hi-term">(Horizontal Devolution)</span>:</strong> राज्यों के बीच आपसी बंटवारा।</p>
+                </div>
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <!-- TABLE 1: FINANCE COMMISSIONS -->
+                    <div class="overflow-x-auto rounded-xl border-2 border-olive">
+                        <table class="w-full text-xs text-left">
+                            <thead class="bg-dark text-gold">
+                                <tr><th class="p-2.5">वित्त आयोग <span class="hi-term">(Finance Commission)</span></th><th class="p-2.5">अध्यक्ष <span class="hi-term">(Chairperson)</span></th></tr>
+                            </thead>
+                            <tbody class="divide-y divide-olive/40 bg-cream">
+                                <tr><td class="p-2 font-bold">प्रथम वित्त आयोग (1951)</td><td class="p-2">के. सी. नियोगी</td></tr>
+                                <tr><td class="p-2 font-bold">14वां वित्त आयोग</td><td class="p-2">वाई. वी. रेड्डी</td></tr>
+                                <tr><td class="p-2 font-bold">15वां वित्त आयोग</td><td class="p-2">एन. के. सिंह</td></tr>
+                                <tr class="bg-gold/25"><td class="p-2 font-extrabold">16वां वित्त आयोग (2026–31)</td><td class="p-2 font-extrabold">डॉ. अरविंद पनगढ़िया</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark text-xs space-y-1">
+                        <strong class="block">16वें वित्त आयोग के सदस्य:</strong>
+                        <p>• <strong>अजय नारायण झा</strong> • <strong>एनी जॉर्ज मैथ्यू</strong> • <strong>डॉ. मनोज पांडा</strong> • <strong>डॉ. सौम्या कांति घोष (अंशकालिक)</strong></p>
+                    </div>
+                </div>
+            </div>
+            <!-- DIAGRAM 03: 16TH FC HORIZONTAL DEVOLUTION -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-chart-pie text-gold"></i> आरेख 03 • 16वें वित्त आयोग के क्षैतिज वितरण मानदंड (फरवरी 2026 रिपोर्ट • कुल 100%)</span>
+                <svg viewBox="0 0 680 100" class="pol-diagram-svg" role="img" aria-label="16वां वित्त आयोग मानदंड: आय का अंतर 42.5%, जनसंख्या 2011 17.5%, क्षेत्रफल 10%, जनसांख्यिकीय प्रदर्शन 10%, वन व पारिस्थितिकी 10%, GDP में योगदान 10%, कर व राजकोषीय प्रयास 0% हटाया गया">
+                    <rect x="0" y="0" width="680" height="100" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="10" y="13" width="122" height="74" rx="7" fill="#38370D" stroke="#E1A837"/><text x="71" y="38" font-size="11.5" font-weight="800" fill="#86EFAC">42.5%</text><text x="71" y="56" font-size="6.7" font-weight="700" fill="#FDE68A">आय का अंतर</text><text x="71" y="71" font-size="5.8" fill="#FAEED9">(Income Distance)</text>
+                        <rect x="137" y="13" width="96" height="74" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="185" y="38" font-size="11" font-weight="800" fill="#0369A1">17.5%</text><text x="185" y="56" font-size="6.7" font-weight="700" fill="#38370D">जनसंख्या</text><text x="185" y="71" font-size="5.8" fill="#655602">(2011)</text>
+                        <rect x="238" y="13" width="84" height="74" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="280" y="38" font-size="11" font-weight="800" fill="#047857">10%</text><text x="280" y="57" font-size="6.8" font-weight="700" fill="#38370D">क्षेत्रफल</text><text x="280" y="71" font-size="5.8" fill="#655602">(Area)</text>
+                        <rect x="327" y="13" width="84" height="74" rx="7" fill="#FEF3C7" stroke="#B45309"/><text x="369" y="38" font-size="11" font-weight="800" fill="#92400E">10%</text><text x="369" y="55" font-size="6.1" font-weight="700" fill="#38370D">जनसांख्यिकीय</text><text x="369" y="69" font-size="6.1" font-weight="700" fill="#38370D">प्रदर्शन</text>
+                        <rect x="416" y="13" width="84" height="74" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="458" y="38" font-size="11" font-weight="800" fill="#047857">10%</text><text x="458" y="55" font-size="6.2" font-weight="700" fill="#38370D">वन एवं</text><text x="458" y="69" font-size="6.2" font-weight="700" fill="#38370D">पारिस्थितिकी</text>
+                        <rect x="505" y="13" width="84" height="74" rx="7" fill="#F3E8FF" stroke="#7C3AED"/><text x="547" y="38" font-size="11" font-weight="800" fill="#7C3AED">10%</text><text x="547" y="55" font-size="6.2" font-weight="700" fill="#38370D">GDP में</text><text x="547" y="69" font-size="6.2" font-weight="700" fill="#38370D">योगदान</text>
+                        <rect x="594" y="13" width="76" height="74" rx="7" fill="#FEE2E2" stroke="#B91C1C"/><text x="632" y="38" font-size="11" font-weight="800" fill="#B91C1C">0%</text><text x="632" y="55" font-size="5.6" font-weight="700" fill="#B91C1C">कर व राजकोषीय</text><text x="632" y="69" font-size="5.5" font-weight="800" fill="#B91C1C">हटा दिया गया</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 05: GST COUNCIL (ART 279A) -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">अप्रत्यक्ष कर मंच • 101वां संविधान संशोधन (2016)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">GST परिषद <span class="hi-term">(GST Council • Article 279A)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• केंद्र और राज्य का संयुक्त मंच; अध्यक्ष: <strong>केंद्रीय वित्त मंत्री</strong>।</p>
+                    <p>• कुल <strong class="quiz-item">33 सदस्य</strong>: <strong>2 केंद्र से</strong> — श्रीमती <strong>निर्मला सीतारमण</strong> (केंद्रीय वित्त मंत्री एवं अध्यक्ष) व श्री <strong>पंकज चौधरी</strong> (केंद्रीय वित्त राज्य मंत्री) + <strong>31 राज्यों/UTs से</strong> (सभी <strong>28 राज्य</strong> + विधानसभा वाले 3 केंद्र शासित प्रदेश: <strong>दिल्ली, पुडुचेरी एवं जम्मू-कश्मीर</strong>)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/20 border-2 border-dark space-y-1.5">
+                    <p>• निर्णय प्रक्रिया: उपस्थित व मतदान करने वाले सदस्यों के भारित मतों के <strong class="quiz-item">3/4 (75%) बहुमत</strong> से निर्णय।</p>
+                    <p>• मत भार <span class="hi-term">(Weightage)</span>: <strong>केंद्र का भार = 1/3</strong> | <strong>सभी राज्यों का संयुक्त भार = 2/3</strong> (सहकारी संघवाद सुनिश्चित)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: NCSC, NCST & NCBC -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">सामाजिक न्याय आयोग • अनुच्छेद 338, 338A एवं 338B</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">राष्ट्रीय आयोग: NCSC, NCST एवं NCBC</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">NCSC (अनु. 338) एवं NCST (अनु. 338A)</strong>
+                    <p>• मूलतः अनु. 338 में एक विशेष अधिकारी था। <strong>65वां संशोधन (1990):</strong> बहु-सदस्यीय आयोग। <strong class="quiz-item">89वां संशोधन (2003):</strong> <strong>NCSC (अनु. 338)</strong> और <strong>NCST (अनु. 338A)</strong> में विभाजित।</p>
+                    <p>• <strong>संरचना:</strong> अध्यक्ष + उपाध्यक्ष + 3 सदस्य (<strong>कुल 5</strong>; राष्ट्रपति द्वारा नियुक्त)। कार्यकाल: <strong>3 वर्ष</strong>। शक्तियाँ: <strong>दीवानी न्यायालय <span class="hi-term">(Civil Court)</span></strong> की शक्तियाँ एवं <em>स्वतः संज्ञान <span class="hi-term">(Suo Moto Cognizance)</span></em> का अधिकार (समन जारी करना व दस्तावेज़ तलब करना)।</p>
+                    <p>• <strong>अनुच्छेद 338(10):</strong> NCSC ही <strong>‘आंग्ल-भारतीय’ <span class="hi-term">(Anglo-Indian)</span></strong> समुदाय के अधिकारों की भी जाँच व निगरानी करेगा।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">राष्ट्रीय पिछड़ा वर्ग आयोग <span class="hi-term">(NCBC • अनुच्छेद 338B)</span></strong>
+                    <p>• स्थापना: <strong>1993</strong> (<strong>मंडल मामला, 1992</strong> के निर्देश पर मूलतः वैधानिक निकाय)।</p>
+                    <p>• संवैधानिक दर्जा: <strong class="quiz-item">102वां संविधान संशोधन अधिनियम (2018)</strong> द्वारा अनुच्छेद 338B के अंतर्गत पूर्ण संवैधानिक निकाय।</p>
+                    <p>• <strong>संरचना:</strong> 5 सदस्य (अध्यक्ष + उपाध्यक्ष + 3 सदस्य; राष्ट्रपति द्वारा नियुक्त)। कार्यकाल: <strong>3 वर्ष</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: CAG (148–151, 279) & AG/ADV. GEN. -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">लेखा परीक्षा एवं विधि अधिकारी • भाग V अध्याय V</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">CAG (अनु. 148–151, 279), महान्यायवादी (76) एवं महाधिवक्ता (165)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>CAG (अनुच्छेद 148–151):</strong> एकल-सदस्यीय; भारतीय लेखापरीक्षा एवं लेखा विभाग के प्रमुख; <em>“लोक वित्त के संरक्षक” <span class="hi-term">(Guardian of Public Finance)</span></em>। डॉ. <strong>बी. आर. अंबेडकर:</strong> <em>“संविधान के अधीन सबसे महत्वपूर्ण अधिकारी”</em>। <strong>लोक लेखा समिति <span class="hi-term">(PAC)</span></strong> के मार्गदर्शक व दार्शनिक।</p>
+                    <p>• नियुक्ति: <strong>राष्ट्रपति</strong> • पदावधि: <strong>6 वर्ष या 65 वर्ष</strong> • हटाना: SC न्यायाधीश के समान • सेवानिवृत्ति पश्चात् किसी सरकारी पद पर <strong>पुनर्नियुक्ति नहीं</strong>।</p>
+                    <p>• प्रथम CAG: <strong>वी. नरहरि राव</strong> • वर्तमान CAG: <strong class="quiz-item">के. संजय मूर्ति</strong>।</p>
+                    <p>• <strong>42वां संशोधन:</strong> केंद्र के खातों का संकलन <strong>CGA <span class="hi-term">(Controller General of Accounts)</span></strong> करता है; राज्यों के खातों का संकलन व रखरखाव आज भी <strong>CAG</strong> (Accountant General के माध्यम से) करता है।</p>
+                    <p>• <strong>148</strong> पद/वेतन • <strong>149</strong> कर्तव्य व शक्तियाँ (केंद्र, राज्य व विधानसभा वाले UT की संचित निधि ऑडिट) • <strong>150</strong> खातों का प्रारूप • <strong>151(1)</strong> संघ रिपोर्ट → राष्ट्रपति / <strong>151(2)</strong> राज्य रिपोर्ट → राज्यपाल • <strong>279</strong> कर की शुद्ध प्राप्तियों का प्रमाण-पत्र (अंतिम!)।</p>
+                </div>
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-4 rounded-xl border border-olive space-y-1">
+                        <strong>भारत का महान्यायवादी <span class="hi-term">(Attorney-General • अनुच्छेद 76)</span></strong>
+                        <p>• भारत का सर्वोच्च कानून अधिकारी • <strong>राष्ट्रपति द्वारा नियुक्त</strong> • सर्वोच्च न्यायालय का न्यायाधीश बनने योग्य • <strong>सॉलिसिटर जनरल <span class="hi-term">(गैर-संवैधानिक पद)</span></strong> द्वारा सहायता प्राप्त।</p>
+                    </div>
+                    <div class="sub-card p-4 rounded-xl border border-olive space-y-1">
+                        <strong>राज्य के महाधिवक्ता <span class="hi-term">(Advocate General • अनुच्छेद 165)</span></strong>
+                        <p>• <strong>राज्यपाल द्वारा नियुक्त</strong> • उच्च न्यायालय का न्यायाधीश बनने योग्य • राज्य सरकार को कानूनी मामलों पर सलाह देता है।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: NHRC & SHRC (STATUTORY, 1993) -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">वैधानिक (सांविधिक) निकाय • मानवाधिकार संरक्षण अधिनियम, 1993</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">राष्ट्रीय एवं राज्य मानवाधिकार आयोग <span class="hi-term">(NHRC &amp; SHRC)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 space-y-1.5">
+                    <strong class="text-dark block">NHRC — “मानवाधिकारों के प्रहरी”</strong>
+                    <p>• संरचना: <strong>अध्यक्ष</strong> (सेवानिवृत्त CJI या SC न्यायाधीश) + <strong>5 पूर्णकालिक सदस्य</strong>।</p>
+                    <p>• पदावधि: <strong class="quiz-item">3 वर्ष या 70 वर्ष की आयु</strong> (पुनर्नियुक्ति के पात्र)। वर्तमान अध्यक्ष: <strong class="quiz-item">न्यायमूर्ति वी. रामासुब्रमण्यम</strong>।</p>
+                    <p>• <strong>6-सदस्यीय समिति (राष्ट्रपति द्वारा नियुक्त):</strong> प्रधानमंत्री • लोकसभा अध्यक्ष • राज्यसभा उपसभापति • केंद्रीय गृह मंत्री • लोकसभा विपक्ष नेता • राज्यसभा विपक्ष नेता।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">SHRC — राज्य मानवाधिकार आयोग</strong>
+                    <p>• संरचना: <strong>अध्यक्ष</strong> (सेवानिवृत्त मुख्य न्यायाधीश या HC न्यायाधीश) + <strong>2 अन्य सदस्य (कुल 3)</strong>।</p>
+                    <p>• कार्यकाल: <strong>3 वर्ष या 70 वर्ष</strong> (पुनर्नियुक्ति पात्र; केंद्र/राज्य में अन्य रोजगार हेतु अपात्र)।</p>
+                    <p>• <strong>6-सदस्यीय समिति (राज्यपाल द्वारा नियुक्त):</strong> CM • राज्य गृह मंत्री • विधानसभा अध्यक्ष • विधानसभा विपक्ष नेता • विधान परिषद सभापति • विधान परिषद विपक्ष नेता। <strong>निष्कासन: केवल <span class="quiz-item">राष्ट्रपति</span> द्वारा (राज्यपाल द्वारा नहीं!)</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: CIC, CVC, LOKPAL & LOKAYUKTA -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पारदर्शिता एवं भ्रष्टाचार निरोधक निकाय</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">CIC (2005), CVC (2003), लोकपाल एवं लोकायुक्त (2013)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 04: STATUTORY TENURES -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-clock text-gold"></i> आरेख 04 • प्रमुख वैधानिक निगरानी निकायों की पदावधि तुलना</span>
+                <svg viewBox="0 0 680 90" class="pol-diagram-svg" role="img" aria-label="NHRC SHRC 3 वर्ष 70 आयु, CIC 3 या मूल 5 वर्ष 65 आयु, CVC 4 वर्ष 65 आयु, लोकपाल 5 वर्ष 70 आयु, लोकायुक्त 5 वर्ष 65 आयु">
+                    <rect x="0" y="0" width="680" height="90" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="10" y="12" width="126" height="66" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="73" y="33" font-size="7.6" font-weight="800" fill="#0369A1">NHRC / SHRC</text><text x="73" y="52" font-size="8.6" font-weight="800" fill="#38370D">3 वर्ष / 70</text><text x="73" y="67" font-size="6" fill="#655602">PHRA, 1993</text>
+                        <rect x="143" y="12" width="126" height="66" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="206" y="33" font-size="7.6" font-weight="800" fill="#047857">CIC</text><text x="206" y="52" font-size="8.6" font-weight="800" fill="#38370D">3* वर्ष / 65</text><text x="206" y="67" font-size="6" fill="#655602">RTI 2005 (मूल 5*)</text>
+                        <rect x="276" y="12" width="126" height="66" rx="7" fill="#FEF3C7" stroke="#B45309"/><text x="339" y="33" font-size="7.6" font-weight="800" fill="#92400E">CVC</text><text x="339" y="52" font-size="8.6" font-weight="800" fill="#38370D">4 वर्ष / 65</text><text x="339" y="67" font-size="6" fill="#655602">CVC एक्ट, 2003</text>
+                        <rect x="409" y="12" width="126" height="66" rx="7" fill="#38370D" stroke="#E1A837"/><text x="472" y="33" font-size="7.6" font-weight="800" fill="#FDE68A">लोकपाल</text><text x="472" y="52" font-size="8.6" font-weight="800" fill="#86EFAC">5 वर्ष / 70</text><text x="472" y="67" font-size="6" fill="#FAEED9">अधि. 2013 • 2014</text>
+                        <rect x="542" y="12" width="128" height="66" rx="7" fill="#F3E8FF" stroke="#7C3AED"/><text x="606" y="33" font-size="7.6" font-weight="800" fill="#7C3AED">लोकायुक्त</text><text x="606" y="52" font-size="8.6" font-weight="800" fill="#38370D">5 वर्ष / 65</text><text x="606" y="67" font-size="6" fill="#655602">प्रथम: महाराष्ट्र 1971</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1">
+                    <strong>केंद्रीय सूचना आयोग <span class="hi-term">(CIC • 2005)</span></strong>
+                    <p>• <strong>सूचना का अधिकार अधिनियम, 2005</strong> के तहत स्थापित।<br>• पदावधि: <strong>3 वर्ष</strong> (<strong>RTI संशोधन अधिनियम, 2019</strong> द्वारा केंद्र निर्धारित; मूलतः 5 वर्ष) या <strong>65 वर्ष</strong>; <strong>पुनर्नियुक्ति नहीं</strong>।<br>• राष्ट्रपति, SC व सरकारी वित्तपोषित NGO शामिल। सामान्य सूचना समय-सीमा: <strong>30 दिन</strong>।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1">
+                    <strong>केंद्रीय सतर्कता आयोग <span class="hi-term">(CVC • 1964 → 2003)</span></strong>
+                    <p>• <strong>संथानम समिति</strong> की सिफारिश पर 1964 में कार्यकारी प्रस्ताव → <strong>CVC अधिनियम, 2003</strong> से वैधानिक दर्जा।<br>• <strong>3-सदस्यीय</strong> (CVC + अधिकतम 2)। चयन समिति: <strong>PM, केंद्रीय गृह मंत्री, LS विपक्ष नेता</strong>। कार्यकाल: <strong>4 वर्ष या 65 वर्ष</strong>।<br>• <em>पर्यवेक्षी <span class="hi-term">(Supervisory)</span> निकाय — पुलिस शक्तियाँ (FIR/गिरफ्तारी) नहीं!</em></p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1">
+                    <strong>लोकपाल एवं लोकायुक्त <span class="hi-term">(अधिनियम 2013)</span></strong>
+                    <p>• <strong>16 जनवरी, 2014</strong> को लागू। शब्द <strong>‘लोकपाल’:</strong> <strong>एल. एम. सिंघवी (1963)</strong> (स्वीडन के ओम्बड्समैन समकक्ष)।<br>• आदर्श वाक्य: <em>“नागरिकों को सशक्त बनाएं, भ्रष्टाचार को उजागर करें”</em> (पूर्व वाक्य <em>“मा गृधः कस्यस्विद्धनम्”</em> का स्थान)।<br>• PM, मंत्री, सांसद व Group A–D कर्मी दायरे में; <strong>स्वतः संज्ञान नहीं</strong>; प्रारंभिक जाँच <strong>90 दिन</strong>।<br>• संरचना: <strong>5 वर्ष/70 आयु</strong>; अध्यक्ष + अधिकतम <strong>8 सदस्य</strong> (50% न्यायिक, 50% SC/ST/OBC/अल्पसंख्यक/महिला)। <strong>5-सदस्यीय समिति:</strong> PM, LS अध्यक्ष, LS LoP, CJI/SC जज, प्रख्यात न्यायविद्।<br>• प्रथम: <strong>पिनाकी चंद्र घोष (मार्च 2019)</strong> • वर्तमान: <strong class="quiz-item">अजय माणिकराव खानविलकर</strong>।<br>• <strong>लोकायुक्त:</strong> प्रथम राज्य <strong>महाराष्ट्र (1971)</strong>; <strong>5 वर्ष/65 आयु</strong>; सिफारिशें बाध्यकारी नहीं।</p>
+                </div>
+            </div>
+            <p class="p-2.5 mt-3 rounded-lg bg-gold/20 border border-dark text-xs font-semibold"><strong>स्पष्टीकरण:</strong> लोकपाल व लोकायुक्त पूर्णतः <strong>वैधानिक निकाय <span class="hi-term">(Statutory Bodies)</span></strong> हैं (लोकपाल व लोकायुक्त अधिनियम, 2013 के अंतर्गत), संवैधानिक निकाय नहीं।</p>
+        </section>
+
+        <!-- MODULE 10: NCW, UGC & NIA -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">विशिष्ट वैधानिक निकाय</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">NCW (1992), UGC (1956) एवं NIA (2008)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-purple-700 space-y-1"><strong>राष्ट्रीय महिला आयोग <span class="hi-term">(NCW)</span></strong><p><strong>31 जनवरी, 1992</strong> को NCW अधिनियम, 1990 के तहत स्थापित। वर्तमान (9वीं) अध्यक्ष: <strong class="quiz-item">विजया किशोर रहाटकर</strong>।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700 space-y-1"><strong>विश्वविद्यालय अनुदान आयोग <span class="hi-term">(UGC)</span></strong><p>शिक्षा मंत्रालय के तहत <strong>1956</strong> में स्थापित वैधानिक निकाय। मुख्यालय: <strong>नई दिल्ली</strong> + <strong>6 क्षेत्रीय केंद्र</strong>।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-red-700 space-y-1"><strong>राष्ट्रीय अन्वेषण अभिकरण <span class="hi-term">(NIA)</span></strong><p>मुंबई आतंकी हमले के बाद <strong>NIA अधिनियम, 2008</strong>; गृह मंत्रालय; प्रमुख: <strong>महानिदेशक <span class="hi-term">(DG)</span></strong>। आतंकवाद, परमाणु अपराध, विमान अपहरण, नकली नोट तस्करी व भारत के बाहर जाँच। विशेष न्यायालय (सत्र न्यायालय): राज्य के भीतर स्थानांतरण → <strong>HC</strong>, राज्यों के बीच → <strong>SC</strong>, अपील → <strong>HC</strong>।</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: CBI & LAW COMMISSION -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">गैर-वैधानिक / कार्यकारी निकाय</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">CBI (1963) बनाम CVC एवं भारत का विधि आयोग <span class="hi-term">(Law Commission)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">केंद्रीय अन्वेषण ब्यूरो <span class="hi-term">(CBI)</span> बनाम CVC</strong>
+                    <p>• स्थापना: <strong>1963</strong> (<strong>संथानम समिति</strong> की सिफारिश पर कार्यकारी प्रस्ताव)। शक्तियाँ: <strong class="quiz-item">दिल्ली विशेष पुलिस स्थापना अधिनियम, 1946 <span class="hi-term">(DSPE Act)</span></strong>।</p>
+                    <p>• <strong>CBI = जाँच एजेंसी:</strong> पूर्ण पुलिस शक्तियाँ (तलाशी, जब्ती, पूछताछ, गिरफ्तारी)। चर्चित मामला: <em>2008 आरुषि–हेमराज हत्याकांड (Noida Double Murder Case)</em>। <strong>CVC = पर्यवेक्षी संस्था</strong> (पुलिस शक्तियाँ नहीं)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1.5">
+                    <strong class="text-dark block">भारत का विधि आयोग <span class="hi-term">(कार्यकारी सलाहकार निकाय)</span></strong>
+                    <p>• प्रथम (स्वतंत्रता पूर्व, <strong>1834</strong>): 1833 के चार्टर अधिनियम के तहत <strong>लॉर्ड मैकाले</strong>। • प्रथम (स्वतंत्रता उपरांत, <strong>1955</strong>): <strong>एम. सी. सीतलवाड़</strong>।</p>
+                    <p>• मुख्य कार्य: (1) पुराने/अप्रासंगिक कानूनों को निरस्त करना; (2) न्यायिक सुधार; (3) कानूनी शोध व मसौदा (जैसे — <strong>UCC</strong>)। कार्यकाल: <strong>3 वर्ष</strong>। <strong>23वें विधि आयोग के अध्यक्ष:</strong> <strong class="quiz-item">न्यायमूर्ति (सेवानिवृत्त) दिनेश माहेश्वरी</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 12: NITI AAYOG, ED & MASTER QUICK REVISION TABLE -->
+        <section id="topic-12" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">12</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">थिंक टैंक, प्रवर्तन एजेंसी एवं त्वरित संशोधन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">नीति आयोग (2015), ED एवं त्वरित संशोधन तालिका</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm space-y-1.5 mb-4">
+                <strong class="text-gold block">नीति आयोग <span class="hi-term">(राष्ट्रीय भारत परिवर्तन संस्थान • NITI Aayog)</span></strong>
+                <p>• स्थापना: <strong class="text-gold quiz-item">1 जनवरी, 2015</strong> (योजना आयोग के स्थान पर कार्यकारी थिंक टैंक; <em>“नीचे से ऊपर की ओर”</em> दृष्टिकोण एवं सहकारी संघवाद)।<br>
+                • <strong>अध्यक्ष:</strong> प्रधानमंत्री • <strong>उपाध्यक्ष (कैबिनेट मंत्री का दर्जा):</strong> <strong class="text-gold quiz-item">अशोक कुमार लाहिड़ी</strong> • <strong>CEO (भारत सरकार के सचिव का दर्जा):</strong> <strong class="text-gold quiz-item">अनुराग जैन</strong> <em>(दोनों की नियुक्ति PM द्वारा)</em>।<br>
+                • <strong>शासी परिषद:</strong> सभी राज्यों व विधानसभा वाले UTs के मुख्यमंत्री + अन्य UTs के उपराज्यपाल।<br>
+                • <strong>प्रकाशित 3 सूचकांक:</strong> (1) <strong>सतत विकास लक्ष्य (SDG) भारत सूचकांक</strong> • (2) <strong>राष्ट्रीय बहुआयामी गरीबी सूचकांक</strong> • (3) <strong>भारत नवाचार सूचकांक</strong>।</p>
+                <p class="text-[11px] text-cream/80"><em>*अद्यतन नोट: उपर्युक्त उपाध्यक्ष व CEO नवीनतम हिन्दी PDF के अनुसार हैं (पूर्व अंग्रेज़ी नोट में सुमन के. बेरी एवं B.V.R. सुब्रह्मण्यम दर्ज थे)।</em></p>
+            </div>
+            <!-- DIAGRAM 05: ED 3 LAWS -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-gavel text-gold"></i> आरेख 05 • प्रवर्तन निदेशालय (ED • वित्त मंत्रालय, राजस्व विभाग) के 3 प्रमुख कानून</span>
+                <svg viewBox="0 0 680 92" class="pol-diagram-svg" role="img" aria-label="ED के 3 कानून: FEMA 1999 नागरिक कानून, PMLA 2002 आपराधिक धन शोधन कानून, FEOA 2018 भगोड़ा आर्थिक अपराधी संपत्ति कुर्क">
+                    <rect x="0" y="0" width="680" height="92" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="68" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/><text x="118" y="32" font-size="8.4" font-weight="800" fill="#0369A1">FEMA, 1999</text><text x="118" y="49" font-size="6.7" font-weight="700" fill="#38370D">नागरिक (Civil) कानून</text><text x="118" y="65" font-size="6" fill="#655602">विदेशी मुद्रा प्रबंधन अधिनियम</text>
+                        <rect x="236" y="12" width="208" height="68" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/><text x="340" y="32" font-size="8.4" font-weight="800" fill="#B91C1C">PMLA, 2002</text><text x="340" y="49" font-size="6.7" font-weight="700" fill="#38370D">आपराधिक (Criminal) कानून</text><text x="340" y="65" font-size="6" fill="#655602">धन शोधन निवारण अधिनियम</text>
+                        <rect x="458" y="12" width="208" height="68" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="562" y="32" font-size="8.4" font-weight="800" fill="#FDE68A">FEOA, 2018</text><text x="562" y="49" font-size="6.7" font-weight="700" fill="#86EFAC">संपत्ति कुर्की अधिकार</text><text x="562" y="65" font-size="6" fill="#FAEED9">विजय माल्या, नीरव मोदी आदि</text>
+                    </g>
+                </svg>
+            </div>
+            <!-- TABLE 2: MASTER QUICK REVISION TABLE -->
+            <div class="overflow-x-auto rounded-xl border-2 border-olive">
+                <table class="w-full text-xs text-left">
+                    <thead class="bg-dark text-gold">
+                        <tr><th class="p-2.5">निकाय</th><th class="p-2.5">प्रकृति</th><th class="p-2.5">अनुच्छेद / अधिनियम</th><th class="p-2.5">पदावधि</th><th class="p-2.5">नियुक्ति / रिपोर्ट</th></tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 bg-cream">
+                        <tr><td class="p-2 font-extrabold">ECI</td><td class="p-2">संवैधानिक</td><td class="p-2">अनु. 324–329</td><td class="p-2">6 वर्ष / 65</td><td class="p-2">राष्ट्रपति</td></tr>
+                        <tr><td class="p-2 font-extrabold">UPSC</td><td class="p-2">संवैधानिक</td><td class="p-2">अनु. 315–323</td><td class="p-2">6 वर्ष / 65</td><td class="p-2">राष्ट्रपति → संसद</td></tr>
+                        <tr><td class="p-2 font-extrabold">SPSC</td><td class="p-2">संवैधानिक</td><td class="p-2">अनु. 315–323</td><td class="p-2">6 वर्ष / 62</td><td class="p-2">राज्यपाल (निष्कासन: राष्ट्रपति)</td></tr>
+                        <tr><td class="p-2 font-extrabold">JPSC</td><td class="p-2 font-bold">वैधानिक</td><td class="p-2">संसदीय अधि. (उदा. 1966)</td><td class="p-2">6 वर्ष / 62</td><td class="p-2">राष्ट्रपति → संबंधित राज्यपाल</td></tr>
+                        <tr><td class="p-2 font-extrabold">वित्त आयोग</td><td class="p-2">संवैधानिक</td><td class="p-2">अनु. 280–281</td><td class="p-2">प्रत्येक 5 वर्ष</td><td class="p-2">राष्ट्रपति → संसद</td></tr>
+                        <tr><td class="p-2 font-extrabold">NCSC / NCST / NCBC</td><td class="p-2">संवैधानिक</td><td class="p-2">अनु. 338 / 338A / 338B</td><td class="p-2">3 वर्ष</td><td class="p-2">राष्ट्रपति</td></tr>
+                        <tr><td class="p-2 font-extrabold">CAG</td><td class="p-2">संवैधानिक</td><td class="p-2">अनु. 148–151, 279</td><td class="p-2">6 वर्ष / 65</td><td class="p-2">राष्ट्रपति / राज्यपाल</td></tr>
+                        <tr><td class="p-2 font-extrabold">NHRC / SHRC</td><td class="p-2">वैधानिक</td><td class="p-2">PHRA, 1993</td><td class="p-2">3 वर्ष / 70</td><td class="p-2">6-सदस्यीय समिति (निष्कासन: राष्ट्रपति)</td></tr>
+                        <tr><td class="p-2 font-extrabold">CIC</td><td class="p-2">वैधानिक</td><td class="p-2">RTI, 2005 (संशोधित 2019)</td><td class="p-2">3* वर्ष / 65</td><td class="p-2">राष्ट्रपति (पुनर्नियुक्ति नहीं)</td></tr>
+                        <tr><td class="p-2 font-extrabold">CVC</td><td class="p-2">वैधानिक</td><td class="p-2">CVC अधिनियम, 2003</td><td class="p-2">4 वर्ष / 65</td><td class="p-2">PM, HM, LoP (LS) समिति</td></tr>
+                        <tr><td class="p-2 font-extrabold">लोकपाल</td><td class="p-2">वैधानिक</td><td class="p-2">लोकपाल अधिनियम, 2013</td><td class="p-2">5 वर्ष / 70</td><td class="p-2">5-सदस्यीय चयन समिति</td></tr>
+                        <tr class="bg-gold/20"><td class="p-2 font-extrabold">लोकायुक्त</td><td class="p-2">वैधानिक</td><td class="p-2">राज्य अधि. (MH 1971)</td><td class="p-2">5 वर्ष / 65</td><td class="p-2">राज्यपाल (गैर-बाध्यकारी)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="sec-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अभ्यास परीक्षा</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> SSC PYQ इंटरएक्टिव क्विज़ (30 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय राजव्यवस्था • संवैधानिक, वैधानिक एवं कार्यकारी निकाय — हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">12 मॉड्यूल • 5 वेक्टर आरेख • 2 तालिकाएँ • 30 PYQ प्रश्न</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. भारत निर्वाचन आयोग (अनु. 324–329) का गठन कब हुआ और मतदाता फोटो पहचान पत्र (EPIC) कब शुरू हुआ?", options: ["25 जनवरी 1950 व 1993", "26 नवंबर 1949 व 1989", "1 अक्टूबर 1993 व 1995", "15 अगस्त 1947 व 1993"], answer: 0, exp: "गठन: 25 जनवरी 1950 (राष्ट्रीय मतदाता दिवस); EPIC: 1993; 1 अक्टूबर 1993 से स्थायी बहु-सदस्यीय।" },
+            { q: "2. किस संविधान संशोधन ने मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष कर दी?", options: ["19वां CA, 1966", "42वां CA, 1976", "61वां CA, 1988", "89वां CA, 2003"], answer: 2, exp: "61वां संविधान संशोधन अधिनियम, 1988।" },
+            { q: "3. प्रथम मुख्य चुनाव आयुक्त एवं वर्तमान (26वें) मुख्य चुनाव आयुक्त क्रमशः:", options: ["सुकुमार सेन व ज्ञानेश कुमार", "वी. नरहरि राव व के. संजय मूर्ति", "के. सी. नियोगी व अरविंद पनगढ़िया", "सुकुमार सेन व के. संजय मूर्ति"], answer: 0, exp: "प्रथम: सुकुमार सेन; वर्तमान (26वें): ज्ञानेश कुमार।" },
+            { q: "4. अनुच्छेद 324 के तहत चुनाव न्यायाधिकरणों को किस संशोधन द्वारा समाप्त किया गया?", options: ["15वां CA, 1963", "19वां CA, 1966", "28वां CA, 1972", "61वां CA, 1988"], answer: 1, exp: "19वां संविधान संशोधन अधिनियम, 1966।" },
+            { q: "5. किस संशोधन द्वारा अनुच्छेद 314 निरस्त व अनुच्छेद 312A जोड़ा गया?", options: ["19वां CA, 1966", "28वां CA, 1972", "42वां CA, 1976", "80वां CA, 2000"], answer: 1, exp: "28वां संविधान संशोधन अधिनियम, 1972।" },
+            { q: "6. नई अखिल भारतीय सेवा (अनुच्छेद 312) के सृजन की पहल केवल कौन कर सकता है?", options: ["लोकसभा", "राज्यसभा (2/3 बहुमत)", "राष्ट्रपति", "सर्वोच्च न्यायालय"], answer: 1, exp: "राज्यसभा के प्रस्ताव के बाद संसद साधारण कानून बनाती है।" },
+            { q: "7. निम्न में से कौन-सा लोक सेवा आयोग वैधानिक (गैर-संवैधानिक) प्रकृति का है?", options: ["UPSC", "SPSC", "JPSC", "तीनों"], answer: 2, exp: "संयुक्त लोक सेवा आयोग (उदा. पंजाब पुनर्गठन अधिनियम 1966); रिपोर्ट संबंधित राज्यपालों को देता है।" },
+            { q: "8. UPSC बनाम SPSC के अध्यक्ष व सदस्यों की पदावधि क्रमशः:", options: ["6/65 व 6/62", "5/65 व 5/62", "6/62 व 6/65", "4/65 व 4/62"], answer: 0, exp: "UPSC: 6 वर्ष या 65 वर्ष; SPSC: 6 वर्ष या 62 वर्ष।" },
+            { q: "9. CAG को 'संविधान के अधीन सबसे महत्वपूर्ण अधिकारी' किसने कहा था?", options: ["जवाहरलाल नेहरू", "डॉ. बी. आर. अंबेडकर", "सरदार पटेल", "राजेंद्र प्रसाद"], answer: 1, exp: "भाग V अध्याय V (अनु. 148–151); लोक लेखा समिति (PAC) के मार्गदर्शक।" },
+            { q: "10. भारत के प्रथम CAG और वर्तमान CAG क्रमशः:", options: ["वी. नरहरि राव व के. संजय मूर्ति", "एम. सी. सीतलवाड़ व ज्ञानेश कुमार", "के. सी. नियोगी व के. संजय मूर्ति", "वी. नरहरि राव व अरविंद पनगढ़िया"], answer: 0, exp: "प्रथम: वी. नरहरि राव; वर्तमान: के. संजय मूर्ति।" },
+            { q: "11. 42वें संशोधन की व्यवस्था के अनुसार आज केंद्र सरकार के खातों का संकलन कौन करता है?", options: ["CAG", "CGA (Controller General of Accounts)", "RBI", "वित्त आयोग"], answer: 1, exp: "CAG आज केवल राज्य सरकारों के खातों का संकलन व रखरखाव करता है।" },
+            { q: "12. कौन-सा अनुच्छेद CAG को करों की शुद्ध प्राप्तियों का अंतिम प्रमाण-पत्र देने की शक्ति देता है?", options: ["अनुच्छेद 149", "अनुच्छेद 151", "अनुच्छेद 279", "अनुच्छेद 280"], answer: 2, exp: "अनुच्छेद 279 के तहत CAG का प्रमाण-पत्र अंतिम होता है।" },
+            { q: "13. 16वें वित्त आयोग (2026–31) के अध्यक्ष कौन हैं?", options: ["के. सी. नियोगी", "वाई. वी. रेड्डी", "एन. के. सिंह", "डॉ. अरविंद पनगढ़िया"], answer: 3, exp: "प्रथम: के. सी. नियोगी (1951); 14वां: वाई. वी. रेड्डी; 15वां: एन. के. सिंह।" },
+            { q: "14. 16वें वित्त आयोग की फरवरी 2026 रिपोर्ट में किस मानदंड को शून्य (हटा दिया) कर दिया गया?", options: ["क्षेत्रफल", "वन एवं पारिस्थितिकी", "कर और राजकोषीय प्रयास", "GDP में योगदान"], answer: 2, exp: "आय अंतर 42.5%, जनसंख्या 17.5%, क्षेत्रफल/जनसांख्यिकीय/वन/GDP 10% प्रत्येक।" },
+            { q: "15. GST परिषद (अनु. 279A) में कुल सदस्य संख्या व निर्णय हेतु आवश्यक बहुमत:", options: ["31 व 2/3", "33 व 3/4 (75%) भारित मत", "33 व साधारण बहुमत", "29 व 3/4"], answer: 1, exp: "केंद्र 2 (भार 1/3) + राज्य/UT 31 (संयुक्त भार 2/3)।" },
+            { q: "16. किस संशोधन द्वारा SC/ST आयोग को NCSC (338) व NCST (338A) में विभाजित किया गया?", options: ["65वां CA (1990)", "89वां CA (2003)", "101वां CA (2016)", "102वां CA (2018)"], answer: 1, exp: "65वां बहु-सदस्यीय; 89वां विभाजन; 102वां NCBC (338B) संवैधानिक दर्जा।" },
+            { q: "17. अनुच्छेद 338(10) के तहत कौन-सा आयोग 'आंग्ल-भारतीय' समुदाय की भी निगरानी करता है?", options: ["NCSC", "NCST", "NCBC", "NHRC"], answer: 0, exp: "NCSC के पास दीवानी न्यायालय व स्वतः संज्ञान शक्तियाँ हैं।" },
+            { q: "18. NHRC व SHRC का कार्यकाल तथा SHRC सदस्यों के निष्कासन का अधिकारी:", options: ["5/65 • राज्यपाल", "3/70 • राष्ट्रपति", "4/65 • CJI", "3/70 • राज्यपाल"], answer: 1, exp: "PHRA 1993; NHRC के वर्तमान अध्यक्ष: न्यायमूर्ति वी. रामासुब्रमण्यम।" },
+            { q: "19. केंद्रीय सूचना आयोग (CIC) किस अधिनियम के तहत बना व सामान्य सूचना समय-सीमा क्या है?", options: ["RTI अधिनियम, 2005 (30 दिन)", "CVC अधिनियम, 2003 (15 दिन)", "लोकपाल अधिनियम, 2013 (90 दिन)", "PHRA, 1993 (30 दिन)"], answer: 0, exp: "पदावधि 3 वर्ष (2019 संशोधन; मूलतः 5 वर्ष) या 65 वर्ष; पुनर्नियुक्ति नहीं।" },
+            { q: "20. CVC (1964, वैधानिक दर्जा 2003) का गठन किस समिति की सिफारिश पर हुआ?", options: ["सरकारिया समिति", "संथानम समिति", "स्वर्ण सिंह समिति", "मंडल आयोग"], answer: 1, exp: "कार्यकाल 4 वर्ष / 65 वर्ष; कोई पुलिस शक्ति नहीं।" },
+            { q: "21. वर्ष 1963 में 'लोकपाल' शब्द किसने गढ़ा था?", options: ["पिनाकी चंद्र घोष", "एल. एम. सिंघवी", "के. संथानम", "एम. सी. सीतलवाड़"], answer: 1, exp: "प्रथम लोकपाल: पिनाकी चंद्र घोष (2019); वर्तमान: अजय माणिकराव खानविलकर।" },
+            { q: "22. लोकायुक्त की स्थापना करने वाला भारत का पहला राज्य (1971):", options: ["राजस्थान", "महाराष्ट्र", "तमिलनाडु", "केरल"], answer: 1, exp: "पदावधि 5 वर्ष / 65 वर्ष; सिफारिशें बाध्यकारी नहीं।" },
+            { q: "23. लोकपाल में प्रारंभिक जाँच की अवधि व क्या इसे स्वतः संज्ञान का अधिकार है?", options: ["30 दिन • हाँ", "90 दिन • नहीं", "60 दिन • हाँ", "180 दिन • नहीं"], answer: 1, exp: "आदर्श वाक्य: 'नागरिकों को सशक्त बनाएं, भ्रष्टाचार को उजागर करें'।" },
+            { q: "24. राष्ट्रीय महिला आयोग (स्थापना 31 जनवरी 1992, अधिनियम 1990) की वर्तमान (9वीं) अध्यक्ष:", options: ["रेखा शर्मा", "विजया किशोर रहाटकर", "लीला सेठ", "बी. वी. नागरत्ना"], answer: 1, exp: "यह एक वैधानिक निकाय है।" },
+            { q: "25. NIA (2008 अधिनियम, गृह मंत्रालय) के मामलों का राज्यों के बीच स्थानांतरण कौन करता है?", options: ["उच्च न्यायालय", "सर्वोच्च न्यायालय", "DG, NIA", "गृह मंत्री"], answer: 1, exp: "राज्य के भीतर: HC; राज्यों के बीच: SC; अपील: HC।" },
+            { q: "26. CBI (स्थापना 1963) अपनी वैधानिक शक्तियाँ किस अधिनियम से प्राप्त करती है?", options: ["CVC अधिनियम, 2003", "DSPE अधिनियम, 1946", "NIA अधिनियम, 2008", "PMLA, 2002"], answer: 1, exp: "दिल्ली विशेष पुलिस स्थापना अधिनियम, 1946; पूर्ण पुलिस शक्तियाँ।" },
+            { q: "27. 23वें विधि आयोग के अध्यक्ष एवं स्वतंत्रता पूर्व प्रथम विधि आयोग (1834) के अध्यक्ष:", options: ["दिनेश माहेश्वरी व लॉर्ड मैकाले", "एम. सी. सीतलवाड़ व दिनेश माहेश्वरी", "अजय खानविलकर व मैकाले", "ज्ञानेश कुमार व सीतलवाड़"], answer: 0, exp: "स्वतंत्रता उपरांत प्रथम (1955): एम. सी. सीतलवाड़; कार्यकाल: 3 वर्ष।" },
+            { q: "28. नीति आयोग (1 जनवरी 2015) के उपाध्यक्ष एवं CEO (नवीनतम हिन्दी PDF अनुसार):", options: ["अशोक कुमार लाहिड़ी व अनुराग जैन", "अरविंद पनगढ़िया व सुमन बेरी", "अनुराग जैन व अशोक कुमार लाहिड़ी", "एन. के. सिंह व पंकज चौधरी"], answer: 0, exp: "उपाध्यक्ष: कैबिनेट मंत्री का दर्जा; CEO: भारत सरकार सचिव का दर्जा।" },
+            { q: "29. निम्न में से कौन-सा सूचकांक नीति आयोग द्वारा प्रकाशित नहीं किया जाता?", options: ["SDG भारत सूचकांक", "राष्ट्रीय बहुआयामी गरीबी सूचकांक", "भारत नवाचार सूचकांक", "ग्लोबल हंगर इंडेक्स"], answer: 3, exp: "अन्य तीनों सूचकांक नीति आयोग द्वारा जारी किए जाते हैं।" },
+            { q: "30. ED द्वारा लागू भगोड़ा आर्थिक अपराधी अधिनियम (FEOA) किस वर्ष पारित हुआ था?", options: ["1999", "2002", "2008", "2018"], answer: 3, exp: "FEMA 1999 (नागरिक), PMLA 2002 (आपराधिक), FEOA 2018 (संपत्ति कुर्की)।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_bodies_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#sec-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Constitutional_Bodies_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
