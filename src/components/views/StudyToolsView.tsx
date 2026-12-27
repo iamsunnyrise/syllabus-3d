@@ -1793,6 +1793,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 10 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/post_gupta_dynasties.html',
+    htmlFileHi: '/study-tools-ga/history/post_gupta_dynasties_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/post-gupta-dynasties.jpg',
     quizAnchor: '#quick-quiz',
