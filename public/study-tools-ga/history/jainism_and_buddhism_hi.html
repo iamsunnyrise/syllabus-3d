@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>जैन धर्म और बौद्ध धर्म (Jainism &amp; Buddhism) — प्राचीन इतिहास हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif; line-height: 1.72; }
+        .hi-term { font-size: 0.9em; font-weight: 700; color: #655602; }
+        .bg-dark .hi-term, .trick-box .hi-term { color: #FDE68A; }
+        .hist-diagram-card { background: #FFFDF8; border: 2px solid #8D7A02; border-radius: 0.9rem; padding: 0.95rem 1rem 0.85rem; box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08); }
+        .hist-diagram-title { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em; color: #FAEED9; background: #38370D; padding: 0.28rem 0.7rem; border-radius: 9999px; margin-bottom: 0.5rem; }
+        .hist-diagram-svg { width: 100%; height: auto; display: block; font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif; }
+        .lang-switch-pill { display: inline-flex; align-items: center; padding: 2px; border-radius: 9999px; background: rgba(250, 238, 217, 0.14); border: 2px solid #E1A837; gap: 2px; }
+        .lang-switch-pill a, .lang-switch-pill span { padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 800; line-height: 1.25; white-space: nowrap; transition: all 0.15s ease; }
+        .lang-switch-pill .lang-active { background: #E1A837; color: #38370D; }
+        .lang-switch-pill .lang-idle { color: #FAEED9; text-decoration: none; }
+        .lang-switch-pill .lang-idle:hover { background: rgba(250, 238, 217, 0.22); }
+        .table-scroll-region:focus-visible { outline: 3px solid #E1A837; outline-offset: 2px; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition"><i class="fa-solid fa-dharmachakra"></i></div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">प्राचीन इतिहास • सम्पूर्ण हिन्दी मास्टर नोट्स</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">जैन धर्म और बौद्ध धर्म <span class="hi-term text-xs font-semibold">(Jainism &amp; Buddhism)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/history/jainism_and_buddhism.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="Switch to English Master Notes">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="संगीति, स्तूप, ग्रंथ, यक्षी खोजें..." aria-label="Search Jainism and Buddhism Hindi notes" class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" type="button" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" type="button" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow"><i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span></button>
+                <button type="button" onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow"><i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span><span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span></button>
+                <button id="revisionModeBtn" type="button" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow"><i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">स्व-परीक्षण: OFF</span></button>
+                <button type="button" onclick="window.print()" aria-label="Print notes" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड चालू है:</strong> किसी भी कार्ड, बिंदु या तालिका पंक्ति पर क्लिक करके नोट जोड़ें!</span>
+                <button type="button" onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider"><i class="fa-solid fa-star"></i> 100% सम्पूर्ण हिन्दी नोट्स • मुख्य शब्द अंग्रेज़ी में</div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">जैन धर्म <span class="text-gold underline decoration-olive">और बौद्ध धर्म</span></h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">अवैदिक (नास्तिक) आंदोलन</strong> — <strong class="text-gold">24 तीर्थंकर</strong>, महावीर व बुद्ध का जीवन, पंच व्रत, त्रिरत्न, जैन व बौद्ध संगीतियाँ, संप्रदाय, त्रिपिटक, बोधिसत्व, <strong class="text-gold">10 प्रमुख स्तूप</strong>, साँची स्तूप संरचना, मठ एवं <strong class="text-gold">5 यक्षी प्रतिमाएँ</strong>!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>24</strong> तीर्थंकर</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> बौद्ध संगीतियाँ</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>10</strong> प्रमुख स्तूप</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> यक्षी प्रतिमाएँ</div>
+                        <a href="/study-tools-ga/history/jainism_and_buddhism.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark border border-cream font-extrabold hover:bg-cream transition inline-flex items-center gap-1.5"><i class="fa-solid fa-language"></i> English में पढ़ें →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive"><i class="fa-solid fa-peace"></i></div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">अध्याय 04 • नास्तिक दर्शन</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">अहिंसा • कर्म • निर्वाण</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">महावीर</span><span class="text-sm font-extrabold">540–468 ई.पू.</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">बुद्ध</span><span class="text-sm font-extrabold">563–483 ई.पू.</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">जैन भाषा</span><span class="text-sm font-extrabold">प्राकृत</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">बौद्ध भाषा</span><span class="text-sm font-extrabold">पाली / संस्कृत</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase">त्वरित नेविगेशन हब</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1">एक नज़र में सभी विषय <span class="hi-term text-base font-semibold">(Topics at a Glance)</span></h2></div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">11 मॉड्यूल + 4 आरेख + 25 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                <button type="button" onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">01</span><h3 class="font-bold text-sm mt-1">उत्पत्ति के 7 कारण</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">02</span><h3 class="font-bold text-sm mt-1">24 तीर्थंकर एवं महावीर</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">03</span><h3 class="font-bold text-sm mt-1">त्रिरत्न, पंच व्रत व विभाजन</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">04</span><h3 class="font-bold text-sm mt-1">जैन संगीतियाँ, ग्रंथ व स्थापत्य</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">05</span><h3 class="font-bold text-sm mt-1">गौतम बुद्ध व 5 जीवन प्रतीक</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">06</span><h3 class="font-bold text-sm mt-1">4 आर्य सत्य, मुद्राएँ व संगीतियाँ</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">07</span><h3 class="font-bold text-sm mt-1">बौद्ध संप्रदाय एवं त्रिपिटक</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">08</span><h3 class="font-bold text-sm mt-1">पाली/संस्कृत साहित्य व बोधिसत्व</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-9')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">09</span><h3 class="font-bold text-sm mt-1">10 स्तूप एवं साँची संरचना</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-10')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">10</span><h3 class="font-bold text-sm mt-1">प्रमुख मठ व 8 पवित्र स्थान</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-11')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">11</span><h3 class="font-bold text-sm mt-1">5 यक्षी प्रतिमाएँ</h3></button>
+                <button type="button" onclick="jumpToTopic('quick-quiz')" class="text-left p-3.5 rounded-xl bg-dark text-gold border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-gold text-dark">★</span><h3 class="font-bold text-sm mt-1">25 SSC PYQ प्रश्नोत्तरी</h3></button>
+            </div>
+        </section>
+
+        <!-- TOPIC 1: REASONS FOR ORIGIN -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 01</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">उत्पत्ति के 7 प्रमुख कारण <span class="hi-term text-sm font-semibold">(Reasons for Origin)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>1. ब्राह्मणवादी प्रभुत्व का विरोध:</strong> वेदों की कर्मकांडी व्याख्या और ब्राह्मणवादी सर्वोच्चता को अस्वीकार किया।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>2. कृषि अर्थव्यवस्था व आहत सिक्के:</strong> वैदिक पशु बलि ने कृषि को हानि पहुँचाई। आहत सिक्कों <span class="hi-term">(punch-marked coins)</span> से वैश्य समृद्ध हुए; उन्होंने अहिंसक धर्मों को वित्तपोषित किया।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>3. वर्ण व्यवस्था विरोध:</strong> जन्म-आधारित पदानुक्रम अस्वीकार; जैन धर्म ने वर्ण को जन्म से नहीं बल्कि <strong>कर्मों</strong> से जोड़ा।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>4. अहिंसा (हिंसा न करना):</strong> दोनों दर्शनों ने अहिंसा के कठोर पालन पर ध्यान केंद्रित किया।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>5. क्षत्रिय नेतृत्व:</strong> महावीर और बुद्ध दोनों <strong>क्षत्रिय</strong> थे — ब्राह्मणवादी सर्वोच्चता के विरुद्ध प्रतिक्रिया।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>6. अवैदिक (नास्तिक) दर्शन:</strong> वेदों की अचूकता और प्रामाणिकता को अस्वीकार कर दिया।</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 lg:col-span-3"><strong>7. ईश्वर की अवधारणा:</strong> कोई भी सर्वोच्च सृष्टिकर्ता ईश्वर में विश्वास नहीं करता। <strong>जैन धर्म</strong> दिव्य/सिद्ध आत्माओं में विश्वास करता है, जबकि <strong>प्रारंभिक बौद्ध धर्म</strong> सृष्टिकर्ता के संबंध में पूर्णतः <strong>अज्ञेयवादी <span class="hi-term">(agnostic)</span></strong> है।</div>
+            </div>
+        </section>
+
+        <!-- TOPIC 2: MAHAVIR & 24 TIRTHANKARAS -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 01–02 • जैन धर्म</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">वर्धमान महावीर एवं प्रमुख तीर्थंकर <span class="hi-term text-sm font-semibold">(24 Tirthankaras)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-5 text-sm">
+                <div class="lg:col-span-7 sub-card p-5 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark text-base">वर्धमान महावीर (24वें तीर्थंकर) — <span class="quiz-item">"नायपुत्त"</span></h3>
+                    <p>• <strong>जन्म:</strong> <span class="quiz-item font-bold">540 ई.पू.</span> (लगभग), <strong>कुंडग्राम (वैशाली, बिहार)</strong> | <strong>मृत्यु:</strong> <span class="quiz-item font-bold">468 ई.पू.</span>, <strong>पावापुरी (बिहार)</strong>; 72 वर्ष की आयु।</p>
+                    <p>• <strong>पिता:</strong> सिद्धार्थ (<strong>ज्ञातृक कुल</strong>, क्षत्रिय) | <strong>माता:</strong> त्रिशला (<strong>लिच्छवि</strong> राजकुमारी) | <strong>पत्नी:</strong> यशोदा।</p>
+                    <p>• <strong>पुत्री:</strong> प्रियदर्शना (<span class="quiz-item font-bold">अणोज्जा</span>) — विवाह <strong class="quiz-item">जामाली</strong> से (महावीर के <strong>प्रथम शिष्य</strong>)।</p>
+                    <p>• <strong>गृह त्याग:</strong> 30 वर्ष की आयु में <strong>मक्खलि गोसाल</strong> के साथ।</p>
+                    <p>• <strong>ज्ञान प्राप्ति:</strong> 42 वर्ष की आयु, <strong class="quiz-item">ऋजुपालिका नदी</strong>, <strong>जृम्भिकग्राम (बिहार)</strong>, <strong class="quiz-item">साल वृक्ष</strong> के नीचे।</p>
+                    <p>• <strong>प्रथम उपदेश:</strong> <strong>पावा, कुशीनगर (UP)</strong>।</p>
+                </div>
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-3">
+                    <h3 class="font-bold text-gold">आजीवक संप्रदाय <span class="hi-term">(Ajivika Sect)</span></h3>
+                    <p>• संस्थापक: <strong class="text-gold quiz-item">मक्खलि गोसाल (Makkhali Gosala)</strong>।</p>
+                    <p>• चरम <strong class="quiz-item">नियतिवाद (भाग्य / Fatalism)</strong> एवं कठोर तपस्या में विश्वास।</p>
+                    <div class="p-3 rounded-lg bg-cream text-dark text-xs font-bold">★ <strong>ऋग्वेद में केवल दो तीर्थंकरों का उल्लेख:</strong> 1. <span class="quiz-item">ऋषभ देव (प्रथम)</span> एवं 2. <span class="quiz-item">अरिष्टनेमि (22वें)</span>।</div>
+                </div>
+            </div>
+
+            <!-- SVG 1: 4 Important Tirthankaras & Symbols -->
+            <div class="hist-diagram-card overflow-x-auto">
+                <span class="hist-diagram-title"><i class="fa-solid fa-award"></i> आरेख 01: 4 प्रमुख जैन तीर्थंकर, जन्म स्थान एवं प्रतीक</span>
+                <svg viewBox="0 0 900 112" class="hist-diagram-svg min-w-[620px]" role="img" aria-label="चार प्रमुख जैन तीर्थंकर और उनके प्रतीक">
+                    <rect x="10" y="14" width="208" height="84" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="114" y="36" text-anchor="middle" fill="#655602" font-size="10.5" font-weight="800">1वें तीर्थंकर (प्रथम)</text><text x="114" y="58" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">ऋषभ देव</text><text x="114" y="80" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">अयोध्या • प्रतीक: वृषभ (Bull)</text>
+                    <rect x="234" y="14" width="208" height="84" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="338" y="36" text-anchor="middle" fill="#655602" font-size="10.5" font-weight="800">22वें तीर्थंकर</text><text x="338" y="58" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">अरिष्टनेमि</text><text x="338" y="80" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">शौरिपुर • प्रतीक: शंख</text>
+                    <rect x="458" y="14" width="208" height="84" rx="10" fill="#E1A837" stroke="#38370D" stroke-width="2" /><text x="562" y="36" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="800">23वें तीर्थंकर</text><text x="562" y="58" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">पार्श्वनाथ</text><text x="562" y="80" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">वाराणसी • प्रतीक: सर्प (Serpent)</text>
+                    <rect x="682" y="14" width="208" height="84" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2.5" /><text x="786" y="36" text-anchor="middle" fill="#E1A837" font-size="10.5" font-weight="800">24वें तीर्थंकर (अंतिम)</text><text x="786" y="58" text-anchor="middle" fill="#FAEED9" font-size="13" font-weight="800">वर्धमान महावीर</text><text x="786" y="80" text-anchor="middle" fill="#FDE68A" font-size="10.5" font-weight="700">कुंडग्राम • प्रतीक: सिंह (Lion)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- TOPIC 3: TRIRATNAS, PANCH VRATA, TERMS & SPLIT -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 02 • जैन दर्शन व विभाजन</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">त्रिरत्न, पंच व्रत, शब्दावली एवं दिगंबर–श्वेतांबर <span class="hi-term text-sm font-semibold">(Jain Philosophy)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-5 text-sm">
+                <div class="lg:col-span-4 sub-card p-4 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark">जैन त्रिरत्न (K-F-C)</h3>
+                    <p>• <strong>सम्यक् ज्ञान <span class="hi-term">(Knowledge - K)</span></strong></p>
+                    <p>• <strong>सम्यक् दर्शन <span class="hi-term">(Faith - F)</span></strong></p>
+                    <p>• <strong>सम्यक् चरित्र <span class="hi-term">(Conduct - C)</span></strong></p>
+                    <hr class="border-olive/30 my-2">
+                    <h3 class="font-extrabold text-dark">पंच व्रत (5 सिद्धांत)</h3>
+                    <p>1. <strong>अहिंसा</strong> | 2. <strong>सत्य</strong> | 3. <strong>अस्तेय</strong> (चोरी न करना) | 4. <strong>अपरिग्रह</strong> (विरक्ति) | 5. <strong class="quiz-item">ब्रह्मचर्य</strong> (महावीर ने पार्श्वनाथ के <em>चातुर्याम धर्म</em> में 5वाँ व्रत जोड़ा)।</p>
+                    <p class="text-xs text-olive font-bold">जैन साहित्य को <strong>"अंग"</strong> कहा जाता है।</p>
+                </div>
+                <div tabindex="0" role="region" aria-label="जैन धर्म शब्दावली तालिका" class="lg:col-span-4 table-scroll-region overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead><tr class="bg-dark text-gold"><th scope="col" class="p-2.5 border-b-2 border-gold">जैन शब्द</th><th scope="col" class="p-2.5 border-b-2 border-gold">अर्थ</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">मृत्यु</td><td class="p-2.5 quiz-item">मोक्ष</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">ज्ञान प्राप्ति</td><td class="p-2.5 quiz-item">कैवल्य</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">बसदी</td><td class="p-2.5 quiz-item">जैन मठ</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">केवलिन</td><td class="p-2.5">पूर्ण ज्ञानी</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">जिन</td><td class="p-2.5">पुनर्जन्म चक्र से मुक्त</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">आस्रव</td><td class="p-2.5">कर्म संबंधी क्रियाओं का प्रवाह</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lg:col-span-4 bg-dark text-cream p-4 rounded-xl border-2 border-gold space-y-2.5 text-xs sm:text-sm">
+                    <h3 class="font-bold text-gold">जैनियों का विभाजन (मगध अकाल)</h3>
+                    <p>• <strong>दिगंबर (भद्रबाहु):</strong> मगध अकाल में <strong>चंद्रगुप्त मौर्य व भद्रबाहु</strong> <strong>श्रवणबेलगोला (चंद्रगिरि पर्वत, कर्नाटक)</strong> गए। चंद्रगुप्त मौर्य ने <strong class="quiz-item">सल्लेखना</strong> (अनुष्ठानिक उपवास) से प्राण त्यागे। नग्नता, कठोर तपस्या (<em>आकाश को वस्त्र मानने वाले</em>)।</p>
+                    <p>• <strong>श्वेतांबर (स्थूलभद्र):</strong> मगध में रुके — उदार मठवासी नियम, श्वेत वस्त्र।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 4: JAIN COUNCILS, BOOKS & ARCHITECTURE -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 03 • संगीतियाँ व वास्तुकला</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">जैन संगीतियाँ, ग्रंथ, प्रतिमाएँ एवं स्थापत्य कला</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <!-- SVG 2: Jain Councils Flow -->
+            <div class="hist-diagram-card mb-5 overflow-x-auto">
+                <span class="hist-diagram-title"><i class="fa-solid fa-landmark"></i> आरेख 02: दोनों जैन संगीतियाँ एवं प्रमुख ग्रंथ (प्राकृत भाषा)</span>
+                <svg viewBox="0 0 880 110" class="hist-diagram-svg min-w-[620px]" role="img" aria-label="जैन संगीतियाँ आरेख">
+                    <rect x="12" y="14" width="404" height="82" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2" /><text x="214" y="36" text-anchor="middle" fill="#E1A837" font-size="13" font-weight="800">प्रथम जैन संगीति — पाटलिपुत्र (298 ई.पू.)</text><text x="214" y="58" text-anchor="middle" fill="#FAEED9" font-size="11" font-weight="700">नेता: स्थूलभद्र • ग्रंथ: 12 अंगों का संकलन</text><text x="214" y="79" text-anchor="middle" fill="#FDE68A" font-size="10.5" font-weight="700">भद्रबाहु ने प्रथम जैन संगीति का बहिष्कार किया</text>
+                    <polygon points="454,55 426,45 426,65" fill="#8D7A02" />
+                    <rect x="464" y="14" width="404" height="82" rx="10" fill="#E1A837" stroke="#38370D" stroke-width="2" /><text x="666" y="36" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">द्वितीय जैन संगीति — वल्लभी, गुजरात (512 ईस्वी)</text><text x="666" y="58" text-anchor="middle" fill="#38370D" font-size="11" font-weight="700">जैन साहित्य मुख्यतः प्राकृत भाषा में लिखा गया</text><text x="666" y="79" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">अंतिम संकलन व संरक्षण</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-sm">
+                <div class="lg:col-span-5 space-y-3">
+                    <div class="sub-card p-4 rounded-xl"><strong>जैन ग्रंथ (प्राकृत भाषा):</strong> परिशिष्टपर्वन्, त्रिषष्टिलक्षण महापुराण (महापुराण), उत्तराध्ययन सूत्र (भिक्षु आचरण व श्लोक), <strong>भगवती सूत्र</strong> (महाजनपदों का उल्लेख), तत्त्वार्थ सूत्र, आगम सूत्र, कल्प सूत्र।</div>
+                    <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>प्रमुख प्रतिमाएँ:</strong><br>• <strong>ऋषभ देव (अहिंसा की प्रतिमा):</strong> <span class="quiz-item font-bold">108 फीट</span>, <strong>मांगी तुंगी (नासिक, महाराष्ट्र)</strong>।<br>• <strong>गोमतेश्वर बाहुबली (ऋषभ देव के पुत्र):</strong> <span class="quiz-item font-bold">57 फीट</span>, <strong>श्रवणबेलगोला (कर्नाटक)</strong> — प्रत्येक <strong>12 वर्षों</strong> में <strong>महामस्तकाभिषेक</strong> उत्सव।</div>
+                </div>
+                <div tabindex="0" role="region" aria-label="जैन स्थापत्य कला तालिका" class="lg:col-span-7 table-scroll-region overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead><tr class="bg-dark text-gold"><th scope="col" class="p-2.5 border-b-2 border-gold">जैन स्थापत्य कला</th><th scope="col" class="p-2.5 border-b-2 border-gold">स्थान</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">शैलकृत गुफा मंदिर</td><td class="p-2.5">ओडिशा</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">हाथीगुम्फा गुफाएँ</td><td class="p-2.5">ओडिशा (खारवेल)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">उदयगिरि और खंडगिरि गुफाएँ</td><td class="p-2.5">ओडिशा</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">दिलवाड़ा जैन मंदिर</td><td class="p-2.5">राजस्थान (माउंट आबू)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">गोमतेश्वर / बाहुबली प्रतिमा</td><td class="p-2.5">कर्नाटक (श्रवणबेलगोला)</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">एलोरा गुफाएँ</td><td class="p-2.5">महाराष्ट्र</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">खजुराहो</td><td class="p-2.5">मध्य प्रदेश</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 5: GAUTAM BUDDHA & SYMBOLS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 04 • बौद्ध धर्म</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">गौतम बुद्ध, 5 जीवन प्रतीक एवं अष्टांगिक मार्ग</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-sm mb-4">
+                <div class="lg:col-span-6 sub-card p-5 rounded-xl space-y-1.5">
+                    <p>• संस्थापक; <strong>शाक्य कुल</strong> (<span class="quiz-item">शाक्यमुनि, तथागत, एशिया का ज्योतिपुंज</span>)। बचपन: <strong>सिद्धार्थ</strong>।</p>
+                    <p>• <strong>जन्म:</strong> <span class="quiz-item font-bold">563 ई.पू.</span>, <strong>लुंबिनी (नेपाल)</strong> | <strong>मृत्यु:</strong> <span class="quiz-item font-bold">483 ई.पू.</span>, <strong>कुशीनगर (UP)</strong>।</p>
+                    <p>• <strong>पिता:</strong> शुद्धोधन | <strong>माता:</strong> महामाया (कोलिय वंश) | <strong>सौतेली माता:</strong> <strong class="quiz-item">महाप्रजापति गौतमी (प्रथम भिक्षुणी)</strong>।</p>
+                    <p>• <strong>पत्नी:</strong> यशोधरा | <strong>पुत्र:</strong> राहुल | <strong>गृह त्याग:</strong> 29 वर्ष।</p>
+                    <p>• <strong>प्रथम गुरु:</strong> <span class="quiz-item font-bold">आलार कालाम</span> | <strong>द्वितीय गुरु:</strong> <strong>उद्रक रामपुत्र</strong>।</p>
+                    <p>• <strong>ज्ञान प्राप्ति:</strong> उरुवेला (बोधगया), <strong>निरंजना नदी</strong>, <strong>बोधि वृक्ष (पीपल)</strong>, <strong>49 दिन</strong>।</p>
+                    <p>• <strong>प्रथम उपदेश:</strong> <strong>सारनाथ (वाराणसी)</strong>।</p>
+                </div>
+                <div tabindex="0" role="region" aria-label="बुद्ध के जीवन के 5 प्रतीक तालिका" class="lg:col-span-6 table-scroll-region overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead><tr class="bg-dark text-gold"><th scope="col" class="p-2.5 border-b-2 border-gold">घटना</th><th scope="col" class="p-2.5 border-b-2 border-gold">बौद्ध शब्द</th><th scope="col" class="p-2.5 border-b-2 border-gold">प्रतीक</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">जन्म</td><td class="p-2.5">जन्म</td><td class="p-2.5 quiz-item font-bold">कमल / वृषभ</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">गृह त्याग / महाप्रस्थान</td><td class="p-2.5">महाभिनिष्क्रमण</td><td class="p-2.5 quiz-item font-bold">घोड़ा (कंथक)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">ज्ञान प्राप्ति</td><td class="p-2.5">निर्वाण</td><td class="p-2.5 quiz-item font-bold">बोधि वृक्ष</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">प्रथम उपदेश</td><td class="p-2.5">धर्मचक्रप्रवर्तन</td><td class="p-2.5 quiz-item font-bold">चक्र</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">मृत्यु</td><td class="p-2.5">परिनिर्वाण / महापरिनिर्वाण</td><td class="p-2.5 quiz-item font-bold">स्तूप</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl text-xs sm:text-sm"><strong>अष्टांगिक मार्ग (दुख समाप्ति हेतु):</strong> 1. सम्यक् स्मृति | 2. सम्यक् दृष्टि | 3. सम्यक् संकल्प | 4. सम्यक् समाधि | 5. सम्यक् वाक् | 6. सम्यक् कर्मांत | 7. सम्यक् व्यायाम | 8. सम्यक् आजीविका।</div>
+        </section>
+
+        <!-- TOPIC 6: NOBLE TRUTHS, MUDRAS & 4 COUNCILS -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 05–06</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">4 आर्य सत्य, 6 मुद्राएँ एवं 4 बौद्ध संगीतियाँ</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>4 आर्य सत्य:</strong> 1. दुख | 2. दुख का कारण (<strong>तृष्णा</strong>) | 3. दुख का अंत | 4. दुख अंत का मार्ग (<strong>अष्टांगिक मार्ग</strong>)।<br><strong class="block mt-2">त्रिरत्न:</strong> <span class="quiz-item font-bold">बुद्ध, धम्म, संघ</span>।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>6 प्रमुख शिष्य:</strong> सारिपुत्त, उपालि, मोग्गल्लान, आनंद, महाकश्यप, सुभूति।</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>बुद्ध की 6 मुद्राएँ:</strong> धर्मचक्र (उपदेश), अभय (निर्भयता), <strong class="quiz-item">भूमिस्पर्श (ज्ञानोदय/संबोधि)</strong>, वरद (उदारता/करुणा), ध्यान (एकाग्रता/शांति), वितर्क (तर्क-विमर्श)।</div>
+            </div>
+            <!-- SVG 3: 4 Buddhist Councils -->
+            <div class="hist-diagram-card overflow-x-auto">
+                <span class="hist-diagram-title"><i class="fa-solid fa-timeline"></i> आरेख 03: चारों बौद्ध संगीतियाँ — स्थान, वर्ष, संरक्षण एवं अध्यक्ष</span>
+                <svg viewBox="0 0 920 124" class="hist-diagram-svg min-w-[650px]" role="img" aria-label="चार बौद्ध संगीतियों की समयरेखा">
+                    <rect x="8" y="14" width="214" height="96" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="115" y="34" text-anchor="middle" fill="#655602" font-size="10.5" font-weight="800">प्रथम संगीति (400/483 ई.पू.)</text><text x="115" y="55" text-anchor="middle" fill="#38370D" font-size="12.5" font-weight="800">राजगृह</text><text x="115" y="75" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">संरक्षण: अजातशत्रु</text><text x="115" y="94" text-anchor="middle" fill="#655602" font-size="10.5" font-weight="700">अध्यक्ष: महाकश्यप</text>
+                    <rect x="236" y="14" width="214" height="96" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="343" y="34" text-anchor="middle" fill="#655602" font-size="10.5" font-weight="800">द्वितीय संगीति (383 ई.पू.)</text><text x="343" y="55" text-anchor="middle" fill="#38370D" font-size="12.5" font-weight="800">वैशाली</text><text x="343" y="75" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">संरक्षण: कालाशोक</text><text x="343" y="94" text-anchor="middle" fill="#655602" font-size="10.5" font-weight="700">अध्यक्ष: सबाकामी</text>
+                    <rect x="464" y="14" width="214" height="96" rx="10" fill="#E1A837" stroke="#38370D" stroke-width="2" /><text x="571" y="34" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="800">तृतीय संगीति (250 ई.पू.)</text><text x="571" y="55" text-anchor="middle" fill="#38370D" font-size="12.5" font-weight="800">पाटलिपुत्र</text><text x="571" y="75" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">संरक्षण: अशोक</text><text x="571" y="94" text-anchor="middle" fill="#38370D" font-size="10" font-weight="700">अध्यक्ष: मोग्गलिपुत्त तिस्स</text>
+                    <rect x="692" y="14" width="220" height="96" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2.5" /><text x="802" y="34" text-anchor="middle" fill="#E1A837" font-size="10.5" font-weight="800">चतुर्थ संगीति (72 ईस्वी)</text><text x="802" y="55" text-anchor="middle" fill="#FAEED9" font-size="12.5" font-weight="800">कुंडलवन (महायान/हीनयान)</text><text x="802" y="75" text-anchor="middle" fill="#FDE68A" font-size="10.5" font-weight="700">संरक्षण: कनिष्क</text><text x="802" y="94" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="700">अध्यक्ष: वसुमित्र</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- TOPIC 7: SECTS & TRIPITAKA -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 06</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">बौद्ध संप्रदाय एवं त्रिपिटक <span class="hi-term text-sm font-semibold">(Sects &amp; Tripitaka)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4 text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>हीनयान (पाली):</strong> मूर्ति पूजा व बुद्ध पुनर्जन्म में विश्वास नहीं। श्रीलंका, कंबोडिया। उप-संप्रदाय: <strong>थेरवाद</strong> ("स्थविरों का मत", थेर व थेरी भिक्षु/भिक्षुणियाँ)।</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>महायान (संस्कृत):</strong> मूर्ति पूजा व बुद्ध पुनर्जन्म में विश्वास। जापान, चीन, दक्षिण कोरिया।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>वज्रयान (तांत्रिक):</strong> जड़ें <strong>तिब्बत</strong>; उदाहरण: सिक्किम, पश्चिम बंगाल। <em>नोट: दक्षिण भारत में हीनयान व महायान दोनों मिलते हैं।</em></div>
+            </div>
+            <div class="sub-card p-5 rounded-xl text-sm"><strong>त्रिपिटक (पिटक = टोकरी):</strong> 1. <strong>सुत्त पिटक</strong> (<span class="quiz-item font-bold">आनंद</span> द्वारा संकलित; बुद्ध की शिक्षाएँ; <strong>5 निकाय:</strong> दीघ, मज्झिम, संयुक्त, अंगुत्तर, खुद्दक) | 2. <strong>विनय पिटक</strong> (मठवासी नियम) | 3. <strong>अभिधम्म पिटक</strong> (सूत्र पिटक की व्याख्या व दर्शन)।</div>
+        </section>
+
+        <!-- TOPIC 8: LITERATURE & BODHISATTVAS -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 06–07</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">बौद्ध साहित्य (पाली/संस्कृत) एवं बोधिसत्व</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1"><strong>पाली साहित्य:</strong><br>• <strong class="quiz-item">मिलिंदपन्हो</strong> (मिलिंद व नागसेन संवाद)<br>• <strong>विशुद्धिमग्ग</strong> (बुद्धघोष)<br>• नेत्तिपकरण<br>• <strong>दीपवंश</strong> (श्रीलंका का प्राचीनतम वृत्तांत)<br>• <strong>महावंश</strong> (भिक्षु महानाम, 5वीं सदी ई.)।</div>
+                <div class="sub-card p-4 rounded-xl space-y-1"><strong>संस्कृत साहित्य:</strong><br>• <strong class="quiz-item">बुद्धचरित</strong> (अश्वघोष — बुद्ध जीवनी)<br>• <strong>जातक कथाएँ</strong> (मानव व पशु पूर्व जन्म)<br>• अवदानशतक<br>• दिव्यावदान<br>• आर्य मंजुश्रीमूलकल्प।</div>
+                <div class="bg-dark text-cream p-4 rounded-xl border-2 border-gold space-y-1.5"><strong>4 प्रसिद्ध बोधिसत्व (महायान):</strong><br>• <strong>अवलोकितेश्वर:</strong> करुणा<br>• <strong>मंजुश्री:</strong> प्रज्ञा<br>• <strong>वज्रपाणि:</strong> शक्ति और सुरक्षा<br>• <strong class="text-gold quiz-item">मैत्रेय:</strong> भविष्य के बुद्ध।</div>
+            </div>
+        </section>
+
+        <!-- TOPIC 9: 10 STUPAS & SANCHI ANATOMY -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 07–08</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">10 प्रमुख बौद्ध स्तूप एवं साँची स्तूप की संरचना</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-5">
+                <div tabindex="0" role="region" aria-label="10 प्रमुख बौद्ध स्तूप तालिका" class="lg:col-span-7 table-scroll-region overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead><tr class="bg-dark text-gold"><th scope="col" class="p-2.5 border-b-2 border-gold">स्तूप</th><th scope="col" class="p-2.5 border-b-2 border-gold">स्थान / विशेषता</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">केसरिया स्तूप</td><td class="p-2.5">बिहार, अशोक (<strong>भारत का सबसे बड़ा</strong>; उत्खनन के.के. मुहम्मद; खोज कॉलिन मैकेंजी 1814; गुप्त काल कार्य)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">धमेख स्तूप</td><td class="p-2.5">सारनाथ, उत्तर प्रदेश</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">रामाभार स्तूप</td><td class="p-2.5">कुशीनगर, उत्तर प्रदेश</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">साँची स्तूप</td><td class="p-2.5">मध्य प्रदेश (<strong>भारत का सबसे प्राचीन</strong>; अशोक/शुंग/सातवाहन; खोज हेनरी टेलर 1818; चेथियागिरी उत्सव; सारिपुत्त व मोग्गल्लान अवशेष)</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">शांति स्तूप</td><td class="p-2.5">लद्दाख (सफेद रंग)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">चीर तोप (धर्मराजिका)</td><td class="p-2.5">तक्षशिला, पाकिस्तान</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">पिपरहवा स्तूप</td><td class="p-2.5">उत्तर प्रदेश (सर्वप्रथम शाक्य वंश द्वारा निर्मित)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">भरहुत स्तूप</td><td class="p-2.5">मध्य प्रदेश</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">बोरोबुदुर स्तूप</td><td class="p-2.5">जावा, इंडोनेशिया (<strong>विश्व में सबसे बड़ा</strong>)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">अमरावती स्तूप</td><td class="p-2.5">आंध्र प्रदेश (सातवाहन; खोज कॉलिन मैकेंजी 1797)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- SVG 4: Sanchi Stupa Anatomy -->
+                <div class="lg:col-span-5 hist-diagram-card flex flex-col justify-center">
+                    <span class="hist-diagram-title"><i class="fa-solid fa-gopuram"></i> आरेख 04: साँची स्तूप के मुख्य वास्तुकला भाग</span>
+                    <svg viewBox="0 0 380 260" class="hist-diagram-svg" role="img" aria-label="साँची स्तूप की संरचना">
+                        <rect x="40" y="210" width="300" height="22" rx="4" fill="#8D7A02" /><text x="190" y="226" text-anchor="middle" fill="#FAEED9" font-size="11" font-weight="800">प्रदक्षिणा पथ एवं वेदिका (रेलिंग)</text>
+                        <rect x="75" y="180" width="230" height="30" rx="4" fill="#38370D" /><text x="190" y="200" text-anchor="middle" fill="#E1A837" font-size="11" font-weight="800">मेधि (ऊँचा गोलाकार चबूतरा)</text>
+                        <path d="M 92 180 A 98 92 0 0 1 288 180 Z" fill="#E1A837" stroke="#38370D" stroke-width="2.5" /><text x="190" y="148" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">अंड (अर्धगोलाकार गुंबद)</text>
+                        <rect x="158" y="72" width="64" height="20" rx="2" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="275" y="86" fill="#38370D" font-size="10.5" font-weight="800">← हर्मिका (देवस्थान)</text>
+                        <line x1="190" y1="30" x2="190" y2="72" stroke="#38370D" stroke-width="4" />
+                        <ellipse cx="190" cy="34" rx="24" ry="6" fill="#38370D" /><ellipse cx="190" cy="45" rx="18" ry="5" fill="#38370D" /><ellipse cx="190" cy="56" rx="12" ry="4" fill="#38370D" />
+                        <text x="108" y="42" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="800">छत्र (छाता) →</text>
+                        <text x="108" y="64" text-anchor="middle" fill="#655602" font-size="10" font-weight="700">यष्टि (दंड) →</text>
+                        <rect x="16" y="160" width="22" height="72" rx="2" fill="#38370D" /><rect x="10" y="156" width="34" height="10" rx="2" fill="#E1A837" stroke="#38370D" stroke-width="1.5" />
+                        <text x="27" y="148" text-anchor="middle" fill="#38370D" font-size="10" font-weight="800">तोरण</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 10: MONASTERIES & 8 HOLY PLACES -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 08</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">प्रमुख बौद्ध मठ एवं 8 पवित्र स्थान</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm">
+                <div class="sub-card p-5 rounded-xl"><strong>6 प्रमुख बौद्ध मठ:</strong><br>• <strong>थिकसे:</strong> लद्दाख | • <strong>हेमिस:</strong> लद्दाख | • <strong>अलची गोम्पा:</strong> लद्दाख<br>• <strong>रुमटेक:</strong> सिक्किम | • <strong>की/के गोम्पा:</strong> हिमाचल प्रदेश<br>• <strong class="quiz-item">नामद्रोलिंग मठ:</strong> बायलाकुप्पे, कर्नाटक (<em>"स्वर्ण मंदिर / द गोल्डन टेम्पल"</em>)।</div>
+                <div class="bg-dark text-cream p-5 rounded-xl border-2 border-gold"><strong>बौद्ध धर्म के 8 पवित्र स्थान (अष्ट महास्थान):</strong><div class="grid grid-cols-2 gap-2 mt-2 text-xs font-bold"><span class="p-2 rounded bg-cream text-dark">1. लुंबिनी</span><span class="p-2 rounded bg-cream text-dark">2. राजगीर</span><span class="p-2 rounded bg-cream text-dark">3. बोधगया</span><span class="p-2 rounded bg-cream text-dark">4. वैशाली</span><span class="p-2 rounded bg-cream text-dark">5. सारनाथ</span><span class="p-2 rounded bg-cream text-dark">6. श्रावस्ती</span><span class="p-2 rounded bg-cream text-dark">7. कुशीनगर</span><span class="p-2 rounded bg-cream text-dark">8. संकिसा</span></div></div>
+            </div>
+        </section>
+
+        <!-- TOPIC 11: 5 YAKSHI SCULPTURES -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 09</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">5 प्रमुख यक्षी एवं स्त्री प्रतिमाएँ <span class="hi-term text-sm font-semibold">(Yakshi Sculptures)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>1. हारीति (Hariti):</strong> एक रक्तपिपासु यक्षी जिसे बुद्ध द्वारा दयालु मातृस्वरूप में परिवर्तित किया गया।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>2. गज लक्ष्मी:</strong> सौभाग्य की देवी (या माया — बुद्ध की माता जो कमलों व हाथियों से घिरी हैं)।</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>3. दीदारगंज यक्षी:</strong> पटना, बिहार (पटना संग्रहालय) — पॉलिश पत्थर प्रतिमा; दाहिने हाथ चँवर <strong class="quiz-item">"चौरी"</strong>, अधोवस्त्र <strong class="quiz-item">"अंतरी"</strong>।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>4. शालभंजिका यक्षी:</strong> शाल वृक्ष के नीचे बुद्ध को जन्म देती हुई बुद्ध की माता (माया)।</div>
+                <div class="sub-card p-4 rounded-xl lg:col-span-2"><strong>5. प्रज्ञापारमिता यक्षी:</strong> बौद्ध धर्म में स्त्री देवता, सभी बुद्धों की सर्वज्ञता का स्रोत एवं सभी बुद्धों की माता।</div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 25 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">स्व-मूल्यांकन</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1">इंटरएक्टिव SSC PYQ अभ्यास प्रश्नोत्तरी (25 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2"><span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 25</span><button type="button" onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark">पुनः शुरू करें</button></div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button type="button" onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl"><span id="floatingNoteBtnText">+ अतिरिक्त नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl">सभी विषय</a>
+    </div>
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" aria-label="मेरे सहेजे गए नोट्स" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button type="button" onclick="toggleNotesDrawer(false)" aria-label="Close drawer" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold"><button type="button" onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ सामान्य नोट</button><div class="flex gap-1.5"><button type="button" onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive">निर्यात</button><button type="button" onclick="clearAllStudentNotes()" id="clearAllNotesBtn" aria-label="Clear notes" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive"><i class="fa-solid fa-trash-can"></i></button></div></div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+    <div id="noteEditorModal" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex items-center justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">नोट जोड़ें</h3><button type="button" onclick="closeNoteEditorModal()" aria-label="Close modal" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3"><p id="noteTargetPreviewText" class="text-xs italic p-2 rounded bg-gold/20 border border-olive"></p><input type="text" id="noteTagInput" placeholder="टैग" class="w-full px-3 py-2 rounded-lg bg-cream text-dark border-2 border-olive font-bold text-xs"><textarea id="noteContentInput" rows="4" placeholder="अपना नोट लिखें..." class="w-full p-3 rounded-lg bg-cream text-dark border-2 border-dark text-sm"></textarea><p id="noteValidationError" class="hidden text-xs font-extrabold bg-gold px-2 py-1 rounded">⚠️ कृपया कुछ लिखें!</p><div class="grid grid-cols-3 gap-2 text-xs font-bold"><button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold text-dark border-2 border-dark">स्वर्ण</button><button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">डार्क</button><button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream text-dark border-2 border-olive opacity-70">क्रीम</button></div></div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2"><button type="button" onclick="closeNoteEditorModal()" class="px-4 py-2 rounded-lg bg-cream text-dark text-xs font-bold border border-olive">रद्द</button><button type="button" onclick="saveStudentNote()" class="px-5 py-2 rounded-lg bg-dark text-gold text-xs font-extrabold">सहेजें</button></div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs"><span class="font-bold text-gold">प्राचीन इतिहास • जैन धर्म और बौद्ध धर्म — हिन्दी मास्टर नोट्स</span><span class="text-cream/70">त्वरित पुनरावृत्ति मार्गदर्शिका • मुख्य शब्द अंग्रेज़ी में</span></div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() { const secs = Array.from(document.querySelectorAll('main section[id]')); let cur = ''; for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; } return cur || window.location.hash || ''; }
+        function switchLanguage(e, lang, url) { const h = getCurrentSectionHash(); if (window.parent && window.parent !== window) { e.preventDefault(); window.parent.postMessage({ type: 'ga-switch-lang', lang, hash: h }, '*'); return false; } if (h) { e.preventDefault(); window.location.href = url + h; return false; } return true; }
+        function jumpToTopic(id) { const el = document.getElementById(id); if (!el) return; el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse'); }
+        window.addEventListener('scroll', () => { const h = document.documentElement.scrollHeight - window.innerHeight; document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%'; });
+        let revisionMode = false;
+        function toggleRevisionMode() { revisionMode = !revisionMode; document.querySelectorAll('.quiz-item').forEach(el => { if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = e => { e.stopPropagation(); el.classList.toggle('revealed'); }; } else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; } }); document.getElementById('revisionText').textContent = revisionMode ? 'स्व-परीक्षण: ON' : 'स्व-परीक्षण: OFF'; document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash'; }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() { const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q); document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; }); });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. 23वें तीर्थंकर पार्श्वनाथ का प्रतीक क्या है?", options: ["वृषभ", "शंख", "सर्प (Serpent)", "सिंह"], answer: 2, exp: "1वें ऋषभ देव = वृषभ, 22वें अरिष्टनेमि = शंख, 23वें पार्श्वनाथ = सर्प, 24वें महावीर = सिंह।" },
+            { q: "2. ऋग्वेद में किन दो तीर्थंकरों का उल्लेख है?", options: ["पार्श्वनाथ व महावीर", "ऋषभ देव व अरिष्टनेमि", "ऋषभ देव व महावीर", "अरिष्टनेमि व पार्श्वनाथ"], answer: 1, exp: "ऋग्वेद में केवल प्रथम (ऋषभ देव) व 22वें (अरिष्टनेमि) का उल्लेख है।" },
+            { q: "3. वर्धमान महावीर के प्रथम शिष्य कौन थे?", options: ["मक्खलि गोसाल", "जामाली (Jamali)", "भद्रबाहु", "स्थूलभद्र"], answer: 1, exp: "प्रियदर्शना (अणोज्जा) के पति व महावीर के दामाद जामाली प्रथम शिष्य थे।" },
+            { q: "4. महावीर को ज्ञान किस वृक्ष और किस नदी के पास प्राप्त हुआ?", options: ["पीपल, निरंजना", "साल, ऋजुपालिका", "बरगद, गंगा", "साल, यमुना"], answer: 1, exp: "42 वर्ष की आयु में जृम्भिकग्राम (बिहार), ऋजुपालिका नदी, साल वृक्ष के नीचे।" },
+            { q: "5. चरम नियतिवाद में विश्वास रखने वाले आजीवक संप्रदाय के संस्थापक कौन थे?", options: ["मक्खलि गोसाल", "स्थूलभद्र", "उपालि", "नागसेन"], answer: 0, exp: "मक्खलि गोसाल ने आजीवक संप्रदाय की स्थापना की।" },
+            { q: "6. पार्श्वनाथ के चातुर्याम धर्म में महावीर ने कौन-सा पाँचवाँ व्रत जोड़ा?", options: ["अहिंसा", "सत्य", "अपरिग्रह", "ब्रह्मचर्य"], answer: 3, exp: "महावीर ने 4 व्रतों में ब्रह्मचर्य को पाँचवें व्रत के रूप में जोड़ा।" },
+            { q: "7. जैन धर्म में 'कैवल्य' का अर्थ क्या है?", options: ["मृत्यु", "जैन मठ", "ज्ञान प्राप्ति", "कर्म प्रवाह"], answer: 2, exp: "मोक्ष = मृत्यु, कैवल्य = ज्ञान प्राप्ति, बसदी = जैन मठ, आस्रव = कर्म प्रवाह।" },
+            { q: "8. चंद्रगुप्त मौर्य ने किसके साथ श्रवणबेलगोला जाकर सल्लेखना किया?", options: ["स्थूलभद्र", "भद्रबाहु", "आनंद", "जामाली"], answer: 1, exp: "मगध अकाल के समय चंद्रगुप्त मौर्य और भद्रबाहु कर्नाटक के चंद्रगिरि पर्वत गए।" },
+            { q: "9. 512 ईस्वी में द्वितीय जैन संगीति कहाँ आयोजित हुई थी?", options: ["पाटलिपुत्र", "वल्लभी (गुजरात)", "वैशाली", "राजगृह"], answer: 1, exp: "प्रथम = पाटलिपुत्र (298 ई.पू., स्थूलभद्र); द्वितीय = वल्लभी, गुजरात (512 ई.)।" },
+            { q: "10. कौन-सा जैन ग्रंथ महाजनपदों का उल्लेख करता है?", options: ["कल्प सूत्र", "भगवती सूत्र", "आगम सूत्र", "तत्त्वार्थ सूत्र"], answer: 1, exp: "भगवती सूत्र महाजनपदों का उल्लेख करता है। जैन साहित्य प्राकृत भाषा में है।" },
+            { q: "11. ऋषभ देव की 108 फीट ऊँची 'अहिंसा की प्रतिमा' कहाँ स्थित है?", options: ["श्रवणबेलगोला", "माउंट आबू", "मांगी तुंगी (नासिक, MH)", "खजुराहो"], answer: 2, exp: "मांगी तुंगी (108 फीट); गोमतेश्वर बाहुबली (57 फीट) = श्रवणबेलगोला (कर्नाटक)।" },
+            { q: "12. बौद्ध संघ की प्रथम भिक्षुणी (बुद्ध की सौतेली माता) कौन थीं?", options: ["महामाया", "यशोधरा", "महाप्रजापति गौतमी", "त्रिशला"], answer: 2, exp: "महाप्रजापति गौतमी प्रथम भिक्षुणी थीं।" },
+            { q: "13. गौतम बुद्ध के प्रथम गुरु कौन थे?", options: ["उद्रक रामपुत्र", "आलार कालाम", "आनंद", "उपालि"], answer: 1, exp: "प्रथम गुरु = आलार कालाम, द्वितीय गुरु = उद्रक रामपुत्र।" },
+            { q: "14. बुद्ध के गृह त्याग (महाभिनिष्क्रमण) का प्रतीक क्या है?", options: ["कमल", "घोड़ा (कंथक)", "बोधि वृक्ष", "चक्र"], answer: 1, exp: "जन्म=कमल/वृषभ, गृहत्याग=घोड़ा (कंथक), निर्वाण=बोधि वृक्ष, प्रथम उपदेश=चक्र, मृत्यु=स्तूप।" },
+            { q: "15. कौन-सी मुद्रा 'पृथ्वी को साक्षी बनाने' (ज्ञानोदय/संबोधि) का प्रतीक है?", options: ["अभय", "ध्यान", "भूमिस्पर्श मुद्रा", "वरद"], answer: 2, exp: "भूमिस्पर्श मुद्रा बुद्ध के ज्ञानोदय (संबोधि) का प्रतीक है।" },
+            { q: "16. तृतीय बौद्ध संगीति किस स्थान व किसके संरक्षण में हुई?", options: ["राजगृह, अजातशत्रु", "वैशाली, कालाशोक", "पाटलिपुत्र, अशोक", "कुंडलवन, कनिष्क"], answer: 2, exp: "तृतीय संगीति = पाटलिपुत्र (250 ई.पू.), संरक्षण अशोक, अध्यक्ष मोग्गलिपुत्त तिस्स।" },
+            { q: "17. किस बौद्ध संगीति में बौद्ध धर्म हीनयान और महायान में विभाजित हुआ?", options: ["प्रथम", "द्वितीय", "तृतीय", "चतुर्थ (कुंडलवन, 72 ई.)"], answer: 3, exp: "चतुर्थ संगीति (कनिष्क, अध्यक्ष वसुमित्र) में महायान व हीनयान विभाजन हुआ।" },
+            { q: "18. सुत्त पिटक (5 निकाय) का संकलन किसने किया था?", options: ["उपालि", "आनंद", "महाकश्यप", "बुद्धघोष"], answer: 1, exp: "सुत्त पिटक का संकलन आनंद ने किया था।" },
+            { q: "19. 'मिलिंदपन्हो' मिलिंद और किस बौद्ध भिक्षु के बीच संवाद है?", options: ["महानाम", "अश्वघोष", "नागसेन", "बुद्धघोष"], answer: 2, exp: "मिलिंदपन्हो (पाली) मिलिंद और नागसेन के बीच संवाद है।" },
+            { q: "20. संस्कृत में 'बुद्धचरित' की रचना किसने की?", options: ["नागसेन", "अश्वघोष", "बुद्धघोष", "महानाम"], answer: 1, exp: "बुद्धचरित = अश्वघोष (संस्कृत); विशुद्धिमग्ग = बुद्धघोष (पाली)।" },
+            { q: "21. कौन-से बोधिसत्व 'भविष्य के बुद्ध' कहलाते हैं?", options: ["अवलोकितेश्वर", "मंजुश्री", "वज्रपाणि", "मैत्रेय (Maitreya)"], answer: 3, exp: "अवलोकितेश्वर=करुणा, मंजुश्री=प्रज्ञा, वज्रपाणि=शक्ति, मैत्रेय=भविष्य के बुद्ध।" },
+            { q: "22. भारत में और विश्व में सबसे बड़ा बौद्ध स्तूप क्रमशः कौन-से हैं?", options: ["साँची व केसरिया", "केसरिया व बोरोबुदुर", "अमरावती व साँची", "धमेख व बोरोबुदुर"], answer: 1, exp: "केसरिया (बिहार) = भारत में सबसे बड़ा; बोरोबुदुर (जावा, इंडोनेशिया) = विश्व में सबसे बड़ा।" },
+            { q: "23. साँची स्तूप में चार भव्य प्रवेश द्वार (तोरण) किस वंश ने जोड़े?", options: ["अशोक", "शुंग वंश", "सातवाहन वंश", "गुप्त वंश"], answer: 2, exp: "अशोक (निर्माण), शुंग (विस्तार व नक्काशी), सातवाहन (4 तोरण)।" },
+            { q: "24. नामद्रोलिंग मठ ('द गोल्डन टेम्पल') किस राज्य में है?", options: ["लद्दाख", "सिक्किम", "हिमाचल प्रदेश", "कर्नाटक (बायलाकुप्पे)"], answer: 3, exp: "नामद्रोलिंग मठ बायलाकुप्पे, कर्नाटक में स्थित है।" },
+            { q: "25. दीदारगंज यक्षी के दाहिने हाथ में स्थित चँवर को क्या कहा जाता है?", options: ["अंतरी", "चौरी", "हर्मिका", "अंड"], answer: 1, exp: "चँवर = 'चौरी', अधोवस्त्र = 'अंतरी' (पटना संग्रहालय)।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        const escapeHtml = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+        function renderQuiz() { quizScore = 0; answered.clear(); document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`; document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `<div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between"><div><p class="font-extrabold text-sm mb-3">${escapeHtml(it.q)}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button type="button" onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${escapeHtml(o)}</button>`).join('')}</div></div><div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${escapeHtml(it.exp)}</div></div>`).join(''); }
+        function checkAns(qi, si) { if (answered.has(qi)) return; answered.add(qi); const ci = quizData[qi].answer; if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; } quizData[qi].options.forEach((_, oi) => { const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true; if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; } else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; } }); document.getElementById(`q-exp-${qi}`).classList.remove('hidden'); }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_jainism_buddhism_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() { document.querySelectorAll('main .sub-card, main .trick-box, main table tbody tr, main section h2').forEach((el, idx) => { if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return; const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element'); if (el.tagName !== 'TR' && el.tagName !== 'H2') { const b = document.createElement('button'); b.type = 'button'; b.className = 'quick-add-note-btn no-print'; b.textContent = '+ नोट'; b.onclick = e => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(b); } el.addEventListener('click', e => { if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return; e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid); }); }); }
+        function toggleClickNoteMode() { clickNoteMode = !clickNoteMode; document.body.classList.toggle('click-note-mode-active', clickNoteMode); document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF'; document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode); document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : '+ अतिरिक्त नोट जोड़ें'; document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none'; }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeNoteEditorModal(); toggleNotesDrawer(false); } });
+        function openNoteEditorForTarget(aid, nid = null) { currentTargetAnchorId = aid; editingNoteId = nid; const t = document.querySelector(`[data-note-anchor="${aid}"]`); document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"'; document.getElementById('noteValidationError').classList.add('hidden'); const ex = nid ? studentNotes.find(n => n.id === nid) : null; document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें'; document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु'; document.getElementById('noteContentInput').value = ex ? ex.content : ''; selectNoteTheme(ex ? ex.theme : 'gold'); const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex'); }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() { const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट'; const content = document.getElementById('noteContentInput').value.trim(); if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; } const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`); const sectionTitle = (t && t.closest('section')?.querySelector('h2')) ? t.closest('section').querySelector('h2').innerText.trim() : 'सामान्य'; const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' }); if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); } else studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode(); }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() { document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove()); document.getElementById('myNotesCountBadge').textContent = studentNotes.length; studentNotes.forEach(n => { const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]'); if (!t) return; const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold'); const html = `<div id="${escapeHtml(n.id)}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button type="button" onclick="openNoteEditorForTarget('${escapeHtml(n.anchorId)}','${escapeHtml(n.id)}')">संपादित</button> <button type="button" onclick="deleteStudentNote('${escapeHtml(n.id)}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`; const w = document.createElement(t.tagName === 'TR' ? 'tr' : 'div'); w.className = 'student-custom-note-wrapper'; if (t.tagName === 'TR') { const td = document.createElement('td'); td.colSpan = t.children.length||2; td.innerHTML = html; w.appendChild(td); t.insertAdjacentElement('afterend', w); } else { w.innerHTML = html; t.appendChild(w); } }); document.getElementById('drawerNotesList').innerHTML = !studentNotes.length ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>` : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button type="button" onclick="toggleNotesDrawer(false);document.getElementById('${escapeHtml(n.id)}')?.scrollIntoView({behavior:'smooth',block:'center'})">जाएँ</button><button type="button" onclick="deleteStudentNote('${escapeHtml(n.id)}')">हटाएँ</button></div></div>`).join(''); }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() { if (!studentNotes.length) return; const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([studentNotes.map((n,i)=>`${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n')], { type:'text/plain;charset=utf-8' })); a.download = 'Jainism_Buddhism_Hindi_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove(); }
+        function clearAllStudentNotes() { if (!studentNotes.length) return; const b = document.getElementById('clearAllNotesBtn'); if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; } else { b.dataset.confirming = 'true'; b.textContent = 'हटाएँ?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); } }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); if (window.location.hash) { const t = document.querySelector(window.location.hash); if (t) setTimeout(() => t.scrollIntoView({ behavior:'smooth', block:'start' }), 120); } };
+    </script>
+</body>
+</html>

@@ -1655,6 +1655,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 04 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/jainism_and_buddhism.html',
+    htmlFileHi: '/study-tools-ga/history/jainism_and_buddhism_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/jainism-buddhism.jpg',
     quizAnchor: '#quick-quiz',
