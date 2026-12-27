@@ -1413,6 +1413,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 11 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/state_legislature.html',
+    htmlFileHi: '/study-tools-ga/polity/state_legislature_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/state-legislature.jpg',
     quizAnchor: '#sec-quiz',
