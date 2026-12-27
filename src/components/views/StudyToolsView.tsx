@@ -1705,6 +1705,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 06 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/maurya_empire.html',
+    htmlFileHi: '/study-tools-ga/history/maurya_empire_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/maurya-empire.jpg',
     quizAnchor: '#quick-quiz',

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मौर्य साम्राज्य (Maurya Empire) — प्राचीन इतिहास हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif; line-height: 1.72; }
+        .hi-term { font-size: 0.9em; font-weight: 700; color: #655602; }
+        .bg-dark .hi-term, .trick-box .hi-term { color: #FDE68A; }
+        .hist-diagram-card { background: #FFFDF8; border: 2px solid #8D7A02; border-radius: 0.9rem; padding: 0.95rem 1rem 0.85rem; box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08); }
+        .hist-diagram-title { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em; color: #FAEED9; background: #38370D; padding: 0.28rem 0.7rem; border-radius: 9999px; margin-bottom: 0.5rem; }
+        .hist-diagram-svg { width: 100%; height: auto; display: block; font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif; }
+        .lang-switch-pill { display: inline-flex; align-items: center; padding: 2px; border-radius: 9999px; background: rgba(250, 238, 217, 0.14); border: 2px solid #E1A837; gap: 2px; }
+        .lang-switch-pill a, .lang-switch-pill span { padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 800; line-height: 1.25; white-space: nowrap; transition: all 0.15s ease; }
+        .lang-switch-pill .lang-active { background: #E1A837; color: #38370D; }
+        .lang-switch-pill .lang-idle { color: #FAEED9; text-decoration: none; }
+        .lang-switch-pill .lang-idle:hover { background: rgba(250, 238, 217, 0.22); }
+        .table-scroll-region:focus-visible { outline: 3px solid #E1A837; outline-offset: 2px; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition"><i class="fa-solid fa-landmark-dome"></i></div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">प्राचीन इतिहास • सम्पूर्ण हिन्दी मास्टर नोट्स</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">मौर्य साम्राज्य <span class="hi-term text-xs font-semibold">(Maurya Empire)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/history/maurya_empire.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="Switch to English Master Notes">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="शिलालेख, अधिकारी, कर खोजें..." aria-label="Search Maurya Empire Hindi notes" class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" type="button" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" type="button" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow"><i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span></button>
+                <button type="button" onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow"><i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span><span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span></button>
+                <button id="revisionModeBtn" type="button" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow"><i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">स्व-परीक्षण: OFF</span></button>
+                <button type="button" onclick="window.print()" aria-label="Print notes" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड चालू है:</strong> किसी भी कार्ड, बिंदु या शीर्षक पर क्लिक करके नोट जोड़ें!</span>
+                <button type="button" onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider"><i class="fa-solid fa-star"></i> 100% सम्पूर्ण हिन्दी नोट्स • मुख्य शब्द अंग्रेज़ी में</div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">प्राचीन इतिहास: <span class="text-gold underline decoration-olive">मौर्य साम्राज्य</span></h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">चंद्रगुप्त मौर्य (322 ई.पू.)</strong>, बिंदुसार और <strong class="text-gold">सम्राट अशोक</strong> — अर्थशास्त्र, इंडिका, मुद्राराक्षस, <strong class="text-gold">14 वृहद शिलालेख</strong>, स्तंभलेख, बराबर/नागार्जुनी गुफाएँ, सप्तांग सिद्धांत, <strong class="text-gold">5 प्रांत</strong>, कर, अधिकारी और मेगास्थनीज के 7 वर्ग!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">स्थापना: <strong>322 ई.पू.</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">कलिंग युद्ध: <strong>261 ई.पू.</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">प्रथम पाठन: <strong>1837 (प्रिंसेप)</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>14</strong> वृहद शिलालेख</div>
+                        <a href="/study-tools-ga/history/maurya_empire.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark border border-cream font-extrabold hover:bg-cream transition inline-flex items-center gap-1.5"><i class="fa-solid fa-language"></i> English में पढ़ें →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive"><i class="fa-solid fa-monument"></i></div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">अध्याय 06 • मौर्य काल</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">देवानाम् पियदस्सी • धम्म</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">चंद्रगुप्त</span><span class="text-sm font-extrabold">322–298 ई.पू.</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">बिंदुसार</span><span class="text-sm font-extrabold">297–273 ई.पू.</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">अशोक</span><span class="text-sm font-extrabold">268–232 ई.पू.</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">प्रांत</span><span class="text-sm font-extrabold">5 विभाग</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase">त्वरित नेविगेशन हब</span><h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1">एक नज़र में सभी विषय <span class="hi-term text-base font-semibold">(Topics at a Glance)</span></h2></div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">11 मॉड्यूल + 4 आरेख + 25 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                <button type="button" onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">01</span><h3 class="font-bold text-sm mt-1">5 प्रमुख ऐतिहासिक स्रोत</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">02</span><h3 class="font-bold text-sm mt-1">चंद्रगुप्त मौर्य व सेल्युकस</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">03</span><h3 class="font-bold text-sm mt-1">बिंदुसार व सम्राट अशोक</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">04</span><h3 class="font-bold text-sm mt-1">बराबर व नागार्जुनी गुफाएँ</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">05</span><h3 class="font-bold text-sm mt-1">अभिलेख, लिपियाँ व 10 स्थान</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">06</span><h3 class="font-bold text-sm mt-1">14 वृहद एवं लघु शिलालेख</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">07</span><h3 class="font-bold text-sm mt-1">MRE बनाम MiRE तुलना</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">08</span><h3 class="font-bold text-sm mt-1">स्तंभलेख व नेपाल अभिलेख</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-9')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">09</span><h3 class="font-bold text-sm mt-1">सप्तांग, न्यायालय, कर व 5 प्रांत</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-10')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">10</span><h3 class="font-bold text-sm mt-1">11 अधिकारी व 7 वर्ग (PCS TWO C)</h3></button>
+                <button type="button" onclick="jumpToTopic('topic-11')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-dark text-gold">11</span><h3 class="font-bold text-sm mt-1">प्रांतीय प्रशासन, वन व बंदरगाह</h3></button>
+                <button type="button" onclick="jumpToTopic('quick-quiz')" class="text-left p-3.5 rounded-xl bg-dark text-gold border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="font-extrabold text-xs px-2 py-0.5 rounded bg-gold text-dark">★</span><h3 class="font-bold text-sm mt-1">25 SSC PYQ प्रश्नोत्तरी</h3></button>
+            </div>
+        </section>
+
+        <!-- TOPIC 1: SOURCES -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 01</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">मौर्य साम्राज्य के 5 प्रमुख स्रोत</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 text-sm">
+                <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>1. कौटिल्य का अर्थशास्त्र:</strong> प्रशासन व राज्य नीतियाँ। <strong class="quiz-item">15 पुस्तकें ("अधिकरण")</strong> — पहली <strong>5 "तंत्र"</strong> (आंतरिक प्रशासन), अगली <strong>8 "आवाप"</strong> (अंतर्राज्यीय संबंध), अंतिम <strong>2 विविध</strong>। तुलना: <strong>निकोलो मैकियावेली ("प्रिंस")</strong>।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>2. विशाखदत्त का मुद्राराक्षस:</strong> संस्कृत नाटक (चंद्रगुप्त मौर्य का सत्ता आगमन; निम्न जाति बताया)। <strong>⚠️ जाल:</strong> यह <strong class="quiz-item">समकालीन स्रोत नहीं</strong> है क्योंकि इसकी रचना <strong>गुप्त काल</strong> में हुई।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>3. मेगास्थनीज का इंडिका:</strong> मौर्य साम्राज्य में प्रशासन संचालन का विस्तृत विवरण।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>4. बौद्ध साहित्य:</strong> जातक कथाएँ, <strong>दीपवंश / महावंश</strong> (श्रीलंका में रचित पाली ग्रंथ), <strong>दिव्यावदान</strong> (संस्कृत भाषा का भारतीय बौद्ध ग्रंथ)।</div>
+                <div class="sub-card p-4 rounded-xl lg:col-span-2"><strong>5. पुरातात्विक साक्ष्य:</strong> स्तंभ अभिलेख व शिलालेख। चंद्रगुप्त मौर्य की लकड़ी की वास्तुकला <strong>बुलंदी बाग व कुम्हरार</strong> में प्राप्त — खोज: <strong class="quiz-item">एल.ए. वाडेल (L.A. Waddell)</strong>।</div>
+            </div>
+        </section>
+
+        <!-- TOPIC 2: CHANDRAGUPTA MAURYA -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 01–02</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">चंद्रगुप्त मौर्य (322–298 ई.पू.) एवं सेल्युकस निकेटर</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-sm">
+                <div class="lg:col-span-7 sub-card p-5 rounded-xl space-y-1.5">
+                    <p>• <strong>जन्म परिचय:</strong> मुद्राराक्षस के टीकाकार <strong>ढुंढिराज</strong> व <strong>विष्णु पुराण</strong> के अनुसार नंद राजा धनानंद की <strong class="quiz-item">'मुरा'</strong> नामक शूद्र दासी/उपपत्नी के पुत्र (इसी कारण नाम 'मौर्य' और <strong>'वृषल'</strong> कहा गया)।</p>
+                    <p>• <strong>स्थापना (322 ई.पू.):</strong> धनानंद द्वारा <strong>आचार्य चाणक्य (कौटिल्य / विष्णुगुप्त)</strong> के अपमान का बदला — कूटनीति से अमात्यों को विभाजित कर 322 ई.पू. में धनानंद का वध किया। पुत्र: <strong>बिंदुसार</strong>।</p>
+                    <p>• <strong>कोष्ठागार विभाग:</strong> अनाज भंडारण हेतु — उल्लेख <strong class="quiz-item">सोहगौरा ताम्रपत्र अभिलेख (गोरखपुर, UP)</strong> में मिलता है।</p>
+                    <p>• <strong>जैन परंपरा (भद्रबाहुचरित व हेमचंद्र कृत परिशिष्टपर्वन):</strong> मगध के <strong>12 वर्षीय भीषण अकाल</strong> से व्यथित होकर सिंहासन बिंदुसार को सौंपा; <strong>भद्रबाहु</strong> से दीक्षा लेकर <strong>~298 ई.पू.</strong> <strong>श्रवणबेलगोला (चंद्रगिरि पहाड़ी, कर्नाटक)</strong> में <strong class="quiz-item">सल्लेखना</strong> द्वारा देह त्याग।</p>
+                </div>
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-2">
+                    <h3 class="font-bold text-gold text-base">सेल्युकस निकेटर (Seleucus Nicator)</h3>
+                    <p>• सिकंदर के सेनापति व उत्तराधिकारी — <strong>सेल्यूसिड वंश</strong> (मकदूनियाई यूनानी वंश) की स्थापना (उत्तर-पश्चिमी भारत में शासन)।</p>
+                    <p>• चंद्रगुप्त मौर्य ने उसे पराजित कर उसकी पुत्री <strong class="text-gold quiz-item">हेलेना (Helena)</strong> से विवाह किया।</p>
+                    <p>• <strong>मेगास्थनीज</strong> सेल्युकस निकेटर का राजदूत था जो चंद्रगुप्त मौर्य के दरबार में आया।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 3: BINDUSARA & ASHOKA -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 02–03</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">बिंदुसार (297–273 ई.पू.) एवं सम्राट अशोक (268–232 ई.पू.)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm">
+                <div class="sub-card p-5 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark text-base">बिंदुसार (297–273 ई.पू.)</h3>
+                    <p>• यूनानी नाम: <strong class="quiz-item">अमित्रघात / अमित्राचेट्स</strong> (शत्रुओं का विनाशक)।</p>
+                    <p>• सीरिया के <strong>एंटिओकस प्रथम</strong> से <strong>मीठी शराब, सूखे अंजीर व एक दार्शनिक</strong> माँगा।</p>
+                    <p>• <strong>दो समुद्रों के बीच की भूमि</strong> पर विजय (दक्षिणी छोर तक विस्तार)।</p>
+                    <p>• <strong>आजीवकों</strong> को संरक्षण | यूनानी राजदूत: <strong class="quiz-item">डायमेकस (Deimachus)</strong> | माता: <strong>दुर्धरा</strong> | पुत्र: <strong>अशोक</strong>।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl bg-gold/15 space-y-1.5">
+                    <h3 class="font-extrabold text-dark text-base">सम्राट अशोक (268–232 ई.पू.)</h3>
+                    <p>• <strong>उत्तराधिकार युद्ध (4 वर्ष):</strong> 273 ई.पू. में बिंदुसार की मृत्यु के बाद <strong>269 / 268 ई.पू.</strong> में राज्याभिषेक। बिंदुसार ज्येष्ठ पुत्र <strong>सुसीम</strong> को बनाना चाहते थे; प्रधानमंत्री <strong>राधागुप्त</strong> की सहायता से अशोक जीते। सिंहली अनुश्रुति (महावंश/दीपवंश): 99 भाइयों की हत्या (सगे भाई <strong>तिष्य/विताशोक</strong> को छोड़ा)।</p>
+                    <p>• <strong>पूर्व स्थिति:</strong> <strong>अवंति (उज्जैन)</strong> के प्रांतपाल और <strong>तक्षशिला</strong> विद्रोह का दमन किया।</p>
+                    <p>• <strong>कलिंग युद्ध (<span class="quiz-item">261 ई.पू.</span>):</strong> राज्याभिषेक के 7/8 वर्ष बाद; राजा <strong>अनंत पद्मनाभ</strong> के विरुद्ध ओडिशा की <strong class="quiz-item">दया नदी</strong> तट पर। <strong>भेरीघोष → धम्मघोष</strong> (चंड अशोक से शांति व सांस्कृतिक विजय)।</p>
+                    <p>• पुत्र <strong>महेंद्र</strong> व पुत्री <strong>संघमित्रा</strong> को सीलोन (श्रीलंका) भेजा। उत्तराधिकारी: <strong>दशरथ मौर्य</strong> (पौत्र)। <strong class="quiz-item">कारुवाकी</strong> एकमात्र रानी जिनका नाम अभिलेख में अंकित है।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 4: BARABAR & NAGARJUNI CAVES -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 03 एवं 06</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">बराबर एवं नागार्जुनी पहाड़ी की गुफाएँ (बिहार)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-gold">
+                    <h3 class="font-extrabold text-dark">बराबर पहाड़ियाँ (सम्राट अशोक द्वारा निर्मित)</h3>
+                    <p class="mt-1">जहानाबाद जिला (पूर्व में गया, बिहार) — <strong class="quiz-item">आजीवक संप्रदाय</strong> के भिक्षुओं को दान।</p>
+                    <p class="mt-1.5 font-bold">4 गुफाएँ: <span class="quiz-item">कर्ण चौपार, सुदामा, लोमस ऋषि, विश्व झोपड़ी</span>।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-l-8 border-l-dark">
+                    <h3 class="font-extrabold text-dark">नागार्जुनी पहाड़ियाँ (पौत्र दशरथ मौर्य द्वारा निर्मित)</h3>
+                    <p class="mt-1">बराबर पहाड़ियों के निकट — <strong class="quiz-item">आजीवक संप्रदाय</strong> को दान; भारत की सबसे प्राचीन जीवित शैलकृत गुफाएँ मानी जाती हैं।</p>
+                    <p class="mt-1.5 font-bold">3 गुफाएँ: <span class="quiz-item">गोपिका, वहियक (वापियक), वदथिका</span>।</p>
+                </div>
+            </div>
+            <p class="text-[11px] text-olive font-semibold mt-2">*नोट: मुख्य शिलालेखीय व पृष्ठ 03 के विवरण के अनुसार ये गुफाएँ <strong>आजीवक संप्रदाय</strong> को दान दी गई थीं (पृष्ठ 06 की एक पंक्ति में भूलवश 'बौद्ध भिक्षुओं' लिखा है)।</p>
+        </section>
+
+        <!-- TOPIC 5: EDICTS OVERVIEW & 10 SITES -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 03–04</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">अशोक के अभिलेख, लिपियाँ एवं 10 प्रमुख स्थान</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <p>• <strong>विलियम जोन्स:</strong> एशियाटिक सोसाइटी ऑफ बंगाल संस्थापक (<span class="quiz-item">1784</span>)।</p>
+                    <p>• <strong>जेम्स प्रिंसेप (<span class="quiz-item">1837</span>):</strong> अशोक के अभिलेखों को सर्वप्रथम पढ़ने वाले।</p>
+                    <p>• उपाधि: <strong class="quiz-item">देवानाम् पियदस्सी</strong> (देवों का प्रिय / ईश्वर का प्रिय)।</p>
+                    <p>• <strong>उपासक धम्म</strong> (गृहस्थों हेतु)। यूनानी व अरामाइक में बुद्ध शिक्षा संदर्भ नहीं, पर ब्राह्मी, खरोष्ठी व प्राकृत में उल्लेख है।</p>
+                </div>
+                <div class="bg-dark text-cream p-4 rounded-xl border-2 border-gold space-y-1">
+                    <p>• <strong>14 वृहद शिलालेख</strong> (अधिकतम 14 पंक्तियाँ)।</p>
+                    <p>• <strong>3 भाषाएँ:</strong> <span class="text-gold quiz-item">प्राकृत, यूनानी, अरामाइक</span>।</p>
+                    <p>• <strong>4 लिपियाँ:</strong> <span class="text-gold quiz-item">ब्राह्मी, खरोष्ठी, यूनानी, अरामाइक</span>।</p>
+                    <p>• अधिकांश = ब्राह्मी में प्राकृत | अफगानिस्तान = यूनानी व अरामाइक | उत्तर-पश्चिम भारत = <strong>खरोष्ठी</strong>।</p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl text-xs sm:text-sm"><strong>10 स्थान जहाँ अशोक के शिलालेख मिले:</strong> 1. <strong>कंधार द्विभाषी</strong> (अफगानिस्तान), 2. <strong>शाहबाजगढ़ी</strong> (खरोष्ठी, खैबर पख्तूनख्वा पाक), 3. <strong>मानसेहरा</strong> (खैबर पख्तूनख्वा पाक), 4. <strong>कालसी</strong> (देहरादून, उत्तराखंड), 5. <strong>गिरनार</strong> (गुजरात — 14 पंक्तियाँ), 6. <strong>सोपारा</strong> (महाराष्ट्र), 7. <strong>धौली</strong> (भुवनेश्वर, ओडिशा), 8. <strong>जौगढ़</strong> (ओडिशा), 9. <strong>सन्नति</strong> (कर्नाटक), 10. <strong>एर्रागुडी</strong> (कुरनूल, आंध्र प्रदेश)।</div>
+        </section>
+
+        <!-- TOPIC 6: 14 MREs & 4 NAME EDICTS -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 04</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">14 वृहद शिलालेख एवं 4 नाम-अंकित लघु शिलालेख</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div tabindex="0" role="region" aria-label="अशोक के 14 वृहद शिलालेख तालिका" class="table-scroll-region overflow-x-auto rounded-xl border-2 border-dark mb-4">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead><tr class="bg-dark text-gold"><th scope="col" class="p-2.5 border-b-2 border-gold">#</th><th scope="col" class="p-2.5 border-b-2 border-gold">मुख्य विषय</th><th scope="col" class="p-2.5 border-b-2 border-gold">#</th><th scope="col" class="p-2.5 border-b-2 border-gold">मुख्य विषय</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-2.5 font-extrabold">1</td><td class="p-2.5">पशु वध निषेध (रसोई में 2 मोर, 1 हिरण भी बंद)</td><td class="p-2.5 font-extrabold">8</td><td class="p-2.5">बोधगया व बोधि वृक्ष पहली धम्मयात्रा</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">2</td><td class="p-2.5">मनुष्य व पशु देखभाल; चोल, पांड्य वर्णन</td><td class="p-2.5 font-extrabold">9</td><td class="p-2.5">लोकप्रिय समारोहों की निंदा, धम्म समारोह बल</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-extrabold">3</td><td class="p-2.5">ब्राह्मणों के प्रति उदारता</td><td class="p-2.5 font-extrabold">10</td><td class="p-2.5">यश और कीर्ति की इच्छा की निंदा</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">4</td><td class="p-2.5 quiz-item font-bold">भेरीघोष के स्थान पर धम्मघोष</td><td class="p-2.5 font-extrabold">11</td><td class="p-2.5">धम्म की व्याख्या</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-extrabold">5</td><td class="p-2.5">दासों के प्रति नीति पर चिंताएँ</td><td class="p-2.5 font-extrabold">12</td><td class="p-2.5">धार्मिक सहिष्णुता + <strong>स्त्री अध्यक्ष महामात्र</strong></td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-extrabold">6</td><td class="p-2.5">कल्याणकारी उपाय</td><td class="p-2.5 font-extrabold">13</td><td class="p-2.5 quiz-item font-bold">कलिंग पर अशोक की विजय</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-extrabold">7</td><td class="p-2.5">सभी धर्मों के प्रति सहिष्णुता अनुरोध</td><td class="p-2.5 font-extrabold">14</td><td class="p-2.5">विभिन्न भागों में अभिलेख उत्कीर्ण का वर्णन</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- SVG 1: 4 Ashoka Name Edicts -->
+            <div class="hist-diagram-card overflow-x-auto">
+                <span class="hist-diagram-title"><i class="fa-solid fa-stamp"></i> आरेख 01: 4 लघु शिलालेख जहाँ 'अशोक' नाम अंकित है (ट्रिक: M-N-B-G)</span>
+                <svg viewBox="0 0 900 96" class="hist-diagram-svg min-w-[600px]" role="img" aria-label="चार अशोक नाम अंकित लघु शिलालेख">
+                    <rect x="10" y="14" width="210" height="68" rx="9" fill="#38370D" stroke="#E1A837" stroke-width="2" /><text x="115" y="40" text-anchor="middle" fill="#E1A837" font-size="13" font-weight="800">M — मास्की (Maski)</text><text x="115" y="61" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="700">खोज: सी. बीडन (कर्नाटक)</text>
+                    <rect x="234" y="14" width="210" height="68" rx="9" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="339" y="40" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">N — नेट्टूर (Nettur)</text><text x="339" y="61" text-anchor="middle" fill="#655602" font-size="10.5" font-weight="700">आंध्र प्रदेश</text>
+                    <rect x="458" y="14" width="210" height="68" rx="9" fill="#E1A837" stroke="#38370D" stroke-width="2" /><text x="563" y="40" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">B — ब्रह्मगिरि (Brahmagiri)</text><text x="563" y="61" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">कर्नाटक</text>
+                    <rect x="682" y="14" width="208" height="68" rx="9" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="786" y="40" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">G — गुज्जरा (Gujjara)</text><text x="786" y="61" text-anchor="middle" fill="#655602" font-size="10.5" font-weight="700">मध्य प्रदेश</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- TOPIC 7: MRE VS MiRE -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 05</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">वृहद (MREs) बनाम लघु शिलालेख (MiREs)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div tabindex="0" role="region" aria-label="वृहद बनाम लघु शिलालेख तुलना तालिका" class="table-scroll-region overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead><tr class="bg-dark text-gold"><th scope="col" class="p-3 border-b-2 border-gold">पहलू</th><th scope="col" class="p-3 border-b-2 border-gold">वृहद शिलालेख (MREs)</th><th scope="col" class="p-3 border-b-2 border-gold">लघु शिलालेख (MiREs)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">संख्या</td><td class="p-2.5">14</td><td class="p-2.5">15–16</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">तिथि</td><td class="p-2.5">मध्य चरण (257 ई.पू.)</td><td class="p-2.5">उत्तरवर्ती चरण</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">लंबाई / शैली</td><td class="p-2.5">लंबे, विस्तृत; शाही व प्रशासनिक</td><td class="p-2.5">छोटे, संक्षिप्त; व्यक्तिगत व आत्मस्वीकारात्मक</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">विषय-वस्तु</td><td class="p-2.5">धम्म, शासन, समाज कल्याण, सहिष्णुता</td><td class="p-2.5">बौद्ध धर्म (रूपांतरण साक्ष्य)</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">भाषा व लिपि</td><td class="p-2.5">प्राकृत (ब्राह्मी); उत्तर-पश्चिम खरोष्ठी</td><td class="p-2.5">प्राकृत (ब्राह्मी)</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">विस्तार व उदाहरण</td><td class="p-2.5">संपूर्ण मौर्य साम्राज्य (गिरनार, कालसी, शाहबाजगढ़ी, मानसेहरा)</td><td class="p-2.5">मध्य व दक्षिणी भारत (मास्की, बैराट, गुज्जरा, सिद्धपुर)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- TOPIC 8: PILLARS & NEPAL EDICTS -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 05–06</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">प्रमुख स्तंभलेख, सारनाथ संरचना एवं नेपाल अभिलेख</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-sm">
+                <div class="lg:col-span-7 space-y-3">
+                    <div class="sub-card p-4 rounded-xl"><strong>1. दिल्ली टोपरा स्तंभलेख:</strong> सभी <strong>7 स्तंभलेख</strong> (7वाँ सबसे लंबा)। 1 भाषा (प्राकृत) व 1 लिपि (ब्राह्मी)। <strong>फिरोज शाह तुगलक</strong> द्वारा हरियाणा से दिल्ली स्थानांतरित — चित्रित दृष्टांत <strong class="quiz-item">सीरत-ए-फिरोज शाही</strong> में।</div>
+                    <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>2. अशोक स्तंभ, सारनाथ:</strong> <strong class="quiz-item">26 जनवरी 1950</strong> को राष्ट्रीय प्रतीक अपनाया। बुद्ध प्रथम उपदेश स्मरण। 4 पशु: <strong class="quiz-item">सिंह, हाथी, घोड़ा, वृषभ</strong>।</div>
+                    <div class="sub-card p-4 rounded-xl"><strong>3. रामपुरवा वृषभ:</strong> बिहार में मिला; वर्तमान में <strong>राष्ट्रपति भवन</strong> में स्थित।</div>
+                    <div class="sub-card p-4 rounded-xl"><strong>नेपाल अभिलेख:</strong> • <strong>निगाली सागर:</strong> <strong>कनकमुनि (कोणागमन)</strong> बुद्ध स्तूप का विस्तार। • <strong>रुम्मिन्देई (लुंबिनी):</strong> जन्मस्थान यात्रा व <strong class="quiz-item">कर कम किए</strong>।</div>
+                </div>
+                <!-- SVG 2: Sarnath Pillar Anatomy -->
+                <div class="lg:col-span-5 hist-diagram-card flex flex-col justify-center">
+                    <span class="hist-diagram-title"><i class="fa-solid fa-monument"></i> आरेख 02: अशोक स्तंभ (सारनाथ) की 4-स्तरीय संरचना</span>
+                    <svg viewBox="0 0 360 228" class="hist-diagram-svg" role="img" aria-label="सारनाथ अशोक स्तंभ शीर्ष संरचना">
+                        <rect x="85" y="14" width="190" height="40" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="2" /><text x="180" y="39" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">1. चार सिंह (शीर्ष भाग)</text>
+                        <rect x="65" y="64" width="230" height="36" rx="8" fill="#E1A837" stroke="#38370D" stroke-width="2" /><text x="180" y="87" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">2. चक्र / धर्मचक्र (फलक पर)</text>
+                        <rect x="50" y="110" width="260" height="38" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="180" y="133" text-anchor="middle" fill="#38370D" font-size="11" font-weight="800">3. चौकी / फलक (एबेकस — 4 पशु)</text>
+                        <rect x="85" y="158" width="190" height="32" rx="8" fill="#8D7A02" /><text x="180" y="179" text-anchor="middle" fill="#FAEED9" font-size="11" font-weight="800">4. अधोमुखी कमल (घंटाकार)</text>
+                        <rect x="135" y="196" width="90" height="24" rx="4" fill="#38370D" /><text x="180" y="212" text-anchor="middle" fill="#FAEED9" font-size="10" font-weight="700">स्तंभ यष्टि (लाट)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 9: SAPTANGA, COURTS, TAXES & 5 PROVINCES -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 06</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">सप्तांग सिद्धांत, 2 न्यायालय, 5 कर एवं 5 प्रांत</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>सप्तांग सिद्धांत (7 तत्व):</strong> 1. राजा | 2. सचिव (अमात्य) | 3. क्षेत्र (जनपद) | 4. किला (दुर्ग) | 5. खजाना (<span class="quiz-item font-bold">कोष</span>) | 6. सेना (दंड) | 7. मित्र।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>2 प्रकार के न्यायालय:</strong><br>• <strong>धर्मस्थीय:</strong> <span class="quiz-item font-bold">व्यवहारिक</span> (व्यक्तिगत विवाद)।<br>• <strong>कंटकशोधन:</strong> <span class="quiz-item font-bold">प्रदेष्टा</span> (राज्य व जनता विवाद)।</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>5 प्रमुख कर:</strong><br>• <strong class="quiz-item">हिरण्य:</strong> सोने में कर | • <strong>प्रणय:</strong> आपातकालीन कर | • <strong>पिंडकर:</strong> गाँव वस्तु रूप में | • <strong>सेनाभक्तम्:</strong> सेना रखरखाव | • <strong>पार्श्वम्:</strong> अतिरिक्त अधिभार।</div>
+            </div>
+            <div tabindex="0" role="region" aria-label="मौर्य साम्राज्य के 5 प्रांत एवं राजधानियाँ" class="table-scroll-region overflow-x-auto rounded-xl border-2 border-dark">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead><tr class="bg-dark text-gold"><th scope="col" class="p-3 border-b-2 border-gold">प्रांत (दिशा)</th><th scope="col" class="p-3 border-b-2 border-gold">राजधानी</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">प्राच्यपथ (पूर्व)</td><td class="p-2.5 quiz-item">तोसली</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">अवंतिपथ (पश्चिम)</td><td class="p-2.5 quiz-item">उज्जैन</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">उत्तरापथ (उत्तर)</td><td class="p-2.5 quiz-item">तक्षशिला</td></tr>
+                        <tr class="bg-gold/15"><td class="p-2.5 font-bold">दक्षिणापथ (दक्षिण)</td><td class="p-2.5 quiz-item">सुवर्णगिरि</td></tr>
+                        <tr class="bg-cream"><td class="p-2.5 font-bold">प्राची (UP + बिहार)</td><td class="p-2.5 quiz-item">पाटलिपुत्र</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- TOPIC 10: 11 OFFICERS & MEGASTHENES 7 CLASSES -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 07</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">11 प्रमुख अधिकारी एवं मेगास्थनीज के 7 वर्ग</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-4 text-xs sm:text-sm">
+                <div class="lg:col-span-7 sub-card p-5 rounded-xl space-y-1">
+                    <p>• <strong>सन्निधाता:</strong> मुख्य कोषाधिकारी (CTO) | • <strong>समाहर्ता:</strong> प्रमुख राजस्व संग्राहक</p>
+                    <p>• <strong>गोप:</strong> लेखा उत्तरदायी | • <strong>अक्षपटलिक:</strong> महालेखाकार / लेखापरीक्षा</p>
+                    <p>• <strong>नागरक:</strong> नगर प्रशासन | • <strong class="quiz-item">सीताध्यक्ष: कृषि अधीक्षक</strong></p>
+                    <p>• <strong>संस्थाध्यक्ष:</strong> बाजार उत्तरदायी | • <strong>नावाध्यक्ष:</strong> जहाज अधीक्षक</p>
+                    <p>• <strong>अश्वाध्यक्ष:</strong> घुड़सवार सेना प्रमुख | • <strong>शुल्काध्यक्ष:</strong> पथकर (टोल टैक्स) अधीक्षक</p>
+                    <p>• <strong>धम्म महामात्र:</strong> अशोक द्वारा सृजित नया पद (धम्म पालन की जाँच)।</p>
+                </div>
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-1.5">
+                    <h3 class="font-bold text-gold">इंडिका: प्रशासन व समाज</h3>
+                    <p>• <strong>6 समितियों</strong> का नगर प्रशासन (प्रत्येक में <strong>5 सदस्य</strong>)।</p>
+                    <p>• <strong>6 समितियों</strong> की सेना (प्रत्येक में <strong>5 सदस्य</strong>)।</p>
+                    <p>• <strong>अर्थशास्त्र अनुसार समाज:</strong> महिलाओं का उच्च स्थान और वे <strong>सेना का हिस्सा</strong> थीं। 4 वर्ण; <strong>अंत्यज</strong> (बिना किसी जाति के); 8 विवाह एवं तलाक की अनुमति।</p>
+                </div>
+            </div>
+            <!-- SVG 3: Megasthenes 7 Classes (PCS TWO C) -->
+            <div class="hist-diagram-card overflow-x-auto">
+                <span class="hist-diagram-title"><i class="fa-solid fa-users"></i> आरेख 03: मेगास्थनीज के 7 सामाजिक वर्ग (ट्रिक: PCS TWO C)</span>
+                <svg viewBox="0 0 920 92" class="hist-diagram-svg min-w-[640px]" role="img" aria-label="मेगास्थनीज द्वारा वर्णित 7 सामाजिक वर्ग">
+                    <rect x="8" y="14" width="122" height="64" rx="8" fill="#38370D" /><text x="69" y="38" text-anchor="middle" fill="#E1A837" font-size="14" font-weight="800">P</text><text x="69" y="59" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="700">दार्शनिक</text>
+                    <rect x="138" y="14" width="122" height="64" rx="8" fill="#E1A837" /><text x="199" y="38" text-anchor="middle" fill="#38370D" font-size="14" font-weight="800">C</text><text x="199" y="59" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">कृषक / किसान</text>
+                    <rect x="268" y="14" width="122" height="64" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.5" /><text x="329" y="38" text-anchor="middle" fill="#38370D" font-size="14" font-weight="800">S</text><text x="329" y="59" text-anchor="middle" fill="#38370D" font-size="10" font-weight="700">शिकारी व चरवाहे</text>
+                    <rect x="398" y="14" width="122" height="64" rx="8" fill="#E1A837" /><text x="459" y="38" text-anchor="middle" fill="#38370D" font-size="14" font-weight="800">T</text><text x="459" y="59" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">व्यापारी</text>
+                    <rect x="528" y="14" width="122" height="64" rx="8" fill="#38370D" /><text x="589" y="38" text-anchor="middle" fill="#E1A837" font-size="14" font-weight="800">W</text><text x="589" y="59" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="700">योद्धा</text>
+                    <rect x="658" y="14" width="122" height="64" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.5" /><text x="719" y="38" text-anchor="middle" fill="#38370D" font-size="14" font-weight="800">O</text><text x="719" y="59" text-anchor="middle" fill="#38370D" font-size="10" font-weight="700">निरीक्षक (गुप्तचर)</text>
+                    <rect x="788" y="14" width="124" height="64" rx="8" fill="#E1A837" /><text x="850" y="38" text-anchor="middle" fill="#38370D" font-size="14" font-weight="800">C</text><text x="850" y="59" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">सभासद</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- TOPIC 11: PROVINCIAL, FOREST & PORTS -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase text-olive">पृष्ठ 07–08</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">प्रांतीय प्रशासन, वन विनियमन एवं प्रमुख बंदरगाह</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <!-- SVG 4: Provincial Pyramid -->
+            <div class="hist-diagram-card mb-5 overflow-x-auto">
+                <span class="hist-diagram-title"><i class="fa-solid fa-sitemap"></i> आरेख 04: मौर्य प्रांतीय प्रशासन पदानुक्रम</span>
+                <svg viewBox="0 0 880 86" class="hist-diagram-svg min-w-[600px]" role="img" aria-label="मौर्य प्रांतीय प्रशासन क्रम">
+                    <rect x="14" y="14" width="180" height="58" rx="9" fill="#38370D" /><text x="104" y="48" text-anchor="middle" fill="#E1A837" font-size="13" font-weight="800">केंद्र (पाटलिपुत्र)</text>
+                    <polygon points="214,43 200,35 200,51" fill="#8D7A02" />
+                    <rect x="224" y="14" width="196" height="58" rx="9" fill="#E1A837" /><text x="322" y="41" text-anchor="middle" fill="#38370D" font-size="12.5" font-weight="800">प्रांत (कुमार / आर्यपुत्र)</text><text x="322" y="59" text-anchor="middle" fill="#38370D" font-size="10" font-weight="700">प्रांतीय गवर्नर</text>
+                    <polygon points="440,43 426,35 426,51" fill="#8D7A02" />
+                    <rect x="450" y="14" width="210" height="58" rx="9" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="555" y="41" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">जिला (विषय / आहार)</text><text x="555" y="59" text-anchor="middle" fill="#655602" font-size="10" font-weight="700">प्रमुख: प्रादेशिक</text>
+                    <polygon points="680,43 666,35 666,51" fill="#8D7A02" />
+                    <rect x="690" y="14" width="176" height="58" rx="9" fill="#38370D" /><text x="778" y="41" text-anchor="middle" fill="#E1A837" font-size="12" font-weight="800">स्थानिक → ग्रामिक</text><text x="778" y="59" text-anchor="middle" fill="#FAEED9" font-size="10" font-weight="700">कई गाँव → गाँव प्रमुख</text>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>प्रांतीय अधिकारी:</strong> <strong>महामात्य</strong> (वरिष्ठ प्रशासनिक), <strong>अमात्य</strong> (कार्यकारी), <strong>युक्त</strong> (राजस्व निर्धारण), <strong class="quiz-item">रज्जुक (न्यायिक अधिकारी)</strong>। सिक्कों हेतु <strong>चाँदी</strong> का व्यापक उपयोग।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>वन विनियमन:</strong> एकीकरण (जनजातीय समावेशन), विनियमन (राजकीय कर), संरक्षण (जलाना निषिद्ध; इमारती लकड़ी व हाथी), भर्ती (सैनिक, गुप्तचर व हत्यारों रूप में जनजातियाँ)।</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>प्रमुख बंदरगाह:</strong><br>• <strong>पश्चिम:</strong> भरूच (गुजरात), सोपारा (महाराष्ट्र)।<br>• <strong>पूर्व:</strong> <strong class="quiz-item">ताम्रलिप्ति (बंगाल)</strong>।</div>
+            </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">स्व-मूल्यांकन</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1">इंटरएक्टिव SSC PYQ अभ्यास प्रश्नोत्तरी (25 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2"><span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 25</span><button type="button" onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark">पुनः शुरू करें</button></div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button type="button" onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl"><span id="floatingNoteBtnText">+ अतिरिक्त नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl">सभी विषय</a>
+    </div>
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" aria-label="मेरे सहेजे गए नोट्स" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button type="button" onclick="toggleNotesDrawer(false)" aria-label="Close drawer" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold"><button type="button" onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ सामान्य नोट</button><div class="flex gap-1.5"><button type="button" onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive">निर्यात</button><button type="button" onclick="clearAllStudentNotes()" id="clearAllNotesBtn" aria-label="Clear notes" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive"><i class="fa-solid fa-trash-can"></i></button></div></div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+    <div id="noteEditorModal" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex items-center justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">नोट जोड़ें</h3><button type="button" onclick="closeNoteEditorModal()" aria-label="Close modal" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3"><p id="noteTargetPreviewText" class="text-xs italic p-2 rounded bg-gold/20 border border-olive"></p><input type="text" id="noteTagInput" placeholder="टैग" class="w-full px-3 py-2 rounded-lg bg-cream text-dark border-2 border-olive font-bold text-xs"><textarea id="noteContentInput" rows="4" placeholder="अपना नोट लिखें..." class="w-full p-3 rounded-lg bg-cream text-dark border-2 border-dark text-sm"></textarea><p id="noteValidationError" class="hidden text-xs font-extrabold bg-gold px-2 py-1 rounded">⚠️ कृपया कुछ लिखें!</p><div class="grid grid-cols-3 gap-2 text-xs font-bold"><button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold text-dark border-2 border-dark">स्वर्ण</button><button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">डार्क</button><button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream text-dark border-2 border-olive opacity-70">क्रीम</button></div></div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2"><button type="button" onclick="closeNoteEditorModal()" class="px-4 py-2 rounded-lg bg-cream text-dark text-xs font-bold border border-olive">रद्द</button><button type="button" onclick="saveStudentNote()" class="px-5 py-2 rounded-lg bg-dark text-gold text-xs font-extrabold">सहेजें</button></div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs"><span class="font-bold text-gold">प्राचीन इतिहास • मौर्य साम्राज्य — हिन्दी मास्टर नोट्स</span><span class="text-cream/70">त्वरित पुनरावृत्ति मार्गदर्शिका • मुख्य शब्द अंग्रेज़ी में</span></div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() { const secs = Array.from(document.querySelectorAll('main section[id]')); let cur = ''; for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; } return cur || window.location.hash || ''; }
+        function switchLanguage(e, lang, url) { const h = getCurrentSectionHash(); if (window.parent && window.parent !== window) { e.preventDefault(); window.parent.postMessage({ type: 'ga-switch-lang', lang, hash: h }, '*'); return false; } if (h) { e.preventDefault(); window.location.href = url + h; return false; } return true; }
+        function jumpToTopic(id) { const el = document.getElementById(id); if (!el) return; el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse'); }
+        window.addEventListener('scroll', () => { const h = document.documentElement.scrollHeight - window.innerHeight; document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%'; });
+        let revisionMode = false;
+        function toggleRevisionMode() { revisionMode = !revisionMode; document.querySelectorAll('.quiz-item').forEach(el => { if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = e => { e.stopPropagation(); el.classList.toggle('revealed'); }; } else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; } }); document.getElementById('revisionText').textContent = revisionMode ? 'स्व-परीक्षण: ON' : 'स्व-परीक्षण: OFF'; document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash'; }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() { const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q); document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; }); });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. कौटिल्य के अर्थशास्त्र में कितने अधिकरण (पुस्तकें) हैं?", options: ["10", "12", "15", "18"], answer: 2, exp: "15 अधिकरण: 5 तंत्र (आंतरिक), 8 आवाप (अंतर्राज्यीय), 2 विविध।" },
+            { q: "2. विशाखदत्त कृत 'मुद्राराक्षस' को समकालीन स्रोत क्यों नहीं माना जाता?", options: ["प्राकृत भाषा में है", "गुप्त काल में रचित है", "लुप्त पांडुलिपि", "यूनानी अनुवाद"], answer: 1, exp: "मुद्राराक्षस गुप्त काल में रचित संस्कृत नाटक है।" },
+            { q: "3. कुम्हरार और बुलंदी बाग में चंद्रगुप्त की लकड़ी की वास्तुकला किसने खोजी?", options: ["जेम्स प्रिंसेप", "एल.ए. वाडेल", "सी. बीडन", "विलियम जोन्स"], answer: 1, exp: "एल.ए. वाडेल ने बुलंदी बाग व कुम्हरार की खुदाई में लकड़ी वास्तुकला खोजी।" },
+            { q: "4. कौन-सा अभिलेख चंद्रगुप्त के अनाज भंडारण विभाग 'कोष्ठागार' का उल्लेख करता है?", options: ["मास्की", "सोहगौरा ताम्रपत्र", "रुम्मिन्देई", "गिरनार"], answer: 1, exp: "सोहगौरा ताम्रपत्र (गोरखपुर, उत्तर प्रदेश) कोष्ठागार का उल्लेख करता है।" },
+            { q: "5. चंद्रगुप्त मौर्य ने किस यूनानी शासक की पुत्री हेलेना से विवाह किया?", options: ["एंटिओकस प्रथम", "सेल्युकस निकेटर", "सिकंदर", "डेमेट्रियस"], answer: 1, exp: "सेल्युकस निकेटर को हराकर उसकी पुत्री हेलेना से विवाह किया।" },
+            { q: "6. बिंदुसार को यूनानियों द्वारा किस नाम से जाना जाता था?", options: ["सैंड्रोकोट्टस", "अमित्रघात / अमित्राचेट्स", "देवानाम्", "वृषल"], answer: 1, exp: "अमित्रघात का अर्थ 'शत्रुओं का विनाशक' है।" },
+            { q: "7. बिंदुसार के दरबार में कौन-सा यूनानी राजदूत आया था?", options: ["मेगास्थनीज", "डायमेकस (Deimachus)", "फाहियान", "ह्वेनत्सांग"], answer: 1, exp: "डायमेकस बिंदुसार के पास; मेगास्थनीज चंद्रगुप्त मौर्य के दरबार में आया था।" },
+            { q: "8. कलिंग युद्ध (261 ई.पू.) किस नदी के तट पर लड़ा गया था?", options: ["महानदी", "दया नदी", "सोन नदी", "गोदावरी"], answer: 1, exp: "ओडिशा की दया नदी तट पर राजा अनंत पद्मनाभ के विरुद्ध लड़ा गया।" },
+            { q: "9. अशोक की एकमात्र रानी जिनका नाम उनके अभिलेख में अंकित है:", options: ["देवी", "कारुवाकी", "हेलेना", "दुर्धरा"], answer: 1, exp: "कारुवाकी ऐतिहासिक दृष्टि से एकमात्र अभिलेख-नामित रानी हैं।" },
+            { q: "10. बराबर व नागार्जुनी गुफाएँ किस संप्रदाय को दान की गई थीं?", options: ["बौद्ध", "जैन", "आजीवक संप्रदाय", "शैव"], answer: 2, exp: "अशोक (बराबर) व दशरथ (नागार्जुनी) ने आजीवक भिक्षुओं को दान की थीं।" },
+            { q: "11. 1837 में अशोक के अभिलेखों को सर्वप्रथम किसने पढ़ा?", options: ["विलियम जोन्स", "जेम्स प्रिंसेप", "कनिंघम", "हेनरी टेलर"], answer: 1, exp: "जेम्स प्रिंसेप (1837); विलियम जोन्स ने एशियाटिक सोसाइटी (1784) बनाई।" },
+            { q: "12. अशोक के वृहद शिलालेखों में कुल कितनी भाषाएँ और लिपियाँ प्रयुक्त हुईं?", options: ["2 भाषा, 2 लिपि", "3 भाषा, 4 लिपि", "4 भाषा, 3 लिपि", "1 भाषा, 2 लिपि"], answer: 1, exp: "3 भाषाएँ (प्राकृत, यूनानी, अरामाइक) व 4 लिपियाँ (ब्राह्मी, खरोष्ठी, यूनानी, अरामाइक)।" },
+            { q: "13. कौन-सा वृहद शिलालेख कलिंग विजय का वर्णन करता है?", options: ["2वाँ", "4वाँ", "12वाँ", "13वाँ शिलालेख"], answer: 3, exp: "13वाँ = कलिंग विजय; 4वाँ = भेरीघोष के स्थान पर धम्मघोष।" },
+            { q: "14. किन 4 लघु शिलालेखों में अशोक का व्यक्तिगत नाम अंकित है?", options: ["गिरनार, कालसी, सोपारा, धौली", "मास्की, नेट्टूर, ब्रह्मगिरि, गुज्जरा", "साँची, टोपरा, रामपुरवा, लुंबिनी", "बैराट, कंधार, मानसेहरा, जौगढ़"], answer: 1, exp: "ट्रिक M-N-B-G: मास्की (सी. बीडन), नेट्टूर, ब्रह्मगिरि, गुज्जरा।" },
+            { q: "15. दिल्ली टोपरा स्तंभ को हरियाणा से दिल्ली किसने स्थानांतरित कराया?", options: ["अलाउद्दीन खिलजी", "फिरोज शाह तुगलक", "अकबर", "बलबन"], answer: 1, exp: "फिरोज शाह तुगलक (चित्रित दृष्टांत 'सीरत-ए-फिरोज शाही' में)।" },
+            { q: "16. सारनाथ अशोक स्तंभ को राष्ट्रीय प्रतीक के रूप में कब अपनाया गया?", options: ["15 अगस्त 1947", "26 नवंबर 1949", "26 जनवरी 1950", "2 अक्टूबर 1950"], answer: 2, exp: "26 जनवरी 1950। 4 पशु: सिंह, हाथी, घोड़ा, वृषभ।" },
+            { q: "17. नेपाल के किस स्तंभलेख में बुद्ध के जन्मस्थान पर कर कटौती का उल्लेख है?", options: ["निगाली सागर", "रुम्मिन्देई (लुंबिनी)", "सोहगौरा", "मास्की"], answer: 1, exp: "रुम्मिन्देई = कर कटौती; निगाली सागर = कनकमुनि स्तूप विस्तार।" },
+            { q: "18. कौटिल्य के सप्तांग सिद्धांत में 'कोष' क्या है?", options: ["किला", "सेना", "खजाना", "मित्र"], answer: 2, exp: "राजा, अमात्य, जनपद, दुर्ग, कोष (खजाना), दंड (सेना), मित्र।" },
+            { q: "19. राज्य और जनता के बीच विवाद हेतु 'कंटकशोधन न्यायालय' की अध्यक्षता कौन करता था?", options: ["व्यवहारिक", "प्रदेष्टा", "समाहर्ता", "सन्निधाता"], answer: 1, exp: "धर्मस्थीय = व्यवहारिक; कंटकशोधन = प्रदेष्टा।" },
+            { q: "20. मौर्य काल में सोने में चुकाए जाने वाले कर को क्या कहते थे?", options: ["प्रणय", "हिरण्य", "पिंडकर", "सेनाभक्तम्"], answer: 1, exp: "हिरण्य = सोना; प्रणय = आपातकालीन; पिंडकर = वस्तु रूप; पार्श्वम् = अधिभार।" },
+            { q: "21. दक्षिणी प्रांत 'दक्षिणापथ' की राजधानी क्या थी?", options: ["तोसली", "उज्जैन", "तक्षशिला", "सुवर्णगिरि"], answer: 3, exp: "पूर्व=तोसली, पश्चिम=उज्जैन, उत्तर=तक्षशिला, दक्षिण=सुवर्णगिरि, प्राची=पाटलिपुत्र।" },
+            { q: "22. कृषि अधीक्षक मौर्य काल में किस नाम से जाना जाता था?", options: ["सन्निधाता", "सीताध्यक्ष", "नावाध्यक्ष", "संस्थाध्यक्ष"], answer: 1, exp: "सीताध्यक्ष = कृषि; नावाध्यक्ष = जहाज; सन्निधाता = कोषाधिकारी (CTO)।" },
+            { q: "23. मेगास्थनीज के अनुसार मौर्य समाज कितने वर्गों में विभाजित था?", options: ["4", "5", "6", "7"], answer: 3, exp: "ट्रिक PCS TWO C: दार्शनिक, कृषक, शिकारी/चरवाहे, व्यापारी, योद्धा, निरीक्षक, सभासद।" },
+            { q: "24. प्रांतीय स्तर पर न्यायिक अधिकारी कौन होता था?", options: ["युक्त", "रज्जुक", "ग्रामिक", "स्थानिक"], answer: 1, exp: "रज्जुक = न्यायिक अधिकारी; युक्त = राजस्व निर्धारण।" },
+            { q: "25. मौर्य साम्राज्य का प्रमुख पूर्वी बंदरगाह कौन-सा था?", options: ["भरूच", "सोपारा", "ताम्रलिप्ति (बंगाल)", "लोथल"], answer: 2, exp: "पूर्व = ताम्रलिप्ति (बंगाल); पश्चिम = भरूच (गुजरात) व सोपारा (महाराष्ट्र)।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        const escapeHtml = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+        function renderQuiz() { quizScore = 0; answered.clear(); document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`; document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `<div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between"><div><p class="font-extrabold text-sm mb-3">${escapeHtml(it.q)}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button type="button" onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${escapeHtml(o)}</button>`).join('')}</div></div><div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${escapeHtml(it.exp)}</div></div>`).join(''); }
+        function checkAns(qi, si) { if (answered.has(qi)) return; answered.add(qi); const ci = quizData[qi].answer; if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; } quizData[qi].options.forEach((_, oi) => { const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true; if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; } else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; } }); document.getElementById(`q-exp-${qi}`).classList.remove('hidden'); }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_maurya_empire_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() { document.querySelectorAll('main .sub-card, main .trick-box, main section h2').forEach((el, idx) => { if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return; const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element'); if (el.tagName !== 'H2') { const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.textContent = '+ नोट'; btn.onclick = e => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn); } el.addEventListener('click', e => { if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return; e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid); }); }); }
+        function toggleClickNoteMode() { clickNoteMode = !clickNoteMode; document.body.classList.toggle('click-note-mode-active', clickNoteMode); document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF'; document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode); document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : '+ अतिरिक्त नोट जोड़ें'; document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none'; }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeNoteEditorModal(); toggleNotesDrawer(false); } });
+        function openNoteEditorForTarget(aid, nid = null) { currentTargetAnchorId = aid; editingNoteId = nid; const t = document.querySelector(`[data-note-anchor="${aid}"]`); document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"'; document.getElementById('noteValidationError').classList.add('hidden'); const ex = nid ? studentNotes.find(n => n.id === nid) : null; document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें'; document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु'; document.getElementById('noteContentInput').value = ex ? ex.content : ''; selectNoteTheme(ex ? ex.theme : 'gold'); const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex'); }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() { const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट'; const content = document.getElementById('noteContentInput').value.trim(); if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; } const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`); const sectionTitle = (t && t.closest('section')?.querySelector('h2')) ? t.closest('section').querySelector('h2').innerText.trim() : 'सामान्य'; const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' }); if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); } else studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode(); }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() { document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove()); document.getElementById('myNotesCountBadge').textContent = studentNotes.length; studentNotes.forEach(n => { const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]'); if (!t) return; const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold'); const d = document.createElement('div'); d.className = 'student-custom-note-wrapper'; d.innerHTML = `<div id="${escapeHtml(n.id)}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button type="button" onclick="openNoteEditorForTarget('${escapeHtml(n.anchorId)}','${escapeHtml(n.id)}')">संपादित</button> <button type="button" onclick="deleteStudentNote('${escapeHtml(n.id)}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`; t.appendChild(d); }); document.getElementById('drawerNotesList').innerHTML = !studentNotes.length ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>` : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button type="button" onclick="toggleNotesDrawer(false);document.getElementById('${escapeHtml(n.id)}')?.scrollIntoView({behavior:'smooth',block:'center'})">जाएँ</button><button type="button" onclick="deleteStudentNote('${escapeHtml(n.id)}')">हटाएँ</button></div></div>`).join(''); }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() { if (!studentNotes.length) return; const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([studentNotes.map((n,i)=>`${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n')], { type:'text/plain;charset=utf-8' })); a.download = 'Maurya_Empire_Hindi_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove(); }
+        function clearAllStudentNotes() { if (!studentNotes.length) return; const b = document.getElementById('clearAllNotesBtn'); if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; } else { b.dataset.confirming = 'true'; b.textContent = 'हटाएँ?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); } }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); if (window.location.hash) { const t = document.querySelector(window.location.hash); if (t) setTimeout(() => t.scrollIntoView({ behavior:'smooth', block:'start' }), 120); } };
+    </script>
+</body>
+</html>
