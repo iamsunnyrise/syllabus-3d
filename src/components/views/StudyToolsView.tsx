@@ -1474,6 +1474,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 14 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/centre_state_relations.html',
+    htmlFileHi: '/study-tools-ga/polity/centre_state_relations_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/centre-state-relations.jpg',
     quizAnchor: '#sec-quiz',
