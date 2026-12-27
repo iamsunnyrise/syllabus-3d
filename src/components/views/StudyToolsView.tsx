@@ -58,7 +58,8 @@ import {
   RefreshCw,
   X,
   Image as ImageIcon,
-  ClipboardCheck
+  ClipboardCheck,
+  Star
 } from 'lucide-react';
 import { AppView } from '../layout/Sidebar';
 import { EconomicsRoadmap } from './EconomicsRoadmap';
@@ -2328,6 +2329,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const [idiomSubMode, setIdiomSubMode] = useState<'themes' | 'sets'>('themes');
   const [idiomSetsViewMode, setIdiomSetsViewMode] = useState<'cards' | 'exam'>('cards');
   const [owsViewMode, setOwsViewMode] = useState<'cards' | 'exam'>('cards');
+  const [owsStatusFilter, setOwsStatusFilter] = useState<'all' | 'unmastered' | 'mastered' | 'starred'>('all');
   const [coreViewMode, setCoreViewMode] = useState<'cards' | 'exam'>('cards');
   const [activeLevel, setActiveLevel] = useState<VocabLevel>('level-1');
   const [activeSet, setActiveSet] = useState<string>('set-01');
@@ -2351,6 +2353,14 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const [masteredVocabIds, setMasteredVocabIds] = useState<Set<string>>(() => {
     try {
       const saved = localStorage.getItem('syllabus3d_mastered_vocab');
+      return saved ? new Set(JSON.parse(saved)) : new Set();
+    } catch {
+      return new Set();
+    }
+  });
+  const [starredOwsIds, setStarredOwsIds] = useState<Set<string>>(() => {
+    try {
+      const saved = localStorage.getItem('syllabus3d_starred_ows');
       return saved ? new Set(JSON.parse(saved)) : new Set();
     } catch {
       return new Set();
@@ -2477,14 +2487,64 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
     return HIGH_YIELD_LEVELS.find(lvl => lvl.id === activeLevel) || HIGH_YIELD_LEVELS[0];
   }, [activeLevel]);
 
+  const allOwsItems = useMemo(() => {
+    return DEFAULT_VOCAB_DATA.filter(item => item.type === 'ows');
+  }, []);
+
+  const activeOwsSetItems = useMemo(() => {
+    return allOwsItems.filter(item => item.level === 'level-1' && item.set === activeSet);
+  }, [allOwsItems, activeSet]);
+
+  const owsScopeItems = useMemo(() => {
+    const q = vocabSearch.toLowerCase().trim();
+    if (!q) return activeOwsSetItems;
+    return allOwsItems.filter(item =>
+      item.word.toLowerCase().includes(q) ||
+      item.hindi.toLowerCase().includes(q) ||
+      item.meaning.toLowerCase().includes(q) ||
+      item.partOfSpeech.toLowerCase().includes(q) ||
+      (item.collocation && item.collocation.toLowerCase().includes(q)) ||
+      (item.derivatives && item.derivatives.toLowerCase().includes(q)) ||
+      item.synonyms.some(s => s.toLowerCase().includes(q))
+    );
+  }, [allOwsItems, activeOwsSetItems, vocabSearch]);
+
+  const owsFilterCounts = useMemo(() => {
+    let mastered = 0;
+    let starred = 0;
+    for (const item of owsScopeItems) {
+      if (masteredVocabIds.has(item.id)) mastered++;
+      if (starredOwsIds.has(item.id)) starred++;
+    }
+    return {
+      all: owsScopeItems.length,
+      unmastered: owsScopeItems.length - mastered,
+      mastered,
+      starred
+    };
+  }, [owsScopeItems, masteredVocabIds, starredOwsIds]);
+
+  const totalStarredOwsCount = useMemo(() => {
+    let count = 0;
+    for (const item of allOwsItems) {
+      if (starredOwsIds.has(item.id)) count++;
+    }
+    return count;
+  }, [allOwsItems, starredOwsIds]);
+
   const filteredVocab = useMemo(() => {
+    if (vocabSubTab === 'ows') {
+      return owsScopeItems.filter(item => {
+        if (owsStatusFilter === 'unmastered' && masteredVocabIds.has(item.id)) return false;
+        if (owsStatusFilter === 'mastered' && !masteredVocabIds.has(item.id)) return false;
+        if (owsStatusFilter === 'starred' && !starredOwsIds.has(item.id)) return false;
+        return true;
+      });
+    }
     const q = vocabSearch.toLowerCase().trim();
     return DEFAULT_VOCAB_DATA.filter(item => {
       if (vocabSubTab === 'roots') {
         if (item.type !== 'root') return false;
-        if (!q && (item.level !== activeLevel || item.set !== activeSet)) return false;
-      } else if (vocabSubTab === 'ows') {
-        if (item.type !== 'ows') return false;
         if (!q && (item.level !== activeLevel || item.set !== activeSet)) return false;
       } else if (vocabSubTab === 'idioms') {
         if (item.type !== 'idiom') return false;
@@ -2510,7 +2570,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
         (item.derivatives && item.derivatives.toLowerCase().includes(q)) ||
         item.synonyms.some(s => s.toLowerCase().includes(q));
     });
-  }, [vocabSearch, vocabTypeFilter, vocabSubTab, activeLevel, activeSet]);
+  }, [vocabSearch, vocabTypeFilter, vocabSubTab, activeLevel, activeSet, owsScopeItems, owsStatusFilter, masteredVocabIds, starredOwsIds]);
 
   const allIdiomItems = useMemo(() => {
     return DEFAULT_VOCAB_DATA.filter(item => item.type === 'idiom');
@@ -2519,14 +2579,6 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const activeIdiomSetItems = useMemo(() => {
     return allIdiomItems.filter(item => item.level === activeLevel && item.set === activeSet);
   }, [allIdiomItems, activeLevel, activeSet]);
-
-  const allOwsItems = useMemo(() => {
-    return DEFAULT_VOCAB_DATA.filter(item => item.type === 'ows');
-  }, []);
-
-  const activeOwsSetItems = useMemo(() => {
-    return allOwsItems.filter(item => item.level === 'level-1' && item.set === activeSet);
-  }, [allOwsItems, activeSet]);
 
   const allCoreWords = useMemo(() => {
     return DEFAULT_VOCAB_DATA.filter(item => item.type === 'word');
@@ -2537,6 +2589,14 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   }, [allCoreWords, activeLevel, activeSet]);
 
   const currentFlashcard = filteredVocab[activeCardIndex] || filteredVocab[0];
+
+  useEffect(() => {
+    if (filteredVocab.length === 0) {
+      if (activeCardIndex !== 0) setActiveCardIndex(0);
+    } else if (activeCardIndex >= filteredVocab.length) {
+      setActiveCardIndex(filteredVocab.length - 1);
+    }
+  }, [filteredVocab.length, activeCardIndex]);
 
   // Preload & decode neighboring illustrated vocab cards (OWS / Idioms) for instant Next/Prev display
   useEffect(() => {
@@ -2588,6 +2648,20 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
       else next.add(id);
       try {
         localStorage.setItem('syllabus3d_mastered_vocab', JSON.stringify([...next]));
+      } catch {}
+      return next;
+    });
+  };
+
+  const toggleStarredOws = (id: string) => {
+    soundManager.playClick();
+    haptics.selection();
+    setStarredOwsIds(prev => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      try {
+        localStorage.setItem('syllabus3d_starred_ows', JSON.stringify([...next]));
       } catch {}
       return next;
     });
@@ -2991,6 +3065,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   setVocabTypeFilter('word');
                   setActiveLevel('level-1');
                   setActiveSet('set-01');
+                  setOwsStatusFilter('all');
                   setActiveCardIndex(0);
                 }}
                 className={`flex items-center justify-center gap-2 px-3 sm:px-4 py-2.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center whitespace-nowrap shrink-0 ${
@@ -3040,6 +3115,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   setVocabTypeFilter('root');
                   setActiveLevel('level-1');
                   setActiveSet('set-01');
+                  setOwsStatusFilter('all');
                   setActiveCardIndex(0);
                 }}
                 className={`flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center whitespace-nowrap shrink-0 ${
@@ -3070,6 +3146,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   setVocabTypeFilter('ows');
                   setActiveLevel('level-1');
                   setActiveSet('set-01');
+                  setOwsStatusFilter('all');
                   setActiveCardIndex(0);
                 }}
                 className={`flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center whitespace-nowrap shrink-0 ${
@@ -3407,9 +3484,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 (vocabSubTab === 'ows' && owsViewMode === 'exam') ||
                 (vocabSubTab === 'core' && coreViewMode === 'exam')
               ) && (
-                <div className="flex flex-col gap-3 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
+                <div className="flex flex-col md:flex-row md:items-center gap-3 p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs">
                   {/* Search Input */}
-                  <div className="relative w-full">
+                  <div className="relative flex-1 w-full">
                     <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                     <input
                       type="text"
@@ -3433,12 +3510,61 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       <button
                         type="button"
                         onClick={() => setVocabSearch('')}
-                        className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-white text-xs p-1"
+                        aria-label="Clear search"
+                        className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-white text-xs p-1 cursor-pointer"
                       >
                         ✕
                       </button>
                     )}
                   </div>
+
+                  {vocabSubTab === 'ows' && (
+                    <div
+                      role="tablist"
+                      aria-label="Filter OWS status"
+                      className="flex items-center gap-1.5 flex-wrap shrink-0"
+                    >
+                      {([
+                        { id: 'all', label: 'All', count: owsFilterCounts.all },
+                        { id: 'unmastered', label: 'To Learn', count: owsFilterCounts.unmastered },
+                        { id: 'mastered', label: 'Mastered', count: owsFilterCounts.mastered },
+                        { id: 'starred', label: 'Starred', count: owsFilterCounts.starred }
+                      ] as const).map(tab => {
+                        const selected = owsStatusFilter === tab.id;
+                        return (
+                          <button
+                            key={tab.id}
+                            type="button"
+                            role="tab"
+                            aria-selected={selected}
+                            onClick={() => {
+                              soundManager.playClick();
+                              haptics.selection();
+                              setOwsStatusFilter(tab.id);
+                              setActiveCardIndex(0);
+                              setIsCardFlipped(false);
+                            }}
+                            className={`px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition-all flex items-center gap-1.5 border ${
+                              selected
+                                ? 'vocab-tab-selected wc-active-pill bg-gradient-to-r from-blue-600 to-indigo-600 text-white border-blue-600 shadow-xs font-black'
+                                : 'wc-inactive-pill bg-white dark:bg-[#1B1B1B] hover:bg-blue-50 dark:hover:bg-[#2E2E2E] text-slate-700 dark:text-[#D4D4D4] border-slate-200 dark:border-[#3F3F3F] hover:border-blue-300 dark:hover:border-[#FCEB3A]'
+                            }`}
+                          >
+                            <span>{tab.label}</span>
+                            <span
+                              className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono font-black tabular-nums ${
+                                selected
+                                  ? 'wc-active-count bg-white/20 dark:bg-black/15 text-white dark:text-[#141414]'
+                                  : 'wc-inactive-count bg-slate-100 dark:bg-[#2E2E2E] text-slate-700 dark:text-[#D4D4D4]'
+                              }`}
+                            >
+                              {tab.count}
+                            </span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
                 </div>
               )}
 
@@ -4079,6 +4205,9 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                           {item.rootFamily.derivatives.length}w
                         </span>
                       )}
+                      {item.type === 'ows' && starredOwsIds.has(item.id) && (
+                        <Star className={`w-3 h-3 fill-amber-400 ${isSelected ? 'text-slate-950' : 'text-amber-400'} shrink-0`} />
+                      )}
                       {isMastered && (
                         <CheckCircle2 className={`w-3.5 h-3.5 ${isSelected ? 'text-slate-950' : 'text-emerald-500'} shrink-0`} />
                       )}
@@ -4173,22 +4302,40 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       </span>
                     </div>
 
-                    {/* Right Action: Mastered Toggle */}
-                    <button
-                      type="button"
-                      onClick={() => toggleMastered(currentFlashcard.id)}
-                      className={`flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all cursor-pointer shadow-xs shrink-0 ${
-                        masteredVocabIds.has(currentFlashcard.id)
-                          ? 'wc-mastered-btn bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-black shadow-emerald-500/25 ring-2 ring-emerald-500/25'
-                          : currentFlashcard.type === 'idiom'
-                            ? 'wc-unmastered-btn bg-white dark:bg-white/[0.06] text-stone-700 dark:text-rose-100 hover:bg-rose-50 dark:hover:bg-rose-500/15 border border-rose-200/80 dark:border-rose-400/20'
-                            : 'wc-unmastered-btn bg-white dark:bg-white/[0.08] text-stone-700 dark:text-slate-200 hover:bg-orange-50 dark:hover:bg-white/15 border border-orange-200/80 dark:border-white/15'
-                      }`}
-                    >
-                      <CheckCircle2 className={`w-3.5 h-3.5 ${masteredVocabIds.has(currentFlashcard.id) ? 'text-white' : currentFlashcard.type === 'idiom' ? 'text-rose-400 dark:text-rose-300/70' : 'text-stone-400 dark:text-slate-500'} shrink-0`} />
-                      <span className="hidden xs:inline">{masteredVocabIds.has(currentFlashcard.id) ? 'Mastered' : 'Mark Mastered'}</span>
-                      <span className="xs:hidden">{masteredVocabIds.has(currentFlashcard.id) ? 'Mastered' : 'Master?'}</span>
-                    </button>
+                    {/* Right Action: Star (OWS) & Mastered Toggle */}
+                    <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                      {currentFlashcard.type === 'ows' && (
+                        <button
+                          type="button"
+                          onClick={() => toggleStarredOws(currentFlashcard.id)}
+                          aria-pressed={starredOwsIds.has(currentFlashcard.id)}
+                          aria-label={starredOwsIds.has(currentFlashcard.id) ? `Unstar ${currentFlashcard.word}` : `Star ${currentFlashcard.word}`}
+                          title={starredOwsIds.has(currentFlashcard.id) ? 'Remove Star' : 'Star OWS Term'}
+                          className={`p-1.5 sm:p-2 rounded-xl border transition-all cursor-pointer active:scale-95 shrink-0 ${
+                            starredOwsIds.has(currentFlashcard.id)
+                              ? 'bg-amber-400/20 border-amber-400/60 text-amber-500 dark:text-amber-300'
+                              : 'bg-white dark:bg-white/[0.08] border-orange-200/80 dark:border-white/15 text-stone-400 dark:text-slate-400 hover:bg-orange-50 dark:hover:bg-white/15 hover:text-amber-500 dark:hover:text-amber-300'
+                          }`}
+                        >
+                          <Star className={`w-3.5 h-3.5 sm:w-4 sm:h-4 ${starredOwsIds.has(currentFlashcard.id) ? 'fill-amber-400 text-amber-400' : ''}`} />
+                        </button>
+                      )}
+                      <button
+                        type="button"
+                        onClick={() => toggleMastered(currentFlashcard.id)}
+                        className={`flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all cursor-pointer shadow-xs shrink-0 ${
+                          masteredVocabIds.has(currentFlashcard.id)
+                            ? 'wc-mastered-btn bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-black shadow-emerald-500/25 ring-2 ring-emerald-500/25'
+                            : currentFlashcard.type === 'idiom'
+                              ? 'wc-unmastered-btn bg-white dark:bg-white/[0.06] text-stone-700 dark:text-rose-100 hover:bg-rose-50 dark:hover:bg-rose-500/15 border border-rose-200/80 dark:border-rose-400/20'
+                              : 'wc-unmastered-btn bg-white dark:bg-white/[0.08] text-stone-700 dark:text-slate-200 hover:bg-orange-50 dark:hover:bg-white/15 border border-orange-200/80 dark:border-white/15'
+                        }`}
+                      >
+                        <CheckCircle2 className={`w-3.5 h-3.5 ${masteredVocabIds.has(currentFlashcard.id) ? 'text-white' : currentFlashcard.type === 'idiom' ? 'text-rose-400 dark:text-rose-300/70' : 'text-stone-400 dark:text-slate-500'} shrink-0`} />
+                        <span className="hidden xs:inline">{masteredVocabIds.has(currentFlashcard.id) ? 'Mastered' : 'Mark Mastered'}</span>
+                        <span className="xs:hidden">{masteredVocabIds.has(currentFlashcard.id) ? 'Mastered' : 'Master?'}</span>
+                      </button>
+                    </div>
                   </div>
 
                   {/* Thin Deck Progress Bar */}
@@ -5161,17 +5308,51 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     <span>{currentLevelConfig.sets.find(s => s.id === activeSet)?.label || activeSet}</span>
                   </div>
                   <h3 className="text-xl font-black text-slate-900 dark:text-white tracking-tight">
-                    {vocabTypeFilter === 'idiom' ? 'No Idioms Available' : vocabTypeFilter === 'ows' ? 'No OWS Available' : vocabTypeFilter === 'root' ? 'No Root Words Available' : 'No Words in This Set'}
+                    {vocabTypeFilter === 'idiom'
+                      ? 'No Idioms Available'
+                      : vocabTypeFilter === 'ows'
+                      ? owsStatusFilter === 'starred'
+                        ? 'No Starred OWS Yet'
+                        : owsStatusFilter === 'mastered'
+                        ? 'No Mastered OWS in This Filter'
+                        : owsStatusFilter === 'unmastered'
+                        ? 'All OWS Terms Mastered!'
+                        : 'No OWS Available'
+                      : vocabTypeFilter === 'root'
+                      ? 'No Root Words Available'
+                      : 'No Words in This Set'}
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
                     {vocabTypeFilter === 'idiom'
                       ? 'Is set me abhi koi idiom available nahi hai.'
                       : vocabTypeFilter === 'ows'
-                      ? 'Is set me abhi koi OWS available nahi hai.'
+                      ? owsStatusFilter === 'starred'
+                        ? totalStarredOwsCount > 0
+                          ? `Is set me koi starred term nahi hai (doosre sets me ${totalStarredOwsCount} starred terms hain).`
+                          : 'Kisi bhi OWS card par ⭐ Star button dabakar yahan save kar sakte hain.'
+                        : owsStatusFilter === 'mastered'
+                        ? 'Is set/search me abhi koi mastered OWS term nahi hai.'
+                        : owsStatusFilter === 'unmastered'
+                        ? 'Badhiya! Is set ke sabhi OWS terms mastered ho chuke hain.'
+                        : 'Is set me abhi koi OWS available nahi hai.'
                       : vocabTypeFilter === 'root'
                       ? 'Is set me abhi koi root word available nahi hai.'
                       : 'Is set me abhi koi word available nahi hai.'}
                   </p>
+                  {vocabSubTab === 'ows' && (owsStatusFilter !== 'all' || vocabSearch.trim()) && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        soundManager.playClick();
+                        setOwsStatusFilter('all');
+                        setVocabSearch('');
+                        setActiveCardIndex(0);
+                      }}
+                      className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-black cursor-pointer wc-active-pill bg-blue-600 text-white shadow-xs transition-all"
+                    >
+                      Show All {activeOwsSetItems.length} Terms
+                    </button>
+                  )}
                 </div>
               </div>
             ) : (
@@ -6658,9 +6839,14 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                         </p>
                       </div>
                     </div>
-                    {isMastered && (
-                      <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 ml-2" />
-                    )}
+                    <div className="flex items-center gap-1.5 shrink-0 ml-2">
+                      {w.type === 'ows' && starredOwsIds.has(w.id) && (
+                        <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400 shrink-0" />
+                      )}
+                      {isMastered && (
+                        <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0" />
+                      )}
+                    </div>
                   </button>
                 );
               })}
