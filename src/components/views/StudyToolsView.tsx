@@ -1455,6 +1455,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 13 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/local_government.html',
+    htmlFileHi: '/study-tools-ga/polity/local_government_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/local-government.jpg',
     quizAnchor: '#sec-quiz',

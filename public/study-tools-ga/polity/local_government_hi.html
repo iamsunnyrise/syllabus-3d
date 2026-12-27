@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>स्थानीय स्वशासन: पंचायती राज, नगरपालिकाएँ एवं सहकारी समितियाँ — हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-city"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय राजव्यवस्था • भाग IX, IXA एवं IXB</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">स्थानीय स्वशासन <span class="text-gold text-sm font-semibold">(Local Government)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/polity/local_government.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="PESA, रिपन, 243ZD, 97वां..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="नोट्स प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>नोट मोड चालू (ON):</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-cream leading-tight">
+                        स्थानीय स्वशासन <span class="text-gold underline decoration-olive">PRI, ULB एवं सहकारी</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">सम्पूर्ण हिन्दी मास्टर नोट्स (अंग्रेजी मुख्य शब्दावली सहित):</strong> गांधी जी का <strong class="text-gold">‘ग्राम स्वराज’ एवं अनु. 40</strong>, सभी <strong>6 समितियाँ</strong> (बलवंत राय मेहता से गडगिल), <strong class="text-gold">73वां CA 1992 (भाग IX • 243–243O • 11वीं अनुसूची)</strong>, ग्राम न्यायालय बनाम न्याय पंचायत, <strong class="text-gold">PESA अधिनियम 1996</strong>, सम्पूर्ण <strong class="text-gold">A–O स्मृति ट्रिक</strong>, <strong class="text-gold">74वां CA 1992 (भाग IXA • 243P–243ZG • 12वीं अनुसूची)</strong>, 8 शहरी निकाय एवं <strong class="text-gold">97वां CA 2011 (सहकारी समितियाँ 243ZH–243ZT)</strong>!
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>11</strong> मॉड्यूल</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>2</strong> अनुच्छेद तालिकाएँ</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>30</strong> SSC PYQ प्रश्न</div>
+                        <a href="/study-tools-ga/polity/local_government.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark font-extrabold border-2 border-cream hover:bg-cream transition inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-language"></i> English में पढ़ें →
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-80 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">प्रमुख परीक्षा बिंदु <span class="hi-term">(High-Yield Facts)</span></span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">73वां CA: <strong>24 अप्रैल, 1993</strong> (29 विषय)</div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">74वां CA: <strong>12वीं अनुसूची</strong> (18 विषय)</div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">97वां CA: <strong>2011</strong> (243ZH–243ZT)</div>
+                    </div>
+                    <a href="#sec-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> 30 अभ्यास प्रश्न हल करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित नेविगेशन <span class="hi-term">(Quick Navigation Hub)</span></span><h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> सभी विषय एक नज़र में</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">11 मॉड्यूल • 4 आरेख • 2 तालिकाएँ • 30 प्रश्न</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">ग्राम स्वराज व 6 समितियाँ</strong><p class="text-olive mt-1">अनु. 40, बलवंत से गडगिल</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">73वां CA व 243–243B</strong><p class="text-olive mt-1">11वीं अनुसूची, 24 अप्रैल 1993</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">3-स्तरीय व ग्राम न्यायालय</strong><p class="text-olive mt-1">न्यायाधिकारी व न्याय पंचायत</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">अनु. 243C–243G</strong><p class="text-olive mt-1">6-माह नियम व आयु 21 वर्ष</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">अनु. 243H–M एवं PESA</strong><p class="text-olive mt-1">SEC, अपवाद व 1996 अधि.</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">243N–O एवं A–O ट्रिक</strong><p class="text-olive mt-1">अनिवार्य बनाम स्वैच्छिक</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">नगरपालिकाएँ (74वां CA)</strong><p class="text-olive mt-1">मद्रास 1687, रिपन 1882</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">8 ULG एवं 3 प्रकार</strong><p class="text-olive mt-1">निगम, परिषद व नगर पंचायत</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">अनु. 243P–243ZG</strong><p class="text-olive mt-1">243ZD (4/5) व 243ZE (2/3)</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-dark">सहकारी समितियाँ (97वां)</strong><p class="text-olive mt-1">243ZH–ZT, अमूल व 1 वर्ष</p></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition sm:col-span-2 lg:col-span-2"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">11</span><strong class="text-gold">संपूर्ण तुलना एवं 30 SSC PYQ प्रश्न</strong><p class="text-cream/80 mt-1">भाग IX बनाम IXA बनाम IXB + इंटरएक्टिव क्विज़</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: VISION, ART 40 & 6 COMMITTEES -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पंचायती राज का विकास • 6 समितियाँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">‘ग्राम स्वराज’, अनुच्छेद 40 एवं 6 पंचायती राज समितियाँ</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <p class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark mb-4 text-xs sm:text-sm font-semibold"><strong>स्थानीय स्वशासन <span class="hi-term">(Local Self-Government)</span>:</strong> राष्ट्रपिता महात्मा गांधी जी के <strong>‘ग्राम स्वराज’</strong> व लोकतांत्रिक विकेंद्रीकरण के आदर्शों पर आधारित। इसे संवैधानिक मान्यता देने हेतु DPSP के <strong class="quiz-item">अनुच्छेद 40</strong> में ग्राम पंचायतों के गठन का प्रावधान किया गया।</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700 space-y-1"><strong>1. बलवंत राय मेहता समिति (1957)</strong><p>सिफारिश: <strong>3-स्तरीय प्रणाली</strong> — ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक स्तर), जिला परिषद (जिला स्तर)।<br><strong>लागू:</strong> <strong class="quiz-item">नागौर, राजस्थान (2 अक्टूबर, 1959)</strong> → <strong>आंध्र प्रदेश (11 अक्टूबर, 1959)</strong> दूसरा राज्य।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-600 space-y-1"><strong>2. अशोक मेहता समिति (1977)</strong><p>प्रस्तावित: <strong>2-स्तरीय पंचायती राज प्रणाली</strong> — (1) <strong>जिला परिषद</strong> (मुख्य इकाई); (2) <strong>मंडल पंचायत</strong>।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-purple-700 space-y-1"><strong>3. जी. वी. के. राव समिति (1985)</strong><p>पंचायतों व नगरपालिकाओं के कामकाज की समीक्षा की; विकास हेतु <strong>जिला परिषद को नोडल एजेंसी</strong> बनाने का प्रस्ताव।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-700 space-y-1"><strong>4. एल. एम. सिंघवी समिति (1986)</strong><p>PRIs को <strong>संवैधानिक दर्जे</strong> की सिफारिश करने वाली <strong>पहली समिति</strong>; वित्तीय स्वायत्तता; <strong>ग्राम सभा</strong> = <em>प्रत्यक्ष लोकतंत्र का मूर्त रूप</em>; गाँवों के समूह हेतु <strong>न्याय पंचायतें</strong>।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-red-700 space-y-1"><strong>5. थुंगन समिति (1988)</strong><p><strong>पी. के. थुंगन</strong> की अध्यक्षता में संसद की सलाहकार समिति की उप-समिति — PRIs को मजबूत करने व संवैधानिक दर्जा देने के उपायों की जाँच।</p></div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark space-y-1"><strong>6. गडगिल समिति (1988)</strong><p>ग्रामीण विकास में भूमिका की जाँच; <strong>तीनों स्तर सीधे निर्वाचित</strong>; निश्चित <strong>5 वर्ष कार्यकाल</strong>; <strong>SC, ST एवं महिलाओं</strong> हेतु आरक्षण।</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: 73RD CAA 1992 & ART 243–243B -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">संवैधानिकरण • भाग IX</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">73वां संविधान संशोधन अधिनियम, 1992 एवं अनु. 243–243B</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold mb-4 text-xs sm:text-sm grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div>• <strong class="text-gold">भाग IX (अनुच्छेद 243–243O)</strong> जोड़ा — पंचायती राज अनिवार्य।<br>• <strong class="text-gold">11वीं अनुसूची</strong> जोड़ी — <strong class="text-gold quiz-item">29 कार्यात्मक विषय</strong> शामिल।</div>
+                <div>• लागू तिथि: <strong class="text-gold quiz-item">24 अप्रैल, 1993</strong> (<em>राष्ट्रीय पंचायती राज दिवस</em>)।<br>• तत्कालीन प्रधानमंत्री: <strong class="text-gold">श्री पी. वी. नरसिम्हा राव</strong>।</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनुच्छेद 243 (परिभाषाएँ):</strong> <em>“ग्राम सभा”</em> = ग्राम स्तर पर पंचायत क्षेत्र के गाँव की मतदाता सूची में पंजीकृत व्यक्तियों का निकाय।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनुच्छेद 243A (ग्राम सभा):</strong> राज्य विधानमंडल द्वारा प्रदत्त शक्तियाँ। अनिवार्य: प्रतिवर्ष <strong class="quiz-item">कम से कम 2 बैठकें</strong>।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनुच्छेद 243B (पंचायतों का गठन):</strong> 3-स्तरीय प्रणाली; किंतु <strong class="quiz-item">20 लाख से कम जनसंख्या</strong> वाले राज्यों में मध्यवर्ती स्तर का गठन नहीं।</div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: 3-TIER DIAGRAM, GRAM NYAYALAYA & NYAYA PANCHAYAT -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">ग्रामीण संरचना एवं न्याय व्यवस्था</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">3-स्तरीय प्रणाली, ग्राम न्यायालय (2008) एवं न्याय पंचायत</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 01: 3-TIER SYSTEM -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-sitemap text-gold"></i> आरेख 01 • 3-स्तरीय पंचायती राज प्रणाली (अनुच्छेद 243B)</span>
+                <svg viewBox="0 0 680 128" class="pol-diagram-svg" role="img" aria-label="3 स्तरीय प्रणाली: ग्राम स्तर ग्राम पंचायत ग्राम सभा न्याय पंचायत; ब्लॉक मध्यवर्ती पंचायत समिति; जिला स्तर जिला परिषद">
+                    <rect x="0" y="0" width="680" height="128" rx="8" fill="#FFFDF8"/>
+                    <rect x="245" y="8" width="190" height="23" rx="11" fill="#38370D"/><text x="340" y="23" text-anchor="middle" font-size="8.4" font-weight="800" fill="#FDE68A">3-स्तरीय प्रणाली (अनु. 243B)</text>
+                    <path d="M340,31 V40 H155 V47 M340,40 V47 M340,40 H545 V47" stroke="#8D7A02" stroke-width="1.6" fill="none"/>
+                    <g text-anchor="middle">
+                        <rect x="65" y="47" width="180" height="24" rx="5" fill="#FEF3C7" stroke="#B45309"/><text x="155" y="63" font-size="7.6" font-weight="800" fill="#92400E">ग्राम स्तर • ग्राम पंचायत</text>
+                        <rect x="255" y="47" width="170" height="24" rx="5" fill="#E0F2FE" stroke="#0369A1"/><text x="340" y="63" font-size="7.4" font-weight="800" fill="#0369A1">ब्लॉक (मध्यवर्ती) • पंचायत समिति</text>
+                        <rect x="455" y="47" width="180" height="24" rx="5" fill="#DCFCE7" stroke="#047857"/><text x="545" y="63" font-size="7.6" font-weight="800" fill="#047857">जिला स्तर • जिला परिषद</text>
+                        <path d="M155,71 V82 M64,82 H246 M64,82 V89 M155,82 V89 M246,82 V89" stroke="#B45309" stroke-width="1.3" fill="none"/>
+                        <rect x="18" y="89" width="92" height="29" rx="5" fill="#FAEED9" stroke="#8D7A02"/><text x="64" y="107" font-size="7.2" font-weight="800" fill="#38370D">ग्राम सभा</text>
+                        <rect x="115" y="89" width="80" height="29" rx="5" fill="#FAEED9" stroke="#8D7A02"/><text x="155" y="107" font-size="7" font-weight="800" fill="#38370D">ग्राम पंचायत</text>
+                        <rect x="200" y="89" width="92" height="29" rx="5" fill="#FAEED9" stroke="#8D7A02"/><text x="246" y="107" font-size="7" font-weight="800" fill="#38370D">न्याय पंचायत</text>
+                        <rect x="325" y="89" width="310" height="29" rx="5" fill="#38370D" stroke="#E1A837"/><text x="480" y="107" font-size="7" font-weight="700" fill="#FDE68A">20 लाख से कम जनसंख्या होने पर मध्यवर्ती स्तर नहीं</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 space-y-1"><strong>ग्राम न्यायालय <span class="hi-term">(अधिनियम 2008 • 2 अक्टूबर, 2009 से प्रभावी)</span></strong><p>• यह एक <strong>औपचारिक न्यायालय</strong> (न्यायिक प्रणाली का हिस्सा) है। पीठासीन अधिकारी: <strong class="quiz-item">न्यायाधिकारी</strong> (न्यायिक अधिकारी)।<br>• <strong>दीवानी + आपराधिक</strong> दोनों मामलों की कानूनी शक्ति; उद्देश्य: ग्रामीण क्षेत्रों में सस्ता व त्वरित न्याय।<br>• अपील: आपराधिक → <strong>सत्र न्यायालय</strong> | दीवानी → <strong>जिला न्यायालय</strong>।</p></div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1"><strong>न्याय पंचायत <span class="hi-term">(Nyaya Panchayat)</span></strong><p>• पारंपरिक / स्थानीय ग्राम-स्तरीय निकाय — राज्य कानूनों द्वारा स्थापित (राज्य-दर-राज्य भिन्न)।<br>• स्थानीय सदस्य (कानूनी प्रशिक्षण आवश्यक नहीं); छोटे दीवानी व छोटे आपराधिक विवाद।<br>• मुख्य उद्देश्य: <strong>अनौपचारिक न्याय एवं त्वरित समझौता</strong>।</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: ART 243C–243G + DISSOLUTION EXAMPLE -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">संरचना, अवधि एवं अयोग्यताएँ</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनु. 243C–243G: चुनाव, आरक्षण, 6-माह नियम एवं आयु 21 वर्ष</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनु. 243C (संरचना):</strong> सभी सीटें <strong>प्रत्यक्ष निर्वाचन</strong> से। ग्राम अध्यक्ष का चुनाव राज्य कानून अनुसार; मध्यवर्ती व जिला स्तर पर <strong>अप्रत्यक्ष चुनाव</strong>।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनु. 243D (आरक्षण):</strong> <strong>SC/ST</strong> को जनसंख्या के अनुपात में • महिलाओं हेतु <strong class="quiz-item">1/3 सीटें आरक्षित</strong>।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनु. 243F (अयोग्यताएँ):</strong> अपराधी/दिवालिया अयोग्य (राज्य कानून अनुसार)। <strong>यदि आयु ≥ 21 वर्ष है तो आयु के आधार पर अयोग्य नहीं</strong> (न्यूनतम आयु: <strong class="quiz-item">21 वर्ष</strong>)। निर्णय: राज्य विधानमंडल निर्धारित प्राधिकारी।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनु. 243G (शक्तियाँ व उत्तरदायित्व):</strong> राज्य विधानमंडल पंचायतों को स्वशासन की संस्था के रूप में कार्य करने की शक्तियाँ देगा।</div>
+            </div>
+            <!-- DIAGRAM 02: ART 243E DISSOLUTION TIMELINE -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-calendar-days text-gold"></i> आरेख 02 • अनुच्छेद 243E — 5-वर्षीय कार्यकाल एवं विघटन उदाहरण (विघटन शक्ति: राज्य सरकार)</span>
+                <svg viewBox="0 0 680 116" class="pol-diagram-svg" role="img" aria-label="अनुच्छेद 243E उदाहरण 1 जनवरी 2020 से 1 जनवरी 2025: 20 नवंबर 2024 विघटन 6 माह से कम चुनाव अनिवार्य नहीं; 1 जनवरी 2024 विघटन 6 माह से अधिक शेष कार्यकाल 1 वर्ष">
+                    <rect x="0" y="0" width="680" height="116" rx="8" fill="#FFFDF8"/>
+                    <rect x="24" y="10" width="632" height="18" rx="9" fill="#38370D"/>
+                    <text x="48" y="22" font-size="7" font-weight="800" fill="#FDE68A">1 जनवरी, 2020</text>
+                    <text x="340" y="22" text-anchor="middle" font-size="7" font-weight="700" fill="#86EFAC">मूल 5-वर्षीय कार्यकाल (विघटन शक्ति: राज्य सरकार)</text>
+                    <text x="632" y="22" text-anchor="end" font-size="7" font-weight="800" fill="#FDE68A">1 जनवरी, 2025</text>
+                    <g text-anchor="middle">
+                        <rect x="24" y="40" width="186" height="30" rx="6" fill="#FEE2E2" stroke="#B91C1C"/><text x="117" y="59" font-size="7.2" font-weight="800" fill="#B91C1C">विघटन: 20 नवंबर, 2024</text>
+                        <path d="M210,55 H240" stroke="#B91C1C" stroke-width="1.6"/>
+                        <rect x="240" y="40" width="194" height="30" rx="6" fill="#FEF3C7" stroke="#B45309"/><text x="337" y="59" font-size="7.2" font-weight="800" fill="#92400E">6 महीने से कम समय शेष</text>
+                        <path d="M434,55 H464" stroke="#B45309" stroke-width="1.6"/>
+                        <rect x="464" y="40" width="192" height="30" rx="6" fill="#FAEED9" stroke="#8D7A02"/><text x="560" y="59" font-size="7.2" font-weight="800" fill="#38370D">चुनाव अनिवार्य नहीं</text>
+
+                        <rect x="24" y="77" width="186" height="30" rx="6" fill="#E0F2FE" stroke="#0369A1"/><text x="117" y="96" font-size="7.2" font-weight="800" fill="#0369A1">विघटन: 1 जनवरी, 2024</text>
+                        <path d="M210,92 H240" stroke="#0369A1" stroke-width="1.6"/>
+                        <rect x="240" y="77" width="194" height="30" rx="6" fill="#DCFCE7" stroke="#047857"/><text x="337" y="96" font-size="7.2" font-weight="800" fill="#047857">6 महीने से अधिक समय शेष</text>
+                        <path d="M434,92 H464" stroke="#047857" stroke-width="1.6"/>
+                        <rect x="464" y="77" width="192" height="30" rx="6" fill="#38370D" stroke="#E1A837"/><text x="560" y="96" font-size="6.9" font-weight="800" fill="#86EFAC">केवल शेष कार्यकाल (1 वर्ष)</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 05: ART 243H–243M & PESA ACT 1996 -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">वित्त, चुनाव आयोग एवं अनुसूचित क्षेत्र</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 243H–243M एवं PESA अधिनियम, 1996</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>अनु. 243H (कर लगाने की शक्ति):</strong> कर, शुल्क, टोल, फीस लगाने, एकत्र करने, विनियोजित करने व सहायता अनुदान।</p>
+                    <p>• <strong>अनु. 243I (राज्य वित्त आयोग):</strong> <strong>राज्यपाल</strong> द्वारा गठित; सिफारिशें राज्य विधानमंडल के समक्ष रखी जाएँगी।</p>
+                    <p>• <strong>अनु. 243J (लेखापरीक्षा):</strong> पंचायतों के खातों का ऑडिट (पारदर्शिता व जवाबदेही)।</p>
+                    <p>• <strong>अनु. 243K (चुनाव):</strong> <strong>राज्य चुनाव आयोग <span class="hi-term">(SEC)</span></strong>। नियुक्ति व सेवा शर्तें/पदावधि: <strong>राज्यपाल</strong> द्वारा। <strong>हटाना: उच्च न्यायालय न्यायाधीश के समान एवं <span class="quiz-item">राष्ट्रपति</span> द्वारा</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1.5">
+                    <p>• <strong>अनु. 243L (UT पर लागू):</strong> कुछ संशोधनों व अपवादों के साथ केंद्र शासित प्रदेशों पर लागू।</p>
+                    <p>• <strong>अनु. 243M (अपवादित क्षेत्र):</strong> भाग IX <strong>लागू नहीं</strong> होगा:<br>
+                    (a) <strong class="quiz-item">नागालैंड, मेघालय, मिज़ोरम</strong> (यहाँ पंचायती राज व्यवस्था नहीं है);<br>
+                    (b) <strong>मणिपुर के पर्वतीय क्षेत्र</strong> (यहाँ जिला परिषदें मौजूद हैं)।</p>
+                    <div class="p-2.5 rounded bg-gold/20 border border-dark text-xs space-y-0.5">
+                        <strong>PESA अधिनियम, 1996</strong> (<em>पाँचवीं अनुसूची के अनुसूचित क्षेत्रों तक विस्तार</em>):<br>
+                        (i) <strong>ST आरक्षण ≥ <span class="quiz-item">50%</span></strong> (आधे से कम नहीं) • (ii) <strong>सभी स्तरों पर अध्यक्ष</strong> ST हेतु आरक्षित • (iii) <strong>खनन अनुमति व सिफारिशें</strong> <strong>ग्राम सभा</strong> से लेना अनिवार्य।
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: ART 243N–243O & A–O TRICK -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">स्मृति ट्रिक तालिका • A–O</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनु. 243N–243O, अनिवार्य बनाम स्वैच्छिक एवं A–O ट्रिक</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>अनु. 243N:</strong> मौजूदा कानूनों व पंचायतों का अस्थायी रूप से जारी रहना (सुचारु संक्रमण)।</div>
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>अनु. 243O:</strong> परिसीमन व सीट आवंटन के चुनावी मामलों में <strong>न्यायालयों के हस्तक्षेप पर रोक</strong>।</div>
+                <div class="sub-card p-3 rounded-xl bg-gold/20 border-2 border-dark"><strong>अनिवार्य:</strong> SC/ST व 1/3 महिला आरक्षण।<br><strong>स्वैच्छिक:</strong> <strong>OBC आरक्षण</strong>।</div>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-olive">
+                <table class="w-full text-xs border-collapse bg-cream">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">अनुच्छेद</th><th class="p-2 text-left">ट्रिक</th><th class="p-2 text-left">अर्थ</th><th class="p-2 text-left">अनुच्छेद</th><th class="p-2 text-left">ट्रिक</th><th class="p-2 text-left">अर्थ</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-1.5 font-extrabold">243</td><td class="p-1.5">Definition</td><td class="p-1.5">परिभाषा</td><td class="p-1.5 font-extrabold">243H</td><td class="p-1.5">House-tax</td><td class="p-1.5">कर लगाने की शक्ति</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243A</td><td class="p-1.5">Assembly</td><td class="p-1.5">ग्राम सभा</td><td class="p-1.5 font-extrabold">243I</td><td class="p-1.5">Income</td><td class="p-1.5">राज्य वित्त आयोग</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243B</td><td class="p-1.5">Banana</td><td class="p-1.5">गठन करना</td><td class="p-1.5 font-extrabold">243J</td><td class="p-1.5">Jaanch</td><td class="p-1.5">लेखापरीक्षा</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243C</td><td class="p-1.5">Composition</td><td class="p-1.5">संरचना</td><td class="p-1.5 font-extrabold">243K</td><td class="p-1.5">Kiske elections</td><td class="p-1.5">पंचायत चुनाव</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243D</td><td class="p-1.5">Dalit</td><td class="p-1.5">आरक्षण</td><td class="p-1.5 font-extrabold">243L</td><td class="p-1.5">Lt. Gov in UTs</td><td class="p-1.5">UT पर लागू होना</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243E</td><td class="p-1.5">Duration (5th ltr)</td><td class="p-1.5">कार्यकाल 5 वर्ष</td><td class="p-1.5 font-extrabold">243M</td><td class="p-1.5">Modifications</td><td class="p-1.5">कुछ क्षेत्रों पर लागू न होना</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243F</td><td class="p-1.5">Fail</td><td class="p-1.5">अयोग्यता</td><td class="p-1.5 font-extrabold">243N</td><td class="p-1.5">Continuance</td><td class="p-1.5">मौजूदा कानूनों का बना रहना</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243G</td><td class="p-1.5">Goli khake power aa gyi</td><td class="p-1.5">शक्तियाँ</td><td class="p-1.5 font-extrabold">243O</td><td class="p-1.5">Bar</td><td class="p-1.5">अदालतों के हस्तक्षेप पर रोक</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 07: MUNICIPALITIES (74TH CAA) & HISTORY -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">शहरी स्थानीय निकाय • 74वां संविधान संशोधन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">नगरपालिकाएँ (1992) एवं ऐतिहासिक मील के पत्थर</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>74वां संविधान संशोधन अधिनियम, 1992</strong> द्वारा <strong class="quiz-item">भाग IXA (अनु. 243P–243ZG)</strong> जोड़ा गया।</p>
+                    <p>• <strong>12वीं अनुसूची</strong> जोड़ी गई जिसमें <strong class="quiz-item">18 कार्यात्मक विषय</strong> हैं।</p>
+                    <p>• सभी सीटें प्रत्यक्ष चुनाव से; चुनाव <strong>राज्य चुनाव आयोग</strong> द्वारा। <strong>नगर आयुक्त</strong> निगमों, परिषदों व स्थायी समितियों के निर्णय लागू करता है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1.5">
+                    <p>• <strong>प्रथम नगर निगम:</strong> <strong class="quiz-item">मद्रास (1687–1688)</strong>।</p>
+                    <p>• <strong>1726:</strong> <strong>कलकत्ता एवं बॉम्बे</strong> में नगर निगम स्थापित।</p>
+                    <p>• <strong>1870:</strong> <strong>लॉर्ड मेयो</strong> — वित्तीय विकेंद्रीकरण का संकल्प।</p>
+                    <p>• <strong>1882:</strong> <strong>लॉर्ड रिपन का संकल्प</strong> — <em>“स्थानीय स्वशासन का मैग्ना कार्टा”</em>। रिपन = <strong>“स्थानीय स्वशासन के जनक”</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: 8 ULG TYPES & 3 MUNICIPALITY TYPES -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">शहरी वर्गीकरण</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">शहरी स्थानीय शासन के 8 प्रकार एवं नगरपालिकाओं के 3 प्रकार</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 03: 3 MUNICIPALITY TYPES -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-building-columns text-gold"></i> आरेख 03 • नगरपालिकाओं के 3 प्रकार (राजनीतिक बनाम प्रशासनिक प्रमुख)</span>
+                <svg viewBox="0 0 680 108" class="pol-diagram-svg" role="img" aria-label="नगर निगम महापौर नगर आयुक्त; नगर परिषद अध्यक्ष मुख्य अधिकारी; नगर पंचायत अध्यक्ष कार्यपालक अधिकारी">
+                    <rect x="0" y="0" width="680" height="108" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="84" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/>
+                        <text x="118" y="31" font-size="8.4" font-weight="800" fill="#FDE68A">1. नगर निगम (बड़े नगरीय क्षेत्र)</text>
+                        <text x="118" y="47" font-size="6.6" fill="#FAEED9">उदा.: इंदौर, मुंबई</text>
+                        <text x="118" y="64" font-size="7.2" font-weight="800" fill="#86EFAC">प्रमुख: महापौर (Mayor)</text>
+                        <text x="118" y="80" font-size="6.6" font-weight="700" fill="#FAEED9">प्रशासनिक: नगर आयुक्त</text>
+
+                        <rect x="236" y="12" width="208" height="84" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="340" y="31" font-size="8.4" font-weight="800" fill="#0369A1">2. नगर परिषद (छोटे नगरीय क्षेत्र)</text>
+                        <text x="340" y="47" font-size="6.6" fill="#38370D">उदा.: उरई, रायबरेली</text>
+                        <text x="340" y="64" font-size="7.2" font-weight="800" fill="#0369A1">प्रमुख: अध्यक्ष (Chairman)</text>
+                        <text x="340" y="80" font-size="6.6" font-weight="700" fill="#38370D">प्रशासनिक: मुख्य अधिकारी</text>
+
+                        <rect x="458" y="12" width="208" height="84" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="562" y="31" font-size="8.4" font-weight="800" fill="#047857">3. नगर पंचायत (संक्रमणशील क्षेत्र)</text>
+                        <text x="562" y="47" font-size="6.6" fill="#38370D">उदा.: कल्याणपुर</text>
+                        <text x="562" y="64" font-size="7.2" font-weight="800" fill="#047857">प्रमुख: अध्यक्ष (Chairperson)</text>
+                        <text x="562" y="80" font-size="6.6" font-weight="700" fill="#38370D">प्रशासनिक: कार्यपालक अधिकारी</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark text-xs sm:text-sm font-semibold">
+                <strong>शहरी स्थानीय शासन के 8 प्रकार:</strong> 1. नगर निगम • 2. नगर पालिका • 3. अधिसूचित क्षेत्र समिति • 4. छावनी बोर्ड (सैन्य) • 5. टाउनशिप • 6. नगर क्षेत्र समिति • 7. पोर्ट ट्रस्ट • 8. विशेष उद्देश्य एजेंसी।
+            </div>
+        </section>
+
+        <!-- MODULE 09: ART 243P–243ZG -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">संपूर्ण भाग IXA</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">नगरपालिकाओं से संबंधित अनुच्छेद (243P–243ZG)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-olive">
+                <table class="w-full text-xs border-collapse bg-cream">
+                    <thead><tr class="bg-dark text-gold"><th class="p-2 text-left">अनुच्छेद</th><th class="p-2 text-left">प्रावधान</th><th class="p-2 text-left">अनुच्छेद</th><th class="p-2 text-left">प्रावधान</th></tr></thead>
+                    <tbody class="divide-y divide-olive/30 font-semibold">
+                        <tr><td class="p-1.5 font-extrabold">243P</td><td class="p-1.5">परिभाषाएँ</td><td class="p-1.5 font-extrabold">243Y</td><td class="p-1.5">वित्त आयोग</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243Q</td><td class="p-1.5">नगरपालिकाओं का गठन</td><td class="p-1.5 font-extrabold">243Z</td><td class="p-1.5">लेखाओं की संपरीक्षा</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243R</td><td class="p-1.5">संरचना</td><td class="p-1.5 font-extrabold">243ZA</td><td class="p-1.5">नगरपालिका निर्वाचन</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243S</td><td class="p-1.5">वार्ड समितियों आदि का गठन व संरचना</td><td class="p-1.5 font-extrabold">243ZB</td><td class="p-1.5">UT पर लागू होना</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243T</td><td class="p-1.5">सीटों का आरक्षण</td><td class="p-1.5 font-extrabold">243ZC</td><td class="p-1.5">कतिपय क्षेत्रों पर लागू न होना</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243U</td><td class="p-1.5">अवधि आदि</td><td class="p-1.5 font-extrabold bg-gold/25">243ZD</td><td class="p-1.5 bg-gold/25"><strong>जिला योजना समिति (<span class="quiz-item">4/5</span> निर्वाचित सदस्य)</strong></td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243V</td><td class="p-1.5">सदस्यता निरर्हताएँ</td><td class="p-1.5 font-extrabold bg-gold/25">243ZE</td><td class="p-1.5 bg-gold/25"><strong>महानगर योजना समिति (<span class="quiz-item">2/3</span> निर्वाचित सदस्य)</strong></td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243W</td><td class="p-1.5">शक्तियाँ, प्राधिकार व उत्तरदायित्व</td><td class="p-1.5 font-extrabold">243ZF</td><td class="p-1.5">विद्यमान विधियों का बना रहना</td></tr>
+                        <tr><td class="p-1.5 font-extrabold">243X</td><td class="p-1.5">कर अधिरोपित करने की शक्ति व निधियाँ</td><td class="p-1.5 font-extrabold">243ZG</td><td class="p-1.5">निर्वाचन मामलों में न्यायालय हस्तक्षेप वर्जन</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 10: CO-OPERATIVE SOCIETIES (97TH CAA, PART IXB) -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग IXB • अनुच्छेद 243ZH–243ZT</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">सहकारी समितियाँ <span class="hi-term">(Co-operative Societies • 97वां CA, 2011)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong class="quiz-item">97वें संविधान संशोधन अधिनियम, 2011</strong> द्वारा शामिल — संवैधानिक दर्जा व संरक्षण।</p>
+                    <p>• <strong>प्रमुख उदाहरण:</strong> <strong class="quiz-item">अमूल, इफको, लिज्जत पापड़</strong>।</p>
+                    <p>• <strong>अनुच्छेद 243ZH (व्याख्या):</strong> गठन, विनियमन व कामकाज संबंधी परिभाषाएँ।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <p>• <strong>अनुच्छेद 243ZM (लेखापरीक्षा):</strong> किसी <strong>शीर्ष सहकारी समिति</strong> की लेखापरीक्षा रिपोर्ट को <strong>राज्य विधानमंडल</strong> के समक्ष रखना अनिवार्य (जवाबदेही व पारदर्शिता)।</p>
+                    <p>• <strong>अनुच्छेद 243ZT (असंगत विधि अवधि):</strong> 97वें संशोधन से असंगत कोई विद्यमान राज्य सहकारी विधि लागू होने के बाद अधिकतम <strong class="quiz-item">1 (एक) वर्ष</strong> तक प्रवृत्त रहती है।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: MASTER COMPARISON SVG -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित संशोधन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">मास्टर तुलना: भाग IX बनाम भाग IXA बनाम भाग IXB</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 04: 3 PARTS COMPARISON -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-scale-balanced text-gold"></i> आरेख 04 • भाग IX, IXA एवं IXB एक नज़र में</span>
+                <svg viewBox="0 0 680 104" class="pol-diagram-svg" role="img" aria-label="भाग IX पंचायतें 73वां CA 1992 11वीं अनुसूची 29 विषय; भाग IXA नगरपालिकाएँ 74वां CA 1992 12वीं अनुसूची 18 विषय; भाग IXB सहकारी समितियाँ 97वां CA 2011 243ZH से 243ZT">
+                    <rect x="0" y="0" width="680" height="104" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="80" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="118" y="31" font-size="8.4" font-weight="800" fill="#047857">भाग IX • पंचायतें</text>
+                        <text x="118" y="48" font-size="6.8" font-weight="700" fill="#38370D">73वां CA, 1992 • 243–243O</text>
+                        <text x="118" y="64" font-size="7.1" font-weight="800" fill="#047857">11वीं अनुसूची • 29 विषय</text>
+                        <text x="118" y="80" font-size="6.2" fill="#655602">लागू: 24 अप्रैल, 1993</text>
+
+                        <rect x="236" y="12" width="208" height="80" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="340" y="31" font-size="8.4" font-weight="800" fill="#0369A1">भाग IXA • नगरपालिकाएँ</text>
+                        <text x="340" y="48" font-size="6.8" font-weight="700" fill="#38370D">74वां CA, 1992 • 243P–243ZG</text>
+                        <text x="340" y="64" font-size="7.1" font-weight="800" fill="#0369A1">12वीं अनुसूची • 18 विषय</text>
+                        <text x="340" y="80" font-size="6.2" fill="#655602">243ZD: 4/5 • 243ZE: 2/3</text>
+
+                        <rect x="458" y="12" width="208" height="80" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/>
+                        <text x="562" y="31" font-size="8.4" font-weight="800" fill="#FDE68A">भाग IXB • सहकारी समितियाँ</text>
+                        <text x="562" y="48" font-size="6.8" font-weight="700" fill="#FAEED9">97वां CA, 2011 • 243ZH–243ZT</text>
+                        <text x="562" y="64" font-size="7.1" font-weight="800" fill="#86EFAC">243ZM ऑडिट • 243ZT 1 वर्ष</text>
+                        <text x="562" y="80" font-size="6.2" fill="#FAEED9">अमूल • इफको • लिज्जत पापड़</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="sec-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अभ्यास परीक्षा</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> SSC PYQ इंटरएक्टिव क्विज़ (30 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय राजव्यवस्था • स्थानीय स्वशासन (भाग IX, IXA एवं IXB) — हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">11 मॉड्यूल • 4 वेक्टर आरेख • 2 तालिकाएँ • 30 PYQ प्रश्न</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. गांधी जी के 'ग्राम स्वराज' हेतु ग्राम पंचायतों के गठन का निर्देश किस DPSP अनुच्छेद में है?", options: ["अनुच्छेद 38", "अनुच्छेद 40", "अनुच्छेद 44", "अनुच्छेद 50"], answer: 1, exp: "अनुच्छेद 40 में ग्राम पंचायतों के गठन का प्रावधान है।" },
+            { q: "2. बलवंत राय मेहता समिति (1957) ने कितने स्तरीय पंचायती राज की सिफारिश की?", options: ["2-स्तरीय", "3-स्तरीय", "4-स्तरीय", "1-स्तरीय"], answer: 1, exp: "ग्राम पंचायत, पंचायत समिति एवं जिला परिषद।" },
+            { q: "3. 2 अक्टूबर, 1959 को नागौर में पंचायती राज लागू करने वाला पहला राज्य कौन बना?", options: ["आंध्र प्रदेश", "गुजरात", "राजस्थान", "महाराष्ट्र"], answer: 2, exp: "राजस्थान (2 अक्टूबर 1959) तथा आंध्र प्रदेश दूसरा राज्य (11 अक्टूबर 1959)।" },
+            { q: "4. किस समिति ने 2-स्तरीय पंचायती राज प्रणाली (जिला परिषद व मंडल पंचायत) का प्रस्ताव दिया?", options: ["बलवंत राय मेहता", "अशोक मेहता (1977)", "जी. वी. के. राव (1985)", "एल. एम. सिंघवी (1986)"], answer: 1, exp: "अशोक मेहता समिति (1977)।" },
+            { q: "5. विकास के लिए जिला परिषद को 'नोडल एजेंसी' बनाने का प्रस्ताव किस समिति ने दिया?", options: ["जी. वी. के. राव (1985)", "थुंगन (1988)", "गडगिल (1988)", "अशोक मेहता (1977)"], answer: 0, exp: "जी. वी. के. राव समिति (1985)।" },
+            { q: "6. PRIs को संवैधानिक दर्जा देने की सिफारिश करने वाली पहली समिति (ग्राम सभा = प्रत्यक्ष लोकतंत्र):", options: ["बलवंत राय मेहता", "अशोक मेहता", "एल. एम. सिंघवी (1986)", "जी. वी. के. राव"], answer: 2, exp: "न्याय पंचायतों की स्थापना का भी सुझाव दिया।" },
+            { q: "7. 73वें संशोधन (1992) ने भाग IX व कौन-सी अनुसूची/विषय जोड़े और यह कब लागू हुआ?", options: ["11वीं • 29 विषय • 24 अप्रैल 1993", "12वीं • 18 विषय • 24 अप्रैल 1993", "11वीं • 18 विषय • 2 अक्टूबर 1993", "10वीं • 29 विषय • 1 जनवरी 1994"], answer: 0, exp: "राष्ट्रीय पंचायती राज दिवस = 24 अप्रैल; तत्कालीन PM: पी. वी. नरसिम्हा राव।" },
+            { q: "8. प्रत्येक वर्ष ग्राम सभा की कम से कम कितनी बैठकें अनिवार्य हैं (अनु. 243A)?", options: ["1", "2", "3", "4"], answer: 1, exp: "कम से कम दो बैठकें अनिवार्य हैं।" },
+            { q: "9. कितनी जनसंख्या से कम वाले राज्यों में मध्यवर्ती स्तर की पंचायत गठित नहीं की जाती (अनु. 243B)?", options: ["10 लाख", "15 लाख", "20 लाख", "25 लाख"], answer: 2, exp: "20 लाख से कम जनसंख्या वाले राज्यों में।" },
+            { q: "10. ग्राम न्यायालय अधिनियम 2008 कब लागू हुआ व इसके पीठासीन अधिकारी कौन होते हैं?", options: ["2 अक्टूबर 2009 • न्यायाधिकारी", "24 अप्रैल 1993 • मजिस्ट्रेट", "1 जनवरी 2008 • सरपंच", "15 अगस्त 2009 • जिला न्यायाधीश"], answer: 0, exp: "आपराधिक अपील → सत्र न्यायालय; दीवानी अपील → जिला न्यायालय।" },
+            { q: "11. अनुच्छेद 243C के तहत मध्यवर्ती एवं जिला स्तर के अध्यक्ष का चुनाव कैसे होता है?", options: ["प्रत्यक्ष", "अप्रत्यक्ष", "राज्यपाल द्वारा मनोनीत", "ग्राम सभा द्वारा"], answer: 1, exp: "सभी सीटें प्रत्यक्ष रूप से भरी जाती हैं।" },
+            { q: "12. 1 वर्ष शेष रहते पंचायत भंग होने पर नवगठित पंचायत कितने समय के लिए कार्य करेगी?", options: ["नए 5 वर्ष", "केवल शेष कार्यकाल (1 वर्ष)", "6 माह", "2.5 वर्ष"], answer: 1, exp: "अनु. 243E; यदि 6 माह से कम शेष हो तो चुनाव अनिवार्य नहीं।" },
+            { q: "13. पंचायत चुनाव लड़ने की न्यूनतम आयु सीमा (अनु. 243F):", options: ["18 वर्ष", "21 वर्ष", "25 वर्ष", "30 वर्ष"], answer: 1, exp: "21 वर्ष या अधिक आयु होने पर आयु आधार पर अयोग्य नहीं।" },
+            { q: "14. राज्य निर्वाचन आयुक्त (अनु. 243K) की नियुक्ति व निष्कासन कौन करता है?", options: ["दोनों राज्यपाल", "नियुक्ति राज्यपाल, निष्कासन राष्ट्रपति", "दोनों राष्ट्रपति", "CM व राज्यपाल"], answer: 1, exp: "उच्च न्यायालय न्यायाधीश के समान रीति व आधारों पर।" },
+            { q: "15. अनुच्छेद 243M के तहत किन 3 राज्यों पर भाग IX लागू नहीं होता?", options: ["नागालैंड, मेघालय, मिज़ोरम", "असम, त्रिपुरा, सिक्किम", "मणिपुर, गोवा, सिक्किम", "नागालैंड, असम, अरुणाचल"], answer: 0, exp: "साथ ही मणिपुर के पर्वतीय क्षेत्र (जिला परिषदें) भी अपवाद हैं।" },
+            { q: "16. PESA अधिनियम, 1996 (पाँचवीं अनुसूची क्षेत्र) में न्यूनतम ST आरक्षण कितना है?", options: ["25%", "33%", "50% (आधे से कम नहीं)", "100%"], answer: 2, exp: "सभी स्तर पर अध्यक्ष ST आरक्षित; खनन अनुमति ग्राम सभा से।" },
+            { q: "17. भाग IX में निम्न में से कौन-सा प्रावधान स्वैच्छिक (अनिवार्य नहीं) है?", options: ["SC/ST आरक्षण", "1/3 महिला आरक्षण", "OBC आरक्षण", "5-वर्षीय कार्यकाल"], answer: 2, exp: "अनिवार्य: SC/ST व 1/3 महिला; स्वैच्छिक: OBC आरक्षण।" },
+            { q: "18. A–O ट्रिक में अनुच्छेद 243J ('Jaanch') किससे संबंधित है?", options: ["कर शक्ति", "वित्त आयोग", "खातों की लेखापरीक्षा", "अयोग्यता"], answer: 2, exp: "243H कर, 243I वित्त आयोग, 243J ऑडिट, 243K चुनाव।" },
+            { q: "19. 74वें संशोधन (1992) द्वारा जोड़ी गई 12वीं अनुसूची में कितने कार्यात्मक विषय हैं?", options: ["18 विषय", "22 विषय", "29 विषय", "15 विषय"], answer: 0, exp: "11वीं अनुसूची में 29 विषय (PRI); 12वीं में 18 विषय (नगरपालिका)।" },
+            { q: "20. भारत का पहला नगर निगम कहाँ और कब स्थापित किया गया था?", options: ["बॉम्बे (1726)", "कलकत्ता (1726)", "मद्रास (1687–88)", "दिल्ली (1862)"], answer: 2, exp: "कलकत्ता व बॉम्बे में 1726 में स्थापित।" },
+            { q: "21. किसके 1882 के संकल्प को 'स्थानीय स्वशासन का मैग्ना कार्टा' कहा जाता है?", options: ["लॉर्ड मेयो", "लॉर्ड रिपन", "लॉर्ड कर्जन", "लॉर्ड डलहौज़ी"], answer: 1, exp: "लॉर्ड रिपन = जनक; लॉर्ड मेयो (1870) = वित्तीय विकेंद्रीकरण।" },
+            { q: "22. नगर निगम के राजनीतिक एवं प्रशासनिक प्रमुख क्रमशः कौन होते हैं?", options: ["अध्यक्ष व मुख्य अधिकारी", "महापौर व नगर आयुक्त", "अध्यक्ष व कार्यपालक अधिकारी", "राज्यपाल व सचिव"], answer: 1, exp: "नगर परिषद: अध्यक्ष/मुख्य अधिकारी; नगर पंचायत: अध्यक्ष/कार्यपालक अधिकारी।" },
+            { q: "23. नगर पंचायत किस प्रकार के नगरीय क्षेत्र के लिए गठित की जाती है?", options: ["बड़े नगरीय क्षेत्र", "छोटे नगरीय क्षेत्र", "संक्रमणशील क्षेत्र", "सैन्य क्षेत्र"], answer: 2, exp: "उदा. कल्याणपुर; छोटे नगरीय: उरई, रायबरेली; बड़े: इंदौर, मुंबई।" },
+            { q: "24. भारत में शहरी स्थानीय शासन के कुल कितने प्रकार हैं?", options: ["3", "5", "6", "8"], answer: 3, exp: "नगर निगम, नगर पालिका, अधिसूचित क्षेत्र, छावनी बोर्ड, टाउनशिप, नगर क्षेत्र, पोर्ट ट्रस्ट, विशेष एजेंसी।" },
+            { q: "25. अनुच्छेद 243ZD (जिला योजना समिति) में कितने सदस्य निर्वाचित होते हैं?", options: ["2/3", "4/5", "1/2", "3/4"], answer: 1, exp: "जिला पंचायत व नगरपालिका के निर्वाचित सदस्यों में से 4/5।" },
+            { q: "26. अनुच्छेद 243ZE (महानगर योजना समिति) में कितने सदस्य निर्वाचित होते हैं?", options: ["4/5", "2/3", "1/3", "3/5"], answer: 1, exp: "नगरपालिकाओं के निर्वाचित सदस्यों में से 2/3।" },
+            { q: "27. सहकारी समितियों को संवैधानिक दर्जा किस संशोधन अधिनियम द्वारा दिया गया?", options: ["73वां CA, 1992", "74वां CA, 1992", "97वां CA, 2011", "86वां CA, 2002"], answer: 2, exp: "भाग IXB (243ZH–243ZT); उदा. अमूल, इफको, लिज्जत पापड़।" },
+            { q: "28. अनुच्छेद 243ZM के तहत शीर्ष सहकारी समिति की लेखापरीक्षा रिपोर्ट कहाँ रखी जाती है?", options: ["संसद", "राज्य विधानमंडल", "केवल CAG", "केवल राज्यपाल"], answer: 1, exp: "जवाबदेही व पारदर्शिता सुनिश्चित करने हेतु।" },
+            { q: "29. अनुच्छेद 243ZT के तहत असंगत राज्य सहकारी विधि अधिकतम कितने समय तक लागू रहती है?", options: ["6 माह", "1 वर्ष", "2 वर्ष", "5 वर्ष"], answer: 1, exp: "97वें संविधान संशोधन लागू होने के बाद अधिकतम 1 वर्ष।" },
+            { q: "30. नगरपालिका निर्वाचन मामलों में न्यायालयों के हस्तक्षेप पर रोक किस अनुच्छेद में है?", options: ["अनुच्छेद 243O", "अनुच्छेद 243ZG", "अनुच्छेद 243ZT", "अनुच्छेद 243ZF"], answer: 1, exp: "पंचायत: अनु. 243O; नगरपालिका: अनु. 243ZG।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_local_government_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#sec-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Local_Government_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
