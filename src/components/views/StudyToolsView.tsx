@@ -1682,6 +1682,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 05 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/mahajanapada_and_magadha.html',
+    htmlFileHi: '/study-tools-ga/history/mahajanapada_and_magadha_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/mahajanapada-magadha.jpg',
     quizAnchor: '#quick-quiz',
