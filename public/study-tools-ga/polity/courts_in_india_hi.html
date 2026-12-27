@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>भारत के न्यायालय: सर्वोच्च, उच्च, अधीनस्थ न्यायालय एवं न्यायाधिकरण — हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय राजव्यवस्था • भाग V, VI एवं XIV-A</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">भारत के न्यायालय <span class="text-gold text-sm font-semibold">(SC, HC &amp; Tribunals)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/polity/courts_in_india.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="कॉलेजियम, अनु. 226, PIL, CAT..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="नोट्स प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>नोट मोड चालू (ON):</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-cream leading-tight">
+                        भारत के न्यायालय <span class="text-gold underline decoration-olive">SC, HC एवं न्यायाधिकरण</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">सम्पूर्ण हिन्दी मास्टर नोट्स (अंग्रेजी मुख्य शब्दावली सहित):</strong> सर्वोच्च न्यायालय <span class="hi-term">(Supreme Court: Art 124–147)</span>, <strong class="text-gold">ADM जबलपुर (1976)</strong>, 4 न्यायाधीश मामले एवं कॉलेजियम <span class="hi-term">(Collegium &amp; NJAC)</span>, <strong class="text-gold">सप्रू समिति</strong>, निष्कासन एवं वेतन, क्षेत्राधिकार व <strong class="text-gold">अनु. 143</strong>, उच्च न्यायालय <span class="hi-term">(High Courts: Art 214–231, 25 HCs, रिट व साझा HC)</span>, अधीनस्थ न्यायालय <span class="hi-term">(Subordinate Courts: Art 233–236)</span>, <strong class="text-gold">पारिवारिक न्यायालय, लघु वाद, लोक अदालत, जनहित याचिका <span class="hi-term">(PIL)</span></strong>, <strong class="text-gold">न्यायाधिकरण <span class="hi-term">(323A/323B &amp; CAT)</span></strong> एवं उपचारात्मक याचिका <span class="hi-term">(Curative Petition)</span>!
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>12</strong> मॉड्यूल</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> तुलनात्मक तालिकाएँ</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>30</strong> SSC PYQ प्रश्न</div>
+                        <a href="/study-tools-ga/polity/courts_in_india.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark font-extrabold border-2 border-cream hover:bg-cream transition inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-language"></i> English में पढ़ें →
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-80 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">परीक्षा उपयोगी ट्रिक्स <span class="hi-term">(High-Yield Tricks)</span></span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">अनु. 124–131: <strong>SC ने SAARC countries को SEAT OFFER करी</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">अनु. 214–222: <strong>NHRC AAO REST करो</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">HC वेतन: <strong>राज्य संचित निधि</strong> | पेंशन: <strong>भारत संचित निधि</strong></div>
+                    </div>
+                    <a href="#practice-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> 30 अभ्यास प्रश्न हल करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित नेविगेशन <span class="hi-term">(Quick Navigation Hub)</span></span><h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> सभी विषय एक नज़र में</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">12 मॉड्यूल • 5 आरेख • 3 तालिकाएँ • 30 प्रश्न</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">SC मूल बिंदु एवं अनु. 124</strong><p class="text-olive mt-1">1935 अधिनियम, 34 न्यायाधीश, CJI</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">ADM जबलपुर एवं कॉलेजियम</strong><p class="text-olive mt-1">4 न्यायाधीश वाद एवं NJAC</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">योग्यता, निष्कासन एवं वेतन</strong><p class="text-olive mt-1">सप्रू समिति, 1968 अधि. व अनु. 125</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">अनु. 126–130 एवं CJI तथ्य</strong><p class="text-olive mt-1">तदर्थ, अभिलेख न्यायालय, महिला जज</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">अनु. 131–135 क्षेत्राधिकार</strong><p class="text-olive mt-1">मूल, 131A व अपीलीय शक्तियाँ</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">अनु. 136–147 एवं ट्रिक</strong><p class="text-olive mt-1">SLP, समीक्षा, 143 व सक्रियता</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">उच्च न्यायालय (अनु. 214–222)</strong><p class="text-olive mt-1">25 HC, वेतन, शपथ व SC-HC तुलना</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">रिट, साझा HC एवं NHRC ट्रिक</strong><p class="text-olive mt-1">अनु. 223–231, 5 UT व इतिहास</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">अधीनस्थ न्यायालय (232–241)</strong><p class="text-olive mt-1">जिला न्यायाधीश, धारा 366/407</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-dark">पारिवारिक, लघु वाद, लोक अदालत</strong><p class="text-olive mt-1">1984, 1887, 1987 एवं ₹1 करोड़</p></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">11</span><strong class="text-dark">PIL, न्यायाधिकरण एवं CAT</strong><p class="text-olive mt-1">भाग XIV-A (323A / 323B)</p></button>
+                <button onclick="jumpToTopic('topic-12')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">12</span><strong class="text-gold">5 प्रमुख तथ्य + 30 MCQ</strong><p class="text-cream/80 mt-1">मुंसिफ, HP व उपचारात्मक याचिका</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: SC BASICS & ART 124(1)-(2) -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग V • अध्याय IV • अनुच्छेद 124–147</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">सर्वोच्च न्यायालय — मूल बिंदु एवं अनुच्छेद 124(1)–(2) <span class="hi-term">(Supreme Court Basics)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">एकीकृत एवं स्वतंत्र न्यायपालिका <span class="hi-term">(Integrated &amp; Independent Judiciary)</span></strong>
+                    <p>• भारत में न्यायपालिका <strong>एकीकृत</strong> (<strong class="quiz-item">भारत सरकार अधिनियम, 1935</strong> से उधार ली गई) और <strong>स्वतंत्र</strong> <span class="hi-term">(Independent)</span> है — केंद्र व राज्यों के लिए एकल पदानुक्रम।</p>
+                    <p>• स्वतंत्रता के बाद सर्वोच्च न्यायालय ने <strong>संघीय न्यायालय <span class="hi-term">(Federal Court)</span></strong> और <strong>प्रिवी काउंसिल <span class="hi-term">(Privy Council)</span> की न्यायिक समिति</strong> का स्थान ले लिया।</p>
+                    <p>• <strong>पहली बैठक <span class="hi-term">(First Sitting)</span>:</strong> <strong class="quiz-item">28 जनवरी, 1950</strong> • <strong>संघीय न्यायालय की स्थापना:</strong> <strong>1937</strong> (भारत सरकार अधिनियम, 1935 के तहत)।</p>
+                    <p>• सर्वोच्च न्यायालय को <strong>‘संविधान का संरक्षक’ <span class="hi-term">(Guardian of the Constitution)</span></strong> / <strong>‘संविधान का अंतिम व्याख्याकार’ <span class="hi-term">(Final Interpreter)</span></strong> भी कहा जाता है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 124(1) — न्यायाधीशों की संख्या <span class="hi-term">(Strength of Judges)</span></strong>
+                    <p>• <strong>मूलतः संख्या <span class="hi-term">(Original)</span>:</strong> 1 मुख्य न्यायाधीश + 7 अन्य/अवर न्यायाधीश = <strong class="quiz-item">8 न्यायाधीश</strong> (और अन्य जिन्हें संसद समय-समय पर निर्धारित करेगी)।</p>
+                    <p>• <strong>वर्तमान अधिकतम स्वीकृत संख्या <span class="hi-term">(Present Max Sanctioned)</span>:</strong> 1 मुख्य न्यायाधीश + 33 अन्य न्यायाधीश = <strong class="quiz-item">34 न्यायाधीश</strong>।</p>
+                    <p class="p-2 rounded bg-gold/20 border border-olive text-xs"><strong>संविधान संशोधन नियम <span class="hi-term">(Amendment Rule)</span>:</strong> न्यायाधीशों की संख्या <em>बढ़ाने</em> के लिए संविधान संशोधन की आवश्यकता <strong>नहीं</strong> है (संसद के साधारण कानून से संभव); किंतु संख्या <strong>घटाने</strong> के लिए <strong>संविधान संशोधन आवश्यक</strong> होगा।</p>
+                    <p class="text-[11px] text-olive"><em>*नोट (स्रोत त्रुटि सुधार): मूल PDF में गलती से “1 + 37 = 38 न्यायाधीश” छप गया था, जबकि ठीक नीचे कोष्ठक में सही <strong>“अधिकतम स्वीकृत संख्या: 34”</strong> लिखा है — वैधानिक मानक <strong>1 CJI + 33 न्यायाधीश = 34</strong> ही है।</em></p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700"><strong>अनुच्छेद 124(2) — नियुक्ति <span class="hi-term">(Appointment)</span>:</strong> माननीय <strong>राष्ट्रपति</strong> द्वारा, भारत के मुख्य न्यायाधीश <span class="hi-term">(CJI)</span> तथा ऐसे अन्य न्यायाधीशों से परामर्श के पश्चात् जिन्हें वे उचित समझें। CJI की नियुक्ति सामान्यतः <strong>वरिष्ठता <span class="hi-term">(Seniority)</span></strong> के आधार पर की जाती है।</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-700"><strong>सेवानिवृत्ति की अधिकतम आयु <span class="hi-term">(Max Retirement Age)</span>:</strong> <strong class="quiz-item">65 वर्ष</strong> निर्धारित। कार्यकाल के दौरान त्यागपत्र <strong>राष्ट्रपति</strong> को संबोधित हस्ताक्षरित लेख द्वारा दिया जाता है।</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-600"><strong>CJI कार्यकाल रिकॉर्ड <span class="hi-term">(Tenure Records)</span>:</strong><br>• सबसे लंबा कार्यकाल: <strong class="quiz-item">न्यायमूर्ति यशवंत विष्णु चंद्रचूड़</strong> <span class="hi-term">(Justice Y. V. Chandrachud)</span><br>• सबसे छोटा कार्यकाल: <strong class="quiz-item">न्यायमूर्ति कमल नारायण सिंह</strong> <span class="hi-term">(Justice K. N. Singh)</span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: ADM JABALPUR & COLLEGIUM SYSTEM -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">ऐतिहासिक वाद एवं नियुक्ति प्रणाली</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">ADM जबलपुर वाद (1976) एवं कॉलेजियम प्रणाली <span class="hi-term">(Collegium System)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold mb-4 text-xs sm:text-sm space-y-1.5">
+                <strong class="text-gold block">‘एडीएम जबलपुर बनाम शिवकांत शुक्ला’ (1976) <span class="hi-term">(Habeas Corpus Case)</span></strong>
+                <p>• यह ऐतिहासिक मामला <strong>1975 के राष्ट्रीय आपातकाल <span class="hi-term">(National Emergency)</span></strong> के दौरान नागरिकों की अवैध हिरासत से जुड़ा था। सर्वोच्च न्यायालय ने निर्णय दिया कि आपातकाल में <strong>‘जीवन एवं व्यक्तिगत स्वतंत्रता का अधिकार’ (अनुच्छेद 21)</strong> पूरी तरह निलंबित किया जा सकता है।</p>
+                <p>• पाँच-न्यायाधीशों की संविधान पीठ में <strong>4:1 बहुमत</strong> से सरकार के पक्ष में निर्णय आया; केवल एक न्यायाधीश — <strong class="text-gold quiz-item">न्यायमूर्ति एच. आर. खन्ना</strong> <span class="hi-term">(Justice H. R. Khanna)</span> — ने अपनी <strong>असहमति <span class="hi-term">(Dissenting Opinion)</span></strong> दर्ज कराई।</p>
+                <p>• इस निर्णय की कमियों को दूर करने हेतु <strong class="text-gold">44वें संविधान संशोधन (1978)</strong> द्वारा स्थायी प्रावधान किया गया कि आपातकाल में भी <strong>अनुच्छेद 20 और 21 को कभी निलंबित नहीं किया जा सकेगा</strong>।</p>
+            </div>
+            <!-- DIAGRAM 01: 4 JUDGES CASES TIMELINE -->
+            <div class="pol-diagram-card mb-3">
+                <span class="pol-diagram-title"><i class="fa-solid fa-timeline text-gold"></i> आरेख 01 • कॉलेजियम प्रणाली का विकास (संविधान में इसका उल्लेख नहीं है)</span>
+                <svg viewBox="0 0 680 120" class="pol-diagram-svg" role="img" aria-label="चार न्यायाधीश वाद: प्रथम 1982 S.P. गुप्ता, द्वितीय 1993 CJI+2, तृतीय 1998 CJI+4, चतुर्थ 2015 NJAC अनुच्छेद 124A निरस्त">
+                    <rect x="0" y="0" width="680" height="120" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="14" width="156" height="92" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4"/>
+                        <text x="90" y="33" font-size="7.8" font-weight="800" fill="#B91C1C">प्रथम न्यायाधीश वाद (1982)</text>
+                        <text x="90" y="48" font-size="6.8" font-weight="700" fill="#38370D">S.P. गुप्ता मामला</text>
+                        <text x="90" y="64" font-size="6.5" font-weight="600" fill="#655602">CJI सिफारिश बाध्यकारी नहीं</text>
+                        <text x="90" y="80" font-size="6.8" font-weight="800" fill="#B91C1C">कार्यपालिका को प्राथमिकता</text>
+                        <text x="90" y="95" font-size="6.1" font-weight="600" fill="#38370D">(Executive Primacy)</text>
+
+                        <path d="M168,60 H178" stroke="#8D7A02" stroke-width="2"/>
+                        <rect x="178" y="14" width="156" height="92" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+                        <text x="256" y="33" font-size="7.8" font-weight="800" fill="#92400E">द्वितीय न्यायाधीश वाद (1993)</text>
+                        <text x="256" y="48" font-size="6.8" font-weight="700" fill="#38370D">कॉलेजियम की शुरुआत</text>
+                        <text x="256" y="64" font-size="6.4" font-weight="700" fill="#655602">“परामर्श” का अर्थ सहमति</text>
+                        <text x="256" y="80" font-size="6.8" font-weight="800" fill="#92400E">CJI + 2 वरिष्ठतम जज</text>
+                        <text x="256" y="95" font-size="6.2" font-weight="700" fill="#047857">राष्ट्रपति पर बाध्यकारी</text>
+
+                        <path d="M334,60 H344" stroke="#8D7A02" stroke-width="2"/>
+                        <rect x="344" y="14" width="156" height="92" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/>
+                        <text x="422" y="33" font-size="7.8" font-weight="800" fill="#047857">तृतीय न्यायाधीश वाद (1998)</text>
+                        <text x="422" y="48" font-size="6.8" font-weight="700" fill="#38370D">विस्तारित कॉलेजियम</text>
+                        <text x="422" y="64" font-size="7" font-weight="800" fill="#047857">5 सदस्य (CJI + 4 जज)</text>
+                        <text x="422" y="80" font-size="6.5" font-weight="600" fill="#655602">नियुक्ति व स्थानांतरण निर्णय</text>
+                        <text x="422" y="95" font-size="6.2" font-weight="700" fill="#047857">राष्ट्रपति पर बाध्यकारी</text>
+
+                        <path d="M500,60 H510" stroke="#8D7A02" stroke-width="2"/>
+                        <rect x="510" y="14" width="158" height="92" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/>
+                        <text x="589" y="33" font-size="7.8" font-weight="800" fill="#FDE68A">चतुर्थ न्यायाधीश वाद (2015)</text>
+                        <text x="589" y="48" font-size="6.4" font-weight="700" fill="#FAEED9">SCAORA • 99वां CA निरस्त</text>
+                        <text x="589" y="64" font-size="6.6" font-weight="800" fill="#FCA5A5">NJAC (अनु. 124A) रद्द</text>
+                        <text x="589" y="80" font-size="6.7" font-weight="800" fill="#86EFAC">कॉलेजियम प्रणाली बहाल</text>
+                        <text x="589" y="95" font-size="6" font-weight="600" fill="#FAEED9">संविधान में उल्लेख नहीं</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="sub-card p-3 rounded-xl bg-gold/15 border border-olive text-xs font-semibold text-dark">
+                <strong>स्पष्टीकरण <span class="hi-term">(Clause Distinction)</span>:</strong> <strong>अनुच्छेद 124A</strong> (99वां संशोधन, राष्ट्रीय न्यायिक नियुक्ति आयोग — <em>NJAC, रद्द</em>) को <strong>अनुच्छेद 124(2A)</strong> (15वां संशोधन 1963 — <em>आयु निर्धारण</em>) के साथ भ्रमित न करें। <strong>कार्यकाल:</strong> 65 वर्ष तक, बशर्ते (a) राष्ट्रपति को संबोधित हस्ताक्षरित त्यागपत्र न दें या (b) अनु. 124(4) के तहत हटाए न जाएँ।
+            </div>
+        </section>
+
+        <!-- MODULE 03: QUALIFICATIONS, REMOVAL & SALARIES -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">सेवा शर्तें • अनुच्छेद 124(2A)–(7) एवं 125</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">सप्रू समिति, योग्यताएँ, निष्कासन प्रक्रिया एवं वेतन <span class="hi-term">(Qualifications, Removal &amp; Pay)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark mb-4 text-xs sm:text-sm">
+                <strong>सप्रू समिति (1944–45) <span class="hi-term">(Sapru Committee)</span>:</strong> <strong class="quiz-item">सर तेज बहादुर सप्रू</strong> की अध्यक्षता में एक सर्वोच्च न्यायालय सहित स्वतंत्र न्यायपालिका की सिफारिश की थी; यद्यपि न्यायाधीश नियुक्ति संबंधी प्रावधान केवल इसी पर नहीं, बल्कि अनेक संवैधानिक स्रोतों व बहसों से विकसित हुए।
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>अनुच्छेद 124(2A):</strong> सर्वोच्च न्यायालय के न्यायाधीश की आयु संसद द्वारा विधि द्वारा निर्धारित तरीके से तय होगी (<strong class="quiz-item">15वां संविधान संशोधन अधिनियम, 1963</strong>)।</p>
+                    <p>• <strong>अनुच्छेद 124(3) — योग्यताएँ <span class="hi-term">(Qualifications)</span>:</strong> भारत का नागरिक हो, <strong>तथा</strong> (1) उच्च न्यायालय के न्यायाधीश के रूप में कम-से-कम <strong>5 वर्ष</strong> का अनुभव, <em>या</em> (2) उच्च न्यायालय के अधिवक्ता के रूप में कम-से-कम <strong>10 वर्ष</strong> का अनुभव, <em>या</em> (3) राष्ट्रपति की राय में एक <strong>प्रतिष्ठित न्यायविद् <span class="hi-term">(Distinguished Jurist)</span></strong>। <strong>न्यूनतम आयु का कोई उल्लेख नहीं है।</strong></p>
+                    <p>• <strong>अनुच्छेद 124(6) — शपथ <span class="hi-term">(Oath/Affirmation)</span>:</strong> <strong>राष्ट्रपति</strong> के समक्ष शपथ या प्रतिज्ञान।</p>
+                    <p>• <strong>अनुच्छेद 124(7) — सेवानिवृत्ति के बाद प्रतिबंध:</strong> भारत के राज्यक्षेत्र के भीतर किसी भी न्यायालय या किसी भी प्राधिकारी <span class="hi-term">(Authority)</span> के समक्ष वकालत/कार्य नहीं कर सकता।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 124(4)–(5) — निष्कासन एवं न्यायाधीश (जाँच) अधिनियम, 1968</strong>
+                    <p>• <strong>आधार <span class="hi-term">(Grounds)</span>:</strong> केवल <strong>‘साबित कदाचार’ <span class="hi-term">(Proved Misbehaviour)</span></strong> या <strong>‘असमर्थता’ <span class="hi-term">(Incapacity)</span></strong>।</p>
+                    <p>• <strong>प्रस्ताव हस्ताक्षर <span class="hi-term">(Motion Signatures)</span>:</strong> राज्यसभा के <strong class="quiz-item">50 सदस्यों</strong> या लोकसभा के <strong class="quiz-item">100 सदस्यों</strong> द्वारा हस्ताक्षरित प्रस्ताव।</p>
+                    <p>• <strong>प्रक्रिया:</strong> पीठासीन अधिकारी (LS अध्यक्ष / RS सभापति) के विवेक पर स्वीकार/अस्वीकार → स्वीकार होने पर <strong>तीन-सदस्यीय ‘न्यायाधीश जाँच समिति’ <span class="hi-term">(Judges Inquiry Committee)</span></strong> → आरोप सही पाए जाने पर संसद के दोनों सदनों में अलग-अलग <strong>‘विशेष बहुमत’ <span class="hi-term">(Special Majority: कुल सदस्य संख्या का बहुमत + उपस्थित व मतदान का 2/3)</span></strong> → उसी सत्र में राष्ट्रपति के समक्ष प्रस्तुत → <strong>राष्ट्रपति के अंतिम आदेश</strong> से पदच्युत।</p>
+                    <p class="p-2 rounded bg-gold/20 text-xs font-bold"><strong>न्यायमूर्ति वी. रामास्वामी <span class="hi-term">(Justice V. Ramaswami)</span>:</strong> महाभियोग कार्यवाही का सामना करने वाले पहले SC न्यायाधीश (प्रस्ताव शुरू: <strong>1991</strong>)। <strong>नोट: आज तक SC के किसी भी न्यायाधीश को हटाया नहीं गया है।</strong></p>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl border border-olive text-xs sm:text-sm flex flex-wrap items-center justify-between gap-3">
+                <span><strong>अनुच्छेद 125 — वेतन एवं भत्ते <span class="hi-term">(Salaries &amp; Allowances)</span>:</strong> संसद द्वारा निर्धारित • <strong>‘भारत की संचित निधि’ <span class="hi-term">(Consolidated Fund of India)</span></strong> पर <strong>‘भारित व्यय’ <span class="hi-term">(Charged Expenditure)</span></strong> • कार्यकाल के दौरान कोई <strong>‘अलाभकारी परिवर्तन’</strong> (कटौती) नहीं।</span>
+                <span class="px-3 py-1 rounded-lg bg-dark text-gold font-extrabold">SC न्यायाधीश: ₹2,50,000/माह • CJI: ₹2,80,000/माह</span>
+            </div>
+        </section>
+
+        <!-- MODULE 04: ART 126–130 & CJI MILESTONES -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">न्यायालय की संरचना • अनुच्छेद 126–130</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">कार्यवाहक, तदर्थ, सेवानिवृत्त न्यायाधीश, अभिलेख न्यायालय एवं CJI तथ्य</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-blue-700"><strong>अनुच्छेद 126 — कार्यवाहक मुख्य न्यायाधीश <span class="hi-term">(Acting CJI)</span>:</strong> राष्ट्रपति तब नियुक्त करते हैं जब मुख्य न्यायाधीश का पद रिक्त हो या वे अपने कर्तव्य पालन में असमर्थ हों।</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-700"><strong>अनुच्छेद 127 — तदर्थ न्यायाधीश <span class="hi-term">(Ad Hoc Judges)</span>:</strong> भारत के मुख्य न्यायाधीश, <strong>राष्ट्रपति की पूर्व सहमति</strong> तथा संबंधित HC मुख्य न्यायाधीश के परामर्श से, किसी योग्य HC न्यायाधीश को अस्थायी न्यायाधीश नियुक्त करने का अनुरोध कर सकते हैं। इन्हें SC की पूर्ण शक्तियाँ व विशेषाधिकार प्राप्त होते हैं।</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-purple-700"><strong>अनुच्छेद 128 — सेवानिवृत्त न्यायाधीशों की उपस्थिति <span class="hi-term">(Retired Judges)</span>:</strong> मुख्य न्यायाधीश <span class="hi-term">(CJI)</span> राष्ट्रपति की पूर्व सहमति से सेवानिवृत्त SC न्यायाधीशों को बैठने व कार्य करने हेतु आमंत्रित कर सकते हैं।</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-600"><strong>अनुच्छेद 129 — अभिलेख न्यायालय <span class="hi-term">(Court of Record)</span>:</strong> इसके निर्णय विधिक पूर्ववृत्त <span class="hi-term">(Legal Precedent)</span> के रूप में संरक्षित होते हैं। <strong>‘न्यायालय की अवमानना’ <span class="hi-term">(Contempt of Court)</span></strong> हेतु दंड की शक्ति रखता है <em>(संविधान में परिभाषित नहीं है)</em>।</div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-dark lg:col-span-2"><strong>अनुच्छेद 130 — सर्वोच्च न्यायालय की सीट <span class="hi-term">(Seat of SC)</span>:</strong> मुख्य सीट <strong>दिल्ली</strong> में है। यदि मुख्य न्यायाधीश सिफारिश करें और राष्ट्रपति मंजूरी दें, तो सर्वोच्च न्यायालय किसी अन्य स्थान पर भी बैठ सकता है।</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark"><strong>महिला न्यायाधीश मील के पत्थर <span class="hi-term">(Women in SC)</span>:</strong> प्रथम महिला SC न्यायाधीश — <strong class="quiz-item">न्यायमूर्ति फातिमा बीवी (1989)</strong>। आज तक कोई महिला मुख्य न्यायाधीश नहीं बनी। वरिष्ठता के आधार पर <strong class="quiz-item">बी. वी. नागरत्ना</strong> के <strong>सितंबर 2027</strong> में भारत की पहली महिला CJI बनने की उम्मीद है।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-dark text-cream border-2 border-gold"><strong class="text-gold">प्रमुख मुख्य न्यायाधीश <span class="hi-term">(CJI Milestones)</span>:</strong> प्रथम CJI: <strong>सर हरिलाल जेकिसुंदास कानिया <span class="hi-term">(H. J. Kania)</span></strong> • 52वें CJI: <strong class="text-gold">न्यायमूर्ति भूषण रामकृष्ण गवई</strong> • 53वें CJI: <strong class="text-gold">न्यायमूर्ति सूर्य कांत</strong>।</div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: ART 131–135 -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">प्रमुख क्षेत्राधिकार • अनुच्छेद 131–135</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनन्य मूल एवं अपीलीय क्षेत्राधिकार <span class="hi-term">(Original &amp; Appellate Jurisdiction)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">अनुच्छेद 131 — अनन्य मूल क्षेत्राधिकार <span class="hi-term">(Exclusive Original Jurisdiction)</span></strong>
+                    <p>• <strong>संघीय विवाद <span class="hi-term">(Federal Disputes)</span>:</strong> (1) भारत सरकार और एक या अधिक राज्यों के बीच; (2) एक तरफ भारत सरकार + कोई राज्य/राज्यों और दूसरी तरफ एक या अधिक राज्यों के बीच; (3) दो या अधिक राज्यों के बीच।</p>
+                    <p>• <strong>“मूल” <span class="hi-term">(Original)</span>:</strong> प्रथम न्यायालय के रूप में सीधे SC में शुरुआत। <strong>“अनन्य” <span class="hi-term">(Exclusive)</span>:</strong> उच्च न्यायालयों सहित किसी अन्य न्यायालय को सुनवाई का अधिकार नहीं।</p>
+                    <p class="p-2 rounded bg-gold/20 border border-olive text-xs"><strong>अनुच्छेद 131 से बाहर विषय <span class="hi-term">(Excluded)</span>:</strong> (1) <strong>संविधान-पूर्व संधियों</strong> से उत्पन्न विवाद; (2) <strong>अंतर-राज्यीय जल विवाद</strong>; (3) <strong>वित्त आयोग</strong> से संबंधित मामले।</p>
+                    <p>• <strong>अनुच्छेद 131A:</strong> <strong>42वें संशोधन (1976)</strong> द्वारा जोड़ा गया (केंद्रीय कानूनों की वैधता का अनन्य अधिकार), जिसे आगे <strong class="quiz-item">43वें संशोधन (1977) द्वारा निरस्त</strong> कर दिया गया।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-2">
+                    <p>• <strong>अनुच्छेद 132 — संवैधानिक मामलों में अपील <span class="hi-term">(Constitutional Appeals)</span>:</strong> उच्च न्यायालय से सर्वोच्च न्यायालय में सामान्य महत्व के संवैधानिक प्रश्न पर अपील।</p>
+                    <p>• <strong>अनुच्छेद 133 — दीवानी मामलों में अपील <span class="hi-term">(Civil Appeals)</span>:</strong> संपत्ति, विवाह, तलाक आदि के निर्णयों पर HC से SC में अपील।</p>
+                    <p>• <strong>अनुच्छेद 134 — आपराधिक मामलों में अपील <span class="hi-term">(Criminal Appeals)</span>:</strong> हत्या, बलात्कार आदि। <strong>अनुच्छेद 134A:</strong> HC द्वारा SC में अपील हेतु प्रमाण पत्र की प्रक्रिया — <strong class="quiz-item">44वें संविधान संशोधन (1978)</strong> द्वारा शामिल।</p>
+                    <p>• <strong>अनुच्छेद 135 — संघीय न्यायालय की शक्तियाँ:</strong> संविधान-पूर्व कानूनों के तहत संघीय न्यायालय (भारत सरकार अधिनियम, 1935) की शक्तियों का प्रयोग।</p>
+                    <div class="p-2 rounded bg-olive/10 border border-olive text-xs"><strong>समेकित न्यायिक प्रणाली:</strong> भारत में अलग-अलग राज्य व संघीय न्यायालय प्रणालियों के बजाय पूरे देश के लिए एक ही पदानुक्रम <span class="hi-term">(Single Integrated Hierarchy)</span> है।</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: ART 136–147, ACTIVISM & SAARC TRICK -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">समीक्षा, सलाहकार शक्तियाँ एवं ट्रिक • अनुच्छेद 136–147</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">SLP, न्यायिक समीक्षा, पूर्ण न्याय, अनु. 143 एवं ‘SAARC’ ट्रिक</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 space-y-1.5">
+                    <p>• <strong>अनुच्छेद 136 — अपील के लिए विशेष अनुमति <span class="hi-term">(Special Leave to Appeal / SLP)</span>:</strong> किसी भी न्यायालय/न्यायाधिकरण के निर्णय के विरुद्ध अपील की अनुमति — <strong>सशस्त्र बल न्यायालयों / सैन्य न्यायाधिकरणों / कोर्ट-मार्शल को छोड़कर</strong>।</p>
+                    <p>• <strong>अनुच्छेद 137 — निर्णयों की समीक्षा <span class="hi-term">(Review &amp; Judicial Review)</span>:</strong> अपने स्वयं के निर्णयों/आदेशों की समीक्षा। <strong>“न्यायिक समीक्षा”</strong> अमेरिकी संविधान से ली गई है (भारतीय संविधान में स्पष्ट रूप से उल्लिखित नहीं)। <strong>न्यायमूर्ति सैयद शाह मोहम्मद कादरी</strong> के 3 वर्ग: (1) संवैधानिक संशोधनों की समीक्षा; (2) संसद व राज्य विधानमंडलों के कानून/अधीनस्थ विधान; (3) संघ व राज्य अधिकारियों की प्रशासनिक कार्रवाई।</p>
+                    <p>• <strong>अनुच्छेद 138:</strong> संसद कानून द्वारा SC अधिकार क्षेत्र का विस्तार कर सकती है। • <strong>अनुच्छेद 139:</strong> कुछ रिट जारी करने की शक्ति (अनु. 32 मौलिक अधिकार; अन्य उद्देश्यों हेतु संसदीय अनुमति)। • <strong>अनुच्छेद 139A:</strong> एक या अधिक HC से मामले SC में स्थानांतरित करना (<strong class="quiz-item">42वां संशोधन, 1976</strong>)।</p>
+                    <p>• <strong>अनुच्छेद 140:</strong> आनुषंगिक/सहायक शक्तियाँ <span class="hi-term">(Ancillary Powers)</span>। • <strong>अनुच्छेद 141:</strong> SC द्वारा घोषित कानून <strong>सभी न्यायालयों पर बाध्यकारी</strong>। • <strong>अनुच्छेद 142:</strong> लंबित मामलों में <strong>“पूर्ण न्याय” <span class="hi-term">(Complete Justice)</span></strong> हेतु कोई भी डिक्री/आदेश।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-purple-700 space-y-2">
+                    <div class="p-2.5 rounded-lg bg-gold/20 border border-olive text-xs space-y-1">
+                        <p><strong>न्यायिक अतिरेक <span class="hi-term">(Judicial Overreach)</span>:</strong> जब न्यायालय अपने कानूनी क्षेत्राधिकार से बाहर जाकर कार्यपालिका या विधायिका के कर्तव्यों/नीति-निर्माण में हस्तक्षेप करे।</p>
+                        <p><strong>न्यायिक सक्रियता <span class="hi-term">(Judicial Activism)</span>:</strong> निष्पक्षता सुनिश्चित करने हेतु सख्त कानूनों से परे जाने का उपकरण — उदाहरण: <strong>(i) यूनियन कार्बाइड कॉर्पोरेशन बनाम भारत संघ</strong>; <strong>(ii) विशाखा बनाम राजस्थान राज्य (1997)</strong> (कार्यस्थल पर यौन उत्पीड़न दिशानिर्देश); <strong>(iii) अयोध्या फैसला (2019)</strong> (पूर्ण न्याय हेतु भूमि आवंटन)।</p>
+                    </div>
+                    <p>• <strong>अनुच्छेद 143 — सलाहकार क्षेत्राधिकार <span class="hi-term">(Advisory Jurisdiction • <span class="quiz-item">कनाडा के संविधान</span> से)</span>:</strong> राष्ट्रपति 2 प्रकार के मामले भेज सकते हैं: (1) <em>पूर्व-संवैधानिक मामले</em> (SC को सलाह <strong>देनी चाहिए</strong>); (2) <em>सामान्य महत्व के मामले</em>। <strong>दोनों ही मामलों में यह सलाह राष्ट्रपति पर बाध्यकारी नहीं है।</strong></p>
+                    <p>• <strong>अनुच्छेद 144:</strong> सभी नागरिक व न्यायिक प्राधिकरण SC की सहायता में कार्य करेंगे। • <strong>अनुच्छेद 145:</strong> राष्ट्रपति की मंजूरी से SC के प्रक्रियात्मक नियम (संसदीय कानून के विरुद्ध नहीं)। • <strong>अनुच्छेद 146:</strong> अधिकारी व कर्मचारी CJI द्वारा नियुक्त (व्यय: भारत की संचित निधि)। • <strong>अनुच्छेद 147 — व्याख्या <span class="hi-term">(Interpretation)</span>:</strong> संविधान, <strong>भारत सरकार अधिनियम 1935</strong>, <strong>भारतीय स्वतंत्रता अधिनियम 1947</strong> व इनसे जुड़े आदेश/संशोधन के किसी महत्वपूर्ण कानूनी प्रश्न की व्याख्या।</p>
+                </div>
+            </div>
+            <!-- DIAGRAM 02: MEMORY TRICK 124-131 -->
+            <div class="pol-diagram-card mb-3">
+                <span class="pol-diagram-title"><i class="fa-solid fa-lightbulb text-gold"></i> आरेख 02 • ट्रिक अनु. 124–131: “SC ने SAARC countries को SEAT OFFER करी”</span>
+                <svg viewBox="0 0 680 90" class="pol-diagram-svg" role="img" aria-label="स्मृति ट्रिक SC ने SAARC countries को SEAT OFFER करी अनुच्छेद 124 से 131">
+                    <rect x="0" y="0" width="680" height="90" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="10" y="12" width="79" height="66" rx="6" fill="#38370D" stroke="#E1A837"/><text x="49" y="33" font-size="9.5" font-weight="800" fill="#FDE68A">SC</text><text x="49" y="49" font-size="6.8" font-weight="700" fill="#86EFAC">अनु. 124</text><text x="49" y="65" font-size="6.2" fill="#FAEED9">सर्वोच्च न्यायालय</text>
+                        <rect x="93" y="12" width="79" height="66" rx="6" fill="#E0F2FE" stroke="#0369A1"/><text x="132" y="33" font-size="9.5" font-weight="800" fill="#0369A1">S</text><text x="132" y="49" font-size="6.8" font-weight="700" fill="#38370D">अनु. 125</text><text x="132" y="65" font-size="6.2" fill="#655602">वेतन (Salaries)</text>
+                        <rect x="176" y="12" width="79" height="66" rx="6" fill="#DCFCE7" stroke="#047857"/><text x="215" y="33" font-size="9.5" font-weight="800" fill="#047857">A</text><text x="215" y="49" font-size="6.8" font-weight="700" fill="#38370D">अनु. 126</text><text x="215" y="65" font-size="6.1" fill="#655602">कार्यवाहक CJI</text>
+                        <rect x="259" y="12" width="79" height="66" rx="6" fill="#FEF3C7" stroke="#B45309"/><text x="298" y="33" font-size="9.5" font-weight="800" fill="#92400E">A</text><text x="298" y="49" font-size="6.8" font-weight="700" fill="#38370D">अनु. 127</text><text x="298" y="65" font-size="6.1" fill="#655602">तदर्थ (Ad Hoc)</text>
+                        <rect x="342" y="12" width="79" height="66" rx="6" fill="#F3E8FF" stroke="#7C3AED"/><text x="381" y="33" font-size="9.5" font-weight="800" fill="#7C3AED">R</text><text x="381" y="49" font-size="6.8" font-weight="700" fill="#38370D">अनु. 128</text><text x="381" y="65" font-size="6.1" fill="#655602">सेवानिवृत्त जज</text>
+                        <rect x="425" y="12" width="79" height="66" rx="6" fill="#FEE2E2" stroke="#B91C1C"/><text x="464" y="33" font-size="9.5" font-weight="800" fill="#B91C1C">C</text><text x="464" y="49" font-size="6.8" font-weight="700" fill="#38370D">अनु. 129</text><text x="464" y="65" font-size="6" fill="#655602">अभिलेख न्यायालय</text>
+                        <rect x="508" y="12" width="79" height="66" rx="6" fill="#E0F2FE" stroke="#0369A1"/><text x="547" y="33" font-size="8.6" font-weight="800" fill="#0369A1">SEAT</text><text x="547" y="49" font-size="6.8" font-weight="700" fill="#38370D">अनु. 130</text><text x="547" y="65" font-size="6.1" fill="#655602">दिल्ली सीट</text>
+                        <rect x="591" y="12" width="79" height="66" rx="6" fill="#38370D" stroke="#E1A837"/><text x="630" y="33" font-size="8.4" font-weight="800" fill="#FDE68A">OFFER</text><text x="630" y="49" font-size="6.8" font-weight="700" fill="#86EFAC">अनु. 131</text><text x="630" y="65" font-size="6" fill="#FAEED9">मूल क्षेत्राधिकार</text>
+                    </g>
+                </svg>
+            </div>
+            <!-- TABLE 1: SAARC TRICK TABLE -->
+            <div class="overflow-x-auto rounded-xl border-2 border-olive">
+                <table class="w-full text-xs text-left">
+                    <thead class="bg-dark text-gold">
+                        <tr><th class="p-2.5">अक्षर</th><th class="p-2.5">अनुच्छेद</th><th class="p-2.5">विषय (हिन्दी + English)</th></tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 bg-cream">
+                        <tr><td class="p-2 font-extrabold text-dark">SC</td><td class="p-2 font-bold">अनु. 124</td><td class="p-2">सर्वोच्च न्यायालय की स्थापना व गठन <span class="hi-term">(Supreme Court)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold text-dark">S</td><td class="p-2 font-bold">अनु. 125</td><td class="p-2">न्यायाधीशों के वेतन एवं भत्ते <span class="hi-term">(Salaries)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold text-dark">A</td><td class="p-2 font-bold">अनु. 126</td><td class="p-2">कार्यवाहक मुख्य न्यायाधीश <span class="hi-term">(Acting Chief Justice)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold text-dark">A</td><td class="p-2 font-bold">अनु. 127</td><td class="p-2">तदर्थ न्यायाधीशों की नियुक्ति <span class="hi-term">(Ad Hoc Judges)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold text-dark">R</td><td class="p-2 font-bold">अनु. 128</td><td class="p-2">सेवानिवृत्त न्यायाधीशों की उपस्थिति <span class="hi-term">(Retired Judges)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold text-dark">C</td><td class="p-2 font-bold">अनु. 129</td><td class="p-2">अभिलेख न्यायालय <span class="hi-term">(Court of Record)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold text-dark">Seat</td><td class="p-2 font-bold">अनु. 130</td><td class="p-2">दिल्ली एक सीट के रूप में <span class="hi-term">(Delhi as a Seat)</span></td></tr>
+                        <tr class="bg-gold/20"><td class="p-2 font-extrabold text-dark">Offer</td><td class="p-2 font-bold">अनु. 131</td><td class="p-2">मूल क्षेत्राधिकार <span class="hi-term">(Original Jurisdiction)</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 07: HIGH COURTS BASICS (ART 214–222) + SC vs HC TABLE -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग VI • अध्याय V • अनुच्छेद 214–222</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">उच्च न्यायालय (अनु. 214–222) एवं SC बनाम HC तुलना <span class="hi-term">(High Courts Basics)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>अनुच्छेद 214 — स्थापना:</strong> प्रत्येक राज्य में एक उच्च न्यायालय; वर्तमान में <strong class="quiz-item">25 उच्च न्यायालय</strong> हैं। <strong>दिल्ली</strong> एकमात्र केंद्र शासित प्रदेश है जिसका अपना स्वतंत्र HC है। <strong>जम्मू-कश्मीर और लद्दाख</strong> का साझा HC है। अरुणाचल, नागालैंड व मिज़ोरम → <strong>गुवाहाटी HC</strong>; गोवा → <strong>बॉम्बे HC</strong>।</p>
+                    <p>• <strong>अनुच्छेद 215:</strong> अभिलेख न्यायालय + अवमानना हेतु दंड की शक्ति। • <strong>अनुच्छेद 216:</strong> गठन (एक मुख्य न्यायाधीश + राष्ट्रपति द्वारा निर्धारित अन्य न्यायाधीश)।</p>
+                    <p>• <strong>अनुच्छेद 217(1):</strong> नियुक्ति <strong>राष्ट्रपति</strong> द्वारा — भारत के CJI, राज्य के राज्यपाल व संबंधित HC मुख्य न्यायाधीश के परामर्श के बाद <span class="hi-term">(Collegium)</span>।</p>
+                    <p>• <strong>अनुच्छेद 217(2) — अर्हताएँ:</strong> <strong>10 वर्ष</strong> HC में वकालत का अनुभव <em>या</em> <strong>10 वर्ष</strong> तक न्यायिक पद पर कार्य। <strong>नोट:</strong> <em>“प्रख्यात न्यायविद्” <span class="hi-term">(Distinguished Jurist)</span></em> का कोई प्रावधान नहीं (SC के विपरीत)।</p>
+                    <p>• <strong>अनुच्छेद 217(3):</strong> आयु विवाद में CJI के परामर्श के बाद राष्ट्रपति का निर्णय अंतिम (<strong class="quiz-item">15वां संशोधन, 1963</strong>)। अधिकतम आयु: <strong class="quiz-item">62 वर्ष</strong>। इस्तीफा: <strong>राष्ट्रपति</strong> को।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <p>• <strong>अनुच्छेद 218 — कुछ प्रावधानों का अनुप्रयोग:</strong> SC न्यायाधीशों की निष्कासन प्रक्रिया (<strong>न्यायाधीश जाँच अधिनियम, 1968</strong>) HC न्यायाधीशों पर भी लागू होती है।</p>
+                    <p>• <strong>अनुच्छेद 219 — शपथ/प्रतिज्ञान:</strong> HC के न्यायाधीश <strong class="quiz-item">राज्यपाल</strong> के समक्ष शपथ लेते हैं।</p>
+                    <p>• <strong>अनुच्छेद 220 — सेवानिवृत्ति के बाद प्रतिबंध:</strong> पूर्व न्यायाधीश <strong>सर्वोच्च न्यायालय</strong> और <strong>अन्य उच्च न्यायालयों</strong> को छोड़कर किसी भी न्यायालय में वकालत नहीं कर सकते।</p>
+                    <p class="p-2 rounded bg-gold/20 border border-dark font-bold"><strong>अनुच्छेद 221 (महत्वपूर्ण परीक्षा तथ्य):</strong> वेतन व भत्ते → <strong>राज्य की संचित निधि</strong> | पेंशन → <strong>भारत की संचित निधि</strong>। वेतन, भत्ते, छुट्टियाँ व पेंशन अधिकार <strong>संसद</strong> द्वारा निर्धारित किए जाते हैं।</p>
+                    <p>• <strong>अनुच्छेद 222 — स्थानांतरण <span class="hi-term">(Transfer)</span>:</strong> राष्ट्रपति मुख्य न्यायाधीश <span class="hi-term">(CJI)</span> से परामर्श के बाद HC न्यायाधीशों का स्थानांतरण कर सकते हैं।</p>
+                </div>
+            </div>
+            <!-- TABLE 2: SC vs HC MASTER COMPARISON -->
+            <div class="overflow-x-auto rounded-xl border-2 border-olive">
+                <table class="w-full text-xs text-left">
+                    <thead class="bg-dark text-gold">
+                        <tr><th class="p-2.5">मानदंड <span class="hi-term">(Parameter)</span></th><th class="p-2.5">सर्वोच्च न्यायालय <span class="hi-term">(SC)</span></th><th class="p-2.5">उच्च न्यायालय <span class="hi-term">(HC)</span></th></tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 bg-cream">
+                        <tr><td class="p-2 font-extrabold">प्रमुख अनुच्छेद</td><td class="p-2">भाग V: अनु. 124–147</td><td class="p-2">भाग VI: अनु. 214–231</td></tr>
+                        <tr><td class="p-2 font-extrabold">अधिकतम आयु</td><td class="p-2 font-bold">65 वर्ष</td><td class="p-2 font-bold">62 वर्ष</td></tr>
+                        <tr><td class="p-2 font-extrabold">प्रख्यात न्यायविद्</td><td class="p-2">हाँ — अनु. 124(3) में शामिल</td><td class="p-2">नहीं — अनु. 217(2) में नहीं</td></tr>
+                        <tr><td class="p-2 font-extrabold">शपथ <span class="hi-term">(Oath)</span></td><td class="p-2">राष्ट्रपति (अनु. 124(6))</td><td class="p-2">राज्यपाल (अनु. 219)</td></tr>
+                        <tr><td class="p-2 font-extrabold">त्यागपत्र <span class="hi-term">(Resignation)</span></td><td class="p-2">राष्ट्रपति</td><td class="p-2">राष्ट्रपति</td></tr>
+                        <tr><td class="p-2 font-extrabold">वेतन / पेंशन निधि</td><td class="p-2">वेतन व पेंशन दोनों: भारत की संचित निधि</td><td class="p-2 font-bold">वेतन: राज्य निधि • पेंशन: भारत की संचित निधि</td></tr>
+                        <tr><td class="p-2 font-extrabold">सेवानिवृत्ति के बाद वकालत</td><td class="p-2">भारत में किसी न्यायालय/प्राधिकरण में नहीं</td><td class="p-2">केवल SC एवं अन्य उच्च न्यायालयों में अनुमत</td></tr>
+                        <tr class="bg-gold/20"><td class="p-2 font-extrabold">रिट क्षेत्राधिकार</td><td class="p-2">अनु. 32 (केवल मौलिक अधिकार; मना नहीं)</td><td class="p-2">अनु. 226 (मौलिक + कानूनी; व्यापक व विवेकाधीन)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 08: ART 223–231, UTS, MILESTONES & NHRC TRICK -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">रिट, साझा HC एवं इतिहास • अनुच्छेद 223–231</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनु. 223–231, केंद्र शासित प्रदेश, ऐतिहासिक तथ्य एवं ‘NHRC AAO REST’</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 03: ART 224 ADDITIONAL VS ACTING JUDGES -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-user-plus text-gold"></i> आरेख 03 • अनुच्छेद 224 — अतिरिक्त न्यायाधीश बनाम कार्यवाहक न्यायाधीश (मुख्य न्यायाधीश के परामर्श से)</span>
+                <svg viewBox="0 0 680 96" class="pol-diagram-svg" role="img" aria-label="अनुच्छेद 224 अतिरिक्त न्यायाधीश अधिकतम 2 वर्ष बनाम कार्यवाहक न्यायाधीश अनुपस्थिति या रिक्ति">
+                    <rect x="0" y="0" width="680" height="96" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="318" height="72" rx="9" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="173" y="32" font-size="8.6" font-weight="800" fill="#0369A1">1. अतिरिक्त न्यायाधीश (Additional Judges)</text>
+                        <text x="173" y="50" font-size="7.1" font-weight="600" fill="#38370D">यदि उच्च न्यायालय का कार्यभार अस्थायी रूप से बढ़ जाए</text>
+                        <text x="173" y="68" font-size="7.4" font-weight="800" fill="#0369A1">राष्ट्रपति अधिकतम 2 वर्ष की अस्थायी अवधि हेतु नियुक्त करते हैं</text>
+
+                        <rect x="348" y="12" width="318" height="72" rx="9" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="507" y="32" font-size="8.6" font-weight="800" fill="#92400E">2. कार्यवाहक न्यायाधीश (Acting Judges)</text>
+                        <text x="507" y="50" font-size="7.1" font-weight="600" fill="#38370D">यदि कोई न्यायाधीश अनुपस्थित/असमर्थ हो या पद रिक्त हो</text>
+                        <text x="507" y="68" font-size="7.4" font-weight="800" fill="#92400E">राष्ट्रपति कार्यवाहक न्यायाधीश नियुक्त कर सकते हैं (CJI परामर्श)</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <p>• <strong>अनुच्छेद 223:</strong> कार्यवाहक मुख्य न्यायाधीश की नियुक्ति (राष्ट्रपति द्वारा — पद रिक्ति, अनुपस्थिति या असमर्थता)।</p>
+                    <p>• <strong>अनुच्छेद 224A:</strong> HC बैठकों में सेवानिवृत्त न्यायाधीशों की नियुक्ति — HC CJ द्वारा राष्ट्रपति की पूर्व सहमति व संबंधित व्यक्ति की सहमति से (<strong class="quiz-item">15वां संशोधन, 1963</strong>)।</p>
+                    <p>• <strong>अनुच्छेद 225 — अधिकार क्षेत्र:</strong> मूल (राजस्व, सांसदों व विधायकों के चुनाव विवाद), अपीलीय एवं रिट क्षेत्राधिकार।</p>
+                    <p>• <strong>अनुच्छेद 226 — रिट शक्ति:</strong> SC से <strong>व्यापक</strong> (कानूनी + मौलिक अधिकार); HC रिट जारी करने से <em>इंकार कर सकता है</em>, SC नहीं। <strong class="quiz-item">चंद्र कुमार मामला (1997):</strong> अनु. 226 व 227 की न्यायिक समीक्षा संविधान की <strong>मूल विशेषता</strong> है — न्यायाधिकरणों द्वारा समाप्त नहीं की जा सकती।</p>
+                    <p>• <strong>अनुच्छेद 227:</strong> अधीनस्थ न्यायालयों पर अधीक्षण व प्रशासनिक नियंत्रण। • <strong>अनुच्छेद 228:</strong> कुछ मामलों का HC को हस्तांतरण। • <strong>अनुच्छेद 229(1):</strong> अधिकारी व सेवक HC मुख्य न्यायाधीश द्वारा नियुक्त। • <strong>अनुच्छेद 230:</strong> UT तक अधिकार क्षेत्र विस्तार (संसद)। • <strong>अनुच्छेद 231:</strong> साझा HC (<strong>7वां संशोधन, 1956</strong>): महाराष्ट्र+गोवा (मुंबई), अरुणाचल+नागालैंड+मिज़ोरम+असम (गुवाहाटी)।</p>
+                </div>
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark space-y-1">
+                        <strong class="block">5 केंद्र शासित प्रदेश और उनके संबंधित उच्च न्यायालय <span class="hi-term">(UTs &amp; HCs)</span>:</strong>
+                        <p>1. अंडमान और निकोबार → <strong>कलकत्ता HC</strong><br>2. लक्षद्वीप → <strong>केरल HC</strong><br>3. पुडुचेरी → <strong>मद्रास HC</strong><br>4. दादरा-नगर हवेली एवं दमन-दीव → <strong>बॉम्बे (मुंबई) HC</strong><br>5. चंडीगढ़ → <strong>पंजाब और हरियाणा HC</strong></p>
+                    </div>
+                    <div class="sub-card p-3.5 rounded-xl bg-dark text-cream border-2 border-gold space-y-1">
+                        <strong class="text-gold block">उच्च न्यायालय के ऐतिहासिक तथ्य <span class="hi-term">(Historical HC Facts)</span></strong>
+                        <p>• <strong>प्रथम HC (1862):</strong> कलकत्ता HC (बॉम्बे व मद्रास भी 1862)।<br>• <strong>इलाहाबाद HC:</strong> भारत का चौथा सबसे पुराना HC — <strong>17 मार्च 1866</strong> को स्थापित।<br>• प्रथम महिला HC न्यायाधीश: <strong class="text-gold">न्यायमूर्ति अन्ना चांडी</strong> (केरल HC)।<br>• प्रथम महिला HC मुख्य न्यायाधीश: <strong class="text-gold">न्यायमूर्ति लीला सेठ</strong> (हिमाचल प्रदेश HC)।</p>
+                    </div>
+                </div>
+            </div>
+            <!-- DIAGRAM 04: TRICK NHRC AAO REST -->
+            <div class="pol-diagram-card mb-3">
+                <span class="pol-diagram-title"><i class="fa-solid fa-lightbulb text-gold"></i> आरेख 04 • ट्रिक अनु. 214–222: “NHRC AAO REST करो”</span>
+                <svg viewBox="0 0 680 86" class="pol-diagram-svg" role="img" aria-label="ट्रिक NHRC AAO REST करो अनुच्छेद 214 से 222">
+                    <rect x="0" y="0" width="680" height="86" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="8" y="13" width="62" height="60" rx="5" fill="#FAEED9" stroke="#8D7A02"/><text x="39" y="33" font-size="9.5" font-weight="800" fill="#655602">N</text><text x="39" y="48" font-size="5.8" fill="#38370D">No Art.</text><text x="39" y="61" font-size="5.5" fill="#655602">कोई नहीं</text>
+                        <rect x="74" y="13" width="62" height="60" rx="5" fill="#38370D" stroke="#E1A837"/><text x="105" y="33" font-size="9.5" font-weight="800" fill="#FDE68A">H</text><text x="105" y="48" font-size="6.4" font-weight="700" fill="#86EFAC">214</text><text x="105" y="61" font-size="5.6" fill="#FAEED9">उच्च न्याय.</text>
+                        <rect x="140" y="13" width="62" height="60" rx="5" fill="#E0F2FE" stroke="#0369A1"/><text x="171" y="33" font-size="9.5" font-weight="800" fill="#0369A1">R</text><text x="171" y="48" font-size="6.4" font-weight="700" fill="#38370D">215</text><text x="171" y="61" font-size="5.6" fill="#655602">अभिलेख</text>
+                        <rect x="206" y="13" width="62" height="60" rx="5" fill="#DCFCE7" stroke="#047857"/><text x="237" y="33" font-size="9.5" font-weight="800" fill="#047857">C</text><text x="237" y="48" font-size="6.4" font-weight="700" fill="#38370D">216</text><text x="237" y="61" font-size="5.7" fill="#655602">गठन</text>
+                        <rect x="272" y="13" width="62" height="60" rx="5" fill="#FEF3C7" stroke="#B45309"/><text x="303" y="33" font-size="9.5" font-weight="800" fill="#92400E">A</text><text x="303" y="48" font-size="6.4" font-weight="700" fill="#38370D">217</text><text x="303" y="61" font-size="5.7" fill="#655602">नियुक्ति</text>
+                        <rect x="338" y="13" width="62" height="60" rx="5" fill="#F3E8FF" stroke="#7C3AED"/><text x="369" y="33" font-size="9.5" font-weight="800" fill="#7C3AED">A</text><text x="369" y="48" font-size="6.4" font-weight="700" fill="#38370D">218</text><text x="369" y="61" font-size="5.6" fill="#655602">अनुप्रयोग</text>
+                        <rect x="404" y="13" width="62" height="60" rx="5" fill="#FEE2E2" stroke="#B91C1C"/><text x="435" y="33" font-size="9.5" font-weight="800" fill="#B91C1C">O</text><text x="435" y="48" font-size="6.4" font-weight="700" fill="#38370D">219</text><text x="435" y="61" font-size="5.7" fill="#655602">शपथ</text>
+                        <rect x="470" y="13" width="62" height="60" rx="5" fill="#E0F2FE" stroke="#0369A1"/><text x="501" y="33" font-size="9" font-weight="800" fill="#0369A1">Re</text><text x="501" y="48" font-size="6.4" font-weight="700" fill="#38370D">220</text><text x="501" y="61" font-size="5.7" fill="#655602">प्रतिबंध</text>
+                        <rect x="536" y="13" width="62" height="60" rx="5" fill="#DCFCE7" stroke="#047857"/><text x="567" y="33" font-size="9.5" font-weight="800" fill="#047857">S</text><text x="567" y="48" font-size="6.4" font-weight="700" fill="#38370D">221</text><text x="567" y="61" font-size="5.7" fill="#655602">वेतन</text>
+                        <rect x="602" y="13" width="69" height="60" rx="5" fill="#38370D" stroke="#E1A837"/><text x="636" y="33" font-size="9.5" font-weight="800" fill="#FDE68A">T</text><text x="636" y="48" font-size="6.4" font-weight="700" fill="#86EFAC">222</text><text x="636" y="61" font-size="5.6" fill="#FAEED9">स्थानांतरण</text>
+                    </g>
+                </svg>
+            </div>
+            <!-- TABLE 3: NHRC TRICK TABLE -->
+            <div class="overflow-x-auto rounded-xl border-2 border-olive">
+                <table class="w-full text-xs text-left">
+                    <thead class="bg-dark text-gold">
+                        <tr><th class="p-2.5">अक्षर</th><th class="p-2.5">अनुच्छेद</th><th class="p-2.5">विषय (हिन्दी + English)</th></tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 bg-cream">
+                        <tr><td class="p-2 font-extrabold">N</td><td class="p-2">कोई नहीं</td><td class="p-2">No Article <span class="hi-term">(स्मृति आरंभ)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold">H</td><td class="p-2 font-bold">अनु. 214</td><td class="p-2">उच्च न्यायालय <span class="hi-term">(High Court)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold">R</td><td class="p-2 font-bold">अनु. 215</td><td class="p-2">अभिलेख न्यायालय <span class="hi-term">(Court of Record)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold">C</td><td class="p-2 font-bold">अनु. 216</td><td class="p-2">गठन <span class="hi-term">(Constitution)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold">A</td><td class="p-2 font-bold">अनु. 217</td><td class="p-2">नियुक्ति <span class="hi-term">(Appointment)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold">A</td><td class="p-2 font-bold">अनु. 218</td><td class="p-2">कुछ प्रावधानों का अनुप्रयोग <span class="hi-term">(Application of certain provisions)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold">O</td><td class="p-2 font-bold">अनु. 219</td><td class="p-2">शपथ <span class="hi-term">(Oath)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold">Re</td><td class="p-2 font-bold">अनु. 220</td><td class="p-2">प्रतिबंध <span class="hi-term">(Restrictions)</span></td></tr>
+                        <tr><td class="p-2 font-extrabold">S</td><td class="p-2 font-bold">अनु. 221</td><td class="p-2">वेतन एवं भत्ते <span class="hi-term">(Salary)</span></td></tr>
+                        <tr class="bg-gold/20"><td class="p-2 font-extrabold">T</td><td class="p-2 font-bold">अनु. 222</td><td class="p-2">स्थानांतरण <span class="hi-term">(Transfer)</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 09: SUBORDINATE COURTS (ART 232–241) -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">जिला न्यायपालिका • अनुच्छेद 232–236 एवं 241</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अधीनस्थ न्यायालय <span class="hi-term">(Subordinate Courts)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>अनुच्छेद 232 (निरस्त):</strong> संघीय न्यायालय को मामलों का हस्तांतरण — <strong>7वें संविधान संशोधन अधिनियम, 1956</strong> द्वारा निरस्त।</p>
+                    <p>• <strong>अनुच्छेद 233(1) — जिला न्यायाधीश की नियुक्ति:</strong> उच्च न्यायालय के परामर्श से राज्य के <strong>राज्यपाल</strong> द्वारा।</p>
+                    <p>• <strong>अनुच्छेद 233(2):</strong> गैर-सेवा अभ्यर्थी कम-से-कम <strong class="quiz-item">7 वर्ष</strong> तक अधिवक्ता/प्लीडर रहा हो और HC द्वारा अनुशंसित हो (न्यायिक समीक्षा HC द्वारा)।</p>
+                    <p>• <strong>अनुच्छेद 233(3):</strong> जिला न्यायाधीश जिले में सर्वोच्च न्यायिक प्राधिकारी होता है (मूल व अपीलीय दोनों दीवानी क्षेत्राधिकार)।</p>
+                    <p>• <strong>अनुच्छेद 233A:</strong> <strong class="quiz-item">20वें संशोधन अधिनियम, 1966</strong> द्वारा जोड़ा गया — जिला न्यायाधीशों की अनियमित नियुक्तियों, पदस्थापनाओं <span class="hi-term">(postings)</span> व पदोन्नतियों <span class="hi-term">(promotions)</span> को वैध बनाना।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <p>• <strong>अनुच्छेद 234:</strong> न्यायिक सेवा में जिला न्यायाधीशों के अलावा अन्य व्यक्तियों की भर्ती राज्य के <strong>राज्यपाल</strong> द्वारा।</p>
+                    <p>• <strong>अनुच्छेद 235 — नियंत्रण:</strong> अधीनस्थ न्यायालयों पर HC का नियंत्रण। सत्र/अतिरिक्त सत्र न्यायाधीश द्वारा सुनाए गए <strong>मृत्युदंड</strong> की HC द्वारा अनिवार्य पुष्टि आवश्यक है — <strong class="quiz-item">CrPC 1973 की धारा 366</strong> (अब <strong>BNSS 2023 की धारा 407</strong>)।</p>
+                    <p>• <strong>अनुच्छेद 236 — अर्थ:</strong> दीवानी/सिविल मामले → <strong>जिला न्यायाधीश <span class="hi-term">(District Judge)</span></strong> | आपराधिक मामले → <strong>सत्र न्यायाधीश <span class="hi-term">(Sessions Judge)</span></strong>।</p>
+                    <p>• <strong>अनुच्छेद 241 — UT के लिए अलग HC:</strong> संसद किसी केंद्र शासित प्रदेश हेतु अलग उच्च न्यायालय स्थापित कर सकती है या किसी स्थानीय न्यायालय को HC नामित कर सकती है।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 10: FAMILY COURTS, SMALL CAUSES & LOK ADALAT -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">विशेष एवं वैकल्पिक न्याय तंत्र <span class="hi-term">(Special &amp; ADR Courts)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">पारिवारिक न्यायालय (1984), लघु वाद (1887) एवं लोक अदालतें (1987)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-blue-700 space-y-1.5">
+                    <strong>पारिवारिक न्यायालय अधिनियम, 1984</strong>
+                    <p>• 1984 का अधिनियम संख्या 66 (<strong>14 सितंबर, 1984</strong> को अधिनियमित)।<br>• <strong>10 लाख (1 मिलियन)</strong> से अधिक आबादी वाले शहरों में विवाह व पारिवारिक विवादों में सुलह और त्वरित निपटारे हेतु।<br>• आदेश के विरुद्ध अपील <strong>उच्च न्यायालय की 2 या अधिक न्यायाधीशों की पीठ</strong> सुनती है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-amber-600 space-y-1.5">
+                    <strong>लघु वाद न्यायालय <span class="hi-term">(Small Causes Courts)</span></strong>
+                    <p>• साधारण धन के दावे, छोटे किराए के विवाद व संविदात्मक मामले संभालते हैं।<br>• डिक्री व आदेश सामान्यतः अंतिम होते हैं लेकिन <strong>उच्च न्यायालय के पुनरीक्षण <span class="hi-term">(Revision)</span></strong> के अधीन।<br>• <strong>प्रांतीय लघु वाद न्यायालय अधिनियम, 1887</strong> द्वारा शासित।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-t-emerald-700 space-y-1.5">
+                    <strong>लोक अदालतें <span class="hi-term">(ADR • अनौपचारिक न्यायिक प्रणाली)</span></strong>
+                    <p>• <strong>कानूनी सेवा प्राधिकरण अधिनियम, 1987</strong> के तहत स्थापित; <strong class="quiz-item">9 नवंबर, 1995</strong> को लागू। प्राचीन भारतीय विवाद समाधान से प्रेरित।<br>• <strong>कोई अदालती शुल्क नहीं</strong> (पूर्व में भुगतान शुल्क सुलह पर वापस)। निर्णय अंतिम, बाध्यकारी, दीवानी डिक्री का दर्जा व <strong>गैर-अपीलीय</strong>।<br>• <strong>तलाक</strong> व <strong>अशमनीय आपराधिक मामलों</strong> का निपटारा नहीं। <strong>स्थायी लोक अदालत</strong> मौद्रिक सीमा: <strong class="quiz-item">₹1 करोड़</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: PIL, TRIBUNALS (PART XIV-A) & CAT -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग XIV-A • अनुच्छेद 323A एवं 323B</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">जनहित याचिका (PIL), न्यायाधिकरण एवं CAT <span class="hi-term">(Tribunals)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 05: INTEGRATED PYRAMID + PART XIV-A -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-layer-group text-gold"></i> आरेख 05 • एकीकृत न्यायिक पदानुक्रम एवं भाग XIV-A न्यायाधिकरण</span>
+                <svg viewBox="0 0 680 112" class="pol-diagram-svg" role="img" aria-label="सर्वोच्च न्यायालय अनु 124, 25 उच्च न्यायालय अनु 214, अधीनस्थ न्यायालय अनु 233-235 एवं न्यायाधिकरण 323A CAT व 323B">
+                    <rect x="0" y="0" width="680" height="112" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="135" y="10" width="180" height="27" rx="6" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="225" y="28" font-size="8" font-weight="800" fill="#FDE68A">सर्वोच्च न्यायालय (अनु. 124)</text>
+                        <rect x="82" y="43" width="286" height="27" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/><text x="225" y="61" font-size="7.8" font-weight="800" fill="#0369A1">25 उच्च न्यायालय (अनु. 214 • रिट 226)</text>
+                        <rect x="26" y="76" width="398" height="26" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.4"/><text x="225" y="93" font-size="7.4" font-weight="800" fill="#047857">अधीनस्थ न्यायालय (जिला / सत्र / मुंसिफ • अनु. 233–235)</text>
+                        <rect x="444" y="13" width="222" height="40" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/><text x="555" y="30" font-size="7.6" font-weight="800" fill="#92400E">भाग XIV-A न्यायाधिकरण (42वां CA)</text><text x="555" y="45" font-size="6.4" font-weight="600" fill="#38370D">323A (CAT 1985) • 323B (अन्य)</text>
+                        <rect x="444" y="61" width="222" height="40" rx="7" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.4"/><text x="555" y="78" font-size="7.6" font-weight="800" fill="#7C3AED">वैकल्पिक एवं विशेष न्यायालय</text><text x="555" y="93" font-size="6.4" font-weight="600" fill="#38370D">लोक अदालत • पारिवारिक • लघु वाद</text>
+                        <path d="M444,33 C425,33 392,56 368,56" stroke="#B91C1C" stroke-width="1.4" stroke-dasharray="3,2" fill="none"/>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">जनहित याचिका <span class="hi-term">(Public Interest Litigation / PIL)</span></strong>
+                    <p>• 1980 के दशक में <strong class="quiz-item">न्यायमूर्ति पी. एन. भगवती</strong> एवं <strong class="quiz-item">वी. आर. कृष्णा अय्यर</strong> द्वारा शुरू।</p>
+                    <p>• <strong>लोकस स्टैंडाई <span class="hi-term">(Locus Standi)</span></strong> लैटिन शब्द = <em>“सुने जाने का अधिकार / अदालत जाने का अधिकार”</em> — PIL इसे उदार करती है ताकि कोई भी सार्वजनिक भावना से प्रेरित व्यक्ति मामला दर्ज कर सके।</p>
+                    <p>• <strong>एस.पी. गुप्ता बनाम भारत संघ (1981):</strong> PIL की नींव रखी। उद्देश्य: गरीबों, वंचितों व अनपढ़ों तक न्याय तथा सरकारी जवाबदेही।</p>
+                    <p>• सीधे <strong>SC (अनु. 32)</strong> या <strong>HC (अनु. 226)</strong> में दायर की जा सकती है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1.5">
+                    <strong class="text-dark block">न्यायाधिकरण <span class="hi-term">(Tribunals — अर्ध-न्यायिक निकाय)</span> एवं CAT</strong>
+                    <p>• <strong>मूल संविधान का हिस्सा नहीं थे;</strong> <strong class="quiz-item">42वें संविधान संशोधन (1976)</strong> (<strong>सरदार स्वर्ण सिंह समिति</strong> की सिफारिश) द्वारा <strong>भाग XIV-A</strong> जोड़ा गया।</p>
+                    <p>• <strong>अनुच्छेद 323A — प्रशासनिक न्यायाधिकरण:</strong> केवल <strong>संसद</strong> को लोक सेवकों की भर्ती व सेवा शर्तों हेतु न्यायाधिकरण बनाने की शक्ति। <strong>केंद्रीय प्रशासनिक न्यायाधिकरण <span class="hi-term">(CAT)</span>:</strong> <strong>प्रशासनिक न्यायाधिकरण अधिनियम, 1985</strong> के तहत कार्यरत।</p>
+                    <p>• <strong>अनुच्छेद 323B — अन्य मामले:</strong> संसद <em>व</em> राज्य विधानमंडल — कराधान, विदेशी मुद्रा, औद्योगिक/श्रम विवाद, भूमि सुधार, चुनाव और किराया/किराएदारी।</p>
+                    <p class="p-2 rounded bg-gold/20 text-xs font-bold"><strong>एल. चंद्र कुमार मामला (1997):</strong> 323A/323B न्यायाधिकरण HC के विकल्प नहीं हैं — इनके निर्णय HC की <strong>न्यायिक समीक्षा</strong> के अधीन हैं।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 12: 5 RAPID-FIRE HIGH-YIELD FACTS -->
+        <section id="topic-12" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">12</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">परीक्षा हेतु स्वर्णिम तथ्य <span class="hi-term">(Exam Goldmine)</span></span><h2 class="text-xl md:text-2xl font-extrabold text-dark">5 महत्वपूर्ण तथ्य एवं उपचारात्मक याचिका <span class="hi-term">(Curative Petition)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>1. ‘न्यायिक सक्रियता’ शब्द:</strong> सबसे पहले <strong class="quiz-item">आर्थर श्लेसिंगर जूनियर</strong> <span class="hi-term">(Arthur Schlesinger Jr.)</span> द्वारा उपयोग किया गया।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>2. न्यायमूर्ति बी. आर. गवई (52वें CJI):</strong> SC में पदोन्नति से पूर्व <strong>बॉम्बे उच्च न्यायालय</strong> के न्यायाधीश रहे थे।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>3. मुंसिफ का न्यायालय <span class="hi-term">(Court of Munsiff)</span>:</strong> <em>सिविल न्यायाधीश (कनिष्ठ खंड)</em> — कम वित्तीय दावों वाले दीवानी मामले।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>4. दिल्ली HC एवं हिमाचल प्रदेश:</strong> दिल्ली HC का क्षेत्राधिकार हिमाचल प्रदेश UT पर <strong class="quiz-item">25 जनवरी, 1971</strong> तक रहा।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-dark text-cream border-2 border-gold md:col-span-2"><strong>5. उपचारात्मक याचिका <span class="hi-term">(Curative Petition — <span class="quiz-item">रूपा अशोक हुर्रा बनाम अशोक हुर्रा, 2002</span>)</span>:</strong> न्याय के घोर हनन को रोकने हेतु अंतिम कानूनी उपाय — <em>समीक्षा याचिका खारिज होने के बाद भी</em> न्यायालय फैसले पर पुनर्विचार कर सकता है।</div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="practice-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अभ्यास परीक्षा</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> SSC PYQ इंटरएक्टिव क्विज़ (30 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय राजव्यवस्था • भारत के न्यायालय (SC, HC, अधीनस्थ न्यायालय एवं न्यायाधिकरण) — हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">12 मॉड्यूल • 5 वेक्टर आरेख • 3 तालिकाएँ • 30 PYQ प्रश्न</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. भारत के सर्वोच्च न्यायालय की पहली बैठक कब हुई थी?", options: ["26 जनवरी 1950", "28 जनवरी 1950", "15 अगस्त 1947", "1 अक्टूबर 1937"], answer: 1, exp: "SC ने संघीय न्यायालय (1937, GoI अधिनियम 1935) व प्रिवी काउंसिल का स्थान लिया; पहली बैठक 28 जनवरी 1950 को हुई।" },
+            { q: "2. सर्वोच्च न्यायालय की मूल बनाम वर्तमान अधिकतम स्वीकृत न्यायाधीश संख्या (अनु. 124(1)):", options: ["1+7=8 व 1+33=34", "1+6=7 व 1+30=31", "1+8=9 व 1+33=34", "1+7=8 व 1+37=38"], answer: 0, exp: "संख्या बढ़ाने हेतु संसद कानून पर्याप्त है; घटाने हेतु संविधान संशोधन आवश्यक है।" },
+            { q: "3. भारत के सबसे लंबे व सबसे छोटे कार्यकाल वाले मुख्य न्यायाधीश (CJI) क्रमशः थे:", options: ["H.J. कानिया व B.R. गवई", "Y.V. चंद्रचूड़ व K.N. सिंह", "K.N. सिंह व Y.V. चंद्रचूड़", "H.R. खन्ना व Y.V. चंद्रचूड़"], answer: 1, exp: "सबसे लंबा कार्यकाल: न्यायमूर्ति Y. V. चंद्रचूड़; सबसे छोटा: न्यायमूर्ति K. N. सिंह।" },
+            { q: "4. ADM जबलपुर बनाम शिवकांत शुक्ला (1976) में असहमति दर्ज कराने वाले एकमात्र न्यायाधीश:", options: ["न्यायमूर्ति P.N. भगवती", "न्यायमूर्ति H.R. खन्ना", "न्यायमूर्ति V.R. कृष्णा अय्यर", "न्यायमूर्ति Y.V. चंद्रचूड़"], answer: 1, exp: "4:1 बहुमत से अनु. 21 निलंबन माना गया; 44वें संशोधन (1978) ने अनु. 20 व 21 को कभी निलंबित न होने योग्य बनाया।" },
+            { q: "5. किस न्यायाधीश मामले ने 99वें संशोधन (NJAC, अनु. 124A) को रद्द कर कॉलेजियम बहाल किया?", options: ["प्रथम (1982)", "द्वितीय (1993)", "तृतीय (1998)", "चतुर्थ (2015)"], answer: 3, exp: "द्वितीय में CJI+2, तृतीय में CJI+4, और चतुर्थ (2015) में NJAC निरस्त।" },
+            { q: "6. स्वतंत्र न्यायपालिका की सिफारिश करने वाली सप्रू समिति (1944–45) के अध्यक्ष थे:", options: ["सरदार स्वर्ण सिंह", "सर तेज बहादुर सप्रू", "B.R. आंबेडकर", "K.M. मुंशी"], answer: 1, exp: "सप्रू समिति की अध्यक्षता सर तेज बहादुर सप्रू ने की थी।" },
+            { q: "7. कौन-सी योग्यता केवल सर्वोच्च न्यायालय हेतु है (उच्च न्यायालय के लिए नहीं)?", options: ["10 वर्ष HC अधिवक्ता", "भारत का नागरिक", "प्रतिष्ठित न्यायविद्", "10 वर्ष न्यायिक पद"], answer: 2, exp: "अनु. 124(3) में 'प्रतिष्ठित न्यायविद्' शामिल है, अनु. 217(2) में नहीं।" },
+            { q: "8. न्यायाधीश (जाँच) अधिनियम, 1968 के तहत निष्कासन प्रस्ताव पर कितने हस्ताक्षर आवश्यक हैं?", options: ["25 RS / 50 LS", "50 RS / 100 LS", "100 RS / 50 LS", "50 RS / 50 LS"], answer: 1, exp: "राज्यसभा के 50 या लोकसभा के 100 सदस्य; इसके बाद 3-सदस्यीय जाँच समिति व विशेष बहुमत।" },
+            { q: "9. 1991 में महाभियोग कार्यवाही का सामना करने वाले पहले SC न्यायाधीश कौन थे?", options: ["न्यायमूर्ति H.R. खन्ना", "न्यायमूर्ति वी. रामास्वामी", "न्यायमूर्ति K.N. सिंह", "न्यायमूर्ति B.R. गवई"], answer: 1, exp: "1991 में प्रस्ताव शुरू हुआ था; आज तक किसी SC न्यायाधीश को हटाया नहीं गया।" },
+            { q: "10. सर्वोच्च न्यायालय के न्यायाधीश एवं मुख्य न्यायाधीश (CJI) का वर्तमान मासिक वेतन (अनु. 125):", options: ["₹2.25 लाख व ₹2.50 लाख", "₹2.50 लाख व ₹2.80 लाख", "₹2.80 लाख व ₹3.00 लाख", "₹2.00 लाख व ₹2.50 लाख"], answer: 1, exp: "भारत की संचित निधि पर भारित व्यय; कार्यकाल में कोई अलाभकारी परिवर्तन नहीं।" },
+            { q: "11. प्रथम महिला SC न्यायाधीश एवं सितंबर 2027 में संभावित पहली महिला CJI क्रमशः:", options: ["अन्ना चांडी व लीला सेठ", "फातिमा बीवी (1989) व B.V. नागरत्ना", "लीला सेठ व फातिमा बीवी", "B.V. नागरत्ना व अन्ना चांडी"], answer: 1, exp: "प्रथम महिला SC जज: फातिमा बीवी (1989); संभावित प्रथम महिला CJI: बी. वी. नागरत्ना।" },
+            { q: "12. सर्वोच्च न्यायालय में तदर्थ न्यायाधीशों (Ad Hoc Judges) की नियुक्ति किस अनुच्छेद में है?", options: ["अनुच्छेद 126", "अनुच्छेद 127", "अनुच्छेद 128", "अनुच्छेद 129"], answer: 1, exp: "126 कार्यवाहक CJI, 127 तदर्थ न्यायाधीश, 128 सेवानिवृत्त, 129 अभिलेख न्यायालय।" },
+            { q: "13. निम्न में से कौन-सा विषय अनुच्छेद 131 (अनन्य मूल क्षेत्राधिकार) में शामिल नहीं है?", options: ["भारत सरकार बनाम 2 राज्य", "राज्य बनाम राज्य", "अंतर-राज्यीय जल विवाद", "संघीय विवाद"], answer: 2, exp: "बाहर रखे गए विषय: संविधान-पूर्व संधियाँ, अंतर-राज्यीय जल विवाद एवं वित्त आयोग के मामले।" },
+            { q: "14. अनुच्छेद 131A (42वां संशोधन 1976) किस संशोधन द्वारा निरस्त किया गया?", options: ["43वां CA, 1977", "44वां CA, 1978", "52वां CA, 1985", "99वां CA, 2014"], answer: 0, exp: "43वें संशोधन (1977) ने 131A निरस्त किया; 44वें (1978) ने 134A जोड़ा।" },
+            { q: "15. विशेष अनुमति याचिका (अनुच्छेद 136 / SLP) किसके निर्णयों के विरुद्ध दायर नहीं की जा सकती?", options: ["उच्च न्यायालय", "न्यायाधिकरण", "सैन्य न्यायाधिकरण / कोर्ट-मार्शल", "दीवानी न्यायालय"], answer: 2, exp: "सशस्त्र बल न्यायालयों/सैन्य न्यायाधिकरणों को इससे छूट है।" },
+            { q: "16. न्यायिक समीक्षा (अनु. 137, अमेरिका से) को तीन श्रेणियों में किसने वर्गीकृत किया?", options: ["न्यायमूर्ति H.R. खन्ना", "न्यायमूर्ति सैयद शाह मोहम्मद कादरी", "न्यायमूर्ति P.N. भगवती", "आर्थर श्लेसिंगर जूनियर"], answer: 1, exp: "संवैधानिक संशोधन, विधान/अधीनस्थ विधान, और प्रशासनिक कार्रवाई।" },
+            { q: "17. 42वें संशोधन (1976) द्वारा किस अनुच्छेद में HC से SC में केस स्थानांतरण शक्ति जोड़ी गई?", options: ["अनुच्छेद 138", "अनुच्छेद 139", "अनुच्छेद 139A", "अनुच्छेद 140"], answer: 2, exp: "अनु. 139A (42वां CA 1976); अनु. 142 = पूर्ण न्याय।" },
+            { q: "18. सलाहकार क्षेत्राधिकार (अनुच्छेद 143) किस देश के संविधान से लिया गया है?", options: ["अमेरिका", "कनाडा", "ब्रिटेन", "ऑस्ट्रेलिया"], answer: 1, exp: "कनाडा से; पूर्व-संवैधानिक मामलों में सलाह अनिवार्य है, पर राष्ट्रपति पर बाध्यकारी नहीं।" },
+            { q: "19. ट्रिक 'SC ने SAARC countries को SEAT OFFER करी' में 'SEAT' किस अनुच्छेद से संबंधित है?", options: ["अनु. 129 (अभिलेख)", "अनु. 130 (दिल्ली सीट)", "अनु. 131 (मूल अधिकार क्षेत्र)", "अनु. 125 (वेतन)"], answer: 1, exp: "124 SC, 125 S, 126 A, 127 A, 128 R, 129 C, 130 Seat, 131 Offer।" },
+            { q: "20. भारत में वर्तमान में कितने HC हैं तथा एकमात्र स्वतंत्र HC वाला केंद्र शासित प्रदेश कौन-सा है?", options: ["24 व चंडीगढ़", "25 व दिल्ली", "26 व पुडुचेरी", "25 व जम्मू-कश्मीर"], answer: 1, exp: "25 उच्च न्यायालय; दिल्ली का अपना स्वतंत्र HC है (J&K व लद्दाख का साझा)।" },
+            { q: "21. HC न्यायाधीश को शपथ ___ दिलाते हैं और वे अपना इस्तीफा ___ को सौंपते हैं:", options: ["राष्ट्रपति व राज्यपाल", "राज्यपाल व राष्ट्रपति", "CJI व राज्यपाल", "CM व राष्ट्रपति"], answer: 1, exp: "अनु. 219 शपथ राज्यपाल के समक्ष; इस्तीफा राष्ट्रपति को; अधिकतम आयु 62 वर्ष।" },
+            { q: "22. अनुच्छेद 221 के तहत HC न्यायाधीशों का वेतन ___ निधि से और पेंशन ___ निधि से दी जाती है:", options: ["भारत व राज्य", "राज्य व भारत", "राज्य व राज्य", "भारत व भारत"], answer: 1, exp: "वेतन/भत्ते राज्य की संचित निधि से और पेंशन भारत की संचित निधि से।" },
+            { q: "23. अनुच्छेद 224 के तहत अतिरिक्त न्यायाधीशों की नियुक्ति की अधिकतम अस्थायी अवधि है:", options: ["1 वर्ष", "2 वर्ष", "3 वर्ष", "5 वर्ष"], answer: 1, exp: "अधिकतम 2 वर्ष (मुख्य न्यायाधीश के परामर्श से); अनु. 224A सेवानिवृत्त न्यायाधीश।" },
+            { q: "24. भारत की पहली महिला HC न्यायाधीश व पहली महिला HC मुख्य न्यायाधीश क्रमशः:", options: ["फातिमा बीवी व लीला सेठ", "अन्ना चांडी व लीला सेठ", "लीला सेठ व अन्ना चांडी", "अन्ना चांडी व B.V. नागरत्ना"], answer: 1, exp: "अन्ना चांडी (केरल HC) और लीला सेठ (हिमाचल प्रदेश HC)।" },
+            { q: "25. किस संशोधन द्वारा जिला न्यायाधीशों की अनियमित नियुक्तियों को वैध करने हेतु अनु. 233A जोड़ा गया?", options: ["7वां CA, 1956", "15वां CA, 1963", "20वां CA, 1966", "42वां CA, 1976"], answer: 2, exp: "20वां संविधान संशोधन, 1966; अनु. 233(2) में न्यूनतम 7 वर्ष वकालत आवश्यक।" },
+            { q: "26. सत्र न्यायाधीश द्वारा सुनाए गए मृत्युदंड की HC द्वारा अनिवार्य पुष्टि किस धारा के तहत होती है?", options: ["अनु. 233A", "CrPC धारा 366 (BNSS 407)", "अनु. 241", "विधिक सेवा अधिनियम 1987"], answer: 1, exp: "CrPC 1973 की धारा 366 (अब भारतीय नागरिक सुरक्षा संहिता - BNSS 2023 की धारा 407)।" },
+            { q: "27. पारिवारिक न्यायालय अधिनियम, 1984 कितनी आबादी वाले शहरों पर लागू है व अपील कहाँ होती है?", options: ["5 लाख • जिला न्यायालय", "10 लाख+ • HC की 2+ जज पीठ", "20 लाख • SC", "10 लाख • सत्र न्यायाधीश"], answer: 1, exp: "14 सितंबर 1984 को अधिनियमित; HC में 2 या अधिक न्यायाधीशों की पीठ।" },
+            { q: "28. लोक अदालतें कब लागू हुईं व स्थायी लोक अदालत की मौद्रिक सीमा कितनी है?", options: ["9 नवंबर 1995 व ₹1 करोड़", "14 सितंबर 1984 व ₹50 लाख", "25 जनवरी 1971 व ₹1 करोड़", "1 जनवरी 1987 व ₹25 लाख"], answer: 0, exp: "कानूनी सेवा प्राधिकरण अधिनियम 1987; कोई शुल्क नहीं; तलाक व अशमनीय अपराध बाहर।" },
+            { q: "29. लोकस स्टैंडाई को उदार बनाकर भारत में PIL की नींव किस ऐतिहासिक केस ने रखी?", options: ["रूपा अशोक हुर्रा (2002)", "S.P. गुप्ता बनाम भारत संघ (1981)", "ADM जबलपुर (1976)", "विशाखा (1997)"], answer: 1, exp: "प्रवर्तक: न्यायमूर्ति P.N. भगवती व V.R. कृष्णा अय्यर; अनु. 32 / अनु. 226।" },
+            { q: "30. उपचारात्मक याचिका किस केस से आई तथा 'न्यायिक सक्रियता' शब्द सबसे पहले किसने दिया?", options: ["रूपा अशोक हुर्रा (2002) व आर्थर श्लेसिंगर जूनियर", "चंद्र कुमार (1997) व K.N. सिंह", "विशाखा (1997) व P.N. भगवती", "S.P. गुप्ता (1981) व सप्रू"], answer: 0, exp: "रूपा अशोक हुर्रा बनाम अशोक हुर्रा (2002) तथा आर्थर श्लेसिंगर जूनियर।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_courts_in_india_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#practice-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Courts_in_India_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>

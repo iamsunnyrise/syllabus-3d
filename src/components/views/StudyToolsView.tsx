@@ -1434,6 +1434,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 12 • Master Notes',
     chapterTag: 'Polity Masterclass',
     htmlFile: '/study-tools-ga/polity/courts_in_india.html',
+    htmlFileHi: '/study-tools-ga/polity/courts_in_india_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/courts-in-india.jpg',
     quizAnchor: '#practice-quiz',
