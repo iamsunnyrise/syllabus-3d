@@ -2330,6 +2330,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const [idiomSetsViewMode, setIdiomSetsViewMode] = useState<'cards' | 'exam'>('cards');
   const [owsViewMode, setOwsViewMode] = useState<'cards' | 'exam'>('cards');
   const [owsStatusFilter, setOwsStatusFilter] = useState<'all' | 'unmastered' | 'mastered' | 'starred'>('all');
+  const [idiomStatusFilter, setIdiomStatusFilter] = useState<'all' | 'unmastered' | 'mastered' | 'starred'>('all');
   const [coreViewMode, setCoreViewMode] = useState<'cards' | 'exam'>('cards');
   const [activeLevel, setActiveLevel] = useState<VocabLevel>('level-1');
   const [activeSet, setActiveSet] = useState<string>('set-01');
@@ -2361,6 +2362,14 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
   const [starredOwsIds, setStarredOwsIds] = useState<Set<string>>(() => {
     try {
       const saved = localStorage.getItem('syllabus3d_starred_ows');
+      return saved ? new Set(JSON.parse(saved)) : new Set();
+    } catch {
+      return new Set();
+    }
+  });
+  const [starredIdiomIds, setStarredIdiomIds] = useState<Set<string>>(() => {
+    try {
+      const saved = localStorage.getItem('syllabus3d_starred_idioms');
       return saved ? new Set(JSON.parse(saved)) : new Set();
     } catch {
       return new Set();
@@ -2532,6 +2541,51 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
     return count;
   }, [allOwsItems, starredOwsIds]);
 
+  const allIdiomItems = useMemo(() => {
+    return DEFAULT_VOCAB_DATA.filter(item => item.type === 'idiom');
+  }, []);
+
+  const activeIdiomSetItems = useMemo(() => {
+    return allIdiomItems.filter(item => item.level === activeLevel && item.set === activeSet);
+  }, [allIdiomItems, activeLevel, activeSet]);
+
+  const idiomScopeItems = useMemo(() => {
+    const q = vocabSearch.toLowerCase().trim();
+    if (!q) return activeIdiomSetItems;
+    return allIdiomItems.filter(item =>
+      item.word.toLowerCase().includes(q) ||
+      item.hindi.toLowerCase().includes(q) ||
+      item.meaning.toLowerCase().includes(q) ||
+      item.partOfSpeech.toLowerCase().includes(q) ||
+      (item.collocation && item.collocation.toLowerCase().includes(q)) ||
+      (item.derivatives && item.derivatives.toLowerCase().includes(q)) ||
+      item.synonyms.some(s => s.toLowerCase().includes(q))
+    );
+  }, [allIdiomItems, activeIdiomSetItems, vocabSearch]);
+
+  const idiomFilterCounts = useMemo(() => {
+    let mastered = 0;
+    let starred = 0;
+    for (const item of idiomScopeItems) {
+      if (masteredVocabIds.has(item.id)) mastered++;
+      if (starredIdiomIds.has(item.id)) starred++;
+    }
+    return {
+      all: idiomScopeItems.length,
+      unmastered: idiomScopeItems.length - mastered,
+      mastered,
+      starred
+    };
+  }, [idiomScopeItems, masteredVocabIds, starredIdiomIds]);
+
+  const totalStarredIdiomCount = useMemo(() => {
+    let count = 0;
+    for (const item of allIdiomItems) {
+      if (starredIdiomIds.has(item.id)) count++;
+    }
+    return count;
+  }, [allIdiomItems, starredIdiomIds]);
+
   const filteredVocab = useMemo(() => {
     if (vocabSubTab === 'ows') {
       return owsScopeItems.filter(item => {
@@ -2541,13 +2595,18 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
         return true;
       });
     }
+    if (vocabSubTab === 'idioms') {
+      return idiomScopeItems.filter(item => {
+        if (idiomStatusFilter === 'unmastered' && masteredVocabIds.has(item.id)) return false;
+        if (idiomStatusFilter === 'mastered' && !masteredVocabIds.has(item.id)) return false;
+        if (idiomStatusFilter === 'starred' && !starredIdiomIds.has(item.id)) return false;
+        return true;
+      });
+    }
     const q = vocabSearch.toLowerCase().trim();
     return DEFAULT_VOCAB_DATA.filter(item => {
       if (vocabSubTab === 'roots') {
         if (item.type !== 'root') return false;
-        if (!q && (item.level !== activeLevel || item.set !== activeSet)) return false;
-      } else if (vocabSubTab === 'idioms') {
-        if (item.type !== 'idiom') return false;
         if (!q && (item.level !== activeLevel || item.set !== activeSet)) return false;
       } else {
         // vocabSubTab === 'core'
@@ -2570,15 +2629,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
         (item.derivatives && item.derivatives.toLowerCase().includes(q)) ||
         item.synonyms.some(s => s.toLowerCase().includes(q));
     });
-  }, [vocabSearch, vocabTypeFilter, vocabSubTab, activeLevel, activeSet, owsScopeItems, owsStatusFilter, masteredVocabIds, starredOwsIds]);
-
-  const allIdiomItems = useMemo(() => {
-    return DEFAULT_VOCAB_DATA.filter(item => item.type === 'idiom');
-  }, []);
-
-  const activeIdiomSetItems = useMemo(() => {
-    return allIdiomItems.filter(item => item.level === activeLevel && item.set === activeSet);
-  }, [allIdiomItems, activeLevel, activeSet]);
+  }, [vocabSearch, vocabTypeFilter, vocabSubTab, activeLevel, activeSet, owsScopeItems, owsStatusFilter, idiomScopeItems, idiomStatusFilter, masteredVocabIds, starredOwsIds, starredIdiomIds]);
 
   const allCoreWords = useMemo(() => {
     return DEFAULT_VOCAB_DATA.filter(item => item.type === 'word');
@@ -2662,6 +2713,20 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
       else next.add(id);
       try {
         localStorage.setItem('syllabus3d_starred_ows', JSON.stringify([...next]));
+      } catch {}
+      return next;
+    });
+  };
+
+  const toggleStarredIdiom = (id: string) => {
+    soundManager.playClick();
+    haptics.selection();
+    setStarredIdiomIds(prev => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      try {
+        localStorage.setItem('syllabus3d_starred_idioms', JSON.stringify([...next]));
       } catch {}
       return next;
     });
@@ -3176,6 +3241,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   setVocabSubTab('idioms');
                   setVocabTypeFilter('idiom');
                   setIdiomSubMode('themes');
+                  setIdiomStatusFilter('all');
                   setActiveCardIndex(0);
                 }}
                 className={`flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-center whitespace-nowrap shrink-0 ${
@@ -3518,53 +3584,63 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                     )}
                   </div>
 
-                  {vocabSubTab === 'ows' && (
-                    <div
-                      role="tablist"
-                      aria-label="Filter OWS status"
-                      className="flex items-center gap-1.5 flex-wrap shrink-0"
-                    >
-                      {([
-                        { id: 'all', label: 'All', count: owsFilterCounts.all },
-                        { id: 'unmastered', label: 'To Learn', count: owsFilterCounts.unmastered },
-                        { id: 'mastered', label: 'Mastered', count: owsFilterCounts.mastered },
-                        { id: 'starred', label: 'Starred', count: owsFilterCounts.starred }
-                      ] as const).map(tab => {
-                        const selected = owsStatusFilter === tab.id;
-                        return (
-                          <button
-                            key={tab.id}
-                            type="button"
-                            role="tab"
-                            aria-selected={selected}
-                            onClick={() => {
-                              soundManager.playClick();
-                              haptics.selection();
-                              setOwsStatusFilter(tab.id);
-                              setActiveCardIndex(0);
-                              setIsCardFlipped(false);
-                            }}
-                            className={`px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition-all flex items-center gap-1.5 border ${
-                              selected
-                                ? 'vocab-tab-selected wc-active-pill bg-gradient-to-r from-blue-600 to-indigo-600 text-white border-blue-600 shadow-xs font-black'
-                                : 'wc-inactive-pill bg-white dark:bg-[#1B1B1B] hover:bg-blue-50 dark:hover:bg-[#2E2E2E] text-slate-700 dark:text-[#D4D4D4] border-slate-200 dark:border-[#3F3F3F] hover:border-blue-300 dark:hover:border-[#FCEB3A]'
-                            }`}
-                          >
-                            <span>{tab.label}</span>
-                            <span
-                              className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono font-black tabular-nums ${
+                  {(vocabSubTab === 'ows' || (vocabSubTab === 'idioms' && idiomSubMode === 'sets')) && (() => {
+                    const isOws = vocabSubTab === 'ows';
+                    const counts = isOws ? owsFilterCounts : idiomFilterCounts;
+                    const activeFilter = isOws ? owsStatusFilter : idiomStatusFilter;
+                    const setFilter = isOws ? setOwsStatusFilter : setIdiomStatusFilter;
+                    return (
+                      <div
+                        role="tablist"
+                        aria-label={isOws ? 'Filter OWS status' : 'Filter idioms status'}
+                        className="flex items-center gap-1.5 flex-wrap shrink-0"
+                      >
+                        {([
+                          { id: 'all', label: 'All', count: counts.all },
+                          { id: 'unmastered', label: 'To Learn', count: counts.unmastered },
+                          { id: 'mastered', label: 'Mastered', count: counts.mastered },
+                          { id: 'starred', label: 'Starred', count: counts.starred }
+                        ] as const).map(tab => {
+                          const selected = activeFilter === tab.id;
+                          return (
+                            <button
+                              key={tab.id}
+                              type="button"
+                              role="tab"
+                              aria-selected={selected}
+                              onClick={() => {
+                                soundManager.playClick();
+                                haptics.selection();
+                                setFilter(tab.id);
+                                setActiveCardIndex(0);
+                                setIsCardFlipped(false);
+                              }}
+                              className={`px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition-all flex items-center gap-1.5 border ${
                                 selected
-                                  ? 'wc-active-count bg-white/20 dark:bg-black/15 text-white dark:text-[#141414]'
-                                  : 'wc-inactive-count bg-slate-100 dark:bg-[#2E2E2E] text-slate-700 dark:text-[#D4D4D4]'
+                                  ? isOws
+                                    ? 'vocab-tab-selected wc-active-pill bg-gradient-to-r from-blue-600 to-indigo-600 text-white border-blue-600 shadow-xs font-black'
+                                    : 'vocab-tab-selected wc-active-pill bg-gradient-to-r from-rose-500 to-pink-500 text-white border-rose-500 shadow-xs font-black'
+                                  : isOws
+                                    ? 'wc-inactive-pill bg-white dark:bg-[#1B1B1B] hover:bg-blue-50 dark:hover:bg-[#2E2E2E] text-slate-700 dark:text-[#D4D4D4] border-slate-200 dark:border-[#3F3F3F] hover:border-blue-300 dark:hover:border-[#FCEB3A]'
+                                    : 'wc-inactive-pill bg-white dark:bg-[#1B1B1B] hover:bg-rose-50 dark:hover:bg-[#2E2E2E] text-slate-700 dark:text-[#D4D4D4] border-slate-200 dark:border-[#3F3F3F] hover:border-rose-300 dark:hover:border-[#FCEB3A]'
                               }`}
                             >
-                              {tab.count}
-                            </span>
-                          </button>
-                        );
-                      })}
-                    </div>
-                  )}
+                              <span>{tab.label}</span>
+                              <span
+                                className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono font-black tabular-nums ${
+                                  selected
+                                    ? 'wc-active-count bg-white/20 dark:bg-black/15 text-white dark:text-[#141414]'
+                                    : 'wc-inactive-count bg-slate-100 dark:bg-[#2E2E2E] text-slate-700 dark:text-[#D4D4D4]'
+                                }`}
+                              >
+                                {tab.count}
+                              </span>
+                            </button>
+                          );
+                        })}
+                      </div>
+                    );
+                  })()}
                 </div>
               )}
 
@@ -4205,7 +4281,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                           {item.rootFamily.derivatives.length}w
                         </span>
                       )}
-                      {item.type === 'ows' && starredOwsIds.has(item.id) && (
+                      {((item.type === 'ows' && starredOwsIds.has(item.id)) || (item.type === 'idiom' && starredIdiomIds.has(item.id))) && (
                         <Star className={`w-3 h-3 fill-amber-400 ${isSelected ? 'text-slate-950' : 'text-amber-400'} shrink-0`} />
                       )}
                       {isMastered && (
@@ -4302,24 +4378,33 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       </span>
                     </div>
 
-                    {/* Right Action: Star (OWS) & Mastered Toggle */}
+                    {/* Right Action: Star (OWS/Idiom) & Mastered Toggle */}
                     <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                      {currentFlashcard.type === 'ows' && (
-                        <button
-                          type="button"
-                          onClick={() => toggleStarredOws(currentFlashcard.id)}
-                          aria-pressed={starredOwsIds.has(currentFlashcard.id)}
-                          aria-label={starredOwsIds.has(currentFlashcard.id) ? `Unstar ${currentFlashcard.word}` : `Star ${currentFlashcard.word}`}
-                          title={starredOwsIds.has(currentFlashcard.id) ? 'Remove Star' : 'Star OWS Term'}
-                          className={`p-1.5 sm:p-2 rounded-xl border transition-all cursor-pointer active:scale-95 shrink-0 ${
-                            starredOwsIds.has(currentFlashcard.id)
-                              ? 'bg-amber-400/20 border-amber-400/60 text-amber-500 dark:text-amber-300'
-                              : 'bg-white dark:bg-white/[0.08] border-orange-200/80 dark:border-white/15 text-stone-400 dark:text-slate-400 hover:bg-orange-50 dark:hover:bg-white/15 hover:text-amber-500 dark:hover:text-amber-300'
-                          }`}
-                        >
-                          <Star className={`w-3.5 h-3.5 sm:w-4 sm:h-4 ${starredOwsIds.has(currentFlashcard.id) ? 'fill-amber-400 text-amber-400' : ''}`} />
-                        </button>
-                      )}
+                      {(currentFlashcard.type === 'ows' || currentFlashcard.type === 'idiom') && (() => {
+                        const isOwsCard = currentFlashcard.type === 'ows';
+                        const isStarred = isOwsCard
+                          ? starredOwsIds.has(currentFlashcard.id)
+                          : starredIdiomIds.has(currentFlashcard.id);
+                        const onToggleStar = isOwsCard ? toggleStarredOws : toggleStarredIdiom;
+                        return (
+                          <button
+                            type="button"
+                            onClick={() => onToggleStar(currentFlashcard.id)}
+                            aria-pressed={isStarred}
+                            aria-label={isStarred ? `Unstar ${currentFlashcard.word}` : `Star ${currentFlashcard.word}`}
+                            title={isStarred ? 'Remove Star' : isOwsCard ? 'Star OWS Term' : 'Star Idiom'}
+                            className={`p-1.5 sm:p-2 rounded-xl border transition-all cursor-pointer active:scale-95 shrink-0 ${
+                              isStarred
+                                ? 'bg-amber-400/20 border-amber-400/60 text-amber-500 dark:text-amber-300'
+                                : isOwsCard
+                                  ? 'bg-white dark:bg-white/[0.08] border-orange-200/80 dark:border-white/15 text-stone-400 dark:text-slate-400 hover:bg-orange-50 dark:hover:bg-white/15 hover:text-amber-500 dark:hover:text-amber-300'
+                                  : 'bg-white dark:bg-white/[0.06] border-rose-200/80 dark:border-rose-400/20 text-rose-400 dark:text-rose-300/70 hover:bg-rose-50 dark:hover:bg-rose-500/15 hover:text-amber-500 dark:hover:text-amber-300'
+                            }`}
+                          >
+                            <Star className={`w-3.5 h-3.5 sm:w-4 sm:h-4 ${isStarred ? 'fill-amber-400 text-amber-400' : ''}`} />
+                          </button>
+                        );
+                      })()}
                       <button
                         type="button"
                         onClick={() => toggleMastered(currentFlashcard.id)}
@@ -5309,7 +5394,13 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   </div>
                   <h3 className="text-xl font-black text-slate-900 dark:text-white tracking-tight">
                     {vocabTypeFilter === 'idiom'
-                      ? 'No Idioms Available'
+                      ? idiomStatusFilter === 'starred'
+                        ? 'No Starred Idioms Yet'
+                        : idiomStatusFilter === 'mastered'
+                        ? 'No Mastered Idioms in This Filter'
+                        : idiomStatusFilter === 'unmastered'
+                        ? 'All Idioms Mastered!'
+                        : 'No Idioms Available'
                       : vocabTypeFilter === 'ows'
                       ? owsStatusFilter === 'starred'
                         ? 'No Starred OWS Yet'
@@ -5324,7 +5415,15 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
                     {vocabTypeFilter === 'idiom'
-                      ? 'Is set me abhi koi idiom available nahi hai.'
+                      ? idiomStatusFilter === 'starred'
+                        ? totalStarredIdiomCount > 0
+                          ? `Is set me koi starred idiom nahi hai (doosre sets me ${totalStarredIdiomCount} starred idioms hain).`
+                          : 'Kisi bhi idiom card par ⭐ Star button dabakar yahan save kar sakte hain.'
+                        : idiomStatusFilter === 'mastered'
+                        ? 'Is set/search me abhi koi mastered idiom nahi hai.'
+                        : idiomStatusFilter === 'unmastered'
+                        ? 'Badhiya! Is set ke sabhi idioms mastered ho chuke hain.'
+                        : 'Is set me abhi koi idiom available nahi hai.'
                       : vocabTypeFilter === 'ows'
                       ? owsStatusFilter === 'starred'
                         ? totalStarredOwsCount > 0
@@ -5351,6 +5450,20 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-black cursor-pointer wc-active-pill bg-blue-600 text-white shadow-xs transition-all"
                     >
                       Show All {activeOwsSetItems.length} Terms
+                    </button>
+                  )}
+                  {vocabSubTab === 'idioms' && idiomSubMode === 'sets' && (idiomStatusFilter !== 'all' || vocabSearch.trim()) && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        soundManager.playClick();
+                        setIdiomStatusFilter('all');
+                        setVocabSearch('');
+                        setActiveCardIndex(0);
+                      }}
+                      className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-black cursor-pointer wc-active-pill bg-rose-500 text-white shadow-xs transition-all"
+                    >
+                      Show All {activeIdiomSetItems.length} Idioms
                     </button>
                   )}
                 </div>
@@ -6840,7 +6953,7 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                       </div>
                     </div>
                     <div className="flex items-center gap-1.5 shrink-0 ml-2">
-                      {w.type === 'ows' && starredOwsIds.has(w.id) && (
+                      {((w.type === 'ows' && starredOwsIds.has(w.id)) || (w.type === 'idiom' && starredIdiomIds.has(w.id))) && (
                         <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400 shrink-0" />
                       )}
                       {isMastered && (

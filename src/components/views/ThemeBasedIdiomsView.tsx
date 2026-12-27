@@ -27,7 +27,8 @@ import {
   Brain,
   Languages,
   Quote,
-  Lightbulb
+  Lightbulb,
+  Star
 } from 'lucide-react';
 import { soundManager } from '../../utils/soundEffects';
 import { haptics } from '../../utils/haptics';
@@ -66,6 +67,8 @@ interface ThemeBasedIdiomsViewProps {
 }
 
 const LOCAL_STORAGE_USER_IDIOMS_KEY = 'custom_user_theme_idioms_v1';
+const LOCAL_STORAGE_MASTERED_THEME_IDIOMS_KEY = 'syllabus3d_mastered_theme_idioms';
+const LOCAL_STORAGE_STARRED_THEME_IDIOMS_KEY = 'syllabus3d_starred_theme_idioms';
 
 export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
   onBackToSets
@@ -77,7 +80,23 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
   const [activeCardIndex, setActiveCardIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
   const [isCopied, setIsCopied] = useState(false);
-  const [masteredIds, setMasteredIds] = useState<Set<string>>(() => new Set());
+  const [statusFilter, setStatusFilter] = useState<'all' | 'unmastered' | 'mastered' | 'starred'>('all');
+  const [masteredIds, setMasteredIds] = useState<Set<string>>(() => {
+    try {
+      const raw = localStorage.getItem(LOCAL_STORAGE_MASTERED_THEME_IDIOMS_KEY);
+      return raw ? new Set(JSON.parse(raw)) : new Set();
+    } catch {
+      return new Set();
+    }
+  });
+  const [starredIds, setStarredIds] = useState<Set<string>>(() => {
+    try {
+      const raw = localStorage.getItem(LOCAL_STORAGE_STARRED_THEME_IDIOMS_KEY);
+      return raw ? new Set(JSON.parse(raw)) : new Set();
+    } catch {
+      return new Set();
+    }
+  });
 
   // Custom User Idioms Storage for all 89 themes (User additions on top of built-in master curriculum)
   const [userCustomIdioms, setUserCustomIdioms] = useState<Record<number, Partial<VocabItem>[]>>(() => {
@@ -98,7 +117,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
   const [newIdiomMnemonic, setNewIdiomMnemonic] = useState('');
   const [newIdiomFrequency, setNewIdiomFrequency] = useState<'Repeated' | 'High' | 'Very High'>('Repeated');
 
-  // Save user-added idioms to LocalStorage
+  // Save user-added idioms, mastered & starred IDs to LocalStorage
   useEffect(() => {
     try {
       localStorage.setItem(LOCAL_STORAGE_USER_IDIOMS_KEY, JSON.stringify(userCustomIdioms));
@@ -106,6 +125,18 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
       console.warn('Failed to save user custom theme idioms', e);
     }
   }, [userCustomIdioms]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(LOCAL_STORAGE_MASTERED_THEME_IDIOMS_KEY, JSON.stringify([...masteredIds]));
+    } catch {}
+  }, [masteredIds]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(LOCAL_STORAGE_STARRED_THEME_IDIOMS_KEY, JSON.stringify([...starredIds]));
+    } catch {}
+  }, [starredIds]);
 
   // Auto-scroll horizontal idiom pill into view
   useEffect(() => {
@@ -152,12 +183,45 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
     return [...builtIn, ...userAdded];
   }, [userCustomIdioms, selectedThemeId]);
 
-  const currentIdiom = currentThemeIdioms[activeCardIndex] || currentThemeIdioms[0];
+  const themeFilterCounts = useMemo(() => {
+    let mastered = 0;
+    let starred = 0;
+    for (const item of currentThemeIdioms) {
+      if (item.id && masteredIds.has(item.id)) mastered++;
+      if (item.id && starredIds.has(item.id)) starred++;
+    }
+    return {
+      all: currentThemeIdioms.length,
+      unmastered: currentThemeIdioms.length - mastered,
+      mastered,
+      starred
+    };
+  }, [currentThemeIdioms, masteredIds, starredIds]);
+
+  const filteredThemeIdioms = useMemo(() => {
+    return currentThemeIdioms.filter(item => {
+      if (statusFilter === 'unmastered') return !(item.id && masteredIds.has(item.id));
+      if (statusFilter === 'mastered') return Boolean(item.id && masteredIds.has(item.id));
+      if (statusFilter === 'starred') return Boolean(item.id && starredIds.has(item.id));
+      return true;
+    });
+  }, [currentThemeIdioms, statusFilter, masteredIds, starredIds]);
+
+  const currentIdiom = filteredThemeIdioms[activeCardIndex] || filteredThemeIdioms[0];
+
+  useEffect(() => {
+    if (filteredThemeIdioms.length === 0) {
+      if (activeCardIndex !== 0) setActiveCardIndex(0);
+    } else if (activeCardIndex >= filteredThemeIdioms.length) {
+      setActiveCardIndex(filteredThemeIdioms.length - 1);
+    }
+  }, [filteredThemeIdioms.length, activeCardIndex]);
 
   const handleSelectTheme = (themeId: number) => {
     soundManager.playClick();
     haptics.selection();
     setSelectedThemeId(themeId);
+    setStatusFilter('all');
     setActiveCardIndex(0);
     setIsFlipped(false);
     setViewMode('study');
@@ -168,6 +232,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
     haptics.light();
     const prevId = selectedThemeId === 1 ? 89 : selectedThemeId - 1;
     setSelectedThemeId(prevId);
+    setStatusFilter('all');
     setActiveCardIndex(0);
     setIsFlipped(false);
   };
@@ -177,21 +242,24 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
     haptics.light();
     const nextId = selectedThemeId === 89 ? 1 : selectedThemeId + 1;
     setSelectedThemeId(nextId);
+    setStatusFilter('all');
     setActiveCardIndex(0);
     setIsFlipped(false);
   };
 
   const handlePrevCard = () => {
+    if (filteredThemeIdioms.length === 0) return;
     soundManager.playClick();
     haptics.light();
-    setActiveCardIndex(prev => (prev === 0 ? currentThemeIdioms.length - 1 : prev - 1));
+    setActiveCardIndex(prev => (prev === 0 ? filteredThemeIdioms.length - 1 : prev - 1));
     setIsFlipped(false);
   };
 
   const handleNextCard = () => {
+    if (filteredThemeIdioms.length === 0) return;
     soundManager.playClick();
     haptics.light();
-    setActiveCardIndex(prev => (prev === currentThemeIdioms.length - 1 ? 0 : prev + 1));
+    setActiveCardIndex(prev => (prev === filteredThemeIdioms.length - 1 ? 0 : prev + 1));
     setIsFlipped(false);
   };
 
@@ -231,6 +299,18 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
     });
   };
 
+  const toggleStarred = (id?: string) => {
+    if (!id) return;
+    soundManager.playClick();
+    haptics.selection();
+    setStarredIds(prev => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  };
+
   // Keyboard navigation for active study deck (ArrowLeft, ArrowRight, Space/Enter to flip)
   useEffect(() => {
     if (viewMode !== 'study' || isAddModalOpen) return;
@@ -250,7 +330,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [viewMode, isAddModalOpen, currentThemeIdioms.length]);
+  }, [viewMode, isAddModalOpen, filteredThemeIdioms.length]);
 
   const handleCopyCard = (text: string) => {
     soundManager.playClick();
@@ -297,6 +377,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
     setNewIdiomExample('');
     setNewIdiomMnemonic('');
     setIsAddModalOpen(false);
+    setStatusFilter('all');
     setActiveCardIndex(currentThemeIdioms.length);
   };
 
@@ -643,12 +724,66 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
             </div>
           </div>
 
-          {/* Horizontal Idioms Strip (One-Tap Navigation for Current Theme with Visible Scrollbar & Arrow Buttons) */}
+          {/* Status Filter Pills (All / To Learn / Mastered / Starred) */}
           {currentThemeIdioms.length > 0 && (
+            <div className="p-2.5 sm:p-3 rounded-2xl bg-white dark:bg-[#0E101B] border border-slate-200/80 dark:border-white/10 shadow-xs flex items-center justify-between gap-2 flex-wrap">
+              <div
+                role="tablist"
+                aria-label="Filter theme idioms status"
+                className="flex items-center gap-1.5 flex-wrap"
+              >
+                {([
+                  { id: 'all', label: 'All', count: themeFilterCounts.all },
+                  { id: 'unmastered', label: 'To Learn', count: themeFilterCounts.unmastered },
+                  { id: 'mastered', label: 'Mastered', count: themeFilterCounts.mastered },
+                  { id: 'starred', label: 'Starred', count: themeFilterCounts.starred }
+                ] as const).map(tab => {
+                  const selected = statusFilter === tab.id;
+                  return (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={selected}
+                      onClick={() => {
+                        soundManager.playClick();
+                        haptics.selection();
+                        setStatusFilter(tab.id);
+                        setActiveCardIndex(0);
+                        setIsFlipped(false);
+                      }}
+                      className={`px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition-all flex items-center gap-1.5 border ${
+                        selected
+                          ? 'vocab-tab-selected wc-active-pill bg-gradient-to-r from-rose-500 to-pink-500 text-white border-rose-500 shadow-xs font-black'
+                          : 'wc-inactive-pill bg-white dark:bg-[#1B1B1B] hover:bg-rose-50 dark:hover:bg-[#2E2E2E] text-slate-700 dark:text-[#D4D4D4] border-slate-200 dark:border-[#3F3F3F] hover:border-rose-300 dark:hover:border-[#FCEB3A]'
+                      }`}
+                    >
+                      <span>{tab.label}</span>
+                      <span
+                        className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono font-black tabular-nums ${
+                          selected
+                            ? 'wc-active-count bg-white/20 dark:bg-black/15 text-white dark:text-[#141414]'
+                            : 'wc-inactive-count bg-slate-100 dark:bg-[#2E2E2E] text-slate-700 dark:text-[#D4D4D4]'
+                        }`}
+                      >
+                        {tab.count}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+              <span className="text-[11px] font-mono font-bold text-slate-500 dark:text-slate-400">
+                {filteredThemeIdioms.length}/{currentThemeIdioms.length} shown
+              </span>
+            </div>
+          )}
+
+          {/* Horizontal Idioms Strip (One-Tap Navigation for Current Theme with Visible Scrollbar & Arrow Buttons) */}
+          {filteredThemeIdioms.length > 0 && (
             <div className="p-2 sm:p-2.5 rounded-2xl bg-white dark:bg-[#0E101B] border border-amber-500/30 dark:border-white/10 shadow-xs flex items-center gap-1.5 sm:gap-2">
               <span className="text-xs font-bold text-slate-700 dark:text-slate-200 px-1.5 sm:px-2 shrink-0 flex items-center gap-1.5">
                 <span className="text-base">🏛️</span>
-                <span className="font-mono whitespace-nowrap">Idioms ({currentThemeIdioms.length}):</span>
+                <span className="font-mono whitespace-nowrap">Idioms ({filteredThemeIdioms.length}):</span>
               </span>
 
               {/* Scroll Left Button */}
@@ -669,9 +804,10 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                 aria-label="Horizontal list of idioms"
                 className="flex-1 flex items-center gap-1.5 overflow-x-auto pb-1.5 pt-0.5 px-0.5 visible-pill-scrollbar"
               >
-                {currentThemeIdioms.map((item, idx) => {
+                {filteredThemeIdioms.map((item, idx) => {
                   const isSelected = activeCardIndex === idx;
                   const isMastered = item.id && masteredIds.has(item.id);
+                  const isStarred = item.id && starredIds.has(item.id);
                   return (
                     <button
                       key={item.id || idx}
@@ -691,6 +827,9 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                     >
                       <span className="text-[11px] opacity-75">{idx + 1}.</span>
                       <span className="font-mono tracking-tight truncate max-w-[130px] sm:max-w-[180px]">{item.word}</span>
+                      {isStarred && (
+                        <Star className={`w-3 h-3 fill-amber-400 ${isSelected ? 'text-slate-950' : 'text-amber-400'} shrink-0`} />
+                      )}
                       {isMastered && (
                         <CheckCircle2 className={`w-3.5 h-3.5 ${isSelected ? 'text-slate-950' : 'text-emerald-500'} shrink-0`} />
                       )}
@@ -713,7 +852,40 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
           )}
 
           {/* Flashcard Area or Pristine Future Blueprint */}
-          {currentThemeIdioms.length > 0 ? (
+          {currentThemeIdioms.length > 0 && filteredThemeIdioms.length === 0 ? (
+            <div className="p-10 sm:p-14 text-center rounded-3xl bg-white dark:bg-[#0E101B] border-2 border-dashed border-rose-500/30 dark:border-rose-500/20 shadow-xs space-y-4">
+              <div className="w-16 h-16 mx-auto rounded-3xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center font-bold">
+                {statusFilter === 'starred' ? <Star className="w-8 h-8" /> : <CheckCircle2 className="w-8 h-8" />}
+              </div>
+              <div className="space-y-2 max-w-md mx-auto">
+                <h3 className="text-xl font-black text-slate-900 dark:text-white tracking-tight">
+                  {statusFilter === 'starred'
+                    ? 'No Starred Idioms Yet'
+                    : statusFilter === 'mastered'
+                    ? 'No Mastered Idioms in This Theme'
+                    : 'All Idioms Mastered!'}
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  {statusFilter === 'starred'
+                    ? 'Kisi bhi idiom card par ⭐ Star button dabakar yahan save kar sakte hain.'
+                    : statusFilter === 'mastered'
+                    ? 'Is theme me abhi koi mastered idiom nahi hai.'
+                    : 'Badhiya! Is theme ke sabhi idioms mastered ho chuke hain.'}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    soundManager.playClick();
+                    setStatusFilter('all');
+                    setActiveCardIndex(0);
+                  }}
+                  className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-black cursor-pointer wc-active-pill bg-rose-500 text-white shadow-xs transition-all"
+                >
+                  Show All {currentThemeIdioms.length} Idioms
+                </button>
+              </div>
+            </div>
+          ) : currentThemeIdioms.length > 0 ? (
             /* HAS IDIOMS: Render Advanced Standard Flashcard (Full-Width) */
             <div className="w-full relative group/card">
               {/* Ambient Multi-Spectrum Glow Aura for luxury floating depth (hidden in flat matte dark mode) */}
@@ -735,7 +907,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                   <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
                     <span className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl text-[11px] sm:text-xs font-mono font-black tracking-wider bg-slate-100/90 dark:bg-[#1B1B1B] text-slate-800 dark:text-white border border-slate-200/90 dark:border-[#3F3F3F] shadow-2xs dark:shadow-none flex items-center gap-1 shrink-0">
                       <Layers className="w-3.5 h-3.5 text-amber-500 dark:text-[#FCEB3A] shrink-0" />
-                      <span>CARD {String(activeCardIndex + 1).padStart(2, '0')}/{String(currentThemeIdioms.length).padStart(2, '0')}</span>
+                      <span>CARD {String(activeCardIndex + 1).padStart(2, '0')}/{String(filteredThemeIdioms.length).padStart(2, '0')}</span>
                     </span>
 
                     <span className="text-[11px] sm:text-xs font-bold text-amber-900 dark:text-[#FCEB3A] px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-xl bg-amber-500/15 dark:bg-[#1B1B1B] border border-amber-500/30 dark:border-[#FCEB3A]/40 flex items-center gap-1 shadow-2xs dark:shadow-none shrink-0">
@@ -745,8 +917,23 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
                     </span>
                   </div>
 
-                  {/* Right Actions: Copy & Mastered Toggle */}
+                  {/* Right Actions: Star, Copy & Mastered Toggle */}
                   <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                    <button
+                      type="button"
+                      onClick={() => toggleStarred(currentIdiom?.id)}
+                      aria-pressed={Boolean(currentIdiom?.id && starredIds.has(currentIdiom.id))}
+                      aria-label={currentIdiom?.id && starredIds.has(currentIdiom.id) ? `Unstar ${currentIdiom?.word}` : `Star ${currentIdiom?.word}`}
+                      title={currentIdiom?.id && starredIds.has(currentIdiom.id) ? 'Remove Star' : 'Star Idiom'}
+                      className={`p-1.5 sm:p-2 rounded-xl border transition-all cursor-pointer shadow-2xs dark:shadow-none shrink-0 ${
+                        currentIdiom?.id && starredIds.has(currentIdiom.id)
+                          ? 'bg-amber-400/20 border-amber-400/60 text-amber-500 dark:text-amber-300'
+                          : 'bg-slate-100/90 dark:bg-[#1B1B1B] text-slate-400 dark:text-[#B5B5B5] hover:bg-slate-200 dark:hover:bg-[#2E2E2E] hover:text-amber-500 dark:hover:text-amber-300 border-slate-200/90 dark:border-[#3F3F3F]'
+                      }`}
+                    >
+                      <Star className={`w-3.5 h-3.5 ${currentIdiom?.id && starredIds.has(currentIdiom.id) ? 'fill-amber-400 text-amber-400' : ''}`} />
+                    </button>
+
                     <button
                       type="button"
                       onClick={() => handleCopyCard(`${currentIdiom?.word} - ${currentIdiom?.meaning} (${currentIdiom?.hindi})`)}
@@ -1051,7 +1238,7 @@ export const ThemeBasedIdiomsView: React.FC<ThemeBasedIdiomsViewProps> = ({
 
                   <div className="flex flex-col items-center justify-center gap-0.5 px-2">
                     <div className="text-xs sm:text-sm font-mono font-black text-slate-800 dark:text-white">
-                      {activeCardIndex + 1} <span className="text-slate-400 dark:text-[#8E8E8E] font-normal">/</span> {currentThemeIdioms.length}
+                      {activeCardIndex + 1} <span className="text-slate-400 dark:text-[#8E8E8E] font-normal">/</span> {filteredThemeIdioms.length}
                     </div>
                     <div className="text-[10px] sm:text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
                       <CheckCircle2 className="w-3 h-3 text-emerald-500" />
