@@ -1628,6 +1628,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 03 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/vedic_age.html',
+    htmlFileHi: '/study-tools-ga/history/vedic_age_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/vedic-age.jpg',
     quizAnchor: '#quick-quiz',

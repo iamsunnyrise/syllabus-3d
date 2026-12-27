@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>वैदिक युग (Vedic Age) — प्राचीन इतिहास हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif; line-height: 1.72; }
+        .hi-term { font-size: 0.9em; font-weight: 700; color: #655602; }
+        .bg-dark .hi-term, .trick-box .hi-term { color: #FDE68A; }
+        .hist-diagram-card { background: #FFFDF8; border: 2px solid #8D7A02; border-radius: 0.9rem; padding: 0.95rem 1rem 0.85rem; box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08); }
+        .hist-diagram-title { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em; color: #FAEED9; background: #38370D; padding: 0.28rem 0.7rem; border-radius: 9999px; margin-bottom: 0.5rem; }
+        .hist-diagram-svg { width: 100%; height: auto; display: block; font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif; }
+        .lang-switch-pill { display: inline-flex; align-items: center; padding: 2px; border-radius: 9999px; background: rgba(250, 238, 217, 0.14); border: 2px solid #E1A837; gap: 2px; }
+        .lang-switch-pill a, .lang-switch-pill span { padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 800; line-height: 1.25; white-space: nowrap; transition: all 0.15s ease; }
+        .lang-switch-pill .lang-active { background: #E1A837; color: #38370D; }
+        .lang-switch-pill .lang-idle { color: #FAEED9; text-decoration: none; }
+        .lang-switch-pill .lang-idle:hover { background: rgba(250, 238, 217, 0.22); }
+        .table-scroll-region:focus-visible { outline: 3px solid #E1A837; outline-offset: 2px; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">प्राचीन इतिहास • सम्पूर्ण हिन्दी मास्टर नोट्स</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">वैदिक युग <span class="hi-term text-xs font-semibold">(Vedic / Iron Age)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/history/vedic_age.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="Switch to English Master Notes">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="वेद, मंडल, नदी, दर्शन खोजें..." aria-label="Search Vedic Age Hindi notes" class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" type="button" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" type="button" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button type="button" onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span><span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" type="button" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">स्व-परीक्षण: OFF</span>
+                </button>
+                <button type="button" onclick="window.print()" aria-label="Print notes" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड चालू है:</strong> किसी भी कार्ड, बिंदु, तालिका पंक्ति या शीर्षक पर क्लिक करके नोट जोड़ें!</span>
+                <button type="button" onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12 relative z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider"><i class="fa-solid fa-star"></i> 100% सम्पूर्ण हिन्दी नोट्स • मुख्य शब्द अंग्रेज़ी में</div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">प्राचीन इतिहास: <span class="text-gold underline decoration-olive">वैदिक युग</span></h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">बोगज़कोई अभिलेख</strong> से लेकर चारों वेद (<strong class="text-gold">ऋग्वेद, सामवेद, यजुर्वेद, अथर्ववेद</strong>), उपनिषद, 6 दर्शन, 6 वेदांग, <strong class="text-gold">दशराज्ञ युद्ध</strong>, प्रारंभिक बनाम उत्तर वैदिक समाज, विवाह के 8 प्रकार और PGW मृदभांड तक संपूर्ण पुनरावृत्ति मार्गदर्शिका।
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><i class="fa-solid fa-clock text-gold mr-1"></i> अवधि: <strong>1500 – 500 ई.पू.</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><i class="fa-solid fa-hammer text-gold mr-1"></i> धातु: <strong>लौह युग (श्याम अयस)</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><i class="fa-solid fa-book text-gold mr-1"></i> भाषा: <strong>संस्कृत (श्रुति)</strong></div>
+                        <a href="/study-tools-ga/history/vedic_age.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark border border-cream font-extrabold hover:bg-cream transition inline-flex items-center gap-1.5"><i class="fa-solid fa-language"></i> English में पढ़ें →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive"><i class="fa-solid fa-scroll"></i></div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">अध्याय 03 • वैदिक युग</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">4 वेद • 6 दर्शन • 6 वेदांग</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">ऋग्वैदिक काल</span><span class="text-sm font-extrabold text-dark">1500–1000 ई.पू.</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">उत्तर वैदिक</span><span class="text-sm font-extrabold text-dark">1000–600 ई.पू.</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">ऋग्वेद सूक्त</span><span class="text-sm font-extrabold text-dark">1028 सूक्त</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">कुल उपनिषद</span><span class="text-sm font-extrabold text-dark">108 उपनिषद</span></div>
+                    </div>
+                    <p class="text-[10px] text-olive font-bold mt-2">मूल शब्द "विद्" = जानना • अपौरुषेय</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1"><i class="fa-solid fa-list-check text-olive mr-1"></i> एक नज़र में सभी विषय <span class="hi-term text-base font-semibold">(Topics at a Glance)</span></h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">11 मॉड्यूल + 4 आरेख + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button type="button" onclick="jumpToTopic('topic-1')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">01</span><h3 class="font-bold text-sm text-dark">आर्य, बोगज़कोई एवं वेद</h3><p class="text-xs text-olive mt-1">तिलक, अवेस्ता, श्रुति, 4 उप-विभाग</p></button>
+                <button type="button" onclick="jumpToTopic('topic-2')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">02</span><h3 class="font-bold text-sm text-dark">ऋग्वेद एवं 10 मंडल</h3><p class="text-xs text-olive mt-1">1028 सूक्त, गायत्री, पुरुष सूक्त, शाखाएँ</p></button>
+                <button type="button" onclick="jumpToTopic('topic-3')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">03</span><h3 class="font-bold text-sm text-dark">सामवेद एवं वेदांत</h3><p class="text-xs text-olive mt-1">उद्गातृ, गंधर्ववेद, 108 उपनिषद, 3 शाखाएँ</p></button>
+                <button type="button" onclick="jumpToTopic('topic-4')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">04</span><h3 class="font-bold text-sm text-dark">यजुर्वेद, अथर्ववेद व आश्रम</h3><p class="text-xs text-olive mt-1">शतपथ, गोपथ, मुंडक, दंडक्रम पारायणम्</p></button>
+                <button type="button" onclick="jumpToTopic('topic-5')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">05</span><h3 class="font-bold text-sm text-dark">6 दर्शन एवं 6 वेदांग</h3><p class="text-xs text-olive mt-1">सांख्य से मीमांसा + शिक्षा से छंद</p></button>
+                <button type="button" onclick="jumpToTopic('topic-6')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">06</span><h3 class="font-bold text-sm text-dark">नदियाँ एवं दशराज्ञ युद्ध</h3><p class="text-xs text-olive mt-1">7 प्राचीन नाम, सुदास, नदी आवृत्ति</p></button>
+                <button type="button" onclick="jumpToTopic('topic-7')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">07</span><h3 class="font-bold text-sm text-dark">ऋग्वैदिक समाज व राजव्यवस्था</h3><p class="text-xs text-olive mt-1">सभा/समिति/विदथ, अघन्या, गोमत, अधिकारी</p></button>
+                <button type="button" onclick="jumpToTopic('topic-8')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">08</span><h3 class="font-bold text-sm text-dark">देवता एवं 3 राजनीतिक यज्ञ</h3><p class="text-xs text-olive mt-1">इंद्र से राका + राजसूय, वाजपेय, अश्वमेध</p></button>
+                <button type="button" onclick="jumpToTopic('topic-9')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">09</span><h3 class="font-bold text-sm text-dark">उत्तर वैदिक विस्तार व कृषि</h3><p class="text-xs text-olive mt-1">कुरु–पांचाल, लोहा, व्रीहि/गोधूम/यव, PGW</p></button>
+                <button type="button" onclick="jumpToTopic('topic-10')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">10</span><h3 class="font-bold text-sm text-dark">उत्तर वैदिक समाज, विवाह व धर्म</h3><p class="text-xs text-olive mt-1">विदथ लुप्त, 8 विवाह, पूषन व प्रजापति</p></button>
+                <button type="button" onclick="jumpToTopic('topic-11')" class="text-left p-3.5 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">11</span><h3 class="font-bold text-sm text-dark">प्रारंभिक बनाम उत्तर वैदिक</h3><p class="text-xs text-olive mt-1">6-बिंदु तुलनात्मक सारणी</p></button>
+                <button type="button" onclick="jumpToTopic('quick-quiz')" class="text-left p-3.5 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition shadow-sm"><span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold text-xs inline-flex items-center justify-center mb-2">★</span><h3 class="font-bold text-sm">20 SSC PYQ प्रश्नोत्तरी</h3><p class="text-xs text-cream/80 mt-1">लाइव स्कोर व हिन्दी व्याख्या</p></button>
+            </div>
+        </section>
+
+        <!-- TOPIC 1 -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01 • उत्पत्ति व परिचय</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">वैदिक काल, बोगज़कोई अभिलेख एवं वेद <span class="hi-term text-sm font-semibold">(Origin &amp; Vedas)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5 text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-8 border-l-gold">
+                    <h3 class="font-extrabold text-dark">वैदिक काल: <span class="quiz-item">1500 – 500 ईसा पूर्व (लौह युग)</span></h3>
+                    <p class="mt-1.5">• <strong>प्रारंभिक वैदिक काल (ऋग्वैदिक):</strong> <span class="quiz-item font-bold">1500–1000 ई.पू.</span> — पशुपालक समुदाय <span class="hi-term">(pastoral)</span>।</p>
+                    <p class="mt-1">• <strong>उत्तर वैदिक काल:</strong> <span class="quiz-item font-bold">1000–600 ई.पू.</span>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-8 border-l-dark">
+                    <h3 class="font-extrabold text-dark">बोगज़कोई अभिलेख <span class="hi-term">(Boghazkoi, तुर्किये)</span></h3>
+                    <p class="mt-1.5">• <strong>इंद्र, वरुण</strong> आदि नामों का उल्लेख।</p>
+                    <p class="mt-1">• माना जाता है कि आर्य मध्य एशिया से आए (एक समूह तुर्की से यूरोप व दूसरा भारत की ओर)। <strong>भाषा: संस्कृत।</strong> वेदों को संहिताबद्ध करने का श्रेय आर्यों को दिया जाता है।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-5 mb-5 text-sm">
+                <div class="md:col-span-8 sub-card p-5 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark">वेदों का परिचय</h3>
+                    <p>• "वेद" शब्द संस्कृत के मूल शब्द <strong class="quiz-item">"विद्" (जानना / to know)</strong> से बना है।</p>
+                    <p>• आर्यों का सबसे प्राचीन ग्रंथ: <strong class="quiz-item">अवेस्ता / जेंद-अवेस्ता (ईरान)</strong>।</p>
+                    <p>• प्रारंभिक वैदिक युग में केवल <strong>ऋग्वेद</strong> का संकलन हुआ; शेष तीन वेद उत्तर वैदिक युग में संकलित हुए।</p>
+                    <p>• <strong class="quiz-item">अपौरुषेय (Apaurusheya):</strong> मनुष्य द्वारा रचित नहीं बल्कि ईश्वर द्वारा प्रदत्त। इन्हें मौखिक रूप से <strong class="quiz-item">श्रुति (Shruti)</strong> द्वारा एक पीढ़ी से दूसरी पीढ़ी पहुँचाया गया।</p>
+                </div>
+                <div class="md:col-span-4 trick-box p-5 rounded-xl flex flex-col justify-center">
+                    <span class="text-xs font-extrabold uppercase text-gold">पुस्तक व सिद्धांत</span>
+                    <h3 class="font-bold text-cream text-base mt-1">बाल गंगाधर तिलक</h3>
+                    <p class="text-xs sm:text-sm text-cream/90 mt-1.5">पुस्तक: <strong class="text-gold quiz-item">"द आर्कटिक होम इन द वेदाज"</strong> <span class="hi-term">(The Arctic Home in the Vedas)</span></p>
+                    <p class="text-xs text-cream/85 mt-1">कथन: "सभी भारतीय आर्य थे।"</p>
+                </div>
+            </div>
+
+            <!-- SVG 1: 4 Sub-divisions & 4 Vedas Priests -->
+            <div class="hist-diagram-card overflow-x-auto">
+                <span class="hist-diagram-title"><i class="fa-solid fa-book-open"></i> आरेख 01: वेदों के 4 उप-विभाग एवं 4 वेदों के पाठक (पुरोहित)</span>
+                <svg viewBox="0 0 900 162" class="hist-diagram-svg min-w-[650px]" role="img" aria-label="वेदों के चार उपविभाग और चार पुरोहित">
+                    <text x="225" y="20" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">वेदों के 4 उप-विभाग (Sub-divisions)</text>
+                    <rect x="10" y="30" width="210" height="52" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.8" /><text x="115" y="52" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">1. संहिता (Samhita)</text><text x="115" y="69" text-anchor="middle" fill="#655602" font-size="10" font-weight="700">मंत्रों का संग्रह (सूक्त)</text>
+                    <rect x="232" y="30" width="210" height="52" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.8" /><text x="337" y="52" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">2. ब्राह्मण (Brahmanas)</text><text x="337" y="69" text-anchor="middle" fill="#655602" font-size="10" font-weight="700">यज्ञ और अनुष्ठान</text>
+                    <rect x="10" y="92" width="210" height="52" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.8" /><text x="115" y="114" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">3. आरण्यक (Aranyakas)</text><text x="115" y="131" text-anchor="middle" fill="#655602" font-size="10" font-weight="700">तपस्वी (जंगलों में निवास)</text>
+                    <rect x="232" y="92" width="210" height="52" rx="8" fill="#E1A837" stroke="#38370D" stroke-width="1.8" /><text x="337" y="114" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">4. उपनिषद (वेदांत)</text><text x="337" y="131" text-anchor="middle" fill="#38370D" font-size="10" font-weight="700">भक्ति मार्ग / दार्शनिक शिक्षा</text>
+
+                    <line x1="454" y1="16" x2="454" y2="148" stroke="#8D7A02" stroke-width="2" stroke-dasharray="5,4" />
+                    <text x="678" y="20" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">4 वेद एवं उनके पाठकर्ता (Priests)</text>
+                    <rect x="466" y="30" width="206" height="52" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="2" /><text x="569" y="52" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">ऋग्वेद (मंत्र)</text><text x="569" y="69" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="700">पाठक: होतृ (Hotri)</text>
+                    <rect x="684" y="30" width="206" height="52" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="2" /><text x="787" y="52" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">सामवेद (संगीत)</text><text x="787" y="69" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="700">पाठक: उद्गातृ (Udgatri)</text>
+                    <rect x="466" y="92" width="206" height="52" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="2" /><text x="569" y="114" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">यजुर्वेद (यज्ञ)</text><text x="569" y="131" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="700">पाठक: अध्वर्यु (Adhvaryu)</text>
+                    <rect x="684" y="92" width="206" height="52" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="2" /><text x="787" y="114" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">अथर्ववेद (तंत्र-चिकित्सा)</text><text x="787" y="131" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="700">पुरोहित: ब्रह्मा (Brahman)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- TOPIC 2: RIGVEDA -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01–02 • प्रथम वेद</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">ऋग्वेद, 10 मंडल एवं शाखाएँ <span class="hi-term text-sm font-semibold">(Rigveda &amp; Shakhas)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-5 text-sm mb-5">
+                <div class="md:col-span-7 sub-card p-5 rounded-xl space-y-1.5">
+                    <p>• मंत्रों की पुस्तक; संकलित होने वाला <strong>पहला वेद</strong>; संस्कृत मंत्रों का सबसे प्राचीन व बड़ा संग्रह।</p>
+                    <p>• कुल: <strong class="quiz-item">1028 सूक्त</strong> एवं <strong class="quiz-item">10,600 ऋचाएँ</strong>। पाठक: <strong class="quiz-item">होतृ (Hotri)</strong>। सूक्त को मंत्र कहा जाता था।</p>
+                    <p>• <strong>10 मंडल:</strong> मंडल संख्या <strong>2–7 की रचना सबसे पहले</strong> हुई।</p>
+                    <p>• <strong>3रा मंडल — गायत्री मंत्र:</strong> <strong class="quiz-item">ऋषि विश्वामित्र</strong> द्वारा <strong class="quiz-item">देवी सावित्री</strong> के लिए।</p>
+                    <p>• <strong>9वाँ मंडल:</strong> <strong class="quiz-item">भगवान सोम</strong> (वनस्पतियों के देवता); सोमरस एक ऊर्जा पेय।</p>
+                    <p>• <strong>देवता:</strong> इंद्र (पुरंदर), अग्नि, विष्णु, सोम व <strong>वरुण (ऋत के देवता)</strong>। <strong>देवियाँ:</strong> अदिति (देवताओं की माता), राका (समृद्धि), सिनीवाली (उर्वरता), उषा (भोर)।</p>
+                    <p>• <strong>इषुकृत एवं इषुकार:</strong> तीर बनाने वाले (तीरगर) हेतु प्रयुक्त शब्द।</p>
+                </div>
+                <div class="md:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-3">
+                    <h3 class="font-bold text-gold text-base">10वाँ मंडल — पुरुष सूक्त (4 वर्ण)</h3>
+                    <div class="grid grid-cols-2 gap-2 text-xs font-bold">
+                        <div class="p-2.5 rounded bg-cream text-dark">1. मुख → <span class="quiz-item">ब्राह्मण</span></div>
+                        <div class="p-2.5 rounded bg-cream text-dark">2. भुजाएँ → <span class="quiz-item">क्षत्रिय</span></div>
+                        <div class="p-2.5 rounded bg-cream text-dark">3. जाँघें → <span class="quiz-item">वैश्य</span></div>
+                        <div class="p-2.5 rounded bg-gold text-dark">4. पैर → <span class="quiz-item">शूद्र</span></div>
+                    </div>
+                    <p class="text-xs text-cream/85">मान्यता: चारों वर्ण पुरुष के विभिन्न अंगों से उत्पन्न हुए हैं।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl"><strong>शाकल (Shakala):</strong> एकमात्र जीवित पूर्ण संहिता पाठ (10 मंडल)।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>बाष्कल (Baskala):</strong> प्रारंभिक शाखा (सीमित पांडुलिपि परंपराएँ)।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>मांडूकेय (Mandukeya):</strong> विशिष्ट पाठ भिन्नताओं से जुड़ी परंपरा।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>आश्वलायन व शांखायन:</strong> श्रौत और गृह्य सूत्र से जुड़ी शाखाएँ।</div>
+            </div>
+        </section>
+
+        <!-- TOPIC 3: SAMA VEDA -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02 • संगीत का वेद</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">सामवेद, उपनिषद (वेदांत) एवं शाखाएँ <span class="hi-term text-sm font-semibold">(Sama Veda)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm">
+                <div class="sub-card p-5 rounded-xl space-y-1.5">
+                    <p>• संगीत पर <strong>सबसे प्राचीन पुस्तक</strong> (गायन की धुनें / सामन)।</p>
+                    <p>• पाठक/गायक: <strong class="quiz-item">उद्गातृ / उद्गाता (Udgatri)</strong>। उपवेद: <strong class="quiz-item">गंधर्ववेद (Gandharvaveda)</strong>।</p>
+                    <p>• दो उपनिषद: <strong class="quiz-item">छांदोग्य (Chandogya) एवं केन (Kena)</strong>।</p>
+                    <p>• <strong>उपनिषद ("वेदांत" — वेदों का अंत):</strong> कुल <strong class="quiz-item">108 पारंपरिक उपनिषद</strong>।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl space-y-1.5 bg-gold/15">
+                    <h3 class="font-extrabold text-dark">सामवेद की 3 शाखाएँ (Shakhas)</h3>
+                    <p>• <strong>कौथुम शाखा:</strong> सर्वाधिक प्रचलित — उत्तर भारत (गुजरात, UP, बिहार)।</p>
+                    <p>• <strong>राणायनीय शाखा:</strong> महाराष्ट्र, कर्नाटक व आंध्र प्रदेश में संरक्षित।</p>
+                    <p>• <strong>जैमिनीय (तलवकार) शाखा:</strong> दक्षिण भारत (तमिलनाडु, केरल, कर्नाटक)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 4: YAJUR, ATHARVA & ASHRAMAS -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02–03 • अनुष्ठान, चिकित्सा व आश्रम</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">यजुर्वेद, अथर्ववेद एवं चार आश्रम <span class="hi-term text-sm font-semibold">(Yajur, Atharva &amp; Ashramas)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm mb-5">
+                <div class="sub-card p-5 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark text-base">यजुर्वेद (अनुष्ठानों व यज्ञों के मंत्र)</h3>
+                    <p>• 2 भाग: <strong>शुक्ल</strong> (श्वेत/शुद्ध — शतपथ ब्राह्मण शामिल) व <strong>कृष्ण</strong> (काला/मिश्रित — मंत्र + व्याख्या)।</p>
+                    <p>• पाठक: <strong class="quiz-item">अध्वर्यु (Adhvaryu)</strong> — कर्म-प्रधान अनुष्ठान संपादक।</p>
+                    <p>• ब्राह्मण ग्रंथ: <strong>तैत्तिरीय (कृष्ण)</strong> और <strong class="quiz-item">शतपथ ब्राह्मण (सबसे बड़ा)</strong>।</p>
+                    <p>• उपनिषद: <strong>बृहदारण्यक</strong> (सबसे प्राचीन; शुक्ल), <strong class="quiz-item">कठ उपनिषद (नचिकेता व यम की कहानी)</strong>, <strong>जाबाल उपनिषद</strong> (शुक्ल)।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark text-base">अथर्ववेद (तंत्र-मंत्र व चिकित्सा)</h3>
+                    <p>• <strong class="quiz-item">20 कांडों</strong> में विभाजित; बुरी आत्माओं/रोगों को दूर करने के सूत्र (काला जादू)।</p>
+                    <p>• पुरोहित: <strong class="quiz-item">ब्रह्मा (Brahman)</strong>। एकमात्र जीवित ब्राह्मण: <strong class="quiz-item">गोपथ ब्राह्मण</strong>।</p>
+                    <p>• उपनिषद: <strong class="quiz-item">मुंडक उपनिषद ("सत्यमेव जयते")</strong>; <strong class="quiz-item">महा उपनिषद, अध्याय 6 ("वसुधैव कुटुम्बकम"</strong> — संपूर्ण विश्व एक परिवार है); <strong>मांडूक्य उपनिषद</strong> (मुंडक, मांडूक्य से लंबा है)।</p>
+                </div>
+            </div>
+            <div class="trick-box p-4 rounded-xl text-xs sm:text-sm mb-5">
+                <strong class="text-gold">📰 विशेष वैदिक तथ्य:</strong> महाराष्ट्र के 19 वर्षीय वैदिक विद्वान <strong>वेदमूर्ति देवव्रत महेश रेखे</strong> ने वाराणसी में लगातार <strong>50 दिनों</strong> तक <strong>शुक्ल यजुर्वेद की माध्यंदिन शाखा</strong> के लगभग <strong>2,000 मंत्रों</strong> का दुर्लभ पाठ <strong>"दंडक्रम पारायणम्" <span class="hi-term">(Dandakrama Parayanam)</span></strong> पूर्ण किया।
+            </div>
+
+            <!-- SVG 2: Four Ashramas -->
+            <div class="hist-diagram-card overflow-x-auto">
+                <span class="hist-diagram-title"><i class="fa-solid fa-road"></i> आरेख 02: सनातन धर्म के चार आश्रम (सार्थक जीवन की रूपरेखा)</span>
+                <svg viewBox="0 0 900 100" class="hist-diagram-svg min-w-[620px]" role="img" aria-label="चार आश्रम आरेख">
+                    <rect x="14" y="16" width="194" height="68" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="111" y="44" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">1. ब्रह्मचर्य</text><text x="111" y="65" text-anchor="middle" fill="#655602" font-size="11" font-weight="700">विद्यार्थी जीवन</text>
+                    <polygon points="228,50 214,42 214,58" fill="#8D7A02" />
+                    <rect x="234" y="16" width="194" height="68" rx="10" fill="#E1A837" stroke="#38370D" stroke-width="2" /><text x="331" y="44" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">2. गृहस्थ</text><text x="331" y="65" text-anchor="middle" fill="#38370D" font-size="11" font-weight="700">गृहस्थ जीवन</text>
+                    <polygon points="448,50 434,42 434,58" fill="#8D7A02" />
+                    <rect x="454" y="16" width="194" height="68" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2" /><text x="551" y="44" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">3. वानप्रस्थ</text><text x="551" y="65" text-anchor="middle" fill="#655602" font-size="11" font-weight="700">क्रमिक निवृत्ति</text>
+                    <polygon points="668,50 654,42 654,58" fill="#8D7A02" />
+                    <rect x="674" y="16" width="210" height="68" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2" /><text x="779" y="44" text-anchor="middle" fill="#E1A837" font-size="13" font-weight="800">4. संन्यास</text><text x="779" y="65" text-anchor="middle" fill="#FAEED9" font-size="11" font-weight="700">त्याग (Renunciation)</text>
+                </svg>
+            </div>
+        </section>
+
+        <!-- TOPIC 5: 6 DARSHANAS & 6 VEDANGAS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03–04 • दर्शन व अध्ययन साधन</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">6 आस्तिक दर्शन एवं 6 वेदांग <span class="hi-term text-sm font-semibold">(Darshanas &amp; Vedangas)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                <div tabindex="0" role="region" aria-label="6 आस्तिक दर्शन संप्रदाय तालिका" class="lg:col-span-7 table-scroll-region overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead><tr class="bg-dark text-gold"><th scope="col" class="p-3 border-b-2 border-gold">6 दर्शन संप्रदाय</th><th scope="col" class="p-3 border-b-2 border-gold">प्रतिपादक (Propounder)</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-3 font-bold">सांख्य (सबसे प्राचीन; पुरुष और प्रकृति)</td><td class="p-3 quiz-item font-extrabold">कपिल (Kapila)</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3 font-bold">न्याय (तर्क और युक्ति का संप्रदाय)</td><td class="p-3 quiz-item font-extrabold">गौतम (वैज्ञानिक दृष्टिकोण)</td></tr>
+                            <tr class="bg-cream"><td class="p-3 font-bold">वैशेषिक (भौतिकी / परमाणु)</td><td class="p-3 quiz-item font-extrabold">कणाद (Kanada)</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3 font-bold">योग (शरीर और मन का सामंजस्य)</td><td class="p-3 quiz-item font-extrabold">पतंजलि (Patanjali)</td></tr>
+                            <tr class="bg-cream"><td class="p-3 font-bold">उत्तर मीमांसा (वेदांत)</td><td class="p-3 quiz-item font-extrabold">बादरायण (Badrayana)</td></tr>
+                            <tr class="bg-gold/15"><td class="p-3 font-bold">पूर्व मीमांसा (कर्मकांड)</td><td class="p-3 quiz-item font-extrabold">जैमिनी (Jaimini)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold text-xs sm:text-sm space-y-2">
+                    <h3 class="font-bold text-gold text-base">6 वेदांग (वेदों को समझने के साधन)</h3>
+                    <p>1. <strong>शिक्षा <span class="hi-term">(Siksha)</span>:</strong> ध्वनिविज्ञान का अध्ययन</p>
+                    <p>2. <strong>कल्प <span class="hi-term">(Kalpa)</span>:</strong> प्रथाओं का अध्ययन</p>
+                    <p>3. <strong>व्याकरण <span class="hi-term">(Vyakarana)</span>:</strong> व्याकरण का अध्ययन</p>
+                    <p>4. <strong>निरुक्त <span class="hi-term">(Nirukta)</span>:</strong> व्युत्पत्तिशास्त्र <span class="hi-term">(Etymology)</span></p>
+                    <p>5. <strong>ज्योतिष <span class="hi-term">(Jyotisha)</span>:</strong> प्रकाश / खगोल विज्ञान</p>
+                    <p>6. <strong>छंद <span class="hi-term">(Chhanda)</span>:</strong> काव्य विषयों का अध्ययन</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 6: RIVERS & BATTLE OF 10 KINGS -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04 एवं 06 • भूगोल व युद्ध</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">वैदिक नदियाँ एवं 10 राजाओं का युद्ध <span class="hi-term text-sm font-semibold">(Rivers &amp; Dasarajna)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm text-olive font-bold mb-3">ऋग्वेद में <strong>हिमवंत (हिमालय), हिंदू कुश</strong> और <strong>सप्त सिंधु</strong> का उल्लेख है।</p>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-5">
+                <div tabindex="0" role="region" aria-label="वैदिक नदियों के प्राचीन नाम तालिका" class="lg:col-span-6 table-scroll-region overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead><tr class="bg-dark text-gold"><th scope="col" class="p-3 border-b-2 border-gold">आधुनिक नदी</th><th scope="col" class="p-3 border-b-2 border-gold">प्राचीन (ऋग्वैदिक) नाम</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">सिंधु (इंडस)</td><td class="p-2.5 quiz-item">सिंधु</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">झेलम</td><td class="p-2.5 quiz-item">वितस्ता (Vitasta)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">चिनाब</td><td class="p-2.5 quiz-item">अस्किनी (Askini)</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">रावी</td><td class="p-2.5 quiz-item">परुष्णी (Purushini)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">ब्यास</td><td class="p-2.5 quiz-item">विपाशा (Vipasha)</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">सतलुज</td><td class="p-2.5 quiz-item">शुतुद्री (Shutudri)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">सरस्वती</td><td class="p-2.5 quiz-item">पौराणिक नदी</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="sub-card p-5 rounded-xl border-l-8 border-l-gold text-sm">
+                        <h3 class="font-extrabold text-dark text-base">10 राजाओं का युद्ध (दशराज्ञ युद्ध — 7वाँ मंडल)</h3>
+                        <p class="mt-1.5">• <strong>भरत कबीला (नेता: <span class="quiz-item">सुदास</span>)</strong> बनाम 10 राजा — <strong>भरत कबीला जीता</strong>।</p>
+                        <p>• तट: <strong class="quiz-item">परुष्णी (रावी नदी)</strong>।</p>
+                        <p>• तीर जैसा औजार: <strong>"इषु"</strong> | तीर बनाने वाला: <strong>"इषुकृत / इषुकार"</strong>।</p>
+                    </div>
+                    <!-- SVG 3: River Mention Frequency Bar Chart -->
+                    <div class="hist-diagram-card">
+                        <span class="hist-diagram-title"><i class="fa-solid fa-chart-bar"></i> आरेख 03: ऋग्वेद में प्रमुख नदियों का उल्लेख</span>
+                        <svg viewBox="0 0 420 110" class="hist-diagram-svg" role="img" aria-label="ऋग्वेद में गंगा यमुना सरस्वती उल्लेख संख्या">
+                            <text x="8" y="25" fill="#38370D" font-size="11.5" font-weight="800">सरस्वती</text>
+                            <rect x="86" y="10" width="276" height="22" rx="5" fill="#38370D" /><text x="370" y="25" fill="#38370D" font-size="11.5" font-weight="800">50+ बार</text>
+                            <text x="8" y="61" fill="#38370D" font-size="11.5" font-weight="800">यमुना</text>
+                            <rect x="86" y="46" width="54" height="22" rx="5" fill="#E1A837" /><text x="148" y="61" fill="#38370D" font-size="11.5" font-weight="800">3 बार</text>
+                            <text x="8" y="96" fill="#38370D" font-size="11.5" font-weight="800">गंगा</text>
+                            <rect x="86" y="81" width="22" height="22" rx="5" fill="#8D7A02" /><text x="116" y="96" fill="#38370D" font-size="11.5" font-weight="800">1 बार</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 7: EARLY SOCIETY, POLITY & OFFICIALS -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04–05 • प्रारंभिक व्यवस्था</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">प्रारंभिक वैदिक समाज, अर्थव्यवस्था व राजव्यवस्था <span class="hi-term text-sm font-semibold">(Early Society &amp; Polity)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 text-sm">
+                <div class="lg:col-span-7 space-y-3">
+                    <div class="sub-card p-4 rounded-xl"><strong>समाज व परिवार:</strong> कबायली व समतावादी; "जन" = कबीला। <strong>व्यवसाय-आधारित वर्ण</strong> (वंशानुगत नहीं)। <strong>बाल विवाह नहीं</strong>; एकविवाह सामान्य (कुछ राजकुमार बहुविवाह); <strong>नियोग (विधवा पुनर्विवाह)</strong> अनुमत।</div>
+                    <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>अर्थव्यवस्था:</strong> <strong>गाय (<span class="quiz-item">अघन्या</span> — पवित्र)</strong> संपत्ति मापदंड; धनी व्यक्ति = <strong class="quiz-item">गोमत</strong>; मवेशी युद्ध = <strong class="quiz-item">गविष्टि</strong>।</div>
+                    <div class="sub-card p-4 rounded-xl"><strong>3 सभाएँ (निर्वाचित राजतंत्र):</strong> 1. <strong>सभा</strong> (विशेषाधिकार प्राप्त), 2. <strong>समिति</strong> (सामान्य लोग), 3. <strong>विदथ</strong> (धर्मनिरपेक्ष, सैन्य, आर्थिक, सामाजिक)। <strong class="quiz-item">महिलाएँ सभा और समिति दोनों में भाग ले सकती थीं!</strong></div>
+                    <div class="sub-card p-4 rounded-xl"><strong>अधिकारी:</strong> राजन (मुखिया), पुरोहित (पुजारी), सेनानी (सेना प्रमुख), <strong>संगृहीतृ</strong> (कर संग्रहक), <strong>श्रेष्ठिन</strong> (व्यापारी), <strong>ग्रामणी</strong> (गाँव मुखिया), <strong>यजमान</strong> (गृहस्थ)।</div>
+                </div>
+                <!-- SVG 4: Administrative Pyramid -->
+                <div class="lg:col-span-5 hist-diagram-card flex flex-col justify-center">
+                    <span class="hist-diagram-title"><i class="fa-solid fa-layer-group"></i> आरेख 04: वैदिक प्रशासनिक इकाइयाँ (ऊपर से नीचे)</span>
+                    <svg viewBox="0 0 360 220" class="hist-diagram-svg" role="img" aria-label="वैदिक प्रशासनिक इकाइयों का पिरामिड">
+                        <polygon points="180,10 130,52 230,52" fill="#38370D" stroke="#E1A837" stroke-width="2" /><text x="180" y="42" text-anchor="middle" fill="#E1A837" font-size="12" font-weight="800">राष्ट्र</text>
+                        <polygon points="126,56 234,56 266,94 94,94" fill="#E1A837" stroke="#38370D" stroke-width="1.8" /><text x="180" y="80" text-anchor="middle" fill="#38370D" font-size="12.5" font-weight="800">जन (कबीला)</text>
+                        <polygon points="90,98 270,98 298,134 62,134" fill="#FAEED9" stroke="#38370D" stroke-width="1.8" /><text x="180" y="121" text-anchor="middle" fill="#38370D" font-size="12.5" font-weight="800">विश</text>
+                        <polygon points="58,138 302,138 328,174 32,174" fill="#8D7A02" stroke="#38370D" stroke-width="1.8" /><text x="180" y="161" text-anchor="middle" fill="#FAEED9" font-size="12.5" font-weight="800">ग्राम</text>
+                        <polygon points="28,178 332,178 352,212 8,212" fill="#38370D" stroke="#E1A837" stroke-width="2" /><text x="180" y="200" text-anchor="middle" fill="#E1A837" font-size="12.5" font-weight="800">कुल (परिवार — मूल इकाई)</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 8: DEITIES & 3 POLITICAL YAJNAS -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05 • धर्म व यज्ञ</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">प्रमुख देवता एवं 3 राजनीतिक यज्ञ <span class="hi-term text-sm font-semibold">(Deities &amp; Yajnas)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm font-bold text-olive mb-3">प्रारंभिक धर्म: <strong>प्रकृतिवादी बहुदेववाद</strong> — कोई मूर्ति पूजा नहीं, किसी पशु की पूजा नहीं; यज्ञ प्रार्थनाएँ। मृदभांड: <strong>गैरिक / काले व लाल (OCP/BRW)</strong>।</p>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                <div tabindex="0" role="region" aria-label="वैदिक देवता एवं उनके गुण तालिका" class="lg:col-span-7 table-scroll-region overflow-x-auto rounded-xl border-2 border-dark">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead><tr class="bg-dark text-gold"><th scope="col" class="p-2.5 border-b-2 border-gold">देवता / देवी</th><th scope="col" class="p-2.5 border-b-2 border-gold">भूमिका / विशेषता</th></tr></thead>
+                        <tbody class="divide-y divide-olive/40 font-medium">
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">इंद्र</td><td class="p-2.5 quiz-item">पुरंदर; किलों का विनाशक (हल के देवता)</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">अग्नि</td><td class="p-2.5">मनुष्य और ईश्वर के बीच मध्यस्थ</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">सोम</td><td class="p-2.5">वनस्पतियों के देवता</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">पृथ्वी एवं वायु</td><td class="p-2.5">प्रकृति के प्रमुख देवता</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">रुद्र</td><td class="p-2.5">पशुओं के रक्षक</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">अदिति</td><td class="p-2.5">इंद्र की माता (देवताओं की माता)</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">सावित्री</td><td class="p-2.5">गायत्री मंत्र उन्हें समर्पित है</td></tr>
+                            <tr class="bg-gold/15"><td class="p-2.5 font-bold">सिनीवाली</td><td class="p-2.5">उर्वरता की देवी</td></tr>
+                            <tr class="bg-cream"><td class="p-2.5 font-bold">राका</td><td class="p-2.5">समृद्धि की देवी; पूर्णिमा से संबंधित</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lg:col-span-5 bg-dark text-cream p-5 rounded-xl border-2 border-gold space-y-3 text-sm">
+                    <h3 class="font-bold text-gold text-base">3 मुख्य राजनीतिक यज्ञ</h3>
+                    <div class="p-3 rounded-lg bg-cream text-dark"><strong>1. राजसूय यज्ञ:</strong> <span class="quiz-item font-bold">"राज्याभिषेक"</span> के लिए किया जाता था।</div>
+                    <div class="p-3 rounded-lg bg-gold text-dark"><strong>2. वाजपेय यज्ञ:</strong> राजसूय के बाद — <span class="quiz-item font-bold">"शक्ति का पेय"</span> कहा जाता है।</div>
+                    <div class="p-3 rounded-lg bg-cream text-dark"><strong>3. अश्वमेध यज्ञ:</strong> <span class="quiz-item font-bold">क्षेत्रीय विस्तार (Expansion)</span> के लिए।</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOPIC 9: LATER VEDIC EXPANSION & CROPS -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05–06 • उत्तर वैदिक (1000–600 ई.पू.)</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">आर्य विस्तार, लोहा, कृषि एवं PGW <span class="hi-term text-sm font-semibold">(Later Vedic Expansion)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="sub-card p-4 rounded-xl"><strong>विस्तार व लोहा:</strong> पंजाब से पश्चिमी UP (<strong>कुरु = ऊपरी भाग, पांचाल = मध्य भाग</strong>) एवं दोआब से पूर्वी UP। <strong>पहली बार लोहा</strong> — कारण: <strong>लोहे के हथियार + घोड़े</strong>। <strong class="quiz-item">कृष्ण अयस / श्याम अयस</strong> (काली धातु); अयस = धातुएँ।</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15"><strong>कृषि शब्दावली:</strong> राजा भी खेत में शारीरिक श्रम करते थे।<br>• <strong class="quiz-item">व्रीहि</strong> = चावल<br>• <strong class="quiz-item">गोधूम</strong> = गेहूँ<br>• <strong class="quiz-item">यव</strong> = जौ | <strong>धान्य</strong> = अनाज व खाद्यान्न।</div>
+                <div class="sub-card p-4 rounded-xl"><strong>मृदभांड:</strong> धूसर रंग के मृदभांड — <strong class="quiz-item">PGW (चित्रित धूसर मृदभांड / Painted Grey Ware)</strong>।</div>
+            </div>
+        </section>
+
+        <!-- TOPIC 10: LATER POLITY, 8 MARRIAGES & RELIGION -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 06–07 • परिवर्तन व 8 विवाह</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">उत्तर वैदिक समाज, 8 विवाह एवं धर्म <span class="hi-term text-sm font-semibold">(Marriages &amp; Religion)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5 text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <p>• <strong>राजनीतिक संगठन केंद्रीकृत:</strong> <strong>सभा</strong> (ब्राह्मण प्रभुत्व; महिलाओं की अनुमति नहीं), <strong>समिति</strong> (पहले जैसी), <strong class="quiz-item">विदथ लुप्त हो गया</strong>।</p>
+                    <p>• <strong>वर्ण व्यवस्था:</strong> ब्राह्मण (यज्ञ), क्षत्रिय (युद्ध/रक्षा), वैश्य (व्यापार), शूद्र (शारीरिक श्रम) — <strong>वंशानुगत व कठोर</strong>; महिलाओं की स्थिति गिरी; <strong>गोत्र (कुल)</strong> प्रणाली उभरी।</p>
+                    <p>• <strong>अनुलोम विवाह:</strong> उच्च लड़का + निम्न लड़की। <strong>प्रतिलोम विवाह:</strong> उच्च लड़की + निम्न लड़का।</p>
+                </div>
+                <div class="bg-dark text-cream p-4 rounded-xl border-2 border-gold space-y-1.5">
+                    <h3 class="font-bold text-gold">उत्तर वैदिक धार्मिक परिवर्तन</h3>
+                    <p>• <strong>रुद्र</strong> का महत्व बढ़ा; इंद्र व अग्नि का घटा।</p>
+                    <p>• <strong class="quiz-item">पूषन (पशुओं के देवता)</strong> → शूद्रों के देवता।</p>
+                    <p>• <strong class="quiz-item">प्रजापति:</strong> ब्रह्मांड के निर्माता।</p>
+                    <p>• <strong>मूर्ति पूजा</strong> व <strong>पशु बलि</strong> बढ़ी; अश्वमेध, राजसूय व वाजपेय यज्ञ।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3 rounded-xl"><strong>1. ब्रह्म:</strong> वैदिक अनुष्ठानों से समान वर्ण में विवाह।</div>
+                <div class="sub-card p-3 rounded-xl"><strong>2. गंधर्व:</strong> प्रेम विवाह।</div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15"><strong>3. दैव:</strong> पुत्री को दक्षिणा रूप में पुरोहित को दान।</div>
+                <div class="sub-card p-3 rounded-xl"><strong>4. आर्ष:</strong> वधूमूल्य रूप में एक गाय और बैल।</div>
+                <div class="sub-card p-3 rounded-xl"><strong>5. प्रजापति:</strong> बिना दहेज के विवाह।</div>
+                <div class="sub-card p-3 rounded-xl"><strong>6. असुर:</strong> क्रय द्वारा विवाह।</div>
+                <div class="sub-card p-3 rounded-xl"><strong>7. राक्षस:</strong> अपहरण द्वारा विवाह।</div>
+                <div class="sub-card p-3 rounded-xl"><strong>8. पैशाच:</strong> अचेत लड़की से बलपूर्वक विवाह।</div>
+            </div>
+        </section>
+
+        <!-- TOPIC 11: EARLY VS LATER COMPARISON -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 07 • अंतिम पुनरावृत्ति</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">प्रारंभिक और उत्तर वैदिक काल में अंतर</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark hover:bg-dark hover:text-gold transition">↑ ऊपर जाएँ</a>
+            </div>
+            <div tabindex="0" role="region" aria-label="प्रारंभिक बनाम उत्तर वैदिक काल तुलना तालिका" class="table-scroll-region overflow-x-auto rounded-xl border-2 border-dark shadow-md">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead><tr class="bg-dark text-gold"><th scope="col" class="p-3.5 border-b-2 border-gold">आधार</th><th scope="col" class="p-3.5 border-b-2 border-gold">प्रारंभिक वैदिक काल (1500–1000 ई.पू.)</th><th scope="col" class="p-3.5 border-b-2 border-gold">उत्तर वैदिक काल (1000–600 ई.पू.)</th></tr></thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><td class="p-3 font-extrabold">प्रकृति</td><td class="p-3">कबायली बंधुत्व</td><td class="p-3">क्षेत्रीय राजव्यवस्था</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-extrabold">अर्थव्यवस्था</td><td class="p-3">पशुपालक समुदाय</td><td class="p-3">कृषक समुदाय</td></tr>
+                        <tr class="bg-cream"><td class="p-3 font-extrabold">महिलाएँ</td><td class="p-3">बेहतर स्थिति (सभा/समिति में भाग)</td><td class="p-3">स्थिति में गिरावट आई</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-extrabold">वर्ण व्यवस्था</td><td class="p-3">व्यवसाय पर आधारित, कठोर नहीं</td><td class="p-3">वंशानुगत एवं कठोर</td></tr>
+                        <tr class="bg-cream"><td class="p-3 font-extrabold">धर्म</td><td class="p-3">कोई मूर्ति पूजा नहीं</td><td class="p-3">मूर्ति पूजा शुरू हुई</td></tr>
+                        <tr class="bg-gold/15"><td class="p-3 font-extrabold">संकलित वेद</td><td class="p-3">केवल <strong>ऋग्वेद</strong></td><td class="p-3"><strong>सामवेद, यजुर्वेद एवं अथर्ववेद</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">स्व-मूल्यांकन</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरएक्टिव SSC PYQ अभ्यास प्रश्नोत्तरी (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span>
+                    <button type="button" onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition">पुनः शुरू करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING, DRAWER & MODAL -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button type="button" onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl hover:bg-dark hover:text-gold transition flex items-center gap-2"><i class="fa-solid fa-plus-circle text-base"></i><span id="floatingNoteBtnText">अतिरिक्त नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl hover:bg-gold hover:text-dark transition flex items-center gap-2"><i class="fa-solid fa-compass text-base"></i><span>सभी विषय</span></a>
+    </div>
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 backdrop-blur-xs z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" aria-label="मेरे सहेजे गए नोट्स" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button type="button" onclick="toggleNotesDrawer(false)" aria-label="Close drawer" class="w-8 h-8 rounded-lg bg-olive/40 text-cream hover:bg-gold hover:text-dark font-bold"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex items-center justify-between gap-2 text-xs font-bold">
+            <button type="button" onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ सामान्य नोट</button>
+            <div class="flex gap-1.5"><button type="button" onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive">निर्यात</button><button type="button" onclick="clearAllStudentNotes()" id="clearAllNotesBtn" aria-label="Clear notes" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+    <div id="noteEditorModal" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle" class="fixed inset-0 bg-dark/75 backdrop-blur-xs z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex items-center justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">अपना अतिरिक्त नोट जोड़ें</h3><button type="button" onclick="closeNoteEditorModal()" aria-label="Close modal" class="text-cream hover:text-gold text-lg"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-4">
+                <div class="p-3 rounded-xl bg-gold/20 border border-olive text-xs"><p id="noteTargetPreviewText" class="font-semibold text-dark italic">"चयनित अनुभाग"</p></div>
+                <input type="text" id="noteTagInput" placeholder="शीर्षक / टैग" class="w-full px-3 py-2 rounded-lg bg-cream text-dark border-2 border-olive font-bold text-xs sm:text-sm">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना नोट लिखें..." class="w-full p-3 rounded-lg bg-cream text-dark border-2 border-dark font-medium text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-extrabold text-dark bg-gold px-2 py-1 rounded">⚠️ कृपया कुछ लिखें!</p>
+                <div class="grid grid-cols-3 gap-2.5 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2.5 rounded-lg bg-gold text-dark border-2 border-dark">स्वर्ण</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2.5 rounded-lg bg-dark text-cream border-2 border-olive opacity-70">डार्क</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2.5 rounded-lg bg-cream text-dark border-2 border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2"><button type="button" onclick="closeNoteEditorModal()" class="px-4 py-2 rounded-lg bg-cream text-dark font-bold text-xs border border-olive">रद्द करें</button><button type="button" onclick="saveStudentNote()" class="px-5 py-2 rounded-lg bg-dark text-gold font-extrabold text-xs border-2 border-dark">नोट सहेजें</button></div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div class="font-bold text-gold">प्राचीन इतिहास • वैदिक युग — हिन्दी मास्टर नोट्स</div>
+            <div class="text-cream/70">त्वरित पुनरावृत्ति हेतु सम्पूर्ण अध्ययन मार्गदर्शिका • मुख्य शब्द अंग्रेज़ी में</div>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() { const secs = Array.from(document.querySelectorAll('main section[id]')); let cur = ''; for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; } return cur || window.location.hash || ''; }
+        function switchLanguage(e, lang, targetUrl) { const hash = getCurrentSectionHash(); if (window.parent && window.parent !== window) { e.preventDefault(); window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*'); return false; } if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; } return true; }
+        function jumpToTopic(id) { const t = document.getElementById(id); if (!t) return; t.scrollIntoView({ behavior: 'smooth', block: 'start' }); t.classList.remove('section-active-pulse'); void t.offsetWidth; t.classList.add('section-active-pulse'); }
+        window.addEventListener('scroll', () => { const h = document.documentElement.scrollHeight - window.innerHeight; document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%'; });
+        let revisionMode = false;
+        function toggleRevisionMode() { revisionMode = !revisionMode; document.querySelectorAll('.quiz-item').forEach(i => { if (revisionMode) { i.classList.add('quiz-blur'); i.classList.remove('revealed'); i.onclick = e => { e.stopPropagation(); i.classList.toggle('revealed'); }; } else { i.classList.remove('quiz-blur', 'revealed'); i.onclick = null; } }); document.getElementById('revisionText').textContent = revisionMode ? 'स्व-परीक्षण: ON' : 'स्व-परीक्षण: OFF'; document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash'; }
+        const searchInput = document.getElementById('searchInput'), clearSearch = document.getElementById('clearSearch');
+        searchInput.addEventListener('input', function() { const q = this.value.trim().toLowerCase(); clearSearch.classList.toggle('hidden', !q); document.querySelectorAll('.searchable-section').forEach(s => { s.style.display = (!q || s.innerText.toLowerCase().includes(q)) ? '' : 'none'; }); });
+        clearSearch.addEventListener('click', () => { searchInput.value = ''; clearSearch.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(s => s.style.display = ''); });
+
+        const quizData = [
+            { q: "1. तुर्किये के किस अभिलेख में इंद्र और वरुण जैसे वैदिक देवताओं का उल्लेख है?", options: ["जूनागढ़", "बोगज़कोई (Boghazkoi)", "बेहिस्तुन", "हाथीगुंफा"], answer: 1, exp: "बोगज़कोई अभिलेख (तुर्किये) में इंद्र, वरुण आदि वैदिक देवताओं के नाम मिलते हैं।" },
+            { q: "2. 'द आर्कटिक होम इन द वेदाज' पुस्तक किसने लिखी थी?", options: ["दयानंद सरस्वती", "मैक्स मूलर", "बाल गंगाधर तिलक", "अरबिंदो घोष"], answer: 2, exp: "बाल गंगाधर तिलक ने यह पुस्तक लिखी और कहा था कि 'सभी भारतीय आर्य थे'।" },
+            { q: "3. प्रारंभिक वैदिक काल (1500–1000 ई.पू.) में केवल कौन-सा वेद संकलित हुआ?", options: ["सामवेद", "ऋग्वेद", "यजुर्वेद", "अथर्ववेद"], answer: 1, exp: "केवल ऋग्वेद प्रारंभिक वैदिक काल में; शेष तीन वेद उत्तर वैदिक काल में संकलित हुए।" },
+            { q: "4. ऋग्वेद में कुल कितने सूक्त हैं?", options: ["1028", "1008", "108", "10,600"], answer: 0, exp: "ऋग्वेद में 1028 सूक्त और 10,600 ऋचाएँ हैं।" },
+            { q: "5. ऋग्वेद के मंत्रों का पाठ करने वाला पुरोहित कौन कहलाता है?", options: ["उद्गातृ", "अध्वर्यु", "होतृ (Hotri)", "ब्रह्मा"], answer: 2, exp: "ऋग्वेद = होतृ, सामवेद = उद्गातृ, यजुर्वेद = अध्वर्यु, अथर्ववेद = ब्रह्मा।" },
+            { q: "6. ऋषि विश्वामित्र द्वारा रचित गायत्री मंत्र (तीसरा मंडल) किस देवी को समर्पित है?", options: ["उषा", "अदिति", "सावित्री (Savitri)", "राका"], answer: 2, exp: "गायत्री मंत्र (3रा मंडल) ऋषि विश्वामित्र द्वारा देवी सावित्री के लिए लिखा गया।" },
+            { q: "7. ऋग्वेद के किस मंडल में पुरुष सूक्त (चार वर्ण) का उल्लेख है?", options: ["तीसरा", "सातवाँ", "नौवाँ", "दसवाँ (10th Mandala)"], answer: 3, exp: "10वें मंडल के पुरुष सूक्त में मुख-ब्राह्मण, भुजाएँ-क्षत्रिय, जाँघें-वैश्य व पैर-शूद्र वर्णित हैं।" },
+            { q: "8. सामवेद पारंपरिक रूप से किस उपवेद से जुड़ा है?", options: ["आयुर्वेद", "धनुर्वेद", "गंधर्ववेद (Gandharvaveda)", "शिल्पवेद"], answer: 2, exp: "सामवेद (संगीत की पुस्तक) गंधर्ववेद उपवेद से जुड़ा है।" },
+            { q: "9. नचिकेता और यम (मृत्यु के देवता) की कहानी किस उपनिषद में है?", options: ["मुंडक", "कठ उपनिषद (Katha)", "बृहदारण्यक", "छांदोग्य"], answer: 1, exp: "कठ उपनिषद (यजुर्वेद) में नचिकेता और यम की कहानी वर्णित है।" },
+            { q: "10. 'सत्यमेव जयते' किस उपनिषद से लिया गया है?", options: ["महा उपनिषद", "मांडूक्य", "मुंडक उपनिषद (Mundaka)", "जाबाल"], answer: 2, exp: "सत्यमेव जयते = मुंडक उपनिषद; वसुधैव कुटुम्बकम = महा उपनिषद (अध्याय 6)।" },
+            { q: "11. अथर्ववेद से संबद्ध एकमात्र जीवित ब्राह्मण ग्रंथ कौन-सा है?", options: ["शतपथ", "तैत्तिरीय", "गोपथ ब्राह्मण (Gopatha)", "ऐतरेय"], answer: 2, exp: "गोपथ ब्राह्मण अथर्ववेद का एकमात्र जीवित ब्राह्मण ग्रंथ है।" },
+            { q: "12. सबसे प्राचीन आस्तिक दर्शन 'सांख्य' के प्रतिपादक कौन हैं?", options: ["पतंजलि", "कपिल (Kapila)", "कणाद", "जैमिनी"], answer: 1, exp: "सांख्य = कपिल, न्याय = गौतम, वैशेषिक = कणाद, योग = पतंजलि, उत्तर मीमांसा = बादरायण, पूर्व = जैमिनी।" },
+            { q: "13. कौन-सा वेदांग व्युत्पत्तिशास्त्र (Etymology) के अध्ययन से संबंधित है?", options: ["शिक्षा", "कल्प", "निरुक्त (Nirukta)", "छंद"], answer: 2, exp: "निरुक्त = व्युत्पत्तिशास्त्र; शिक्षा = ध्वनिविज्ञान; कल्प = प्रथाएँ; व्याकरण; ज्योतिष; छंद = काव्य।" },
+            { q: "14. चिनाब नदी का प्राचीन ऋग्वैदिक नाम क्या था?", options: ["वितस्ता", "अस्किनी (Askini)", "परुष्णी", "शुतुद्री"], answer: 1, exp: "झेलम = वितस्ता, चिनाब = अस्किनी, रावी = परुष्णी, ब्यास = विपाशा, सतलुज = शुतुद्री।" },
+            { q: "15. 10 राजाओं का युद्ध (दशराज्ञ, 7वाँ मंडल) किस नदी तट पर लड़ा गया?", options: ["सिंधु", "सरस्वती", "परुष्णी (रावी)", "यमुना"], answer: 2, exp: "भरत कबीले (सुदास) ने परुष्णी (रावी) तट पर 10 राजाओं को हराया।" },
+            { q: "16. प्रारंभिक वैदिक काल में 'गविष्टि' का क्या अर्थ था?", options: ["कर संग्रहक", "धनी व्यक्ति", "मवेशियों के लिए युद्ध", "गृहस्थ"], answer: 2, exp: "अघन्या = गाय, गोमत = धनी व्यक्ति, गविष्टि = मवेशियों के लिए युद्ध।" },
+            { q: "17. किस राजनीतिक यज्ञ को 'शक्ति का पेय' कहा जाता था?", options: ["राजसूय", "वाजपेय (Vajpeya)", "अश्वमेध", "सोमयाग"], answer: 1, exp: "राजसूय = राज्याभिषेक, वाजपेय = शक्ति का पेय, अश्वमेध = क्षेत्रीय विस्तार।" },
+            { q: "18. उत्तर वैदिक काल में 'व्रीहि' और 'गोधूम' क्रमशः किसके लिए प्रयुक्त होते थे?", options: ["जौ व चावल", "चावल व गेहूँ", "गेहूँ व जौ", "अनाज व धातु"], answer: 1, exp: "व्रीहि = चावल, गोधूम = गेहूँ, यव = जौ, धान्य = अनाज व खाद्यान्न।" },
+            { q: "19. उत्तर वैदिक काल में कौन-सी सभा लुप्त हो गई थी?", options: ["सभा", "समिति", "विदथ (Vidatha)", "परिषद"], answer: 2, exp: "विदथ लुप्त हो गया और सभा में महिलाओं की भागीदारी बंद कर दी गई।" },
+            { q: "20. किस विवाह में पिता अपनी पुत्री को दक्षिणा रूप में पुरोहित को दान करता था?", options: ["आर्ष", "दैव विवाह (Daiva)", "प्रजापति", "राक्षस"], answer: 1, exp: "दैव = पुरोहित को दक्षिणा; प्रजापति = बिना दहेज; राक्षस = अपहरण; असुर = क्रय द्वारा।" }
+        ];
+
+        let quizScore = 0, answeredQuestions = new Set();
+        const escapeHtml = s => String(s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m]);
+        function updateScoreBadge() { document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+        function renderQuiz() { quizScore = 0; answeredQuestions.clear(); updateScoreBadge(); document.getElementById('quizContainer').innerHTML = quizData.map((it, idx) => `<div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between"><div><p class="font-extrabold text-sm mb-3">${escapeHtml(it.q)}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((opt, o) => `<button type="button" onclick="checkAnswer(${idx},${o})" id="q-${idx}-opt-${o}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40 transition">${String.fromCharCode(65+o)}. ${escapeHtml(opt)}</button>`).join('')}</div></div><div id="q-exp-${idx}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${escapeHtml(it.exp)}</div></div>`).join(''); }
+        function checkAnswer(qIdx, sel) { if (answeredQuestions.has(qIdx)) return; answeredQuestions.add(qIdx); const ok = quizData[qIdx].answer; if (sel === ok) { quizScore++; updateScoreBadge(); } quizData[qIdx].options.forEach((_, o) => { const b = document.getElementById(`q-${qIdx}-opt-${o}`); b.disabled = true; if (o === ok) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; } else if (o === sel) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; } }); document.getElementById(`q-exp-${qIdx}`).classList.remove('hidden'); }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_vedic_age_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .trick-box, main table tbody tr, main section > div.bg-dark, main section ul > li, main section h2').forEach((el, idx) => {
+                if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return;
+                const id = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', id); el.classList.add('note-target-element');
+                if (el.tagName !== 'TR' && el.tagName !== 'H2') { const b = document.createElement('button'); b.type = 'button'; b.className = 'quick-add-note-btn no-print'; b.innerHTML = '<i class="fa-solid fa-plus"></i> नोट'; b.addEventListener('click', e => { e.stopPropagation(); openNoteEditorForTarget(id); }); el.appendChild(b); }
+                el.addEventListener('click', e => { if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return; e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(id); });
+            });
+        }
+        function toggleClickNoteMode() { clickNoteMode = !clickNoteMode; document.body.classList.toggle('click-note-mode-active', clickNoteMode); document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF'; document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode); document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'क्लिक करें (बंद)' : 'अतिरिक्त नोट जोड़ें'; document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none'; }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeNoteEditorModal(); toggleNotesDrawer(false); } });
+        function openNoteEditorForTarget(anchorId, noteId = null) { currentTargetAnchorId = anchorId; editingNoteId = noteId; const t = document.querySelector(`[data-note-anchor="${anchorId}"]`); let snip = 'सामान्य नोट'; if (t) { const c = t.cloneNode(true); c.querySelectorAll('.student-custom-note, .quick-add-note-btn').forEach(n => n.remove()); snip = c.innerText.replace(/\s+/g,' ').trim().slice(0,110)+'...'; } document.getElementById('noteTargetPreviewText').textContent = `"${snip}"`; document.getElementById('noteValidationError').classList.add('hidden'); const ex = noteId ? studentNotes.find(n => n.id === noteId) : null; document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु'; document.getElementById('noteContentInput').value = ex ? ex.content : ''; selectNoteTheme(ex ? ex.theme : 'gold'); const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex'); }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(theme) { selectedTheme = theme; ['gold','dark','cream'].forEach(t => { const b = document.getElementById('themeBtn-'+t); b.classList.toggle('opacity-70', t!==theme); b.classList.toggle('ring-2', t===theme); }); }
+        function saveStudentNote() { const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट'; const content = document.getElementById('noteContentInput').value.trim(); if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; } const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`); const sectionTitle = (t && t.closest('section')?.querySelector('h2')) ? t.closest('section').querySelector('h2').innerText.trim() : 'सामान्य नोट'; const ts = new Date().toLocaleDateString('hi-IN',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}); if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); } else studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); persistAndRenderStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode(); }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); persistAndRenderStudentNotes(); }
+        function persistAndRenderStudentNotes() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(e => e.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]'); if (!t) return;
+                const tc = n.theme === 'dark' ? 'student-note-dark' : (n.theme === 'cream' ? 'student-note-cream' : 'student-note-gold');
+                const h = `<div id="${escapeHtml(n.id)}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 pb-1.5 mb-2 border-b border-current/20"><span class="px-2 py-0.5 rounded text-[11px] font-extrabold bg-dark text-gold">${escapeHtml(n.tag)}</span><div class="flex gap-1 no-print"><button type="button" onclick="openNoteEditorForTarget('${escapeHtml(n.anchorId)}','${escapeHtml(n.id)}')" class="px-2 py-0.5 rounded text-xs font-bold bg-cream text-dark border border-dark">संपादित</button><button type="button" onclick="deleteStudentNote('${escapeHtml(n.id)}')" class="px-2 py-0.5 rounded text-xs font-bold bg-dark text-cream">हटाएँ</button></div></div><div class="text-xs sm:text-sm font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                const w = document.createElement(t.tagName === 'TR' ? 'tr' : 'div'); w.className = 'student-custom-note-wrapper';
+                if (t.tagName === 'TR') { const td = document.createElement('td'); td.colSpan = t.children.length || 3; td.innerHTML = h; w.appendChild(td); t.insertAdjacentElement('afterend', w); } else { w.innerHTML = h; t.appendChild(w); }
+            });
+            document.getElementById('drawerNotesList').innerHTML = studentNotes.length ? studentNotes.map(n => `<div class="sub-card p-3 rounded-xl border-l-4 border-l-dark"><span class="gold-badge text-[11px] px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><p class="text-[11px] text-olive mt-1 truncate">${escapeHtml(n.sectionTitle)}</p><p class="text-xs font-semibold text-dark mt-1 whitespace-pre-line">${escapeHtml(n.content)}</p><div class="flex justify-between pt-2 mt-2 border-t border-olive/30 text-xs font-bold"><button type="button" onclick="jumpToSavedNote('${escapeHtml(n.id)}')">नोट पर जाएँ</button><button type="button" onclick="deleteStudentNote('${escapeHtml(n.id)}')">हटाएँ</button></div></div>`).join('') : '<div class="text-center py-10 text-xs text-olive font-bold">अभी कोई अतिरिक्त नोट नहीं है।</div>';
+        }
+        function toggleNotesDrawer(open) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !open); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !open); }
+        function jumpToSavedNote(id) { toggleNotesDrawer(false); const el = document.getElementById(id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.add('section-active-pulse'); } }
+        function exportStudentNotes() { if (!studentNotes.length) return; const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([studentNotes.map((n,i)=>`${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n---\n')], { type: 'text/plain;charset=utf-8' })); a.download = 'Vedic_Age_Hindi_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove(); }
+        function clearAllStudentNotes() { if (!studentNotes.length) return; const b = document.getElementById('clearAllNotesBtn'); if (b.getAttribute('data-confirming') === 'true') { studentNotes = []; persistAndRenderStudentNotes(); b.removeAttribute('data-confirming'); b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; } else { b.setAttribute('data-confirming', 'true'); b.textContent = 'हटाएँ?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { b.removeAttribute('data-confirming'); b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); } }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); } catch { studentNotes = []; } renderAllStudentNotes(); if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); } };
+    </script>
+</body>
+</html>
