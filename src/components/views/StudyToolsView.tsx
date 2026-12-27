@@ -1601,6 +1601,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 02 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/indus_valley_civilization.html',
+    htmlFileHi: '/study-tools-ga/history/indus_valley_civilization_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/indus-valley-civilization.jpg?v=2',
     quizAnchor: '#quick-quiz',
