@@ -1836,6 +1836,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 12 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/tripartite_and_cholas.html',
+    htmlFileHi: '/study-tools-ga/history/tripartite_and_cholas_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/tripartite-and-cholas.jpg',
     quizAnchor: '#quick-quiz',
