@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मंदिर वास्तुकला (Temple Architecture) — प्राचीन इतिहास हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif; line-height: 1.72; }
+        .hi-term { font-size: 0.9em; font-weight: 700; color: #655602; }
+        .bg-dark .hi-term, .trick-box .hi-term { color: #FDE68A; }
+        .hist-diagram-card { background: #FFFDF8; border: 2px solid #8D7A02; border-radius: 0.9rem; padding: 0.95rem 1rem 0.85rem; box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08); }
+        .hist-diagram-title { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em; color: #FAEED9; background: #38370D; padding: 0.28rem 0.7rem; border-radius: 9999px; margin-bottom: 0.55rem; }
+        .hist-diagram-svg { width: 100%; height: auto; display: block; font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif; }
+        .lang-switch-pill { display: inline-flex; align-items: center; padding: 2px; border-radius: 9999px; background: rgba(250, 238, 217, 0.14); border: 2px solid #E1A837; gap: 2px; }
+        .lang-switch-pill a, .lang-switch-pill span { padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 800; line-height: 1.25; white-space: nowrap; transition: all 0.15s ease; }
+        .lang-switch-pill .lang-active { background: #E1A837; color: #38370D; }
+        .lang-switch-pill .lang-idle { color: #FAEED9; text-decoration: none; }
+        .lang-switch-pill .lang-idle:hover { background: rgba(250, 238, 217, 0.22); }
+        .table-scroll-region { overflow: auto; max-inline-size: 100%; max-block-size: min(560px, 80vh); container-type: inline-size; }
+        .table-scroll-region:focus-visible { outline: 3px solid #E1A837; outline-offset: 2px; }
+        .resp-table { border-collapse: separate; border-spacing: 0; }
+        .resp-table thead { position: sticky; inset-block-start: 0; z-index: 2; }
+        .resp-table tbody th[scope="row"] { position: sticky; inset-inline-start: 0; z-index: 1; background: #FAEED9; }
+        .resp-table tbody tr:nth-child(even) th[scope="row"] { background: #F5E6BE; }
+        .resp-table caption { caption-side: top; text-align: left; font-size: 0.75rem; font-weight: 800; color: #655602; padding: 0.5rem 0.75rem; background: rgba(225, 168, 55, 0.18); border-bottom: 1px solid rgba(141, 122, 2, 0.4); }
+        @container (width < 560px) {
+            .resp-table, .resp-table thead, .resp-table tbody, .resp-table tr, .resp-table th, .resp-table td { display: block; }
+            .resp-table { min-width: 0 !important; }
+            .resp-table thead { display: none; }
+            .resp-table tr { margin-block-end: 0.9rem; border: 1.5px solid #8D7A02; border-radius: 0.65rem; overflow: hidden; }
+            .resp-table tbody th[scope="row"] { position: sticky; inset-block-start: 0; z-index: 2; background: #38370D !important; color: #E1A837; font-weight: 800; }
+            .resp-table td::before { content: attr(data-label) ": "; font-weight: 800; color: #655602; }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-gopuram"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">प्राचीन इतिहास • सम्पूर्ण हिन्दी मास्टर नोट्स</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">मंदिर वास्तुकला <span class="hi-term text-xs font-semibold">(Temple Architecture)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/history/temple_architecture.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="Switch to English Master Notes">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="नागर, कोणार्क, एलोरा, ऐहोल..." aria-label="Search Temple Architecture Hindi notes" class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" type="button" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" type="button" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button type="button" onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" type="button" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">स्व-परीक्षण: OFF</span>
+                </button>
+                <button type="button" onclick="window.print()" aria-label="Print notes" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड चालू है:</strong> किसी भी कार्ड, बिंदु या शीर्षक पर क्लिक करके नोट जोड़ें!</span>
+                <button type="button" onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% सम्पूर्ण हिन्दी नोट्स • मुख्य शब्द अंग्रेज़ी में
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        प्राचीन इतिहास: <span class="text-gold underline decoration-olive">मंदिर वास्तुकला</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">नागर, भूमिज, कलिंग, मारु-गुर्जर, कश्मीरी, द्रविड़ एवं वेसर</strong> — खजुराहो, कोणार्क, मोढेरा, महाबलीपुरम, बृहदीश्वर, मीनाक्षी अम्मन, ऐहोल, पट्टदकल, <strong class="text-gold">एलोरा और एलिफेंटा गुफाएँ</strong> — सभी यूनेस्को वर्ष, निर्माता, मुद्रा नोट एवं 28 मंदिर छवियाँ एक साथ!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">नागर: <strong>5वीं सदी ई.</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> कलिंग देउल</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">एलोरा: <strong>34 गुफाएँ</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">एलिफेंटा: <strong>7 गुफाएँ</strong></div>
+                        <a href="/study-tools-ga/history/temple_architecture.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark border border-cream font-extrabold hover:bg-cream transition inline-flex items-center gap-1.5"><i class="fa-solid fa-language"></i> English में पढ़ें →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">अध्याय 11 • मंदिर कला</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">भारतीय शैलियाँ एवं यूनेस्को स्थल</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">खजुराहो</span><span class="text-sm font-extrabold">यूनेस्को 1986</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">बृहदीश्वर</span><span class="text-sm font-extrabold">यूनेस्को 1987</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">रानी की वाव</span><span class="text-sm font-extrabold">₹100 • 2014</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">एलोरा गुफाएँ</span><span class="text-sm font-extrabold">₹20 • 1983</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय <span class="hi-term text-base font-semibold">(Topics at a Glance)</span></h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">12 मॉड्यूल + 4 आरेख + 28 छवियाँ + 25 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                <button type="button" onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">01</span><h3 class="font-bold text-xs sm:text-sm">नागर एवं खजुराहो</h3><p class="text-[11px] text-olive mt-0.5">अंग, कंदरिया, लक्ष्मण मंदिर</p></button>
+                <button type="button" onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">02</span><h3 class="font-bold text-xs sm:text-sm">भूमिज एवं चौसठ योगिनी</h3><p class="text-[11px] text-olive mt-0.5">ताराकार योजना, मितावली 65 कक्ष</p></button>
+                <button type="button" onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">03</span><h3 class="font-bold text-xs sm:text-sm">कलिंग शैली (ओडिशा)</h3><p class="text-[11px] text-olive mt-0.5">3 देउल, लिंगराज, कोणार्क</p></button>
+                <button type="button" onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">04</span><h3 class="font-bold text-xs sm:text-sm">मारु-गुर्जर एवं मार्तंड</h3><p class="text-[11px] text-olive mt-0.5">मोढेरा, दिलवाड़ा, रानी की वाव</p></button>
+                <button type="button" onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">05</span><h3 class="font-bold text-xs sm:text-sm">पल्लव स्थापत्य</h3><p class="text-[11px] text-olive mt-0.5">सप्त रथ, तट मंदिर, कैलासनाथर</p></button>
+                <button type="button" onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">06</span><h3 class="font-bold text-xs sm:text-sm">चोल एवं नायक द्रविड़</h3><p class="text-[11px] text-olive mt-0.5">बृहदीश्वर, मीनाक्षी अम्मन</p></button>
+                <button type="button" onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">07</span><h3 class="font-bold text-xs sm:text-sm">चालुक्य एवं ऐहोल समूह</h3><p class="text-[11px] text-olive mt-0.5">वेसर, दुर्गा, लाड़ खाँ, मेगुती</p></button>
+                <button type="button" onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">08</span><h3 class="font-bold text-xs sm:text-sm">पट्टदकल एवं विरुपाक्ष</h3><p class="text-[11px] text-olive mt-0.5">पट्टदकल बनाम हम्पी तुलना</p></button>
+                <button type="button" onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">09</span><h3 class="font-bold text-xs sm:text-sm">एलोरा गुफाएँ</h3><p class="text-[11px] text-olive mt-0.5">34 गुफाएँ, 3 धर्म, गुफा 16</p></button>
+                <button type="button" onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">10</span><h3 class="font-bold text-xs sm:text-sm">एलिफेंटा गुफाएँ</h3><p class="text-[11px] text-olive mt-0.5">घारापुरी, 7 गुफाएँ, त्रिमूर्ति</p></button>
+                <button type="button" onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">11</span><h3 class="font-bold text-xs sm:text-sm">यूनेस्को एवं नोट तालिका</h3><p class="text-[11px] text-olive mt-0.5">सभी वर्ष + ₹20 / ₹100</p></button>
+                <button type="button" onclick="jumpToTopic('quick-quiz')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">★</span><h3 class="font-bold text-xs sm:text-sm">25 SSC PYQ प्रश्नोत्तरी</h3><p class="text-[11px] text-cream/80 mt-0.5">चीट-शीट + अभ्यास क्विज़</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: NAGARA & KHAJURAHO -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01–02 • उत्तर भारतीय शैली</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">नागर शैली के अंग एवं खजुराहो मंदिर</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+
+            <!-- SVG 1: Nagara vs Dravida vs Vesara -->
+            <div class="hist-diagram-card mb-5">
+                <div class="hist-diagram-title"><i class="fa-solid fa-layer-group"></i> आरेख 01 • भारतीय मंदिर वास्तुकला की 3 प्रमुख शैलियाँ: नागर, द्रविड़ एवं वेसर तुलना</div>
+                <svg viewBox="0 0 880 158" class="hist-diagram-svg" role="img" aria-label="नागर शैली वक्ररेखीय शिखर आमलक कलश, द्रविड़ शैली पिरामिडनुमा विमान गोपुरम और परकोटा, वेसर शैली नागर और द्रविड़ का मिश्रण">
+                    <!-- Nagara -->
+                    <rect x="8" y="8" width="276" height="142" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                    <text x="146" y="28" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">1. नागर शैली (उत्तर भारत)</text>
+                    <path d="M116 105 Q122 58 146 46 Q170 58 176 105 Z" fill="#E1A837" stroke="#38370D" stroke-width="1.8" />
+                    <ellipse cx="146" cy="45" rx="11" ry="4" fill="#38370D" />
+                    <circle cx="146" cy="38" r="3.5" fill="#8D7A02" />
+                    <rect x="84" y="105" width="124" height="10" fill="#38370D" />
+                    <rect x="92" y="86" width="28" height="19" fill="#8D7A02" stroke="#38370D" stroke-width="1.2" />
+                    <text x="146" y="131" text-anchor="middle" fill="#38370D" font-size="9.8" font-weight="700">वक्ररेखीय शिखर • आमलक व कलश</text>
+                    <text x="146" y="144" text-anchor="middle" fill="#655602" font-size="9.2">ऊँचा चबूतरा (जगती) • उरुश्रृंग</text>
+
+                    <!-- Dravida -->
+                    <rect x="302" y="8" width="276" height="142" rx="10" fill="#38370D" stroke="#E1A837" stroke-width="2" />
+                    <text x="440" y="28" text-anchor="middle" fill="#E1A837" font-size="13" font-weight="800">2. द्रविड़ शैली (दक्षिण भारत)</text>
+                    <polygon points="396,105 404,88 476,88 484,105" fill="#E1A837" stroke="#FAEED9" stroke-width="1.2" />
+                    <polygon points="406,88 413,71 467,71 474,88" fill="#E1A837" stroke="#FAEED9" stroke-width="1.2" />
+                    <polygon points="416,71 423,55 457,55 464,71" fill="#E1A837" stroke="#FAEED9" stroke-width="1.2" />
+                    <path d="M428 55 Q440 40 452 55 Z" fill="#FAEED9" />
+                    <rect x="342" y="76" width="22" height="29" fill="#8D7A02" stroke="#FAEED9" stroke-width="1.2" />
+                    <rect x="336" y="105" width="208" height="8" fill="#8D7A02" />
+                    <text x="353" y="71" text-anchor="middle" fill="#FDE68A" font-size="8.2" font-weight="700">गोपुरम</text>
+                    <text x="440" y="131" text-anchor="middle" fill="#FAEED9" font-size="9.8" font-weight="700">पिरामिडनुमा विमान • शिखर/स्तूपिका</text>
+                    <text x="440" y="144" text-anchor="middle" fill="#FDE68A" font-size="9.2">परकोटा दीवार • पुष्करणी (तालाब)</text>
+
+                    <!-- Vesara -->
+                    <rect x="596" y="8" width="276" height="142" rx="10" fill="#FAEED9" stroke="#8D7A02" stroke-width="2" />
+                    <text x="734" y="28" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">3. वेसर शैली (दक्कन • मिश्रित)</text>
+                    <polygon points="694,105 702,88 766,88 774,105" fill="#8D7A02" stroke="#38370D" stroke-width="1.3" />
+                    <path d="M704 88 Q712 58 734 48 Q756 58 764 88 Z" fill="#E1A837" stroke="#38370D" stroke-width="1.5" />
+                    <ellipse cx="734" cy="46" rx="9" ry="3.5" fill="#38370D" />
+                    <rect x="676" y="105" width="116" height="9" fill="#38370D" />
+                    <text x="734" y="131" text-anchor="middle" fill="#38370D" font-size="9.8" font-weight="700">नागर + द्रविड़ का संकर (मिश्रण)</text>
+                    <text x="734" y="144" text-anchor="middle" fill="#655602" font-size="9.2">चालुक्य • पट्टदकल • राष्ट्रकूट</text>
+                </svg>
+            </div>
+
+            <p class="text-sm mb-3 font-medium"><strong>उद्भव:</strong> <strong>5वीं शताब्दी ईस्वी (गुप्त काल)</strong>; उत्तर भारत (<strong>हिमालय से विंध्य</strong> तक) में विस्तृत। प्रमुख आरेख अंग: <em>आमलक (चक्रनुमा शीर्ष शिला), कलश (शीर्ष कलश), शिखर (मुख्य शिखर), महामंडप (मुख्य सभा भवन), मंडप (सभा भवन), अर्धमंडप (प्रवेश मंडप), उरुश्रृंग / उरु-शिखर (सहायक शिखर), झरोखे / गवाक्ष (बालकनी), जंघा (अलंकृत भित्ति/दीवार), जगती (ऊँचा चबूतरा), अधिष्ठान (आधार पीठ), गर्भगृह (मुख्य देवस्थान), प्रवेश सोपान (सीढ़ियाँ)</em>।</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm mb-5">
+                <div class="sub-card p-3.5 rounded-xl"><strong>मंडप और अंतराल <span class="hi-term">(Mandapa &amp; Antarala)</span>:</strong> स्तंभों वाला सभा भवन (<em>मंडप</em>) जो संकीर्ण प्रकोष्ठ (<strong class="quiz-item">अंतराल</strong>) द्वारा गर्भगृह से जुड़ता है।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>गर्भगृह <span class="hi-term">(Garbhagriha)</span>:</strong> सबसे ऊँचे शिखर के ठीक नीचे स्थित मुख्य देवस्थान जहाँ प्रधान देवता विराजमान होते हैं।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>शिखर <span class="hi-term">(Shikhara)</span>:</strong> ऊँचा, वक्ररेखीय (मधुमक्खी के छत्ते जैसा) शिखर जो शीर्ष पर अंदर की ओर मुड़ता है।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>आमलक और कलश <span class="hi-term">(Amalaka &amp; Kalasha)</span>:</strong> धारीदार चकतीनुमा शिला (<strong class="quiz-item">आमलक</strong>) जिसके शीर्ष पर घड़े जैसा कलश (<strong class="quiz-item">कलश</strong>) होता है।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>उरुश्रृंग <span class="hi-term">(Urushringa)</span>:</strong> मुख्य शिखर के किनारों से जुड़े हुए लघु सहायक शिखर।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>जगती <span class="hi-term">(Jagati)</span>:</strong> ऊँचा पत्थर का चबूतरा/पीठ जिस पर सीढ़ियों द्वारा चढ़कर मंदिर में प्रवेश किया जाता है।</div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-dark space-y-2">
+                    <h3 class="font-extrabold text-base">कंदरिया महादेव मंदिर (खजुराहो)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/kandariya_mahadeva.jpg','कंदरिया महादेव मंदिर — खजुराहो, मध्य प्रदेश (यूनेस्को 1986)')">
+                        <img src="/study-tools-ga/history/temple-images/kandariya_mahadeva.jpg" alt="कंदरिया महादेव मंदिर, खजुराहो" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                        <figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>कंदरिया महादेव • खजुराहो</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption>
+                    </figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>स्थान:</strong> छतरपुर जिला, मध्य प्रदेश (पश्चिमी समूह)। <strong>यूनेस्को 1986</strong>।</li>
+                        <li><strong>निर्माता:</strong> चंदेल वंश — <strong>राजा विद्याधर</strong> (<strong>1025–1050 ईस्वी</strong>)।</li>
+                        <li><strong>देवता:</strong> <strong>भगवान शिव</strong> (संगमरमर का शिवलिंग)।</li>
+                        <li><strong>विशेषता:</strong> <strong>31 मीटर</strong> मुख्य शिखर जो <strong class="quiz-item">84 लघु शिखरों (उरुश्रृंगों)</strong> से घिरा है (कैलाश पर्वत का प्रतीक)। ऊँची जगती, <em>पंचायतन</em> विन्यास, <strong>870 से अधिक मूर्तियाँ</strong> (देवता, अप्सराएँ, मिथुन) एवं अलंकृत <strong>मकर तोरण</strong>।</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-olive bg-gold/15 space-y-2">
+                    <h3 class="font-extrabold text-base">लक्ष्मण मंदिर (खजुराहो)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/lakshmana_khajuraho.jpg','लक्ष्मण मंदिर — खजुराहो, मध्य प्रदेश (संपूर्ण पंचायतन)')">
+                        <img src="/study-tools-ga/history/temple-images/lakshmana_khajuraho.jpg" alt="लक्ष्मण मंदिर, खजुराहो" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                        <figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>लक्ष्मण मंदिर • खजुराहो</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption>
+                    </figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>सबसे प्राचीन व सर्वोत्तम संरक्षित नागर मंदिर। <strong>निर्माता:</strong> चंदेल राजा <strong>यशोवर्मन (लक्षवर्मन)</strong> (<strong>930–950 ईस्वी</strong>; <strong>954 ईस्वी</strong> में पुत्र <strong>धंगदेव</strong> द्वारा प्रतिष्ठित)।</li>
+                        <li><strong>देवता:</strong> <strong class="quiz-item">वैकुंठ विष्णु</strong> (दुर्लभ 3 सिर, 4 भुजा — मानव + <strong>नरसिंह [सिंह]</strong> + <strong>वराह [शूकर]</strong>)।</li>
+                        <li><strong>अद्वितीय स्थिति:</strong> खजुराहो का <strong class="quiz-item">एकमात्र मंदिर</strong> जिसका संपूर्ण <strong>पंचायतन विन्यास</strong> (जगती + मुख्य मंदिर + चारों कोनों के सहायक मंदिर) अक्षुण्ण है।</li>
+                        <li>प्रवेश द्वार पर <strong>दशावतार</strong> एवं सरदल पर देवी लक्ष्मी; अधिष्ठान पर युद्ध, शिकार व शाही जुलूस का अंकन।</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: BHUMIJA & CHAUSATH YOGINI -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02–03 • मध्य भारतीय उप-शैलियाँ</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">भूमिज शैली एवं चौसठ योगिनी मंदिर (मितावली)</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-2">
+                    <h3 class="font-extrabold text-base">भूमिज शैली (संस्कृत: "पृथ्वी से उत्पन्न" / "मंजिला")</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/udayeshwara_bhumija.jpg','उदयेश्वर (नीलकंठ) मंदिर — उदयपुर, मध्य प्रदेश (भूमिज शैली)')">
+                        <img src="/study-tools-ga/history/temple-images/udayeshwara_bhumija.jpg" alt="उदयेश्वर मंदिर, उदयपुर मध्य प्रदेश" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300">
+                        <figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>उदयेश्वर मंदिर • उदयपुर, MP</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption>
+                    </figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>उद्भव:</strong> <strong>10वीं–11वीं सदी ई.</strong>, मालवा (मध्य प्रदेश) में <strong>परमार</strong> शासकों (<strong>राजा भोज</strong> व <strong>उदयादित्य</strong>) के अधीन।</li>
+                        <li>प्रथम वर्णन: 11वीं सदी के ग्रंथ <strong class="quiz-item">समरांगण सूत्रधार</strong> (रचनाकार: <strong>राजा भोज</strong>) में।</li>
+                        <li>शिखर के 4 चतुर्थांश (<em>लताओं</em> द्वारा विभाजित) जिनमें लघु शिखरों (<strong>कूटस्तंभों</strong>) की क्षैतिज/ऊर्ध्वाधर पंक्तियाँ होती हैं।</li>
+                        <li>योजना: वर्ग को घुमाकर बनाई गई <strong class="quiz-item">ताराकार (स्टार-आकार)</strong> योजना; सख्ती से <strong>निरंधार</strong> (बंद आंतरिक प्रदक्षिणा पथ का अभाव)। विस्तार: मालवा–महाराष्ट्र–राजस्थान–गुजरात–छत्तीसगढ़।</li>
+                        <li><strong>प्रमुख उदाहरण:</strong> <em>उदयेश्वर मंदिर</em> (उदयपुर, MP — उदयादित्य), <em>अंबरनाथ शिव मंदिर</em> (ठाणे, महाराष्ट्र — <strong>शिलाहार वंश</strong>), <em>गोंदेश्वर मंदिर</em> (सिन्नर, महाराष्ट्र), <em>महानालेश्वर मंदिर</em> (मेनाल, राजस्थान)।</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold space-y-2">
+                    <h3 class="font-extrabold text-base text-gold">चौसठ योगिनी मंदिर, मितावली (मुरैना, MP)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-gold bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/chausath_yogini_mitaoli.jpg','चौसठ योगिनी मंदिर (इकत्तरसो महादेव) — मितावली, मुरैना, MP')">
+                        <img src="/study-tools-ga/history/temple-images/chausath_yogini_mitaoli.jpg" alt="चौसठ योगिनी मंदिर, मितावली" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300">
+                        <figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>चौसठ योगिनी • मुरैना, MP</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption>
+                    </figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>अन्य नाम: <strong class="quiz-item text-gold">इकत्तरसो महादेव मंदिर</strong>।</li>
+                        <li>निर्माण: <strong>11वीं सदी ई.</strong> में <strong>कच्छपघात वंश</strong> के <strong class="quiz-item text-gold">राजा देवपाल</strong> द्वारा।</li>
+                        <li>100 फुट ऊँची पहाड़ी पर वृत्ताकार योजना — खुले प्रांगण के चारों ओर <strong>65 कक्षों</strong> (<strong>64 योगिनियाँ + 1 देवी</strong>) एवं मध्य में वृत्ताकार शिव मंदिर।</li>
+                        <li>भारत के पुराने <strong class="quiz-item text-gold">पार्लियामेंट हाउस (संसद भवन)</strong> की स्थापत्य प्रेरणा; ज्योतिष व गणित का प्राचीन केंद्र।</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: KALINGA STYLE -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03–04 • ओडिशा स्थापत्य</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">कलिंग शैली: 3 देउल, 4 अक्षीय कक्ष एवं संरक्षण</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+
+            <!-- SVG 2: Kalinga 3 Deulas & 4 Axial Chambers -->
+            <div class="hist-diagram-card mb-5">
+                <div class="hist-diagram-title"><i class="fa-solid fa-gopuram"></i> आरेख 02 • कलिंग शैली (ओडिशा): 3 देउल प्रकार एवं 4 अक्षीय कक्ष (पश्चिम → पूर्व)</div>
+                <svg viewBox="0 0 880 144" class="hist-diagram-svg" role="img" aria-label="कलिंग शैली के तीन देउल रेखा देउल, पीढ़ा देउल, खाखरा देउल तथा चार अक्षीय कक्ष देउल विमान, जगमोहन, नाटमंदिर, भोगमंडप">
+                    <!-- Top row: 3 Deulas -->
+                    <rect x="10" y="8" width="278" height="68" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.8" />
+                    <path d="M28 65 Q34 25 48 19 Q62 25 68 65 Z" fill="#E1A837" stroke="#38370D" stroke-width="1.5" />
+                    <text x="176" y="34" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">1. रेखा देउल (मुख्य गर्भगृह)</text>
+                    <text x="176" y="54" text-anchor="middle" fill="#655602" font-size="10">ऊँचा वक्ररेखीय शिखर (लिंगराज, जगन्नाथ)</text>
+
+                    <rect x="301" y="8" width="278" height="68" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.8" />
+                    <polygon points="319,65 326,50 356,50 363,65" fill="#E1A837" />
+                    <polygon points="325,50 331,37 351,37 357,50" fill="#FAEED9" />
+                    <polygon points="332,37 341,24 350,37" fill="#E1A837" />
+                    <text x="468" y="34" text-anchor="middle" fill="#E1A837" font-size="12" font-weight="800">2. पीढ़ा देउल (सभा कक्ष)</text>
+                    <text x="468" y="54" text-anchor="middle" fill="#FAEED9" font-size="10">सीढ़ीदार पिरामिडनुमा बाहरी छत</text>
+
+                    <rect x="592" y="8" width="278" height="68" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.8" />
+                    <path d="M610 65 L610 38 Q634 22 658 38 L658 65 Z" fill="#8D7A02" stroke="#38370D" stroke-width="1.5" />
+                    <text x="762" y="34" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">3. खाखरा देउल (शक्ति/देवी)</text>
+                    <text x="762" y="54" text-anchor="middle" fill="#655602" font-size="10">अर्ध-बेलनाकार/ढोलकाकार (वैताल देउल)</text>
+
+                    <!-- Bottom row: 4 Axial Chambers -->
+                    <rect x="10" y="90" width="194" height="46" rx="8" fill="#38370D" /><text x="107" y="110" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">1. देउल / विमान</text><text x="107" y="126" text-anchor="middle" fill="#FAEED9" font-size="9.5">गर्भगृह (मुख्य देवस्थान)</text>
+                    <polygon points="210,113 222,107 222,119" fill="#8D7A02" />
+                    <rect x="228" y="90" width="194" height="46" rx="8" fill="#E1A837" stroke="#38370D" stroke-width="1.5" /><text x="325" y="110" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">2. जगमोहन</text><text x="325" y="126" text-anchor="middle" fill="#38370D" font-size="9.5" font-weight="700">स्तंभ सभा कक्ष (मंडप)</text>
+                    <polygon points="428,113 440,107 440,119" fill="#8D7A02" />
+                    <rect x="446" y="90" width="194" height="46" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.5" /><text x="543" y="110" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">3. नाटमंदिर</text><text x="543" y="126" text-anchor="middle" fill="#655602" font-size="9.5">उत्सव एवं नृत्य कक्ष</text>
+                    <polygon points="646,113 658,107 658,119" fill="#8D7A02" />
+                    <rect x="664" y="90" width="206" height="46" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5" /><text x="767" y="110" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">4. भोगमंडप</text><text x="767" y="126" text-anchor="middle" fill="#FAEED9" font-size="9.5">भोग अर्पण कक्ष</text>
+                </svg>
+            </div>
+
+            <div tabindex="0" role="region" aria-labelledby="kalinga-table-caption" class="table-scroll-region rounded-xl border-2 border-dark">
+                <table class="resp-table w-full min-w-[640px] text-left text-xs sm:text-sm">
+                    <caption id="kalinga-table-caption">कलिंग शैली के प्रमुख मंदिर — राजवंश, निर्माता एवं प्रमुख परीक्षा बिंदु</caption>
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase text-xs">
+                            <th scope="col" class="p-2.5 border-b-2 border-gold">मंदिर (स्थान)</th>
+                            <th scope="col" class="p-2.5 border-b-2 border-gold">राजवंश एवं निर्माता</th>
+                            <th scope="col" class="p-2.5 border-b-2 border-gold">प्रमुख परीक्षा तथ्य</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream">
+                            <th scope="row" class="p-2.5 font-extrabold">लिंगराज (भुवनेश्वर)</th>
+                            <td data-label="राजवंश एवं निर्माता" class="p-2.5">सोमवंशी — <strong>ययाति केसरी</strong> (10वीं–11वीं सदी)</td>
+                            <td data-label="प्रमुख परीक्षा तथ्य" class="p-2.5">सर्वश्रेष्ठ रेखा देउल; देवता: <strong>हरिहर</strong> (शिव + विष्णु)।</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <th scope="row" class="p-2.5 font-extrabold">मुक्तेश्वर (भुवनेश्वर)</th>
+                            <td data-label="राजवंश एवं निर्माता" class="p-2.5">सोमवंशी — <strong>ययाति प्रथम</strong></td>
+                            <td data-label="प्रमुख परीक्षा तथ्य" class="p-2.5"><strong class="quiz-item">"ओडिशा स्थापत्य कला के रत्न"</strong>; स्वतंत्र तोरण द्वार।</td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <th scope="row" class="p-2.5 font-extrabold">राजारानी (भुवनेश्वर)</th>
+                            <td data-label="राजवंश एवं निर्माता" class="p-2.5">सोमवंशी</td>
+                            <td data-label="प्रमुख परीक्षा तथ्य" class="p-2.5">लाल-सुनहरा बलुआ पत्थर; अंदर <strong>कोई अधिष्ठाता देवता नहीं</strong>।</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <th scope="row" class="p-2.5 font-extrabold">जगन्नाथ मंदिर (पुरी)</th>
+                            <td data-label="राजवंश एवं निर्माता" class="p-2.5">पूर्वी गंग — <strong>अनंतवर्मन चोडगंग देव</strong></td>
+                            <td data-label="प्रमुख परीक्षा तथ्य" class="p-2.5"><strong class="quiz-item">"श्वेत पैगोडा"</strong>; <strong>चार धाम</strong> का भाग।</td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <th scope="row" class="p-2.5 font-extrabold">कोणार्क सूर्य मंदिर (पुरी जिला)</th>
+                            <td data-label="राजवंश एवं निर्माता" class="p-2.5">पूर्वी गंग — <strong>नरसिंहदेव प्रथम</strong> (12वीं–13वीं सदी)</td>
+                            <td data-label="प्रमुख परीक्षा तथ्य" class="p-2.5"><strong class="quiz-item">"काला पैगोडा"</strong>; <strong>7 घोड़े</strong> (दक्षिण 4, उत्तर 3 — 7 दिन/7 रंग) व <strong>24 पहिये</strong> (12 जोड़े, ~10–12 फुट चौड़े, धूपघड़ी/24 घंटे या 12 महीने/पक्ष)। मूल ~<strong>70 मीटर (229 फुट)</strong> रेखा देउल 19वीं सदी में ढहा; <strong>39 मीटर (128 फुट)</strong> जगमोहन व पृथक नाटमंदिर शेष।</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <th scope="row" class="p-2.5 font-extrabold">वैताल (बैताल) देउल</th>
+                            <td data-label="राजवंश एवं निर्माता" class="p-2.5">भौमकर वंश (8वीं सदी)</td>
+                            <td data-label="प्रमुख परीक्षा तथ्य" class="p-2.5">प्रमुख <strong>खाखरा देउल</strong>; <strong>देवी चामुंडा</strong> को समर्पित।</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 mt-5">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/lingaraja.jpg','लिंगराज मंदिर — भुवनेश्वर (सोमवंशी, रेखा देउल)')"><img src="/study-tools-ga/history/temple-images/lingaraja.jpg" alt="लिंगराज मंदिर" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">लिंगराज • भुवनेश्वर</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/mukteswara.jpg','मुक्तेश्वर मंदिर — ओडिशा स्थापत्य कला के रत्न (तोरण)')"><img src="/study-tools-ga/history/temple-images/mukteswara.jpg" alt="मुक्तेश्वर मंदिर" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">मुक्तेश्वर • भुवनेश्वर</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/rajarani.jpg','राजारानी मंदिर — भुवनेश्वर (कोई अधिष्ठाता देवता नहीं)')"><img src="/study-tools-ga/history/temple-images/rajarani.jpg" alt="राजारानी मंदिर" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">राजारानी • भुवनेश्वर</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/jagannath_puri.jpg','जगन्नाथ मंदिर — पुरी (श्वेत पैगोडा, चार धाम)')"><img src="/study-tools-ga/history/temple-images/jagannath_puri.jpg" alt="जगन्नाथ मंदिर, पुरी" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">जगन्नाथ • पुरी (श्वेत पैगोडा)</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/konark_sun.jpg','कोणार्क सूर्य मंदिर — पुरी जिला (काला पैगोडा, 24 पहिये)')"><img src="/study-tools-ga/history/temple-images/konark_sun.jpg" alt="कोणार्क सूर्य मंदिर" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">कोणार्क सूर्य • काला पैगोडा</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/vaital_deula.jpg','वैताल (बैताल) देउल — भुवनेश्वर (खाखरा देउल)')"><img src="/study-tools-ga/history/temple-images/vaital_deula.jpg" alt="वैताल देउल" loading="lazy" class="w-full h-40 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">वैताल देउल • खाखरा</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- MODULE 04: MARU-GURJARA & MARTAND -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 05–06 • पश्चिम भारतीय एवं कश्मीरी शैली</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">मारु-गुर्जर (सोलंकी) एवं मार्तंड सूर्य मंदिर</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-base">मारु-गुर्जर प्रमुख विशेषताएँ (11वीं–13वीं सदी ई.)</h3>
+                    <p>गुजरात व राजस्थान में चालुक्य (<strong>सोलंकी</strong>) वंश के अधीन। नामकरण <strong class="quiz-item">एम. ए. ढाकी</strong> द्वारा (पूर्व महा-मारु व महा-गुर्जर को मिलाकर: <strong>मरुदेश</strong> + <strong>गुर्जरत्रा</strong>)।</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>सूर्य कुंड / वाव:</strong> सीढ़ीदार मंदिर कुंड (मानक नागर शैली का अपवाद)।</li>
+                        <li><strong>कीर्ति-तोरण और आंदोल:</strong> अलंकृत मेहराबदार द्वार व उड़ते मेहराब (<em>आंदोल</em>)।</li>
+                        <li><strong>मंडप:</strong> अष्टकोणीय सभा/रंग-मंडप, टोड़ादार गुंबद एवं लटकता कमल (<strong>पद्म-शिला</strong>)।</li>
+                        <li>सामग्री: सुनहरा-भूरा बलुआ पत्थर, काला बेसाल्ट, सफेद संगमरमर; ज्यामितीय/पुष्पीय जाली व पूर्वाभिमुख सौर संरेखण।</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1.5">
+                    <h3 class="font-extrabold text-base">प्रमुख मारु-गुर्जर स्मारक</h3>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>मोढेरा सूर्य मंदिर (मेहसाणा, गुजरात):</strong> निर्माण <strong class="quiz-item">भीम प्रथम (1026–27 ई.)</strong>; प्रसिद्ध सूर्य कुंड।</li>
+                        <li><strong>दिलवाड़ा जैन मंदिर (माउंट आबू, राजस्थान):</strong> सफेद संगमरमर — <strong>विमल वसही</strong> (<em>विमल शाह</em>) तथा <strong>लूण वसही</strong> (<em>वास्तुपाल व तेजपाल</em>)।</li>
+                        <li><strong>रानी की वाव (पाटन, गुजरात):</strong> रानी <strong class="quiz-item">उदयमती</strong> द्वारा निर्मित 7-मंजिला बावड़ी; <strong>यूनेस्को 2014</strong>; <strong>₹100</strong> के नोट पर अंकित।</li>
+                        <li><strong>रणकपुर जैन मंदिर (पाली, राजस्थान):</strong> संगमरमर के <strong class="quiz-item">1,444</strong> नक्काशीदार स्तंभ।</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm mb-5">
+                <strong class="text-gold">मार्तंड सूर्य मंदिर (अनंतनाग, जम्मू और कश्मीर):</strong> <strong>8वीं सदी ई.</strong> में <strong>कार्कोट वंश</strong> के <strong class="quiz-item text-gold">राजा ललितादित्य मुक्तापीड</strong> द्वारा निर्मित। कश्मीरी मिश्रित शैली (<strong>गांधार + गुप्त + रोमन/बाइज़ेंटाइन</strong>): <em>त्रिदलीय मेहराब</em>, <em>पिरामिडनुमा छतें</em> एवं विशाल स्तंभित प्रांगण (<em>पेरिस्टाइल</em>)।
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/modhera_sun.jpg','मोढेरा सूर्य मंदिर — मेहसाणा, गुजरात (भीम प्रथम, सूर्य कुंड)')"><img src="/study-tools-ga/history/temple-images/modhera_sun.jpg" alt="मोढेरा सूर्य मंदिर" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">मोढेरा सूर्य • GJ</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/dilwara_jain.jpg','दिलवाड़ा जैन मंदिर — माउंट आबू, राजस्थान (सफेद संगमरमर)')"><img src="/study-tools-ga/history/temple-images/dilwara_jain.jpg" alt="दिलवाड़ा जैन मंदिर" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">दिलवाड़ा जैन • RJ</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/rani_ki_vav.jpg','रानी की वाव — पाटन, गुजरात (यूनेस्को 2014, ₹100 नोट)')"><img src="/study-tools-ga/history/temple-images/rani_ki_vav.jpg" alt="रानी की वाव" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">रानी की वाव • ₹100</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/ranakpur_jain.jpg','रणकपुर जैन मंदिर — पाली, राजस्थान (1,444 नक्काशीदार स्तंभ)')"><img src="/study-tools-ga/history/temple-images/ranakpur_jain.jpg" alt="रणकपुर जैन मंदिर" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">रणकपुर • 1,444 स्तंभ</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group col-span-2 md:col-span-1" onclick="openImgModal('/study-tools-ga/history/temple-images/martand_sun.jpg','मार्तंड सूर्य मंदिर — अनंतनाग, J&K (ललितादित्य, कार्कोट)')"><img src="/study-tools-ga/history/temple-images/martand_sun.jpg" alt="मार्तंड सूर्य मंदिर" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">मार्तंड सूर्य • J&amp;K</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- MODULE 05: PALLAVA ARCHITECTURE -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 06–08 • द्रविड़ उद्भव • यूनेस्को 1984</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">पल्लव स्थापत्य: सप्त रथ, तट मंदिर एवं कैलासनाथर</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-3 font-medium"><strong>द्रविड़ शैली के प्रमुख अंग:</strong> गोपुरम, नंदी, मंडप, गर्भगृह, विमान, गजपृष्ठाकार रूप, शिखर/स्तूपिका, पुष्करणी/तालाब एवं परकोटा।</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3 rounded-xl"><strong>चरण 1 • महेंद्र समूह:</strong><br>महेंद्रवर्मन प्रथम — शैलकृत गुफा मंडप।</div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15"><strong>चरण 2 • नरसिंह समूह (मामल्ल):</strong><br>नरसिंहवर्मन प्रथम — महाबलीपुरम एकाश्म मंदिर (गुलाबी ग्रेनाइट)।</div>
+                <div class="sub-card p-3 rounded-xl"><strong>चरण 3 • राजसिंह समूह:</strong><br>नरसिंहवर्मन द्वितीय — स्वतंत्र संरचनात्मक पाषाण मंदिर।</div>
+            </div>
+
+            <!-- SVG 3: Pancha Rathas Floor Plans -->
+            <div class="hist-diagram-card mb-4">
+                <div class="hist-diagram-title"><i class="fa-solid fa-drafting-compass"></i> आरेख 03 • महाबलीपुरम के पंच रथ (सप्त रथ • यूनेस्को 1984): वास्तुकला एवं तल-योजना तुलना</div>
+                <svg viewBox="0 0 880 120" class="hist-diagram-svg" role="img" aria-label="पंच रथ तल योजनाएँ द्रौपदी रथ सबसे छोटा कुटिया दुर्गा, अर्जुन रथ दो-स्तरीय वर्गाकार, भीम रथ ढोलकाकार आयताकार, धर्मराज रथ सबसे बड़ा तीन-मंजिला, नकुल-सहदेव रथ गजपृष्ठाकार">
+                    <rect x="8" y="8" width="166" height="104" rx="8" fill="#FAEED9" stroke="#38370D" stroke-width="1.6" />
+                    <rect x="74" y="24" width="34" height="34" fill="#E1A837" stroke="#38370D" stroke-width="1.8" />
+                    <text x="91" y="76" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">1. द्रौपदी रथ</text>
+                    <text x="91" y="92" text-anchor="middle" fill="#655602" font-size="9.2">सबसे छोटा • झोपड़ीनुमा</text>
+                    <text x="91" y="104" text-anchor="middle" fill="#38370D" font-size="8.8">देवी दुर्गा</text>
+
+                    <rect x="182" y="8" width="166" height="104" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6" />
+                    <rect x="245" y="21" width="40" height="40" fill="#FAEED9" stroke="#E1A837" stroke-width="1.6" />
+                    <rect x="253" y="29" width="24" height="24" fill="#8D7A02" />
+                    <text x="265" y="76" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">2. अर्जुन रथ</text>
+                    <text x="265" y="92" text-anchor="middle" fill="#FAEED9" font-size="9.2">दो-स्तरीय वर्गाकार</text>
+                    <text x="265" y="104" text-anchor="middle" fill="#FDE68A" font-size="8.8">देवालय योजना</text>
+
+                    <rect x="356" y="8" width="166" height="104" rx="8" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.6" />
+                    <rect x="404" y="26" width="70" height="30" rx="2" fill="#8D7A02" stroke="#38370D" stroke-width="1.6" />
+                    <text x="439" y="76" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">3. भीम रथ</text>
+                    <text x="439" y="92" text-anchor="middle" fill="#655602" font-size="9.2">आयताकार • ढोलकाकार</text>
+                    <text x="439" y="104" text-anchor="middle" fill="#38370D" font-size="8.8">गोपुरम प्रेरणा</text>
+
+                    <rect x="530" y="8" width="166" height="104" rx="8" fill="#E1A837" stroke="#38370D" stroke-width="1.8" />
+                    <rect x="589" y="18" width="48" height="44" fill="#38370D" />
+                    <rect x="598" y="26" width="30" height="28" fill="#FAEED9" />
+                    <rect x="606" y="34" width="14" height="12" fill="#8D7A02" />
+                    <text x="613" y="76" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">4. धर्मराज रथ</text>
+                    <text x="613" y="92" text-anchor="middle" fill="#38370D" font-size="9.2" font-weight="700">सबसे बड़ा व ऊँचा</text>
+                    <text x="613" y="104" text-anchor="middle" fill="#38370D" font-size="8.8">3-मंजिला विमान</text>
+
+                    <rect x="704" y="8" width="168" height="104" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.6" />
+                    <path d="M770 59 L770 36 Q788 18 806 36 L806 59 Z" fill="#E1A837" stroke="#FAEED9" stroke-width="1.5" />
+                    <text x="788" y="76" text-anchor="middle" fill="#E1A837" font-size="11.2" font-weight="800">5. नकुल–सहदेव रथ</text>
+                    <text x="788" y="92" text-anchor="middle" fill="#FAEED9" font-size="9.2">चापाकार / गजपृष्ठाकार</text>
+                    <text x="788" y="104" text-anchor="middle" fill="#FDE68A" font-size="8.8">बगल में पत्थर का हाथी</text>
+                </svg>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-5">
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <strong>तट मंदिर (महाबलीपुरम / मामल्लपुरम, चेंगलपट्टू, TN — यूनेस्को 1984):</strong> लगभग <strong>700–728 ई.</strong>, <strong>नरसिंहवर्मन द्वितीय (राजसिंह समूह)</strong>। प्रारंभिक द्रविड़ शैली, 5-मंजिला पिरामिडनुमा विमान। <strong>3 देवालय:</strong> पूर्वाभिमुख <strong class="quiz-item">क्षत्रियसिंहेश्वर</strong> (शिव), पश्चिमाभिमुख <strong>राजसिंह पल्लवेश्वर</strong> (शिव), मध्य में शयनमुद्रा में <strong>अनंतशायी विष्णु</strong>। <em>(यूरोपीय नाविकों ने नाम रखा <strong>"सात पैगोडा"</strong> — 6 समुद्र में डूबे माने जाते हैं!)</em>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1">
+                    <strong>कैलासनाथर मंदिर (कांचीपुरम, TN):</strong> कांचीपुरम की सबसे प्राचीन जीवित संरचना। लगभग <strong>700–728 ई.</strong>, <strong>नरसिंहवर्मन द्वितीय (राजसिंह)</strong>; सामने का देवालय पुत्र <strong>महेंद्रवर्मन तृतीय</strong> द्वारा जोड़ा गया। देवता: शिव (<strong>16-पहलुओं वाला काला बेसाल्ट शिवलिंग</strong> + <strong>सोमास्कंद पट्टिका</strong>)। ग्रेनाइट आधार पर बलुआ पत्थर, 4-मंजिला विमान व अष्टकोणीय शिखर।
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/pancha_rathas.jpg','पंच (सप्त) रथ — महाबलीपुरम, TN (यूनेस्को 1984)')"><img src="/study-tools-ga/history/temple-images/pancha_rathas.jpg" alt="पंच रथ महाबलीपुरम" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">पंच रथ • महाबलीपुरम</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/shore_temple.jpg','तट मंदिर — महाबलीपुरम, TN (राजसिंह, यूनेस्को 1984)')"><img src="/study-tools-ga/history/temple-images/shore_temple.jpg" alt="तट मंदिर महाबलीपुरम" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">तट मंदिर • बंगाल की खाड़ी</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/kanchi_kailasanathar.jpg','कैलासनाथर मंदिर — कांचीपुरम, TN (राजसिंह समूह)')"><img src="/study-tools-ga/history/temple-images/kanchi_kailasanathar.jpg" alt="कैलासनाथर मंदिर कांचीपुरम" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">कैलासनाथर • कांचीपुरम</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- MODULE 06: CHOLA & MEENAKSHI -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 08–09 • तमिलनाडु स्थापत्य वैभव</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">बृहदीश्वर (चोल) एवं मीनाक्षी अम्मन (नायक)</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-2">
+                    <h3 class="font-extrabold text-base">बृहदीश्वर मंदिर (तंजावुर, तमिलनाडु)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/brihadisvara.jpg','बृहदीश्वर मंदिर (राजराजेश्वरम) — तंजावुर, TN (यूनेस्को 1987)')"><img src="/study-tools-ga/history/temple-images/brihadisvara.jpg" alt="बृहदीश्वर मंदिर तंजावुर" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>बृहदीश्वर • तंजावुर (216-फुट विमान)</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption></figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>अन्य नाम: <strong>राजराजेश्वरम / पेरुवुदैयार कोविल</strong>; <strong>कावेरी नदी</strong> का दक्षिणी तट।</li>
+                        <li>निर्माता: <strong class="quiz-item">राजराज चोल प्रथम (1003–1010 ईस्वी)</strong>; देवता: <strong>भगवान शिव</strong> (~13 फुट ऊँचा शिवलिंग)।</li>
+                        <li><strong>1987 यूनेस्को</strong> ("महान जीवंत चोल मंदिर" — <em>गंगईकोंडचोलपुरम</em> व <em>ऐरावतेश्वर</em> के साथ)।</li>
+                        <li>बिना गारे शुष्क अंतर्ग्रथित ग्रेनाइट चिनाई; <strong>216-फुट (66 मीटर), 13-मंजिला विमान</strong> + <strong>80-टन एकाश्म गुंबद (कुंभम/शिखर)</strong>; गोपुरम (<strong>केरलांतकन व राजराजन द्वार</strong>) से बहुत ऊँचा। <strong>~25 टन नंदी</strong>, 11वीं सदी दुर्लभ चोल भित्ति चित्र व <strong>संगीतमय सीढ़ियाँ</strong>।</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-2">
+                    <h3 class="font-extrabold text-base">मीनाक्षी अम्मन मंदिर (मदुरै, तमिलनाडु)</h3>
+                    <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/meenakshi_amman.jpg','मीनाक्षी अम्मन मंदिर — मदुरै, TN (14 गोपुरम, 985 स्तंभ)')"><img src="/study-tools-ga/history/temple-images/meenakshi_amman.jpg" alt="मीनाक्षी अम्मन मंदिर मदुरै" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold flex justify-between items-center"><span>मीनाक्षी अम्मन • मदुरै (वैगई)</span><span class="text-cream/80"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figcaption></figure>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>अन्य नाम: <strong>मीनाक्षी सुंदरेश्वरर मंदिर</strong>; <strong>वैगई नदी</strong> दक्षिणी तट; जुड़वाँ गर्भगृह (<strong>मीनाक्षी/पार्वती</strong> व <strong>सुंदरेश्वरर/शिव</strong>)।</li>
+                        <li>मूल निर्माण: <strong>कुलशेखर पांड्य</strong>; 16वीं–17वीं सदी विस्तार: <strong>मदुरै नायक</strong> (<strong>विश्वनाथ नायक</strong> व <strong>तिरुमला नायक</strong>)।</li>
+                        <li>द्रविड़ (नायक उप-शैली): <strong>14 गगनचुंबी गोपुरम</strong> (दक्षिणी सबसे ऊँचा ~52 मीटर / 170 फुट)।</li>
+                        <li><strong>अयिरम काल मंडपम</strong> (हज़ार स्तंभ कक्ष): वास्तव में <strong class="quiz-item">985</strong> ग्रेनाइट स्तंभ (<strong>अरियानाथ मुदलियार</strong> निर्मित)। <strong>पोथमराई कुलम</strong> (स्वर्ण कमल कुंड — संगम साहित्य परीक्षण) एवं वार्षिक <strong>चिथिरई उत्सव</strong> (मीनाक्षी तिरुकल्याणम)।</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: CHALUKYA & AIHOLE -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 09–10 • वेसर शैली = नागर + द्रविड़</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">चालुक्य 3 समूह एवं ऐहोल स्मारक (कर्नाटक)</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm mb-4 text-center font-bold">
+                <div class="sub-card p-3 rounded-xl border-2 border-dark">1. ऐहोल<br><span class="text-olive font-medium">भारतीय मंदिर स्थापत्य का पालना एवं प्रयोगशाला</span></div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15 border-2 border-olive">2. बादामी<br><span class="text-olive font-medium">शैलकृत गुफा मंदिर</span></div>
+                <div class="sub-card p-3 rounded-xl border-2 border-dark">3. पट्टदकल<br><span class="text-olive font-medium">नागर + द्रविड़ = मिश्रित वेसर शैली</span></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl"><strong>रावण फाड़ी गुफा (ऐहोल):</strong> भगवान <strong>शिव</strong> को समर्पित, कर्नाटक।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>लाड़ खाँ मंदिर (ऐहोल):</strong> भगवान <strong>शिव</strong> को समर्पित।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>दुर्गा मंदिर (बागलकोट, कर्नाटक):</strong> <strong class="quiz-item">गज-पृष्ठ</strong> (दीर्घवृत्ताकार/अर्धवृत्ताकार योजना); मूलतः भगवान <strong>सूर्य</strong> को समर्पित।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>हुचिमल्लीगुडी मंदिर (ऐहोल):</strong> 7वीं सदी <strong>शिव</strong> मंदिर (प्रारंभिक चालुक्य)।</div>
+                <div class="sub-card p-3.5 rounded-xl lg:col-span-2 border-2 border-dark"><strong>मेगुती जैन मंदिर (ऐहोल, कर्नाटक):</strong> ऐहोल का <strong>एकमात्र तिथि-अंकित मंदिर</strong>। <strong>634 ई.</strong> में <strong class="quiz-item">रविकीर्ति</strong> (पुलकेशिन द्वितीय के कवि व सेनापति) द्वारा निर्मित; जैन तीर्थंकर (<strong>आदिनाथ / जिनेंद्र</strong>); आद्य-द्रविड़ शैली।</div>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-5">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/ravana_phadi.jpg','बादामी / रावण फाड़ी गुफा मंदिर — प्रारंभिक चालुक्य स्थापत्य, कर्नाटक')"><img src="/study-tools-ga/history/temple-images/ravana_phadi.jpg" alt="बादामी गुफा मंदिर कर्नाटक" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">रावण फाड़ी / बादामी • KA</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/lad_khan.jpg','लाड़ खाँ मंदिर — ऐहोल, कर्नाटक (शिव)')"><img src="/study-tools-ga/history/temple-images/lad_khan.jpg" alt="लाड़ खाँ मंदिर ऐहोल" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">लाड़ खाँ • ऐहोल</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/durga_aihole.jpg','दुर्गा मंदिर — ऐहोल, बागलकोट (गज-पृष्ठ, सूर्य)')"><img src="/study-tools-ga/history/temple-images/durga_aihole.jpg" alt="दुर्गा मंदिर ऐहोल" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">दुर्गा मंदिर • गज-पृष्ठ</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/meguti_jain.jpg','मेगुती जैन मंदिर — ऐहोल (एकमात्र तिथि-अंकित, 634 ई., रविकीर्ति)')"><img src="/study-tools-ga/history/temple-images/meguti_jain.jpg" alt="मेगुती जैन मंदिर ऐहोल" loading="lazy" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2 py-1.5 text-[11px] font-bold text-gold">मेगुती जैन • 634 ई.</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- MODULE 08: PATTADAKAL & VIRUPAKSHA -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 10–11 • शाही राज्याभिषेक स्थल</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">पट्टदकल मंदिर एवं विरुपाक्ष मंदिर तुलना</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-3 font-medium"><strong>पट्टदकल (बागलकोट, कर्नाटक — मालप्रभा नदी):</strong> बादामी चालुक्य (7वीं–8वीं सदी ई.), शाही राज्याभिषेक स्थल, <strong class="quiz-item">यूनेस्को 1987</strong> (<strong>10 बलुआ पत्थर मंदिर: 9 हिंदू + 1 जैन</strong>), वेसर शैली। प्रमुख: <strong>विरुपाक्ष मंदिर</strong> (सबसे बड़ा, रानी <strong>लोकमहादेवी ~740 ई.</strong>), <strong>संगमेश्वर</strong> (सबसे प्राचीन, <strong>विजयादित्य</strong>), <strong>पापनाथ</strong> (रामायण शिल्प, नागर+द्रविड़), <strong>जैन नारायण</strong> (9वीं सदी, राष्ट्रकूट)।</p>
+
+            <div tabindex="0" role="region" aria-labelledby="virupaksha-table-caption" class="table-scroll-region rounded-xl border-2 border-dark">
+                <table class="resp-table w-full min-w-[600px] text-left text-xs sm:text-sm">
+                    <caption id="virupaksha-table-caption">विरुपाक्ष मंदिर तुलना — पट्टदकल बनाम हम्पी (कर्नाटक)</caption>
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase text-xs">
+                            <th scope="col" class="p-2.5 border-b-2 border-gold">विशेषता</th>
+                            <th scope="col" class="p-2.5 border-b-2 border-gold">विरुपाक्ष मंदिर — पट्टदकल (KA)</th>
+                            <th scope="col" class="p-2.5 border-b-2 border-gold">विरुपाक्ष मंदिर — हम्पी (KA)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream">
+                            <th scope="row" class="p-2.5 font-extrabold">निर्माता / काल</th>
+                            <td data-label="पट्टदकल (KA)" class="p-2.5">विक्रमादित्य द्वितीय की पल्लव विजय पर रानी <strong>लोकमहादेवी (~740 ई.)</strong></td>
+                            <td data-label="हम्पी (KA)" class="p-2.5"><strong>कृष्णदेवराय (1510 ई.)</strong> विस्तार (50 मी पूर्वी गोपुरम)</td>
+                        </tr>
+                        <tr class="bg-gold/15">
+                            <th scope="row" class="p-2.5 font-extrabold">नदी एवं शैली</th>
+                            <td data-label="पट्टदकल (KA)" class="p-2.5"><strong>मालप्रभा नदी</strong> • द्रविड़/वेसर (कांची कैलासनाथर प्रेरित)</td>
+                            <td data-label="हम्पी (KA)" class="p-2.5"><strong>तुंगभद्रा नदी</strong> • विजयनगर / द्रविड़ शैली</td>
+                        </tr>
+                        <tr class="bg-cream">
+                            <th scope="row" class="p-2.5 font-extrabold">यूनेस्को वर्ष</th>
+                            <td data-label="पट्टदकल (KA)" class="p-2.5"><strong class="quiz-item">1987</strong> (पट्टदकल समूह)</td>
+                            <td data-label="हम्पी (KA)" class="p-2.5"><strong class="quiz-item">1986</strong> (हम्पी समूह)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/virupaksha_pattadakal.jpg','पट्टदकल स्मारक समूह — मालप्रभा नदी (यूनेस्को 1987)')"><img src="/study-tools-ga/history/temple-images/virupaksha_pattadakal.jpg" alt="पट्टदकल मंदिर कर्नाटक" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">पट्टदकल समूह • यूनेस्को 1987</figcaption></figure>
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/virupaksha_hampi.jpg','विरुपाक्ष मंदिर — हम्पी, तुंगभद्रा नदी (यूनेस्को 1986)')"><img src="/study-tools-ga/history/temple-images/virupaksha_hampi.jpg" alt="विरुपाक्ष मंदिर हम्पी" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">विरुपाक्ष • हम्पी (यूनेस्को 1986)</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- MODULE 09: ELLORA CAVES -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 11 • राष्ट्रकूट स्थापत्य उत्कृष्टता</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">एलोरा गुफाएँ (34 गुफाएँ • 3 धर्म • यूनेस्को 1983)</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <p class="text-xs sm:text-sm mb-3 font-medium"><strong>स्थान:</strong> <strong>चरणंद्री पहाड़ियाँ, छत्रपति संभाजीनगर (औरंगाबाद), महाराष्ट्र</strong> • <strong>6वीं–12वीं सदी ई.</strong> • <strong class="quiz-item">यूनेस्को 1983</strong> • <strong class="quiz-item">₹20 के नोट</strong> पर अंकित।</p>
+
+            <!-- SVG 4: Ellora 34 + Elephanta 7 -->
+            <div class="hist-diagram-card mb-4">
+                <div class="hist-diagram-title"><i class="fa-solid fa-mountain"></i> आरेख 04 • एलोरा (34 गुफाएँ, 3 धर्म) एवं एलिफेंटा (7 गुफाएँ) का धार्मिक वितरण</div>
+                <svg viewBox="0 0 880 124" class="hist-diagram-svg" role="img" aria-label="एलोरा की 34 गुफाएँ: 1 से 12 बौद्ध, 13 से 29 हिंदू, 30 से 34 जैन तथा एलिफेंटा की 7 बेसाल्ट गुफाएँ: 5 हिंदू शैव और 2 बौद्ध">
+                    <!-- Ellora Bar -->
+                    <text x="12" y="22" fill="#38370D" font-size="11.5" font-weight="800">एलोरा गुफाएँ (कुल 34 • चरणंद्री पहाड़ियाँ • 1983 • ₹20 नोट)</text>
+                    <rect x="12" y="30" width="295" height="42" rx="6" fill="#38370D" />
+                    <text x="159" y="48" text-anchor="middle" fill="#E1A837" font-size="11.5" font-weight="800">गुफा 1–12 • बौद्ध धर्म (12)</text>
+                    <text x="159" y="64" text-anchor="middle" fill="#FAEED9" font-size="9.3">गुफा 10: विश्वकर्मा (एकमात्र चैत्य)</text>
+
+                    <rect x="313" y="30" width="388" height="42" rx="6" fill="#E1A837" stroke="#38370D" stroke-width="1.6" />
+                    <text x="507" y="48" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">गुफा 13–29 • हिंदू धर्म (17)</text>
+                    <text x="507" y="64" text-anchor="middle" fill="#38370D" font-size="9.3" font-weight="700">गुफा 15: दशावतार • गुफा 16: कैलाश • गुफा 29: धूमर लेणा</text>
+
+                    <rect x="707" y="30" width="161" height="42" rx="6" fill="#FAEED9" stroke="#8D7A02" stroke-width="1.8" />
+                    <text x="787" y="48" text-anchor="middle" fill="#38370D" font-size="11.5" font-weight="800">गुफा 30–34 • जैन (5)</text>
+                    <text x="787" y="64" text-anchor="middle" fill="#655602" font-size="9.3">गुफा 32: इंद्र सभा</text>
+
+                    <!-- Elephanta Bar -->
+                    <rect x="12" y="84" width="600" height="32" rx="6" fill="#38370D" stroke="#E1A837" stroke-width="1.5" />
+                    <text x="312" y="104" text-anchor="middle" fill="#E1A837" font-size="10.8" font-weight="800">एलिफेंटा (घारापुरी द्वीप • 7 बेसाल्ट गुफाएँ • 1987): 5 हिंदू शैव (गुफा 1 — 20-फुट त्रिमूर्ति)</text>
+                    <rect x="618" y="84" width="250" height="32" rx="6" fill="#8D7A02" />
+                    <text x="743" y="104" text-anchor="middle" fill="#FAEED9" font-size="10.8" font-weight="800">2 बौद्ध गुफाएँ</text>
+                </svg>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3.5 rounded-xl"><strong>गुफाएँ 1–12 • बौद्ध धर्म:</strong><br>गुफा 10: <strong>विश्वकर्मा (बढ़ई की गुफा)</strong> — <em>एकमात्र चैत्य गृह</em>।</div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15"><strong>गुफाएँ 13–29 • हिंदू धर्म:</strong><br>गुफा 15: <strong>दशावतार</strong> (<strong>दंतिदुर्ग अभिलेख</strong>); गुफा 29: <strong>धूमर लेणा</strong>।</div>
+                <div class="sub-card p-3.5 rounded-xl"><strong>गुफाएँ 30–34 • जैन धर्म:</strong><br>गुफा 32: <strong>इंद्र सभा</strong> (<em>दिगंबर संप्रदाय</em>)।</div>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+                    <figure class="rounded-xl overflow-hidden border-2 border-gold bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/ellora_kailasa.jpg','कैलाश मंदिर (गुफा 16) — एलोरा गुफाएँ, महाराष्ट्र (यूनेस्को 1983, ₹20 नोट)')"><img src="/study-tools-ga/history/temple-images/ellora_kailasa.jpg" alt="कैलाश मंदिर एलोरा गुफा 16" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">गुफा 16 • कैलाश मंदिर</figcaption></figure>
+                    <div class="md:col-span-2 space-y-1.5">
+                        <strong class="text-gold text-base">★ गुफा 16 — कैलाश मंदिर:</strong>
+                        <p>राष्ट्रकूट शासक <strong class="quiz-item text-gold">कृष्ण प्रथम (8वीं सदी)</strong> द्वारा <strong>द्रविड़ शैली</strong> में निर्मित। विश्व की सबसे बड़ी एकाश्म शैलकृत संरचना — <strong>बेसाल्ट</strong> चट्टान को ऊपर से नीचे तराशकर बनाई गई। प्रसिद्ध शिल्प: <strong>रावण द्वारा कैलाश पर्वत हिलाने</strong> का दृश्य।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 10: ELEPHANTA CAVES -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 11 • मुंबई हार्बर विरासत</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">एलिफेंटा गुफाएँ (घारापुरी द्वीप • यूनेस्को 1987)</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm items-center">
+                <figure class="rounded-xl overflow-hidden border-2 border-dark bg-dark cursor-pointer group" onclick="openImgModal('/study-tools-ga/history/temple-images/elephanta_caves.jpg','एलिफेंटा गुफाएँ — घारापुरी द्वीप, मुंबई हार्बर (यूनेस्को 1987)')"><img src="/study-tools-ga/history/temple-images/elephanta_caves.jpg" alt="एलिफेंटा गुफाएँ मुंबई हार्बर" loading="lazy" class="w-full h-44 object-cover group-hover:scale-105 transition duration-300"><figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-gold">एलिफेंटा गुफाएँ • मुंबई हार्बर</figcaption></figure>
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <p>• <strong>स्थान:</strong> <strong class="quiz-item">घारापुरी द्वीप</strong>, <strong>मुंबई हार्बर</strong> (महाराष्ट्र) — <strong>पुर्तगालियों</strong> द्वारा विशाल हाथी प्रतिमा के नाम पर नामकरण।</p>
+                    <p>• <strong>काल एवं संरक्षण:</strong> <strong>5वीं–8वीं सदी ई.</strong>; मुख्यतः <strong>कलचुरि (राजा कृष्णराज)</strong> एवं राष्ट्रकूट।</p>
+                    <p>• <strong>यूनेस्को वर्ष:</strong> <strong class="quiz-item">1987</strong></p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1">
+                    <p>• <strong>कुल संख्या:</strong> <strong class="quiz-item">7 बेसाल्ट गुफाएँ</strong> (<strong>5 हिंदू शैव + 2 बौद्ध</strong>)।</p>
+                    <p>• <strong>गुफा 1 आकर्षण:</strong> <strong class="quiz-item">20-फुट त्रिमूर्ति (सदाशिव)</strong> (सृष्टिकर्ता, पालनकर्ता, संहारक) + <strong>नटराज</strong> एवं <strong>अर्धनारीश्वर</strong> पट्टिकाएँ।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: UNESCO & CURRENCY MATRIX -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित वर्ष स्मरण</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">यूनेस्को विश्व धरोहर वर्ष एवं भारतीय मुद्रा नोट</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs sm:text-sm font-bold text-center">
+                <div class="sub-card p-3 rounded-xl">एलोरा गुफाएँ<br><span class="text-olive">1983 • ₹20 नोट</span></div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15">महाबलीपुरम<br><span class="text-olive">1984 (रथ / तट मंदिर)</span></div>
+                <div class="sub-card p-3 rounded-xl">खजुराहो एवं हम्पी<br><span class="text-olive">1986</span></div>
+                <div class="sub-card p-3 rounded-xl bg-gold/15">बृहदीश्वर / पट्टदकल / एलिफेंटा<br><span class="text-olive">1987</span></div>
+                <div class="sub-card p-3 rounded-xl sm:col-span-2">रानी की वाव (पाटन, गुजरात)<br><span class="text-olive">2014 • ₹100 नोट</span></div>
+                <div class="sub-card p-3 rounded-xl bg-dark text-gold border-2 border-gold sm:col-span-2">पैगोडा उपनाम<br><span class="text-cream font-medium">कोणार्क = काला • जगन्नाथ = श्वेत • महाबलीपुरम = सात</span></div>
+            </div>
+        </section>
+
+        <!-- MODULE 12: CHEAT SHEET -->
+        <section id="topic-12" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">12</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">अंतिम पुनरावृत्ति</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">क्लासिक SSC परीक्षा जाल एवं त्वरित युग्म</h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl">• <strong>राजारानी (भुवनेश्वर):</strong> अंदर कोई अधिष्ठाता देवता नहीं।<br>• <strong>लक्ष्मण मंदिर (खजुराहो):</strong> एकमात्र संपूर्ण पंचायतन विन्यास।<br>• <strong>मेगुती जैन मंदिर (ऐहोल):</strong> एकमात्र तिथि-अंकित मंदिर (634 ई.)।<br>• <strong>अयिरम काल मंडपम (मदुरै):</strong> वास्तव में 985 स्तंभ (1,000 नहीं)।</div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15">• <strong>दुर्गा मंदिर (ऐहोल):</strong> मूलतः सूर्य देव को समर्पित, गज-पृष्ठ योजना।<br>• <strong>भूमिज शैली:</strong> ताराकार निरंधार योजना; <em>समरांगण सूत्रधार</em> (राजा भोज)।<br>• <strong>वैताल देउल:</strong> खाखरा देउल (देवी चामुंडा)।<br>• <strong>एलोरा गुफा 10:</strong> एकमात्र बौद्ध चैत्य गृह (विश्वकर्मा)।</div>
+            </div>
+        </section>
+
+        <!-- QUIZ: 25 MCQs -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">स्व-मूल्यांकन</span>
+                    <h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरएक्टिव SSC PYQ अभ्यास प्रश्नोत्तरी (25 प्रश्न)</h2>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 25</span>
+                    <button type="button" onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark">पुनः शुरू करें</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button type="button" onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl"><span id="floatingNoteBtnText">+ अतिरिक्त नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl">सभी विषय</a>
+    </div>
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" aria-label="मेरे सहेजे गए नोट्स" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button type="button" onclick="toggleNotesDrawer(false)" aria-label="Close drawer" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold"><button type="button" onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ सामान्य नोट</button><div class="flex gap-1.5"><button type="button" onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive">निर्यात</button><button type="button" onclick="clearAllStudentNotes()" id="clearAllNotesBtn" aria-label="Clear notes" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive"><i class="fa-solid fa-trash-can"></i></button></div></div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+    <div id="noteEditorModal" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex items-center justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">नोट जोड़ें</h3><button type="button" onclick="closeNoteEditorModal()" aria-label="Close modal" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3"><p id="noteTargetPreviewText" class="text-xs italic p-2 rounded bg-gold/20 border border-olive"></p><input type="text" id="noteTagInput" placeholder="टैग" class="w-full px-3 py-2 rounded-lg bg-cream text-dark border-2 border-olive font-bold text-xs"><textarea id="noteContentInput" rows="4" placeholder="अपना नोट लिखें..." class="w-full p-3 rounded-lg bg-cream text-dark border-2 border-dark text-sm"></textarea><p id="noteValidationError" class="hidden text-xs font-extrabold bg-gold px-2 py-1 rounded">⚠️ कृपया कुछ लिखें!</p><div class="grid grid-cols-3 gap-2 text-xs font-bold"><button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold text-dark border-2 border-dark">स्वर्ण</button><button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">डार्क</button><button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream text-dark border-2 border-olive opacity-70">क्रीम</button></div></div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2"><button type="button" onclick="closeNoteEditorModal()" class="px-4 py-2 rounded-lg bg-cream text-dark text-xs font-bold border border-olive">रद्द</button><button type="button" onclick="saveStudentNote()" class="px-5 py-2 rounded-lg bg-dark text-gold text-xs font-extrabold">सहेजें</button></div>
+        </div>
+    </div>
+    <div id="imgLightboxModal" role="dialog" aria-modal="true" aria-labelledby="imgLightboxCaption" onclick="closeImgModal()" class="fixed inset-0 bg-dark/90 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="max-w-3xl w-full bg-cream rounded-2xl border-4 border-gold overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <div class="bg-dark text-gold px-4 py-2.5 flex items-center justify-between gap-2 text-xs sm:text-sm font-bold"><span id="imgLightboxCaption">मंदिर पूर्वावलोकन</span><button type="button" onclick="closeImgModal()" aria-label="Close preview" class="w-8 h-8 rounded-lg bg-olive/40 text-cream hover:bg-gold hover:text-dark"><i class="fa-solid fa-xmark"></i></button></div>
+            <img id="imgLightboxSrc" src="" alt="विस्तारित मंदिर दृश्य" class="w-full max-h-[75vh] object-contain bg-dark">
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs"><span class="font-bold text-gold">प्राचीन इतिहास • मंदिर वास्तुकला — हिन्दी मास्टर नोट्स</span><span class="text-cream/70">त्वरित पुनरावृत्ति मार्गदर्शिका • मुख्य शब्द अंग्रेज़ी में</span></div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() { const secs = Array.from(document.querySelectorAll('main section[id]')); let cur = ''; for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; } return cur || window.location.hash || ''; }
+        function switchLanguage(e, lang, url) { const h = getCurrentSectionHash(); if (window.parent && window.parent !== window) { e.preventDefault(); window.parent.postMessage({ type: 'ga-switch-lang', lang, hash: h }, '*'); return false; } if (h) { e.preventDefault(); window.location.href = url + h; return false; } return true; }
+        function jumpToTopic(id) { const el = document.getElementById(id); if (!el) return; el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse'); }
+        window.addEventListener('scroll', () => { const h = document.documentElement.scrollHeight - window.innerHeight; document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%'; });
+        let revisionMode = false;
+        function toggleRevisionMode() { revisionMode = !revisionMode; document.querySelectorAll('.quiz-item').forEach(el => { if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = e => { e.stopPropagation(); el.classList.toggle('revealed'); }; } else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; } }); document.getElementById('revisionText').textContent = revisionMode ? 'स्व-परीक्षण: ON' : 'स्व-परीक्षण: OFF'; document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash'; }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() { const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q); document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; }); });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. नागर वास्तुकला में शिखर के शीर्ष पर रखी गई धारीदार चकतीनुमा शिला क्या कहलाती है?", options: ["कलश", "आमलक", "उरुश्रृंग", "जगती"], answer: 1, exp: "आमलक धारीदार चकती है; उसके ऊपर घड़े के आकार का कलश रखा जाता है।" },
+            { q: "2. खजुराहो का कंदरिया महादेव मंदिर किस चंदेल शासक ने बनवाया था?", options: ["यशोवर्मन", "राजा विद्याधर", "धंगदेव", "देवपाल"], answer: 1, exp: "राजा विद्याधर (1025–1050 ईस्वी), 31 मीटर शिखर + 84 उरुश्रृंग, यूनेस्को 1986।" },
+            { q: "3. खजुराहो का एकमात्र मंदिर कौन-सा है जिसका संपूर्ण पंचायतन विन्यास आज भी अक्षुण्ण है?", options: ["कंदरिया महादेव", "लक्ष्मण मंदिर", "चौसठ योगिनी", "उदयेश्वर"], answer: 1, exp: "लक्ष्मण मंदिर (यशोवर्मन, वैकुंठ विष्णु 3-मुखी प्रतिमा) में चारों कोनों के सहायक मंदिर सुरक्षित हैं।" },
+            { q: "4. परमार राजा भोज के किस 11वीं सदी के ग्रंथ में भूमिज शैली का प्रथम वर्णन मिलता है?", options: ["सरस्वतीकंठाभरण", "समरांगण सूत्रधार", "कविराजमार्ग", "बृहत्संहिता"], answer: 1, exp: "समरांगण सूत्रधार — भूमिज ताराकार एवं सख्ती से निरंधार योजना।" },
+            { q: "5. मितावली (मुरैना, MP) का चौसठ योगिनी मंदिर किस प्रसिद्ध भारतीय भवन की प्रेरणा बना?", options: ["राष्ट्रपति भवन", "पुराना पार्लियामेंट हाउस (संसद भवन)", "इंडिया गेट", "सर्वोच्च न्यायालय"], answer: 1, exp: "इकत्तरसो महादेव, 11वीं सदी राजा देवपाल (कच्छपघात), वृत्ताकार 65 कक्ष (64 योगिनी + 1 देवी)।" },
+            { q: "6. कलिंग शैली में कौन-सा देउल केवल शक्ति / देवी मंदिरों के लिए बनाया जाता था?", options: ["रेखा देउल", "पीढ़ा देउल", "खाखरा देउल", "विमान देउल"], answer: 2, exp: "खाखरा देउल (उदाहरण: वैताल/बैताल देउल, देवी चामुंडा, भौमकर वंश)।" },
+            { q: "7. किस मंदिर को 'ओडिशा स्थापत्य कला के रत्न' कहा जाता है (स्वतंत्र तोरण द्वार)?", options: ["लिंगराज", "मुक्तेश्वर मंदिर", "राजारानी मंदिर", "जगन्नाथ मंदिर"], answer: 1, exp: "मुक्तेश्वर (ययाति प्रथम, सोमवंशी)। राजारानी में कोई अधिष्ठाता देवता नहीं।" },
+            { q: "8. पुरी का कौन-सा मंदिर 'श्वेत पैगोडा' के नाम से जाना जाता है?", options: ["कोणार्क सूर्य मंदिर", "जगन्नाथ मंदिर", "लिंगराज मंदिर", "मुक्तेश्वर मंदिर"], answer: 1, exp: "जगन्नाथ (अनंतवर्मन चोडगंग देव) = श्वेत पैगोडा; कोणार्क (नरसिंहदेव प्रथम) = काला पैगोडा।" },
+            { q: "9. कोणार्क सूर्य मंदिर के रथ में कितने पहिये और कितने घोड़े अंकित हैं?", options: ["12 पहिये, 7 घोड़े", "24 पहिये, 7 घोड़े", "24 पहिये, 12 घोड़े", "16 पहिये, 8 घोड़े"], answer: 1, exp: "24 पहिये (12 जोड़े, धूपघड़ी) और 7 घोड़े (दक्षिण में 4, उत्तर में 3)।" },
+            { q: "10. पश्चिम भारतीय मंदिर स्थापत्य के लिए 'मारु-गुर्जर' शब्द किसने गढ़ा?", options: ["वी. ए. स्मिथ", "एम. ए. ढाकी", "जेम्स प्रिंसेप", "रविकीर्ति"], answer: 1, exp: "एम. ए. ढाकी ने मरुदेश (राजस्थान) और गुर्जरत्रा (गुजरात) को मिलाकर यह नाम दिया।" },
+            { q: "11. मोढेरा सूर्य मंदिर (गुजरात) किस चालुक्य (सोलंकी) शासक ने बनवाया था?", options: ["भीम प्रथम", "मूलराज", "जयसिंह", "वास्तुपाल"], answer: 0, exp: "भीम प्रथम (1026–27 ईस्वी); प्रसिद्ध सीढ़ीदार सूर्य कुंड।" },
+            { q: "12. रानी उदयमती द्वारा निर्मित रानी की वाव (पाटन, गुजरात) किस भारतीय नोट पर अंकित है?", options: ["₹20 नोट", "₹50 नोट", "₹100 नोट", "₹200 नोट"], answer: 2, exp: "यूनेस्को 2014, 7-मंजिला बावड़ी, ₹100 नोट। एलोरा = ₹20 नोट।" },
+            { q: "13. रणकपुर जैन मंदिर (पाली, राजस्थान) कितने नक्काशीदार संगमरमर स्तंभों के लिए प्रसिद्ध है?", options: ["985", "1,008", "1,444", "1,200"], answer: 2, exp: "1,444 स्तंभ (रणकपुर); 985 स्तंभ (अयिरम काल मंडपम, मदुरै मीनाक्षी)।" },
+            { q: "14. अनंतनाग (जम्मू व कश्मीर) का मार्तंड सूर्य मंदिर 8वीं सदी ई. में किसने बनवाया?", options: ["नरसिंहदेव प्रथम", "ललितादित्य मुक्तापीड", "भीम प्रथम", "राजराज प्रथम"], answer: 1, exp: "कार्कोट वंश — गांधार + गुप्त + रोमन/बाइज़ेंटाइन कश्मीरी मिश्रित शैली।" },
+            { q: "15. महाबलीपुरम के पंच रथों में कौन-सा सबसे छोटा और देवी दुर्गा को समर्पित है?", options: ["धर्मराज रथ", "भीम रथ", "द्रौपदी रथ", "अर्जुन रथ"], answer: 2, exp: "द्रौपदी = सबसे छोटा (झोपड़ीनुमा छत, दुर्गा)। धर्मराज = सबसे बड़ा (3-मंजिला)।" },
+            { q: "16. तट मंदिर और कांची कैलासनाथर दोनों किस पल्लव समूह से संबंधित हैं?", options: ["महेंद्र समूह", "नरसिंह समूह", "राजसिंह समूह", "नंदिवर्मन समूह"], answer: 2, exp: "नरसिंहवर्मन द्वितीय (राजसिंह), लगभग 700–728 ईस्वी।" },
+            { q: "17. तंजावुर का बृहदीश्वर मंदिर (1003–1010 ई.) किस चोल सम्राट ने बनवाया?", options: ["आदित्य प्रथम", "परांतक प्रथम", "राजराज चोल प्रथम", "राजेंद्र प्रथम"], answer: 2, exp: "राजराजेश्वरम, बिना गारे ग्रेनाइट, 216-फुट 13-मंजिला विमान, यूनेस्को 1987।" },
+            { q: "18. मदुरै मीनाक्षी मंदिर के 'अयिरम काल मंडपम' में वास्तव में कितने स्तंभ हैं?", options: ["1,000", "985", "1,444", "870"], answer: 1, exp: "985 नक्काशीदार ग्रेनाइट स्तंभ (अरियानाथ मुदलियार निर्मित)।" },
+            { q: "19. किस स्थान को 'भारतीय मंदिर स्थापत्य का पालना एवं प्रयोगशाला' कहा जाता है?", options: ["बादामी", "ऐहोल", "पट्टदकल", "कांचीपुरम"], answer: 1, exp: "ऐहोल (कर्नाटक); बादामी = गुफा मंदिर; पट्टदकल = वेसर मिश्रण।" },
+            { q: "20. ऐहोल का गज-पृष्ठ योजना वाला 'दुर्गा मंदिर' मूलतः किस देवता को समर्पित था?", options: ["देवी दुर्गा", "भगवान शिव", "भगवान सूर्य", "भगवान विष्णु"], answer: 2, exp: "दुर्गा मंदिर (बागलकोट, कर्नाटक) मूलतः भगवान सूर्य को समर्पित था।" },
+            { q: "21. ऐहोल का एकमात्र तिथि-अंकित मंदिर (634 ई., रविकीर्ति निर्मित) कौन-सा है?", options: ["लाड़ खाँ मंदिर", "हुचिमल्लीगुडी", "मेगुती जैन मंदिर", "दुर्गा मंदिर"], answer: 2, exp: "मेगुती जैन मंदिर (आदिनाथ/जिनेंद्र), पुलकेशिन द्वितीय के कवि रविकीर्ति द्वारा निर्मित।" },
+            { q: "22. रानी लोकमहादेवी द्वारा निर्मित पट्टदकल का विरुपाक्ष मंदिर (1987) किस नदी पर है?", options: ["तुंगभद्रा", "मालप्रभा", "कावेरी", "वैगई"], answer: 1, exp: "पट्टदकल = मालप्रभा (1987)। हम्पी विरुपाक्ष = तुंगभद्रा (1986)।" },
+            { q: "23. एलोरा की कौन-सी गुफा एकमात्र बौद्ध चैत्य गृह (बढ़ई की गुफा) है?", options: ["गुफा 10 (विश्वकर्मा)", "गुफा 15 (दशावतार)", "गुफा 16 (कैलाश)", "गुफा 32 (इंद्र सभा)"], answer: 0, exp: "1–12 बौद्ध (गुफा 10); 13–29 हिंदू (गुफा 15, 16, 29); 30–34 जैन (गुफा 32)।" },
+            { q: "24. एलोरा गुफाएँ (यूनेस्को 1983) किस भारतीय मुद्रा नोट पर चित्रित हैं?", options: ["₹10 नोट", "₹20 नोट", "₹50 नोट", "₹100 नोट"], answer: 1, exp: "एलोरा = ₹20 नोट; रानी की वाव = ₹100 नोट।" },
+            { q: "25. एलिफेंटा की गुफा 1 (घारापुरी द्वीप, यूनेस्को 1987) की प्रसिद्ध 20-फुट प्रतिमा किसकी है?", options: ["पद्मपाणि", "त्रिमूर्ति (सदाशिव)", "गोमतेश्वर", "नरसिंह"], answer: 1, exp: "20-फुट त्रिमूर्ति (सदाशिव), नटराज एवं अर्धनारीश्वर; कुल 7 गुफाएँ (5 शैव + 2 बौद्ध)।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        const escapeHtml = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+        function renderQuiz() { quizScore = 0; answered.clear(); document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`; document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `<div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between"><div><p class="font-extrabold text-sm mb-3">${escapeHtml(it.q)}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button type="button" onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${escapeHtml(o)}</button>`).join('')}</div></div><div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${escapeHtml(it.exp)}</div></div>`).join(''); }
+        function checkAns(qi, si) { if (answered.has(qi)) return; answered.add(qi); const ci = quizData[qi].answer; if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; } quizData[qi].options.forEach((_, oi) => { const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true; if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; } else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; } }); document.getElementById(`q-exp-${qi}`).classList.remove('hidden'); }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_temple_architecture_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() { document.querySelectorAll('main .sub-card, main .trick-box, main section h2').forEach((el, idx) => { if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return; const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element'); if (el.tagName !== 'H2') { const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.textContent = '+ नोट'; btn.onclick = e => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn); } el.addEventListener('click', e => { if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return; e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid); }); }); }
+        function toggleClickNoteMode() { clickNoteMode = !clickNoteMode; document.body.classList.toggle('click-note-mode-active', clickNoteMode); document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF'; document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode); document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : '+ अतिरिक्त नोट जोड़ें'; document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none'; }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) { currentTargetAnchorId = aid; editingNoteId = nid; const t = document.querySelector(`[data-note-anchor="${aid}"]`); document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"'; document.getElementById('noteValidationError').classList.add('hidden'); const ex = nid ? studentNotes.find(n => n.id === nid) : null; document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें'; document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु'; document.getElementById('noteContentInput').value = ex ? ex.content : ''; selectNoteTheme(ex ? ex.theme : 'gold'); const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex'); }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() { const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट'; const content = document.getElementById('noteContentInput').value.trim(); if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; } const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`); const sectionTitle = (t && t.closest('section')?.querySelector('h2')) ? t.closest('section').querySelector('h2').innerText.trim() : 'सामान्य'; const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' }); if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); } else studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode(); }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() { document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove()); document.getElementById('myNotesCountBadge').textContent = studentNotes.length; studentNotes.forEach(n => { const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]'); if (!t) return; const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold'); const d = document.createElement('div'); d.className = 'student-custom-note-wrapper'; d.innerHTML = `<div id="${escapeHtml(n.id)}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button type="button" onclick="openNoteEditorForTarget('${escapeHtml(n.anchorId)}','${escapeHtml(n.id)}')">संपादित</button> <button type="button" onclick="deleteStudentNote('${escapeHtml(n.id)}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`; t.appendChild(d); }); document.getElementById('drawerNotesList').innerHTML = !studentNotes.length ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>` : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button type="button" onclick="toggleNotesDrawer(false);document.getElementById('${escapeHtml(n.id)}')?.scrollIntoView({behavior:'smooth',block:'center'})">जाएँ</button><button type="button" onclick="deleteStudentNote('${escapeHtml(n.id)}')">हटाएँ</button></div></div>`).join(''); }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() { if (!studentNotes.length) return; const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([studentNotes.map((n,i)=>`${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n')], { type:'text/plain;charset=utf-8' })); a.download = 'Temple_Architecture_Hindi_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove(); }
+        function clearAllStudentNotes() { if (!studentNotes.length) return; const b = document.getElementById('clearAllNotesBtn'); if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; } else { b.dataset.confirming = 'true'; b.textContent = 'हटाएँ?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); } }
+        function openImgModal(src, caption) { const m = document.getElementById('imgLightboxModal'); document.getElementById('imgLightboxSrc').src = src; document.getElementById('imgLightboxCaption').textContent = caption; m.classList.remove('hidden'); m.classList.add('flex'); }
+        function closeImgModal() { const m = document.getElementById('imgLightboxModal'); m.classList.add('hidden'); m.classList.remove('flex'); document.getElementById('imgLightboxSrc').src = ''; }
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeImgModal(); closeNoteEditorModal(); toggleNotesDrawer(false); } });
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); if (window.location.hash) { const t = document.querySelector(window.location.hash); if (t) setTimeout(() => t.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100); } };
+    </script>
+</body>
+</html>

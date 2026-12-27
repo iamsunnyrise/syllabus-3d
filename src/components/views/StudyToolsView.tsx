@@ -1815,6 +1815,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 11 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/temple_architecture.html',
+    htmlFileHi: '/study-tools-ga/history/temple_architecture_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/temple-architecture.jpg',
     quizAnchor: '#quick-quiz',
