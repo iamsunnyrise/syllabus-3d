@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>संगम युग (Sangam Age) — प्राचीन इतिहास हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif; line-height: 1.72; }
+        .hi-term { font-size: 0.9em; font-weight: 700; color: #655602; }
+        .bg-dark .hi-term, .trick-box .hi-term { color: #FDE68A; }
+        .hist-diagram-card { background: #FFFDF8; border: 2px solid #8D7A02; border-radius: 0.9rem; padding: 0.95rem 1rem 0.85rem; box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08); }
+        .hist-diagram-title { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em; color: #FAEED9; background: #38370D; padding: 0.28rem 0.7rem; border-radius: 9999px; margin-bottom: 0.5rem; }
+        .hist-diagram-svg { width: 100%; height: auto; display: block; font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif; }
+        .lang-switch-pill { display: inline-flex; align-items: center; padding: 2px; border-radius: 9999px; background: rgba(250, 238, 217, 0.14); border: 2px solid #E1A837; gap: 2px; }
+        .lang-switch-pill a, .lang-switch-pill span { padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 800; line-height: 1.25; white-space: nowrap; transition: all 0.15s ease; }
+        .lang-switch-pill .lang-active { background: #E1A837; color: #38370D; }
+        .lang-switch-pill .lang-idle { color: #FAEED9; text-decoration: none; }
+        .lang-switch-pill .lang-idle:hover { background: rgba(250, 238, 217, 0.22); }
+        .table-scroll-region { overflow: auto; max-inline-size: 100%; max-block-size: min(560px, 80vh); container-type: inline-size; }
+        .table-scroll-region:focus-visible { outline: 3px solid #E1A837; outline-offset: 2px; }
+        .resp-table { border-collapse: separate; border-spacing: 0; }
+        .resp-table thead { position: sticky; inset-block-start: 0; z-index: 2; }
+        .resp-table tbody th[scope="row"] { position: sticky; inset-inline-start: 0; z-index: 1; background: inherit; }
+        .resp-table caption { caption-side: top; text-align: left; font-size: 0.75rem; font-weight: 800; color: #655602; padding: 0.5rem 0.75rem; background: rgba(225, 168, 55, 0.18); border-bottom: 1px solid rgba(141, 122, 2, 0.4); }
+        @container (width < 560px) {
+            .resp-table, .resp-table thead, .resp-table tbody, .resp-table tr, .resp-table th, .resp-table td { display: block; }
+            .resp-table { min-width: 0 !important; }
+            .resp-table thead { display: none; }
+            .resp-table tr { margin-block-end: 0.9rem; border: 1.5px solid #8D7A02; border-radius: 0.65rem; overflow: hidden; }
+            .resp-table tbody th[scope="row"] { position: sticky; inset-block-start: 0; z-index: 2; background: #38370D; color: #E1A837; font-weight: 800; }
+            .resp-table td::before { content: attr(data-label) ": "; font-weight: 800; color: #655602; }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-scroll"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">प्राचीन इतिहास • सम्पूर्ण हिन्दी मास्टर नोट्स</span>
+                    <h1 class="text-lg md:text-xl font-bold font-serif text-cream leading-none">संगम युग <span class="hi-term text-xs font-semibold">(Sangam Age)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/history/sangam_age.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="Switch to English Master Notes">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-52 md:w-60">
+                    <input type="text" id="searchInput" placeholder="शासक, बंदरगाह, महाकाव्य, तिनै..." aria-label="Search Sangam Age Hindi notes" class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" type="button" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" type="button" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button type="button" onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" type="button" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">स्व-परीक्षण: OFF</span>
+                </button>
+                <button type="button" onclick="window.print()" aria-label="Print notes" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>क्लिक-टू-नोट मोड चालू है:</strong> किसी भी कार्ड, बिंदु या शीर्षक पर क्लिक करके नोट जोड़ें!</span>
+                <button type="button" onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-dark font-extrabold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> 100% सम्पूर्ण हिन्दी नोट्स • मुख्य शब्द अंग्रेज़ी में
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-extrabold text-cream leading-tight">
+                        प्राचीन इतिहास: <span class="text-gold underline decoration-olive">संगम युग</span>
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        दक्षिण भारत के <strong class="text-gold">महापाषाण (लौह) युग</strong> से लेकर <strong class="text-gold">3 संगमों (मुच्चंगम)</strong>, तमिल साहित्य (<strong class="text-gold">तोल्काप्पियम, शिलप्पादिकारम, मणिमेकलाई, परिपादल</strong>), <strong class="text-gold">5 तिनै</strong> और <strong class="text-gold">मुवेन्दर (चेर, चोल, पांड्य)</strong> तक सम्पूर्ण परीक्षा-तैयार पुनरावृत्ति!
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">महापाषाण: <strong>2500–500 ई.पू.</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold">संगम काल: <strong>3री सदी ई.पू.–3री सदी ई.</strong></div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>3</strong> सभाएँ</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>5</strong> तिनै</div>
+                        <a href="/study-tools-ga/history/sangam_age.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark border border-cream font-extrabold hover:bg-cream transition inline-flex items-center gap-1.5"><i class="fa-solid fa-language"></i> English में पढ़ें →</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-72 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-dark text-gold flex items-center justify-center text-3xl border-2 border-olive">
+                        <i class="fa-solid fa-crown"></i>
+                    </div>
+                    <h3 class="font-serif font-extrabold text-lg text-dark">अध्याय 08 • संगम युग</h3>
+                    <p class="text-xs text-olive font-bold uppercase tracking-wider mt-0.5">प्राचीन तमिलकम • मुवेन्दर</p>
+                    <hr class="border-olive/40 my-3">
+                    <div class="grid grid-cols-2 gap-2 text-left text-xs font-semibold">
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">चेर प्रतीक</span><span class="text-sm font-extrabold">धनुष व बाण</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">चोल प्रतीक</span><span class="text-sm font-extrabold">बाघ</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">पांड्य प्रतीक</span><span class="text-sm font-extrabold">मछली</span></div>
+                        <div class="bg-gold/30 p-2 rounded border border-olive"><span class="block text-olive">संरक्षण</span><span class="text-sm font-extrabold">पांड्य शासक</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-10 flex-1">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8 bg-cream">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b-2 border-olive pb-4 mb-6">
+                <div>
+                    <span class="px-2.5 py-1 rounded bg-dark text-gold text-xs font-bold uppercase tracking-wider">त्वरित नेविगेशन हब</span>
+                    <h2 class="text-2xl md:text-3xl font-serif font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-list-check text-olive"></i> एक नज़र में सभी विषय <span class="hi-term text-base font-semibold">(Topics at a Glance)</span></h2>
+                </div>
+                <div class="text-xs font-bold bg-gold/40 border border-olive px-3 py-2 rounded-lg text-dark shrink-0">9 मॉड्यूल + 4 आरेख + 20 PYQs</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                <button type="button" onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">01</span><h3 class="font-bold text-xs sm:text-sm">महापाषाण (लौह) युग</h3><p class="text-[11px] text-olive mt-0.5">डोलमेन, मेनहिर, मृदभांड</p></button>
+                <button type="button" onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">02</span><h3 class="font-bold text-xs sm:text-sm">3 संगम सभाएँ</h3><p class="text-[11px] text-olive mt-0.5">मुच्चंगम, स्थान व अध्यक्ष</p></button>
+                <button type="button" onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">03</span><h3 class="font-bold text-xs sm:text-sm">साहित्य एवं महाकाव्य</h3><p class="text-[11px] text-olive mt-0.5">मेलकनक्कु, कीलकणक्कु, परिपादल</p></button>
+                <button type="button" onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">04</span><h3 class="font-bold text-xs sm:text-sm">पाँच तिनै (भूगोल)</h3><p class="text-[11px] text-olive mt-0.5">कुरिंजी से नेयतल विभाजन</p></button>
+                <button type="button" onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">05</span><h3 class="font-bold text-xs sm:text-sm">चेर, चोल व पांड्य</h3><p class="text-[11px] text-olive mt-0.5">शासक, बंदरगाह व युद्ध</p></button>
+                <button type="button" onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">06</span><h3 class="font-bold text-xs sm:text-sm">समाज एवं वर्ग</h3><p class="text-[11px] text-olive mt-0.5">अरसर से उझावूर, वट्टाकिरुतल</p></button>
+                <button type="button" onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">07</span><h3 class="font-bold text-xs sm:text-sm">शासन एवं विदेशी स्रोत</h3><p class="text-[11px] text-olive mt-0.5">ऐम्पेरुमकुझु, पेरिप्लस ग्रंथ</p></button>
+                <button type="button" onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">08</span><h3 class="font-bold text-xs sm:text-sm">मुवेन्दर तुलना तालिका</h3><p class="text-[11px] text-olive mt-0.5">चेर बनाम चोल बनाम पांड्य</p></button>
+                <button type="button" onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold transition-all"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">09</span><h3 class="font-bold text-xs sm:text-sm">त्वरित चीट-शीट</h3><p class="text-[11px] text-olive mt-0.5">ट्रिक्स एवं परीक्षा जाल</p></button>
+                <button type="button" onclick="jumpToTopic('quick-quiz')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition-all"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold text-[11px] inline-flex items-center justify-center mb-1.5">★</span><h3 class="font-bold text-xs sm:text-sm">20 SSC PYQ प्रश्नोत्तरी</h3><p class="text-[11px] text-cream/80 mt-0.5">स्कोर व हिन्दी व्याख्या</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: MEGALITHIC AGE / SOUTH INDIA -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01 • दक्षिण भारत का इतिहास</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">महापाषाण (लौह) युग <span class="hi-term text-sm font-semibold">(Megalithic / Iron Age)</span></h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                <div class="sub-card p-5 rounded-xl space-y-2">
+                    <h3 class="font-extrabold text-base text-dark flex items-center gap-2"><i class="fa-solid fa-landmark text-olive"></i> प्रमुख कालक्रम एवं संक्रमण</h3>
+                    <ul class="space-y-1.5 list-disc pl-5">
+                        <li>ऐतिहासिक साक्ष्यों के अनुसार, दक्षिण भारत में स्पष्ट <strong class="quiz-item">कांस्य युग</strong> <span class="hi-term">(Bronze Age)</span> नहीं था और यह सीधे <strong class="quiz-item">महापाषाण युग</strong> (जिसे दक्षिण भारत में <strong class="quiz-item">लौह युग</strong> भी कहा जाता है) में चला गया, जहाँ बड़े पत्थरों का उपयोग किया जाता था।</li>
+                        <li><strong>समयावधि:</strong> <strong class="quiz-item">2500–500 ईसा पूर्व</strong> (कहीं <strong>1000 ईसा पूर्व–100 ईस्वी</strong> उल्लेख है)।</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-5 rounded-xl bg-gold/15 space-y-2">
+                    <h3 class="font-extrabold text-base text-dark flex items-center gap-2"><i class="fa-solid fa-monument text-olive"></i> संरचनाएँ, मृदभांड एवं समुदाय</h3>
+                    <ul class="space-y-1.5 list-disc pl-5">
+                        <li><strong>डोलमेन <span class="hi-term">(Dolmen)</span>:</strong> कब्रों में पाए जाने वाले महापाषाण (मेज़नुमा संरचना)।</li>
+                        <li><strong>मेनहिर <span class="hi-term">(Menhir)</span>:</strong> एकल खड़ा पाषाण स्तंभ।</li>
+                        <li><strong>मृदभांड (बर्तन):</strong> <strong class="quiz-item">काले और लाल रंग के मृदभांडों</strong> <span class="hi-term">(Black and Red Ware — BRW)</span> का उपयोग किया जाता था।</li>
+                        <li><strong>समुदाय:</strong> ये <strong class="quiz-item">चरवाहा समुदाय</strong> <span class="hi-term">(Pastoral community)</span> से संबंधित थे। इन्हें <strong>कृषि की जानकारी थी लेकिन वे इसे करते नहीं थे</strong>।</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: SANGAM ASSEMBLIES -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 01 • तमिल विद्वानों की सभाएँ</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">संगम युग एवं तीन संगम सभाएँ <span class="hi-term text-sm font-semibold">(Muchchangam)</span></h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm mb-5">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <p>• <strong>समयावधि:</strong> <strong class="quiz-item">तीसरी शताब्दी ईसा पूर्व – तीसरी शताब्दी ईस्वी</strong>।</p>
+                    <p>• <strong>'संगम' शब्द का अर्थ:</strong> <strong class="quiz-item">सभाएँ</strong> <span class="hi-term">(Assemblies)</span>।</p>
+                    <p>• <strong>क्षेत्र:</strong> <strong class="quiz-item">कृष्णा और तुंगभद्रा</strong> नदियों के दक्षिण में स्थित क्षेत्र।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1.5">
+                    <p>• कुल <strong>3 संगम</strong> आयोजित किए गए थे और सभी का संरक्षण <strong class="quiz-item">पांड्यों</strong> द्वारा किया गया था।</p>
+                    <p>• सभाएँ <strong>तमिलनाडु</strong> में आयोजित की गईं और इन्हें <strong class="quiz-item">मुच्चंगम</strong> <span class="hi-term">(Muchchangam)</span> के नाम से जाना जाता था।</p>
+                    <p>• इनकी रचना <strong>तमिल भाषा</strong> में की गई थी।</p>
+                </div>
+            </div>
+
+            <!-- SVG 1: 3 Sangams Flow -->
+            <div class="hist-diagram-card mb-5">
+                <div class="hist-diagram-title"><i class="fa-solid fa-people-group"></i> आरेख 01 • तीन संगम सभाएँ (मुच्चंगम) — ट्रिक: M-K-M | A-T-N</div>
+                <svg viewBox="0 0 880 116" class="hist-diagram-svg" role="img" aria-label="पहला संगम मदुरै ऋषि अगस्त्य, दूसरा संगम कपाटपुरम् तोल्काप्पियर, तीसरा संगम मदुरै नक्कीरर">
+                    <rect x="12" y="14" width="260" height="86" rx="10" fill="#38370D" />
+                    <text x="142" y="38" text-anchor="middle" fill="#E1A837" font-size="13" font-weight="800">पहला संगम (M • A)</text>
+                    <text x="142" y="60" text-anchor="middle" fill="#FAEED9" font-size="12" font-weight="700">स्थान: मदुरै | अध्यक्ष: ऋषि अगस्त्य</text>
+                    <text x="142" y="81" text-anchor="middle" fill="#FDE68A" font-size="10.5">कोई भी ग्रंथ प्राप्त नहीं हुआ</text>
+                    <polygon points="298,57 280,47 280,67" fill="#8D7A02" />
+                    <rect x="310" y="14" width="260" height="86" rx="10" fill="#E1A837" stroke="#38370D" stroke-width="2" />
+                    <text x="440" y="38" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">दूसरा संगम (K • T)</text>
+                    <text x="440" y="60" text-anchor="middle" fill="#38370D" font-size="12" font-weight="700">स्थान: कपाटपुरम् | तोल्काप्पियर</text>
+                    <text x="440" y="81" text-anchor="middle" fill="#38370D" font-size="10.5">रचना: तोल्काप्पियम (तमिल व्याकरण)</text>
+                    <polygon points="596,57 578,47 578,67" fill="#8D7A02" />
+                    <rect x="608" y="14" width="260" height="86" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                    <text x="738" y="38" text-anchor="middle" fill="#38370D" font-size="13" font-weight="800">तीसरा संगम (M • N)</text>
+                    <text x="738" y="60" text-anchor="middle" fill="#655602" font-size="12" font-weight="700">स्थान: मदुरै | अध्यक्ष: नक्कीरर</text>
+                    <text x="738" y="81" text-anchor="middle" fill="#38370D" font-size="10.5">मेलकनक्कु (18) + कीलकणक्कु (18)</text>
+                </svg>
+            </div>
+
+            <!-- Accessible Table 1: Sangam Assemblies -->
+            <div tabindex="0" role="region" aria-labelledby="sangam-assemblies-caption" class="table-scroll-region rounded-xl border-2 border-dark mb-4">
+                <table class="resp-table w-full min-w-[600px] text-left text-xs sm:text-sm">
+                    <caption id="sangam-assemblies-caption">संगम सभाएँ (स्थान, अध्यक्ष एवं प्रमुख साहित्यिक नोट्स)</caption>
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase text-xs">
+                            <th scope="col" class="p-3 border-b-2 border-gold">संगम</th>
+                            <th scope="col" class="p-3 border-b-2 border-gold">स्थान</th>
+                            <th scope="col" class="p-3 border-b-2 border-gold">अध्यक्ष</th>
+                            <th scope="col" class="p-3 border-b-2 border-gold">मुख्य परीक्षा बिंदु</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><th scope="row" class="p-3 font-extrabold">पहली</th><td data-label="स्थान" class="p-3 quiz-item font-bold">मदुरै</td><td data-label="अध्यक्ष" class="p-3 quiz-item font-bold">ऋषि अगस्त्य</td><td data-label="मुख्य बिंदु" class="p-3"><strong>प्रथम संगम से कोई ग्रंथ प्राप्त नहीं हुआ है।</strong></td></tr>
+                        <tr class="bg-gold/15"><th scope="row" class="p-3 font-extrabold">दूसरी</th><td data-label="स्थान" class="p-3 quiz-item font-bold">कपाटपुरम्</td><td data-label="अध्यक्ष" class="p-3 quiz-item font-bold">तोल्काप्पियर</td><td data-label="मुख्य बिंदु" class="p-3"><strong>तोल्काप्पियम</strong> (प्रारंभिक तमिल व्याकरण) की रचना <strong>द्वितीय संगम</strong> में।</td></tr>
+                        <tr class="bg-cream"><th scope="row" class="p-3 font-extrabold">तीसरी</th><td data-label="स्थान" class="p-3 quiz-item font-bold">मदुरै</td><td data-label="अध्यक्ष" class="p-3 quiz-item font-bold">नक्कीरर</td><td data-label="मुख्य बिंदु" class="p-3">सर्वाधिक जीवित संगम साहित्य इसी चरण से संबद्ध।</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-sm space-y-1.5">
+                <p>• <strong class="text-gold quiz-item">पतिनेनमेलकणक्कु</strong> <span class="hi-term">(Patthinenmelkanakku)</span>: सबसे प्राचीन जीवित तमिल कविताओं का संग्रह।</p>
+                <p>• <strong class="text-gold quiz-item">तोल्काप्पियम</strong> <span class="hi-term">(Tolkappiyam)</span>: सबसे प्रारंभिक तमिल व्याकरण ग्रंथ, जिसकी रचना <strong>तोल्काप्पियार</strong> ने <strong>द्वितीय संगम</strong> में की थी।</p>
+            </div>
+        </section>
+
+        <!-- MODULE 03: LITERATURE & EPICS -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02 • तीसरे संगम के साहित्य व महाकाव्य</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">संगम साहित्य, अष्टाध्यायी एवं दो महाकाव्य <span class="hi-term text-sm font-semibold">(Literature &amp; Epics)</span></h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-gold/20 border-dark text-sm mb-4">
+                <strong>महर्षि पाणिनि कृत 'अष्टाध्यायी' <span class="hi-term">(Ashtadhyayi)</span>:</strong> संस्कृत व्याकरण का प्राचीनतम और सर्वाधिक प्रामाणिक ग्रंथ, जिसका रचनाकाल <strong>5वीं से 4वीं शताब्दी ई.पू. (लगभग 400 ई.पू.)</strong> माना जाता है।
+            </div>
+
+            <!-- SVG 2: Third Sangam Literature Tree -->
+            <div class="hist-diagram-card mb-5">
+                <div class="hist-diagram-title"><i class="fa-solid fa-diagram-project"></i> आरेख 02 • तीसरे संगम के साहित्य का वर्गीकरण</div>
+                <svg viewBox="0 0 880 148" class="hist-diagram-svg" role="img" aria-label="तीसरे संगम साहित्य का विभाजन: कथात्मक मेलकनक्कु 18 प्रमुख कृतियाँ (एत्तुतोगई 8, पत्तुपात्तु 10) और उपदेशात्मक कीलकणक्कु 18 गौण कृतियाँ">
+                    <rect x="290" y="10" width="300" height="36" rx="8" fill="#38370D" />
+                    <text x="440" y="33" text-anchor="middle" fill="#E1A837" font-size="13" font-weight="800">तीसरे संगम के साहित्य</text>
+                    <line x1="440" y1="46" x2="440" y2="62" stroke="#8D7A02" stroke-width="2.5" />
+                    <line x1="220" y1="62" x2="660" y2="62" stroke="#8D7A02" stroke-width="2.5" />
+                    <line x1="220" y1="62" x2="220" y2="74" stroke="#8D7A02" stroke-width="2.5" />
+                    <line x1="660" y1="62" x2="660" y2="74" stroke="#8D7A02" stroke-width="2.5" />
+                    <rect x="18" y="74" width="404" height="64" rx="10" fill="#E1A837" stroke="#38370D" stroke-width="2" />
+                    <text x="220" y="96" text-anchor="middle" fill="#38370D" font-size="12.5" font-weight="800">कथात्मक (कहानी) • मेलकनक्कु — 18 प्रमुख कृतियाँ</text>
+                    <text x="220" y="118" text-anchor="middle" fill="#38370D" font-size="11" font-weight="700">एत्तुतोगई (8 संकलन: लघु कविताएँ) • पत्तुपात्तु (10 गीत: दीर्घ काव्य)</text>
+                    <rect x="458" y="74" width="404" height="64" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                    <text x="660" y="96" text-anchor="middle" fill="#38370D" font-size="12.5" font-weight="800">उपदेशात्मक (काव्यात्मक) • कीलकणक्कु — 18 गौण कृतियाँ</text>
+                    <text x="660" y="118" text-anchor="middle" fill="#655602" font-size="11" font-weight="700">उदाहरण: तिरुक्कुरल • नालडियार • इन्ना नार्पधु</text>
+                </svg>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <span class="gold-badge px-2 py-0.5 rounded text-xs">कथात्मक (कहानी) • 18 प्रमुख कृतियाँ</span>
+                    <p>• सामूहिक रूप से <strong class="quiz-item">मेलकनक्कु</strong> <span class="hi-term">(Melkanakku)</span> कहा जाता है।</p>
+                    <p>• <strong>'एत्तुतोगई' <span class="hi-term">(Ettuthokai)</span>:</strong> <strong>8 संकलन</strong> — लघु एवं स्वतंत्र कविताएँ।</p>
+                    <p>• <strong>'पत्तुपात्तु' <span class="hi-term">(Pattupattu)</span>:</strong> <strong>10 गीत</strong> — दीर्घ एवं निरंतर कथात्मक काव्य।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1.5">
+                    <span class="dark-badge px-2 py-0.5 rounded text-xs">उपदेशात्मक (काव्यात्मक) • 18 गौण कृतियाँ</span>
+                    <p>• सामूहिक रूप से <strong class="quiz-item">कीलकणक्कु</strong> <span class="hi-term">(Kilkanakku)</span> कहा जाता है।</p>
+                    <p>• <strong>उदाहरण:</strong> <strong class="quiz-item">तिरुक्कुरल, नालडियार और इन्ना नार्पधु</strong>।</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm mb-4">
+                <div class="sub-card p-4 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark">संगम कालीन काव्य के दो प्रमुख विषय</h3>
+                    <p>• <strong class="quiz-item">अहम</strong> <span class="hi-term">(Akam)</span>: व्यक्तिगत प्रेम और पारिवारिक जीवन।</p>
+                    <p>• <strong class="quiz-item">पुरम</strong> <span class="hi-term">(Puram)</span>: सामूहिक / सार्वजनिक जीवन, युद्ध, दानशीलता और राजाओं का यशोगान।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold space-y-1.5">
+                    <h3 class="font-extrabold text-gold">परिपादल <span class="hi-term text-xs font-semibold">(Paripatal)</span></h3>
+                    <p>संगम साहित्य के <strong>'एत्तुतोगई' (8 संकलनों)</strong> का भाग है। यह <strong>अहम और पुरम दोनों का मिश्रित (Mixed)</strong> ग्रंथ है, तथा इसमें मुख्य रूप से <strong>भगवान मुरुगन, तिरुमल (विष्णु) और वैगई नदी</strong> की स्तुति की गई है।</p>
+                </div>
+            </div>
+            <h3 class="font-serif font-extrabold text-lg text-dark mb-3 flex items-center gap-2"><i class="fa-solid fa-book-open text-olive"></i> इस समय के दौरान लिखे गए दो महान महाकाव्य</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-dark space-y-1.5">
+                    <div class="flex items-center justify-between gap-2"><h4 class="font-extrabold text-base">शिलप्पादिकारम <span class="hi-term text-xs">(Silappathikaram)</span></h4><span class="px-2 py-0.5 rounded bg-gold text-dark font-bold text-[11px]">महाकाव्य 1</span></div>
+                    <p><strong>लेखक:</strong> <strong class="quiz-item">इलंगो आदिगल</strong> <span class="hi-term">(Ilango Adigal)</span></p>
+                    <p><strong>कथा:</strong> युवा व्यापारी <strong>कोवलन</strong> की कहानी, जिसकी शादी <strong>कन्नगी</strong> से होती है परंतु वह वेश्या <strong>माधवी</strong> से प्रेम करता है।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-olive bg-gold/15 space-y-1.5">
+                    <div class="flex items-center justify-between gap-2"><h4 class="font-extrabold text-base">मणिमेकलाई <span class="hi-term text-xs">(Manimekalai)</span></h4><span class="px-2 py-0.5 rounded bg-dark text-gold font-bold text-[11px]">महाकाव्य 2</span></div>
+                    <p><strong>लेखक:</strong> <strong class="quiz-item">सीतलै सतनार</strong> <span class="hi-term">(Chithalai Chathanar)</span></p>
+                    <p><strong>कथा:</strong> कोवलन और माधवी की बेटी <strong>मणिमेकलाई</strong> की महाकाव्यक कहानी।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: FIVE THINAIS -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 02–03 • संगम भूगोल</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">पाँच तिनै: भौगोलिक एवं पारिस्थितिक विभाजन <span class="hi-term text-sm font-semibold">(Thinais)</span></h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <p class="text-sm mb-4 font-medium">
+                <strong>तिनै <span class="hi-term">(Thinais)</span>:</strong> यह तमिलनाडु के विभिन्न प्रकार के <strong>भू-दृश्यों या भौगोलिक विभाजनों</strong> को दर्शाता है। प्रत्येक तिनै का एक प्रमुख होता था, जिसे <strong class="quiz-item">मुवेन्दर</strong> <span class="hi-term">(Muvendar)</span> कहा जाता था (जो बाद में <strong>चेर, चोल और पांड्य</strong> में विभाजित हो गए)।
+            </p>
+
+            <!-- SVG 3: 5 Thinais -->
+            <div class="hist-diagram-card mb-5">
+                <div class="hist-diagram-title"><i class="fa-solid fa-mountain-sun"></i> आरेख 03 • संगम काल के पाँच तिनै (भू-दृश्य व आजीविका)</div>
+                <svg viewBox="0 0 880 112" class="hist-diagram-svg" role="img" aria-label="पाँच तिनै: कुरिंजी पर्वतीय शिकार, पालाई शुष्क लुटेरे, मुल्ले चरागाह पशुपालन, मरुतम मैदानी कृषि, नेयतल समुद्रतटीय मछली व नमक">
+                    <rect x="6" y="14" width="166" height="84" rx="9" fill="#38370D" />
+                    <text x="89" y="38" text-anchor="middle" fill="#E1A837" font-size="12" font-weight="800">1. कुरिंजी तिनै</text>
+                    <text x="89" y="59" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="700">पर्वतीय / पहाड़ी क्षेत्र</text>
+                    <text x="89" y="79" text-anchor="middle" fill="#FDE68A" font-size="10">शिकार और संग्रहण</text>
+                    <rect x="181" y="14" width="166" height="84" rx="9" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                    <text x="264" y="38" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">2. पालाई तिनै</text>
+                    <text x="264" y="59" text-anchor="middle" fill="#655602" font-size="10.5" font-weight="700">शुष्क / मरुस्थलीय क्षेत्र</text>
+                    <text x="264" y="79" text-anchor="middle" fill="#38370D" font-size="10">मवेशी चोर व लुटेरे</text>
+                    <rect x="356" y="14" width="166" height="84" rx="9" fill="#E1A837" stroke="#38370D" stroke-width="2" />
+                    <text x="439" y="38" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">3. मुल्ले तिनै</text>
+                    <text x="439" y="59" text-anchor="middle" fill="#38370D" font-size="10.5" font-weight="700">वन एवं चरागाह क्षेत्र</text>
+                    <text x="439" y="79" text-anchor="middle" fill="#38370D" font-size="10">पशुपालन</text>
+                    <rect x="531" y="14" width="166" height="84" rx="9" fill="#38370D" />
+                    <text x="614" y="38" text-anchor="middle" fill="#E1A837" font-size="12" font-weight="800">4. मरुतम तिनै</text>
+                    <text x="614" y="59" text-anchor="middle" fill="#FAEED9" font-size="10.5" font-weight="700">कृषि / मैदानी क्षेत्र</text>
+                    <text x="614" y="79" text-anchor="middle" fill="#FDE68A" font-size="10">कृषि में संलग्न</text>
+                    <rect x="706" y="14" width="168" height="84" rx="9" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                    <text x="790" y="38" text-anchor="middle" fill="#38370D" font-size="12" font-weight="800">5. नेयतल (नेयदल)</text>
+                    <text x="790" y="59" text-anchor="middle" fill="#655602" font-size="10.5" font-weight="700">तटीय / समुद्रतटीय क्षेत्र</text>
+                    <text x="790" y="79" text-anchor="middle" fill="#38370D" font-size="10">मछली व नमक संग्रहण</text>
+                </svg>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-sm">
+                <div class="sub-card p-4 rounded-xl border-t-4 border-dark"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">1</span><h3 class="font-extrabold">कुरिंजी तिनै</h3><p class="text-[11px] font-bold text-olive uppercase mb-1">पर्वतीय / पहाड़ी क्षेत्र</p><p class="quiz-item font-semibold">वे शिकार और संग्रहण में संलग्न थे।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-gold bg-gold/15"><span class="w-7 h-7 rounded-lg bg-gold text-dark font-extrabold text-xs inline-flex items-center justify-center mb-2">2</span><h3 class="font-extrabold">पालाई तिनै</h3><p class="text-[11px] font-bold text-olive uppercase mb-1">शुष्क / मरुस्थलीय क्षेत्र</p><p class="quiz-item font-semibold">वे मवेशी चोर और लुटेरे थे।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-olive"><span class="w-7 h-7 rounded-lg bg-olive text-cream font-extrabold text-xs inline-flex items-center justify-center mb-2">3</span><h3 class="font-extrabold">मुल्ले तिनै</h3><p class="text-[11px] font-bold text-olive uppercase mb-1">वन एवं चरागाह क्षेत्र</p><p class="quiz-item font-semibold">वे पशुपालन करते थे।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-dark bg-gold/15"><span class="w-7 h-7 rounded-lg bg-dark text-gold font-extrabold text-xs inline-flex items-center justify-center mb-2">4</span><h3 class="font-extrabold">मरुतम तिनै</h3><p class="text-[11px] font-bold text-olive uppercase mb-1">कृषि / मैदानी क्षेत्र</p><p class="quiz-item font-semibold">वे कृषि में संलग्न थे।</p></div>
+                <div class="sub-card p-4 rounded-xl border-t-4 border-olive"><span class="w-7 h-7 rounded-lg bg-olive text-cream font-extrabold text-xs inline-flex items-center justify-center mb-2">5</span><h3 class="font-extrabold">नेयतल तिनै</h3><p class="text-[11px] font-bold text-olive uppercase mb-1">नेयदल तिनै • समुद्रतटीय क्षेत्र</p><p class="quiz-item font-semibold">वे मछली पकड़ने और नमक संग्रहण का कार्य करते थे।</p></div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: CHERAS, CHOLAS, PANDYAS -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 03 • तीन मुकुटधारी राजवंश</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">मुवेन्दर: चेर, चोल एवं पांड्य <span class="hi-term text-sm font-semibold">(Chera, Chola, Pandya)</span></h2></div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 text-xs font-bold no-print">
+                    <button type="button" onclick="filterKingdom('all')" id="kbtn-all" class="px-2.5 py-1 rounded-lg bg-dark text-gold border border-dark">सभी</button>
+                    <button type="button" onclick="filterKingdom('chera')" id="kbtn-chera" class="px-2.5 py-1 rounded-lg bg-cream text-dark border border-olive">चेर</button>
+                    <button type="button" onclick="filterKingdom('chola')" id="kbtn-chola" class="px-2.5 py-1 rounded-lg bg-cream text-dark border border-olive">चोल</button>
+                    <button type="button" onclick="filterKingdom('pandya')" id="kbtn-pandya" class="px-2.5 py-1 rounded-lg bg-cream text-dark border border-olive">पांड्य</button>
+                </div>
+            </div>
+
+            <!-- SVG 4: Muvendar Emblems & Ports -->
+            <div class="hist-diagram-card mb-5">
+                <div class="hist-diagram-title"><i class="fa-solid fa-crown"></i> आरेख 04 • मुवेन्दर — प्रतीक, राजधानी एवं प्रमुख बंदरगाह</div>
+                <svg viewBox="0 0 880 108" class="hist-diagram-svg" role="img" aria-label="चेर धनुष और बाण वंजी मुज़िरिस, चोल बाघ पुहार उरैयूर, पांड्य मछली मदुरै कोरकई">
+                    <rect x="12" y="14" width="272" height="80" rx="10" fill="#38370D" />
+                    <text x="148" y="38" text-anchor="middle" fill="#E1A837" font-size="13.5" font-weight="800">चेर • धनुष और बाण</text>
+                    <text x="148" y="59" text-anchor="middle" fill="#FAEED9" font-size="11" font-weight="700">राजधानी: वंजी / वांची / करूर</text>
+                    <text x="148" y="78" text-anchor="middle" fill="#FDE68A" font-size="10.5">बंदरगाह: मुज़िरिस व तोंडी • सेनगुट्टुवन</text>
+                    <rect x="304" y="14" width="272" height="80" rx="10" fill="#E1A837" stroke="#38370D" stroke-width="2" />
+                    <text x="440" y="38" text-anchor="middle" fill="#38370D" font-size="13.5" font-weight="800">चोल • बाघ (कोरोमंडल)</text>
+                    <text x="440" y="59" text-anchor="middle" fill="#38370D" font-size="11" font-weight="700">राजधानी: पुहार एवं उरैयूर</text>
+                    <text x="440" y="78" text-anchor="middle" fill="#38370D" font-size="10.5">बंदरगाह: कावेरीपट्टिनम • करिकाल (वेन्नी)</text>
+                    <rect x="596" y="14" width="272" height="80" rx="10" fill="#FAEED9" stroke="#38370D" stroke-width="2" />
+                    <text x="732" y="38" text-anchor="middle" fill="#38370D" font-size="13.5" font-weight="800">पांड्य • मछली</text>
+                    <text x="732" y="59" text-anchor="middle" fill="#655602" font-size="11" font-weight="700">राजधानी: मदुरै (वैगई नदी)</text>
+                    <text x="732" y="78" text-anchor="middle" fill="#38370D" font-size="10.5">बंदरगाह: कोरकई (मोती व्यापार)</text>
+                </svg>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-sm">
+                <div class="sub-card p-5 rounded-xl border-t-4 border-dark kingdom-card space-y-2" data-kingdom="chera">
+                    <div class="flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-dark">चेर (Cheras)</h3><span class="px-2 py-0.5 rounded bg-gold text-dark font-extrabold text-[11px]">धनुष और बाण</span></div>
+                    <ul class="space-y-1.5 list-disc pl-4">
+                        <li><strong>क्षेत्र:</strong> वे <strong>केरल</strong> और तमिलनाडु के कुछ हिस्सों में शासन कर रहे थे।</li>
+                        <li><strong>राजधानी:</strong> <strong class="quiz-item">वंजी / वांची / करूर</strong>।</li>
+                        <li><strong>बंदरगाह नगर:</strong> <strong class="quiz-item">मुज़िरिस / मुचिरिस और तोंडी</strong> (मुख्य रूप से व्यापार के लिए)।</li>
+                        <li><strong>प्रतीक:</strong> <strong class="quiz-item">धनुष और बाण</strong>।</li>
+                        <li><strong>महानतम चेर:</strong> <strong class="quiz-item">सेनगुट्टुवन</strong> (इन्हें <strong>'लाल चेर'</strong> भी कहा जाता है) — इन्होंने <strong class="quiz-item">पत्तिनी संप्रदाय</strong> की स्थापना की।</li>
+                        <li>वे <strong>कन्नगी</strong> (पवित्रता और सतीत्व की देवी) की पूजा करते थे — पत्तिनी संप्रदाय इसी से संबंधित था।</li>
+                        <li>करूर, तमिलनाडु का <strong class="quiz-item">पुगलूर अभिलेख</strong> उनके बारे में उल्लेख करता है।</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-t-4 border-gold bg-gold/15 kingdom-card space-y-2" data-kingdom="chola">
+                    <div class="flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-dark">चोल (Cholas)</h3><span class="px-2 py-0.5 rounded bg-dark text-gold font-extrabold text-[11px]">बाघ</span></div>
+                    <ul class="space-y-1.5 list-disc pl-4">
+                        <li><strong class="quiz-item">'चोलमंडलम' (कोरोमंडल)</strong> के रूप में ज्ञात।</li>
+                        <li><strong>राजधानी:</strong> <strong class="quiz-item">पुहार और उरैयूर</strong> (वैकल्पिक राजधानी)। पुहार एक बंदरगाह नगर है और इसे <strong>कावेरीपट्टिनम</strong> के रूप में भी जाना जाता है।</li>
+                        <li><strong>प्रतीक:</strong> <strong class="quiz-item">बाघ</strong>।</li>
+                        <li><strong>प्रारंभिक शासक:</strong> <strong class="quiz-item">एलारा</strong> <span class="hi-term">(Elara)</span>।</li>
+                        <li><strong>महानतम शासक:</strong> <strong class="quiz-item">करिकाल</strong> — कावेरी नदी के किनारे <strong class="quiz-item">वेन्नी का युद्ध</strong> लड़ा और <strong>चेर तथा पांड्य की संयुक्त सेनाओं</strong> को पराजित किया।</li>
+                        <li>वे <strong>सूती वस्त्र</strong> का व्यापार करते थे (<strong>उरैयूर</strong> से)।</li>
+                        <li>वे अपनी कुशल <strong>नौसैनिक शक्ति</strong> के लिए जाने जाते थे।</li>
+                    </ul>
+                </div>
+                <div class="sub-card p-5 rounded-xl border-t-4 border-olive kingdom-card space-y-2" data-kingdom="pandya">
+                    <div class="flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-dark">पांड्य (Pandyas)</h3><span class="px-2 py-0.5 rounded bg-olive text-cream font-extrabold text-[11px]"><i class="fa-solid fa-fish mr-1"></i> मछली</span></div>
+                    <ul class="space-y-1.5 list-disc pl-4">
+                        <li>उन्होंने <strong>तमिलनाडु</strong> में शासन किया।</li>
+                        <li><strong>राजधानी:</strong> <strong class="quiz-item">मदुरै</strong> (<strong>वैगई नदी</strong> के तट पर)।</li>
+                        <li><strong>प्रतीक:</strong> <strong class="quiz-item">मछली</strong>।</li>
+                        <li>वे पहले थे जिनका उल्लेख <strong>मेगस्थनीज</strong> की पुस्तक में <em>"अपने मोती व्यापार के लिए प्रसिद्ध होने के रूप में"</em> किया गया था।</li>
+                        <li><strong>बंदरगाह नगर:</strong> <strong class="quiz-item">कोरकई</strong>।</li>
+                        <li>वे <strong>रोमन साम्राज्य</strong> के साथ व्यापार करते थे।</li>
+                        <li>तीनों <strong>संगम सभाओं</strong> का संरक्षण किया।</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: SOCIETY & CLASSES -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04 • सामाजिक संरचना एवं प्रथाएँ</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">सामाजिक वर्ग, उपाधियाँ एवं वट्टाकिरुतल <span class="hi-term text-sm font-semibold">(Society &amp; Vattakirutal)</span></h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+
+            <!-- Accessible Table 2: Social Classes -->
+            <div tabindex="0" role="region" aria-labelledby="social-classes-caption" class="table-scroll-region rounded-xl border-2 border-dark mb-5">
+                <table class="resp-table w-full min-w-[600px] text-left text-xs sm:text-sm">
+                    <caption id="social-classes-caption">संगम कालीन सामाजिक वर्ग एवं शब्दावली</caption>
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase text-xs">
+                            <th scope="col" class="p-3 border-b-2 border-gold">वर्ग</th>
+                            <th scope="col" class="p-3 border-b-2 border-gold">शब्द (Sangam Term)</th>
+                            <th scope="col" class="p-3 border-b-2 border-gold">विवरण</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><th scope="row" class="p-3 font-extrabold">शासक वर्ग</th><td data-label="शब्द" class="p-3 quiz-item font-extrabold">अरसर (Arasar)</td><td data-label="विवरण" class="p-3">राजशाही व शासक वर्ग</td></tr>
+                        <tr class="bg-gold/15"><th scope="row" class="p-3 font-extrabold">व्यापारी</th><td data-label="शब्द" class="p-3 quiz-item font-extrabold">वैशियर (Vaishiyar)</td><td data-label="विवरण" class="p-3">व्यापार करने वाला वर्ग</td></tr>
+                        <tr class="bg-cream"><th scope="row" class="p-3 font-extrabold">धनी वर्ग</th><td data-label="शब्द" class="p-3 quiz-item font-extrabold">वेल्लालर (Vellalar)</td><td data-label="विवरण" class="p-3">धनी जमींदार</td></tr>
+                        <tr class="bg-gold/15"><th scope="row" class="p-3 font-extrabold">निम्न वर्ग</th><td data-label="शब्द" class="p-3 quiz-item font-extrabold">कडैसियार / अदिमई</td><td data-label="विवरण" class="p-3">भूमिहीन मजदूर / दास</td></tr>
+                        <tr class="bg-cream"><th scope="row" class="p-3 font-extrabold">साधारण हलवाहे</th><td data-label="शब्द" class="p-3 quiz-item font-extrabold">उझावूर (Uzhavur)</td><td data-label="विवरण" class="p-3">सामान्य कृषक / हलवाहे</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                <div class="sub-card p-5 rounded-xl bg-dark text-cream border-2 border-gold space-y-1.5">
+                    <h3 class="font-extrabold text-gold text-base"><i class="fa-solid fa-users mr-1"></i> वट्टाकिरुतल <span class="hi-term text-xs">(Vattakirutal)</span></h3>
+                    <p>युद्ध में पराजित एक राजा द्वारा <strong>स्वयं को भूखा रखकर मृत्यु तक आनुष्ठानिक आत्महत्या</strong> <span class="hi-term">(ritual suicide)</span> करना।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl bg-gold/15 space-y-1.5">
+                    <h3 class="font-extrabold text-dark text-base">महिलाओं की स्थिति एवं उपाधियाँ</h3>
+                    <ul class="space-y-1 list-disc pl-5">
+                        <li>समाज में <strong>महिलाओं को सम्मानजनक स्थान</strong> प्राप्त था।</li>
+                        <li><strong class="quiz-item">मुवेंदवेलन</strong> और <strong class="quiz-item">अरैयर</strong> धनी भूस्वामियों की उपाधियाँ थीं।</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: POLITY & FOREIGN SOURCES -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">पृष्ठ 04 • प्रशासन एवं व्यापारिक स्रोत</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">शासन का स्वरूप, मंत्रिपरिषद एवं विदेशी ग्रंथ <span class="hi-term text-sm font-semibold">(Polity &amp; Trade)</span></h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="sub-card p-5 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark"><i class="fa-solid fa-scale-balanced text-olive mr-1"></i> शासन का स्वरूप</h3>
+                    <p>संगम काल के दौरान <strong class="quiz-item">वंशानुगत राजतंत्र</strong> <span class="hi-term">(Hereditary monarchy)</span> शासन का स्वरूप था।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl bg-gold/15 space-y-1.5">
+                    <h3 class="font-extrabold text-dark"><i class="fa-solid fa-people-group text-olive mr-1"></i> मंत्रियों की परिषद</h3>
+                    <p>राजा की सहायता मंत्रियों की एक परिषद द्वारा की जाती थी जिसे <strong class="quiz-item">"ऐम्पेरुमकुझु"</strong> <span class="hi-term">(Aimperumkuzhu)</span> के नाम से जाना जाता था।</p>
+                </div>
+                <div class="sub-card p-5 rounded-xl space-y-1.5">
+                    <h3 class="font-extrabold text-dark"><i class="fa-solid fa-anchor text-olive mr-1"></i> विदेशी स्रोत ग्रंथ</h3>
+                    <p><strong class="quiz-item">द पेरिप्लस ऑफ एरिथ्रियन सी</strong> (एक <strong>यूनानी ग्रंथ</strong>) <strong class="quiz-item">पहली शताब्दी ईस्वी</strong> में लिखा गया था।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 08: MUVENDAR MATRIX -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित तुलना</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">चेर बनाम चोल बनाम पांड्य तालिका <span class="hi-term text-sm font-semibold">(Muvendar Matrix)</span></h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+
+            <!-- Accessible Table 3: Muvendar Matrix -->
+            <div tabindex="0" role="region" aria-labelledby="muvendar-matrix-caption" class="table-scroll-region rounded-xl border-2 border-dark">
+                <table class="resp-table w-full min-w-[640px] text-left text-xs sm:text-sm">
+                    <caption id="muvendar-matrix-caption">तीनों संगम राजवंशों (चेर, चोल एवं पांड्य) की तुलना</caption>
+                    <thead>
+                        <tr class="bg-dark text-gold uppercase text-xs">
+                            <th scope="col" class="p-3 border-b-2 border-gold">विशेषता</th>
+                            <th scope="col" class="p-3 border-b-2 border-gold">चेर (Cheras)</th>
+                            <th scope="col" class="p-3 border-b-2 border-gold">चोल (Cholas)</th>
+                            <th scope="col" class="p-3 border-b-2 border-gold">पांड्य (Pandyas)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 font-medium">
+                        <tr class="bg-cream"><th scope="row" class="p-2.5 font-extrabold">क्षेत्र</th><td data-label="चेर" class="p-2.5">केरल व तमिलनाडु के हिस्से</td><td data-label="चोल" class="p-2.5">चोलमंडलम (कोरोमंडल)</td><td data-label="पांड्य" class="p-2.5">तमिलनाडु (सुदूर दक्षिण)</td></tr>
+                        <tr class="bg-gold/15"><th scope="row" class="p-2.5 font-extrabold">राजधानी</th><td data-label="चेर" class="p-2.5">वंजी / वांची / करूर</td><td data-label="चोल" class="p-2.5">पुहार व उरैयूर (वैकल्पिक)</td><td data-label="पांड्य" class="p-2.5">मदुरै (वैगई नदी)</td></tr>
+                        <tr class="bg-cream"><th scope="row" class="p-2.5 font-extrabold">बंदरगाह नगर</th><td data-label="चेर" class="p-2.5">मुज़िरिस (मुचिरिस), तोंडी</td><td data-label="चोल" class="p-2.5">पुहार (कावेरीपट्टिनम)</td><td data-label="पांड्य" class="p-2.5">कोरकई (मोती बंदरगाह)</td></tr>
+                        <tr class="bg-gold/15"><th scope="row" class="p-2.5 font-extrabold">प्रतीक</th><td data-label="चेर" class="p-2.5 quiz-item font-extrabold">धनुष और बाण</td><td data-label="चोल" class="p-2.5 quiz-item font-extrabold">बाघ</td><td data-label="पांड्य" class="p-2.5 quiz-item font-extrabold">मछली</td></tr>
+                        <tr class="bg-cream"><th scope="row" class="p-2.5 font-extrabold">प्रमुख शासक</th><td data-label="चेर" class="p-2.5">सेनगुट्टुवन (लाल चेर)</td><td data-label="चोल" class="p-2.5">एलारा (प्रारंभिक), करिकाल (महानतम)</td><td data-label="पांड्य" class="p-2.5">तीनों संगमों के संरक्षक</td></tr>
+                        <tr class="bg-gold/15"><th scope="row" class="p-2.5 font-extrabold">विशेषता / प्रमाण</th><td data-label="चेर" class="p-2.5">पत्तिनी संप्रदाय (कन्नगी), पुगलूर अभिलेख</td><td data-label="चोल" class="p-2.5">वेन्नी का युद्ध, उरैयूर सूती वस्त्र, नौसेना</td><td data-label="पांड्य" class="p-2.5">मोती व्यापार (मेगस्थनीज), रोमन व्यापार</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 09: CHEAT SHEET -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span>
+                    <div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित पुनरावृत्ति</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-dark">हाई-यील्ड चीट-शीट एवं परीक्षा जाल <span class="hi-term text-sm font-semibold">(Cheat-Sheet &amp; Traps)</span></h2></div>
+                </div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark">↑ ऊपर जाएँ</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                <div class="sub-card p-4 rounded-xl space-y-1">
+                    <strong>साहित्य एवं संगम जोड़ियाँ:</strong><br>
+                    • <strong>पहला संगम:</strong> मदुरै • ऋषि अगस्त्य • <em>कोई ग्रंथ नहीं</em><br>
+                    • <strong>दूसरा संगम:</strong> कपाटपुरम् • तोल्काप्पियर • <em>तोल्काप्पियम</em><br>
+                    • <strong>तीसरा संगम:</strong> मदुरै • नक्कीरर<br>
+                    • <strong>मेलकनक्कु:</strong> 18 प्रमुख (कथात्मक) — एत्तुतोगई (8) व पत्तुपात्तु (10)<br>
+                    • <strong>कीलकणक्कु:</strong> 18 गौण (उपदेशात्मक) — तिरुक्कुरल, नालडियार, इन्ना नार्पधु<br>
+                    • <strong>शिलप्पादिकारम:</strong> इलंगो आदिगल (कोवलन–कन्नगी–माधवी)<br>
+                    • <strong>मणिमेकलाई:</strong> सीतलै सतनार (कोवलन–माधवी की बेटी)
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 space-y-1">
+                    <strong>ध्यान देने योग्य SSC परीक्षा जाल:</strong><br>
+                    • दक्षिण भारत में स्पष्ट <strong>कांस्य युग</strong> नहीं था → सीधे <strong>महापाषाण (लौह युग)</strong>।<br>
+                    • महापाषाण समुदाय को <strong>कृषि की जानकारी थी, पर वे इसे करते नहीं थे</strong>।<br>
+                    • <strong>पुगलूर अभिलेख (करूर, TN)</strong> → चेर वंश (चोल नहीं!)।<br>
+                    • <strong>कोरकई</strong> = पांड्य मोती बंदरगाह | <strong>पुहार</strong> = चोल | <strong>मुज़िरिस/तोंडी</strong> = चेर।<br>
+                    • <strong>वेल्लालर</strong> = धनी जमींदार (व्यापारी = <strong>वैशियर</strong>)।<br>
+                    • <strong>वट्टाकिरुतल</strong> = पराजित राजा की भूखे रहकर आनुष्ठानिक आत्महत्या।
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section id="quick-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">स्व-मूल्यांकन</span><h2 class="text-xl md:text-2xl font-serif font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> इंटरएक्टिव SSC PYQ अभ्यास प्रश्नोत्तरी (20 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2"><span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 20</span><button type="button" onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark">पुनः शुरू करें</button></div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button type="button" onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl"><span id="floatingNoteBtnText">+ अतिरिक्त नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl">सभी विषय</a>
+    </div>
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" aria-label="मेरे सहेजे गए नोट्स" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-serif font-extrabold text-lg text-gold">मेरे अतिरिक्त नोट्स</h3><button type="button" onclick="toggleNotesDrawer(false)" aria-label="Close drawer" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold"><button type="button" onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ सामान्य नोट</button><div class="flex gap-1.5"><button type="button" onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive">निर्यात</button><button type="button" onclick="clearAllStudentNotes()" id="clearAllNotesBtn" aria-label="Clear notes" class="px-2.5 py-1.5 rounded-lg bg-cream text-dark border border-olive"><i class="fa-solid fa-trash-can"></i></button></div></div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+    <div id="noteEditorModal" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex items-center justify-between"><h3 id="noteModalTitle" class="font-serif font-extrabold text-lg text-gold">नोट जोड़ें</h3><button type="button" onclick="closeNoteEditorModal()" aria-label="Close modal" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3"><p id="noteTargetPreviewText" class="text-xs italic p-2 rounded bg-gold/20 border border-olive"></p><input type="text" id="noteTagInput" placeholder="टैग" class="w-full px-3 py-2 rounded-lg bg-cream text-dark border-2 border-olive font-bold text-xs"><textarea id="noteContentInput" rows="4" placeholder="अपना नोट लिखें..." class="w-full p-3 rounded-lg bg-cream text-dark border-2 border-dark text-sm"></textarea><p id="noteValidationError" class="hidden text-xs font-extrabold bg-gold px-2 py-1 rounded">⚠️ कृपया कुछ लिखें!</p><div class="grid grid-cols-3 gap-2 text-xs font-bold"><button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold text-dark border-2 border-dark">स्वर्ण</button><button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">डार्क</button><button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream text-dark border-2 border-olive opacity-70">क्रीम</button></div></div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2"><button type="button" onclick="closeNoteEditorModal()" class="px-4 py-2 rounded-lg bg-cream text-dark text-xs font-bold border border-olive">रद्द</button><button type="button" onclick="saveStudentNote()" class="px-5 py-2 rounded-lg bg-dark text-gold text-xs font-extrabold">सहेजें</button></div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs"><span class="font-bold text-gold">प्राचीन इतिहास • संगम युग — हिन्दी मास्टर नोट्स</span><span class="text-cream/70">त्वरित पुनरावृत्ति मार्गदर्शिका • मुख्य शब्द अंग्रेज़ी में</span></div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() { const secs = Array.from(document.querySelectorAll('main section[id]')); let cur = ''; for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; } return cur || window.location.hash || ''; }
+        function switchLanguage(e, lang, url) { const h = getCurrentSectionHash(); if (window.parent && window.parent !== window) { e.preventDefault(); window.parent.postMessage({ type: 'ga-switch-lang', lang, hash: h }, '*'); return false; } if (h) { e.preventDefault(); window.location.href = url + h; return false; } return true; }
+        function jumpToTopic(id) { const el = document.getElementById(id); if (!el) return; el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse'); }
+        window.addEventListener('scroll', () => { const h = document.documentElement.scrollHeight - window.innerHeight; document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%'; });
+        let revisionMode = false;
+        function toggleRevisionMode() { revisionMode = !revisionMode; document.querySelectorAll('.quiz-item').forEach(el => { if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = e => { e.stopPropagation(); el.classList.toggle('revealed'); }; } else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; } }); document.getElementById('revisionText').textContent = revisionMode ? 'स्व-परीक्षण: ON' : 'स्व-परीक्षण: OFF'; document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash'; }
+        function filterKingdom(k) { ['all','chera','chola','pandya'].forEach(key => { const btn = document.getElementById('kbtn-' + key); if (!btn) return; btn.className = key === k ? 'px-2.5 py-1 rounded-lg bg-dark text-gold border border-dark' : 'px-2.5 py-1 rounded-lg bg-cream text-dark border border-olive'; }); document.querySelectorAll('.kingdom-card').forEach(c => { c.style.display = (k === 'all' || c.dataset.kingdom === k) ? '' : 'none'; }); }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() { const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q); document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; }); });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. दक्षिण भारत में महापाषाण युग (2500–500 ईसा पूर्व) को अन्य किस नाम से जाना जाता है?", options: ["कांस्य युग", "लौह युग", "ताम्रपाषाण युग", "नवपाषाण युग"], answer: 1, exp: "दक्षिण भारत में स्पष्ट कांस्य युग नहीं था; यह सीधे महापाषाण युग (लौह युग) में चला गया।" },
+            { q: "2. कौन-सी महापाषाण संरचना विशेष रूप से कब्रों में पाई जाती है?", options: ["स्तूप", "डोलमेन", "विहार", "चैत्य"], answer: 1, exp: "डोलमेन = कब्रों में पाए जाने वाले महापाषाण; मेनहिर = एकल खड़ा पाषाण स्तंभ।" },
+            { q: "3. दक्षिण भारत के महापाषाण लोग किस प्रकार के मृदभांड प्रयुक्त करते थे?", options: ["उत्तरी काले चमकदार", "काले और लाल रंग के", "गेरुए रंग के", "चित्रित धूसर"], answer: 1, exp: "काले और लाल रंग के मृदभांड (Black and Red Ware — BRW)।" },
+            { q: "4. सभी तीनों संगम सभाओं (मुच्चंगम) को किस राजवंश ने संरक्षण दिया?", options: ["चेर", "चोल", "पांड्य", "पल्लव"], answer: 2, exp: "पांड्यों ने तीनों संगमों (मदुरै, कपाटपुरम्, मदुरै) का संरक्षण किया।" },
+            { q: "5. मदुरै में आयोजित प्रथम संगम की अध्यक्षता किसने की?", options: ["तोल्काप्पियर", "नक्कीरर", "ऋषि अगस्त्य", "इलंगो आदिगल"], answer: 2, exp: "प्रथम संगम = मदुरै, अध्यक्ष: ऋषि अगस्त्य (कोई ग्रंथ उपलब्ध नहीं)।" },
+            { q: "6. तोल्काप्पियर की अध्यक्षता में द्वितीय संगम कहाँ आयोजित हुआ?", options: ["मदुरै", "कपाटपुरम्", "उरैयूर", "कांची"], answer: 1, exp: "कपाटपुरम् में द्वितीय संगम हुआ; यहीं तोल्काप्पियम रचा गया।" },
+            { q: "7. सबसे प्रारंभिक तमिल व्याकरण ग्रंथ कौन-सा है?", options: ["तिरुक्कुरल", "शिलप्पादिकारम", "तोल्काप्पियम", "मणिमेकलाई"], answer: 2, exp: "तोल्काप्पियम की रचना तोल्काप्पियार ने द्वितीय संगम में की थी।" },
+            { q: "8. तीसरे संगम की 18 गौण उपदेशात्मक कृतियों को सामूहिक रूप से क्या कहते हैं?", options: ["मेलकनक्कु", "कीलकणक्कु", "एत्तुतोगई", "पत्तुपात्तु"], answer: 1, exp: "कीलकणक्कु = 18 गौण कृतियाँ (तिरुक्कुरल, नालडियार, इन्ना नार्पधु); मेलकनक्कु = 18 प्रमुख।" },
+            { q: "9. 'शिलप्पादिकारम' महाकाव्य (कोवलन, कन्नगी व माधवी) के लेखक कौन हैं?", options: ["सीतलै सतनार", "इलंगो आदिगल", "नक्कीरर", "तिरुवल्लुवर"], answer: 1, exp: "इलंगो आदिगल ने शिलप्पादिकारम लिखा; सीतलै सतनार ने मणिमेकलाई।" },
+            { q: "10. 'मणिमेकलाई' किनकी बेटी की महाकाव्यक कहानी है?", options: ["सेनगुट्टुवन व कन्नगी", "कोवलन व माधवी", "करिकाल व माधवी", "कोवलन व कन्नगी"], answer: 1, exp: "कोवलन और माधवी की बेटी मणिमेकलाई की कहानी (लेखक: सीतलै सतनार)।" },
+            { q: "11. पाँच तिनै में कौन-सा तिनै मछली पकड़ने और नमक संग्रहण से जुड़ा था?", options: ["कुरिंजी", "मुल्ले", "मरुतम", "नेयतल (नेयदल)"], answer: 3, exp: "नेयतल = तटीय (मछली/नमक); कुरिंजी = शिकार; मुल्ले = पशुपालन; पालाई = लुटेरे; मरुतम = कृषि।" },
+            { q: "12. किस संगम राजवंश का प्रतीक 'धनुष और बाण' था?", options: ["चोल", "पांड्य", "चेर", "पल्लव"], answer: 2, exp: "चेर = धनुष और बाण; चोल = बाघ; पांड्य = मछली।" },
+            { q: "13. किस चेर शासक को 'लाल चेर' कहा जाता था और उसने पत्तिनी संप्रदाय शुरू किया?", options: ["एलारा", "करिकाल", "सेनगुट्टुवन", "सिमुक"], answer: 2, exp: "सेनगुट्टुवन ने कन्नगी (पवित्रता व सतीत्व की देवी) के लिए पत्तिनी संप्रदाय स्थापित किया।" },
+            { q: "14. करूर, तमिलनाडु का पुगलूर अभिलेख किस राजवंश का उल्लेख करता है?", options: ["पांड्य", "चेर", "चोल", "सातवाहन"], answer: 1, exp: "पुगलूर अभिलेख (करूर, तमिलनाडु) चेर शासकों से संबंधित है।" },
+            { q: "15. कावेरी नदी के किनारे वेन्नी के युद्ध में चेर व पांड्य संयुक्त सेनाओं को किसने हराया?", options: ["एलारा", "करिकाल", "सेनगुट्टुवन", "राजराज"], answer: 1, exp: "करिकाल (महानतम चोल शासक); प्रारंभिक चोल शासक एलारा थे।" },
+            { q: "16. चोलों की वैकल्पिक राजधानी 'उरैयूर' किसके व्यापार के लिए प्रसिद्ध थी?", options: ["मोती", "सूती वस्त्र", "स्वर्ण मुद्रा", "हाथीदाँत"], answer: 1, exp: "उरैयूर = सूती वस्त्र व्यापार; कोरकई (पांड्य) = मोती व्यापार।" },
+            { q: "17. मेगस्थनीज द्वारा उल्लिखित मोती व्यापार के लिए प्रसिद्ध पांड्य बंदरगाह कौन-सा था?", options: ["मुज़िरिस", "तोंडी", "पुहार", "कोरकई"], answer: 3, exp: "कोरकई = पांड्य बंदरगाह (राजधानी: वैगई नदी तट पर मदुरै)।" },
+            { q: "18. संगम समाज में 'वेल्लालर' किन्हें कहा जाता था?", options: ["शासक वर्ग", "धनी जमींदार", "व्यापारी", "साधारण हलवाहे"], answer: 1, exp: "अरसर = शासक, वैशियर = व्यापारी, वेल्लालर = धनी जमींदार, कडैसियार/अदिमई = निम्न वर्ग, उझावूर = हलवाहे।" },
+            { q: "19. संगम परंपरा में 'वट्टाकिरुतल' क्या था?", options: ["राज्याभिषेक समारोह", "पराजित राजा द्वारा भूखे रहकर आनुष्ठानिक आत्महत्या", "नौसैनिक कर", "भूमि दान"], answer: 1, exp: "युद्ध में पराजित राजा द्वारा मृत्यु तक भूखे रहकर आनुष्ठानिक आत्महत्या करना।" },
+            { q: "20. संगम राजा की सहायता करने वाली मंत्रिपरिषद क्या कहलाती थी?", options: ["ऐम्पेरुमकुझु", "मंत्रिपरिषद", "अष्टप्रधान", "अष्टदिग्गज"], answer: 0, exp: "ऐम्पेरुमकुझु (Aimperumkuzhu); शासन का स्वरूप = वंशानुगत राजतंत्र।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        const escapeHtml = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+        function renderQuiz() { quizScore = 0; answered.clear(); document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`; document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `<div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between"><div><p class="font-extrabold text-sm mb-3">${escapeHtml(it.q)}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button type="button" onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${escapeHtml(o)}</button>`).join('')}</div></div><div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${escapeHtml(it.exp)}</div></div>`).join(''); }
+        function checkAns(qi, si) { if (answered.has(qi)) return; answered.add(qi); const ci = quizData[qi].answer; if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; } quizData[qi].options.forEach((_, oi) => { const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true; if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; } else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; } }); document.getElementById(`q-exp-${qi}`).classList.remove('hidden'); }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'indian_history_sangam_age_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() { document.querySelectorAll('main .sub-card, main .trick-box, main section h2').forEach((el, idx) => { if (el.closest('#quick-quiz') || el.closest('#topics-at-a-glance')) return; const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element'); if (el.tagName !== 'H2') { const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.textContent = '+ नोट'; btn.onclick = e => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn); } el.addEventListener('click', e => { if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return; e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid); }); }); }
+        function toggleClickNoteMode() { clickNoteMode = !clickNoteMode; document.body.classList.toggle('click-note-mode-active', clickNoteMode); document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF'; document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode); document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : '+ अतिरिक्त नोट जोड़ें'; document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none'; }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeNoteEditorModal(); toggleNotesDrawer(false); } });
+        function openNoteEditorForTarget(aid, nid = null) { currentTargetAnchorId = aid; editingNoteId = nid; const t = document.querySelector(`[data-note-anchor="${aid}"]`); document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"'; document.getElementById('noteValidationError').classList.add('hidden'); const ex = nid ? studentNotes.find(n => n.id === nid) : null; document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें'; document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु'; document.getElementById('noteContentInput').value = ex ? ex.content : ''; selectNoteTheme(ex ? ex.theme : 'gold'); const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex'); }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() { const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट'; const content = document.getElementById('noteContentInput').value.trim(); if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; } const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`); const sectionTitle = (t && t.closest('section')?.querySelector('h2')) ? t.closest('section').querySelector('h2').innerText.trim() : 'सामान्य'; const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' }); if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); } else studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode(); }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() { document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove()); document.getElementById('myNotesCountBadge').textContent = studentNotes.length; studentNotes.forEach(n => { const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]'); if (!t) return; const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold'); const d = document.createElement('div'); d.className = 'student-custom-note-wrapper'; d.innerHTML = `<div id="${escapeHtml(n.id)}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button type="button" onclick="openNoteEditorForTarget('${escapeHtml(n.anchorId)}','${escapeHtml(n.id)}')">संपादित</button> <button type="button" onclick="deleteStudentNote('${escapeHtml(n.id)}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`; t.appendChild(d); }); document.getElementById('drawerNotesList').innerHTML = !studentNotes.length ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>` : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button type="button" onclick="toggleNotesDrawer(false);document.getElementById('${escapeHtml(n.id)}')?.scrollIntoView({behavior:'smooth',block:'center'})">जाएँ</button><button type="button" onclick="deleteStudentNote('${escapeHtml(n.id)}')">हटाएँ</button></div></div>`).join(''); }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() { if (!studentNotes.length) return; const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([studentNotes.map((n,i)=>`${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n')], { type:'text/plain;charset=utf-8' })); a.download = 'Sangam_Age_Hindi_Extra_Notes.txt'; document.body.appendChild(a); a.click(); a.remove(); }
+        function clearAllStudentNotes() { if (!studentNotes.length) return; const b = document.getElementById('clearAllNotesBtn'); if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; } else { b.dataset.confirming = 'true'; b.textContent = 'हटाएँ?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); } }
+        window.onload = () => { renderQuiz(); initializeAnnotatableTargets(); try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; } renderAllStudentNotes(); if (window.location.hash) { const t = document.querySelector(window.location.hash); if (t) setTimeout(() => t.scrollIntoView({ behavior:'smooth', block:'start' }), 120); } };
+    </script>
+</body>
+</html>

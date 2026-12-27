@@ -1750,6 +1750,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 08 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/sangam_age.html',
+    htmlFileHi: '/study-tools-ga/history/sangam_age_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/sangam-age.jpg',
     quizAnchor: '#quick-quiz',
