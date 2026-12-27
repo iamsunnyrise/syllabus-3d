@@ -1772,6 +1772,7 @@ const GA_TOPICS: GaTopic[] = [
     badge: 'Chapter 09 • Master Notes',
     chapterTag: 'History Masterclass',
     htmlFile: '/study-tools-ga/history/gupta_dynasty.html',
+    htmlFileHi: '/study-tools-ga/history/gupta_dynasty_hi.html',
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/gupta-dynasty.jpg',
     quizAnchor: '#quick-quiz',
