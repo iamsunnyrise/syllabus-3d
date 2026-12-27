@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ऐतिहासिक पृष्ठभूमि (1600–1947) — भारतीय राजव्यवस्था हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-landmark"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय राजव्यवस्था • 1600–1947 विकास क्रम</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">ऐतिहासिक पृष्ठभूमि <span class="text-gold text-sm font-semibold">(Historical Background)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/polity/historical_background.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="1773, 1858, 1909, 1935..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="नोट्स प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>नोट मोड चालू (ON):</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-cream leading-tight">
+                        ऐतिहासिक <span class="text-gold underline decoration-olive">पृष्ठभूमि</span> (1600–1947)
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">सम्पूर्ण हिन्दी मास्टर नोट्स (अंग्रेजी मुख्य शब्दावली सहित):</strong> कंपनी शासन (<strong class="text-gold">1773–1858</strong>: रेगुलेटिंग, पिट्स इंडिया, चार्टर अधिनियम 1793/1813/1833/1853, पील आयोग) से लेकर ब्रिटिश क्राउन शासन (<strong class="text-gold">1858–1947</strong>: परिषद अधिनियम 1861/1892/1909, <strong class="text-gold">भारत सरकार अधिनियम 1919 एवं 1935</strong>, तथा <strong class="text-gold">भारतीय स्वतंत्रता अधिनियम 1947</strong>) तक संपूर्ण परीक्षा तथ्य!
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>10</strong> मॉड्यूल</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>13</strong> प्रमुख अधिनियम</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>30</strong> SSC PYQ प्रश्न</div>
+                        <a href="/study-tools-ga/polity/historical_background.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark font-extrabold border-2 border-cream hover:bg-cream transition inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-language"></i> English में पढ़ें →
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-80 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">प्रथम मील के पत्थर <span class="hi-term">(First Milestones)</span></span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">बंगाल के 1st GG: <strong>वारेन हेस्टिंग्स</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">भारत के 1st GG: <strong>विलियम बेंटिक</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">1st वायसराय: <strong>लॉर्ड कैनिंग</strong></div>
+                    </div>
+                    <a href="#sec-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> 30 अभ्यास प्रश्न हल करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित नेविगेशन <span class="hi-term">(Quick Navigation Hub)</span></span><h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> सभी विषय एक नज़र में</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">10 मॉड्यूल • 4 आरेख • 1 तालिका • 30 प्रश्न</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">EIC एवं 1773 अधि.</strong><p class="text-olive mt-1">1600, 1611, 1613 व SC 1774</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">1781, 1784 एवं 1793</strong><p class="text-olive mt-1">बंदोबस्त व दोहरा नियंत्रण</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">चार्टर अधि. 1813</strong><p class="text-olive mt-1">चाय/चीन, ₹1 लाख व मिशनरी</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">1833 एवं 1853 अधि.</strong><p class="text-olive mt-1">सेंट हेलेना, ICS व टैगोर</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">1858 एवं पील आयोग</strong><p class="text-olive mt-1">क्राउन शासन व सेना सुधार</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">1861 एवं 1892 अधि.</strong><p class="text-olive mt-1">पोर्टफोलियो, अध्यादेश व बजट</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">1909 मॉर्ले-मिंटो</strong><p class="text-olive mt-1">S.P. सिन्हा व पृथक निर्वाचन</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">1919 मोंटेग्यू-चेम्सफोर्ड</strong><p class="text-olive mt-1">द्वैध शासन व CPSC (1926)</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">भारत सरकार अधि. 1935</strong><p class="text-olive mt-1">RBI, 1937 न्यायालय व 3 सूचियाँ</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-gold">1947 अधि. + 30 MCQ</strong><p class="text-cream/80 mt-1">3 जून योजना व तालिका</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: EIC ARRIVAL & REGULATING ACT 1773 -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">कंपनी शासन (1773–1858) की शुरुआत</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">ईस्ट इंडिया कंपनी (1600–1765) एवं रेगुलेटिंग अधिनियम, 1773</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 01: DESIGNATION LADDER -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-arrow-trend-up text-gold"></i> आरेख 01 • भारत के सर्वोच्च कार्यकारी पद का क्रमिक विकास</span>
+                <svg viewBox="0 0 680 90" class="pol-diagram-svg" role="img" aria-label="1773 बंगाल के गवर्नर जनरल वारेन हेस्टिंग्स; 1833 भारत के गवर्नर जनरल लॉर्ड विलियम बेंटिक; 1858 वायसराय लॉर्ड कैनिंग; 1947 स्वतंत्र भारत माउंटबेटन और सी राजगोपालाचारी">
+                    <rect x="0" y="0" width="680" height="90" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="12" width="156" height="66" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="90" y="31" font-size="7" font-weight="800" fill="#0369A1">1773 • बंगाल के GG</text><text x="90" y="49" font-size="7.4" font-weight="800" fill="#38370D">वारेन हेस्टिंग्स</text><text x="90" y="65" font-size="5.8" fill="#655602">अंतिम गवर्नर + 1st GG</text>
+                        <rect x="178" y="12" width="156" height="66" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="256" y="31" font-size="7" font-weight="800" fill="#047857">1833 • भारत के GG</text><text x="256" y="49" font-size="7.2" font-weight="800" fill="#38370D">लॉर्ड विलियम बेंटिक</text><text x="256" y="65" font-size="5.8" fill="#655602">विधायी केंद्रीकरण</text>
+                        <rect x="344" y="12" width="156" height="66" rx="7" fill="#FEF3C7" stroke="#B45309"/><text x="422" y="31" font-size="7" font-weight="800" fill="#92400E">1858 • वायसराय</text><text x="422" y="49" font-size="7.4" font-weight="800" fill="#38370D">लॉर्ड कैनिंग</text><text x="422" y="65" font-size="5.8" fill="#655602">प्रत्यक्ष क्राउन शासन</text>
+                        <rect x="510" y="12" width="158" height="66" rx="7" fill="#38370D" stroke="#E1A837"/><text x="589" y="31" font-size="7" font-weight="800" fill="#FDE68A">1947 • स्वतंत्र भारत GG</text><text x="589" y="48" font-size="7" font-weight="800" fill="#86EFAC">माउंटबेटन (प्रथम)</text><text x="589" y="64" font-size="6" fill="#FAEED9">सी. राजगोपालाचारी (भारतीय)</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>31 दिसंबर, 1600:</strong> <strong>महारानी एलिज़ाबेथ प्रथम</strong> के शाही चार्टर द्वारा ब्रिटिश ईस्ट इंडिया कंपनी <span class="hi-term">(EIC)</span> को <strong>‘केप ऑफ गुड होप’</strong> के पूर्व में व्यापारिक एकाधिकार।</p>
+                    <p>• <strong>1608:</strong> सूरत बंदरगाह आगमन • <strong>1611:</strong> <strong>मसूलीपट्टनम</strong> में पहला <em>अस्थायी</em> कारखाना • <strong>1613:</strong> मुगल सम्राट <strong>जहांगीर</strong> की अनुमति से <strong>सूरत</strong> में पहली <em>स्थायी फैक्ट्री</em>।</p>
+                    <p>• मुगल पतन व अधिकारियों के निजी व्यापार/रिश्वत/भ्रष्टाचार से ब्रिटिश संसद ने 1773 में नियंत्रण प्रारंभ किया।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <strong class="text-dark block">विनियम (रेगुलेटिंग) अधिनियम, 1773</strong>
+                    <p>• बंगाल के गवर्नर → <strong>बंगाल के गवर्नर जनरल (वारेन हेस्टिंग्स)</strong>; बंबई व मद्रास प्रेसीडेंसियाँ अधीनस्थ। सहायता हेतु <strong>4-सदस्यीय कार्यकारी परिषद</strong>।</p>
+                    <p>• <strong>कलकत्ता में सर्वोच्च न्यायालय (1774):</strong> 1 मुख्य न्यायाधीश (<strong class="quiz-item">सर एलिजा इम्पे</strong>) + 3 अन्य न्यायाधीश <em>(तुलना: स्वतंत्रता के बाद प्रथम CJI — <strong>न्यायमूर्ति हरिलाल जेकिसुंदास कानिया</strong>)</em>।</p>
+                    <p>• कर्मचारियों द्वारा भारतीयों से रिश्वत/उपहार लेने पर प्रतिबंध • <strong>निदेशक मंडल (24 सदस्य)</strong> राजस्व, नागरिक व सैन्य मामलों पर रिपोर्ट करेगा।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 02: 1781, 1784 & 1793 ACTS -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">दोहरा शासन प्रणाली</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">संशोधन अधिनियम (1781), पिट्स इंडिया (1784) एवं चार्टर (1793)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 02: DUAL CONTROL 1784 -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-code-fork text-gold"></i> आरेख 02 • पिट्स इंडिया एक्ट, 1784 — दोहरा नियंत्रण (“आधी रोटी प्रणाली” / Half Loaf System)</span>
+                <svg viewBox="0 0 680 84" class="pol-diagram-svg" role="img" aria-label="पिट्स इंडिया एक्ट 1784 विलियम पिट द यंगर: निदेशक मंडल वाणिज्यिक कार्य; नियंत्रण बोर्ड ब्रिटिश संसद प्रशासनिक कार्य">
+                    <rect x="0" y="0" width="680" height="84" rx="8" fill="#FFFDF8"/>
+                    <rect x="190" y="8" width="300" height="22" rx="11" fill="#38370D"/><text x="340" y="23" text-anchor="middle" font-size="7.6" font-weight="800" fill="#FDE68A">पिट्स इंडिया एक्ट, 1784 (विलियम पिट द यंगर)</text>
+                    <path d="M340,30 V38 H173 V44 M340,38 H507 V44" stroke="#8D7A02" stroke-width="1.6" fill="none"/>
+                    <g text-anchor="middle">
+                        <rect x="16" y="44" width="314" height="30" rx="6" fill="#E0F2FE" stroke="#0369A1"/><text x="173" y="63" font-size="7.2" font-weight="800" fill="#0369A1">निदेशक मंडल → वाणिज्यिक कार्यों का प्रबंधन</text>
+                        <rect x="350" y="44" width="314" height="30" rx="6" fill="#DCFCE7" stroke="#047857"/><text x="507" y="63" font-size="7.2" font-weight="800" fill="#047857">नियंत्रण बोर्ड (संसद) → प्रशासनिक कार्यों का प्रबंधन</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>संशोधन अधिनियम, 1781 (<span class="quiz-item">बंदोबस्त अधिनियम</span>):</strong> 1773 के दोष सुधारे; गवर्नर-जनरल व परिषद को SC के अधिकार क्षेत्र से छूट।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>पिट्स इंडिया एक्ट, 1784:</strong> पहली बार कंपनी क्षेत्रों को <strong>‘भारत में ब्रिटिश आधिपत्य’</strong> कहा। कार्यकारी परिषद सदस्य <strong>4 → 3</strong>। <strong>आधी रोटी प्रणाली</strong>।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>चार्टर अधिनियम, 1793:</strong> व्यापारिक एकाधिकार <strong>+20 वर्ष</strong>। कमांडर-इन-चीफ को विशेष नियुक्ति बिना परिषद से बाहर। नियंत्रण बोर्ड का भुगतान <strong>भारतीय राजस्व</strong> से।</div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: CHARTER ACT 1813 -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">मुक्त व्यापार एवं शिक्षा</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">चार्टर अधिनियम, 1813 एवं ईसाई मिशनरियाँ</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1.5">
+                    <p>• EIC का व्यापारिक एकाधिकार समाप्त — <strong>केवल <span class="quiz-item">चाय एवं चीन के साथ व्यापार</span> जारी</strong>।</p>
+                    <p>• ब्रिटिश राज की संप्रभुता पर जोर • भारतीय शिक्षा हेतु <strong class="quiz-item">1 लाख रुपये</strong> आवंटित • स्थानीय सरकारों को कर लगाने व दंड देने का अधिकार।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark space-y-1.5">
+                    <p>• ईसाई मिशनरियों को भारत आने की अनुमति (ईसाई धर्म प्रचार हेतु)।<br>• प्रथम मिशनरी संगठन: <strong>सेरामपुर मिशन (1800)</strong> — <strong>विलियम कैरी</strong>।<br>• भारत में प्रथम ईसाई मिशनरी: <strong>थॉमस एपोस्टल</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: CHARTER ACTS 1833 & 1853 -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">केंद्रीकरण का शिखर</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">चार्टर अधिनियम, 1833 (सेंट हेलेना) एवं चार्टर अधिनियम, 1853</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong class="text-dark block">चार्टर अधिनियम, 1833 (“सेंट हेलेना अधिनियम”)</strong>
+                    <p>• कंपनी की सभी वाणिज्यिक गतिविधियाँ समाप्त (चीन व्यापार भी गया) → पूर्णतः प्रशासनिक निकाय।</p>
+                    <p>• बंगाल के GG → <strong>भारत के गवर्नर जनरल (प्रथम: लॉर्ड विलियम बेंटिक)</strong>। बम्बई व मद्रास से विधायी शक्तियाँ छीन ली गईं।</p>
+                    <p>• <strong>भारतीय विधि आयोग</strong> का प्रावधान • प्रथम विधि सदस्य: <strong class="quiz-item">थॉमस बबिंगटन मैकाले</strong>। <em>(स्वतंत्र भारत प्रथम विधि आयोग 1955: <strong>एम. सी. सीतलवाड़</strong> • 23वें आयोग अध्यक्ष अप्रैल 2025 से: <strong>न्यायमूर्ति दिनेश माहेश्वरी</strong>।)</em> खुली प्रतियोगिता का प्रयास।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-emerald-700 space-y-1.5">
+                    <strong class="text-dark block">चार्टर अधिनियम, 1853</strong>
+                    <p>• विधायी व प्रशासनिक कार्य अलग किए गए • <strong>6 विधान पार्षद</strong> — जिनमें से <strong>4 सदस्य मद्रास, बॉम्बे, बंगाल एवं आगरा</strong> की स्थानीय सरकारों द्वारा नियुक्त (स्थानीय प्रतिनिधित्व!)।</p>
+                    <p>• सिविल सेवाओं हेतु <strong>खुली प्रतियोगिता</strong> की शुरुआत। कंपनी शासन का विस्तार (बिना निश्चित अवधि)।</p>
+                    <p class="p-2 rounded bg-gold/20 border border-dark font-bold"><strong>सत्येंद्रनाथ टैगोर:</strong> ICS परीक्षा पास करने वाले प्रथम भारतीय (<strong class="quiz-item">1863</strong>)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 05: GOI ACT 1858 & PEEL COMMISSION -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">ब्रिटिश क्राउन शासन (1858–1947)</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">भारत सरकार अधिनियम, 1858 एवं पील आयोग (1858)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <strong>भारत सरकार अधिनियम, 1858 (“महारानी का घोषणापत्र” / “सुशासन का अधिनियम”)</strong>
+                    <p>• ईस्ट इंडिया कंपनी, नियंत्रण बोर्ड व निदेशक मंडल समाप्त → शक्तियाँ <strong>ब्रिटिश ताज</strong> को हस्तांतरित।<br>• भारत के GG → <strong>भारत के वायसराय (प्रथम: लॉर्ड कैनिंग)</strong>।<br>• <strong>राज्य सचिव <span class="hi-term">(Secretary of State)</span></strong> + <strong>15-सदस्यीय परिषद</strong>।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl bg-gold/15 border border-dark space-y-1.5">
+                    <strong>पील आयोग (1858)</strong>
+                    <p>1857 के विद्रोह के बाद भारतीय सेना के पुनर्गठन हेतु <strong class="quiz-item">जोनाथन पील</strong> की अध्यक्षता में गठित — मुख्य सिफारिश: <strong>सेना में भारतीय सैनिकों के अनुपात को घटाना</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: INDIAN COUNCILS ACTS 1861 & 1892 -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">विकेंद्रीकरण एवं अप्रत्यक्ष चुनाव</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">भारतीय परिषद अधिनियम: 1861 एवं 1892</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-blue-700 space-y-1.5">
+                    <strong class="text-dark block">भारतीय परिषद अधिनियम, 1861</strong>
+                    <p>• <strong>1862</strong> में वायसराय कैनिंग ने 3 भारतीय मनोनीत किए: <strong class="quiz-item">बनारस के राजा, पटियाला के महाराजा एवं सर दिनकर राव</strong>।</p>
+                    <p>• बम्बई व मद्रास की विधायी शक्तियाँ बहाल (विकेंद्रीकरण)। नई परिषदें: <strong>बंगाल, उत्तर-पश्चिमी प्रांत व पंजाब</strong>।</p>
+                    <p>• <strong>विभागीय प्रणाली <span class="hi-term">(Portfolio System, 1859)</span></strong> को मान्यता — कैबिनेट शैली (गृह, सैन्य, विधि, राजस्व, वित्त व बाद में लोक निर्माण)।</p>
+                    <p>• आपातकाल में वायसराय को बिना सहमति <strong>अध्यादेश</strong> शक्ति (अवधि: <strong>6 महीने</strong>)।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1.5">
+                    <strong class="text-dark block">भारतीय परिषद अधिनियम, 1892</strong>
+                    <p>• <strong>अप्रत्यक्ष चुनाव</strong> शुरू। केंद्रीय अतिरिक्त सदस्य: <strong>10 से 16</strong> (प्रांतीय: बंगाल व मद्रास 20, बंबई 8, उत्तर-पश्चिमी प्रांत व अवध 15)।</p>
+                    <p>• <strong>बजट पर चर्चा</strong> + <strong>6 दिन के नोटिस</strong> पर सार्वजनिक हित के प्रश्न।</p>
+                    <p>• <strong>सीमाएँ:</strong> बजट पर <strong>मतदान या वीटो नहीं</strong> • <strong>अनुपूरक प्रश्न नहीं</strong> • केंद्रीय स्तर पर सरकारी बहुमत बरकरार।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: INDIAN COUNCILS ACT 1909 -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">मॉर्ले-मिंटो सुधार</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">भारतीय परिषद अधिनियम, 1909 (सांप्रदायिक निर्वाचन)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <p class="sub-card p-4 rounded-xl border-l-4 border-l-red-700 text-xs sm:text-sm"><strong>लॉर्ड मॉर्ले (राज्य सचिव) – लॉर्ड मिंटो (वायसराय):</strong> केंद्रीय विधान परिषद <strong>16 → 60</strong> (केंद्र में सरकारी बहुमत / प्रांतों में गैर-सरकारी बहुमत)। वायसराय की कार्यकारी परिषद में प्रथम भारतीय: <strong class="quiz-item">सत्येंद्र प्रसाद सिन्हा</strong> (विधि सदस्य)। मुसलमानों हेतु <strong>पृथक निर्वाचन क्षेत्र</strong> — <strong>लॉर्ड मिंटो = ‘सांप्रदायिक निर्वाचन क्षेत्र के जनक’</strong>। <strong>पूरक प्रश्न</strong> व बजट प्रस्ताव की अनुमति; प्रेसीडेंसी कॉरपोरेशन, चैंबर्स ऑफ कॉमर्स, विश्वविद्यालयों व ज़मींदारों को अलग प्रतिनिधित्व।</p>
+        </section>
+
+        <!-- MODULE 08: GOI ACT 1919 -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">मोंटेग्यू-चेम्सफोर्ड सुधार</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">भारत सरकार अधिनियम, 1919 (प्रांतीय द्वैध शासन)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 03: DYARCHY 1919 -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-split text-gold"></i> आरेख 03 • प्रांतीय द्वैध शासन (भारत सरकार अधिनियम, 1919)</span>
+                <svg viewBox="0 0 680 90" class="pol-diagram-svg" role="img" aria-label="हस्तांतरित विषय स्वास्थ्य शिक्षा स्थानीय स्वशासन कृषि प्रांतीय परिषद के प्रति उत्तरदायी; आरक्षित विषय पुलिस न्याय जेल भूमि राजस्व वित्त उत्तरदायी नहीं">
+                    <rect x="0" y="0" width="680" height="90" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="318" height="66" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="173" y="31" font-size="8" font-weight="800" fill="#047857">हस्तांतरित विषय (Transferred)</text>
+                        <text x="173" y="48" font-size="6.4" font-weight="600" fill="#38370D">स्वास्थ्य • शिक्षा • स्थानीय स्वशासन • कृषि</text>
+                        <text x="173" y="65" font-size="6.6" font-weight="800" fill="#047857">प्रांतीय विधान परिषद के प्रति उत्तरदायी</text>
+
+                        <rect x="348" y="12" width="318" height="66" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="507" y="31" font-size="8" font-weight="800" fill="#B91C1C">आरक्षित विषय (Reserved)</text>
+                        <text x="507" y="48" font-size="6.4" font-weight="600" fill="#38370D">पुलिस • न्याय प्रशासन • जेल • भूमि राजस्व • वित्त</text>
+                        <text x="507" y="65" font-size="6.6" font-weight="800" fill="#B91C1C">प्रांतीय विधान परिषद के प्रति उत्तरदायी नहीं</text>
+                    </g>
+                </svg>
+            </div>
+            <p class="sub-card p-3.5 rounded-xl border border-olive text-xs sm:text-sm"><strong>पहली बार द्विसदनीयता व प्रत्यक्ष चुनाव</strong> (राज्य परिषद + विधान सभा) • कार्यकारी परिषद के 6 सदस्यों में से <strong>3 भारतीय</strong> (C-in-C छोड़कर) • राज्य सचिव का वेतन <strong>ब्रिटिश राजकोष</strong> से • लंदन में <strong>भारत के उच्चायुक्त</strong> • <strong>1926 में केंद्रीय लोक सेवा आयोग (प्रथम अध्यक्ष: <span class="quiz-item">रॉस बार्कर</span>)</strong> • प्रांतीय बजट केंद्रीय बजट से अलग • पृथक निर्वाचन विस्तार: <strong>सिख, भारतीय ईसाई, आंग्ल-भारतीय एवं यूरोपीय</strong>।</p>
+        </section>
+
+        <!-- MODULE 09: GOI ACT 1935 -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">संविधान का प्रमुख आधार</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">भारत सरकार अधिनियम, 1935</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 04: 1935 THREE LISTS -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-list-check text-gold"></i> आरेख 04 • भारत सरकार अधिनियम, 1935 — तीन सूचियाँ एवं अवशिष्ट शक्तियाँ</span>
+                <svg viewBox="0 0 680 80" class="pol-diagram-svg" role="img" aria-label="संघीय सूची 59 विषय, प्रांतीय सूची 54 विषय, समवर्ती सूची 36 विषय, अवशिष्ट शक्तियाँ वायसराय को">
+                    <rect x="0" y="0" width="680" height="80" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="12" width="156" height="56" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="90" y="33" font-size="7.6" font-weight="800" fill="#0369A1">संघीय सूची</text><text x="90" y="53" font-size="9.4" font-weight="800" fill="#38370D">59 विषय</text>
+                        <rect x="178" y="12" width="156" height="56" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="256" y="33" font-size="7.6" font-weight="800" fill="#047857">प्रांतीय सूची</text><text x="256" y="53" font-size="9.4" font-weight="800" fill="#38370D">54 विषय</text>
+                        <rect x="344" y="12" width="156" height="56" rx="7" fill="#FEF3C7" stroke="#B45309"/><text x="422" y="33" font-size="7.6" font-weight="800" fill="#92400E">समवर्ती सूची</text><text x="422" y="53" font-size="9.4" font-weight="800" fill="#38370D">36 विषय</text>
+                        <rect x="510" y="12" width="158" height="56" rx="7" fill="#38370D" stroke="#E1A837"/><text x="589" y="33" font-size="7.4" font-weight="800" fill="#FDE68A">अवशिष्ट शक्तियाँ</text><text x="589" y="53" font-size="8" font-weight="800" fill="#86EFAC">वायसराय (GG)</text>
+                    </g>
+                </svg>
+            </div>
+            <p class="sub-card p-3.5 rounded-xl border border-olive text-xs sm:text-sm">प्रांतों में द्वैध शासन समाप्त (प्रांतीय स्वायत्तता) व <strong>केंद्र में द्वैध शासन लागू</strong> • अखिल भारतीय संघ • <strong>11 में से 6 प्रांतों में द्विसदनीयता</strong> (बंगाल, बॉम्बे, मद्रास, बिहार, असम, संयुक्त प्रांत) • SC, महिला व मजदूर आरक्षण • कुल जनसंख्या के <strong>14%</strong> को मताधिकार • <strong>RBI</strong>, संघीय/प्रांतीय/संयुक्त लोक सेवा आयोग, <strong>संघीय न्यायालय (1937)</strong>, <strong>संघीय रेलवे प्राधिकरण</strong> एवं महालेखा परीक्षक • <strong>बर्मा (म्यांमार)</strong> भारत से अलग • 15-सदस्यीय परिषद समाप्त • 2 नए प्रांत: <strong>सिंध और ओडिशा</strong>।</p>
+        </section>
+
+        <!-- MODULE 10: INDIAN INDEPENDENCE ACT 1947 + SUMMARY TABLE -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">विभाजन एवं संप्रभुता</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">भारतीय स्वतंत्रता अधिनियम, 1947 एवं त्वरित संशोधन तालिका</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold text-xs sm:text-sm space-y-1.5 mb-4">
+                <p>• <strong>14–15 अगस्त, 1947</strong> मध्यरात्रि ब्रिटिश शासन का अंत; 2 स्वतंत्र अधिराज्य (<strong>भारत व पाकिस्तान</strong>, राष्ट्रमंडल छोड़ने का अधिकार)। अन्य नाम: <strong>विभाजन योजना / माउंटबेटन योजना / 3 जून योजना</strong>।</p>
+                <p>• <strong>वायसराय पद समाप्त</strong> → संवैधानिक नाममात्र प्रमुख GG; <strong>भारत सचिव समाप्त</strong> (राष्ट्रमंडल मामलों के सचिव को कार्य हस्तांतरित); रियासतों पर <strong>ब्रिटिश सर्वोच्चता समाप्त</strong>; <strong class="text-gold">‘भारत का सम्राट’</strong> उपाधि समाप्त; सिविल सेवा आरक्षण समाप्त।</p>
+                <p>• <strong>स्वतंत्र भारत के प्रथम गवर्नर जनरल:</strong> <strong class="text-gold quiz-item">माउंटबेटन</strong> • <strong>प्रथम एवं अंतिम भारतीय गवर्नर जनरल:</strong> <strong class="text-gold quiz-item">सी. राजगोपालाचारी</strong>।</p>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-olive">
+                <table class="w-full text-xs text-left">
+                    <thead class="bg-dark text-gold">
+                        <tr><th class="p-2.5">वर्ष</th><th class="p-2.5">अधिनियम</th><th class="p-2.5">प्रमुख परीक्षा पहचान</th></tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 bg-cream">
+                        <tr><td class="p-2 font-bold">1773</td><td class="p-2 font-semibold">रेगुलेटिंग एक्ट</td><td class="p-2">बंगाल GG (वारेन हेस्टिंग्स), SC कलकत्ता (1774)</td></tr>
+                        <tr><td class="p-2 font-bold">1781</td><td class="p-2 font-semibold">संशोधन अधिनियम</td><td class="p-2">बंदोबस्त अधिनियम (SC क्षेत्राधिकार से छूट)</td></tr>
+                        <tr><td class="p-2 font-bold">1784</td><td class="p-2 font-semibold">पिट्स इंडिया एक्ट</td><td class="p-2">दोहरा नियंत्रण (आधी रोटी प्रणाली), ब्रिटिश आधिपत्य</td></tr>
+                        <tr><td class="p-2 font-bold">1793</td><td class="p-2 font-semibold">चार्टर अधिनियम</td><td class="p-2">एकाधिकार +20 वर्ष, भारतीय राजस्व से भुगतान</td></tr>
+                        <tr><td class="p-2 font-bold">1813</td><td class="p-2 font-semibold">चार्टर अधिनियम</td><td class="p-2">चाय/चीन छोड़कर एकाधिकार समाप्त, ₹1 लाख शिक्षा</td></tr>
+                        <tr><td class="p-2 font-bold">1833</td><td class="p-2 font-semibold">चार्टर (सेंट हेलेना)</td><td class="p-2">भारत के GG (बेंटिक), मैकाले विधि सदस्य</td></tr>
+                        <tr><td class="p-2 font-bold">1853</td><td class="p-2 font-semibold">चार्टर अधिनियम</td><td class="p-2">खुली सिविल सेवा प्रतियोगिता, 6 विधान पार्षद</td></tr>
+                        <tr><td class="p-2 font-bold">1858</td><td class="p-2 font-semibold">भारत सरकार अधि.</td><td class="p-2">क्राउन शासन, कैनिंग वायसराय, राज्य सचिव (15)</td></tr>
+                        <tr><td class="p-2 font-bold">1861</td><td class="p-2 font-semibold">भारतीय परिषद अधि.</td><td class="p-2">पोर्टफोलियो प्रणाली (1859), अध्यादेश (6 माह)</td></tr>
+                        <tr><td class="p-2 font-bold">1892</td><td class="p-2 font-semibold">भारतीय परिषद अधि.</td><td class="p-2">अप्रत्यक्ष चुनाव, बजट चर्चा (मतदान नहीं)</td></tr>
+                        <tr><td class="p-2 font-bold">1909</td><td class="p-2 font-semibold">मॉर्ले-मिंटो सुधार</td><td class="p-2">पृथक निर्वाचन (मुस्लिम), S.P. सिन्हा</td></tr>
+                        <tr><td class="p-2 font-bold">1919</td><td class="p-2 font-semibold">मोंटेग्यू-चेम्सफोर्ड</td><td class="p-2">प्रांतीय द्वैध शासन, द्विसदनीयता, CPSC (1926)</td></tr>
+                        <tr class="bg-gold/20"><td class="p-2 font-bold">1935–47</td><td class="p-2 font-semibold">1935 एवं 1947 अधि.</td><td class="p-2">RBI, 1937 न्यायालय, 59/54/36 • 3 जून योजना (1947)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="sec-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अभ्यास परीक्षा</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> SSC PYQ इंटरएक्टिव क्विज़ (30 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय राजव्यवस्था • ऐतिहासिक पृष्ठभूमि (1600–1947) — हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">10 मॉड्यूल • 4 वेक्टर आरेख • 1 तालिका • 30 PYQ प्रश्न</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. ईस्ट इंडिया कंपनी का पहला अस्थायी कारखाना (1611) व पहला स्थायी कारखाना (1613) कहाँ था?", options: ["सूरत व मसूलीपट्टनम", "मसूलीपट्टनम व सूरत", "कलकत्ता व मद्रास", "बॉम्बे व सूरत"], answer: 1, exp: "31 दिसंबर 1600 चार्टर (एलिज़ाबेथ प्रथम); 1608 सूरत आगमन; जहांगीर से अनुमति 1613।" },
+            { q: "2. बंगाल के प्रथम गवर्नर जनरल एवं SC कलकत्ता (1774) के प्रथम मुख्य न्यायाधीश:", options: ["लॉर्ड कैनिंग व H.J. कानिया", "वारेन हेस्टिंग्स व सर एलिजा इम्पे", "विलियम बेंटिक व एलिजा इम्पे", "वारेन हेस्टिंग्स व H.J. कानिया"], answer: 1, exp: "रेगुलेटिंग एक्ट, 1773 (1 मुख्य + 3 अन्य न्यायाधीश)।" },
+            { q: "3. किस अधिनियम को 'बंदोबस्त अधिनियम' (Act of Settlement) भी कहा जाता है?", options: ["रेगुलेटिंग एक्ट, 1773", "संशोधन अधिनियम, 1781", "पिट्स इंडिया एक्ट, 1784", "चार्टर अधिनियम, 1793"], answer: 1, exp: "GG व परिषद को SC के अधिकार क्षेत्र से छूट दी गई।" },
+            { q: "4. पिट्स इंडिया एक्ट (1784) की 'आधी रोटी प्रणाली' में निदेशक मंडल बनाम नियंत्रण बोर्ड:", options: ["दोनों वाणिज्यिक", "वाणिज्यिक बनाम प्रशासनिक", "प्रशासनिक बनाम वाणिज्यिक", "दोनों सैन्य"], answer: 1, exp: "पहली बार ब्रिटिश आधिपत्य; कार्यकारी परिषद 4 → 3।" },
+            { q: "5. चार्टर अधिनियम 1793 के तहत नियंत्रण बोर्ड का भुगतान कहाँ से तय हुआ?", options: ["ब्रिटिश राजकोष", "भारतीय राजस्व", "EIC लाभांश", "क्राउन कोष"], answer: 1, exp: "व्यापारिक एकाधिकार 20 वर्ष बढ़ाया गया।" },
+            { q: "6. चार्टर अधिनियम 1813 ने किसके सिवा EIC का व्यापारिक एकाधिकार समाप्त किया?", options: ["रेशम व नील", "चाय एवं चीन के साथ व्यापार", "मसाले व अफीम", "कपास व चीन"], answer: 1, exp: "भारतीय शिक्षा हेतु 1 लाख रुपये आवंटित।" },
+            { q: "7. सेरामपुर मिशन (1800) के संस्थापक व भारत में प्रथम ईसाई मिशनरी क्रमशः:", options: ["विलियम कैरी व थॉमस एपोस्टल", "मैकाले व कैरी", "रॉस बार्कर व थॉमस", "विलियम बेंटिक व कैरी"], answer: 0, exp: "1813 अधिनियम से मिशनरियों को अनुमति मिली।" },
+            { q: "8. किस चार्टर अधिनियम को 'सेंट हेलेना अधिनियम' भी कहा जाता है?", options: ["1793", "1813", "1833", "1853"], answer: 2, exp: "EIC की सभी वाणिज्यिक गतिविधियाँ समाप्त हो गईं।" },
+            { q: "9. भारत के प्रथम गवर्नर जनरल एवं परिषद के प्रथम विधि सदस्य (1833 अधिनियम):", options: ["वारेन हेस्टिंग्स व एम. सी. सीतलवाड़", "लॉर्ड विलियम बेंटिक व थॉमस बबिंगटन मैकाले", "लॉर्ड कैनिंग व मैकाले", "बेंटिक व S.P. सिन्हा"], answer: 1, exp: "स्वतंत्र भारत के प्रथम विधि आयोग (1955): सीतलवाड़; 23वें: न्यायमूर्ति दिनेश माहेश्वरी।" },
+            { q: "10. भारतीय सिविल सेवा (ICS) परीक्षा उत्तीर्ण करने वाले प्रथम भारतीय (1863):", options: ["सत्येंद्र प्रसाद सिन्हा", "सत्येंद्रनाथ टैगोर", "सी. राजगोपालाचारी", "सर दिनकर राव"], answer: 1, exp: "1853 के चार्टर अधिनियम से खुली प्रतियोगिता प्रारंभ।" },
+            { q: "11. 1853 अधिनियम के तहत 6 विधान पार्षदों में से 4 सदस्य किन स्थानीय सरकारों से थे?", options: ["मद्रास, बॉम्बे, बंगाल, आगरा", "पंजाब, सिंध, ओडिशा, असम", "दिल्ली, मद्रास, बिहार, आगरा", "बॉम्बे, UP, बंगाल, पंजाब"], answer: 0, exp: "स्थानीय प्रतिनिधित्व की पहली शुरुआत।" },
+            { q: "12. किस अधिनियम ने EIC, नियंत्रण बोर्ड व निदेशक मंडल समाप्त कर वायसराय पद बनाया?", options: ["चार्टर अधि., 1853", "भारत सरकार अधि., 1858", "भारतीय परिषद अधि., 1861", "भारत सरकार अधि., 1919"], answer: 1, exp: "लॉर्ड कैनिंग प्रथम वायसराय; राज्य सचिव + 15 सदस्य।" },
+            { q: "13. पील आयोग (1858, अध्यक्ष जोनाथन पील) का गठन किस उद्देश्य से हुआ?", options: ["कानून संहिताकरण", "भारतीय सेना का पुनर्गठन", "विश्वविद्यालय स्थापना", "बंगाल विभाजन"], answer: 1, exp: "भारतीय सैनिकों के अनुपात को घटाने की सिफारिश की।" },
+            { q: "14. 1861 अधिनियम के तहत 1862 में लॉर्ड कैनिंग ने किन 3 भारतीयों को मनोनीत किया?", options: ["बनारस के राजा, पटियाला के महाराजा, सर दिनकर राव", "टैगोर, सिन्हा, राजगोपालाचारी", "तिलक, गोखले, नौरोजी", "नेहरू, पटेल, आज़ाद"], answer: 0, exp: "पोर्टफोलियो प्रणाली (1859) व 6-माह अध्यादेश शक्ति भी।" },
+            { q: "15. भारतीय परिषद अधिनियम, 1892 के तहत बजट चर्चा में कौन-सी सीमा थी?", options: ["मतदान अधिकार", "कोई मतदान व कोई अनुपूरक प्रश्न नहीं", "अनुपूरक प्रश्न अनुमति", "वीटो शक्ति"], answer: 1, exp: "6 दिन के नोटिस पर प्रश्न; अप्रत्यक्ष चुनाव की शुरुआत।" },
+            { q: "16. वायसराय की कार्यकारी परिषद में शामिल होने वाले पहले भारतीय (1909, विधि सदस्य):", options: ["सत्येंद्रनाथ टैगोर", "सत्येंद्र प्रसाद सिन्हा", "सर दिनकर राव", "एम. सी. सीतलवाड़"], answer: 1, exp: "मॉर्ले-मिंटो सुधार; केंद्रीय परिषद 16 → 60।" },
+            { q: "17. भारत में 'सांप्रदायिक निर्वाचन क्षेत्र के जनक' किसे कहा जाता है?", options: ["लॉर्ड मॉर्ले", "लॉर्ड मिंटो", "लॉर्ड चेम्सफोर्ड", "लॉर्ड कर्जन"], answer: 1, exp: "1909 अधिनियम से मुस्लिम पृथक निर्वाचन की शुरुआत।" },
+            { q: "18. 1919 के प्रांतीय द्वैध शासन में निम्न में से कौन-सा विषय 'हस्तांतरित' था?", options: ["पुलिस व जेल", "भूमि राजस्व व वित्त", "सार्वजनिक स्वास्थ्य, शिक्षा व स्थानीय स्वशासन", "न्याय प्रशासन"], answer: 2, exp: "हस्तांतरित विषय प्रांतीय विधान परिषद के प्रति उत्तरदायी थे।" },
+            { q: "19. 1926 में स्थापित केंद्रीय लोक सेवा आयोग (CPSC) के प्रथम अध्यक्ष:", options: ["जोनाथन पील", "रॉस बार्कर", "एलिजा इम्पे", "मैकाले"], answer: 1, exp: "1919 अधिनियम के तहत स्थापित।" },
+            { q: "20. किस अधिनियम के बाद राज्य सचिव का वेतन ब्रिटिश राजकोष से दिया जाने लगा?", options: ["1793 अधि.", "1858 अधि.", "1909 अधि.", "भारत सरकार अधि., 1919"], answer: 3, exp: "लंदन में भारत के उच्चायुक्त का नया कार्यालय भी बना।" },
+            { q: "21. भारत सरकार अधिनियम 1919 ने पृथक निर्वाचन प्रणाली का विस्तार किन समुदायों तक किया?", options: ["सिख, भारतीय ईसाई, आंग्ल-भारतीय व यूरोपीय", "केवल मुस्लिम", "महिला व मजदूर", "केवल SC"], answer: 0, exp: "1909 की प्रणाली का विस्तार।" },
+            { q: "22. 1935 के अधिनियम ने प्रांतों में द्वैध शासन समाप्त कर कहाँ लागू किया?", options: ["जिलों में", "केंद्र में", "रियासतों में", "बर्मा में"], answer: 1, exp: "प्रांतों को स्वायत्तता प्रदान की गई।" },
+            { q: "23. 1935 अधिनियम द्वारा 11 में से कितने प्रांतों में द्विसदनीय व्यवस्था लागू की गई?", options: ["4", "5", "6 (बंगाल, बॉम्बे, मद्रास, बिहार, असम, UP)", "8"], answer: 2, exp: "कुल जनसंख्या के केवल 14% को मताधिकार मिला।" },
+            { q: "24. 1935 अधिनियम की संघीय, प्रांतीय व समवर्ती सूचियों में विषय संख्या:", options: ["59, 54, 36", "97, 66, 47", "60, 50, 40", "54, 59, 36"], answer: 0, exp: "अवशिष्ट शक्तियाँ वायसराय (गवर्नर-जनरल) को दी गईं।" },
+            { q: "25. 1935 अधिनियम ने किन दो नए प्रांतों का गठन व किस देश को अलग किया?", options: ["सिंध/ओडिशा व बर्मा", "पंजाब/बंगाल व सीलोन", "असम/बिहार व नेपाल", "गोवा/सिंध व बर्मा"], answer: 0, exp: "RBI, संघीय न्यायालय (1937) व संघीय रेलवे प्राधिकरण भी।" },
+            { q: "26. भारतीय स्वतंत्रता अधिनियम, 1947 को अन्य किस नाम से जाना जाता है?", options: ["क्रिप्स योजना", "माउंटबेटन / 3 जून योजना", "कैबिनेट मिशन", "अगस्त प्रस्ताव"], answer: 1, exp: "14–15 अगस्त 1947 की मध्यरात्रि ब्रिटिश शासन का अंत।" },
+            { q: "27. 1947 अधिनियम से भारत सचिव के कार्य किसे हस्तांतरित किए गए?", options: ["प्रधानमंत्री", "राष्ट्रमंडल मामलों के सचिव", "वायसराय", "अधिराज्य कैबिनेट"], answer: 1, exp: "'भारत का सम्राट' उपाधि समाप्त कर दी गई।" },
+            { q: "28. स्वतंत्र भारत के प्रथम गवर्नर जनरल कौन थे?", options: ["सी. राजगोपालाचारी", "माउंटबेटन", "लॉर्ड कैनिंग", "लॉर्ड वेवेल"], answer: 1, exp: "सी. राजगोपालाचारी प्रथम और अंतिम भारतीय गवर्नर जनरल थे।" },
+            { q: "29. वायसराय को आपातकाल में 6 माह अवधि का अध्यादेश जारी करने की शक्ति किसने दी?", options: ["1858 अधि.", "भारतीय परिषद अधि., 1861", "1892 अधि.", "1909 अधि."], answer: 1, exp: "विधान परिषद की सहमति के बिना जारी कर सकते थे।" },
+            { q: "30. सही क्रम: 1773 (बंगाल) → 1833 (भारत) → 1858 (वायसराय):", options: ["हेस्टिंग्स, बेंटिक, कैनिंग", "बेंटिक, हेस्टिंग्स, कैनिंग", "कैनिंग, बेंटिक, हेस्टिंग्स", "हेस्टिंग्स, कैनिंग, माउंटबेटन"], answer: 0, exp: "SSC Polity का सबसे महत्वपूर्ण कालानुक्रम।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_historical_background_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#sec-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Historical_Background_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>

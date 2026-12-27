@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>आपातकाल, राजभाषा, संघ राज्य क्षेत्र एवं अनुसूचित/जनजातीय क्षेत्र — हिन्दी मास्टर नोट्स</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/study-tools-ga/ga-notes.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', 'Nirmala UI', Mangal, sans-serif;
+            line-height: 1.72;
+        }
+        .hi-term {
+            font-size: 0.9em;
+            font-weight: 700;
+            color: #655602;
+        }
+        .bg-dark .hi-term {
+            color: #FDE68A;
+        }
+        .pol-diagram-card {
+            background: #FFFDF8;
+            border: 2px solid #8D7A02;
+            border-radius: 0.9rem;
+            padding: 0.95rem 1rem 0.85rem;
+            box-shadow: 0 4px 12px rgba(56, 55, 13, 0.08);
+        }
+        .pol-diagram-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: #FAEED9;
+            background: #38370D;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+        .pol-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Noto Sans Devanagari', 'Inter', 'Nirmala UI', sans-serif;
+        }
+        .lang-switch-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px;
+            border-radius: 9999px;
+            background: rgba(250, 238, 217, 0.14);
+            border: 2px solid #E1A837;
+            gap: 2px;
+        }
+        .lang-switch-pill a,
+        .lang-switch-pill span {
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1.25;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .lang-switch-pill .lang-active {
+            background: #E1A837;
+            color: #38370D;
+        }
+        .lang-switch-pill .lang-idle {
+            color: #FAEED9;
+            text-decoration: none;
+        }
+        .lang-switch-pill .lang-idle:hover {
+            background: rgba(250, 238, 217, 0.22);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-dark">
+
+    <div id="noteModeCursorBadge"><i class="fa-solid fa-thumbtack text-gold mr-1"></i> + यहाँ अपना अतिरिक्त नोट जोड़ें</div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark text-cream border-b-4 border-gold shadow-lg no-print">
+        <div class="w-full h-1.5 bg-dark"><div id="scrollProgress" class="h-full bg-gold transition-all duration-150" style="width: 0%;"></div></div>
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gold text-dark flex items-center justify-center font-extrabold text-xl border-2 border-cream group-hover:scale-105 transition">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold block">भारतीय राजव्यवस्था • भाग XVIII, XVII, VIII एवं X</span>
+                    <h1 class="text-lg md:text-xl font-bold text-cream leading-tight">आपातकाल, राजभाषा एवं संघ राज्य क्षेत्र <span class="text-gold text-sm font-semibold">(UTs)</span></h1>
+                </div>
+            </a>
+            <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+                <div class="lang-switch-pill shrink-0" role="group" aria-label="Language switcher">
+                    <a href="/study-tools-ga/polity/emergency_language_uts.html" onclick="return switchLanguage(event, 'en', this.href)" class="lang-idle" title="English / Hinglish Notes में जाएँ">EN</a>
+                    <span class="lang-active" aria-current="page">हिन्दी</span>
+                </div>
+                <div class="relative w-full sm:w-48 md:w-56">
+                    <input type="text" id="searchInput" placeholder="352, बोम्मई, 343, 239AA..." class="w-full bg-cream text-dark placeholder-olive/80 text-xs sm:text-sm font-medium rounded-lg pl-8 pr-7 py-2 border-2 border-gold focus:outline-none focus:ring-2 focus:ring-gold">
+                    <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-1/2 -translate-y-1/2 text-olive text-xs"></i>
+                    <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-dark hover:text-olive text-xs" aria-label="खोज साफ़ करें"><i class="fa-solid fa-circle-xmark"></i></button>
+                </div>
+                <button id="clickNoteModeBtn" onclick="toggleClickNoteMode()" class="px-3 py-2 rounded-lg bg-cream text-dark font-extrabold text-xs sm:text-sm border-2 border-gold hover:bg-gold transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-pen-to-square text-olive"></i><span id="clickNoteModeText">📝 नोट मोड: OFF</span>
+                </button>
+                <button onclick="toggleNotesDrawer(true)" class="px-3 py-2 rounded-lg bg-olive text-cream font-bold text-xs sm:text-sm border-2 border-gold hover:bg-gold hover:text-dark transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-book-bookmark"></i><span>मेरे नोट्स</span>
+                    <span id="myNotesCountBadge" class="px-1.5 py-0.5 rounded-full bg-gold text-dark font-extrabold text-[11px] leading-none">0</span>
+                </button>
+                <button id="revisionModeBtn" onclick="toggleRevisionMode()" class="px-3 py-2 rounded-lg bg-gold text-dark font-bold text-xs sm:text-sm border-2 border-cream hover:bg-cream transition flex items-center gap-1.5 shrink-0 shadow">
+                    <i class="fa-solid fa-eye-slash" id="revisionIcon"></i><span id="revisionText" class="hidden xl:inline">सेल्फ-टेस्ट: OFF</span>
+                </button>
+                <button onclick="window.print()" class="px-2.5 py-2 rounded-lg bg-dark text-gold font-bold text-xs sm:text-sm border-2 border-olive hover:border-gold transition hidden md:flex items-center gap-1 shrink-0" title="नोट्स प्रिंट करें"><i class="fa-solid fa-print"></i></button>
+            </div>
+        </div>
+        <div id="clickNoteBanner" class="hidden bg-gold text-dark px-4 py-1.5 text-xs sm:text-sm font-extrabold border-t-2 border-dark">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <span><strong>नोट मोड चालू (ON):</strong> किसी भी बॉक्स, बिंदु या आरेख कार्ड पर क्लिक करके अपना अतिरिक्त नोट जोड़ें!</span>
+                <button onclick="toggleClickNoteMode()" class="px-2.5 py-0.5 rounded bg-dark text-cream text-xs font-bold">बंद करें ✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div id="top" class="bg-dark text-cream border-b-4 border-olive">
+        <div class="max-w-7xl mx-auto px-4 py-8 md:py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-cream leading-tight">
+                        आपातकाल, <span class="text-gold underline decoration-olive">राजभाषा, UT</span> एवं जनजातीय क्षेत्र
+                    </h2>
+                    <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+                        <strong class="text-gold">सम्पूर्ण हिन्दी मास्टर नोट्स (अंग्रेजी मुख्य शब्दावली सहित):</strong> <strong class="text-gold">भाग XVIII (अनु. 352–360)</strong>, 1962/1971/1975 उद्घोषणाएँ, <strong class="text-gold">ताशकंद (1966) एवं शिमला (1972)</strong>, <strong class="text-gold">बांग्लादेश PM तारेक रहमान (फरवरी 2026)</strong>, <em>मिनर्वा मिल्स (1980)</em> एवं <em>एस.आर. बोम्मई (1994)</em>, <strong class="text-gold">आधिकारिक भाषा (भाग XVII, 343–351)</strong>, <strong class="text-gold">संघ राज्य क्षेत्र (भाग VIII, 239–242)</strong> एवं <strong class="text-gold">5वीं/6ठी अनुसूची (भाग X, 244 व 244A)</strong>!
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3 pt-1 text-xs sm:text-sm">
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>11</strong> मॉड्यूल</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> वेक्टर आरेख</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>4</strong> संविधान भाग</div>
+                        <div class="px-3 py-1.5 rounded-lg bg-olive/30 border border-gold"><strong>30</strong> SSC PYQ प्रश्न</div>
+                        <a href="/study-tools-ga/polity/emergency_language_uts.html" onclick="return switchLanguage(event, 'en', this.href)" class="px-3.5 py-1.5 rounded-lg bg-gold text-dark font-extrabold border-2 border-cream hover:bg-cream transition inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-language"></i> English में पढ़ें →
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-80 bg-cream text-dark p-5 rounded-2xl border-4 border-gold shadow-xl text-center shrink-0">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-olive block mb-1">प्रमुख परीक्षा बिंदु <span class="hi-term">(High-Yield Anchors)</span></span>
+                    <div class="space-y-1.5 text-xs font-bold mb-3">
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">25 जून: <strong>संविधान हत्या दिवस</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">सर्वाधिक अनु. 356: <strong>मणिपुर (11 बार)</strong></div>
+                        <div class="p-1.5 rounded bg-gold/25 border border-olive">अनु. 360: <strong>कभी लागू नहीं हुआ</strong></div>
+                    </div>
+                    <a href="#sec-quiz" class="inline-flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-dark text-gold font-extrabold text-xs hover:bg-olive hover:text-cream transition">
+                        <i class="fa-solid fa-bolt-lightning"></i> 30 अभ्यास प्रश्न हल करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
+
+        <!-- TOPICS AT A GLANCE -->
+        <section id="topics-at-a-glance" class="note-card rounded-2xl p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div><span class="text-xs font-bold uppercase tracking-wider text-olive">त्वरित नेविगेशन <span class="hi-term">(Quick Navigation Hub)</span></span><h2 class="text-2xl md:text-3xl font-extrabold text-dark mt-1 flex items-center gap-2"><i class="fa-solid fa-compass text-gold"></i> सभी विषय एक नज़र में</h2></div>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold/30 text-dark border border-olive">11 मॉड्यूल • 4 आरेख • 1 तालिका • 30 प्रश्न</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+                <button onclick="jumpToTopic('topic-1')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">01</span><strong class="text-dark">आपातकाल परिचय</strong><p class="text-olive mt-1">352–360 व 3 बार लागू</p></button>
+                <button onclick="jumpToTopic('topic-2')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">02</span><strong class="text-dark">1965, 1971 एवं 1975</strong><p class="text-olive mt-1">ताशकंद, शिमला व MISA</p></button>
+                <button onclick="jumpToTopic('topic-3')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">03</span><strong class="text-dark">अनु. 352 एवं 353</strong><p class="text-olive mt-1">44वां CA व मिनर्वा मिल्स</p></button>
+                <button onclick="jumpToTopic('topic-4')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">04</span><strong class="text-dark">अनु. 358 बनाम 359</strong><p class="text-olive mt-1">अनु. 19 बनाम 20 व 21</p></button>
+                <button onclick="jumpToTopic('topic-5')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">05</span><strong class="text-dark">अनु. 354–356 व 365</strong><p class="text-olive mt-1">राष्ट्रपति शासन व 123/213</p></button>
+                <button onclick="jumpToTopic('topic-6')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">06</span><strong class="text-dark">बोम्मई वाद व रिकॉर्ड</strong><p class="text-olive mt-1">PB 1951, MN 11, CG/TS 0</p></button>
+                <button onclick="jumpToTopic('topic-7')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">07</span><strong class="text-dark">वित्तीय (अनु. 360)</strong><p class="text-olive mt-1">2 माह साधारण • कभी नहीं</p></button>
+                <button onclick="jumpToTopic('topic-8')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">08</span><strong class="text-dark">राजभाषा (343–349)</strong><p class="text-olive mt-1">1963 अधि. व बी.जी. खेर</p></button>
+                <button onclick="jumpToTopic('topic-9')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">09</span><strong class="text-dark">अनु. 350–351 निदेश</strong><p class="text-olive mt-1">7वां CA • मातृभाषा</p></button>
+                <button onclick="jumpToTopic('topic-10')" class="text-left p-3 rounded-xl bg-cream border-2 border-olive hover:bg-gold hover:border-dark transition"><span class="w-6 h-6 rounded bg-dark text-gold font-extrabold inline-flex items-center justify-center mr-1">10</span><strong class="text-dark">UTs (अनु. 239–242)</strong><p class="text-olive mt-1">दिल्ली 69वां • 239B (27वां)</p></button>
+                <button onclick="jumpToTopic('topic-11')" class="text-left p-3 rounded-xl bg-dark text-cream border-2 border-gold hover:bg-gold hover:text-dark transition sm:col-span-2 lg:col-span-2"><span class="w-6 h-6 rounded bg-gold text-dark font-extrabold inline-flex items-center justify-center mr-1">11</span><strong class="text-gold">भाग X (244 व 244A) + 30 MCQ</strong><p class="text-cream/80 mt-1">5वीं व 6ठी अनुसूची (AMTM) + अभ्यास क्विज़</p></button>
+            </div>
+        </section>
+
+        <!-- MODULE 01: EMERGENCY OVERVIEW & 3 PROCLAMATIONS -->
+        <section id="topic-1" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">01</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग XVIII • अनुच्छेद 352–360</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">आपातकाल परिचय, स्रोत एवं तीन उद्घोषणाएँ</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <p class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark mb-4 text-xs sm:text-sm font-semibold"><strong>स्रोत:</strong> <strong class="quiz-item">जर्मनी के वाइमर संविधान</strong> (आपातकाल के दौरान मौलिक अधिकारों का निलंबन) + <strong>भारत सरकार अधिनियम, 1935</strong> (आपातकालीन प्रावधान)।</p>
+            <!-- DIAGRAM 01: 3 EMERGENCIES MATRIX -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-bolt text-gold"></i> आरेख 01 • तीनों संवैधानिक आपातकाल की त्वरित तुलना</span>
+                <svg viewBox="0 0 680 104" class="pol-diagram-svg" role="img" aria-label="राष्ट्रीय आपातकाल अनु 352 1 माह विशेष बहुमत अनिश्चित; राष्ट्रपति शासन अनु 356 2 माह साधारण बहुमत अधिकतम 3 वर्ष; वित्तीय आपातकाल अनु 360 2 माह साधारण बहुमत कभी नहीं लगा">
+                    <rect x="0" y="0" width="680" height="104" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="80" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+                        <text x="118" y="31" font-size="8" font-weight="800" fill="#B91C1C">राष्ट्रीय आपातकाल • अनु. 352</text>
+                        <text x="118" y="47" font-size="6.8" font-weight="700" fill="#38370D">1 माह • विशेष बहुमत</text>
+                        <text x="118" y="62" font-size="6.5" fill="#655602">अवधि: अनिश्चित (6-6 माह पर)</text>
+                        <text x="118" y="78" font-size="6.4" font-weight="800" fill="#B91C1C">3 बार लागू (1962, 1971, 1975)</text>
+
+                        <rect x="236" y="12" width="208" height="80" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+                        <text x="340" y="31" font-size="8" font-weight="800" fill="#92400E">राष्ट्रपति शासन • अनु. 356</text>
+                        <text x="340" y="47" font-size="6.8" font-weight="700" fill="#38370D">2 माह • साधारण बहुमत</text>
+                        <text x="340" y="62" font-size="6.5" fill="#655602">अधिकतम: 3 वर्ष (6-6 माह पर)</text>
+                        <text x="340" y="78" font-size="6.4" font-weight="800" fill="#92400E">मौलिक अधिकारों पर प्रभाव नहीं</text>
+
+                        <rect x="458" y="12" width="208" height="80" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/>
+                        <text x="562" y="31" font-size="8" font-weight="800" fill="#FDE68A">वित्तीय आपातकाल • अनु. 360</text>
+                        <text x="562" y="47" font-size="6.8" font-weight="700" fill="#FAEED9">2 माह • साधारण बहुमत</text>
+                        <text x="562" y="62" font-size="6.5" fill="#FAEED9">वेतन/भत्तों में कटौती संभव</text>
+                        <text x="562" y="78" font-size="6.5" font-weight="800" fill="#86EFAC">अब तक कभी लागू नहीं हुआ</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm mb-4">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>उद्घोषणा के 3 आधार (अनु. 352):</strong> युद्ध • बाहरी आक्रमण • <strong class="quiz-item">सशस्त्र विद्रोह <span class="hi-term">(Armed Rebellion)</span></strong> — <em>44वें संशोधन, 1978</em> द्वारा जोड़ा गया (इससे पहले <em>‘आंतरिक अशांति’</em> नाम था)।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अब तक 3 घोषणाएँ:</strong> <strong>1962</strong> (भारत-चीन युद्ध, अक्टूबर 1962–1968; PM नेहरू) • <strong>1971</strong> (भारत-पाक युद्ध; PM इंदिरा गांधी, राष्ट्रपति <strong>वी. वी. गिरी</strong>) • <strong>1975</strong> (आंतरिक अशांति 1975–1977; PM इंदिरा गांधी, राष्ट्रपति <strong>फखरुद्दीन अली अहमद</strong>)। <strong>नोट: 25 जून = संविधान हत्या दिवस</strong>।</div>
+            </div>
+            <div class="overflow-x-auto rounded-xl border-2 border-olive">
+                <table class="w-full text-xs text-left">
+                    <thead class="bg-dark text-gold">
+                        <tr><th class="p-2.5">प्रकार</th><th class="p-2.5">अनुच्छेद</th><th class="p-2.5">अनुमोदन समय</th><th class="p-2.5">बहुमत</th><th class="p-2.5">अधिकतम अवधि</th></tr>
+                    </thead>
+                    <tbody class="divide-y divide-olive/40 bg-cream">
+                        <tr><td class="p-2 font-extrabold">राष्ट्रीय आपातकाल</td><td class="p-2 font-bold">अनु. 352</td><td class="p-2">1 माह</td><td class="p-2">विशेष बहुमत</td><td class="p-2">अनिश्चितकाल (6-6 माह पर)</td></tr>
+                        <tr><td class="p-2 font-extrabold">राष्ट्रपति शासन (राज्य)</td><td class="p-2 font-bold">अनु. 356</td><td class="p-2">2 माह</td><td class="p-2">साधारण बहुमत</td><td class="p-2">अधिकतम 3 वर्ष</td></tr>
+                        <tr class="bg-gold/20"><td class="p-2 font-extrabold">वित्तीय आपातकाल</td><td class="p-2 font-bold">अनु. 360</td><td class="p-2">2 माह</td><td class="p-2">साधारण बहुमत</td><td class="p-2">कभी लागू नहीं हुआ</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- MODULE 02: 1965 WAR, 1971/BANGLADESH & 1975 EMERGENCY -->
+        <section id="topic-2" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">02</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">ऐतिहासिक पृष्ठभूमि</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">1965 युद्ध, ताशकंद, शिमला, बांग्लादेश (2026) एवं 1975 आपातकाल</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-amber-600 space-y-1.5">
+                    <strong>1965 युद्ध एवं ताशकंद समझौता (जनवरी 1966)</strong>
+                    <p>• पाकिस्तान ने कश्मीर पर कब्ज़े हेतु <strong class="quiz-item">‘ऑपरेशन जिब्राल्टर’ <span class="hi-term">(Operation Gibraltar)</span></strong> चलाया। PM <strong>लाल बहादुर शास्त्री</strong> के आदेश पर भारतीय सेना ने लाहौर की ओर पलटवार किया (~22 दिन; <strong>23 सितंबर, 1965</strong> को UN युद्धविराम)।<br>• <strong>ताशकंद समझौता (जनवरी 1966):</strong> मध्यस्थता — सोवियत PM <strong>एलेक्सी कोसिगिन</strong>; हस्ताक्षर — <strong>लाल बहादुर शास्त्री</strong> व राष्ट्रपति <strong>अयूब खान</strong>।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-emerald-700 space-y-1.5">
+                    <strong>शिमला समझौता (1972) एवं बांग्लादेश (2026)</strong>
+                    <p>• <strong>शिमला समझौता (<span class="quiz-item">2 जुलाई, 1972</span>):</strong> इंदिरा गांधी व <strong>जुल्फिकार अली भुट्टो</strong> के बीच (1971 युद्ध, लगभग <strong>93,000</strong> पाकिस्तानी सैनिक आत्मसमर्पण, ‘बांग्लादेश’ जन्म)।<br>• <strong>1971 मुक्ति संग्राम:</strong> संस्थापक व पहले राष्ट्रपति <strong>शेख मुजीबुर रहमान</strong> (1972 में PM; <strong>15 अगस्त, 1975</strong> को हत्या); पहले PM वास्तव में <strong class="quiz-item">ताजुद्दीन अहमद</strong>।<br>• <strong>वर्तमान PM (2026):</strong> 2024 के छात्र आंदोलन के बाद <strong class="quiz-item">17 फरवरी, 2026</strong> को <strong class="quiz-item">तारेक रहमान <span class="hi-term">(Tarique Rahman • BNP)</span></strong> ने शपथ ली (पूर्व राष्ट्रपति जियाउर रहमान व पूर्व PM खालिदा जिया के पुत्र)।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border-t-4 border-t-red-700 space-y-1.5">
+                    <strong>1975 (“सबसे काला अध्याय” <span class="hi-term">Darkest Chapter</span>)</strong>
+                    <p>• <strong>कारण:</strong> इलाहाबाद हाईकोर्ट द्वारा इंदिरा गांधी का लोकसभा चुनाव रद्द + जयप्रकाश नारायण का <em>‘संपूर्ण क्रांति’</em> आंदोलन + <strong>1974 रेल हड़ताल</strong> व आर्थिक संकट।<br>• अनु. 19 व 21 निलंबित, प्रेस सेंसरशिप, <strong>मीसा <span class="hi-term">(MISA)</span></strong> का दुरुपयोग, <strong>42वां संशोधन (1976 — ‘लघु संविधान’)</strong> → मोरारजी देसाई की <strong>जनता सरकार</strong> ने <strong>43वें (1977)</strong> व <strong>44वें संशोधन (1978)</strong> से बहाल किया।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 03: ART 352 & 353 -->
+        <section id="topic-3" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">03</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">राष्ट्रीय आपातकाल नियम • अनुच्छेद 352–353</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुमोदन, निरस्तीकरण, मिनर्वा मिल्स एवं प्रभाव</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>44वें संशोधन के प्रावधान:</strong> कैबिनेट से निर्णय प्राप्त कर राष्ट्रपति द्वारा घोषणा • <strong>1 माह के भीतर</strong> दोनों सदनों से <strong>विशेष बहुमत</strong> से अनुमोदन • 6 माह जारी, प्रत्येक 6 माह में संसद मंजूरी से <strong>अनिश्चितकाल</strong> तक विस्तार योग्य।</p>
+                    <p>• <strong>न्यायिक समीक्षा:</strong> <strong>38वें संशोधन (1975)</strong> ने समीक्षा समाप्त की → <strong>44वें संशोधन (1978)</strong> ने निरस्त किया। <strong class="quiz-item">मिनर्वा मिल्स केस बनाम भारत संघ (1980):</strong> आपातकाल की उद्घोषणा न्यायिक समीक्षा के अधीन है!</p>
+                    <p>• <strong>निरस्तीकरण:</strong> राष्ट्रपति किसी भी समय बिना संसदीय अनुमोदन हटा सकते हैं; या <strong>लोकसभा</strong> साधारण बहुमत से समाप्ति प्रस्ताव पारित करे तो हटाना अनिवार्य।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <p>• <strong>अनुच्छेद 353 — केंद्र–राज्य संबंधों पर प्रभाव:</strong> संघीय व्यवस्था <strong>एकात्मक <span class="hi-term">(Unitary)</span></strong> हो जाती है। केंद्र राज्य को <em>किसी भी मामले</em> पर निर्देश दे सकता है तथा संसद राज्य सूची पर कानून बना सकती है (आपातकाल समाप्त होने के <strong>6 माह बाद</strong> निष्प्रभावी)।</p>
+                    <p>• <strong>लोकसभा व विधानसभा कार्यकाल:</strong> एक बार में <strong>1 वर्ष</strong> बढ़ाया जा सकता है (आपातकाल समाप्ति के <strong>6 माह</strong> से अधिक नहीं)।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 04: ART 358 VS ART 359 -->
+        <section id="topic-4" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">04</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">मौलिक अधिकारों पर प्रभाव</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 358 (अनु. 19) बनाम अनुच्छेद 359 (अन्य मौलिक अधिकार)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 02: 358 VS 359 -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-shield-halved text-gold"></i> आरेख 02 • अनुच्छेद 358 बनाम अनुच्छेद 359</span>
+                <svg viewBox="0 0 680 94" class="pol-diagram-svg" role="img" aria-label="अनुच्छेद 358 अनु 19 केवल युद्ध या बाह्य आक्रमण पर निलंबित सशस्त्र विद्रोह पर नहीं; अनुच्छेद 359 अन्य अधिकारों का प्रवर्तन निलंबित परंतु अनु 20 व 21 कभी निलंबित नहीं">
+                    <rect x="0" y="0" width="680" height="94" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="318" height="70" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/><text x="173" y="31" font-size="8.4" font-weight="800" fill="#0369A1">अनुच्छेद 358 — अनुच्छेद 19 का निलंबन</text><text x="173" y="49" font-size="7" font-weight="700" fill="#38370D">केवल युद्ध या बाह्य आक्रमण पर</text><text x="173" y="66" font-size="6.8" font-weight="800" fill="#B91C1C">सशस्त्र विद्रोह के मामले में नहीं!</text>
+                        <rect x="348" y="12" width="318" height="70" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/><text x="507" y="31" font-size="8.4" font-weight="800" fill="#FDE68A">अनुच्छेद 359 — अन्य मौलिक अधिकार</text><text x="507" y="49" font-size="7" font-weight="700" fill="#FAEED9">प्रवर्तन हेतु न्यायालय जाने का अधिकार निलंबित</text><text x="507" y="66" font-size="6.8" font-weight="800" fill="#86EFAC">अनुच्छेद 20 एवं 21 कभी निलंबित नहीं!</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- MODULE 05: ART 354–356 & ORDINANCE BOX -->
+        <section id="topic-5" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">05</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">राज्य आपातकाल • राष्ट्रपति शासन</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुच्छेद 354, 355 एवं 356 (संवैधानिक तंत्र की विफलता)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनु. 354 एवं 355:</strong> <strong>354</strong> केंद्र–राज्य राजस्व वितरण संशोधित। <strong>355</strong> = बाह्य आक्रमण से प्रत्येक राज्य की रक्षा करना केंद्र का कर्तव्य (अनु. 356 का आधार)।</div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive"><strong>अनु. 356 (आधार व अनुमोदन):</strong> राज्य शासन संविधान अनुसार न चल सके (<strong>356</strong>) या केंद्र निर्देश का उल्लंघन (<strong>365</strong>)। कैबिनेट मंजूरी (<strong>44वां CA</strong>); <strong>2 माह में साधारण बहुमत</strong>; 6 माह → <strong>अधिकतम 3 वर्ष</strong>। <strong>मौलिक अधिकारों पर कोई प्रभाव नहीं!</strong></div>
+                <div class="sub-card p-3.5 rounded-xl bg-gold/15 border border-dark"><strong>अध्यादेश शक्तियाँ <span class="hi-term">(Ordinance Powers)</span>:</strong><br>• राष्ट्रपति: <strong class="quiz-item">अनुच्छेद 123</strong> (संसद सत्र न हो)<br>• राज्यपाल: <strong class="quiz-item">अनुच्छेद 213</strong> (विधानमंडल सत्र न हो)</div>
+            </div>
+        </section>
+
+        <!-- MODULE 06: S.R. BOMMAI & ART 356 RECORDS -->
+        <section id="topic-6" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">06</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">दुरुपयोग पर सीमाएँ एवं रिकॉर्ड</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">एस.आर. बोम्मई बनाम भारत संघ (1994) एवं अनु. 356 तथ्य</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl bg-dark text-cream border-2 border-gold space-y-1.5">
+                    <strong class="text-gold block">एस.आर. बोम्मई बनाम भारत संघ (1994) — 9-न्यायाधीशों की संविधान पीठ</strong>
+                    <p>कर्नाटक CM (जनता दल, अप्रैल 1989 बर्खास्तगी; फ़्लोर टेस्ट से इनकार)। निर्णय: (1) <strong>न्यायिक पुनर्विलोकन संभव</strong> (दुर्भावनापूर्ण/असंवैधानिक होने पर बहाली); (2) बहुमत का परीक्षण <strong>विधानसभा के पटल</strong> पर; (3) अनु. 356(3) के संसदीय अनुमोदन से पूर्व <strong>विधानसभा भंग नहीं</strong> (केवल निलंबित); (4) दुर्लभ/असाधारण उपाय।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-amber-600 space-y-1.5">
+                    <p>• <strong>डॉ. बी. आर. अंबेडकर:</strong> <em>“इसका उपयोग अंतिम उपाय और अंतिम विकल्प के साधन के रूप में किया जाना चाहिए।”</em></p>
+                    <p>• <strong>पहली बार:</strong> <strong class="quiz-item">पंजाब (1951)</strong> • <strong>सर्वाधिक बार:</strong> <strong class="quiz-item">मणिपुर (11 बार)</strong> • <strong>उत्तर प्रदेश:</strong> <strong>10 बार</strong>।<br>• <strong>कभी लागू नहीं:</strong> <strong class="quiz-item">छत्तीसगढ़ और तेलंगाना</strong>।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 07: FINANCIAL EMERGENCY (ART 360) -->
+        <section id="topic-7" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">07</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">वित्तीय स्थिरता • अनुच्छेद 360</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">वित्तीय आपातकाल <span class="hi-term">(Financial Emergency)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <p class="sub-card p-4 rounded-xl bg-gold/15 border border-dark text-xs sm:text-sm font-semibold">यदि राष्ट्रपति संतुष्ट हों कि भारत या उसके किसी भाग की वित्तीय स्थिरता को खतरा है। <strong>2 महीने में साधारण बहुमत</strong> से अनुमोदन (राष्ट्रपति शासन समान)। राष्ट्रपति राज्यों से सभी/किसी भी वर्ग के सरकारी कर्मियों के <strong>वेतन और भत्ते कम करने</strong> को कह सकते हैं। <strong><span class="quiz-item">अब तक कभी नहीं लगाया गया!</span></strong></p>
+        </section>
+
+        <!-- MODULE 08: OFFICIAL LANGUAGE (ART 343–349) -->
+        <section id="topic-8" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">08</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग XVII • अनुच्छेद 343–351</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">आधिकारिक भाषा — अध्याय 1 से 3 (अनु. 343–349)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 03: PART XVII 4 CHAPTERS -->
+            <div class="pol-diagram-card mb-4">
+                <span class="pol-diagram-title"><i class="fa-solid fa-language text-gold"></i> आरेख 03 • भाग XVII: आधिकारिक भाषा (4 अध्याय)</span>
+                <svg viewBox="0 0 680 84" class="pol-diagram-svg" role="img" aria-label="अध्याय 1 संघ की भाषा 343-344; अध्याय 2 प्रादेशिक 345-347; अध्याय 3 न्यायालय 348-349; अध्याय 4 विशेष निदेश 350-351">
+                    <rect x="0" y="0" width="680" height="84" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="12" y="12" width="156" height="60" rx="7" fill="#38370D" stroke="#E1A837"/><text x="90" y="33" font-size="7.4" font-weight="800" fill="#FDE68A">अध्याय 1 • संघ की भाषा</text><text x="90" y="52" font-size="8.4" font-weight="800" fill="#86EFAC">अनु. 343–344</text>
+                        <rect x="178" y="12" width="156" height="60" rx="7" fill="#E0F2FE" stroke="#0369A1"/><text x="256" y="33" font-size="7.4" font-weight="800" fill="#0369A1">अध्याय 2 • प्रादेशिक भाषा</text><text x="256" y="52" font-size="8.4" font-weight="800" fill="#38370D">अनु. 345–347</text>
+                        <rect x="344" y="12" width="156" height="60" rx="7" fill="#DCFCE7" stroke="#047857"/><text x="422" y="33" font-size="7.4" font-weight="800" fill="#047857">अध्याय 3 • न्यायालय भाषा</text><text x="422" y="52" font-size="8.4" font-weight="800" fill="#38370D">अनु. 348–349</text>
+                        <rect x="510" y="12" width="158" height="60" rx="7" fill="#FEF3C7" stroke="#B45309"/><text x="589" y="33" font-size="7.4" font-weight="800" fill="#92400E">अध्याय 4 • विशेष निदेश</text><text x="589" y="52" font-size="8.4" font-weight="800" fill="#38370D">अनु. 350–351</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1.5">
+                    <p>• <strong>अनु. 343:</strong> <strong>देवनागरी लिपि में हिंदी</strong>; 1950 से 15 वर्षों तक अंग्रेज़ी जारी → <strong>राजभाषा अधिनियम, 1963</strong> से आगे जारी।</p>
+                    <p>• <strong>अनु. 344:</strong> राजभाषा आयोग (सिफारिशें गैर-बाध्यकारी); <strong>प्रथम आयोग (1955): <span class="quiz-item">बी. जी. खेर</span></strong>।</p>
+                    <p>• <strong>अनु. 345:</strong> राज्य की राजभाषा (प्रादेशिक/हिंदी/अंग्रेज़ी)। • <strong>अनु. 346:</strong> राज्य–संघ पत्राचार (हिंदी/अंग्रेज़ी)। • <strong>अनु. 347:</strong> जनसंख्या के किसी अनुभाग की भाषा को राष्ट्रपति मान्यता।</p>
+                </div>
+                <div class="sub-card p-3.5 rounded-xl border border-olive space-y-1.5">
+                    <p>• <strong>अनु. 348 (SC, HC, विधेयक व अधिनियम):</strong> <strong>अंग्रेज़ी</strong> में। राज्यपाल (राष्ट्रपति की पूर्व सहमति से) HC कार्यवाहियों में हिंदी या अन्य राजभाषा अधिकृत कर सकते हैं।</p>
+                    <p>• <strong>अनु. 349:</strong> भाषा संबंधी विधियों के लिए पहले 15 वर्षों तक राष्ट्रपति की पूर्व मंजूरी आवश्यक।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 09: ART 350–351 -->
+        <section id="topic-9" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">09</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">अध्याय 4 • विशेष निदेश</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनु. 350, 350A, 350B एवं 351 (भाषाई अल्पसंख्यक एवं हिंदी)</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>अनु. 350:</strong> व्यथा निवारण अभ्यावेदन में सरकार द्वारा प्रयुक्त किसी भी भाषा की अनुमति।</div>
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>अनु. 350A (<span class="quiz-item">7वां CA, 1956</span>):</strong> प्राथमिक स्तर पर मातृभाषा में शिक्षा की सुविधाएँ (भाषाई अल्पसंख्यक)।</div>
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>अनु. 350B (<span class="quiz-item">7वां CA, 1956</span>):</strong> भाषाई अल्पसंख्यकों के लिए विशेष अधिकारी।</div>
+                <div class="sub-card p-3 rounded-xl border border-olive"><strong>अनु. 351:</strong> केंद्र सरकार को <strong>हिंदी भाषा के विकास</strong> हेतु निदेश।</div>
+            </div>
+        </section>
+
+        <!-- MODULE 10: UNION TERRITORIES (ART 239–242) -->
+        <section id="topic-10" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-6">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">10</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग VIII • अनुच्छेद 239–242</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">संघ राज्य क्षेत्र <span class="hi-term">(UTs)</span>: दिल्ली (69वां), पुडुचेरी (14वां) एवं अध्यादेश</h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-dark space-y-1.5">
+                    <p>• <strong>अनु. 239:</strong> राष्ट्रपति द्वारा नियुक्त प्रशासक / उपराज्यपाल / मुख्य आयुक्त के माध्यम से प्रशासन।</p>
+                    <p>• <strong>अनु. 239A (14वां CA, 1962):</strong> पुडुचेरी जैसे UTs हेतु स्थानीय विधानमंडल/मंत्रिपरिषद।</p>
+                    <p>• <strong>अनु. 239AA (69वां CA, 1991):</strong> <strong>दिल्ली NCT</strong> (विधानसभा + मंत्रिपरिषद; <strong class="quiz-item">भूमि, पुलिस व लोक व्यवस्था</strong> केंद्र के अधीन)। • <strong>अनु. 239AB (69वां CA, 1991):</strong> संवैधानिक विफलता पर 239AA निलंबित करने की शक्ति।</p>
+                </div>
+                <div class="sub-card p-4 rounded-xl border-l-4 border-l-olive space-y-1.5">
+                    <p>• <strong>अनु. 239B (अध्यादेश):</strong> विधानमंडल विश्रांतिकाल में प्रशासक को अध्यादेश शक्ति — <strong class="quiz-item">27वें संविधान संशोधन अधिनियम, 1971</strong> द्वारा जोड़ा गया।</p>
+                    <p>• <strong>अनु. 240:</strong> विनिर्दिष्ट UTs हेतु राष्ट्रपति की विनियम बनाने की शक्ति। • <strong>अनु. 241:</strong> UT हेतु उच्च न्यायालय। • <strong>अनु. 242:</strong> <strong>कूर्ग</strong> — <strong>1956</strong> में निरस्त।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODULE 11: PART X (ART 244 & 244A) -->
+        <section id="topic-11" class="note-card rounded-2xl p-6 md:p-8 searchable-section">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-olive pb-4 mb-5">
+                <div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-dark text-gold font-extrabold text-lg flex items-center justify-center">11</span><div><span class="text-xs font-bold uppercase tracking-wider text-olive">भाग X • अनुच्छेद 244 एवं 244A</span><h2 class="text-xl md:text-2xl font-extrabold text-dark">अनुसूचित एवं जनजातीय क्षेत्र <span class="hi-term">(5th &amp; 6th Schedules)</span></h2></div></div>
+                <a href="#topics-at-a-glance" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gold text-dark border border-dark"><i class="fa-solid fa-arrow-up mr-1"></i> ऊपर</a>
+            </div>
+            <!-- DIAGRAM 04: 5TH VS 6TH SCHEDULE -->
+            <div class="pol-diagram-card">
+                <span class="pol-diagram-title"><i class="fa-solid fa-map text-gold"></i> आरेख 04 • पाँचवीं बनाम छठी अनुसूची एवं अनुच्छेद 244A</span>
+                <svg viewBox="0 0 680 98" class="pol-diagram-svg" role="img" aria-label="अनु 244(1) पाँचवीं अनुसूची AMTM को छोड़कर सभी राज्य जनजातीय सलाहकार परिषद; अनु 244(2) छठी अनुसूची असम मेघालय त्रिपुरा मिज़ोरम स्वायत्त जिला परिषद; अनु 244A असम में स्वायत्त राज्य 22वां CA 1969">
+                    <rect x="0" y="0" width="680" height="98" rx="8" fill="#FFFDF8"/>
+                    <g text-anchor="middle">
+                        <rect x="14" y="12" width="208" height="74" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+                        <text x="118" y="31" font-size="7.8" font-weight="800" fill="#0369A1">अनु. 244(1) • 5वीं अनुसूची</text>
+                        <text x="118" y="48" font-size="6.4" font-weight="700" fill="#38370D">AMTM को छोड़कर सभी राज्य</text>
+                        <text x="118" y="63" font-size="6.2" fill="#655602">जनजातीय सलाहकार परिषद</text>
+                        <text x="118" y="77" font-size="5.8" fill="#0369A1">जनजातीय भूमि संरक्षण</text>
+
+                        <rect x="236" y="12" width="208" height="74" rx="8" fill="#DCFCE7" stroke="#047857" stroke-width="1.5"/>
+                        <text x="340" y="31" font-size="7.8" font-weight="800" fill="#047857">अनु. 244(2) • 6ठी अनुसूची</text>
+                        <text x="340" y="48" font-size="6.6" font-weight="800" fill="#047857">AMTM (केवल 4 राज्य)</text>
+                        <text x="340" y="63" font-size="6" fill="#38370D">असम, मेघालय, त्रिपुरा, मिज़ोरम</text>
+                        <text x="340" y="77" font-size="5.9" fill="#655602">स्वायत्त जिला परिषदें (ADC)</text>
+
+                        <rect x="458" y="12" width="208" height="74" rx="8" fill="#38370D" stroke="#E1A837" stroke-width="1.5"/>
+                        <text x="562" y="31" font-size="7.8" font-weight="800" fill="#FDE68A">अनु. 244A • असम स्वायत्त राज्य</text>
+                        <text x="562" y="48" font-size="6.4" font-weight="700" fill="#FAEED9">22वां CA, 1969 (अनु. 368 छूट)</text>
+                        <text x="562" y="63" font-size="6.1" fill="#86EFAC">मेघालय स्वायत्त राज्य बना</text>
+                        <text x="562" y="77" font-size="5.9" fill="#FAEED9">(1972 में पूर्ण राज्य बना)</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- QUIZ: 30 MCQs -->
+        <section id="sec-quiz" class="note-card rounded-2xl p-6 md:p-8 bg-dark text-cream border-2 border-gold">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-olive pb-4 mb-6">
+                <div><span class="px-2.5 py-1 rounded bg-gold text-dark font-extrabold text-xs uppercase">अभ्यास परीक्षा</span><h2 class="text-xl md:text-2xl font-extrabold text-gold mt-1"><i class="fa-solid fa-bolt-lightning mr-1"></i> SSC PYQ इंटरएक्टिव क्विज़ (30 प्रश्न)</h2></div>
+                <div class="flex items-center gap-2">
+                    <span id="quizScoreBadge" class="px-3 py-1.5 rounded-lg bg-cream text-dark text-xs font-extrabold border-2 border-gold">स्कोर: 0 / 30</span>
+                    <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-lg bg-olive text-cream text-xs font-bold hover:bg-gold hover:text-dark transition"><i class="fa-solid fa-rotate-right mr-1"></i> रीसेट</button>
+                </div>
+            </div>
+            <div id="quizContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FLOATING PILLS -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5 no-print">
+        <button onclick="toggleClickNoteMode()" id="floatingNoteModeBtn" class="px-4 py-3 rounded-full bg-gold text-dark font-extrabold text-xs sm:text-sm border-2 border-dark shadow-2xl flex items-center gap-2"><i class="fa-solid fa-plus-circle"></i><span id="floatingNoteBtnText">नोट जोड़ें</span></button>
+        <a href="#topics-at-a-glance" class="px-4 py-3 rounded-full bg-dark text-gold font-extrabold text-xs sm:text-sm border-2 border-gold shadow-2xl flex items-center gap-2"><i class="fa-solid fa-compass"></i><span>ऊपर</span></a>
+    </div>
+
+    <!-- DRAWER & MODAL -->
+    <div id="myNotesDrawerBackdrop" onclick="toggleNotesDrawer(false)" class="fixed inset-0 bg-dark/70 z-50 hidden no-print"></div>
+    <aside id="myNotesDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream text-dark border-l-4 border-gold z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl no-print">
+        <div class="p-4 bg-dark text-cream border-b-2 border-gold flex items-center justify-between"><h3 class="font-extrabold text-lg text-gold">मेरे अतिरिक्त अध्ययन नोट्स</h3><button onclick="toggleNotesDrawer(false)" class="w-8 h-8 rounded-lg bg-olive/40 text-cream"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="p-3 bg-gold/25 border-b border-olive flex justify-between gap-2 text-xs font-bold">
+            <button onclick="openStandaloneNoteModal()" class="px-3 py-1.5 rounded-lg bg-dark text-gold">+ नोट जोड़ें</button>
+            <div class="flex gap-1.5"><button onclick="exportStudentNotes()" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive">निर्यात</button><button onclick="clearAllStudentNotes()" id="clearAllNotesBtn" class="px-2.5 py-1.5 rounded-lg bg-cream border border-olive"><i class="fa-solid fa-trash-can"></i></button></div>
+        </div>
+        <div id="drawerNotesList" class="p-4 space-y-3 overflow-y-auto flex-1"></div>
+    </aside>
+
+    <div id="noteEditorModal" class="fixed inset-0 bg-dark/75 z-50 hidden items-center justify-center p-4 no-print">
+        <div class="w-full max-w-lg bg-cream text-dark rounded-2xl border-4 border-gold shadow-2xl overflow-hidden">
+            <div class="bg-dark text-cream px-5 py-4 border-b-2 border-gold flex justify-between"><h3 id="noteModalTitle" class="font-extrabold text-lg text-gold">नोट जोड़ें</h3><button onclick="closeNoteEditorModal()" class="text-cream"><i class="fa-solid fa-circle-xmark"></i></button></div>
+            <div class="p-5 space-y-3">
+                <p id="noteTargetPreviewText" class="text-xs italic bg-gold/20 p-2.5 rounded border border-olive"></p>
+                <input type="text" id="noteTagInput" placeholder="टैग..." class="w-full px-3 py-2 rounded-lg bg-cream border-2 border-olive font-bold text-xs">
+                <textarea id="noteContentInput" rows="4" placeholder="यहाँ अपना अतिरिक्त नोट लिखें..." class="w-full p-3 rounded-lg bg-cream border-2 border-dark text-sm"></textarea>
+                <p id="noteValidationError" class="hidden text-xs font-bold bg-gold px-2 py-1 rounded">कृपया नोट लिखें!</p>
+                <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                    <button type="button" onclick="selectNoteTheme('gold')" id="themeBtn-gold" class="p-2 rounded bg-gold border-2 border-dark">सुनहरा</button>
+                    <button type="button" onclick="selectNoteTheme('dark')" id="themeBtn-dark" class="p-2 rounded bg-dark text-cream opacity-70">गहरा</button>
+                    <button type="button" onclick="selectNoteTheme('cream')" id="themeBtn-cream" class="p-2 rounded bg-cream border border-olive opacity-70">क्रीम</button>
+                </div>
+            </div>
+            <div class="bg-gold/30 px-5 py-3 border-t-2 border-olive flex justify-end gap-2">
+                <button onclick="closeNoteEditorModal()" class="px-4 py-2 rounded bg-cream border border-olive text-xs font-bold">रद्द करें</button>
+                <button onclick="saveStudentNote()" class="px-5 py-2 rounded bg-dark text-gold text-xs font-extrabold">सहेजें</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-cream border-t-4 border-gold py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <span class="font-bold text-gold">भारतीय राजव्यवस्था • आपातकाल, राजभाषा, संघ राज्य क्षेत्र एवं अनुसूचित क्षेत्र — हिन्दी मास्टर नोट्स</span>
+            <span class="text-cream/70">11 मॉड्यूल • 4 वेक्टर आरेख • 1 तालिका • 30 PYQ प्रश्न</span>
+        </div>
+    </footer>
+
+    <script>
+        function getCurrentSectionHash() {
+            const secs = Array.from(document.querySelectorAll('main section[id]'));
+            let cur = '';
+            for (const s of secs) { if (s.getBoundingClientRect().top <= 140) cur = '#' + s.id; }
+            return cur || window.location.hash || '';
+        }
+        function switchLanguage(e, lang, targetUrl) {
+            const hash = getCurrentSectionHash();
+            if (window.parent && window.parent !== window) {
+                e.preventDefault();
+                window.parent.postMessage({ type: 'ga-switch-lang', lang, hash }, '*');
+                return false;
+            }
+            if (hash) { e.preventDefault(); window.location.href = targetUrl + hash; return false; }
+            return true;
+        }
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]); }
+        function jumpToTopic(id) {
+            const el = document.getElementById(id); if (!el) return;
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.remove('section-active-pulse'); void el.offsetWidth; el.classList.add('section-active-pulse');
+        }
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('scrollProgress').style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        });
+        let revisionMode = false;
+        function toggleRevisionMode() {
+            revisionMode = !revisionMode;
+            document.querySelectorAll('.quiz-item').forEach(el => {
+                if (revisionMode) { el.classList.add('quiz-blur'); el.classList.remove('revealed'); el.onclick = function(e) { e.stopPropagation(); this.classList.toggle('revealed'); }; }
+                else { el.classList.remove('quiz-blur', 'revealed'); el.onclick = null; }
+            });
+            document.getElementById('revisionText').textContent = revisionMode ? 'सेल्फ-टेस्ट: ON' : 'सेल्फ-टेस्ट: OFF';
+            document.getElementById('revisionIcon').className = revisionMode ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+        }
+        const sIn = document.getElementById('searchInput'), sClr = document.getElementById('clearSearch');
+        sIn.addEventListener('input', function() {
+            const q = this.value.trim().toLowerCase(); sClr.classList.toggle('hidden', !q);
+            document.querySelectorAll('.searchable-section').forEach(sec => { sec.style.display = (!q || sec.innerText.toLowerCase().includes(q)) ? '' : 'none'; });
+        });
+        sClr.addEventListener('click', () => { sIn.value = ''; sClr.classList.add('hidden'); document.querySelectorAll('.searchable-section').forEach(sec => sec.style.display = ''); });
+
+        const quizData = [
+            { q: "1. आपातकालीन प्रावधान (भाग XVIII, 352–360) मौलिक अधिकार निलंबन किस संविधान से लेते हैं?", options: ["अमेरिका", "जर्मनी का वाइमर संविधान", "कनाडा", "ब्रिटेन"], answer: 1, exp: "साथ में भारत सरकार अधिनियम 1935 के आपातकालीन प्रावधान।" },
+            { q: "2. 44वें संशोधन (1978) द्वारा 'आंतरिक अशांति' के स्थान पर कौन-सा शब्द जोड़ा गया?", options: ["गृह युद्ध", "सशस्त्र विद्रोह", "बाहरी खतरा", "राजनीतिक संकट"], answer: 1, exp: "3 आधार: युद्ध, बाहरी आक्रमण एवं सशस्त्र विद्रोह।" },
+            { q: "3. किस तिथि को 'संविधान हत्या दिवस' के रूप में मनाया जाता है?", options: ["26 जनवरी", "25 जून", "2 जुलाई", "15 अगस्त"], answer: 1, exp: "1975 आपातकाल उद्घोषणा की स्मृति में।" },
+            { q: "4. 1965 में कश्मीर में पाकिस्तान की घुसपैठ का गुप्त नाम था:", options: ["ऑपरेशन विजय", "ऑपरेशन जिब्राल्टर", "ऑपरेशन ट्राइडेंट", "ऑपरेशन पोलो"], answer: 1, exp: "अंत: 23 सितंबर 1965 UN युद्धविराम व जनवरी 1966 ताशकंद समझौता।" },
+            { q: "5. ताशकंद समझौते (जनवरी 1966) की मध्यस्थता किसने की थी?", options: ["जुल्फिकार अली भुट्टो", "एलेक्सी कोसिगिन (सोवियत संघ)", "अयूब खान", "शेख मुजीबुर रहमान"], answer: 1, exp: "हस्ताक्षर: PM लाल बहादुर शास्त्री व राष्ट्रपति अयूब खान।" },
+            { q: "6. शिमला समझौता (2 जुलाई 1972) इंदिरा गांधी व किसके बीच हुआ?", options: ["अयूब खान", "जुल्फिकार अली भुट्टो", "याह्या खान", "जियाउर रहमान"], answer: 1, exp: "1971 युद्ध (~93,000 पाक सैनिक आत्मसमर्पण) के बाद शांति संधि।" },
+            { q: "7. बांग्लादेश के प्रथम प्रधानमंत्री (1971) वास्तव में कौन थे?", options: ["शेख मुजीबुर रहमान", "ताजुद्दीन अहमद", "जियाउर रहमान", "तारेक रहमान"], answer: 1, exp: "शेख मुजीब संस्थापक व पहले राष्ट्रपति थे (1972 में PM बने)।" },
+            { q: "8. 17 फरवरी, 2026 को बांग्लादेश के नए प्रधानमंत्री (BNP) के रूप में किसने शपथ ली?", options: ["शेख हसीना", "खालिदा जिया", "तारेक रहमान", "ताजुद्दीन अहमद"], answer: 2, exp: "पूर्व राष्ट्रपति जियाउर रहमान व पूर्व PM खालिदा जिया के पुत्र।" },
+            { q: "9. राष्ट्रीय आपातकाल (अनु. 352) का संसदीय अनुमोदन कितने समय व किस बहुमत से?", options: ["1 माह (विशेष बहुमत)", "2 माह (साधारण बहुमत)", "6 सप्ताह", "14 दिन"], answer: 0, exp: "6-6 माह पर अनिश्चितकाल हेतु विस्तार योग्य।" },
+            { q: "10. किस केस ने पुष्टि की कि आपातकाल उद्घोषणा न्यायिक समीक्षा के अधीन है?", options: ["ADM जबलपुर (1976)", "मिनर्वा मिल्स (1980)", "पुट्टास्वामी (2018)", "रोजर मैथ्यू (2019)"], answer: 1, exp: "44वें संशोधन (1978) ने 38वें संशोधन (1975) का प्रतिबंध निरस्त किया।" },
+            { q: "11. कौन-सा सदन साधारण बहुमत से राष्ट्रीय आपातकाल को हटाने हेतु राष्ट्रपति को बाध्य कर सकता है?", options: ["राज्यसभा", "लोकसभा", "राज्य विधानसभाएँ", "दोनों सदन"], answer: 1, exp: "लोकसभा के प्रस्ताव पारित करने पर हटाना अनिवार्य।" },
+            { q: "12. अनुच्छेद 358 के तहत अनु. 19 को किस आधार पर निलंबित नहीं किया जा सकता?", options: ["युद्ध", "बाह्य आक्रमण", "सशस्त्र विद्रोह", "कोई नहीं"], answer: 2, exp: "केवल युद्ध एवं बाह्य आक्रमण पर ही निलंबित होता है।" },
+            { q: "13. अनुच्छेद 359 के तहत किन दो मौलिक अधिकारों को कभी निलंबित नहीं किया जा सकता?", options: ["14 व 19", "19 व 21", "20 व 21", "21 व 32"], answer: 2, exp: "44वें संविधान संशोधन (1978) द्वारा सुरक्षित।" },
+            { q: "14. राष्ट्रपति शासन (अनु. 356) की अनुमोदन अवधि, बहुमत व अधिकतम अवधि:", options: ["1 माह • विशेष • अनिश्चित", "2 माह • साधारण • 3 वर्ष", "2 माह • विशेष • 5 वर्ष", "6 माह • साधारण • 1 वर्ष"], answer: 1, exp: "मौलिक अधिकारों पर कोई प्रभाव नहीं पड़ता।" },
+            { q: "15. केंद्र के किसी निर्देश की अनदेखी करने पर राष्ट्रपति शासन किस अनुच्छेद से लगता है?", options: ["अनुच्छेद 354", "अनुच्छेद 355", "अनुच्छेद 360", "अनुच्छेद 365"], answer: 3, exp: "अनु. 355 बाह्य आक्रमण से राज्यों की रक्षा का केंद्र कर्तव्य है।" },
+            { q: "16. एस.आर. बोम्मई बनाम भारत संघ (1994) कितने न्यायाधीशों की संविधान पीठ थी?", options: ["5", "7", "9", "13"], answer: 2, exp: "बहुमत परीक्षण विधानसभा पटल पर; अनु. 356(3) अनुमोदन बिना भंग नहीं।" },
+            { q: "17. राष्ट्रपति शासन पहली बार किस राज्य में व सर्वाधिक बार कहाँ लगाया गया?", options: ["केरल व UP", "पंजाब (1951) व मणिपुर (11)", "UP (10) व बिहार", "पंजाब व केरल"], answer: 1, exp: "UP: 10 बार; छत्तीसगढ़ व तेलंगाना: कभी नहीं।" },
+            { q: "18. किन दो राज्यों में आज तक कभी राष्ट्रपति शासन नहीं लगा?", options: ["गोवा व सिक्किम", "छत्तीसगढ़ व तेलंगाना", "हिमाचल व उत्तराखंड", "ओडिशा व MP"], answer: 1, exp: "अब तक शून्य बार।" },
+            { q: "19. वित्तीय आपातकाल (अनुच्छेद 360) भारत में कितनी बार लगाया गया है?", options: ["एक बार (1991)", "दो बार", "तीन बार", "कभी नहीं"], answer: 3, exp: "2 माह में साधारण बहुमत से अनुमोदन; वेतन कटौती संभव।" },
+            { q: "20. 15 वर्षों के बाद भी अंग्रेज़ी को राजकीय कार्यों में जारी रखने वाला अधिनियम:", options: ["राजभाषा अधिनियम, 1963", "7वां CA, 1956", "अनु. 351 अधि.", "राज्य पुनर्गठन 1956"], answer: 0, exp: "अनु. 343: देवनागरी लिपि में हिंदी संघ की राजभाषा।" },
+            { q: "21. अनु. 344 के तहत प्रथम राजभाषा आयोग (1955) की अध्यक्षता किसने की?", options: ["बी. जी. खेर", "एस. के. धर", "फज़ल अली", "एम. सी. सीतलवाड़"], answer: 0, exp: "आयोग की सिफारिशें गैर-बाध्यकारी होती हैं।" },
+            { q: "22. अनुच्छेद 348 के तहत SC, HC की कार्यवाहियाँ व विधेयक सामान्यतः किस भाषा में होते हैं?", options: ["हिंदी", "अंग्रेज़ी", "संस्कृत", "राज्य भाषा"], answer: 1, exp: "राष्ट्रपति की पूर्व सहमति से राज्यपाल HC में हिंदी/राजभाषा अधिकृत कर सकते हैं।" },
+            { q: "23. अनु. 350A (मातृभाषा में शिक्षा) व 350B (विशेष अधिकारी) किस संशोधन से जोड़े गए?", options: ["7वां CA, 1956", "14वां CA, 1962", "42वां CA, 1976", "69वां CA, 1991"], answer: 0, exp: "7वां संविधान संशोधन अधिनियम, 1956।" },
+            { q: "24. अनु. 239A (पुडुचेरी जैसे UTs में स्थानीय विधानमंडल) किस संशोधन से जोड़ा गया?", options: ["7वां CA, 1956", "14वां CA, 1962", "27वां CA, 1971", "69वां CA, 1991"], answer: 1, exp: "14वां संविधान संशोधन अधिनियम, 1962।" },
+            { q: "25. दिल्ली NCT हेतु अनु. 239AA और 239AB किस संशोधन से जोड़े गए?", options: ["14वां CA", "27वां CA", "69वां CA (1991)", "74वां CA"], answer: 2, exp: "केंद्र का नियंत्रण: भूमि, पुलिस और लोक व्यवस्था।" },
+            { q: "26. दिल्ली NCT (अनु. 239AA) में कौन-से 3 विषय केंद्र के पास रहते हैं?", options: ["स्वास्थ्य, शिक्षा, सड़कें", "भूमि, पुलिस एवं लोक व्यवस्था", "जल, बिजली, वित्त", "कर, न्यायालय, परिवहन"], answer: 1, exp: "संघ सरकार के अनन्य नियंत्रण में।" },
+            { q: "27. संघ राज्य क्षेत्र अध्यादेश शक्ति (अनु. 239B) किस संशोधन द्वारा जोड़ी गई?", options: ["14वां CA, 1962", "27वां CA, 1971", "69वां CA, 1991", "84वां CA, 2001"], answer: 1, exp: "27वां संविधान संशोधन अधिनियम, 1971।" },
+            { q: "28. 1956 में निरस्त अनुच्छेद 242 मूलतः किससे संबंधित था?", options: ["दिल्ली", "कूर्ग", "गोवा", "पुडुचेरी"], answer: 1, exp: "कूर्ग से संबंधित था।" },
+            { q: "29. छठी अनुसूची (अनु. 244(2)) किन 4 राज्यों (AMTM) को कवर करती है?", options: ["असम, मेघालय, त्रिपुरा, मिज़ोरम", "असम, मणिपुर, त्रिपुरा, मिज़ोरम", "अरुणाचल, मेघालय, त्रिपुरा, मणिपुर", "असम, मेघालय, सिक्किम, नागालैंड"], answer: 0, exp: "स्वायत्त जिला परिषदों (ADC) के माध्यम से प्रशासन।" },
+            { q: "30. अनु. 244A (22वां CA 1969) संसद को किस राज्य में स्वायत्त राज्य बनाने की शक्ति देता है?", options: ["नागालैंड", "मणिपुर", "असम", "त्रिपुरा"], answer: 2, exp: "मेघालय इसी के तहत स्वायत्त राज्य बना और 1972 में पूर्ण राज्य।" }
+        ];
+
+        let quizScore = 0, answered = new Set();
+        function renderQuiz() {
+            quizScore = 0; answered.clear();
+            document.getElementById('quizScoreBadge').textContent = `स्कोर: 0 / ${quizData.length}`;
+            document.getElementById('quizContainer').innerHTML = quizData.map((it, i) => `
+                <div class="bg-cream text-dark p-4 rounded-xl border-2 border-olive flex flex-col justify-between">
+                    <div><p class="font-extrabold text-sm mb-3">${it.q}</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${it.options.map((o, oi) => `<button onclick="checkAns(${i},${oi})" id="q-${i}-opt-${oi}" class="text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-cream hover:bg-gold/40">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}</div></div>
+                    <div id="q-exp-${i}" class="hidden mt-3 p-2.5 rounded-lg bg-dark text-gold text-xs font-semibold">💡 ${it.exp}</div>
+                </div>`).join('');
+        }
+        function checkAns(qi, si) {
+            if (answered.has(qi)) return; answered.add(qi);
+            const ci = quizData[qi].answer;
+            if (si === ci) { quizScore++; document.getElementById('quizScoreBadge').textContent = `स्कोर: ${quizScore} / ${quizData.length}`; }
+            quizData[qi].options.forEach((_, oi) => {
+                const b = document.getElementById(`q-${qi}-opt-${oi}`); b.disabled = true;
+                if (oi === ci) { b.className = "text-left text-xs font-extrabold p-2.5 rounded-lg border-2 border-dark bg-gold text-dark"; b.innerHTML += " ✅"; }
+                else if (oi === si) { b.className = "text-left text-xs font-bold p-2.5 rounded-lg border border-olive bg-dark/20 text-dark line-through"; b.innerHTML += " ❌"; }
+            });
+            document.getElementById(`q-exp-${qi}`).classList.remove('hidden');
+        }
+        function resetQuiz() { renderQuiz(); }
+
+        const STORAGE_KEY = 'polity_emergency_lang_uts_hindi_notes_v1';
+        let studentNotes = [], clickNoteMode = false, currentTargetAnchorId = null, editingNoteId = null, selectedTheme = 'gold', confirmClearTimeout = null;
+        function initializeAnnotatableTargets() {
+            document.querySelectorAll('main .sub-card, main .pol-diagram-card, main section h2').forEach((el, idx) => {
+                if (el.closest('#sec-quiz') || el.closest('#topics-at-a-glance')) return;
+                const aid = 'note-anchor-' + idx; el.setAttribute('data-note-anchor', aid); el.classList.add('note-target-element');
+                if (el.tagName !== 'H2') {
+                    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'quick-add-note-btn no-print'; btn.innerHTML = '+ नोट';
+                    btn.onclick = (e) => { e.stopPropagation(); openNoteEditorForTarget(aid); }; el.appendChild(btn);
+                }
+                el.addEventListener('click', (e) => {
+                    if (!clickNoteMode || e.target.closest('.student-custom-note') || e.target.closest('button') || e.target.closest('a')) return;
+                    e.preventDefault(); e.stopPropagation(); openNoteEditorForTarget(aid);
+                });
+            });
+        }
+        function toggleClickNoteMode() {
+            clickNoteMode = !clickNoteMode;
+            document.body.classList.toggle('click-note-mode-active', clickNoteMode);
+            document.getElementById('clickNoteModeText').textContent = clickNoteMode ? '📝 नोट मोड: ON' : '📝 नोट मोड: OFF';
+            document.getElementById('clickNoteBanner').classList.toggle('hidden', !clickNoteMode);
+            document.getElementById('floatingNoteBtnText').textContent = clickNoteMode ? 'बंद करें' : 'नोट जोड़ें';
+            document.getElementById('noteModeCursorBadge').style.display = clickNoteMode ? 'block' : 'none';
+        }
+        document.addEventListener('mousemove', e => { if (!clickNoteMode) return; const b = document.getElementById('noteModeCursorBadge'); b.style.left = (e.clientX+14)+'px'; b.style.top = (e.clientY+14)+'px'; });
+        function openNoteEditorForTarget(aid, nid = null) {
+            currentTargetAnchorId = aid; editingNoteId = nid;
+            const t = document.querySelector(`[data-note-anchor="${aid}"]`);
+            document.getElementById('noteTargetPreviewText').textContent = t ? `"${t.innerText.replace(/\s+/g,' ').trim().slice(0,100)}..."` : '"सामान्य नोट"';
+            document.getElementById('noteValidationError').classList.add('hidden');
+            const ex = nid ? studentNotes.find(n => n.id === nid) : null;
+            document.getElementById('noteModalTitle').textContent = ex ? 'नोट संपादित करें' : 'नोट जोड़ें';
+            document.getElementById('noteTagInput').value = ex ? ex.tag : '⭐ परीक्षा बिंदु';
+            document.getElementById('noteContentInput').value = ex ? ex.content : '';
+            selectNoteTheme(ex ? ex.theme : 'gold');
+            const m = document.getElementById('noteEditorModal'); m.classList.remove('hidden'); m.classList.add('flex');
+        }
+        function openStandaloneNoteModal() { toggleNotesDrawer(false); openNoteEditorForTarget('note-anchor-0'); }
+        function closeNoteEditorModal() { const m = document.getElementById('noteEditorModal'); m.classList.add('hidden'); m.classList.remove('flex'); currentTargetAnchorId = null; editingNoteId = null; }
+        function selectNoteTheme(t) { selectedTheme = t; ['gold','dark','cream'].forEach(k => document.getElementById('themeBtn-'+k).classList.toggle('opacity-70', k!==t)); }
+        function saveStudentNote() {
+            const tag = document.getElementById('noteTagInput').value.trim() || '📌 नोट';
+            const content = document.getElementById('noteContentInput').value.trim();
+            if (!content) { document.getElementById('noteValidationError').classList.remove('hidden'); return; }
+            const t = document.querySelector(`[data-note-anchor="${currentTargetAnchorId}"]`);
+            const sec = t ? t.closest('section') : null;
+            const sectionTitle = (sec && sec.querySelector('h2')) ? sec.querySelector('h2').innerText.trim() : 'सामान्य';
+            const ts = new Date().toLocaleDateString('hi-IN', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+            if (editingNoteId) { const i = studentNotes.findIndex(n => n.id === editingNoteId); if (i !== -1) Object.assign(studentNotes[i], { tag, content, theme: selectedTheme, timestamp: ts }); }
+            else { studentNotes.push({ id:'snote-'+Date.now(), anchorId:currentTargetAnchorId||'note-anchor-0', sectionTitle, tag, content, theme:selectedTheme, timestamp:ts }); }
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {}
+            renderAllStudentNotes(); closeNoteEditorModal(); if (clickNoteMode) toggleClickNoteMode();
+        }
+        function deleteStudentNote(id) { studentNotes = studentNotes.filter(n => n.id !== id); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(studentNotes)); } catch {} renderAllStudentNotes(); }
+        function renderAllStudentNotes() {
+            document.querySelectorAll('.student-custom-note-wrapper').forEach(el => el.remove());
+            document.getElementById('myNotesCountBadge').textContent = studentNotes.length;
+            studentNotes.forEach(n => {
+                const t = document.querySelector(`[data-note-anchor="${n.anchorId}"]`) || document.querySelector('[data-note-anchor="note-anchor-0"]');
+                if (!t) return;
+                const tc = n.theme==='dark' ? 'student-note-dark' : (n.theme==='cream' ? 'student-note-cream' : 'student-note-gold');
+                const d = document.createElement('div'); d.className = 'student-custom-note-wrapper';
+                d.innerHTML = `<div id="${n.id}" class="student-custom-note ${tc}" onclick="event.stopPropagation()"><div class="flex justify-between gap-2 mb-1 text-[11px] font-bold"><span>${escapeHtml(n.tag)} • ${escapeHtml(n.timestamp)}</span><span><button onclick="openNoteEditorForTarget('${n.anchorId}','${n.id}')">बदलें</button> <button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></span></div><div class="text-xs font-semibold whitespace-pre-line">${escapeHtml(n.content)}</div></div>`;
+                t.appendChild(d);
+            });
+            document.getElementById('drawerNotesList').innerHTML = !studentNotes.length
+                ? `<div class="text-center py-10 sub-card rounded-xl text-xs font-bold text-olive">अभी कोई अतिरिक्त नोट नहीं है।</div>`
+                : studentNotes.map(n => `<div class="sub-card p-3 rounded-xl text-xs space-y-1"><div class="flex justify-between font-bold"><span class="gold-badge px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span><span>${escapeHtml(n.timestamp)}</span></div><p class="font-semibold">${escapeHtml(n.content)}</p><div class="flex justify-between pt-1 border-t border-olive/30 font-bold"><button onclick="toggleNotesDrawer(false);document.getElementById('${n.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">देखें</button><button onclick="deleteStudentNote('${n.id}')">हटाएँ</button></div></div>`).join('');
+        }
+        function toggleNotesDrawer(o) { document.getElementById('myNotesDrawerBackdrop').classList.toggle('hidden', !o); document.getElementById('myNotesDrawer').classList.toggle('translate-x-full', !o); }
+        function exportStudentNotes() {
+            if (!studentNotes.length) return;
+            const txt = studentNotes.map((n,i) => `${i+1}. [${n.tag}] (${n.sectionTitle})\n${n.content}`).join('\n\n---\n\n');
+            const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type:'text/plain;charset=utf-8' })); a.download = 'Emergency_Language_UTs_Hindi_Notes.txt'; document.body.appendChild(a); a.click(); a.remove();
+        }
+        function clearAllStudentNotes() {
+            if (!studentNotes.length) return;
+            const b = document.getElementById('clearAllNotesBtn');
+            if (b.dataset.confirming === 'true') { studentNotes = []; try { localStorage.setItem(STORAGE_KEY, '[]'); } catch {} renderAllStudentNotes(); delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }
+            else { b.dataset.confirming = 'true'; b.textContent = 'पक्का?'; clearTimeout(confirmClearTimeout); confirmClearTimeout = setTimeout(() => { delete b.dataset.confirming; b.innerHTML = '<i class="fa-solid fa-trash-can"></i>'; }, 3000); }
+        }
+        window.onload = () => {
+            renderQuiz();
+            initializeAnnotatableTargets();
+            try { studentNotes = JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); } catch { studentNotes = []; }
+            renderAllStudentNotes();
+            if (window.location.hash) { const target = document.querySelector(window.location.hash); if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }
+        };
+    </script>
+</body>
+</html>
