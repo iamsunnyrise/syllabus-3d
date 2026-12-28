@@ -1202,7 +1202,7 @@ const GA_TOPICS: GaTopic[] = [
       { label: '07. Enforcement & Key Facts', detail: '26 Jan 1950 (1930 Purna Swaraj Day). Early 26 Nov 1949: Art 5–9, 324–329, Provisional Parliament. Original: 395 Art, 8 Sch, 22 Parts. Flag (22 Jul 1947, Pingali Venkayya 3:2), Anthem/Song (24 Jan 1950), Somnath Lahiri (Samyobad), H.M. Seervai, 12 Volumes.' },
       { label: '08. Calligraphers & Female Members', detail: 'English: Prem Bihari Narain Raizada; Hindi: Vasant Krishan Vaidya; Decorated: Nand Lal Bose & Beohar Rammanohar Sinha; Sec: H.V.R. Iyengar; Symbol: Elephant. Women: Rajkumari Amrit Kaur, Sucheta Kripalani, Sarojini Naidu.' }
     ],
-    summaryNote: 'Latest Edition (Pages 2–9): 389 → 299 seats (229E+70N). 8 Major + 13 Minor Committees. 3 Drafts & 3 Readings. 284 signers (15 women), ₹64 Lakhs, 12 Volumes. Flag = 22 Jul 1947 (3:2); Symbol = Elephant.'
+    summaryNote: 'Latest Edition (Pages 2–9): 389 → 299 seats (229E+70N). 8 Major + 13 Minor Committees. 3 Drafts & 3 Readings. 284 signers (15 women), ₹64 Lakhs, 12 Volumes. Flag = 22 Jul 1947 (3:2); Symbol = Elephant. 84 MCQs (64 PYQs + 20 Core).'
   },
   {
     id: 'ga-polity-salient-features-constitution',
