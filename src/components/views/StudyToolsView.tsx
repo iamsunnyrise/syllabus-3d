@@ -1192,6 +1192,7 @@ const GA_TOPICS: GaTopic[] = [
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/making-of-constitution.jpg',
     quizAnchor: '#quick-quiz',
+    practiceHtmlFile: '/study-tools-ga/polity/making-of-constitution-mock/index.html',
     keyPoints: [
       { label: '01. Basics, 4 Govt Forms & Timeline', detail: 'USA Constitution (1787; Ind. 4 Jul 1776). Communist, Oligarchic, Monarchic, Totalitarian. 1928 Nehru Report (Motilal Nehru), 1934 M.N. Roy, 1935 INC demand, 1938 J.L. Nehru adult franchise declaration.' },
       { label: '02. British Offers & Cabinet Mission', detail: 'August Offer (1940), Cripps (1942 — Gandhi: "post-dated cheque on a crashing bank"), Wavell Plan (1945). Cabinet Mission (1946: Pethick-Lawrence, Cripps, Alexander). 389 seats = 296 Elected (292 Gov + 4 CC) + 93 Princely.' },
