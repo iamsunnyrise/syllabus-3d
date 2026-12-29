@@ -1264,6 +1264,7 @@ const GA_TOPICS: GaTopic[] = [
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/union-citizenship.jpg',
     quizAnchor: '#quick-quiz',
+    practiceHtmlFile: '/study-tools-ga/polity/part1-union-mock/index.html',
     keyPoints: [
       { label: '01. Articles 1–4 & 5th/9th/100th CAAs', detail: 'Union of States (no secession; "federation" absent). Art 2 (External) vs Art 3 (Internal; 5th CAA time limit). Art 4(2) Simple Majority. Berubari (1960) → 9th CA; 100th CA (2015): 111 to BD, 51 to India.' },
       { label: '02. Princely States & 1950 Part A–D', detail: '562/565 joined. J&K (26 Oct 1947, Hari Singh), Junagarh (Referendum), Hyderabad (Op POLO, Sept 1948). 1950: Part A (Governors), B (Princely), C (Chief Comm.), D (Andaman & Nicobar).' },
