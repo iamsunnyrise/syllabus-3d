@@ -1240,6 +1240,7 @@ const GA_TOPICS: GaTopic[] = [
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/preamble.jpg',
     quizAnchor: '#quick-quiz',
+    practiceHtmlFile: '/study-tools-ga/polity/preamble-mock/index.html',
     keyPoints: [
       { label: '01. Official Text & w.e.f. 3 Jan 1977', detail: 'Adopted 26 Nov 1949 (Miti Margashirsha Shukla Saptami, Samvat 2006). 42nd CAA 1976 Sec. 2 took effect w.e.f. 3.1.1977. "We the People of India" = source of power.' },
       { label: '02. Origins & 5 Scholar Quotes', detail: 'Concept: USA; Language: Australia; Decorated by Beohar Rammanohar Sinha & Nand Lal Bose. Palkhivala ("ID Card"), Munshi ("Horoscope"), Barker ("Keynote"), Thakur Das ("Jewel Set/Yardstick"), Hidayatullah ("more than a Declaration").' },
