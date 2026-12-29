@@ -21,8 +21,8 @@
   };
 
   var SUMMARY_TEXT = {
-    en: 'Authentic TCS iON style bilingual mock covering Nature & Scholar Views, Articles 39–51 Provisions, Gandhian Classification, Uniform Civil Code (Art 44), Amendments, FR vs DPSP & Fundamental Duties (Art 51A) PYQs from SSC / DP / RRB (Part A: 57 Qs) and UPSC / Defence / CBI / Geo (Part B: 14 Qs).',
-    hi: 'यह TCS iON शैली का द्विभाषी मॉक टेस्ट है जिसमें प्रकृति व विद्वानों के मत, अनुच्छेद 39–51 के प्रावधान, गांधीवादी वर्गीकरण, समान नागरिक संहिता (अनुच्छेद 44), संशोधन, मूल अधिकार बनाम DPSP एवं मूल कर्तव्य (अनुच्छेद 51A) से जुड़े SSC / DP / RRB (भाग A: 57 प्रश्न) तथा UPSC / रक्षा / CBI / Geo (भाग B: 14 प्रश्न) के PYQs शामिल हैं।'
+    en: 'Authentic TCS iON style bilingual mock covering Nature & Scholar Views, Articles 39–51 Provisions, Gandhian Classification, Uniform Civil Code (Art 44), Amendments, FR vs DPSP & Fundamental Duties (Art 51A a–k, Swaran Singh & Verma Committees) PYQs from SSC / DP / RRB (Part A: 81 Qs) and UPSC / Defence / CBI / Geo (Part B: 14 Qs).',
+    hi: 'यह TCS iON शैली का द्विभाषी मॉक टेस्ट है जिसमें प्रकृति व विद्वानों के मत, अनुच्छेद 39–51 के प्रावधान, गांधीवादी वर्गीकरण, समान नागरिक संहिता (अनुच्छेद 44), संशोधन, मूल अधिकार बनाम DPSP एवं मूल कर्तव्य (अनुच्छेद 51A a–k, स्वर्ण सिंह व वर्मा समिति) से जुड़े SSC / DP / RRB (भाग A: 81 प्रश्न) तथा UPSC / रक्षा / CBI / Geo (भाग B: 14 प्रश्न) के PYQs शामिल हैं।'
   };
 
   var LETTERS = ['A', 'B', 'C', 'D'];

@@ -1,5 +1,5 @@
-/* DPSP & Fundamental Duties (Polity Ch 06) — Complete Bilingual PYQ Bank (71 Questions)
- * Part A (Q.1–Q.57): SSC / Delhi Police / RRB NTPC PYQs
+/* DPSP & Fundamental Duties (Polity Ch 06) — Complete Bilingual PYQ Bank (95 Questions)
+ * Part A (A1–A81): SSC / Delhi Police / RRB NTPC PYQs (57 DPSP + 24 Fundamental Duties)
  * Part B (P.01–P.14): UPSC / Defence / CBI / Geoscientist PYQs
  * Classic global script (works offline over file:// with zero build tools).
  */
@@ -18,7 +18,7 @@ window.MOCK_META = {
       "id": "part-a",
       "label": "Part A • SSC / DP / RRB",
       "shortLabel": "Part A: SSC/RRB",
-      "count": 57
+      "count": 81
     },
     {
       "id": "part-b",
@@ -27,7 +27,7 @@ window.MOCK_META = {
       "count": 14
     }
   ],
-  "officialKeyNote": "Part A (Q.1–Q.57): SSC, Delhi Police & RRB NTPC PYQs covering Part IV (Art 36–51), Gandhian principles, UCC (Art 44) & Amendments. Part B (P.01–P.14): UPSC CSE, CDS, CISF AC, CBI & Geoscientist PYQs covering DPSP & Fundamental Duties (Part IV-A, Art 51A). Key fix: Q.54 slide circle wrongly marked B (42nd CAA); verified against official answer table & corrected to A (44th CAA). Cropped option D restored on Q.17 & Q.53; missing Hindi translations added for P.01, P.06, P.10, P.11 & P.13; P.03 footer label fixed (2024→2025) and P.11/P.13 exam typos corrected."
+  "officialKeyNote": "Part A (A1–A81): SSC, Delhi Police & RRB NTPC PYQs covering Part IV DPSP (Art 36–51, Gandhian, UCC Art 44, Amendments: A1–A57) and Part IV-A Fundamental Duties (Art 51A, Committees, Clauses a–k & Enforcement: A58–A81). Part B (P.01–P.14): UPSC CSE, CDS, CISF AC, CBI & Geoscientist PYQs (7 duplicate Part B slides from the FD PDF already present as P.08–P.14 were skipped). Key fixes: Q.54 slide circle wrongly marked B (42nd) → A (44th CAA); FD Q.29 (A79) PDF p.36 wrongly listed C → D (A, B and C); cropped Option D restored on Q.17 & Q.53; missing HI translations added on P.01, P.06, P.10, P.11, P.13; P.03 footer label fixed (2024→2025) and exam typos corrected."
 };
 
 window.MOCK_QUESTIONS = [
@@ -1643,8 +1643,688 @@ window.MOCK_QUESTIONS = [
     "expHi": "काम की न्यायसंगत व मानवीय दशाएँ और प्रसूति सहायता अनुच्छेद 42 में हैं, न कि अनुच्छेद 41 (काम, शिक्षा और लोक सहायता) में।"
   },
   {
-    "id": "B1",
+    "id": "A58",
     "pdfNo": 58,
+    "pdfLabel": "FD Q.8",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (12/03/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Part IV-A of the Constitution of India contains _____________ Articles.",
+    "qHi": "भारतीय संविधान के भाग IV-A में _____________ अनुच्छेद सम्मिलित हैं।",
+    "optionsEn": [
+      "four",
+      "three",
+      "one",
+      "two"
+    ],
+    "optionsHi": [
+      "चार",
+      "तीन",
+      "एक",
+      "दो"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "Part IV-A (added by the 42nd Constitutional Amendment Act, 1976) contains ONLY ONE Article — Article 51A (which currently lists 11 clauses, (a) through (k)).",
+    "expHi": "भाग IV-A (42वें संविधान संशोधन, 1976 द्वारा जोड़ा गया) में केवल एक अनुच्छेद है — अनुच्छेद 51A (जिसमें वर्तमान में 11 उपखंड (a) से (k) तक हैं)।"
+  },
+  {
+    "id": "A59",
+    "pdfNo": 59,
+    "pdfLabel": "FD Q.9",
+    "section": "part-a",
+    "exam": "RRB NTPC 2025",
+    "examMeta": "RRB NTPC Graduation CBT-02 2024 (13 Oct, 2025 Shift 2)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "What was one of the reasons for including Fundamental Duties in the Constitution according to H.R. Gokhale?",
+    "qHi": "एच.आर. गोखले के अनुसार संविधान में मौलिक कर्तव्यों को शामिल करने के कारणों में से एक क्या था?",
+    "optionsEn": [
+      "To create a legal framework for taxes",
+      "To address anti-national activities and subversive agitations",
+      "To enhance the rights of citizens",
+      "To strengthen democracy by balancing rights with duties"
+    ],
+    "optionsHi": [
+      "करों के लिए एक कानूनी ढांचा बनाना",
+      "राष्ट्र-विरोधी गतिविधियों और विध्वंसक आंदोलनों को संबोधित करना",
+      "नागरिकों के अधिकारों को बढ़ाना",
+      "अधिकारों को कर्तव्यों के साथ संतुलित करके लोकतंत्र को मजबूत करना"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs slide, answer key & parliamentary debates",
+    "expEn": "Then Union Law Minister H.R. Gokhale stated during the 42nd Amendment (1976) debate that Fundamental Duties were added to have a sobering effect on those engaged in anti-national, subversive and unconstitutional agitations.",
+    "expHi": "42वें संशोधन (1976) की बहस में तत्कालीन विधि मंत्री एच.आर. गोखले ने कहा था कि मौलिक कर्तव्य राष्ट्र-विरोधी, विध्वंसक व असंवैधानिक आंदोलनों को संबोधित करने के लिए शामिल किए गए थे।"
+  },
+  {
+    "id": "A60",
+    "pdfNo": 60,
+    "pdfLabel": "FD Q.10",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "Delhi Police Constable 2025 (02 Jan, 2026 Shift 2)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "The concept of 'Fundamental Duties' in the Indian Constitution was added during the tenure of which Prime Minister?",
+    "qHi": "भारतीय संविधान में 'मौलिक कर्तव्यों' की अवधारणा किस प्रधानमंत्री के कार्यकाल के दौरान जोड़ी गई थी?",
+    "optionsEn": [
+      "Jawaharlal Nehru",
+      "Lal Bahadur Shastri",
+      "Indira Gandhi",
+      "Morarji Desai"
+    ],
+    "optionsHi": [
+      "जवाहरलाल नेहरू",
+      "लाल बहादुर शास्त्री",
+      "इंदिरा गांधी",
+      "मोरारजी देसाई"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "Fundamental Duties were inserted by the 42nd Constitutional Amendment Act, 1976 during the tenure of Prime Minister Indira Gandhi (on the recommendation of the Swaran Singh Committee).",
+    "expHi": "मौलिक कर्तव्य 42वें संविधान संशोधन अधिनियम, 1976 द्वारा प्रधानमंत्री इंदिरा गांधी के कार्यकाल में जोड़े गए थे।"
+  },
+  {
+    "id": "A61",
+    "pdfNo": 61,
+    "pdfLabel": "FD Q.11",
+    "section": "part-a",
+    "exam": "SSC GD 2026",
+    "examMeta": "SSC GD Exam 2025-26 (27 May, 2026 Shift 2)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Fundamental Duties were added to the Indian Constitution by:",
+    "qHi": "मौलिक कर्तव्यों को भारतीय संविधान में किसके द्वारा जोड़ा गया था?",
+    "optionsEn": [
+      "42nd Amendment",
+      "44th Amendment",
+      "52nd Amendment",
+      "61st Amendment"
+    ],
+    "optionsHi": [
+      "42वां संशोधन",
+      "44वां संशोधन",
+      "52वां संशोधन",
+      "61वां संशोधन"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "42nd Amendment (1976) added Part IV-A (Art 51A) with 10 duties. 44th = Art 38(2)/property; 52nd = 10th Schedule (anti-defection); 61st = voting age 21→18.",
+    "expHi": "42वें संशोधन (1976) ने 10 मूल कर्तव्य जोड़े। 44वां = अनुच्छेद 38(2)/संपत्ति; 52वां = 10वीं अनुसूची (दलबदल); 61वां = मतदान आयु 21→18।"
+  },
+  {
+    "id": "A62",
+    "pdfNo": 62,
+    "pdfLabel": "FD Q.12",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC UG CBT-01 2025-26 (16 Jun, 2026, 12:45 PM - 2:15 PM)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which of the following Articles of the Indian Constitution deals with the Fundamental Duties?",
+    "qHi": "भारतीय संविधान का निम्नलिखित में से कौन-सा अनुच्छेद मौलिक कर्तव्यों से संबंधित है?",
+    "optionsEn": [
+      "Article 50",
+      "Article 52",
+      "Article 51",
+      "Article 51 'A'"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 50",
+      "अनुच्छेद 52",
+      "अनुच्छेद 51",
+      "अनुच्छेद 51 'A'"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "Article 51A (Part IV-A) contains Fundamental Duties. Art 50 = separation of judiciary; Art 51 = international peace; Art 52 = President of India.",
+    "expHi": "अनुच्छेद 51A (भाग IV-A) मौलिक कर्तव्यों से संबंधित है। अनुच्छेद 50 = न्यायपालिका पृथक्करण; 51 = अंतर्राष्ट्रीय शांति; 52 = राष्ट्रपति।"
+  },
+  {
+    "id": "A63",
+    "pdfNo": 63,
+    "pdfLabel": "FD Q.13",
+    "section": "part-a",
+    "exam": "SSC GD 2026",
+    "examMeta": "SSC GD Exam 2025-26 (26 May, 2026 Shift 1)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which Committee recommended Fundamental Duties?",
+    "qHi": "किस समिति ने मौलिक कर्तव्यों की सिफारिश की थी?",
+    "optionsEn": [
+      "Swaran Singh Committee",
+      "Rajamannar Committee",
+      "Sarkaria Committee",
+      "Balwant Rai Mehta Committee"
+    ],
+    "optionsHi": [
+      "स्वर्ण सिंह समिति",
+      "राजमन्नार समिति",
+      "सरकारिया समिति",
+      "बलवंत राय मेहता समिति"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "Swaran Singh Committee (1976) recommended Fundamental Duties. Rajamannar & Sarkaria = Centre-State relations; Balwant Rai Mehta = 3-tier Panchayati Raj.",
+    "expHi": "स्वर्ण सिंह समिति (1976) ने मौलिक कर्तव्यों की सिफारिश की थी। राजमन्नार व सरकारिया = केंद्र-राज्य संबंध; बलवंत राय मेहता = पंचायती राज।"
+  },
+  {
+    "id": "A64",
+    "pdfNo": 64,
+    "pdfLabel": "FD Q.14",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC UG CBT-01 2025-26 (20 Jun, 2026, 9:00 AM - 10:30 AM)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "How many Fundamental Duties were finally included in the Constitution in 1976 (based on committee recommendations)?",
+    "qHi": "1976 में (समिति की अनुशंसा के आधार पर) संविधान में अंततः कितने मौलिक कर्तव्यों को शामिल किया गया था?",
+    "optionsEn": [
+      "Six",
+      "Ten",
+      "Nine",
+      "Seven"
+    ],
+    "optionsHi": [
+      "छह",
+      "दस",
+      "नौ",
+      "सात"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "Although the Swaran Singh Committee suggested 8 duties, the 42nd Amendment Act (1976) finally inserted 10 Fundamental Duties. The 11th [Art 51A(k)] was added by the 86th CAA, 2002.",
+    "expHi": "यद्यपि स्वर्ण सिंह समिति ने 8 कर्तव्य सुझाए थे, 42वें संशोधन (1976) द्वारा अंततः 10 मौलिक कर्तव्य जोड़े गए। 11वाँ [51A(k)] 86वें संशोधन, 2002 से जोड़ा गया।"
+  },
+  {
+    "id": "A65",
+    "pdfNo": 65,
+    "pdfLabel": "FD Q.15",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC UG CBT-01 2025-26 (17 Jun, 2026, 12:45 PM - 2:15 PM)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "When was the Verma Committee Report on Fundamental Duties submitted to the Union Government?",
+    "qHi": "मौलिक कर्तव्यों पर वर्मा समिति की रिपोर्ट केंद्र सरकार को कब सौंपी गई थी?",
+    "optionsEn": [
+      "1999",
+      "1998",
+      "2001",
+      "2000"
+    ],
+    "optionsHi": [
+      "1999",
+      "1998",
+      "2001",
+      "2000"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs slide & answer key",
+    "expEn": "The Justice J.S. Verma Committee on Teaching of Fundamental Duties submitted its report in October 1999, identifying existing legal provisions that operationalise Fundamental Duties (e.g., Prevention of Insults to National Honour Act 1971, Wildlife Act 1972, Forest Conservation Act 1980, Civil Rights Act 1955).",
+    "expHi": "मौलिक कर्तव्यों पर न्यायमूर्ति जे.एस. वर्मा समिति ने अपनी रिपोर्ट 1999 में केंद्र सरकार को सौंपी थी।"
+  },
+  {
+    "id": "A66",
+    "pdfNo": 66,
+    "pdfLabel": "FD Q.16",
+    "section": "part-a",
+    "exam": "SSC MTS 2022",
+    "examMeta": "SSC MTS Exam 2022 (16/06/2023 Shift-01)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which of the following clauses of Article 51A mentions the Fundamental Duty to uphold and protect the 'sovereignty, unity and integrity of India'?",
+    "qHi": "भारतीय संविधान के निम्नलिखित में से किस अनुच्छेद में मौलिक कर्तव्य 'भारत की संप्रभुता, एकता और अखंडता' का उल्लेख है?",
+    "optionsEn": [
+      "Article 51A(b)",
+      "Article 51A(d)",
+      "Article 51A(e)",
+      "Article 51A(c)"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 51A(b)",
+      "अनुच्छेद 51A(d)",
+      "अनुच्छेद 51A(e)",
+      "अनुच्छेद 51A(c)"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "51A(c) = uphold & protect sovereignty, unity and integrity of India. (b) = noble ideals of freedom struggle; (d) = defend country & national service; (e) = harmony & brotherhood.",
+    "expHi": "51A(c) = भारत की संप्रभुता, एकता व अखंडता की रक्षा। (b) = स्वतंत्रता संग्राम के आदर्श; (d) = देश की रक्षा; (e) = समरसता व भ्रातृत्व।"
+  },
+  {
+    "id": "A67",
+    "pdfNo": 67,
+    "pdfLabel": "FD Q.17",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (12/03/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "In which of the following Articles of the Constitution of India is it mentioned that 'it shall be the duty of every citizen of India to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem'?",
+    "qHi": "भारतीय संविधान के निम्नलिखित में से किस अनुच्छेद में यह उल्लिखित है कि 'भारत के प्रत्येक नागरिक का यह कर्तव्य होगा कि वह संविधान का पालन करे तथा उसके आदर्शों, संस्थाओं, राष्ट्रीय ध्वज और राष्ट्रगान का आदर करे'?",
+    "optionsEn": [
+      "51A(f)",
+      "51A(a)",
+      "51A(k)",
+      "51A(j)"
+    ],
+    "optionsHi": [
+      "51A(f)",
+      "51A(a)",
+      "51A(k)",
+      "51A(j)"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "Article 51A(a) is the first Fundamental Duty — abiding by the Constitution and respecting its ideals, institutions, National Flag and National Anthem.",
+    "expHi": "अनुच्छेद 51A(a) प्रथम मौलिक कर्तव्य है — संविधान का पालन तथा आदर्शों, संस्थाओं, राष्ट्रध्वज और राष्ट्रगान का आदर।"
+  },
+  {
+    "id": "A68",
+    "pdfNo": 68,
+    "pdfLabel": "FD Q.18",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (12/01/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "In which of the following Articles of the Constitution of India is it mentioned that 'it shall be the duty of every citizen of India to defend the country and render national service when called upon to do so'?",
+    "qHi": "भारतीय संविधान के निम्नलिखित में से किस अनुच्छेद में यह उल्लेख किया गया है कि 'यह भारत के प्रत्येक नागरिक का कर्तव्य होगा कि वह देश की रक्षा करे और जब उसे ऐसा करने के लिए कहा जाए तो राष्ट्रीय सेवा प्रदान करे'?",
+    "optionsEn": [
+      "51A(i)",
+      "51A(k)",
+      "51A(d)",
+      "51A(j)"
+    ],
+    "optionsHi": [
+      "51A(i)",
+      "51A(k)",
+      "51A(d)",
+      "51A(j)"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs answer key & Constitution",
+    "expEn": "Article 51A(d) directs citizens to defend the country and render national service when called upon to do so.",
+    "expHi": "अनुच्छेद 51A(d) देश की रक्षा करने और आह्वान किए जाने पर राष्ट्र की सेवा करने का कर्तव्य निर्धारित करता है।"
+  },
+  {
+    "id": "A69",
+    "pdfNo": 69,
+    "pdfLabel": "FD Q.19",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/01/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which Article of the Indian Constitution mentions that it shall be the duty of every citizen of India to develop scientific temper?",
+    "qHi": "भारतीय संविधान के किस अनुच्छेद में उल्लेख है कि यह प्रत्येक भारतीय नागरिक का कर्तव्य होगा कि वह वैज्ञानिक दृष्टिकोण विकसित करे?",
+    "optionsEn": [
+      "51A(j)",
+      "51A(k)",
+      "51A(h)",
+      "51A(i)"
+    ],
+    "optionsHi": [
+      "51A(j)",
+      "51A(k)",
+      "51A(h)",
+      "51A(i)"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs answer key & Constitution",
+    "expEn": "Article 51A(h): 'to develop the scientific temper, humanism and the spirit of inquiry and reform.'",
+    "expHi": "अनुच्छेद 51A(h): वैज्ञानिक दृष्टिकोण, मानववाद तथा ज्ञानार्जन और सुधार की भावना का विकास।"
+  },
+  {
+    "id": "A70",
+    "pdfNo": 70,
+    "pdfLabel": "FD Q.20",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/02/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which Article of the Constitution of India mentions that 'it shall be the duty of every citizen of India to promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic and regional or sectional diversities; to renounce practices derogatory to the dignity of women'?",
+    "qHi": "भारतीय संविधान का कौन सा अनुच्छेद यह उल्लेख करता है कि 'यह भारत के प्रत्येक नागरिक का कर्तव्य होगा कि वह भारत के सभी लोगों के बीच धार्मिक, भाषाई और क्षेत्रीय या वर्गगत विविधताओं से परे सद्भाव और सामाजिक भ्रातृत्व की भावना को बढ़ावा दे; महिलाओं की गरिमा के लिए अपमानजनक प्रथाओं का त्याग करे'?",
+    "optionsEn": [
+      "51A(k)",
+      "51A(e)",
+      "51A(d)",
+      "51A(a)"
+    ],
+    "optionsHi": [
+      "51A(k)",
+      "51A(e)",
+      "51A(d)",
+      "51A(a)"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs answer key & Constitution",
+    "expEn": "Article 51A(e) covers harmony, common brotherhood and renouncing practices derogatory to the dignity of women.",
+    "expHi": "अनुच्छेद 51A(e) समरसता, समान भ्रातृत्व और स्त्रियों के सम्मान के विरुद्ध प्रथाओं के त्याग से संबंधित है।"
+  },
+  {
+    "id": "A71",
+    "pdfNo": 71,
+    "pdfLabel": "FD Q.21",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/02/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which Article of the Constitution of India mentions that 'it shall be the duty of every citizen of India to protect and improve the natural environment including forests, lakes, rivers and wild life, and to have compassion for living creatures'?",
+    "qHi": "भारतीय संविधान के किस अनुच्छेद में यह उल्लेख है कि 'यह भारत के प्रत्येक नागरिक का कर्तव्य होगा कि वह वनों, झीलों, नदियों और वन्य जीवन सहित प्राकृतिक पर्यावरण की रक्षा और सुधार करे, और जीवित प्राणियों के प्रति करुणा रखे'?",
+    "optionsEn": [
+      "51A(b)",
+      "51A(j)",
+      "51A(g)",
+      "51A(e)"
+    ],
+    "optionsHi": [
+      "51A(b)",
+      "51A(j)",
+      "51A(g)",
+      "51A(e)"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs answer key & Constitution",
+    "expEn": "Article 51A(g) (7th Fundamental Duty) focuses on protecting the natural environment and showing compassion for living creatures (echoing DPSP Article 48A).",
+    "expHi": "अनुच्छेद 51A(g) (7वाँ मूल कर्तव्य) प्राकृतिक पर्यावरण की रक्षा एवं प्राणीमात्र के प्रति दया से संबंधित है (DPSP अनुच्छेद 48A के अनुरूप)।"
+  },
+  {
+    "id": "A72",
+    "pdfNo": 72,
+    "pdfLabel": "FD Q.22",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/02/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "In which of the following Articles of the Constitution of India is it mentioned that 'it shall be the duty of every citizen of India to value and preserve the rich heritage of our composite culture'?",
+    "qHi": "भारतीय संविधान के निम्नलिखित में से किस अनुच्छेद में यह उल्लेख किया गया है कि 'यह भारत के प्रत्येक नागरिक का कर्तव्य होगा कि वह हमारी समग्र संस्कृति की समृद्ध विरासत का मूल्य और संरक्षण करे'?",
+    "optionsEn": [
+      "51A(f)",
+      "51A(b)",
+      "51A(h)",
+      "51A(m)"
+    ],
+    "optionsHi": [
+      "51A(f)",
+      "51A(b)",
+      "51A(h)",
+      "51A(m)"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs answer key & Constitution",
+    "expEn": "Article 51A(f) directs citizens to value and preserve the rich heritage of India's composite culture.",
+    "expHi": "अनुच्छेद 51A(f) हमारी सामासिक संस्कृति की गौरवशाली परंपरा के महत्व को समझने व परिरक्षित करने का कर्तव्य बताता है।"
+  },
+  {
+    "id": "A73",
+    "pdfNo": 73,
+    "pdfLabel": "FD Q.23",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/03/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "In which of the following Articles of India is it mentioned that 'it shall be the duty of every citizen of India to cherish and follow the noble ideals which inspired our national struggle for freedom'?",
+    "qHi": "भारत के निम्नलिखित में से किस अनुच्छेद में यह उल्लिखित है कि 'यह भारत के प्रत्येक नागरिक का कर्तव्य होगा कि वह उन महान आदर्शों का पालन करे और उनका पोषण करे जिन्होंने हमारे राष्ट्रीय स्वतंत्रता संग्राम को प्रेरित किया था'?",
+    "optionsEn": [
+      "51A(b)",
+      "51A(f)",
+      "51A(a)",
+      "51A(i)"
+    ],
+    "optionsHi": [
+      "51A(b)",
+      "51A(f)",
+      "51A(a)",
+      "51A(i)"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs answer key & Constitution",
+    "expEn": "Article 51A(b) (2nd Fundamental Duty) deals with cherishing and following the noble ideals of the national struggle for freedom.",
+    "expHi": "अनुच्छेद 51A(b) (दूसरा मूल कर्तव्य) राष्ट्रीय स्वतंत्रता संग्राम के उच्च आदर्शों को हृदय में संजोने व पालन करने से संबंधित है।"
+  },
+  {
+    "id": "A74",
+    "pdfNo": 74,
+    "pdfLabel": "FD Q.24",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/02/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Arrange the following Fundamental Duties in sequential order according to their mention in the Constitution of India.",
+    "qHi": "भारतीय संविधान में उल्लिखित क्रम के अनुसार निम्नलिखित मूल कर्तव्यों को क्रमिक क्रम में व्यवस्थित करें।",
+    "statements": [
+      {
+        "en": "A. To abide by the Constitution and respect its ideals and institutions.",
+        "hi": "A. संविधान का पालन करना और इसके आदर्शों और संस्थाओं का सम्मान करना।"
+      },
+      {
+        "en": "B. To uphold and protect the sovereignty, unity and integrity of India.",
+        "hi": "B. भारत की संप्रभुता, एकता और अखंडता को बनाए रखना और उसकी रक्षा करना।"
+      },
+      {
+        "en": "C. To cherish and follow the noble ideals which inspired our national struggle for freedom.",
+        "hi": "C. उन महान आदर्शों का पालन करना और उनका पोषण करना जिन्होंने हमारे राष्ट्रीय स्वतंत्रता संग्राम को प्रेरित किया था।"
+      },
+      {
+        "en": "D. To safeguard public property and to abjure violence.",
+        "hi": "D. सार्वजनिक संपत्ति की रक्षा करना और हिंसा का त्याग करना।"
+      }
+    ],
+    "optionsEn": [
+      "B, A, D, C",
+      "A, D, C, B",
+      "A, C, B, D",
+      "A, B, C, D"
+    ],
+    "optionsHi": [
+      "B, A, D, C",
+      "A, D, C, B",
+      "A, C, B, D",
+      "A, B, C, D"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "Correct order: A = 51A(a), C = 51A(b), B = 51A(c), D = 51A(i) → A, C, B, D.",
+    "expHi": "सही क्रम: A = 51A(a), C = 51A(b), B = 51A(c), D = 51A(i) → A, C, B, D।"
+  },
+  {
+    "id": "A75",
+    "pdfNo": 75,
+    "pdfLabel": "FD Q.25",
+    "section": "part-a",
+    "exam": "RRB NTPC 2025",
+    "examMeta": "RRB NTPC Graduation CBT-01 2024 (20 Jun, 2025 Shift 2)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which Article of the Constitution of India mentions the Fundamental Duty of safeguarding public property and abjuring violence?",
+    "qHi": "भारतीय संविधान का कौन-सा अनुच्छेद सार्वजनिक संपत्ति की रक्षा और हिंसा का त्याग करने के मूल कर्तव्य का उल्लेख करता है?",
+    "optionsEn": [
+      "Article 51A(h)",
+      "Article 51A(i)",
+      "Article 51A(k)",
+      "Article 51A(j)"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 51A(h)",
+      "अनुच्छेद 51A(i)",
+      "अनुच्छेद 51A(k)",
+      "अनुच्छेद 51A(j)"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs answer key & Constitution",
+    "expEn": "Article 51A(i) directs citizens to safeguard public property and abjure violence. (h)=scientific temper; (j)=excellence; (k)=education (6–14 yrs).",
+    "expHi": "अनुच्छेद 51A(i) सार्वजनिक संपत्ति को सुरक्षित रखने और हिंसा से दूर रहने का कर्तव्य बताता है।"
+  },
+  {
+    "id": "A76",
+    "pdfNo": 76,
+    "pdfLabel": "FD Q.26",
+    "section": "part-a",
+    "exam": "SSC CHSL 2025",
+    "examMeta": "SSC CHSL Tier-01 2025 (21 Nov, 2025 Shift 1)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which of the following is NOT a Fundamental Duty mentioned in the Indian Constitution?",
+    "qHi": "निम्नलिखित में से कौन सा भारतीय संविधान में उल्लिखित मौलिक कर्तव्य नहीं है?",
+    "optionsEn": [
+      "To respect ideals of the Constitution",
+      "To respect the National Flag",
+      "To respect the National Anthem",
+      "Separation of judiciary from executive"
+    ],
+    "optionsHi": [
+      "संविधान के आदर्शों का सम्मान करना",
+      "राष्ट्रीय ध्वज का सम्मान करना",
+      "राष्ट्रगान का सम्मान करना",
+      "कार्यपालिका से न्यायपालिका का पृथक्करण"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs answer key & Constitution",
+    "expEn": "Separation of judiciary from executive is a Directive Principle of State Policy under Article 50 (Part IV), NOT a Fundamental Duty. A, B and C all fall under Article 51A(a).",
+    "expHi": "कार्यपालिका से न्यायपालिका का पृथक्करण अनुच्छेद 50 (DPSP, भाग IV) है, मौलिक कर्तव्य नहीं। A, B और C सभी अनुच्छेद 51A(a) में हैं।"
+  },
+  {
+    "id": "A77",
+    "pdfNo": 77,
+    "pdfLabel": "FD Q.27",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC Graduation CBT-01 2025-26 (18 Mar, 2026 Shift 2)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which among the following Fundamental Duties is INCORRECT (unrelated) with respect to the protection and promotion of scientific and cultural values?",
+    "qHi": "निम्नलिखित में से कौन सा मौलिक कर्तव्य वैज्ञानिक और सांस्कृतिक मूल्यों के संरक्षण और संवर्धन से 'असंगत' है?",
+    "optionsEn": [
+      "To develop the scientific temper, humanism and the spirit of inquiry and reform.",
+      "To safeguard public property and to abjure violence.",
+      "To strive towards excellence in all spheres of individual and collective activity.",
+      "To value and preserve the rich heritage of our composite culture."
+    ],
+    "optionsHi": [
+      "वैज्ञानिक स्वभाव, मानवतावाद और जिज्ञासा तथा सुधार की भावना का विकास करना।",
+      "सार्वजनिक संपत्ति की रक्षा करना और हिंसा का त्याग करना।",
+      "व्यक्तिगत और सामूहिक गतिविधियों के सभी क्षेत्रों में उत्कृष्टता की ओर प्रयास करना।",
+      "हमारी विविध संस्कृति की समृद्ध विरासत को महत्व देना और संरक्षित करना।"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "Safeguarding public property and abjuring violence [51A(i)] concerns civic/public order conduct, not scientific or cultural values (unlike 51A(h), 51A(j) and 51A(f)).",
+    "expHi": "सार्वजनिक संपत्ति की रक्षा व हिंसा का त्याग [51A(i)] लोक-व्यवस्था/नागरिक आचरण से संबंधित है, वैज्ञानिक या सांस्कृतिक मूल्यों से नहीं।"
+  },
+  {
+    "id": "A78",
+    "pdfNo": 78,
+    "pdfLabel": "FD Q.28",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2024",
+    "examMeta": "SSC SP 2024 Secondary Level (20 Jun, 2024 Shift 2)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which of the following duties is mentioned as the 11th Fundamental Duty in the Indian Constitution?",
+    "qHi": "निम्नलिखित में से कौन-सा कर्तव्य भारतीय संविधान में 11वें मौलिक कर्तव्य के रूप में उल्लिखित है?",
+    "optionsEn": [
+      "To develop a scientific temper",
+      "To cherish and preserve the rich national heritage of our culture",
+      "To provide opportunities for education to children between 6–14 years of age",
+      "To protect the integrity and unity of India"
+    ],
+    "optionsHi": [
+      "वैज्ञानिक दृष्टिकोण विकसित करना",
+      "हमारी संस्कृति की समृद्ध राष्ट्रीय विरासत को संजोकर रखना और संरक्षित करना",
+      "6–14 वर्ष की आयु के बच्चों को शिक्षा के अवसर प्रदान करना",
+      "भारत की अखंडता एवं एकता की रक्षा करना"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs answer key & Constitution (86th CAA, 2002)",
+    "expEn": "Article 51A(k) — the 11th Fundamental Duty, added by the 86th Constitutional Amendment Act, 2002 — obligates parents/guardians to provide opportunities for education to their child/ward aged 6 to 14 years.",
+    "expHi": "86वें संविधान संशोधन, 2002 द्वारा जोड़ा गया 11वाँ मूल कर्तव्य [अनुच्छेद 51A(k)] माता-पिता/अभिभावकों से 6–14 वर्ष के बच्चों को शिक्षा के अवसर उपलब्ध कराने को कहता है।"
+  },
+  {
+    "id": "A79",
+    "pdfNo": 79,
+    "pdfLabel": "FD Q.29",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (12/02/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which of the following statements is/are correct regarding Fundamental Duties?",
+    "qHi": "मौलिक कर्तव्यों के संबंध में निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?",
+    "statements": [
+      {
+        "en": "A. They serve as a warning against anti-national elements and anti-social activities.",
+        "hi": "A. वे राष्ट्र-विरोधी तत्वों और असामाजिक गतिविधियों के खिलाफ चेतावनी के रूप में कार्य करते हैं।"
+      },
+      {
+        "en": "B. They serve as a source of inspiration for citizens and foster a sense of discipline and commitment among them.",
+        "hi": "B. वे नागरिकों के लिए प्रेरणा के स्रोत के रूप में कार्य करते हैं और उनमें अनुशासन और प्रतिबद्धता की भावना को बढ़ावा देते हैं।"
+      },
+      {
+        "en": "C. There is no legal sanction against violation of fundamental duties.",
+        "hi": "C. मौलिक कर्तव्यों के उल्लंघन के खिलाफ कोई कानूनी प्रतिबंध नहीं है।"
+      }
+    ],
+    "optionsEn": [
+      "Only B and C",
+      "Only A and C",
+      "Only A and B",
+      "A, B and C"
+    ],
+    "optionsHi": [
+      "केवल B और C",
+      "केवल A और C",
+      "केवल A और B",
+      "A, B और C"
+    ],
+    "answer": 3,
+    "keySource": "Factually verified vs slide tick (PDF p.36 typo 'C' corrected to 'D')",
+    "expEn": "ALL THREE statements (A, B and C) are correct: Fundamental Duties warn against anti-national/anti-social activities, inspire civic discipline, and carry no direct constitutional legal sanction (they are non-justiciable, though Parliament can enforce them via separate laws). Note: PDF p.36 answer list mistakenly printed '29 - C'; corrected here to D (matching the slide tick and official constitutional position).",
+    "expHi": "तीनों कथन (A, B और C) सही हैं: मौलिक कर्तव्य राष्ट्र-विरोधी/असामाजिक गतिविधियों के विरुद्ध चेतावनी हैं, अनुशासन व प्रेरणा जगाते हैं तथा इनके उल्लंघन पर कोई प्रत्यक्ष संवैधानिक कानूनी दंड नहीं है (ये अवादयोग्य हैं, यद्यपि संसद अलग कानून बना सकती है)। नोट: PDF p.36 पर गलत उत्तर 'C' छपा था, जिसे सही कर D किया गया है।"
+  },
+  {
+    "id": "A80",
+    "pdfNo": 80,
+    "pdfLabel": "FD Q.30",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/03/2023 Shift-I)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "Which of the following is a violation of the 7th Fundamental Duty related to the environment and wildlife?",
+    "qHi": "निम्नलिखित में से कौन सा पर्यावरण और वन्य जीवन से संबंधित 7वें मौलिक कर्तव्य का उल्लंघन है?",
+    "optionsEn": [
+      "Trafficking of wildlife animals",
+      "Work for the betterment of wildlife",
+      "To prohibit exploitation of protected species",
+      "Avoid pollution of water"
+    ],
+    "optionsHi": [
+      "वन्यजीवों की तस्करी",
+      "वन्यजीवों की बेहतरी के लिए कार्य करना",
+      "संरक्षित प्रजातियों के शोषण को रोकना",
+      "जल प्रदूषण से बचना"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs slide, answer key & Constitution",
+    "expEn": "The 7th Fundamental Duty [Art 51A(g)] mandates protecting forests, lakes, rivers and wildlife and having compassion for living creatures — wildlife trafficking directly violates it (and is punishable under the Wildlife Protection Act, 1972).",
+    "expHi": "7वाँ मूल कर्तव्य [अनुच्छेद 51A(g)] वनों, झीलों, नदियों व वन्यजीवों की रक्षा तथा प्राणीमात्र के प्रति करुणा का निर्देश देता है — वन्यजीव तस्करी इसका सीधा उल्लंघन है।"
+  },
+  {
+    "id": "A81",
+    "pdfNo": 81,
+    "pdfLabel": "FD Q.31",
+    "section": "part-a",
+    "exam": "RRB NTPC 2025",
+    "examMeta": "RRB NTPC UG CBT-01 2024 (01 Sept, 2025 Shift 1)",
+    "topic": "Fundamental Duties (Art 51A)",
+    "qEn": "What is a key obligation of citizens toward fellow citizens and society?",
+    "qHi": "साथी नागरिकों और समाज के प्रति नागरिकों का एक प्रमुख दायित्व क्या है?",
+    "optionsEn": [
+      "Serve in the military automatically and responsibly",
+      "Participate morally and socially, not just legally",
+      "Pay higher taxes than others",
+      "Maintain political silence responsibly"
+    ],
+    "optionsHi": [
+      "स्वतः और जिम्मेदारी से सेना में सेवा करना",
+      "केवल कानूनी रूप से नहीं, नैतिक और सामाजिक रूप से भाग लेना",
+      "दूसरों की तुलना में अधिक करों का भुगतान करना",
+      "जिम्मेदारी से राजनीतिक चुप्पी बनाए रखना"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs answer key & civic ethics",
+    "expEn": "Fundamental Duties embody both moral duties (cherishing ideals of freedom struggle) and civic/social responsibilities — requiring citizens to participate morally and socially, beyond merely obeying laws.",
+    "expHi": "मौलिक कर्तव्य नैतिक व नागरिक दायित्वों को दर्शाते हैं — अर्थात् केवल कानूनी पालन नहीं, बल्कि नैतिक व सामाजिक रूप से सक्रिय भागीदारी।"
+  },
+  {
+    "id": "B1",
+    "pdfNo": 82,
     "pdfLabel": "P.01",
     "section": "part-b",
     "exam": "UPSC Geoscientist 2025",
@@ -1671,7 +2351,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B2",
-    "pdfNo": 59,
+    "pdfNo": 83,
     "pdfLabel": "P.02",
     "section": "part-b",
     "exam": "UPSC CDS-II 2021",
@@ -1698,7 +2378,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B3",
-    "pdfNo": 60,
+    "pdfNo": 84,
     "pdfLabel": "P.03",
     "section": "part-b",
     "exam": "UPSC CISF AC 2025",
@@ -1725,7 +2405,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B4",
-    "pdfNo": 61,
+    "pdfNo": 85,
     "pdfLabel": "P.04",
     "section": "part-b",
     "exam": "UPSC CDS-I 2025",
@@ -1764,7 +2444,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B5",
-    "pdfNo": 62,
+    "pdfNo": 86,
     "pdfLabel": "P.05",
     "section": "part-b",
     "exam": "UPSC CISF AC 2025",
@@ -1803,7 +2483,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B6",
-    "pdfNo": 63,
+    "pdfNo": 87,
     "pdfLabel": "P.06",
     "section": "part-b",
     "exam": "UPSC Geoscientist 2025",
@@ -1830,7 +2510,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B7",
-    "pdfNo": 64,
+    "pdfNo": 88,
     "pdfLabel": "P.07",
     "section": "part-b",
     "exam": "UPSC CSE 2021",
@@ -1857,7 +2537,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B8",
-    "pdfNo": 65,
+    "pdfNo": 89,
     "pdfLabel": "P.08",
     "section": "part-b",
     "exam": "UPSC CDS-I 2023",
@@ -1884,7 +2564,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B9",
-    "pdfNo": 66,
+    "pdfNo": 90,
     "pdfLabel": "P.09",
     "section": "part-b",
     "exam": "UPSC CDS-II 2025",
@@ -1911,7 +2591,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B10",
-    "pdfNo": 67,
+    "pdfNo": 91,
     "pdfLabel": "P.10",
     "section": "part-b",
     "exam": "UPSC Geoscientist 2025",
@@ -1954,7 +2634,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B11",
-    "pdfNo": 68,
+    "pdfNo": 92,
     "pdfLabel": "P.11",
     "section": "part-b",
     "exam": "UPSC Geoscientist 2022",
@@ -1981,7 +2661,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B12",
-    "pdfNo": 69,
+    "pdfNo": 93,
     "pdfLabel": "P.12",
     "section": "part-b",
     "exam": "UPSC CBI 2023",
@@ -2008,7 +2688,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B13",
-    "pdfNo": 70,
+    "pdfNo": 94,
     "pdfLabel": "P.13",
     "section": "part-b",
     "exam": "UPSC Geoscientist 2023",
@@ -2035,7 +2715,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B14",
-    "pdfNo": 71,
+    "pdfNo": 95,
     "pdfLabel": "P.14",
     "section": "part-b",
     "exam": "UPSC CISF AC 2025",
