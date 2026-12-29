@@ -1312,6 +1312,7 @@ const GA_TOPICS: GaTopic[] = [
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/dpsp.jpg',
     quizAnchor: '#quick-quiz',
+    practiceHtmlFile: '/study-tools-ga/polity/dpsp-mock/index.html',
     keyPoints: [
       { label: '01. Features, 6 Quotes & Art 36–38', detail: 'Ireland, non-justiciable Welfare State. Quotes: Austin, Wheare ("manifesto"), K.T. Shah, B.N. Rau, T. Krishnamachari ("dustbin"), L.M. Singhvi ("life-giving"). Art 38(b) 44th CA 1978.' },
       { label: '02. Art 39–41, Oxfam, NALSA & VB-G RAM G', detail: '39 ("LDC goes to PHC"). Oxfam: top 1% >40.5%, bottom 50% = 3%. 39A: Legal Services Act 1987 (Nov 9, 1995 NALSA). 41: VB-G RAM G Act 2025 (Jul 1, 2026; 100→125 days replacing MGNREGA).' },

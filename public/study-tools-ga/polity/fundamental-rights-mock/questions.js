@@ -1,5 +1,5 @@
-/* Fundamental Rights (Polity Ch 05) — Complete Bilingual PYQ Bank (82 Questions)
- * Part A (Q.1–Q.48): SSC / Delhi Police / RRB NTPC PYQs
+/* Fundamental Rights (Polity Ch 05) — Complete Bilingual PYQ Bank (160 Questions)
+ * Part A (A1–A126): SSC / Delhi Police / RRB NTPC PYQs
  * Part B (P.01–P.34): UPSC / Defence / CBI / Geoscientist PYQs
  * Classic global script (works offline over file:// with zero build tools).
  */
@@ -18,7 +18,7 @@ window.MOCK_META = {
       "id": "part-a",
       "label": "Part A • SSC / DP / RRB",
       "shortLabel": "Part A: SSC/RRB",
-      "count": 48
+      "count": 126
     },
     {
       "id": "part-b",
@@ -27,7 +27,7 @@ window.MOCK_META = {
       "count": 34
     }
   ],
-  "officialKeyNote": "Part A (Q.1–Q.48): SSC, Delhi Police & RRB NTPC PYQs covering Basics, Art 12–13 & Art 14–18. Part B (P.01–P.34): UPSC CSE, CDS, NDA, CAPF, CISF AC, CBI & Geoscientist PYQs across Part III. 7 slide tick errors corrected (Q.2→D, Q.3→B, Q.17→D, Q.18→D, Q.24→C, Q.36→D, Q.37→C); cropped D options restored (Q.6, Q.11, Q.18, Q.43); missing HI translations added (P.05, P.20, P.21, P.32, Q.38); typos fixed (NDS→NDA, Q.15 HI, Q.31 HI)."
+  "officialKeyNote": "Part A (A1–A126): SSC, Delhi Police & RRB NTPC PYQs covering complete Part III — Basics, Art 12–13, Equality (14–18), Freedoms (19–22), Exploitation (23–24), Religion & Minorities (25–30), Property (300A), Writs (32) & Arts 33–35 / 24th CAA. Part B (P.01–P.34): UPSC CSE, CDS, NDA, CAPF, CISF AC, CBI & Geoscientist PYQs. Fixes applied: Part-1 slide ticks (Q.2→D, Q.3→B, Q.17→D, Q.18→D, Q.24→C, Q.36→D, Q.37→C), cropped D options restored (Q.6, Q.11, Q.18, Q.43, Q.56), missing HI translations added, blank watermark slides skipped (p.137, p.156), duplicate PDF slide nos. resolved (97*/98*→A99/A100, 108*→A111), A97 verified as Articles 27 & 28, A120 formatted as table, and typos fixed (NDS→NDA, eduction→education, beggar→begar, Same-sex, abrogate)."
 };
 
 window.MOCK_QUESTIONS = [
@@ -1412,8 +1412,2238 @@ window.MOCK_QUESTIONS = [
     "expHi": "अनुच्छेद 18(1) राज्य को सैन्य व शैक्षणिक विशिष्टता के अतिरिक्त कोई अन्य उपाधि प्रदान करने से रोकता है।"
   },
   {
-    "id": "B1",
+    "id": "A49",
     "pdfNo": 49,
+    "pdfLabel": "Q.49",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2026",
+    "examMeta": "SSC Phase-14 (Matriculation) Exam 2026 (24/09/2026, 5:00 PM – 6:00 PM)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which Articles of the Indian Constitution are related to the 'Right to Freedom'?",
+    "qHi": "भारतीय संविधान के कौन-से अनुच्छेद 'स्वतंत्रता के अधिकार' से संबंधित हैं?",
+    "optionsEn": [
+      "Articles 12 to 16",
+      "Articles 14 to 18",
+      "Articles 19 to 22",
+      "Articles 21 to 25"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 12 से 16",
+      "अनुच्छेद 14 से 18",
+      "अनुच्छेद 19 से 22",
+      "अनुच्छेद 21 से 25"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "The Right to Freedom covers Articles 19 to 22 (six freedoms, protection regarding conviction, life & personal liberty, right to education 21A, and arrest/detention safeguards).",
+    "expHi": "स्वतंत्रता का अधिकार अनुच्छेद 19 से 22 तक है। अनुच्छेद 14–18 = समानता का अधिकार।"
+  },
+  {
+    "id": "A50",
+    "pdfNo": 50,
+    "pdfLabel": "Q.50",
+    "section": "part-a",
+    "exam": "SSC GD 2025",
+    "examMeta": "SSC GD Exam 2025 (21/02/2025 Shift-03)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "The Right to Freedom of Speech and Expression is guaranteed by which Article of the Indian Constitution?",
+    "qHi": "भारतीय संविधान के किस अनुच्छेद द्वारा भाषण और अभिव्यक्ति की स्वतंत्रता के अधिकार की गारंटी दी गई है?",
+    "optionsEn": [
+      "Article 25",
+      "Article 141(d)",
+      "Article 19(1)(a)",
+      "Article 21(1)(c)"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 25",
+      "अनुच्छेद 141(d)",
+      "अनुच्छेद 19(1)(a)",
+      "अनुच्छेद 21(1)(c)"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 19(1)(a) guarantees freedom of speech and expression to all citizens, subject to reasonable restrictions under Article 19(2).",
+    "expHi": "अनुच्छेद 19(1)(a) सभी नागरिकों को वाक् एवं अभिव्यक्ति की स्वतंत्रता देता है, जिस पर अनुच्छेद 19(2) के अंतर्गत युक्तियुक्त निर्बंधन हैं।"
+  },
+  {
+    "id": "A51",
+    "pdfNo": 51,
+    "pdfLabel": "Q.51",
+    "section": "part-a",
+    "exam": "SSC GD 2024",
+    "examMeta": "SSC GD Exam 2024 (29/02/2024 Shift-01)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Article 19(1)(b) of the Indian Constitution is related to which of the following?",
+    "qHi": "भारतीय संविधान का अनुच्छेद 19(1)(b) निम्नलिखित में से किससे संबंधित है?",
+    "optionsEn": [
+      "Freedom of speech and expression",
+      "To assemble peaceably and without arms",
+      "To form associations or unions",
+      "To move freely throughout the territory of India"
+    ],
+    "optionsHi": [
+      "वाक् एवं अभिव्यक्ति की स्वतंत्रता",
+      "शांतिपूर्वक और निरायुद्ध सम्मेलन का अधिकार",
+      "संघ या संगठन बनाने का अधिकार",
+      "भारत के क्षेत्र में स्वतंत्र रूप से घूमने का अधिकार"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Art 19(1)(a) = speech & expression; (b) = assemble peaceably & without arms; (c) = form associations/unions/co-op societies; (d) = move freely.",
+    "expHi": "अनुच्छेद 19(1)(a) = अभिव्यक्ति; (b) = शांतिपूर्वक व बिना हथियार सम्मेलन; (c) = संघ/सहकारी समिति; (d) = स्वतंत्र संचरण।"
+  },
+  {
+    "id": "A52",
+    "pdfNo": 52,
+    "pdfLabel": "Q.52",
+    "section": "part-a",
+    "exam": "SSC CHSL 2023",
+    "examMeta": "SSC CHSL Tier-01 2023 (07/08/2023 Shift-03)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following Articles of the Indian Constitution mentions the right to form co-operative societies?",
+    "qHi": "भारतीय संविधान के निम्नलिखित में से किस अनुच्छेद में सहकारी समितियाँ बनाने के अधिकार का उल्लेख है?",
+    "optionsEn": [
+      "19(1)(d)",
+      "19(1)(c)",
+      "19(1)(b)",
+      "19(1)(a)"
+    ],
+    "optionsHi": [
+      "19(1)(d)",
+      "19(1)(c)",
+      "19(1)(b)",
+      "19(1)(a)"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "The 97th Constitutional Amendment Act, 2011 added 'co-operative societies' to Article 19(1)(c) alongside associations and unions.",
+    "expHi": "97वें संविधान संशोधन अधिनियम, 2011 द्वारा अनुच्छेद 19(1)(c) में 'सहकारी समितियाँ' बनाने का अधिकार जोड़ा गया।"
+  },
+  {
+    "id": "A53",
+    "pdfNo": 53,
+    "pdfLabel": "Q.53",
+    "section": "part-a",
+    "exam": "SSC MTS 2023",
+    "examMeta": "SSC MTS Exam 2023 (06/09/2023 Shift-03)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which Clause of Article 19 of the Indian Constitution guarantees the 'right to move freely throughout the territory of India'?",
+    "qHi": "भारतीय संविधान के अनुच्छेद 19 का कौन सा खंड 'भारत के क्षेत्र में स्वतंत्र रूप से घूमने के अधिकार' की गारंटी देता है?",
+    "optionsEn": [
+      "Clause (b)",
+      "Clause (c)",
+      "Clause (d)",
+      "Clause (a)"
+    ],
+    "optionsHi": [
+      "खंड (b)",
+      "खंड (c)",
+      "खंड (d)",
+      "खंड (a)"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 19(1)(d) guarantees free movement throughout India's territory (internal movement; right to travel abroad falls under Article 21).",
+    "expHi": "अनुच्छेद 19(1)(d) भारत के राज्यक्षेत्र में अबाध संचरण की स्वतंत्रता देता है (विदेश यात्रा का अधिकार अनुच्छेद 21 में है)।"
+  },
+  {
+    "id": "A54",
+    "pdfNo": 54,
+    "pdfLabel": "Q.54",
+    "section": "part-a",
+    "exam": "Delhi Police 2020",
+    "examMeta": "SSC DP Constable Exam 2020 (08/12/2020 Shift-02)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Article 19(1)(d) of the Constitution of India deals with the ______.",
+    "qHi": "भारत के संविधान का अनुच्छेद 19(1)(d) ______ से संबंधित है।",
+    "optionsEn": [
+      "right to freedom of speech",
+      "right to assemble peaceably",
+      "right to move freely throughout the territory of India",
+      "right to practice any profession"
+    ],
+    "optionsHi": [
+      "अभिव्यक्ति की स्वतंत्रता का अधिकार",
+      "शांतिपूर्वक एकत्र होने का अधिकार",
+      "भारत के पूरे क्षेत्र में स्वतंत्र रूप से यात्रा करने का अधिकार",
+      "कोई भी पेशा करने का अधिकार"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 19(1)(d) secures freedom to move freely throughout the territory of India.",
+    "expHi": "अनुच्छेद 19(1)(d) भारत के संपूर्ण क्षेत्र में स्वतंत्र रूप से संचरण का अधिकार प्रदान करता है।"
+  },
+  {
+    "id": "A55",
+    "pdfNo": 55,
+    "pdfLabel": "Q.55",
+    "section": "part-a",
+    "exam": "SSC GD 2022",
+    "examMeta": "SSC GD Exam 2022 (07/02/2023 Shift-04)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Under which Article of the Constitution does a citizen have the freedom to practice any profession or occupation?",
+    "qHi": "संविधान के किस अनुच्छेद के तहत किसी नागरिक को कोई भी पेशा या व्यवसाय करने की स्वतंत्रता है?",
+    "optionsEn": [
+      "Article 22(b)",
+      "Article 19(1)(g)",
+      "Article 21(f)",
+      "Article 20(c)"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 22(b)",
+      "अनुच्छेद 19(1)(g)",
+      "अनुच्छेद 21(f)",
+      "अनुच्छेद 20(c)"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 19(1)(g) guarantees the freedom to practise any profession, or to carry on any occupation, trade or business.",
+    "expHi": "अनुच्छेद 19(1)(g) कोई भी वृत्ति, उपजीविका, व्यापार या कारोबार करने की स्वतंत्रता देता है।"
+  },
+  {
+    "id": "A56",
+    "pdfNo": 56,
+    "pdfLabel": "Q.56",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/03/2023 Shift-I)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following is NOT correct about Article 19 of the Indian Constitution?",
+    "qHi": "भारतीय संविधान के अनुच्छेद 19 के बारे में निम्नलिखित में से कौन सा कथन सही नहीं है?",
+    "optionsEn": [
+      "All citizens shall have the right to form associations or unions.",
+      "All citizens shall have the right to assemble peaceably and without arms.",
+      "All citizens shall have the right to move freely outside the territory of India.",
+      "All citizens shall have the right to freedom of speech and expression."
+    ],
+    "optionsHi": [
+      "सभी नागरिकों को संघ या यूनियन बनाने का अधिकार होगा।",
+      "सभी नागरिकों को शांतिपूर्वक और बिना हथियार के एकत्र होने का अधिकार होगा।",
+      "सभी नागरिकों को भारत के क्षेत्र से बाहर स्वतंत्र रूप से घूमने का अधिकार होगा।",
+      "सभी नागरिकों को वाक् एवं अभिव्यक्ति की स्वतंत्रता का अधिकार होगा।"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution (cropped D restored)",
+    "expEn": "Article 19(1)(d) protects free movement THROUGHOUT (inside) the territory of India, NOT outside India (the right to travel abroad is protected under Article 21 per Maneka Gandhi, 1978). Option D was partially cropped on the PDF slide and restored.",
+    "expHi": "अनुच्छेद 19(1)(d) भारत के राज्यक्षेत्र के भीतर घूमने का अधिकार देता है, भारत से बाहर नहीं (विदेश यात्रा अनुच्छेद 21 के तहत है — मेनका गांधी, 1978)।"
+  },
+  {
+    "id": "A57",
+    "pdfNo": 57,
+    "pdfLabel": "Q.57",
+    "section": "part-a",
+    "exam": "SSC Steno 2024",
+    "examMeta": "SSC STENO Exam 2024 (10/12/2024 Shift-01)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Six rights guaranteed by Article 19 can be suspended on the grounds of:",
+    "qHi": "अनुच्छेद 19 द्वारा गारंटीकृत छह अधिकारों को निम्नलिखित आधार पर निलंबित किया जा सकता है:",
+    "statements": [
+      {
+        "en": "1. War",
+        "hi": "1. युद्ध"
+      },
+      {
+        "en": "2. External aggression",
+        "hi": "2. बाहरी आक्रमण"
+      },
+      {
+        "en": "3. Armed rebellion",
+        "hi": "3. सशस्त्र विद्रोह"
+      },
+      {
+        "en": "4. Internal disturbance",
+        "hi": "4. आंतरिक अशांति"
+      }
+    ],
+    "optionsEn": [
+      "4 only",
+      "2 and 3 both",
+      "1 and 2 both",
+      "2, 3 and 4 only"
+    ],
+    "optionsHi": [
+      "केवल 4",
+      "2 और 3 दोनों",
+      "1 और 2 दोनों",
+      "केवल 2, 3 और 4"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Under Article 358 (as amended by the 44th CAA, 1978), Article 19 is automatically suspended ONLY during a National Emergency declared on the grounds of war or external aggression — NOT on armed rebellion.",
+    "expHi": "44वें संशोधन (1978) के बाद अनुच्छेद 358 के तहत अनुच्छेद 19 केवल युद्ध या बाहरी आक्रमण के आधार पर आपातकाल में स्वतः निलंबित होता है, सशस्त्र विद्रोह पर नहीं।"
+  },
+  {
+    "id": "A58",
+    "pdfNo": 58,
+    "pdfLabel": "Q.58",
+    "section": "part-a",
+    "exam": "Delhi Police 2022",
+    "examMeta": "SSC DP HC (Ministerial) Exam 2022 (13 Oct 2022 Shift 3)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which right provides for residing and settling in any part of India?",
+    "qHi": "भारत के किसी भी हिस्से में रहने और बसने का कौन-सा अधिकार प्रदान करता है?",
+    "optionsEn": [
+      "Right to Equality",
+      "Right to Freedom",
+      "Right Against Exploitation",
+      "Cultural and Educational Rights"
+    ],
+    "optionsHi": [
+      "समानता का अधिकार",
+      "स्वतंत्रता का अधिकार",
+      "शोषण के विरुद्ध अधिकार",
+      "सांस्कृतिक और शैक्षिक अधिकार"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 19(1)(e) — under the Right to Freedom — guarantees the right to reside and settle in any part of India.",
+    "expHi": "स्वतंत्रता के अधिकार के तहत अनुच्छेद 19(1)(e) भारत के किसी भी भाग में निवास करने और बसने का अधिकार देता है।"
+  },
+  {
+    "id": "A59",
+    "pdfNo": 59,
+    "pdfLabel": "Q.59",
+    "section": "part-a",
+    "exam": "SSC CHSL 2022",
+    "examMeta": "SSC CHSL Tier-01 2022 (16/03/2023 Shift-01)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which among the following is NOT a type of Right to Freedom in the Indian Constitution?",
+    "qHi": "निम्नलिखित में से कौन-सा भारतीय संविधान में स्वतंत्रता के अधिकार का एक प्रकार नहीं है?",
+    "optionsEn": [
+      "Protection of certain rights regarding freedom of speech, etc.",
+      "Protection of life and personal liberty",
+      "Offences for armed assembly",
+      "Protection in respect of conviction for offences"
+    ],
+    "optionsHi": [
+      "भाषण की स्वतंत्रता, आदि के संबंध में कुछ अधिकारों का संरक्षण",
+      "जीवन और व्यक्तिगत स्वतंत्रता का संरक्षण",
+      "सशस्त्र सभा के लिए अपराध",
+      "अपराधों के लिए दोषसिद्धि के संबंध में संरक्षण"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 19(1)(b) allows assembling WITHOUT arms, not 'offences for armed assembly'. The other three correspond to Articles 19, 21 and 20.",
+    "expHi": "अनुच्छेद 19(1)(b) बिना हथियार शांतिपूर्ण सम्मेलन का अधिकार देता है। अन्य तीनों क्रमशः अनुच्छेद 19, 21 और 20 हैं।"
+  },
+  {
+    "id": "A60",
+    "pdfNo": 60,
+    "pdfLabel": "Q.60",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC UG CBT-02 2025-26 (17 Sep, 2026, 9:30 AM - 11:00 AM)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which Article of the Indian Constitution protects a person from being punished more than once for the same offence?",
+    "qHi": "भारतीय संविधान का कौन-सा अनुच्छेद किसी व्यक्ति को एक ही अपराध के लिए एक बार से अधिक दंडित किए जाने से संरक्षण प्रदान करता है?",
+    "optionsEn": [
+      "Article 18",
+      "Article 19",
+      "Article 21",
+      "Article 20"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 18",
+      "अनुच्छेद 19",
+      "अनुच्छेद 21",
+      "अनुच्छेद 20"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 20(2) embodies protection against double jeopardy (cannot be prosecuted and punished for the same offence more than once).",
+    "expHi": "अनुच्छेद 20(2) दोहरे दंड (double jeopardy) से संरक्षण प्रदान करता है।"
+  },
+  {
+    "id": "A61",
+    "pdfNo": 61,
+    "pdfLabel": "Q.61",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2024",
+    "examMeta": "SSC SP 2024 Matriculation Level (24 Jun, 2024 Shift 1)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following Articles lays down protection from self-incrimination, i.e., protection from being a witness against oneself?",
+    "qHi": "निम्नलिखित में से कौन-सा अनुच्छेद स्व-दोषारोपण से सुरक्षा अर्थात् स्वयं के विरुद्ध गवाह बनने से सुरक्षा प्रदान करता है?",
+    "optionsEn": [
+      "Article 17",
+      "Article 19",
+      "Article 18",
+      "Article 20"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 17",
+      "अनुच्छेद 19",
+      "अनुच्छेद 18",
+      "अनुच्छेद 20"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 20(3) provides: 'No person accused of any offence shall be compelled to be a witness against himself.'",
+    "expHi": "अनुच्छेद 20(3) के अनुसार किसी अपराध के अभियुक्त व्यक्ति को स्वयं अपने विरुद्ध साक्षी होने के लिए बाध्य नहीं किया जाएगा।"
+  },
+  {
+    "id": "A62",
+    "pdfNo": 62,
+    "pdfLabel": "Q.62",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2024",
+    "examMeta": "SSC SP 2024 Graduate Level (26 Jun, 2024 Shift 4)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which Article of the Indian Constitution mentions that 'No person shall be prosecuted and punished for the same offence more than once'?",
+    "qHi": "भारतीय संविधान के किस अनुच्छेद में उल्लेख है कि 'किसी भी व्यक्ति पर एक ही अपराध के लिए एक से अधिक बार मुकदमा नहीं चलाया जाएगा और उसे दंडित नहीं किया जाएगा'?",
+    "optionsEn": [
+      "Article 20(3)",
+      "Article 20(2)",
+      "Article 20(4)",
+      "Article 20(1)"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 20(3)",
+      "अनुच्छेद 20(2)",
+      "अनुच्छेद 20(4)",
+      "अनुच्छेद 20(1)"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 20(1) = ex-post facto laws; 20(2) = double jeopardy; 20(3) = self-incrimination.",
+    "expHi": "अनुच्छेद 20(1) = कार्योत्तर विधि से संरक्षण; 20(2) = दोहरे दंड से संरक्षण; 20(3) = आत्म-अभिशंसन से संरक्षण।"
+  },
+  {
+    "id": "A63",
+    "pdfNo": 63,
+    "pdfLabel": "Q.63",
+    "section": "part-a",
+    "exam": "SSC CHSL 2024",
+    "examMeta": "SSC CHSL Tier-01 2024 (02/07/2024 Shift-01)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which Clause of Article 20 incorporates the doctrine of double jeopardy?",
+    "qHi": "अनुच्छेद 20 का कौन-सा खंड दोहरे परिसंकट के सिद्धांत को शामिल करता है?",
+    "optionsEn": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "optionsHi": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Clause (2) of Article 20 incorporates the protection against double jeopardy (proceedings before a court/judicial tribunal).",
+    "expHi": "अनुच्छेद 20 का खंड (2) दोहरे परिसंकट (double jeopardy) के सिद्धांत को समाहित करता है।"
+  },
+  {
+    "id": "A64",
+    "pdfNo": 64,
+    "pdfLabel": "Q.64",
+    "section": "part-a",
+    "exam": "SSC MTS 2024",
+    "examMeta": "SSC MTS Exam 2024 (08/10/2024 Shift-02)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following Rights is mentioned in Article 21 of the Indian Constitution?",
+    "qHi": "भारतीय संविधान के अनुच्छेद 21 में निम्नलिखित में से कौन सा अधिकार उल्लिखित है?",
+    "optionsEn": [
+      "Right to Freedom: Protection of life and personal liberty",
+      "Right against Exploitation: Prohibition of trafficking in human beings and forced labour",
+      "Right to Equality: Equality before law",
+      "Right to Freedom of Religion: Freedom to manage religious affairs"
+    ],
+    "optionsHi": [
+      "स्वतंत्रता का अधिकार: जीवन और व्यक्तिगत स्वतंत्रता की सुरक्षा",
+      "शोषण के विरुद्ध अधिकार: मानव तस्करी और जबरन श्रम का निषेध",
+      "समानता का अधिकार: कानून के समक्ष समानता",
+      "धार्मिक स्वतंत्रता का अधिकार: धार्मिक मामलों के प्रबंधन की स्वतंत्रता"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 21 protects life and personal liberty except according to procedure established by law. It applies to both citizens and non-citizens.",
+    "expHi": "अनुच्छेद 21 नागरिकों व गैर-नागरिकों दोनों को प्राण और दैहिक स्वतंत्रता का संरक्षण देता है।"
+  },
+  {
+    "id": "A65",
+    "pdfNo": 65,
+    "pdfLabel": "Q.65",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2025",
+    "examMeta": "SSC SP (Graduation) Level 2025 (30 Jul, 2025 Shift 3)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following are included under the scope of Article 21 as interpreted by the Supreme Court?",
+    "qHi": "सर्वोच्च न्यायालय द्वारा व्याख्या के अनुसार, अनुच्छेद 21 के दायरे में निम्नलिखित में से कौन-से शामिल हैं?",
+    "statements": [
+      {
+        "en": "1. Right to sleep",
+        "hi": "1. सोने का अधिकार"
+      },
+      {
+        "en": "2. Right to shelter",
+        "hi": "2. आश्रय का अधिकार"
+      },
+      {
+        "en": "3. Right to reputation",
+        "hi": "3. प्रतिष्ठा का अधिकार"
+      },
+      {
+        "en": "4. Right to die",
+        "hi": "4. मृत्यु का अधिकार"
+      }
+    ],
+    "optionsEn": [
+      "1, 2 and 3 only",
+      "1, 3 and 4 only",
+      "2 and 4 only",
+      "1, 2, 3 and 4"
+    ],
+    "optionsHi": [
+      "केवल 1, 2 और 3",
+      "केवल 1, 3 और 4",
+      "केवल 2 और 4",
+      "1, 2, 3 और 4"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Supreme Court judgments",
+    "expEn": "Right to sleep (In Re Ramlila Maidan, 2012), shelter (Chameli Singh, 1996) and reputation (Subramanian Swamy, 2016) are under Art 21. In Gian Kaur (1996), the SC held 'right to die' is NOT part of Art 21 (only right to die with dignity / passive euthanasia was later recognised in Common Cause, 2018).",
+    "expHi": "सोने (2012), आश्रय (1996) व प्रतिष्ठा (2016) के अधिकार अनुच्छेद 21 में शामिल हैं। ज्ञान कौर वाद (1996) में SC ने स्पष्ट किया कि 'मृत्यु का अधिकार' अनुच्छेद 21 में शामिल नहीं है।"
+  },
+  {
+    "id": "A66",
+    "pdfNo": 66,
+    "pdfLabel": "Q.66",
+    "section": "part-a",
+    "exam": "SSC Steno 2026",
+    "examMeta": "SSC Steno Exam 2026 (12 Sep, 2026 Shift-1)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following statements best describes the legal status and constitutional challenges associated with the Right to Be Forgotten (RTBF) in India?",
+    "qHi": "भारत में भूल जाने के अधिकार (RTBF) से संबंधित विधिक स्थिति और संवैधानिक चुनौतियों का निम्नलिखित में से कौन-सा कथन सर्वोत्तम रूप से वर्णन करता है?",
+    "optionsEn": [
+      "The Right to Be Forgotten is explicitly recognized as a fundamental right under Article 21 by the Supreme Court, granting individuals absolute control to remove any personal information from the internet without restrictions.",
+      "The Right to Be Forgotten is derived from the right to privacy under Article 21 and data protection principles, but it is not absolute and must be balanced against the freedom of speech and the public's right to information under Article 19(1)(a).",
+      "Indian law currently provides a comprehensive statutory framework for RTBF through the Information Technology Act, 2000, which empowers individuals to demand erasure of any online content violating their privacy.",
+      "RTBF applies only to government websites and databases, and private platforms are exempt from any obligation to remove personal data or information upon user request."
+    ],
+    "optionsHi": [
+      "भूल जाने के अधिकार को सर्वोच्च न्यायालय ने अनुच्छेद 21 के तहत पूर्ण मौलिक अधिकार के रूप में मान्यता दी है, जो बिना किसी प्रतिबंध के इंटरनेट से निजी जानकारी हटाने का निरपेक्ष अधिकार देता है।",
+      "भूल जाने का अधिकार अनुच्छेद 21 के तहत निजता के अधिकार और डेटा संरक्षण सिद्धांतों से व्युत्पन्न है, लेकिन यह पूर्ण नहीं है और इसे अनुच्छेद 19(1)(a) के अंतर्गत अभिव्यक्ति की स्वतंत्रता और जनता के सूचना के अधिकार के साथ संतुलित किया जाना चाहिए।",
+      "भारतीय कानून वर्तमान में सूचना प्रौद्योगिकी अधिनियम, 2000 के तहत RTBF के लिए एक व्यापक वैधानिक ढांचा प्रदान करता है।",
+      "RTBF केवल सरकारी वेबसाइटों और डेटाबेस पर लागू होता है; निजी मंचों पर डेटा हटाने की कोई बाध्यता नहीं है।"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution & Puttaswamy jurisprudence",
+    "expEn": "RTBF flows from informational privacy under Article 21 (Puttaswamy, 2017) and erasure rights, yet is NOT absolute — courts balance it against free speech, public interest and the right to know under Article 19(1)(a).",
+    "expHi": "RTBF अनुच्छेद 21 के निजता के अधिकार (पुट्टास्वामी, 2017) से निकलता है, परंतु यह निरपेक्ष नहीं है और इसे अनुच्छेद 19(1)(a) की अभिव्यक्ति व सूचना के अधिकार से संतुलित करना होता है।"
+  },
+  {
+    "id": "A67",
+    "pdfNo": 67,
+    "pdfLabel": "Q.67",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "DP AWO TPO Exam 2025 (20 Jan, 2026 Shift 2)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "In the context of illegal demolition of private property by State authorities, which of the following statements correctly reflects the constitutional and legal position as upheld in recent judgments by the Supreme Court and High Courts of India?",
+    "qHi": "राज्य प्राधिकरणों द्वारा निजी संपत्ति के अवैध ध्वस्तीकरण के संदर्भ में, हाल के सर्वोच्च न्यायालय एवं उच्च न्यायालयों के निर्णयों के आलोक में निम्नलिखित में से कौन-सा कथन संवैधानिक और विधिक स्थिति को सही रूप में प्रस्तुत करता है?",
+    "optionsEn": [
+      "Demolition of private property by municipal authorities is permissible without prior notice if the structure is deemed unauthorized under the local municipal act, as natural justice can be excluded in matters of urban planning enforcement.",
+      "The right to property under Article 300A provides no protection against demolitions carried out under state legislation, as long as public interest is cited, even without following due process.",
+      "Any demolition of private property by state authorities without prior notice and opportunity to be heard is a violation of the rule of law, Article 14, and Article 21, regardless of whether the structure is illegal or not.",
+      "Courts have consistently upheld that demolitions without court approval are valid if the property is on public land, as the doctrine of proportionality does not apply to illegal encroachments."
+    ],
+    "optionsHi": [
+      "यदि किसी ढांचे को अनधिकृत माना गया हो तो नगरपालिका प्राधिकरण पूर्व सूचना दिए बिना ध्वस्तीकरण कर सकता है।",
+      "अनुच्छेद 300A के अंतर्गत संपत्ति का अधिकार ऐसे विध्वंसों के विरुद्ध कोई संरक्षण नहीं देता, भले ही नियत प्रक्रिया का पालन न हुआ हो।",
+      "किसी भी निजी संपत्ति को यदि राज्य प्राधिकरणों द्वारा पूर्व सूचना और सुनवाई के अवसर के बिना गिराया जाता है, तो यह कानून के शासन, अनुच्छेद 14 और अनुच्छेद 21 का उल्लंघन है, चाहे संरचना वैध हो या अवैध।",
+      "न्यायालयों ने बार-बार घोषित किया है कि सार्वजनिक भूमि पर बिना पूर्व सूचना या न्यायालय स्वीकृति के विध्वंस सदैव वैध है।"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs SC ruling (In Re: Directions in the matter of demolition of structures, 2024)",
+    "expEn": "In its 2024 judgment on 'bulldozer justice', the Supreme Court held that demolition without prior show-cause notice and hearing violates the Rule of Law, separation of powers, Article 14, Article 21 (right to shelter) and Article 300A.",
+    "expHi": "सर्वोच्च न्यायालय ने 2024 के अपने ऐतिहासिक निर्णय में कहा कि पूर्व कारण-बताओ सूचना व सुनवाई के अवसर के बिना संपत्ति ध्वस्त करना कानून के शासन, अनुच्छेद 14, 21 व 300A का उल्लंघन है।"
+  },
+  {
+    "id": "A68",
+    "pdfNo": 68,
+    "pdfLabel": "Q.68",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "DP AWO TPO Exam 2025 (20 Jan, 2026 Shift 1)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following statements best captures the distinction between 'Procedure Established by Law' and 'Due Process of Law' in the Indian context, especially after Maneka Gandhi v. Union of India (1978)?",
+    "qHi": "'प्रोसीजर एस्टेब्लिश्ड बाय लॉ' और 'ड्यू प्रोसेस ऑफ लॉ' की अवधारणाओं में अंतर को भारतीय परिप्रेक्ष्य में, विशेषतः मेनका गांधी बनाम भारत संघ (1978) निर्णय के बाद, सबसे सटीक रूप में कौन-सा कथन स्पष्ट करता है?",
+    "optionsEn": [
+      "'Procedure Established by Law' gives the judiciary the power to assess both the fairness and the content of the law.",
+      "'Due Process of Law' requires that any law depriving a person of life or liberty must not only follow proper legal procedure but also be just, fair, and reasonable.",
+      "'Procedure Established by Law' was adopted from the American Constitution, while 'Due Process of Law' is a British doctrine.",
+      "The Indian Constitution explicitly uses the phrase 'Due Process of Law' in Article 21."
+    ],
+    "optionsHi": [
+      "'कानून द्वारा स्थापित प्रक्रिया' न्यायपालिका को कानून की निष्पक्षता और उसकी सामग्री दोनों का मूल्यांकन करने की शक्ति देती है।",
+      "'कानून की उचित प्रक्रिया' (Due Process of Law) के अनुसार किसी व्यक्ति को जीवन या स्वतंत्रता से वंचित करने वाला कोई भी कानून केवल विधिक प्रक्रिया का ही पालन नहीं करे, बल्कि न्यायसंगत, निष्पक्ष और उचित भी होना चाहिए।",
+      "'प्रोसीजर एस्टेब्लिश्ड बाय लॉ' अमेरिकी संविधान से लिया गया, जबकि 'ड्यू प्रोसेस ऑफ लॉ' ब्रिटिश सिद्धांत है।",
+      "भारतीय संविधान के अनुच्छेद 21 में 'कानून की उचित प्रक्रिया' शब्द का स्पष्ट उल्लेख है।"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution & Maneka Gandhi (1978)",
+    "expEn": "Article 21 literally uses 'procedure established by law' (Japanese Constitution origin), while 'due process of law' (US origin) demands laws be just, fair and reasonable — imported substantively into Art 21 by Maneka Gandhi (1978).",
+    "expHi": "अनुच्छेद 21 में शाब्दिक रूप से 'विधि द्वारा स्थापित प्रक्रिया' (जापान से प्रेरित) है, पर मेनका गांधी वाद (1978) ने अमेरिकी 'ड्यू प्रोसेस ऑफ लॉ' (न्यायसंगत, निष्पक्ष व युक्तियुक्त) की भावना को इसमें जोड़ा।"
+  },
+  {
+    "id": "A69",
+    "pdfNo": 69,
+    "pdfLabel": "Q.69",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "DP AWO TPO Exam 2025 (16 Jan, 2026 Shift 1)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following statements best captures the complex challenges of urban inequality and migration in India, especially in the context of informal settlements and access to public services?",
+    "qHi": "भारत में शहरी असमानता और प्रवासन की जटिल चुनौतियों को लेकर, विशेषकर अनौपचारिक बस्तियों और सार्वजनिक सेवाओं तक पहुँच के संदर्भ में, निम्नलिखित में से कौन-सा कथन उपयुक्त है?",
+    "optionsEn": [
+      "The growth of informal settlements in Indian cities is primarily due to voluntary migration motivated by better job prospects, and most migrants enjoy equal access to urban welfare schemes upon arrival.",
+      "Urban migrants, especially those in informal settlements or slums, often face exclusion from welfare schemes due to lack of local residency proof, leading to precarious living conditions despite constitutional guarantees of the right to life and livelihood.",
+      "The Pradhan Mantri Awas Yojana (PMAY) has completely eliminated slums and informal housing in major Indian cities by providing affordable housing to all urban poor migrants.",
+      "State governments have uniformly implemented universal basic services in urban areas, ensuring all migrants and slum dwellers have access to water, sanitation, education, and healthcare without discrimination."
+    ],
+    "optionsHi": [
+      "भारतीय शहरों में अनौपचारिक बस्तियों का विस्तार मुख्यतः बेहतर रोजगार से प्रेरित स्वैच्छिक प्रवास से हुआ है और अधिकांश प्रवासी आगमन के साथ ही कल्याण योजनाओं तक समान पहुँच प्राप्त करते हैं।",
+      "शहरी प्रवासी, विशेष रूप से अनौपचारिक बस्तियों या झुग्गियों में रहने वाले लोग, स्थानीय निवास प्रमाण की कमी के कारण अक्सर कल्याणकारी योजनाओं से वंचित रह जाते हैं, जिससे जीवन और आजीविका के संवैधानिक अधिकारों के बावजूद असुरक्षित जीवन-परिस्थितियाँ बनती हैं।",
+      "प्रधानमंत्री आवास योजना (PMAY) ने भारत के प्रमुख शहरी क्षेत्रों में झुग्गियों को पूरी तरह समाप्त कर दिया है।",
+      "राज्य सरकारों ने सभी प्रवासियों को बिना भेदभाव के जल, स्वच्छता, शिक्षा व स्वास्थ्य की सार्वभौमिक सेवाएँ पूरी तरह सुनिश्चित कर दी हैं।"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs slide & constitutional right to livelihood",
+    "expEn": "Statements A, C and D make false absolutes; B accurately captures how lack of local residency proof excludes urban migrants in informal settlements from welfare entitlements linked to Article 21 (life & livelihood).",
+    "expHi": "कथन A, C और D अतिरंजित हैं; B सटीक रूप से बताता है कि स्थानीय निवास प्रमाण के अभाव में शहरी प्रवासी अनुच्छेद 21 से जुड़े कल्याणकारी लाभों से वंचित रह जाते हैं।"
+  },
+  {
+    "id": "A70",
+    "pdfNo": 70,
+    "pdfLabel": "Q.70",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "DP AWO TPO Exam 2025 (16 Jan, 2026 Shift 2)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following statements best reflects the constitutional and legal challenges in prison reform in India, considering landmark judicial pronouncements and statutory provisions?",
+    "qHi": "भारत में कारागार सुधार से संबंधित संवैधानिक एवं विधिक चुनौतियों को लेकर — विशेष रूप से सर्वोच्च न्यायालय के निर्णयों और वैधानिक प्रावधानों के आलोक में — निम्नलिखित में से कौन-सा कथन सबसे उपयुक्त है?",
+    "optionsEn": [
+      "The Supreme Court has held that prisoners lose all fundamental rights upon incarceration, and prison conditions are governed solely by the Prisons Act, 1894, without constitutional oversight.",
+      "Judicial interventions, such as in D.K. Basu v. State of West Bengal (1997) and Sunil Batra v. Delhi Administration (1978), have established that prisoners retain fundamental rights, including the right to life and dignity under Article 21, mandating humane conditions and reforms.",
+      "The Model Prison Manual, 2016, enacted by Parliament, is a binding statute that mandates all States to implement uniform prison reforms across the country.",
+      "The Constitution explicitly empowers Parliament under Article 39A to legislate on prison reforms, making it a fundamental duty of the State to improve prison conditions within a fixed timeline."
+    ],
+    "optionsHi": [
+      "सर्वोच्च न्यायालय ने माना है कि कैदियों को कारावास के बाद सभी मौलिक अधिकारों से वंचित कर दिया जाता है।",
+      "न्यायिक हस्तक्षेप, जैसे डी.के. बसु बनाम पश्चिम बंगाल राज्य (1997) और सुनील बत्रा बनाम दिल्ली प्रशासन (1978), ने यह स्थापित किया कि कैदियों को अनुच्छेद 21 के तहत जीवन और गरिमा का अधिकार सहित मौलिक अधिकार प्राप्त हैं, और मानवीय परिस्थितियों तथा सुधारों की आवश्यकता अनिवार्य है।",
+      "संसद द्वारा अधिनियमित मॉडल जेल नियमावली, 2016 एक बाध्यकारी कानून है जो सभी राज्यों पर लागू होता है।",
+      "संविधान अनुच्छेद 39A के तहत संसद को कारागार सुधारों पर समयबद्ध कानून बनाने का बाध्यकारी दायित्व देता है।"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs SC rulings",
+    "expEn": "Prisons fall under the State List (Entry 4), and the Model Prison Manual 2016 is advisory. Sunil Batra (1978) and D.K. Basu (1997) established that prisoners do not lose Article 21 rights to life and dignity.",
+    "expHi": "जेल राज्य सूची (प्रविष्टि 4) में हैं और मॉडल जेल मैनुअल 2016 सलाहकारी है। सुनील बत्रा (1978) और डी.के. बसु (1997) ने स्थापित किया कि कैदी अनुच्छेद 21 के तहत जीवन व गरिमा का अधिकार रखते हैं।"
+  },
+  {
+    "id": "A71",
+    "pdfNo": 71,
+    "pdfLabel": "Q.71",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "SSC DP HC (Ministerial) Exam-2025 (09 Jan, 2026 Shift 3)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "In Shayara Bano v. Union of India (2017), the Supreme Court invalidated Talaq-e-Biddat (instant triple talaq). Which statement most accurately reflects the constitutional reasoning of the majority?",
+    "qHi": "वाद शायरा बानो बनाम भारत संघ (2017) में सर्वोच्च न्यायालय द्वारा तलाक-ए-बिद्दत (तीन तलाक) की प्रथा को असंवैधानिक ठहराते हुए, बहुमत द्वारा अपनाए गए संवैधानिक तर्क को कौन-सा कथन सबसे सटीक रूप में दर्शाता है?",
+    "optionsEn": [
+      "The Court unanimously declared Triple Talaq unconstitutional on the grounds that it violates Articles 14, 15, and 21 by being discriminatory and arbitrary against Muslim women.",
+      "The Court held by a 3:2 majority that Talaq-e-Biddat is not an essential religious practice under Article 25, and its arbitrary nature violates Article 14, thereby rendering it unconstitutional.",
+      "The majority held that personal laws are not subject to constitutional scrutiny under Article 13 and that only the legislature can reform religious practices.",
+      "The Court upheld Triple Talaq as constitutionally protected under Article 25, but asked the government to create administrative safeguards."
+    ],
+    "optionsHi": [
+      "सर्वोच्च न्यायालय ने तीन तलाक को सर्वसम्मति से अनुच्छेद 14, 15 और 21 का उल्लंघन मानकर असंवैधानिक घोषित किया।",
+      "न्यायालय ने 3:2 बहुमत से निर्णय दिया कि तलाक-ए-बिद्दत अनुच्छेद 25 के अंतर्गत कोई आवश्यक धार्मिक प्रथा नहीं है, और इसकी मनमानी प्रकृति अनुच्छेद 14 का उल्लंघन करती है, अतः यह असंवैधानिक है।",
+      "बहुमत का मत था कि व्यक्तिगत विधियाँ अनुच्छेद 13 के तहत संवैधानिक परीक्षण के अधीन नहीं हैं।",
+      "न्यायालय ने तीन तलाक को अनुच्छेद 25 के तहत संवैधानिक संरक्षण प्राप्त बताया और केवल प्रशासनिक दिशा-निर्देश मांगे।"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Shayara Bano (2017) 3:2 verdict",
+    "expEn": "It was a 3:2 split verdict (NOT unanimous): Justices Nariman, Lalit and Joseph held instant triple talaq unconstitutional (Justice Joseph on not being an essential religious practice; Justices Nariman & Lalit on manifest arbitrariness under Art 14).",
+    "expHi": "यह 3:2 का बहुमत निर्णय था (सर्वसम्मति से नहीं): न्यायाधीश नरीमन, ललित व जोसेफ ने तत्काल तीन तलाक को अनुच्छेद 25 की आवश्यक धार्मिक प्रथा न होने एवं अनुच्छेद 14 के तहत मनमाना होने के कारण असंवैधानिक ठहराया।"
+  },
+  {
+    "id": "A72",
+    "pdfNo": 72,
+    "pdfLabel": "Q.72",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "SSC DP HC (Ministerial) Exam-2025 (09 Jan, 2026 Shift 1)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following statements best describes the current legal and social status of LGBTQIA+ rights in India, considering landmark Supreme Court rulings and recent legislative efforts?",
+    "qHi": "भारत में LGBTQIA+ समुदाय के अधिकारों की वर्तमान विधिक एवं सामाजिक स्थिति को लेकर, सर्वोच्च न्यायालय के ऐतिहासिक निर्णयों तथा हाल की विधायी पहलों के परिप्रेक्ष्य में, निम्नलिखित में से कौन-सा कथन सही है?",
+    "optionsEn": [
+      "The Supreme Court in Navtej Singh Johar v. Union of India (2018) decriminalized consensual same-sex relations, but same-sex marriage and adoption rights remain unrecognized, with no comprehensive anti-discrimination law in place.",
+      "The Transgender Persons (Protection of Rights) Act, 2019, fully addresses all concerns raised by the LGBTQIA+ community, including self-identification of gender and protection from workplace discrimination.",
+      "The Indian Penal Code still criminalizes consensual homosexual acts under Section 377, despite international pressure and activism.",
+      "Same-sex marriage is legally recognized in India, and the government has passed comprehensive laws granting full inheritance and adoption rights to LGBTQIA+ couples."
+    ],
+    "optionsHi": [
+      "सर्वोच्च न्यायालय ने नवतेज सिंह जोहर बनाम भारत संघ (2018) में सहमति से समलैंगिक संबंधों को अपराध की श्रेणी से बाहर किया, लेकिन समलैंगिक विवाह और गोद लेने के अधिकार अभी भी मान्यता प्राप्त नहीं हैं, और व्यापक भेदभाव-विरोधी कानून मौजूद नहीं है।",
+      "ट्रांसजेंडर व्यक्ति (अधिकारों का संरक्षण) अधिनियम, 2019 LGBTQIA+ समुदाय की सभी चिंताओं को पूरी तरह संबोधित करता है।",
+      "भारतीय दंड संहिता अब भी धारा 377 के अंतर्गत आपसी सहमति से बनाए गए समलैंगिक संबंधों को अपराध की श्रेणी में रखती है।",
+      "भारत में समलैंगिक विवाह को कानूनी मान्यता प्राप्त है और पूर्ण उत्तराधिकार व गोद लेने के अधिकार दिए गए हैं।"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Navtej (2018) & Supriyo (2023) rulings (missing 'Same-' in D restored)",
+    "expEn": "Navtej Singh Johar (2018) read down Section 377 to decriminalize consensual adult same-sex relations. However, in Supriyo v. Union of India (2023), the SC declined to recognize same-sex marriage or joint adoption under the Special Marriage Act.",
+    "expHi": "नवतेज सिंह जोहर (2018) ने धारा 377 में सहमति से समलैंगिक संबंधों को अपराधमुक्त किया, किंतु सुप्रियो बनाम भारत संघ (2023) में SC ने समलैंगिक विवाह व गोद लेने के अधिकार को मान्यता नहीं दी।"
+  },
+  {
+    "id": "A73",
+    "pdfNo": 73,
+    "pdfLabel": "Q.73",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "Delhi Police Constable 2025 (22 Dec, 2025 Shift 1)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "The 'Golden Triangle' in Indian constitutional jurisprudence refers to:",
+    "qHi": "भारतीय संवैधानिक न्यायशास्त्र में 'स्वर्ण त्रिभुज' से तात्पर्य है:",
+    "optionsEn": [
+      "Articles 14, 19, and 21",
+      "Articles 368, 371, and 372",
+      "Articles 32, 136, and 226",
+      "Articles 280, 281, and 282"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 14, 19 और 21",
+      "अनुच्छेद 368, 371 और 372",
+      "अनुच्छेद 32, 136 और 226",
+      "अनुच्छेद 280, 281 और 282"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution & Minerva Mills (1980)",
+    "expEn": "In Maneka Gandhi (1978) and Minerva Mills (1980), the Supreme Court established the interconnected 'Golden Triangle' of Articles 14 (Equality), 19 (Freedoms) and 21 (Life & Personal Liberty).",
+    "expHi": "मेनका गांधी (1978) व मिनर्वा मिल्स (1980) में SC ने अनुच्छेद 14, 19 और 21 के परस्पर संबंध को 'स्वर्ण त्रिभुज' (Golden Triangle) कहा।"
+  },
+  {
+    "id": "A74",
+    "pdfNo": 74,
+    "pdfLabel": "Q.74",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "Delhi Police Constable 2025 (20 Dec, 2025 Shift 3)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "The right to privacy was recognized as a Fundamental Right in:",
+    "qHi": "निजता के अधिकार को ______ में मौलिक अधिकार के रूप में मान्यता दी गई थी —",
+    "optionsEn": [
+      "Minerva Mills v. Union of India",
+      "K.S. Puttaswamy v. Union of India",
+      "ADM Jabalpur v. Shivkant Shukla",
+      "Maneka Gandhi v. Union of India"
+    ],
+    "optionsHi": [
+      "मिनर्वा मिल्स बनाम भारत संघ",
+      "के.एस. पुट्टास्वामी बनाम भारत संघ",
+      "एडीएम जबलपुर बनाम शिवकांत शुक्ला",
+      "मेनका गांधी बनाम भारत संघ"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs SC 9-judge bench (2017)",
+    "expEn": "In K.S. Puttaswamy v. Union of India (2017), a unanimous 9-judge bench affirmed Right to Privacy as an intrinsic part of Article 21 (overruling M.P. Sharma and Kharak Singh).",
+    "expHi": "के.एस. पुट्टास्वामी बनाम भारत संघ (2017) में 9 न्यायाधीशों की सर्वसम्मत पीठ ने निजता के अधिकार को अनुच्छेद 21 का अभिन्न अंग माना।"
+  },
+  {
+    "id": "A75",
+    "pdfNo": 75,
+    "pdfLabel": "Q.75",
+    "section": "part-a",
+    "exam": "SSC CHSL 2024",
+    "examMeta": "SSC CHSL Tier-01 2024 (02/07/2024 Shift-04)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "In which judgement did the Supreme Court extend the scope of Article 21 and observe that 'the Right to Education flows directly from the Right to Life'?",
+    "qHi": "किस फैसले में सर्वोच्च न्यायालय ने अनुच्छेद 21 के दायरे का विस्तार किया और यह देखा कि 'शिक्षा का अधिकार सीधे जीवन के अधिकार से निकलता है'?",
+    "optionsEn": [
+      "Kharak Singh v. State of UP",
+      "Malak Singh v. State of Punjab",
+      "Neerja Choudhari v. State of M.P.",
+      "Mohini Jain v. State of Karnataka"
+    ],
+    "optionsHi": [
+      "खरक सिंह बनाम उत्तर प्रदेश राज्य",
+      "मलक सिंह बनाम पंजाब राज्य",
+      "नीरजा चौधरी बनाम मध्य प्रदेश राज्य",
+      "मोहिनी जैन बनाम कर्नाटक राज्य"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs SC ruling (1992)",
+    "expEn": "In Mohini Jain v. State of Karnataka (1992) (capitation fee case), the SC held Right to Education flows from Article 21 — later refined in Unni Krishnan (1993) to ages 6–14, inspiring Article 21A.",
+    "expHi": "मोहिनी जैन बनाम कर्नाटक राज्य (1992) में SC ने कहा कि शिक्षा का अधिकार अनुच्छेद 21 से निकलता है; आगे उन्नीकृष्णन (1993) ने इसे 6–14 वर्ष तक सीमित किया।"
+  },
+  {
+    "id": "A76",
+    "pdfNo": 76,
+    "pdfLabel": "Q.76",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC Graduation CBT-01 2025-26 (27 Mar, 2026 Shift 1)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Right to free and compulsory education for children aged 6–14 years is provided under which Article?",
+    "qHi": "6–14 वर्ष के बच्चों के लिए मुफ्त और अनिवार्य शिक्षा का अधिकार किस अनुच्छेद के तहत प्रदान किया गया है?",
+    "optionsEn": [
+      "Article 51A(k)",
+      "Article 45",
+      "Article 19",
+      "Article 21A"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 51A(k)",
+      "अनुच्छेद 45",
+      "अनुच्छेद 19",
+      "अनुच्छेद 21A"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 21A (inserted by 86th CAA, 2002; enforced from 1 April 2010 via RTE Act, 2009) makes elementary education for ages 6–14 a Fundamental Right. Art 45 = under 6 (DPSP); Art 51A(k) = parental Fundamental Duty.",
+    "expHi": "अनुच्छेद 21A (86वाँ संशोधन, 2002) 6–14 वर्ष के बच्चों को निःशुल्क व अनिवार्य शिक्षा का मूल अधिकार देता है। अनुच्छेद 45 = 6 वर्ष से कम (DPSP); 51A(k) = अभिभावकों का मूल कर्तव्य।"
+  },
+  {
+    "id": "A77",
+    "pdfNo": 77,
+    "pdfLabel": "Q.77",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "Delhi Police Constable 2025 (29 Dec, 2025 Shift 3)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Right to education was added to our Constitution under which of the following Articles?",
+    "qHi": "हमारे संविधान में शिक्षा का अधिकार निम्नलिखित में से किस अनुच्छेद में जोड़ा गया है?",
+    "optionsEn": [
+      "Art 51",
+      "Art 51A",
+      "Art 21",
+      "Art 21A"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 51",
+      "अनुच्छेद 51A",
+      "अनुच्छेद 21",
+      "अनुच्छेद 21A"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution (typo 'eduction' fixed)",
+    "expEn": "Article 21A was added by the 86th Constitutional Amendment Act, 2002.",
+    "expHi": "अनुच्छेद 21A को 86वें संविधान संशोधन अधिनियम, 2002 द्वारा जोड़ा गया था।"
+  },
+  {
+    "id": "A78",
+    "pdfNo": 78,
+    "pdfLabel": "Q.78",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/03/2023 Shift-I)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Under Article 21A of the Constitution of India, what is the age group of children to be provided with free and compulsory education?",
+    "qHi": "भारत के संविधान के अनुच्छेद 21A के तहत, बच्चों को निःशुल्क और अनिवार्य शिक्षा प्रदान करने की आयु क्या है?",
+    "optionsEn": [
+      "Eight to fourteen years",
+      "Eight to twelve years",
+      "Six to fourteen years",
+      "Ten to fourteen years"
+    ],
+    "optionsHi": [
+      "आठ से चौदह वर्ष",
+      "आठ से बारह वर्ष",
+      "छह से चौदह वर्ष",
+      "दस से चौदह वर्ष"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 21A guarantees free and compulsory education for all children aged 6 to 14 years.",
+    "expHi": "अनुच्छेद 21A के तहत 6 से 14 वर्ष की आयु के बच्चों को निःशुल्क व अनिवार्य शिक्षा प्रदान की जाती है।"
+  },
+  {
+    "id": "A79",
+    "pdfNo": 79,
+    "pdfLabel": "Q.79",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/01/2023 Shift-I)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which of the following Articles was inserted in the Indian Constitution by the Constitution (Eighty-Sixth Amendment) Act, 2002?",
+    "qHi": "निम्नलिखित में से कौन सा अनुच्छेद भारतीय संविधान में संविधान (छियासीवाँ संशोधन) अधिनियम, 2002 द्वारा जोड़ा गया था?",
+    "optionsEn": [
+      "Article 55-A",
+      "Article 21-A",
+      "Article 31-A",
+      "Article 25-A"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 55-A",
+      "अनुच्छेद 21-A",
+      "अनुच्छेद 31-A",
+      "अनुच्छेद 25-A"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "The 86th CAA, 2002 inserted Article 21A (Right to Education), substituted Article 45, and added Article 51A(k).",
+    "expHi": "86वें संविधान संशोधन, 2002 ने अनुच्छेद 21A जोड़ा, अनुच्छेद 45 को प्रतिस्थापित किया और अनुच्छेद 51A(k) जोड़ा।"
+  },
+  {
+    "id": "A80",
+    "pdfNo": 80,
+    "pdfLabel": "Q.80",
+    "section": "part-a",
+    "exam": "Delhi Police 2020",
+    "examMeta": "SSC DP Constable Exam 2020 (01/12/2020 Shift-01)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "In which of the following years was Article 21A inserted in the Constitution of India?",
+    "qHi": "निम्नलिखित में से किस वर्ष में भारत के संविधान में अनुच्छेद 21A को जोड़ा गया था?",
+    "optionsEn": [
+      "2006",
+      "2000",
+      "2004",
+      "2002"
+    ],
+    "optionsHi": [
+      "2006",
+      "2000",
+      "2004",
+      "2002"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 21A was inserted by the 86th Constitutional Amendment Act in 2002 (and implemented via the RTE Act, 2009 from 1 April 2010).",
+    "expHi": "अनुच्छेद 21A वर्ष 2002 में 86वें संविधान संशोधन अधिनियम द्वारा जोड़ा गया (1 अप्रैल 2010 से RTE अधिनियम, 2009 द्वारा लागू)।"
+  },
+  {
+    "id": "A81",
+    "pdfNo": 81,
+    "pdfLabel": "Q.81",
+    "section": "part-a",
+    "exam": "Delhi Police 2022",
+    "examMeta": "Delhi Police AWO TPO Exam 2022 (27 Oct 2022 Shift 2)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Which Article of the Constitution of India grants protection to persons who are arrested or detained?",
+    "qHi": "भारतीय संविधान का कौन-सा अनुच्छेद गिरफ्तार या हिरासत में लिए गए व्यक्तियों को सुरक्षा प्रदान करता है?",
+    "optionsEn": [
+      "Article 23",
+      "Article 20",
+      "Article 22",
+      "Article 21"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 23",
+      "अनुच्छेद 20",
+      "अनुच्छेद 22",
+      "अनुच्छेद 21"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 22 protects persons arrested or detained (both punitive and preventive detention safeguards).",
+    "expHi": "अनुच्छेद 22 कुछ दशाओं में गिरफ्तारी और निरोध से संरक्षण प्रदान करता है।"
+  },
+  {
+    "id": "A82",
+    "pdfNo": 82,
+    "pdfLabel": "Q.82",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "SSC DP HC (Ministerial) Exam-2025 (12 Jan, 2026 Shift 3)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "Regarding the constitutional framework and judicial scrutiny of preventive detention in India, which of the following statements is correct?",
+    "qHi": "भारत में निरोधात्मक हिरासत से संबंधित संवैधानिक प्रावधानों और न्यायिक समीक्षा के परिप्रेक्ष्य में, निम्नलिखित में से कौन-सा कथन सही है?",
+    "optionsEn": [
+      "Preventive detention laws violate Article 21 because they allow detention without trial, and the Supreme Court has consistently struck down all such laws as unconstitutional.",
+      "Article 22(3) mandates that every person detained preventively must be produced before a magistrate within 48 hours, and this is an absolute safeguard irrespective of exceptions.",
+      "The Constitution permits preventive detention under Articles 22(3) to (7), but requires that the detained person must be informed of grounds of detention and allowed to make a representation, and the Supreme Court has upheld these laws subject to procedural safeguards.",
+      "Preventive detention laws require prior approval from the Supreme Court before a person can be detained to prevent future crimes."
+    ],
+    "optionsHi": [
+      "निवारक निरोध कानून अनुच्छेद 21 का उल्लंघन करते हैं और सर्वोच्च न्यायालय ने ऐसे सभी कानूनों को असंवैधानिक करार दिया है।",
+      "अनुच्छेद 22(3) अनिवार्य करता है कि निरोधक रूप से निरुद्ध प्रत्येक व्यक्ति को 48 घंटे के भीतर मजिस्ट्रेट के समक्ष पेश किया जाए।",
+      "संविधान अनुच्छेद 22(3) से (7) के अंतर्गत निवारक निरोध की अनुमति देता है, किंतु इसके लिए आवश्यक है कि निरुद्ध व्यक्ति को निरोध के कारणों की जानकारी दी जाए और उसे अभ्यावेदन प्रस्तुत करने का अवसर दिया जाए। उच्चतम न्यायालय ने इन कानूनों को प्रक्रियात्मक सुरक्षा उपायों के अधीन वैध ठहराया है।",
+      "निवारक निरोध कानूनों के तहत किसी व्यक्ति को हिरासत में लेने से पूर्व उच्चतम न्यायालय की पूर्वानुमति आवश्यक होती है।"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution Art 22(3)–(7)",
+    "expEn": "Articles 22(3)–(7) expressly permit preventive detention while guaranteeing safeguards: communication of grounds, earliest opportunity to make a representation, and Advisory Board review beyond 3 months.",
+    "expHi": "अनुच्छेद 22(3)–(7) निवारक निरोध की अनुमति देते हैं, परंतु निरोध के आधार की सूचना, अभ्यावेदन का अवसर और 3 माह से अधिक हेतु सलाहकार बोर्ड की समीक्षा जैसे सुरक्षा उपाय देते हैं।"
+  },
+  {
+    "id": "A83",
+    "pdfNo": 83,
+    "pdfLabel": "Q.83",
+    "section": "part-a",
+    "exam": "SSC CPO 2024",
+    "examMeta": "SSC CPO Pre 2024 (28/06/2024 Shift-02)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "The Advisory Board under provisions of Article 22 of the Constitution consists of persons who are, or have been, or are qualified to be appointed as __________.",
+    "qHi": "संविधान के अनुच्छेद 22 के प्रावधानों के तहत सलाहकार बोर्ड में ऐसे व्यक्ति शामिल होते हैं जो __________ के रूप में नियुक्त किए गए हैं, रह चुके हैं, या नियुक्त किए जाने के योग्य हैं।",
+    "optionsEn": [
+      "Judges of Lower Court",
+      "Judges of Supreme Court",
+      "Judges of High Court",
+      "Judges of District Court"
+    ],
+    "optionsHi": [
+      "निचली अदालत के न्यायाधीश",
+      "सर्वोच्च न्यायालय के न्यायाधीश",
+      "उच्च न्यायालय के न्यायाधीश",
+      "जिला न्यायालय के न्यायाधीश"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution Art 22(4)(a)",
+    "expEn": "Under Article 22(4)(a), the Advisory Board reviewing preventive detention beyond 3 months must consist of persons who are, have been, or are qualified to be appointed as Judges of a High Court.",
+    "expHi": "अनुच्छेद 22(4)(a) के अनुसार सलाहकार बोर्ड के सदस्य उच्च न्यायालय के न्यायाधीश या इस पद के लिए अर्ह व्यक्ति होते हैं।"
+  },
+  {
+    "id": "A84",
+    "pdfNo": 84,
+    "pdfLabel": "Q.84",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/01/2023 Shift-I)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "What is the time period under Article 22(2) of the Constitution of India for every person arrested and detained in custody to be produced before the nearest magistrate?",
+    "qHi": "भारत के संविधान के अनुच्छेद 22(2) के तहत, गिरफ्तार और हिरासत में रखे गए प्रत्येक व्यक्ति को निकटतम मजिस्ट्रेट के समक्ष कब पेश किया जाना चाहिए?",
+    "optionsEn": [
+      "Within 24 hours",
+      "Within 48 hours",
+      "Within 12 hours",
+      "Within 30 hours"
+    ],
+    "optionsHi": [
+      "24 घंटे के भीतर",
+      "48 घंटे के भीतर",
+      "12 घंटे के भीतर",
+      "30 घंटे के भीतर"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution Art 22(2)",
+    "expEn": "Every arrested person must be produced before the nearest magistrate within 24 hours of arrest, excluding the time necessary for the journey.",
+    "expHi": "गिरफ्तार किए गए प्रत्येक व्यक्ति को यात्रा के समय को छोड़कर 24 घंटे के भीतर निकटतम मजिस्ट्रेट के समक्ष प्रस्तुत किया जाना अनिवार्य है।"
+  },
+  {
+    "id": "A85",
+    "pdfNo": 85,
+    "pdfLabel": "Q.85",
+    "section": "part-a",
+    "exam": "SSC MTS 2022",
+    "examMeta": "SSC MTS Exam 2022 (14/06/2023 Shift-02)",
+    "topic": "Freedom & Personal Liberty (Art 19–22)",
+    "qEn": "In which of the following Articles is 'Protection against arrest and detention' mentioned?",
+    "qHi": "निम्नलिखित में से किस अनुच्छेद में 'गिरफ्तारी और हिरासत से सुरक्षा' का उल्लेख है?",
+    "optionsEn": [
+      "Article 20",
+      "Article 22",
+      "Article 24",
+      "Article 18"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 20",
+      "अनुच्छेद 22",
+      "अनुच्छेद 24",
+      "अनुच्छेद 18"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 22's marginal heading is 'Protection against arrest and detention in certain cases'.",
+    "expHi": "अनुच्छेद 22 का शीर्षक 'कुछ दशाओं में गिरफ्तारी और निरोध से संरक्षण' है।"
+  },
+  {
+    "id": "A86",
+    "pdfNo": 86,
+    "pdfLabel": "Q.86",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (12/01/2023 Shift-I)",
+    "topic": "Exploitation (Art 23–24)",
+    "qEn": "Which of the following Articles are related to Right Against Exploitation?",
+    "qHi": "निम्नलिखित में से कौन-से अनुच्छेद शोषण के विरुद्ध अधिकार से संबंधित हैं?",
+    "optionsEn": [
+      "Articles 28–29",
+      "Articles 23–24",
+      "Articles 31–32",
+      "Articles 25–26"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 28–29",
+      "अनुच्छेद 23–24",
+      "अनुच्छेद 31–32",
+      "अनुच्छेद 25–26"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Articles 23 (human trafficking & forced labour) and 24 (child labour) form the Right Against Exploitation.",
+    "expHi": "अनुच्छेद 23 (मानव तस्करी व बलात् श्रम) और 24 (बाल श्रम) शोषण के विरुद्ध अधिकार के अंतर्गत आते हैं।"
+  },
+  {
+    "id": "A87",
+    "pdfNo": 87,
+    "pdfLabel": "Q.87",
+    "section": "part-a",
+    "exam": "SSC Steno 2026",
+    "examMeta": "SSC Steno Exam 2026 (15 Sep, 2026 Shift-1)",
+    "topic": "Exploitation (Art 23–24)",
+    "qEn": "Which of the following practices is specifically prohibited by Article 23 of the Indian Constitution as a violation of Fundamental Rights?",
+    "qHi": "भारतीय संविधान का अनुच्छेद 23 मौलिक अधिकारों के उल्लंघन के रूप में किस प्रथा पर विशेष रूप से प्रतिबंध लगाता है?",
+    "optionsEn": [
+      "Child labour in hazardous industries",
+      "Begar and human trafficking",
+      "Directive Principles of State Policy",
+      "Preventive detention without trial"
+    ],
+    "optionsHi": [
+      "खतरनाक उद्योगों में बाल श्रम",
+      "बेगार और मानव तस्करी",
+      "राज्य के नीति निदेशक सिद्धांत",
+      "बिना मुकदमे के रोकथामात्मक हिरासत"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution Art 23",
+    "expEn": "Article 23 prohibits traffic in human beings, begar (forced unpaid labour) and other similar forms of forced labour.",
+    "expHi": "अनुच्छेद 23 मानव दुर्व्यापार, बेगार और इसी प्रकार के अन्य बलात् श्रम को प्रतिषिद्ध करता है।"
+  },
+  {
+    "id": "A88",
+    "pdfNo": 88,
+    "pdfLabel": "Q.88",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC Graduation CBT-01 2025-26 (24 Mar, 2026 Shift 2)",
+    "topic": "Exploitation (Art 23–24)",
+    "qEn": "Article 23 specifically prohibits which practice?",
+    "qHi": "अनुच्छेद 23 विशेष रूप से किस प्रथा को प्रतिबंधित करता है?",
+    "optionsEn": [
+      "Compulsory service in the armed forces",
+      "Conferring of titles",
+      "Child employment in hazardous industries",
+      "Trafficking in human beings"
+    ],
+    "optionsHi": [
+      "सशस्त्र बलों में अनिवार्य सेवा",
+      "उपाधियों को प्रदान करना",
+      "खतरनाक उद्योगों में बाल श्रम",
+      "मानव तस्करी"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution Art 23",
+    "expEn": "Article 23 prohibits trafficking in human beings (and begar/forced labour). Compulsory public service is permitted under Art 23(2); titles = Art 18; child labour = Art 24.",
+    "expHi": "अनुच्छेद 23 मानव तस्करी व बलात् श्रम पर रोक लगाता है। सार्वजनिक उद्देश्य हेतु अनिवार्य सेवा अनुच्छेद 23(2) में अनुमत है; उपाधियाँ = 18; बाल श्रम = 24।"
+  },
+  {
+    "id": "A89",
+    "pdfNo": 89,
+    "pdfLabel": "Q.89",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2024",
+    "examMeta": "SSC SP 2024 Graduate Level (24 Jun, 2024 Shift 3)",
+    "topic": "Exploitation (Art 23–24)",
+    "qEn": "Under which Article of the Indian Constitution are traffic in human beings and begar and other forms of forced labour prohibited?",
+    "qHi": "भारतीय संविधान के किस अनुच्छेद में मानव तस्करी, बेगार और अन्य प्रकार के जबरन श्रम को प्रतिबंधित किया गया है?",
+    "optionsEn": [
+      "Article 23",
+      "Article 21",
+      "Article 32",
+      "Article 27"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 23",
+      "अनुच्छेद 21",
+      "अनुच्छेद 32",
+      "अनुच्छेद 27"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution Art 23 (typo 'beggar'→'begar' fixed)",
+    "expEn": "Article 23(1) prohibits traffic in human beings, begar and other similar forms of forced labour. Note: Slide had typo 'beggar' (भिक्षावृत्ति); corrected to 'begar' (बेगार — unpaid forced labour).",
+    "expHi": "अनुच्छेद 23(1) मानव दुर्व्यापार, बेगार और अन्य बलात् श्रम को प्रतिषिद्ध करता है। नोट: स्लाइड में मुद्रण त्रुटि 'beggar/भिक्षावृत्ति' को सुधारकर 'begar/बेगार' किया गया है।"
+  },
+  {
+    "id": "A90",
+    "pdfNo": 90,
+    "pdfLabel": "Q.90",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2026",
+    "examMeta": "SSC Phase-14 (10+2) Exam 2026 (25/09/2026, 1:30 PM – 2:30 PM)",
+    "topic": "Exploitation (Art 23–24)",
+    "qEn": "The 'Child Labour (Prohibition and Regulation) Act, 1986' prohibits the employment of children below the age of _______ in hazardous occupations.",
+    "qHi": "'बाल श्रम (निषेध एवं विनियमन) अधिनियम, 1986' _______ वर्ष से कम आयु के बच्चों को खतरनाक व्यवसायों में नियोजित करने पर प्रतिबंध लगाता है।",
+    "optionsEn": [
+      "12 years",
+      "14 years",
+      "16 years",
+      "8 years"
+    ],
+    "optionsHi": [
+      "12 वर्ष",
+      "14 वर्ष",
+      "16 वर्ष",
+      "8 वर्ष"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution Art 24 & Act 1986",
+    "expEn": "Consistent with Article 24, the 1986 Act prohibits employing children below 14 years of age (the 2016 Amendment further prohibits all child employment below 14 and hazardous employment of adolescents aged 14–18).",
+    "expHi": "अनुच्छेद 24 के अनुरूप 1986 का अधिनियम 14 वर्ष से कम आयु के बच्चों के नियोजन पर रोक लगाता है (2016 के संशोधन ने इसे और व्यापक बनाया)।"
+  },
+  {
+    "id": "A91",
+    "pdfNo": 91,
+    "pdfLabel": "Q.91",
+    "section": "part-a",
+    "exam": "SSC Steno 2024",
+    "examMeta": "SSC STENO Exam 2024 (11/12/2024 Shift-01)",
+    "topic": "Exploitation (Art 23–24)",
+    "qEn": "Which of the following Articles prohibits employment of children under 14 years of age in factories?",
+    "qHi": "निम्नलिखित में से कौन सा अनुच्छेद 14 वर्ष से कम आयु के बच्चों को कारखानों में रोजगार पर प्रतिबंध लगाता है?",
+    "optionsEn": [
+      "Article 25",
+      "Article 24",
+      "Article 27",
+      "Article 26"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 25",
+      "अनुच्छेद 24",
+      "अनुच्छेद 27",
+      "अनुच्छेद 26"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution Art 24",
+    "expEn": "Article 24 prohibits employing any child below 14 years in any factory, mine or other hazardous employment.",
+    "expHi": "अनुच्छेद 24 किसी भी कारखाने, खान या अन्य खतरनाक काम में 14 वर्ष से कम आयु के बालकों के नियोजन पर प्रतिबंध लगाता है।"
+  },
+  {
+    "id": "A92",
+    "pdfNo": 92,
+    "pdfLabel": "Q.92",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2026",
+    "examMeta": "SSC Phase-14 (Matriculation) Exam 2026 (22/09/2026, 5:00 PM – 6:00 PM)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which Articles of the Indian Constitution are related to the 'Right to Freedom of Religion'?",
+    "qHi": "भारतीय संविधान के कौन-से अनुच्छेद 'धर्म की स्वतंत्रता के अधिकार' से संबंधित हैं?",
+    "optionsEn": [
+      "Articles 12 to 16",
+      "Articles 14 to 18",
+      "Articles 21 to 25",
+      "Articles 25 to 28"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 12 से 16",
+      "अनुच्छेद 14 से 18",
+      "अनुच्छेद 21 से 25",
+      "अनुच्छेद 25 से 28"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Articles 25 to 28 guarantee the Right to Freedom of Religion (conscience/practice, managing religious affairs, tax freedom, and religious instruction limits).",
+    "expHi": "अनुच्छेद 25 से 28 धर्म की स्वतंत्रता के अधिकार से संबंधित हैं।"
+  },
+  {
+    "id": "A93",
+    "pdfNo": 93,
+    "pdfLabel": "Q.93",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC Graduation CBT-01 2025-26 (17 Mar, 2026 Shift 2)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Article 25 of the Indian Constitution primarily guarantees which of the following rights?",
+    "qHi": "भारतीय संविधान का अनुच्छेद 25 मुख्य रूप से निम्नलिखित में से किस अधिकार की गारंटी देता है?",
+    "optionsEn": [
+      "Freedom of religion",
+      "Cultural and educational rights",
+      "Right to constitutional remedies",
+      "Right to equality before law"
+    ],
+    "optionsHi": [
+      "धर्म की स्वतंत्रता",
+      "सांस्कृतिक और शैक्षिक अधिकार",
+      "संवैधानिक उपचारों का अधिकार",
+      "कानून के समक्ष समानता का अधिकार"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 25 guarantees freedom of conscience and free profession, practice and propagation of religion (subject to public order, morality and health).",
+    "expHi": "अनुच्छेद 25 लोक व्यवस्था, सदाचार व स्वास्थ्य के अधीन अंतःकरण की स्वतंत्रता तथा धर्म को मानने, आचरण और प्रचार की स्वतंत्रता देता है।"
+  },
+  {
+    "id": "A94",
+    "pdfNo": 94,
+    "pdfLabel": "Q.94",
+    "section": "part-a",
+    "exam": "SSC CHSL 2025",
+    "examMeta": "SSC CHSL Tier-01 2025 (26 Nov, 2025 Shift 1)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which of the following is NOT covered under Article 25 of the Indian Constitution?",
+    "qHi": "निम्नलिखित में से कौन भारतीय संविधान के अनुच्छेद 25 के अंतर्गत नहीं आता है?",
+    "optionsEn": [
+      "Freedom of Conscience",
+      "Right to profess and practice religion",
+      "Right to propagate religion",
+      "Right to religious conversion"
+    ],
+    "optionsHi": [
+      "अंतःकरण की स्वतंत्रता",
+      "धर्म को अबाध रूप से मानने व आचरण का अधिकार",
+      "धर्म का प्रचार करने का अधिकार",
+      "धर्म परिवर्तन (धर्मांतरण) का अधिकार"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Rev. Stainislaus v. State of MP (1977)",
+    "expEn": "In Rev. Stainislaus v. State of Madhya Pradesh (1977), the SC held that 'propagate' under Art 25 does NOT include a Fundamental Right to convert another person to one's own religion.",
+    "expHi": "रेव. स्टेनिस्लॉस बनाम मध्य प्रदेश राज्य (1977) में SC ने स्पष्ट किया कि अनुच्छेद 25 के तहत 'प्रचार' में किसी अन्य का धर्म परिवर्तन कराने का मौलिक अधिकार शामिल नहीं है।"
+  },
+  {
+    "id": "A95",
+    "pdfNo": 95,
+    "pdfLabel": "Q.95",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2024",
+    "examMeta": "SSC SP 2024 Graduate Level (20 Jun, 2024 Shift 3)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which Article of the Indian Constitution mentions that every religious denomination or section shall have the right to own and acquire movable and immovable property?",
+    "qHi": "भारतीय संविधान के किस अनुच्छेद में उल्लेख है कि प्रत्येक धार्मिक संप्रदाय या वर्ग को चल और अचल संपत्ति का स्वामित्व और अधिग्रहण का अधिकार होगा?",
+    "optionsEn": [
+      "Article 26(c)",
+      "Article 26(d)",
+      "Article 26(b)",
+      "Article 26(a)"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 26(c)",
+      "अनुच्छेद 26(d)",
+      "अनुच्छेद 26(b)",
+      "अनुच्छेद 26(a)"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution Art 26",
+    "expEn": "Art 26(a) = establish institutions; (b) = manage own affairs; (c) = own & acquire movable/immovable property; (d) = administer property per law.",
+    "expHi": "अनुच्छेद 26(a) = संस्थाओं की स्थापना; (b) = धार्मिक कार्यों का प्रबंधन; (c) = जंगम व स्थावर संपत्ति का स्वामित्व/अर्जन; (d) = विधि के अनुसार प्रशासन।"
+  },
+  {
+    "id": "A96",
+    "pdfNo": 96,
+    "pdfLabel": "Q.96",
+    "section": "part-a",
+    "exam": "SSC GD 2026",
+    "examMeta": "SSC GD Exam 2025-26 (29 May, 2026 Shift 1)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which of the following statements regarding the Indian Constitution is correct?",
+    "qHi": "भारतीय संविधान के संदर्भ में निम्नलिखित में से कौन सा कथन सही है?",
+    "statements": [
+      {
+        "en": "I. Article 27 is related with Freedom as to payment of taxes for promotion of any particular religion.",
+        "hi": "I. अनुच्छेद 27 किसी विशिष्ट धर्म की अभिवृद्धि के लिए करों के संदाय के बारे में स्वतंत्रता से संबंधित है।"
+      },
+      {
+        "en": "II. Article 28 is related with Prohibition of traffic in human beings and forced labour.",
+        "hi": "II. अनुच्छेद 28 मानव के दुर्व्यापार और बलात् श्रम का प्रतिषेध से संबंधित है।"
+      }
+    ],
+    "optionsEn": [
+      "Only I",
+      "Only II",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "optionsHi": [
+      "केवल I",
+      "केवल II",
+      "I तथा II दोनों",
+      "ना तो I तथा ना ही II"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Statement I is correct (Art 27). Statement II is wrong: Article 28 concerns religious instruction in educational institutions; traffic in human beings & forced labour is Article 23.",
+    "expHi": "कथन I सही है (अनुच्छेद 27)। कथन II गलत है: अनुच्छेद 28 शिक्षण संस्थानों में धार्मिक शिक्षा से संबंधित है; मानव दुर्व्यापार व बलात् श्रम अनुच्छेद 23 में है।"
+  },
+  {
+    "id": "A97",
+    "pdfNo": 97,
+    "pdfLabel": "Q.97",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/01/2023 Shift-I)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Freedom of Conscience provided in Article 25 of the Constitution of India is strengthened by which of the following two Articles?",
+    "qHi": "भारतीय संविधान के अनुच्छेद 25 में दिए गए अंतःकरण की स्वतंत्रता को निम्नलिखित में से किन दो अनुच्छेदों द्वारा मजबूत किया गया है?",
+    "optionsEn": [
+      "Articles 27 and 28",
+      "Articles 27 and 29",
+      "Articles 26 and 28",
+      "Articles 24 and 28"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 27 और 28",
+      "अनुच्छेद 27 और 29",
+      "अनुच्छेद 26 और 28",
+      "अनुच्छेद 24 और 28"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs official DP Constable key",
+    "expEn": "Articles 27 (no tax compulsion to promote a particular religion) and 28 (freedom from compulsory religious instruction in state-funded schools) reinforce individual freedom of conscience guaranteed by Article 25 (whereas Article 26 protects collective rights of religious denominations).",
+    "expHi": "अनुच्छेद 27 (किसी धर्म के संवर्धन हेतु कर से मुक्ति) और 28 (राज्य-पोषित संस्थानों में धार्मिक शिक्षा से स्वतंत्रता) अनुच्छेद 25 की व्यक्तिगत अंतःकरण की स्वतंत्रता को मजबूत करते हैं (जबकि अनुच्छेद 26 सामूहिक संप्रदाय के अधिकारों से संबंधित है)।"
+  },
+  {
+    "id": "A98",
+    "pdfNo": 98,
+    "pdfLabel": "Q.98",
+    "section": "part-a",
+    "exam": "SSC CHSL 2023",
+    "examMeta": "SSC CHSL Tier-01 2023 (04/08/2023 Shift-01)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which of the following statements is FALSE about the Right to Freedom of Religion mentioned in the Indian Constitution?",
+    "qHi": "भारतीय संविधान में उल्लिखित धार्मिक स्वतंत्रता के अधिकार के बारे में निम्नलिखित में से कौन सा कथन असत्य है?",
+    "optionsEn": [
+      "It provides freedom to manage religious affairs.",
+      "It provides freedom of worship.",
+      "It is mentioned in Articles 25 to 28.",
+      "It mentions that the State has its own religion."
+    ],
+    "optionsHi": [
+      "यह धार्मिक मामलों के प्रबंधन की स्वतंत्रता प्रदान करता है।",
+      "यह पूजा की स्वतंत्रता प्रदान करता है।",
+      "इसका उल्लेख अनुच्छेद 25 से 28 तक है।",
+      "इसमें उल्लेख है कि राज्य का अपना धर्म है।"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution",
+    "expEn": "India is a secular State — it has NO official/state religion.",
+    "expHi": "भारत एक पंथनिरपेक्ष राज्य है — राज्य का कोई अपना धर्म नहीं होता।"
+  },
+  {
+    "id": "A99",
+    "pdfNo": 99,
+    "pdfLabel": "Q.97*",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2025",
+    "examMeta": "SSC SP Matriculation Level 2025 (25 Jul, 2025 Shift 1)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which constitutional Article ensures the protection of the cultural and educational rights of minorities?",
+    "qHi": "अल्पसंख्यकों के सांस्कृतिक एवं शैक्षिक अधिकारों की सुरक्षा भारतीय संविधान के किस अनुच्छेद द्वारा सुनिश्चित की गई है?",
+    "optionsEn": [
+      "Article 29",
+      "Article 32",
+      "Article 15",
+      "Article 25"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 29",
+      "अनुच्छेद 32",
+      "अनुच्छेद 15",
+      "अनुच्छेद 25"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution (PDF duplicate no. 97 assigned A99)",
+    "expEn": "Article 29 protects the interests of any section of citizens having a distinct language, script or culture (and prevents denial of admission into state-aided educational institutions on specified grounds).",
+    "expHi": "अनुच्छेद 29 अपनी विशिष्ट भाषा, लिपि या संस्कृति रखने वाले नागरिकों के वर्ग के संरक्षण को सुनिश्चित करता है। (नोट: PDF में क्रमांक 97 दोबारा मुद्रित था; इसे A99 के रूप में जोड़ा गया है।)"
+  },
+  {
+    "id": "A100",
+    "pdfNo": 100,
+    "pdfLabel": "Q.98*",
+    "section": "part-a",
+    "exam": "SSC MTS 2024",
+    "examMeta": "SSC MTS Exam 2024 (09/10/2024 Shift-03)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which Fundamental Right guarantees protection of interests of minorities in the matter of their language, script or culture?",
+    "qHi": "कौन सा मौलिक अधिकार अल्पसंख्यकों की भाषा, लिपि या संस्कृति के हितों की सुरक्षा की गारंटी देता है?",
+    "optionsEn": [
+      "Right to Equality",
+      "Cultural and Educational Rights",
+      "Right to Freedom",
+      "Right against Exploitation"
+    ],
+    "optionsHi": [
+      "समानता का अधिकार",
+      "सांस्कृतिक और शैक्षिक अधिकार",
+      "स्वतंत्रता का अधिकार",
+      "शोषण के विरुद्ध अधिकार"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution (PDF duplicate no. 98 assigned A100)",
+    "expEn": "Cultural and Educational Rights (Articles 29 and 30) protect language, script, culture and minority educational institutions.",
+    "expHi": "सांस्कृतिक और शैक्षिक अधिकार (अनुच्छेद 29 व 30) भाषा, लिपि, संस्कृति एवं अल्पसंख्यक शिक्षण संस्थानों का संरक्षण करते हैं।"
+  },
+  {
+    "id": "A101",
+    "pdfNo": 101,
+    "pdfLabel": "Q.99",
+    "section": "part-a",
+    "exam": "SSC GD 2026",
+    "examMeta": "SSC GD Exam 2025-26 (30 May, 2026 Shift 3)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which Fundamental Right Article protects the rights of minorities to establish educational institutions?",
+    "qHi": "कौन सा अनुच्छेद अल्पसंख्यकों को शैक्षणिक संस्थान स्थापित करने के अधिकार की रक्षा करता है?",
+    "optionsEn": [
+      "Article 25",
+      "Article 28",
+      "Article 29",
+      "Article 30"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 25",
+      "अनुच्छेद 28",
+      "अनुच्छेद 29",
+      "अनुच्छेद 30"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution Art 30",
+    "expEn": "Article 30(1) gives all religious and linguistic minorities the right to establish and administer educational institutions of their choice.",
+    "expHi": "अनुच्छेद 30(1) सभी धार्मिक और भाषाई अल्पसंख्यकों को अपनी पसंद के शिक्षण संस्थान स्थापित व प्रशासित करने का अधिकार देता है।"
+  },
+  {
+    "id": "A102",
+    "pdfNo": 102,
+    "pdfLabel": "Q.100",
+    "section": "part-a",
+    "exam": "SSC CHSL 2025",
+    "examMeta": "SSC CHSL Tier-01 2025 (27 Nov, 2025 Shift 2)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which of the following Articles of the Indian Constitution is related with the right of minorities to establish and administer educational institutions?",
+    "qHi": "भारतीय संविधान का निम्नलिखित में से कौन सा अनुच्छेद शिक्षा संस्थाओं की स्थापना और प्रशासन करने का अल्पसंख्यक वर्गों का अधिकार से संबंधित है?",
+    "optionsEn": [
+      "Article 28",
+      "Article 24",
+      "Article 30",
+      "Article 29"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 28",
+      "अनुच्छेद 24",
+      "अनुच्छेद 30",
+      "अनुच्छेद 29"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution Art 30",
+    "expEn": "Article 30 specifically secures minority institutions' right to be established and administered.",
+    "expHi": "अनुच्छेद 30 अल्पसंख्यक वर्गों को शिक्षण संस्थाओं की स्थापना और प्रशासन का अधिकार प्रदान करता है।"
+  },
+  {
+    "id": "A103",
+    "pdfNo": 103,
+    "pdfLabel": "Q.101",
+    "section": "part-a",
+    "exam": "Delhi Police 2023",
+    "examMeta": "SSC DP Constable Exam 2023 (11/02/2023 Shift-I)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which of the following Articles provides minorities the right to establish and administer educational institutions of their choice?",
+    "qHi": "निम्नलिखित में से कौन सा अनुच्छेद अल्पसंख्यकों को अपनी पसंद के शैक्षणिक संस्थान स्थापित करने और उनका प्रशासन करने का अधिकार प्रदान करता है?",
+    "optionsEn": [
+      "Article 31",
+      "Article 30",
+      "Article 29",
+      "Article 28"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 31",
+      "अनुच्छेद 30",
+      "अनुच्छेद 29",
+      "अनुच्छेद 28"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution Art 30",
+    "expEn": "Article 30 grants this right to both religious and linguistic minorities (note: Article 30 applies to citizens only).",
+    "expHi": "अनुच्छेद 30 धार्मिक एवं भाषाई अल्पसंख्यकों को अपनी पसंद के शिक्षण संस्थान स्थापित व प्रशासित करने का अधिकार देता है।"
+  },
+  {
+    "id": "A104",
+    "pdfNo": 104,
+    "pdfLabel": "Q.102",
+    "section": "part-a",
+    "exam": "SSC CHSL 2025",
+    "examMeta": "SSC CHSL Tier-01 2025 (30 Nov, 2025 Shift 3)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which of the following statements is correct regarding the Fundamental Rights given in the Indian Constitution?",
+    "qHi": "भारतीय संविधान में दिए गए मूल अधिकारों के संदर्भ में निम्नलिखित में से कौन सा कथन सही है?",
+    "statements": [
+      {
+        "en": "I. Article 30 is related with Abolition of titles.",
+        "hi": "I. अनुच्छेद 30 उपाधियों का अंत से संबंधित है।"
+      },
+      {
+        "en": "II. Article 22 is related with Prohibition of employment of children in factories, etc.",
+        "hi": "II. अनुच्छेद 22 कारखानों आदि में बालकों के नियोजन का प्रतिषेध से संबंधित है।"
+      }
+    ],
+    "optionsEn": [
+      "Only I",
+      "Only II",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "optionsHi": [
+      "केवल I",
+      "केवल II",
+      "I और II दोनों",
+      "न तो I न ही II"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Both are wrong: Abolition of titles is Article 18 (Art 30 = minority institutions), and prohibition of child labour is Article 24 (Art 22 = arrest & detention safeguards).",
+    "expHi": "दोनों गलत हैं: उपाधियों का अंत अनुच्छेद 18 में (30 = अल्पसंख्यक संस्थान) और बाल श्रम निषेध अनुच्छेद 24 में (22 = गिरफ्तारी व निरोध संरक्षण) है।"
+  },
+  {
+    "id": "A105",
+    "pdfNo": 105,
+    "pdfLabel": "Q.103",
+    "section": "part-a",
+    "exam": "SSC GD 2026",
+    "examMeta": "SSC GD Exam 2025-26 (30 May, 2026 Shift 3)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which Fundamental Right was removed from the Constitution?",
+    "qHi": "संविधान से किस मौलिक अधिकार को हटा दिया गया था?",
+    "optionsEn": [
+      "Right to Education",
+      "Right to Property",
+      "Right to Freedom of Religion",
+      "Right to Equality"
+    ],
+    "optionsHi": [
+      "शिक्षा का अधिकार",
+      "संपत्ति का अधिकार",
+      "धार्मिक स्वतंत्रता का अधिकार",
+      "समानता का अधिकार"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution (44th CAA, 1978)",
+    "expEn": "The Right to Property [Articles 19(1)(f) and 31] was removed from Part III by the 44th Constitutional Amendment Act, 1978, reducing Fundamental Rights from 7 to 6.",
+    "expHi": "44वें संविधान संशोधन अधिनियम, 1978 द्वारा संपत्ति के अधिकार [अनुच्छेद 19(1)(f) व 31] को भाग III से हटा दिया गया, जिससे मौलिक अधिकार 7 से 6 रह गए।"
+  },
+  {
+    "id": "A106",
+    "pdfNo": 106,
+    "pdfLabel": "Q.104",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC Graduation CBT-01 2025-26 (27 Mar, 2026 Shift 1)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "The Right to Property was removed from Part III of the Indian Constitution and added to _____.",
+    "qHi": "संपत्ति के अधिकार को भारतीय संविधान के भाग III से हटाकर _____ में जोड़ा गया था।",
+    "optionsEn": [
+      "Part XII",
+      "Part X",
+      "Part XIII",
+      "Part XI"
+    ],
+    "optionsHi": [
+      "भाग XII",
+      "भाग X",
+      "भाग XIII",
+      "भाग XI"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution Art 300A",
+    "expEn": "It was relocated as Article 300A in Chapter IV of Part XII (Finance, Property, Contracts and Suits).",
+    "expHi": "इसे भाग XII के अध्याय IV में अनुच्छेद 300A के अंतर्गत जोड़ा गया था।"
+  },
+  {
+    "id": "A107",
+    "pdfNo": 107,
+    "pdfLabel": "Q.105",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "Delhi Police Constable 2025 (20 Dec, 2025 Shift 3)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which of the following constitutional amendments removed the Right to Property from Part III?",
+    "qHi": "निम्नलिखित में से किस संवैधानिक संशोधन ने भाग III से संपत्ति के अधिकार को हटा दिया?",
+    "optionsEn": [
+      "42nd Amendment",
+      "44th Amendment",
+      "52nd Amendment",
+      "59th Amendment"
+    ],
+    "optionsHi": [
+      "42वां संशोधन",
+      "44वां संशोधन",
+      "52वां संशोधन",
+      "59वां संशोधन"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "The 44th Constitutional Amendment Act, 1978 removed Right to Property from Part III and created Article 300A.",
+    "expHi": "44वें संविधान संशोधन अधिनियम, 1978 ने संपत्ति के अधिकार को भाग III से हटाकर अनुच्छेद 300A में रखा।"
+  },
+  {
+    "id": "A108",
+    "pdfNo": 108,
+    "pdfLabel": "Q.106",
+    "section": "part-a",
+    "exam": "SSC CGL 2025",
+    "examMeta": "SSC CGL 2025 Tier-01 (12 Sept, 2025 Shift 1)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "Which of the following most accurately describes the legal character of the Right to Property under Article 300A of the Indian Constitution?",
+    "qHi": "निम्नलिखित में से कौन-सा कथन भारतीय संविधान के अनुच्छेद 300A के तहत संपत्ति के अधिकार के कानूनी चरित्र का सबसे सटीक वर्णन करता है?",
+    "optionsEn": [
+      "It is a fundamental right that guarantees compensation for all property acquisitions.",
+      "It allows the State to deprive a person of property by any law, even without due process.",
+      "It is a constitutional legal right that permits deprivation only by authority of law.",
+      "It permits citizens to claim property protection under Article 32 before the Supreme Court."
+    ],
+    "optionsHi": [
+      "यह एक मौलिक अधिकार है जो सभी संपत्ति अधिग्रहण के लिए मुआवजे की गारंटी देता है।",
+      "यह राज्य को बिना किसी उचित प्रक्रिया के भी किसी व्यक्ति को संपत्ति से वंचित करने की अनुमति देता है।",
+      "यह एक संवैधानिक कानूनी अधिकार है जो केवल कानून के प्राधिकार द्वारा ही वंचित करने की अनुमति देता है।",
+      "यह नागरिकों को अनुच्छेद 32 के अंतर्गत सर्वोच्च न्यायालय में संपत्ति संरक्षण का दावा करने की अनुमति देता है।"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution Art 300A",
+    "expEn": "Article 300A declares: 'No person shall be deprived of his property save by authority of law.' It is a constitutional/legal right (enforceable under Art 226/civil courts, NOT Art 32).",
+    "expHi": "अनुच्छेद 300A एक संवैधानिक/कानूनी अधिकार है: किसी व्यक्ति को विधि के प्राधिकार से ही संपत्ति से वंचित किया जा सकता है (अनुच्छेद 32 से नहीं, बल्कि अनुच्छेद 226/दीवानी न्यायालय से प्रवर्तनीय)।"
+  },
+  {
+    "id": "A109",
+    "pdfNo": 109,
+    "pdfLabel": "Q.107",
+    "section": "part-a",
+    "exam": "SSC CPO 2023",
+    "examMeta": "SSC CPO Pre 2023 (03/10/2023 Shift-03)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "In which year did the 44th Amendment remove the Right to Property from the list of Fundamental Rights?",
+    "qHi": "44वें संशोधन द्वारा किस वर्ष संपत्ति के अधिकार को मौलिक अधिकारों की सूची से हटा दिया गया?",
+    "optionsEn": [
+      "1975",
+      "1978",
+      "1981",
+      "1973"
+    ],
+    "optionsHi": [
+      "1975",
+      "1978",
+      "1981",
+      "1973"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Enacted in 1978 (44th Constitutional Amendment Act, 1978; Art 300A came into force on 20 June 1979).",
+    "expHi": "44वाँ संविधान संशोधन अधिनियम 1978 में पारित हुआ (अनुच्छेद 300A 20 जून 1979 से प्रभावी हुआ)।"
+  },
+  {
+    "id": "A110",
+    "pdfNo": 110,
+    "pdfLabel": "Q.108",
+    "section": "part-a",
+    "exam": "SSC CHSL 2022",
+    "examMeta": "SSC CHSL Tier-01 2022 (16/03/2023 Shift-01)",
+    "topic": "Property, Cases & Religion (Art 25–30/300A)",
+    "qEn": "The Article related to compulsory acquisition of property has now been omitted from the Indian Constitution. What is the number of this Article?",
+    "qHi": "संपत्ति के अनिवार्य अधिग्रहण से संबंधित अनुच्छेद को अब भारतीय संविधान से हटा दिया गया है। इस अनुच्छेद की संख्या क्या है?",
+    "optionsEn": [
+      "31D",
+      "31",
+      "31B",
+      "31A"
+    ],
+    "optionsHi": [
+      "31D",
+      "31",
+      "31B",
+      "31A"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 31 (compulsory acquisition of property) was omitted by the 44th CAA, 1978. Articles 31A, 31B and 31C still remain in the Constitution (31D was omitted earlier by 43rd CAA, 1977).",
+    "expHi": "अनुच्छेद 31 (संपत्ति का अनिवार्य अर्जन) को 44वें संशोधन (1978) द्वारा हटाया गया। अनुच्छेद 31A, 31B और 31C अभी भी हैं।"
+  },
+  {
+    "id": "A111",
+    "pdfNo": 111,
+    "pdfLabel": "Q.108*",
+    "section": "part-a",
+    "exam": "SSC GD 2026",
+    "examMeta": "SSC GD Exam 2025-26 (27 May, 2026 Shift 2)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "Article 32 of the Indian Constitution is related with which of the following?",
+    "qHi": "भारतीय संविधान का अनुच्छेद 32 निम्नलिखित में से किससे संबंधित है?",
+    "optionsEn": [
+      "Validation of certain Acts and Regulations",
+      "Freedom to manage religious affairs",
+      "Remedies for enforcement of rights conferred by this Part",
+      "Protection of interests of minorities"
+    ],
+    "optionsHi": [
+      "कुछ अधिनियमों और विनियमों का विधिमान्यकरण",
+      "धार्मिक कार्यों के प्रबंध की स्वतंत्रता",
+      "इस भाग द्वारा प्रदत्त अधिकारों को प्रवर्तित कराने के लिए उपचार",
+      "अल्पसंख्यक वर्गों के हितों का संरक्षण"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution (PDF duplicate no. 108 assigned A111)",
+    "expEn": "Article 32 guarantees the right to move the Supreme Court for enforcement of Part III rights. A = Art 31B, B = Art 26, D = Art 29.",
+    "expHi": "अनुच्छेद 32 भाग III के अधिकारों को प्रवर्तित कराने हेतु संवैधानिक उपचारों का अधिकार देता है। (नोट: PDF में क्रमांक 108 दो बार था; इसे A111 किया गया है।)"
+  },
+  {
+    "id": "A112",
+    "pdfNo": 112,
+    "pdfLabel": "Q.109",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC Graduation CBT-01 2025-26 (16 Mar, 2026 Shift 3)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "Under which of the following Articles does the Supreme Court exercise enforcement/judicial review of Fundamental Rights?",
+    "qHi": "सर्वोच्च न्यायालय को निम्नलिखित में से किस अनुच्छेद के तहत मौलिक अधिकारों के प्रवर्तन/न्यायिक समीक्षा की शक्ति प्राप्त है?",
+    "optionsEn": [
+      "Article 30",
+      "Article 124",
+      "Article 32",
+      "Article 72"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 30",
+      "अनुच्छेद 124",
+      "अनुच्छेद 32",
+      "अनुच्छेद 72"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution & official RRB key",
+    "expEn": "Among the given choices, Article 32 empowers the Supreme Court to enforce Fundamental Rights and review state actions violating Part III (alongside Article 13 and Article 136/142).",
+    "expHi": "दिए गए विकल्पों में अनुच्छेद 32 सर्वोच्च न्यायालय को मौलिक अधिकारों के प्रवर्तन एवं उल्लंघनकारी कार्यों की न्यायिक समीक्षा की शक्ति देता है।"
+  },
+  {
+    "id": "A113",
+    "pdfNo": 113,
+    "pdfLabel": "Q.110",
+    "section": "part-a",
+    "exam": "SSC Steno 2026",
+    "examMeta": "SSC Steno Exam 2026 (10 Sep, 2026 Shift-3)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "Which Article provides remedies for the enforcement of Fundamental Rights?",
+    "qHi": "कौन सा अनुच्छेद मौलिक अधिकारों के प्रवर्तन के लिए उपाय प्रदान करता है?",
+    "optionsEn": [
+      "Article 32",
+      "Article 21",
+      "Article 19",
+      "Article 51A"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 32",
+      "अनुच्छेद 21",
+      "अनुच्छेद 19",
+      "अनुच्छेद 51A"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 32 gives citizens (and persons) the Fundamental Right to seek writs directly from the Supreme Court for enforcement of Part III rights.",
+    "expHi": "अनुच्छेद 32 मौलिक अधिकारों के प्रवर्तन के लिए सीधे सर्वोच्च न्यायालय से रिट प्राप्त करने का अधिकार देता है।"
+  },
+  {
+    "id": "A114",
+    "pdfNo": 114,
+    "pdfLabel": "Q.111",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "Delhi Police Constable 2025 (26 Dec, 2025 Shift 3)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "Which Article of our Constitution was declared as its 'heart and soul' by Dr. B.R. Ambedkar?",
+    "qHi": "हमारे संविधान के किस अनुच्छेद को डॉ. अम्बेडकर द्वारा इसकी 'आत्मा और हृदय' घोषित किया गया था?",
+    "optionsEn": [
+      "Art 21",
+      "Art 32",
+      "Art 15",
+      "Art 125"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 21",
+      "अनुच्छेद 32",
+      "अनुच्छेद 15",
+      "अनुच्छेद 125"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constituent Assembly debates",
+    "expEn": "Dr. B.R. Ambedkar called Article 32 'the very soul of the Constitution and the very heart of it' because without remedies, rights are meaningless.",
+    "expHi": "डॉ. बी.आर. अम्बेडकर ने अनुच्छेद 32 को संविधान की 'आत्मा और हृदय' कहा था क्योंकि उपचार के बिना अधिकार अर्थहीन हैं।"
+  },
+  {
+    "id": "A115",
+    "pdfNo": 115,
+    "pdfLabel": "Q.112",
+    "section": "part-a",
+    "exam": "SSC CGL 2025",
+    "examMeta": "SSC CGL 2025 Tier-01 (19 Sept, 2025 Shift 3)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "Which Article of the Constitution confers the Right to Constitutional Remedies, and how is it linked to Fundamental Rights?",
+    "qHi": "संविधान का कौन सा अनुच्छेद संवैधानिक उपचारों का अधिकार प्रदान करता है, और यह मौलिक अधिकारों से कैसे जुड़ा है?",
+    "optionsEn": [
+      "Article 32; it is called the 'heart and soul' of the Constitution",
+      "Article 226; it is a protective mechanism for Directive Principles",
+      "Article 21; it deals with personal liberty only",
+      "Article 14; it ensures equality before law"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 32; इसे संविधान का 'हृदय और आत्मा' कहा जाता है",
+      "अनुच्छेद 226; यह नीति निदेशक सिद्धांतों के लिए एक सुरक्षात्मक तंत्र है",
+      "अनुच्छेद 21; यह केवल व्यक्तिगत स्वतंत्रता से संबंधित है",
+      "अनुच्छेद 14; यह कानून के समक्ष समानता सुनिश्चित करता है"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Article 32 is itself a Fundamental Right and is part of the Basic Structure of the Constitution.",
+    "expHi": "अनुच्छेद 32 स्वयं एक मौलिक अधिकार तथा संविधान की मूल संरचना का भाग है।"
+  },
+  {
+    "id": "A116",
+    "pdfNo": 116,
+    "pdfLabel": "Q.113",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC Graduation CBT-01 2025-26 (17 Mar, 2026 Shift 2)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "The power to issue writs for the enforcement of Fundamental Rights is vested in _____.",
+    "qHi": "मौलिक अधिकारों के प्रवर्तन के लिए रिट जारी करने की शक्ति _____ में निहित है।",
+    "optionsEn": [
+      "Supreme Court and High Courts",
+      "Lok Adalat and High Courts",
+      "District Court and High Courts",
+      "Sessions Court and High Courts"
+    ],
+    "optionsHi": [
+      "सर्वोच्च न्यायालय और उच्च न्यायालय",
+      "लोक अदालत और उच्च न्यायालय",
+      "जिला न्यायालय और उच्च न्यायालय",
+      "सत्र न्यायालय और उच्च न्यायालय"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution Arts 32 & 226",
+    "expEn": "Only the Supreme Court (Art 32) and High Courts (Art 226) can issue writs (Parliament may empower other courts under Art 32(3), but has not done so).",
+    "expHi": "केवल सर्वोच्च न्यायालय (अनुच्छेद 32) और उच्च न्यायालय (अनुच्छेद 226) को रिट जारी करने की शक्ति प्राप्त है।"
+  },
+  {
+    "id": "A117",
+    "pdfNo": 117,
+    "pdfLabel": "Q.114",
+    "section": "part-a",
+    "exam": "SSC CGL 2022",
+    "examMeta": "SSC CGL Tier-02 2022 (6 March 2023)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "How many types of writs can be issued under Articles 32 and 226 of the Constitution of India?",
+    "qHi": "भारत के संविधान के अनुच्छेद 32 और 226 के तहत कितने प्रकार की रिट जारी की जा सकती हैं?",
+    "optionsEn": [
+      "Four",
+      "Six",
+      "Five",
+      "Seven"
+    ],
+    "optionsHi": [
+      "चार",
+      "छह",
+      "पाँच",
+      "सात"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Five prerogative writs (borrowed from English law): Habeas Corpus, Mandamus, Prohibition, Certiorari and Quo Warranto.",
+    "expHi": "पाँच प्रकार की रिट: बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण और अधिकार पृच्छा।"
+  },
+  {
+    "id": "A118",
+    "pdfNo": 118,
+    "pdfLabel": "Q.115",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "Delhi Police Constable 2025 (02 Jan, 2026 Shift 3)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "Which of the given writs literally means 'we command', i.e., to command a public authority to perform its duty?",
+    "qHi": "दिए गए आदेशों में से किसका शाब्दिक अर्थ है 'हम आदेश देते हैं', अर्थात् किसी लोक प्राधिकारी को उसका कर्तव्य निभाने का आदेश देना?",
+    "optionsEn": [
+      "Prohibition",
+      "Certiorari",
+      "Mandamus",
+      "Quo Warranto"
+    ],
+    "optionsHi": [
+      "प्रतिषेध",
+      "उत्प्रेषण",
+      "परमादेश (मैंडेमस)",
+      "अधिकार पृच्छा (क्वो वारंटो)"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Mandamus literally means 'we command'. Habeas Corpus = 'to have the body'; Prohibition = 'to forbid'; Certiorari = 'to be certified'; Quo Warranto = 'by what authority'.",
+    "expHi": "परमादेश (Mandamus) का अर्थ है 'हम आदेश देते हैं'। बंदी प्रत्यक्षीकरण = शरीर प्रस्तुत करो; प्रतिषेध = रोकना; उत्प्रेषण = प्रमाणित होना; अधिकार पृच्छा = किस अधिकार से।"
+  },
+  {
+    "id": "A119",
+    "pdfNo": 119,
+    "pdfLabel": "Q.116",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "Delhi Police Constable 2025 (27 Dec, 2025 Shift 2)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "The writ that examines the legality of a person holding a public office is:",
+    "qHi": "वह रिट जो किसी सार्वजनिक पद पर आसीन व्यक्ति के पद की वैधता की जाँच करती है:",
+    "optionsEn": [
+      "Habeas Corpus",
+      "Mandamus",
+      "Certiorari",
+      "Quo Warranto"
+    ],
+    "optionsHi": [
+      "बंदी प्रत्यक्षीकरण",
+      "परमादेश",
+      "उत्प्रेषण",
+      "अधिकार पृच्छा"
+    ],
+    "answer": 3,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Quo Warranto ('by what authority or warrant') enquires into the legality of a claim to a public office and prevents illegal usurpation.",
+    "expHi": "अधिकार पृच्छा (Quo Warranto) सार्वजनिक पद धारण करने के दावे की वैधता की जाँच करती है।"
+  },
+  {
+    "id": "A120",
+    "pdfNo": 120,
+    "pdfLabel": "Q.117",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2025",
+    "examMeta": "SSC SP (10+2) Level 2025 (29 Aug, 2025 Shift 2)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "Match the below writs with their correct constitutional purpose:",
+    "qHi": "नीचे दिए गए 'रिट्स' को उनके सही 'संवैधानिक उद्देश्य' से मिलाइए:",
+    "table": {
+      "headersEn": [
+        "Column A: Writs",
+        "Column B: Purpose"
+      ],
+      "headersHi": [
+        "स्तंभ A: रिट्स",
+        "स्तंभ B: उद्देश्य"
+      ],
+      "rows": [
+        {
+          "en": [
+            "1. Habeas Corpus",
+            "a. To direct a public authority to perform a public duty"
+          ],
+          "hi": [
+            "1. बंदी प्रत्यक्षीकरण",
+            "a. किसी लोक प्राधिकारी को सार्वजनिक कर्तव्य निभाने का निर्देश देना"
+          ]
+        },
+        {
+          "en": [
+            "2. Mandamus",
+            "b. To provide relief against unlawful detention"
+          ],
+          "hi": [
+            "2. परमादेश",
+            "b. अवैध हिरासत से मुक्ति दिलाना"
+          ]
+        },
+        {
+          "en": [
+            "3. Certiorari",
+            "c. To quash an order of a lower court or tribunal"
+          ],
+          "hi": [
+            "3. उत्प्रेषण",
+            "c. अधीनस्थ न्यायालय या अधिकरण के आदेश को निरस्त करना"
+          ]
+        },
+        {
+          "en": [
+            "4. Quo Warranto",
+            "d. To inquire into the legality of holding a public office"
+          ],
+          "hi": [
+            "4. अधिकार पृच्छा",
+            "d. सार्वजनिक पद धारण करने की वैधता की जाँच करना"
+          ]
+        }
+      ]
+    },
+    "optionsEn": [
+      "1-b, 2-a, 3-c, 4-d",
+      "1-a, 2-b, 3-d, 4-c",
+      "1-d, 2-c, 3-b, 4-a",
+      "1-c, 2-a, 3-d, 4-b"
+    ],
+    "optionsHi": [
+      "1-b, 2-a, 3-c, 4-d",
+      "1-a, 2-b, 3-d, 4-c",
+      "1-d, 2-c, 3-b, 4-a",
+      "1-c, 2-a, 3-d, 4-b"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs slide image p.153 & Constitution",
+    "expEn": "Habeas Corpus → relief against unlawful detention (b); Mandamus → perform public duty (a); Certiorari → quash lower court/tribunal order (c); Quo Warranto → legality of holding public office (d).",
+    "expHi": "बंदी प्रत्यक्षीकरण → अवैध हिरासत से मुक्ति (b); परमादेश → सार्वजनिक कर्तव्य (a); उत्प्रेषण → अधीनस्थ आदेश निरस्त (c); अधिकार पृच्छा → सार्वजनिक पद की वैधता (d)।"
+  },
+  {
+    "id": "A121",
+    "pdfNo": 121,
+    "pdfLabel": "Q.118",
+    "section": "part-a",
+    "exam": "SSC CHSL 2024",
+    "examMeta": "SSC CHSL Tier-01 2024 (03/07/2024 Shift-01)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "Certiorari comes under the:",
+    "qHi": "उत्प्रेषण किसके अंतर्गत आता है?",
+    "optionsEn": [
+      "right against exploitation",
+      "right to religious freedom",
+      "right to constitutional remedies",
+      "right to equality"
+    ],
+    "optionsHi": [
+      "शोषण के विरुद्ध अधिकार",
+      "धार्मिक स्वतंत्रता का अधिकार",
+      "संवैधानिक उपचारों का अधिकार",
+      "समानता का अधिकार"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution",
+    "expEn": "Certiorari is one of the five writs issued under the Right to Constitutional Remedies (Articles 32 and 226).",
+    "expHi": "उत्प्रेषण संवैधानिक उपचारों के अधिकार (अनुच्छेद 32 व 226) के तहत जारी की जाने वाली पाँच रिटों में से एक है।"
+  },
+  {
+    "id": "A122",
+    "pdfNo": 122,
+    "pdfLabel": "Q.119",
+    "section": "part-a",
+    "exam": "SSC MTS 2021",
+    "examMeta": "SSC MTS Exam 2021 (21/07/2022 Shift-03)",
+    "topic": "Writs & Remedies (Art 32)",
+    "qEn": "If a Fundamental Right of a citizen of India is violated, _____.",
+    "qHi": "यदि भारत के नागरिक के मौलिक अधिकार का उल्लंघन होता है, तो _____।",
+    "optionsEn": [
+      "he has to appeal in the Supreme Court only",
+      "he has to appeal in the district court first",
+      "he has the choice of either approaching the Supreme Court directly or the High Court",
+      "he has to appeal in the High Court first"
+    ],
+    "optionsHi": [
+      "उसे सुप्रीम कोर्ट में ही अपील करनी होगी",
+      "उसे पहले जिला अदालत में अपील करनी होगी",
+      "उसके पास या तो सीधे सर्वोच्च न्यायालय या उच्च न्यायालय जाने का विकल्प है",
+      "उसे पहले हाईकोर्ट में अपील करनी होगी"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution Arts 32 & 226",
+    "expEn": "Original writ jurisdiction is concurrent between the Supreme Court (Art 32) and High Courts (Art 226) — the aggrieved person may approach either directly (note: High Court writ jurisdiction is actually wider as it covers ordinary legal rights too).",
+    "expHi": "मूल अधिकारों के उल्लंघन पर पीड़ित व्यक्ति सीधे सर्वोच्च न्यायालय (अनुच्छेद 32) या उच्च न्यायालय (अनुच्छेद 226) दोनों में से किसी भी न्यायालय में जा सकता है।"
+  },
+  {
+    "id": "A123",
+    "pdfNo": 123,
+    "pdfLabel": "Q.120",
+    "section": "part-a",
+    "exam": "Delhi Police 2025",
+    "examMeta": "Delhi Police Constable 2025 (27 Dec, 2025 Shift 3)",
+    "topic": "Basics, Features & DPSP Link",
+    "qEn": "Article 33 of Part III of the Constitution:",
+    "qHi": "संविधान के भाग III का अनुच्छेद 33:",
+    "optionsEn": [
+      "Allows Parliament to suspend all Fundamental Rights for the armed forces",
+      "Empowers Parliament to restrict or abrogate Fundamental Rights for armed forces",
+      "Allows both Parliament and State Legislatures to limit rights of armed forces",
+      "Allows the President to restrict rights through an executive order"
+    ],
+    "optionsHi": [
+      "संसद को सशस्त्र बलों के सभी मौलिक अधिकारों को निलंबित करने की अनुमति देता है",
+      "संसद को सशस्त्र बलों के कुछ मौलिक अधिकारों को प्रतिबंधित या निरस्त करने का अधिकार देता है",
+      "संसद और राज्य विधानसभाओं दोनों को सशस्त्र बलों के अधिकारों को सीमित करने की अनुमति देता है",
+      "राष्ट्रपति को कार्यकारी आदेश के माध्यम से अधिकारों को प्रतिबंधित करने की अनुमति देता है"
+    ],
+    "answer": 1,
+    "keySource": "Verified vs Constitution Art 33 (missing EN word 'abrogate' restored)",
+    "expEn": "Article 33 empowers Parliament alone (by law, NOT State Legislatures or executive order) to restrict or abrogate Fundamental Rights of members of armed forces, paramilitary forces, police, intelligence agencies, etc., to ensure proper discharge of duties and discipline.",
+    "expHi": "अनुच्छेद 33 केवल संसद को (कानून द्वारा, राज्य विधानसभा या कार्यकारी आदेश से नहीं) सशस्त्र बलों, पुलिस, खुफिया एजेंसियों आदि के मौलिक अधिकारों को सीमित या निरस्त करने की शक्ति देता है।"
+  },
+  {
+    "id": "A124",
+    "pdfNo": 124,
+    "pdfLabel": "Q.121",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC Graduation CBT-01 2025-26 (24 Mar, 2026 Shift 3)",
+    "topic": "Basics, Features & DPSP Link",
+    "qEn": "Which of the following Articles of the Constitution of India authorises Parliament to alter the applicability of Fundamental Rights with respect to members of the Armed Forces and forces entrusted with maintaining public order?",
+    "qHi": "भारत के संविधान का निम्नलिखित में से कौन सा अनुच्छेद संसद को सशस्त्र बलों और सार्वजनिक व्यवस्था के रखरखाव के लिए सौंपे गए बलों के सदस्यों के संबंध में मौलिक अधिकारों की प्रयोज्यता को बदलने के लिए अधिकृत करता है?",
+    "optionsEn": [
+      "Article 33",
+      "Article 35",
+      "Article 45",
+      "Article 42"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 33",
+      "अनुच्छेद 35",
+      "अनुच्छेद 45",
+      "अनुच्छेद 42"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution Art 33",
+    "expEn": "Article 33 specifically authorises Parliament to modify Fundamental Rights for armed forces and public-order forces (e.g., Army Act, 1950; Police Forces Act, 1966).",
+    "expHi": "अनुच्छेद 33 संसद को सशस्त्र बलों और लोक-व्यवस्था बलों के सदस्यों पर मौलिक अधिकारों के लागू होने की सीमा तय करने का अधिकार देता है।"
+  },
+  {
+    "id": "A125",
+    "pdfNo": 125,
+    "pdfLabel": "Q.122",
+    "section": "part-a",
+    "exam": "RRB NTPC 2026",
+    "examMeta": "NTPC Graduation CBT-01 2025-26 (22 Mar, 2026 Shift 2)",
+    "topic": "Basics, Features & DPSP Link",
+    "qEn": "The 24th Constitutional Amendment Act (1971) gave Parliament which of the following powers?",
+    "qHi": "24वें संवैधानिक संशोधन अधिनियम (1971) ने संसद को निम्नलिखित में से कौन सी शक्तियाँ प्रदान कीं?",
+    "optionsEn": [
+      "Amend Fundamental Rights",
+      "Suspend a High Court judgment",
+      "Override judicial review",
+      "Suspend elections"
+    ],
+    "optionsHi": [
+      "मौलिक अधिकारों में संशोधन करना",
+      "उच्च न्यायालय के निर्णय को निलंबित करना",
+      "न्यायिक समीक्षा को निरस्त करना",
+      "चुनावों को निलंबित करना"
+    ],
+    "answer": 0,
+    "keySource": "Verified vs Constitution (24th CAA, 1971)",
+    "expEn": "Passed in response to Golaknath (1967), the 24th Amendment amended Articles 13 and 368 to affirm Parliament's power to amend any part of the Constitution including Fundamental Rights (and made presidential assent mandatory for Amendment Bills).",
+    "expHi": "गोलकनाथ वाद (1967) के बाद पारित 24वें संशोधन (1971) ने अनुच्छेद 13 व 368 को संशोधित कर मौलिक अधिकारों सहित किसी भी भाग में संशोधन की संसद की शक्ति स्पष्ट की।"
+  },
+  {
+    "id": "A126",
+    "pdfNo": 126,
+    "pdfLabel": "Q.123",
+    "section": "part-a",
+    "exam": "SSC Selection Post 2025",
+    "examMeta": "SSC SP (Graduation) Level 2025 (31 Jul, 2025 Shift 3)",
+    "topic": "Basics, Features & DPSP Link",
+    "qEn": "Consider the following statements:",
+    "qHi": "निम्नलिखित कथनों पर विचार कीजिए:",
+    "statements": [
+      {
+        "en": "1. Article 35 is included in Part IV of the Constitution.",
+        "hi": "1. अनुच्छेद 35 संविधान के भाग IV में शामिल है।"
+      },
+      {
+        "en": "2. It empowers State legislatures to create special laws for Jammu and Kashmir.",
+        "hi": "2. यह राज्य विधानसभाओं को जम्मू और कश्मीर के लिए विशेष कानून बनाने का अधिकार देता है।"
+      },
+      {
+        "en": "3. It vests Parliament with the power to make laws for enforcing Fundamental Rights.",
+        "hi": "3. यह संसद को मौलिक अधिकारों को लागू करने के लिए कानून बनाने की शक्ति प्रदान करता है।"
+      }
+    ],
+    "closingEn": "Which of the statements is/are correct?",
+    "closingHi": "निम्नलिखित में से कौन सा/से कथन सही है/हैं?",
+    "optionsEn": [
+      "2 only",
+      "1 only",
+      "3 only",
+      "1, 2 and 3"
+    ],
+    "optionsHi": [
+      "केवल 2",
+      "केवल 1",
+      "केवल 3",
+      "1, 2 और 3"
+    ],
+    "answer": 2,
+    "keySource": "Verified vs Constitution Art 35",
+    "expEn": "Statement 1 is wrong (Art 35 is in Part III, not Part IV). Statement 2 is wrong (Art 35 vests power solely in Parliament, NOT State legislatures; and special status Art 35A was abrogated in 2019). Statement 3 is correct.",
+    "expHi": "कथन 1 गलत है (अनुच्छेद 35 भाग III में है)। कथन 2 गलत है (शक्ति केवल संसद को है, राज्य विधानसभाओं को नहीं)। केवल कथन 3 सही है।"
+  },
+  {
+    "id": "B1",
+    "pdfNo": 127,
     "pdfLabel": "P.01",
     "section": "part-b",
     "exam": "CISF AC - 2023",
@@ -1440,7 +3670,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B2",
-    "pdfNo": 50,
+    "pdfNo": 128,
     "pdfLabel": "P.02",
     "section": "part-b",
     "exam": "CDS - I - 2025",
@@ -1487,7 +3717,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B3",
-    "pdfNo": 51,
+    "pdfNo": 129,
     "pdfLabel": "P.03",
     "section": "part-b",
     "exam": "CISF AC - 2024",
@@ -1514,7 +3744,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B4",
-    "pdfNo": 52,
+    "pdfNo": 130,
     "pdfLabel": "P.04",
     "section": "part-b",
     "exam": "CDS - I - 2021",
@@ -1561,7 +3791,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B5",
-    "pdfNo": 53,
+    "pdfNo": 131,
     "pdfLabel": "P.05",
     "section": "part-b",
     "exam": "GEOSCIENTIST 2025",
@@ -1604,7 +3834,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B6",
-    "pdfNo": 54,
+    "pdfNo": 132,
     "pdfLabel": "P.06",
     "section": "part-b",
     "exam": "NDA - II - 2025",
@@ -1647,7 +3877,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B7",
-    "pdfNo": 55,
+    "pdfNo": 133,
     "pdfLabel": "P.07",
     "section": "part-b",
     "exam": "UPSC CSE 2021",
@@ -1690,7 +3920,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B8",
-    "pdfNo": 56,
+    "pdfNo": 134,
     "pdfLabel": "P.08",
     "section": "part-b",
     "exam": "NDA - II - 2024",
@@ -1729,7 +3959,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B9",
-    "pdfNo": 57,
+    "pdfNo": 135,
     "pdfLabel": "P.09",
     "section": "part-b",
     "exam": "CDS - I - 2021",
@@ -1776,7 +4006,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B10",
-    "pdfNo": 58,
+    "pdfNo": 136,
     "pdfLabel": "P.10",
     "section": "part-b",
     "exam": "CAPF 2026",
@@ -1815,7 +4045,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B11",
-    "pdfNo": 59,
+    "pdfNo": 137,
     "pdfLabel": "P.11",
     "section": "part-b",
     "exam": "CAPF 2021",
@@ -1842,7 +4072,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B12",
-    "pdfNo": 60,
+    "pdfNo": 138,
     "pdfLabel": "P.12",
     "section": "part-b",
     "exam": "CDS - II - 2021",
@@ -1869,7 +4099,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B13",
-    "pdfNo": 61,
+    "pdfNo": 139,
     "pdfLabel": "P.13",
     "section": "part-b",
     "exam": "CDS - I - 2026",
@@ -1896,7 +4126,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B14",
-    "pdfNo": 62,
+    "pdfNo": 140,
     "pdfLabel": "P.14",
     "section": "part-b",
     "exam": "CDS - II - 2026",
@@ -1923,7 +4153,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B15",
-    "pdfNo": 63,
+    "pdfNo": 141,
     "pdfLabel": "P.15",
     "section": "part-b",
     "exam": "CISF AC - 2026",
@@ -1950,7 +4180,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B16",
-    "pdfNo": 64,
+    "pdfNo": 142,
     "pdfLabel": "P.16",
     "section": "part-b",
     "exam": "CISF AC - 2026",
@@ -1993,7 +4223,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B17",
-    "pdfNo": 65,
+    "pdfNo": 143,
     "pdfLabel": "P.17",
     "section": "part-b",
     "exam": "CISF AC - 2026",
@@ -2036,7 +4266,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B18",
-    "pdfNo": 66,
+    "pdfNo": 144,
     "pdfLabel": "P.18",
     "section": "part-b",
     "exam": "CISF AC - 2026",
@@ -2115,7 +4345,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B19",
-    "pdfNo": 67,
+    "pdfNo": 145,
     "pdfLabel": "P.19",
     "section": "part-b",
     "exam": "UPSC CSE 2026",
@@ -2142,7 +4372,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B20",
-    "pdfNo": 68,
+    "pdfNo": 146,
     "pdfLabel": "P.20",
     "section": "part-b",
     "exam": "GEOSCIENTIST 2026",
@@ -2181,7 +4411,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B21",
-    "pdfNo": 69,
+    "pdfNo": 147,
     "pdfLabel": "P.21",
     "section": "part-b",
     "exam": "GEOSCIENTIST 2026",
@@ -2208,7 +4438,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B22",
-    "pdfNo": 70,
+    "pdfNo": 148,
     "pdfLabel": "P.22",
     "section": "part-b",
     "exam": "CAPF 2025",
@@ -2251,7 +4481,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B23",
-    "pdfNo": 71,
+    "pdfNo": 149,
     "pdfLabel": "P.23",
     "section": "part-b",
     "exam": "CDS - I - 2024",
@@ -2290,7 +4520,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B24",
-    "pdfNo": 72,
+    "pdfNo": 150,
     "pdfLabel": "P.24",
     "section": "part-b",
     "exam": "CAPF 2021",
@@ -2317,7 +4547,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B25",
-    "pdfNo": 73,
+    "pdfNo": 151,
     "pdfLabel": "P.25",
     "section": "part-b",
     "exam": "CBI 2023",
@@ -2344,7 +4574,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B26",
-    "pdfNo": 74,
+    "pdfNo": 152,
     "pdfLabel": "P.26",
     "section": "part-b",
     "exam": "CBI 2023",
@@ -2371,7 +4601,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B27",
-    "pdfNo": 75,
+    "pdfNo": 153,
     "pdfLabel": "P.27",
     "section": "part-b",
     "exam": "CDS - I - 2024",
@@ -2398,7 +4628,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B28",
-    "pdfNo": 76,
+    "pdfNo": 154,
     "pdfLabel": "P.28",
     "section": "part-b",
     "exam": "CDS - I - 2023",
@@ -2437,7 +4667,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B29",
-    "pdfNo": 77,
+    "pdfNo": 155,
     "pdfLabel": "P.29",
     "section": "part-b",
     "exam": "CDS - II - 2022",
@@ -2464,7 +4694,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B30",
-    "pdfNo": 78,
+    "pdfNo": 156,
     "pdfLabel": "P.30",
     "section": "part-b",
     "exam": "CDS - I - 2022",
@@ -2491,7 +4721,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B31",
-    "pdfNo": 79,
+    "pdfNo": 157,
     "pdfLabel": "P.31",
     "section": "part-b",
     "exam": "CDS - II - 2021",
@@ -2534,7 +4764,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B32",
-    "pdfNo": 80,
+    "pdfNo": 158,
     "pdfLabel": "P.32",
     "section": "part-b",
     "exam": "GEOSCIENTIST 2024",
@@ -2581,7 +4811,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B33",
-    "pdfNo": 81,
+    "pdfNo": 159,
     "pdfLabel": "P.33",
     "section": "part-b",
     "exam": "UPSC CSE 2024",
@@ -2608,7 +4838,7 @@ window.MOCK_QUESTIONS = [
   },
   {
     "id": "B34",
-    "pdfNo": 82,
+    "pdfNo": 160,
     "pdfLabel": "P.34",
     "section": "part-b",
     "exam": "CDS 2024",

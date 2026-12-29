@@ -21,8 +21,8 @@
   };
 
   var SUMMARY_TEXT = {
-    en: 'Authentic TCS iON style bilingual mock covering Part III Basics & DPSP Link, Articles 12–13 (State & Judicial Review), Right to Equality (14–18), Freedoms (19–22), Writs (32) & Landmark Cases PYQs from SSC / DP / RRB (Part A: 48 Qs) and UPSC / Defence / CBI / Geo (Part B: 34 Qs).',
-    hi: 'यह TCS iON शैली का द्विभाषी मॉक टेस्ट है जिसमें भाग III की प्रमुख विशेषताएँ, अनुच्छेद 12–13, समानता का अधिकार (14–18), स्वतंत्रता (19–22), रिट (32) व प्रमुख वादों से जुड़े SSC / DP / RRB (भाग A: 48 प्रश्न) तथा UPSC / रक्षा / CBI / Geo (भाग B: 34 प्रश्न) के PYQs शामिल हैं।'
+    en: 'Authentic TCS iON style bilingual mock covering Part III Basics & DPSP Link, Articles 12–13, Equality (14–18), Freedoms (19–22), Exploitation (23–24), Religion & Minorities (25–30), Property (300A), Writs (32), Arts 33–35 & Landmark Cases PYQs from SSC / DP / RRB (Part A: 126 Qs) and UPSC / Defence / CBI / Geo (Part B: 34 Qs).',
+    hi: 'यह TCS iON शैली का द्विभाषी मॉक टेस्ट है जिसमें भाग III की विशेषताएँ, अनुच्छेद 12–13, समानता (14–18), स्वतंत्रता (19–22), शोषण (23–24), धर्म व अल्पसंख्यक (25–30), संपत्ति (300A), रिट (32), अनुच्छेद 33–35 व प्रमुख वादों से जुड़े SSC / DP / RRB (भाग A: 126 प्रश्न) तथा UPSC / रक्षा / CBI / Geo (भाग B: 34 प्रश्न) के PYQs शामिल हैं।'
   };
 
   var LETTERS = ['A', 'B', 'C', 'D'];
