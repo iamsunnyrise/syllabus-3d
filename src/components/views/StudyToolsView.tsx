@@ -1216,6 +1216,7 @@ const GA_TOPICS: GaTopic[] = [
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/salient-features.jpg',
     quizAnchor: '#quick-quiz',
+    practiceHtmlFile: '/study-tools-ga/polity/salient-features-mock/index.html',
     keyPoints: [
       { label: '01. Lengthiest, 4 Added Parts & Written', detail: '395 Articles, 22 Parts, 8 Schedules (1950) → >448 Articles, 25 Parts, 12 Schedules. Added Parts: IV-A (42nd), IX-A (74th), IX-B (97th), XIV-A (42nd); Part VII repealed (7th CAA 1956). Written (India) vs Unwritten (UK, Israel — Knesset).' },
       { label: '02. Federalism & 4 Scholar Quotes', detail: '3-Tier Govt (Union, States, Local Bodies); borrowed from Canada. K.C. Wheare: "Quasi Federal"; Morris Jones: "Bargaining"; Granville Austin: "Cooperative"; Ivor Jennings: "Centralising tendency".' },
