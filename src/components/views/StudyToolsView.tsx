@@ -1288,6 +1288,7 @@ const GA_TOPICS: GaTopic[] = [
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/fundamentals.jpg',
     quizAnchor: '#quick-quiz',
+    practiceHtmlFile: '/study-tools-ga/polity/fundamental-rights-mock/index.html',
     keyPoints: [
       { label: '01. Basics, Art 12–13 & Champakam', detail: '7→6 FRs (44th CA 1978 → Art 300-A). Doctrine of Waiver, Severability & Eclipse (13(1–4), 24th CA 1971). BCCI/NCERT ≠ State. Marbury v. Madison (1803). Champakam (9 Apr 1951 → 1st CA, Art 15(4)).' },
       { label: '02. Amendability Quartet (1951–73)', detail: 'Sankari Prasad (1951, 1st CA 31A/B), Sajjan Singh (1964, 3:2, 17th CA), I.C. Golaknath (1967, 6:5), Kesavananda Bharati (1973, 24th/25th/29th CA, Basic Structure).' },
