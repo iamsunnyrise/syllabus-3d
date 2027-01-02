@@ -1887,6 +1887,7 @@ const GA_TOPICS: GaTopic[] = [
     isInteractiveMasterChapter: true,
     coverImage: '/ga-covers/basics-of-economy.jpg?v=2',
     quizAnchor: '#quick-quiz',
+    practiceHtmlFile: '/study-tools-ga/economics/basics-of-economy-mock/index.html',
     keyPoints: [
       { label: '01. Scarcity & Animal Spirits', detail: 'Lionel Robbins: relationship between limited resources & unlimited wants. Animal spirits quotes: J. M. Keynes (decisions result of animal spirits), Robert J. Shiller (active govt role), Manmohan Singh (revive animal spirit).' },
       { label: '02. Micro vs Macro Economics', detail: 'Macro = Top-down, entire economy (GDP, inflation, fiscal policy, unemployment); Father: J. M. Keynes (England, 1936). Micro = Bottom-up, individuals/firms (pricing, demand-supply); Adam Smith (1776) & Alfred Marshall (1890).' },
