@@ -6549,137 +6549,222 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
 
       {/* Interactive GA Document Fullscreen Modal */}
       {interactiveGaModal && createPortal(
-        <div className="fixed inset-0 z-[9999] flex flex-col bg-slate-950/95 backdrop-blur-md animate-fade-in">
-          {/* Header Bar */}
-          <div className="h-14 px-4 sm:px-6 bg-[#101217]/95 border-b border-white/10 flex items-center justify-between gap-3 shrink-0">
-            <div className="flex items-center gap-3 min-w-0">
-              {interactiveGaModal.url.includes('polity') ? (
-                <img
-                  src="/polity-constitution-icon.jpg"
-                  alt="Constitution of India"
-                  className="w-8 h-8 rounded-lg object-cover shadow-sm border border-amber-400/40 shrink-0 transform scale-[1.05]"
-                />
-              ) : (
-                <div className="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-400/25 flex items-center justify-center shrink-0">
-                  <BookOpen className="w-4 h-4" />
+        <div
+          className="fixed inset-0 z-[9999] h-[100dvh] flex flex-col bg-slate-950/95 backdrop-blur-md animate-fade-in"
+          style={{ paddingTop: 'env(safe-area-inset-top, 0px)' }}
+        >
+          {/* Header Bar: compact 2-row layout on mobile, single h-14 row on desktop */}
+          <div className="bg-[#101217]/95 border-b border-white/10 shrink-0">
+            <div className="h-12 sm:h-14 px-3 sm:px-6 flex items-center justify-between gap-2.5 sm:gap-3">
+              <div className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
+                {interactiveGaModal.url.includes('polity') ? (
+                  <img
+                    src="/polity-constitution-icon.jpg"
+                    alt="Constitution of India"
+                    className="w-8 h-8 rounded-lg object-cover shadow-sm border border-amber-400/40 shrink-0 transform scale-[1.05]"
+                  />
+                ) : (
+                  <div className="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-400/25 flex items-center justify-center shrink-0">
+                    <BookOpen className="w-4 h-4" />
+                  </div>
+                )}
+                <div className="min-w-0">
+                  <h3 className="text-sm sm:text-base font-bold text-white truncate">
+                    {interactiveGaModal.title}
+                  </h3>
+                  <span className="text-[11px] text-amber-300/90 font-medium hidden sm:inline">
+                    {interactiveGaModal.mode === 'practice'
+                      ? (interactiveGaModal.practiceHtmlFile ? 'TCS iON CBT Mock Test • Bilingual PYQs' : (interactiveGaModal.lang === 'hi' ? 'अभ्यास क्विज़ • हिन्दी + English Terms' : 'Practice Quiz • SSC PYQs'))
+                      : (interactiveGaModal.lang === 'hi' ? 'हिन्दी मास्टर नोट्स • English Terms सहित' : 'Interactive Study Capsule • Hinglish Notes')}
+                  </span>
                 </div>
-              )}
-              <div className="min-w-0">
-                <h3 className="text-sm sm:text-base font-bold text-white truncate">
-                  {interactiveGaModal.title}
-                </h3>
-                <span className="text-[11px] text-amber-300/90 font-medium hidden sm:inline">
-                  {interactiveGaModal.mode === 'practice'
-                    ? (interactiveGaModal.practiceHtmlFile ? 'TCS iON CBT Mock Test • Bilingual PYQs' : (interactiveGaModal.lang === 'hi' ? 'अभ्यास क्विज़ • हिन्दी + English Terms' : 'Practice Quiz • SSC PYQs'))
-                    : (interactiveGaModal.lang === 'hi' ? 'हिन्दी मास्टर नोट्स • English Terms सहित' : 'Interactive Study Capsule • Hinglish Notes')}
-                </span>
+              </div>
+
+              <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                {interactiveGaModal.urlHi && (
+                  <div className="hidden sm:inline-flex items-center p-0.5 rounded-full bg-white/[0.08] border border-amber-400/40" role="group" aria-label="Switch notes language">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if ((interactiveGaModal.lang || 'en') === 'en') return;
+                        soundManager.playClick();
+                        setIframeLoading(true);
+                        setInteractiveGaModal({ ...interactiveGaModal, lang: 'en', sectionHash: '' });
+                      }}
+                      className={`px-2.5 py-1 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
+                        (interactiveGaModal.lang || 'en') === 'en'
+                          ? 'bg-amber-400 text-slate-950 shadow-xs'
+                          : 'text-slate-300 hover:text-white'
+                      }`}
+                    >
+                      EN
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (interactiveGaModal.lang === 'hi') return;
+                        soundManager.playClick();
+                        setIframeLoading(true);
+                        setInteractiveGaModal({ ...interactiveGaModal, lang: 'hi', sectionHash: '' });
+                      }}
+                      className={`px-2.5 py-1 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
+                        interactiveGaModal.lang === 'hi'
+                          ? 'bg-amber-400 text-slate-950 shadow-xs'
+                          : 'text-slate-300 hover:text-white'
+                      }`}
+                    >
+                      हिन्दी
+                    </button>
+                  </div>
+                )}
+                {(interactiveGaModal.quizAnchor || interactiveGaModal.practiceHtmlFile) && (
+                  <div className="hidden sm:inline-flex items-center p-0.5 rounded-full bg-white/[0.08] border border-white/10">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (interactiveGaModal.mode === 'notes') return;
+                        soundManager.playClick();
+                        setIframeLoading(true);
+                        setInteractiveGaModal({ ...interactiveGaModal, mode: 'notes' });
+                      }}
+                      className={`px-3 py-1 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                        interactiveGaModal.mode === 'notes'
+                          ? 'bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white shadow-xs'
+                          : 'text-slate-300 hover:text-white'
+                      }`}
+                    >
+                      Notes
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (interactiveGaModal.mode === 'practice') return;
+                        soundManager.playClick();
+                        setIframeLoading(true);
+                        setInteractiveGaModal({ ...interactiveGaModal, mode: 'practice' });
+                      }}
+                      className={`px-3 py-1 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                        interactiveGaModal.mode === 'practice'
+                          ? 'bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white shadow-xs'
+                          : 'text-slate-300 hover:text-white'
+                      }`}
+                    >
+                      Practice
+                    </button>
+                  </div>
+                )}
+                <a
+                  href={(() => {
+                    const baseUrl = interactiveGaModal.lang === 'hi' && interactiveGaModal.urlHi ? interactiveGaModal.urlHi : interactiveGaModal.url;
+                    if (interactiveGaModal.mode === 'practice' && interactiveGaModal.practiceHtmlFile) return interactiveGaModal.practiceHtmlFile;
+                    if (interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor) return `${baseUrl}${interactiveGaModal.quizAnchor}`;
+                    return interactiveGaModal.sectionHash ? `${baseUrl}${interactiveGaModal.sectionHash}` : baseUrl;
+                  })()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-1.5 min-w-[36px] min-h-[36px] px-2.5 sm:px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 text-slate-200 text-xs font-medium transition-colors"
+                  title="Open in new tab"
+                  aria-label="Open in new tab"
+                >
+                  <ExternalLink className="w-4 h-4 sm:w-3.5 sm:h-3.5" />
+                  <span className="hidden sm:inline">New Tab</span>
+                </a>
+                <button
+                  type="button"
+                  onClick={() => {
+                    soundManager.playClick();
+                    setInteractiveGaModal(null);
+                  }}
+                  className="inline-flex items-center justify-center min-w-[36px] min-h-[36px] p-1.5 rounded-lg bg-white/10 hover:bg-red-500/20 text-slate-300 hover:text-red-400 transition-colors cursor-pointer"
+                  aria-label="Close reader"
+                >
+                  <X className="w-5 h-5" />
+                </button>
               </div>
             </div>
 
-            <div className="flex items-center gap-2 shrink-0">
-              {interactiveGaModal.urlHi && (
-                <div className="inline-flex items-center p-0.5 rounded-full bg-white/[0.08] border border-amber-400/40" role="group" aria-label="Switch notes language">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      if ((interactiveGaModal.lang || 'en') === 'en') return;
-                      soundManager.playClick();
-                      setIframeLoading(true);
-                      setInteractiveGaModal({ ...interactiveGaModal, lang: 'en', sectionHash: '' });
-                    }}
-                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
-                      (interactiveGaModal.lang || 'en') === 'en'
-                        ? 'bg-amber-400 text-slate-950 shadow-xs'
-                        : 'text-slate-300 hover:text-white'
-                    }`}
-                  >
-                    EN
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      if (interactiveGaModal.lang === 'hi') return;
-                      soundManager.playClick();
-                      setIframeLoading(true);
-                      setInteractiveGaModal({ ...interactiveGaModal, lang: 'hi', sectionHash: '' });
-                    }}
-                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
-                      interactiveGaModal.lang === 'hi'
-                        ? 'bg-amber-400 text-slate-950 shadow-xs'
-                        : 'text-slate-300 hover:text-white'
-                    }`}
-                  >
-                    हिन्दी
-                  </button>
-                </div>
-              )}
-              {(interactiveGaModal.quizAnchor || interactiveGaModal.practiceHtmlFile) && (
-                <div className="inline-flex items-center p-0.5 rounded-full bg-white/[0.08] border border-white/10">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      if (interactiveGaModal.mode === 'notes') return;
-                      soundManager.playClick();
-                      setIframeLoading(true);
-                      setInteractiveGaModal({ ...interactiveGaModal, mode: 'notes' });
-                    }}
-                    className={`px-3 py-1 rounded-full text-xs font-bold transition-all cursor-pointer ${
-                      interactiveGaModal.mode === 'notes'
-                        ? 'bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white shadow-xs'
-                        : 'text-slate-300 hover:text-white'
-                    }`}
-                  >
-                    Notes
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      if (interactiveGaModal.mode === 'practice') return;
-                      soundManager.playClick();
-                      setIframeLoading(true);
-                      setInteractiveGaModal({ ...interactiveGaModal, mode: 'practice' });
-                    }}
-                    className={`px-3 py-1 rounded-full text-xs font-bold transition-all cursor-pointer ${
-                      interactiveGaModal.mode === 'practice'
-                        ? 'bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white shadow-xs'
-                        : 'text-slate-300 hover:text-white'
-                    }`}
-                  >
-                    Practice
-                  </button>
-                </div>
-              )}
-              <a
-                href={(() => {
-                  const baseUrl = interactiveGaModal.lang === 'hi' && interactiveGaModal.urlHi ? interactiveGaModal.urlHi : interactiveGaModal.url;
-                  if (interactiveGaModal.mode === 'practice' && interactiveGaModal.practiceHtmlFile) return interactiveGaModal.practiceHtmlFile;
-                  if (interactiveGaModal.mode === 'practice' && interactiveGaModal.quizAnchor) return `${baseUrl}${interactiveGaModal.quizAnchor}`;
-                  return interactiveGaModal.sectionHash ? `${baseUrl}${interactiveGaModal.sectionHash}` : baseUrl;
-                })()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 text-slate-200 text-xs font-medium transition-colors"
-                title="Open in new tab"
-              >
-                <ExternalLink className="w-3.5 h-3.5" />
-                <span className="hidden sm:inline">New Tab</span>
-              </a>
-              <button
-                type="button"
-                onClick={() => {
-                  soundManager.playClick();
-                  setInteractiveGaModal(null);
-                }}
-                className="p-1.5 rounded-lg bg-white/10 hover:bg-red-500/20 text-slate-300 hover:text-red-400 transition-colors cursor-pointer"
-                aria-label="Close reader"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
+            {/* Mobile Row 2: spacious EN/हिन्दी & Notes/Practice pills */}
+            {(interactiveGaModal.urlHi || interactiveGaModal.quizAnchor || interactiveGaModal.practiceHtmlFile) && (
+              <div className="sm:hidden px-3 py-2 border-t border-white/10 flex items-center justify-between gap-2 bg-[#0c0e13]">
+                {interactiveGaModal.urlHi ? (
+                  <div className="inline-flex items-center p-0.5 rounded-full bg-white/[0.08] border border-amber-400/40" role="group" aria-label="Switch notes language">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if ((interactiveGaModal.lang || 'en') === 'en') return;
+                        soundManager.playClick();
+                        setIframeLoading(true);
+                        setInteractiveGaModal({ ...interactiveGaModal, lang: 'en', sectionHash: '' });
+                      }}
+                      className={`min-h-[32px] px-3 py-1 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
+                        (interactiveGaModal.lang || 'en') === 'en'
+                          ? 'bg-amber-400 text-slate-950 shadow-xs'
+                          : 'text-slate-300 hover:text-white'
+                      }`}
+                    >
+                      EN
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (interactiveGaModal.lang === 'hi') return;
+                        soundManager.playClick();
+                        setIframeLoading(true);
+                        setInteractiveGaModal({ ...interactiveGaModal, lang: 'hi', sectionHash: '' });
+                      }}
+                      className={`min-h-[32px] px-3 py-1 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
+                        interactiveGaModal.lang === 'hi'
+                          ? 'bg-amber-400 text-slate-950 shadow-xs'
+                          : 'text-slate-300 hover:text-white'
+                      }`}
+                    >
+                      हिन्दी
+                    </button>
+                  </div>
+                ) : <div />}
+
+                {(interactiveGaModal.quizAnchor || interactiveGaModal.practiceHtmlFile) && (
+                  <div className="inline-flex items-center p-0.5 rounded-full bg-white/[0.08] border border-white/10">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (interactiveGaModal.mode === 'notes') return;
+                        soundManager.playClick();
+                        setIframeLoading(true);
+                        setInteractiveGaModal({ ...interactiveGaModal, mode: 'notes' });
+                      }}
+                      className={`min-h-[32px] px-3.5 py-1 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                        interactiveGaModal.mode === 'notes'
+                          ? 'bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white shadow-xs'
+                          : 'text-slate-300 hover:text-white'
+                      }`}
+                    >
+                      Notes
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (interactiveGaModal.mode === 'practice') return;
+                        soundManager.playClick();
+                        setIframeLoading(true);
+                        setInteractiveGaModal({ ...interactiveGaModal, mode: 'practice' });
+                      }}
+                      className={`min-h-[32px] px-3.5 py-1 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                        interactiveGaModal.mode === 'practice'
+                          ? 'bg-gradient-to-b from-[#F97316] to-[#EA580C] text-white shadow-xs'
+                          : 'text-slate-300 hover:text-white'
+                      }`}
+                    >
+                      Practice
+                    </button>
+                  </div>
+                )}
+              </div>
+            )}
           </div>
 
           {/* Iframe Viewport */}
-          <div className="flex-1 w-full h-full relative bg-slate-100 dark:bg-[#090A12]">
+          <div className="flex-1 min-h-0 w-full relative bg-slate-100 dark:bg-[#090A12]">
             {iframeLoading && (
               <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-slate-100 dark:bg-[#090A12] text-slate-800 dark:text-white transition-opacity duration-200">
                 <div className="w-12 h-12 rounded-2xl bg-orange-500/10 dark:bg-orange-500/20 text-[#EA580C] dark:text-amber-400 border border-orange-400/30 flex items-center justify-center shadow-lg animate-pulse mb-3">
@@ -6704,7 +6789,16 @@ export const StudyToolsView: React.FC<StudyToolsViewProps> = ({
                 return interactiveGaModal.sectionHash ? `${baseUrl}${interactiveGaModal.sectionHash}` : baseUrl;
               })()}
               title={interactiveGaModal.title}
-              onLoad={() => setIframeLoading(false)}
+              onLoad={(e) => {
+                setIframeLoading(false);
+                try {
+                  if (interactiveGaModal.mode === 'notes') {
+                    e.currentTarget.contentDocument?.documentElement.classList.add('ga-embedded');
+                  }
+                } catch {
+                  // Ignore cross-origin frame access if ever applicable
+                }
+              }}
               className="w-full h-full border-none"
             />
           </div>
